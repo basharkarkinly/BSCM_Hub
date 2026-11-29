@@ -6,8 +6,8 @@
 <title>المقررات — Support Channel</title>
 <link rel="icon" type="image/png" sizes="192x192" href="assets/img/favicon.png">
 <link rel="apple-touch-icon" href="assets/img/favicon.png">
-<link rel="stylesheet" href="assets/style.css?v=20261130a">
-<link rel="stylesheet" href="assets/hub.css?v=20261130a">
+<link rel="stylesheet" href="assets/style.css?v=20261130b">
+<link rel="stylesheet" href="assets/hub.css?v=20261130b">
 <script>
   // روابط قديمة لصفحة الدخول (كانت index.html): ?next= و ?deleted=1 → login.html
   // (رابط الدعوة ?ref= بيضل هون: الزائر بيجرّب المواد أول، والكود بينحفظ للتسجيل)
@@ -54,9 +54,16 @@
 
   <div id="ref-banner" class="notice" hidden>👋 <b>صديقك دعاك للمنصة المجانية!</b> فوت على أي مادة وجرّبها، ولما تسجّل (<b>مجاناً</b>) بتاخد نجوم ترحيب ⭐</div>
 
-  <section id="reviews" class="rv-sec" hidden aria-label="آراء الطلاب">
-    <h2 class="section-title">💬 شو بيقولوا الطلاب</h2>
-    <div id="reviews-row" class="rv-row"></div>
+  <section id="reviews" class="rv-sec" hidden aria-label="آراء الطلاب والزوار">
+    <div class="rv-head">
+      <h2 class="section-title">💬 شو بيقولوا عنّا</h2>
+      <span class="rv-avg" id="rv-avg"></span>
+    </div>
+    <div class="rv-tabs" id="rv-tabs" role="tablist" hidden>
+      <button type="button" role="tab" class="rv-tab on" data-k="s" aria-selected="true">🎓 الطلاب <span></span></button>
+      <button type="button" role="tab" class="rv-tab" data-k="v" aria-selected="false">👀 الزوار <span></span></button>
+    </div>
+    <div id="reviews-row" class="rv-row" role="tabpanel"></div>
   </section>
 
   <h2 class="section-title">المقررات</h2>
@@ -80,11 +87,11 @@
   <div class="copyright"> جميع الحقوق محفوظة Support Channel 🔵 2026</div>
 </footer>
 
-<script src="assets/config.js?v=20261130a"></script>
-<script src="assets/auth.js?v=20261130a"></script>
-<script src="assets/shell.js?v=20261130a"></script>
-<script src="assets/community.js?v=20261130a" defer></script>
-<script src="assets/slogan.js?v=20261130a" defer></script>
+<script src="assets/config.js?v=20261130b"></script>
+<script src="assets/auth.js?v=20261130b"></script>
+<script src="assets/shell.js?v=20261130b"></script>
+<script src="assets/community.js?v=20261130b" defer></script>
+<script src="assets/slogan.js?v=20261130b" defer></script>
 <script>
   SCShell.init({
     guest: function () {},
@@ -175,29 +182,51 @@
 
   loadCourses();
 
-  // ---- شريط الآراء (من تبويب reviews، الموافَق عليها بس). ما بيطلع قبل 3 آراء ----
+  // ---- آراء الطلاب والزوار (من getReviews: الموافَق عليها بس) بتبويبين ----
+  // الطلاب: تبويب reviews. الزوار: تبويب feedback، بدون اسم. القسم ما بيطلع قبل 3 آراء بالمجموع.
   (function () {
     var sec = document.getElementById("reviews"), row = document.getElementById("reviews-row");
+    var tabs = document.getElementById("rv-tabs"), avg = document.getElementById("rv-avg");
     var FIX = ["بدي مواد أكتر", "في شرح مو واضح", "بدي أسئلة أكتر", "الموقع بطيء أحياناً"];
+    var data = { s: [], v: [] }, cur = "s";
     function stars(n) { var h = ""; for (var i = 1; i <= 5; i++) h += i <= n ? "★" : "☆"; return h; }
-    function show(list) {
-      if (!list || list.length < 3) { sec.hidden = true; return; }
-      row.innerHTML = list.map(function (r) {
-        return '<article class="rv-card"><div class="rv-top"><b>' + esc(r.name) + '</b><span class="rv-st" aria-label="' + r.stars + ' من 5">' + stars(r.stars) + '</span></div>' +
-          (r.course ? '<div class="rv-c">عن مادة ' + esc(r.course) + '</div>' : '') +
-          '<p>' + esc(r.text) + '</p>' +
-          ((r.chips || []).length ? '<div class="rv-tags">' + r.chips.map(function (c) { return '<span' + (FIX.indexOf(c) >= 0 ? ' class="fix"' : '') + '>' + esc(c) + '</span>'; }).join("") + '</div>' : '') +
-          '</article>';
-      }).join("");
-      sec.hidden = false;
+    function card(r, visitor) {
+      return '<article class="rv-card' + (visitor ? ' rv-visitor' : '') + '"><div class="rv-top"><b>' + (visitor ? "زائر 👀" : esc(r.name)) + '</b>' +
+        '<span class="rv-st" aria-label="' + r.stars + ' من 5">' + stars(r.stars) + '</span></div>' +
+        (r.course ? '<div class="rv-c">عن مادة ' + esc(r.course) + '</div>' : '') +
+        '<p>' + esc(r.text) + '</p>' +
+        (!visitor && (r.chips || []).length ? '<div class="rv-tags">' + r.chips.map(function (c) { return '<span' + (FIX.indexOf(c) >= 0 ? ' class="fix"' : '') + '>' + esc(c) + '</span>'; }).join("") + '</div>' : '') +
+        '</article>';
     }
-    var KEY = "sc_reviews", c = null;
+    function draw() {
+      row.innerHTML = data[cur].map(function (r) { return card(r, cur === "v"); }).join("");
+      row.scrollLeft = 0;
+      tabs.querySelectorAll(".rv-tab").forEach(function (b) { var on = b.getAttribute("data-k") === cur; b.classList.toggle("on", on); b.setAttribute("aria-selected", on); });
+    }
+    function show(res) {
+      data.s = res.reviews || []; data.v = res.visitors || [];
+      var all = data.s.concat(data.v);
+      if (all.length < 3) { sec.hidden = true; return; }
+      var sum = all.reduce(function (t, r) { return t + (Number(r.stars) || 0); }, 0);
+      avg.textContent = "⭐ " + (Math.round(sum / all.length * 10) / 10) + " من 5 · " + all.length + (all.length >= 3 && all.length <= 10 ? " آراء" : " رأي");
+      tabs.querySelector('[data-k="s"] span').textContent = "(" + data.s.length + ")";
+      tabs.querySelector('[data-k="v"] span').textContent = "(" + data.v.length + ")";
+      tabs.hidden = !(data.s.length && data.v.length);   // التبويبات بس إذا في آراء بالتنين
+      if (!data[cur].length) cur = data.s.length ? "s" : "v";
+      draw(); sec.hidden = false;
+    }
+    tabs.addEventListener("click", function (e) {
+      var b = e.target.closest(".rv-tab"); if (!b) return;
+      cur = b.getAttribute("data-k"); draw();
+    });
+    var KEY = "sc_reviews2", c = null;
     try { c = JSON.parse(sessionStorage.getItem(KEY) || "null"); } catch (e) {}
     if (c) show(c);
     SCAuth.api("getReviews", {}).then(function (res) {
       if (!res || !res.ok) return;
-      try { sessionStorage.setItem(KEY, JSON.stringify(res.reviews || [])); } catch (e) {}
-      show(res.reviews || []);
+      var keep = { reviews: res.reviews || [], visitors: res.visitors || [] };
+      try { sessionStorage.setItem(KEY, JSON.stringify(keep)); } catch (e) {}
+      show(keep);
     }).catch(function () {});
   })();
 

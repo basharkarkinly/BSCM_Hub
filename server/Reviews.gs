@@ -2,8 +2,8 @@
  * Support Channel — آراء الأعضاء + رأي الزوار اللي ما سجّلوا (النسخة 16)
  *
  * تبويبين:
- *   feedback : رأي الزائر اللي ما سجّل (ليش ما كمّل). ما بينعرض بالموقع، إلك إنت بس.
- *              إذا ترك إيميلو للتذكير، المهمة اليومية بتبعتلو إيميل واحد بعد يوم.
+ *   feedback : رأي الزائر اللي ما سجّل (ليش ما كمّل). إذا ترك إيميلو للتذكير، المهمة اليومية بتبعتلو إيميل واحد بعد يوم.
+ *              ما بينعرض بالموقع إلا لما تعلّم على عمود approved، وبينعرض بتبويب «الزوار» بدون اسم وبدون إيميل.
  *   reviews  : رأي العضو. ما بينعرض بشريط الآراء بالصفحة الرئيسية إلا لما تكتب TRUE بعمود approved.
  *              أول ما توافق: العضو بياخد نجوم (قاعدة review_approved بتبويب star_rules، 3 نجوم) وإشعار بالجرس.
  *
@@ -13,7 +13,7 @@
 const SITE_URL_ = 'https://basharkarkinly.github.io/BSCM_Hub/';
 
 const FEEDBACK_COLS_ = ['fb_id', 'created_at', 'vid', 'ua', 'stars', 'chips', 'text', 'courses', 'course_id',
-                        'email', 'reminded_at'];
+                        'email', 'reminded_at', 'approved'];
 const REVIEWS_COLS_ = ['review_id', 'created_at', 'user_id', 'email', 'name', 'stars', 'chips', 'text', 'course_id',
                        'approved', 'stars_granted'];
 const REVIEW_USER_COLS_ = ['review_state', 'review_later_at', 'review_later_n'];
@@ -39,9 +39,9 @@ const EMAIL_RE_ = /^[^\s@]{1,64}@[^\s@]{1,190}\.[^\s@]{2,24}$/;
 /* ============ الإعداد (مرة وحدة) ============ */
 /** مربعات approved بس لصفوف الآراء. لو حطيناها للعمود كلو، الشيت بيعتبر الصفوف الفاضية «مليانة»
  *  وبيصير appendRow يكتب الآراء الجديدة بعد الصف 1000. */
-function reviewCheckbox_(sh, fromRow, n) {
+function reviewCheckbox_(sh, fromRow, n, col) {
   if (n < 1) return;
-  sh.getRange(fromRow, REVIEWS_COLS_.indexOf('approved') + 1, n, 1)
+  sh.getRange(fromRow, col || (REVIEWS_COLS_.indexOf('approved') + 1), n, 1)
     .setDataValidation(SpreadsheetApp.newDataValidation().requireCheckbox('TRUE', 'FALSE').setAllowInvalid(true).build());
 }
 
@@ -83,7 +83,11 @@ function setupReviews() {
   }
   ss_().getSheetByName('reviews').setFrozenRows(1);
   fixReviewsSheet();
-  ss_().getSheetByName('feedback').setFrozenRows(1);
+  const fsh = ss_().getSheetByName('feedback');
+  fsh.setFrozenRows(1);
+  // مربعات approved لآراء الزوار الموجودة (بس للصفوف المليانة)
+  const ft = table_('feedback');
+  if (ft.rows.length) reviewCheckbox_(fsh, 2, ft.rows.length, ft.col('approved') + 1);
   clearStarsCaches_();
   cache_().remove('pub_reviews');
   console.log('الآراء: جاهز ✔ (feedback + reviews + قاعدة review_approved)');
@@ -123,6 +127,7 @@ function submitFeedback_(req) {
       fb_id: 'f_' + Utilities.getUuid().slice(0, 8), created_at: iso_(new Date()), vid: vid, ua: ua,
       stars: stars, chips: chips.join(' · '), text: text, courses: courses, course_id: course, email: email
     });
+    if (t.col('approved') >= 0) reviewCheckbox_(t.sh, t.sh.getLastRow(), 1, t.col('approved') + 1);   // مربع الموافقة
     c.put(hk, String(n + 1), 3700);
     return { ok: true };
   });
@@ -232,13 +237,13 @@ function submitReview_(req) {
 function getReviews_() {
   const c = cache_().get('pub_reviews');
   if (c) { try { return JSON.parse(c); } catch (e) {} }
-  let list = [];
+  let list = [], visitors = [];
+  const titles = {};
+  try {
+    const ct = table_('courses');
+    ct.rows.forEach(function (r) { titles[String(r[ct.col('course_id')])] = String(r[ct.col('title')] || ''); });
+  } catch (e) {}
   if (ss_().getSheetByName('reviews')) {
-    const titles = {};
-    try {
-      const ct = table_('courses');
-      ct.rows.forEach(function (r) { titles[String(r[ct.col('course_id')])] = String(r[ct.col('title')] || ''); });
-    } catch (e) {}
     const t = table_('reviews');
     list = t.rows.map(function (r) { return rowObj_(t, r); })
       .filter(function (o) { return isTrue_(o.approved) && o.text; })
@@ -249,7 +254,18 @@ function getReviews_() {
                  chips: String(o.chips || '').split(' · ').filter(Boolean), course: titles[String(o.course_id)] || '' };
       });
   }
-  const out = { ok: true, reviews: list };
+  // آراء الزوار يلي وافقت عليها: بدون اسم وبدون إيميل، والأزرار (أسباب عدم التسجيل) ما بتنعرض
+  if (ss_().getSheetByName('feedback')) {
+    const f = table_('feedback');
+    if (f.col('approved') >= 0) {
+      visitors = f.rows.map(function (r) { return rowObj_(f, r); })
+        .filter(function (o) { return isTrue_(o.approved) && o.text; })
+        .sort(function (a, b) { return String(b.created_at).localeCompare(String(a.created_at)); })
+        .slice(0, REVIEW_CFG_.PUBLIC_MAX)
+        .map(function (o) { return { stars: Number(o.stars) || 0, text: String(o.text), course: titles[String(o.course_id)] || '' }; });
+    }
+  }
+  const out = { ok: true, reviews: list, visitors: visitors };
   cache_().put('pub_reviews', JSON.stringify(out), 600);
   return out;
 }

@@ -6,8 +6,8 @@
 <title>تسجيل الدخول — Support Channel</title>
 <link rel="icon" type="image/png" sizes="192x192" href="assets/img/favicon.png">
 <link rel="apple-touch-icon" href="assets/img/favicon.png">
-<link rel="stylesheet" href="assets/style.css?v=20261128a">
-<link rel="stylesheet" href="assets/hub.css?v=20261128a">
+<link rel="stylesheet" href="assets/style.css?v=20261130a">
+<link rel="stylesheet" href="assets/hub.css?v=20261130a">
 <style>
 .spam-pop{position:fixed;inset:0;z-index:95;background:rgba(15,28,46,.55);display:flex;align-items:center;justify-content:center;padding:18px}
 .spam-pop[hidden]{display:none}
@@ -20,6 +20,7 @@
 .spam-pop-main b{color:#8A4B00;font-size:1.08rem}
 .spam-pop-box ul{text-align:start;margin:0 0 16px;padding-inline-start:20px;font-size:.88rem;line-height:1.8;color:#3A465A}
 .spam-pop bdi{white-space:nowrap}
+.g-inapp{margin:8px 0 0;font-size:.8rem;line-height:1.7;color:#8A4B00;background:#FFF6E6;border-radius:10px;padding:8px 10px;text-align:center}
 </style>
 </head>
 <body>
@@ -53,18 +54,19 @@
       <!-- الخطوة 1: الإيميل -->
       <div id="step-email" class="step" hidden>
         <h2>تسجيل الدخول</h2>
-        <p class="sub">دخّل إيميلك الشخصي (غوغل، هوتميل،...) وبنبعتلك رمز تحقق عليه من 6 أرقام. ممكن يوصل على مجلد الرسائل غير المرغوب فيها، فشوف كل المجلدات.</p>
+        <p class="sub" id="email-sub">دخّل إيميلك الشخصي (غوغل، هوتميل،...) وبنبعتلك رمز تحقق عليه من 6 أرقام. ممكن يوصل على مجلد الرسائل غير المرغوب فيها، فشوف كل المجلدات.</p>
         <p class="notice" id="ref-note" hidden style="margin:0 0 14px;">👋 صديقك دعاك للمنصة! سجّل مجاناً وبتاخد نجوم ترحيب ⭐</p>
         <p class="notice" id="course-note" hidden style="margin:0 0 14px;">📚 سجّل دخولك <b>مجاناً</b> مشان تنحفظ تقدّمك بالمادة ولوين وصلت بالدراسة، وتكمل باقي الفصول ⭐</p>
+        <div id="google-wrap" hidden>
+          <div id="g-btn"></div>
+          <p class="g-inapp" id="g-inapp" hidden>إذا ما اشتغل زر غوغل هون (بيصير جوا تلغرام وإنستغرام)، افتح الصفحة بـ <bdi>Chrome</bdi> أو <bdi>Safari</bdi>، أو كمّل بإيميلك تحت.</p>
+          <div class="divider">أو بالإيميل</div>
+        </div>
         <label class="field"><span>الإيميل</span>
           <input id="email" type="email" dir="ltr" autocomplete="email" inputmode="email" placeholder="name@example.com">
         </label>
         <p class="email-hint" id="email-hint" hidden></p>
         <button id="btn-send" class="btn btn-primary btn-block" type="button">إرسال الرمز</button>
-        <div id="google-wrap" hidden>
-          <div class="divider">أو</div>
-          <div id="g-btn"></div>
-        </div>
         <p id="msg-email" class="msg" role="alert"></p>
         <p style="text-align:center;margin:10px 0 0;"><button id="btn-have-code" class="linkbtn" type="button">عندي رمز من الإدارة</button></p>
       </div>
@@ -157,12 +159,12 @@
   <div class="copyright"> جميع الحقوق محفوظة Support Channel 🔵 2026</div>
 </footer>
 
-<script src="assets/config.js?v=20261128a"></script>
-<script src="assets/support.js?v=20261128a" defer></script>
-<script src="assets/auth.js?v=20261128a"></script>
-<script src="assets/policy.js?v=20261128a"></script>
-<script src="assets/community.js?v=20261128a" defer></script>
-<script src="assets/slogan.js?v=20261128a" defer></script>
+<script src="assets/config.js?v=20261130a"></script>
+<script src="assets/support.js?v=20261130a" defer></script>
+<script src="assets/auth.js?v=20261130a"></script>
+<script src="assets/policy.js?v=20261130a"></script>
+<script src="assets/community.js?v=20261130a" defer></script>
+<script src="assets/slogan.js?v=20261130a" defer></script>
 <script>
 (function () {
   var $ = function (id) { return document.getElementById(id); };
@@ -419,6 +421,10 @@
       });
       google.accounts.id.renderButton($("g-btn"), { theme: "outline", size: "large", text: "continue_with", locale: "ar", width: 300 });
       $("google-wrap").hidden = false;
+      // متصفحات جوا التطبيقات (تلغرام، إنستغرام، فيسبوك، WebView): غوغل ممكن يمنع الدخول فيها
+      if (/-(Telegram|Instagram|Facebook|WhatsApp|WebView)$/.test(SCAuth.uaTag())) $("g-inapp").hidden = false;
+      // نص الخطوة بيصير يدل على الطريقتين
+      $("email-sub").textContent = "أسرع طريقة: كمّل بحساب غوغل بكبسة وحدة. أو دخّل أي إيميل تاني (هوتميل، آي كلاود،...) وبنبعتلك رمز تحقق عليه من 6 أرقام.";
     };
     document.head.appendChild(s);
   }

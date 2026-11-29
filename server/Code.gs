@@ -639,6 +639,8 @@ function onSheetEdit(e) {
       bumpCommentsCache_();
     } else if (name === 'reviews') {
       onReviewsEdited_();   // Reviews.gs: TRUE بعمود approved → نجوم + إشعار + تحديث الشريط
+    } else if (name === 'feedback') {
+      cache_().remove('pub_reviews');   // موافقة على رأي زائر → تبويب «الزوار» بيتحدّث
     } else if (['star_rules', 'banned_words', 'courses', 'users', 'levels', 'badges'].indexOf(name) >= 0) {
       clearStarsCaches_();
     }

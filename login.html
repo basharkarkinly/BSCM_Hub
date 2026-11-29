@@ -8,6 +8,19 @@
 <link rel="apple-touch-icon" href="assets/img/favicon.png">
 <link rel="stylesheet" href="assets/style.css?v=20261128a">
 <link rel="stylesheet" href="assets/hub.css?v=20261128a">
+<style>
+.spam-pop{position:fixed;inset:0;z-index:95;background:rgba(15,28,46,.55);display:flex;align-items:center;justify-content:center;padding:18px}
+.spam-pop[hidden]{display:none}
+.spam-pop-box{background:#fff;border-radius:18px;max-width:420px;width:100%;padding:22px 20px 18px;text-align:center;box-shadow:0 20px 50px -18px rgba(15,28,46,.6);max-height:92vh;overflow:auto;animation:spamPopIn .18s ease-out}
+@keyframes spamPopIn{from{transform:scale(.94);opacity:0}to{transform:none;opacity:1}}
+.spam-pop-icon{font-size:2.4rem;line-height:1}
+.spam-pop-box h3{margin:6px 0 2px;font-size:1.25rem}
+.spam-pop-to{margin:0 0 12px;color:#5A6478;font-size:.9rem;word-break:break-all}
+.spam-pop-main{background:#FFF1D6;border:2px solid #FF9F1C;border-radius:14px;padding:12px;font-size:1.02rem;line-height:1.8;color:#5A3A00;margin-bottom:12px}
+.spam-pop-main b{color:#8A4B00;font-size:1.08rem}
+.spam-pop-box ul{text-align:start;margin:0 0 16px;padding-inline-start:20px;font-size:.88rem;line-height:1.8;color:#3A465A}
+.spam-pop bdi{white-space:nowrap}
+</style>
 </head>
 <body>
 
@@ -86,9 +99,9 @@
           <strong class="help-title">🤔 ما وصلك الرمز بعد كم دقيقة؟</strong>
           <ul>
             <li>تأكد إنك كاتب الإيميل صح: <bdi id="help-email" dir="ltr"></bdi> — إذا في غلط كبس <b>«تغيير الإيميل»</b>.</li>
-            <li>إذا لسا ما وصل، تواصل معنا على غروب الدعم ومنساعدك تدخل.</li>
+            <li>إذا لسا ما وصل، تواصل مع بوت الدعم ومنساعدك تدخل.</li>
           </ul>
-          <a class="btn-tg" href="https://t.me/karkinlySupportGroup" target="_blank" rel="noopener">💬 تواصل معنا على غروب الدعم</a>
+          <a class="btn-tg" href="https://t.me/HelpTeamSupportChannel_bot?start=hub" target="_blank" rel="noopener">💬 تواصل مع بوت الدعم</a>
         </div>
       </div>
 
@@ -112,6 +125,27 @@
 </section>
 
 <div class="wrap-wide"><section id="community" class="community" hidden aria-label="مجتمعنا"></section></div>
+
+<!-- نافذة «شوف السبام» بعد ما ينبعت الرمز -->
+<div class="spam-pop" id="spam-pop" hidden role="dialog" aria-modal="true" aria-labelledby="spam-pop-title">
+  <div class="spam-pop-box">
+    <div class="spam-pop-icon">📬</div>
+    <h3 id="spam-pop-title">بعتنالك الرمز!</h3>
+    <p class="spam-pop-to">على <bdi id="spam-pop-email" dir="ltr"></bdi></p>
+    <div class="spam-pop-main">
+      ما لقيتو بالبريد الوارد؟<br>
+      <b>شوف مجلد الرسائل غير المرغوب فيها</b><br>
+      <bdi>Spam / Junk</bdi>
+    </div>
+    <ul>
+      <li>الإيميل جاي باسم <b><bdi>Support Channel</bdi></b>، وعنوانو بيبلّش بـ <b>«رمز التحقق»</b>.</li>
+      <li>بـ <bdi>Gmail</bdi> شوف كمان تبويب <b>العروض الترويجية</b> (<bdi>Promotions</bdi>).</li>
+      <li>إذا لقيتو بالسبام، علّم عليه <b>«ليس رسالة غير مرغوب فيها»</b> (<bdi>Not spam</bdi>).</li>
+      <li>ممكن ياخد دقيقة أو دقيقتين ليوصل.</li>
+    </ul>
+    <button class="btn btn-primary btn-block" id="spam-pop-ok" type="button">تمام، رح شوف 👍</button>
+  </div>
+</div>
 
 <footer class="site-footer">
   <div class="footer-links">
@@ -235,6 +269,21 @@
     var h = Math.round(m / 60);
     return h === 1 ? "ساعة" : (h === 2 ? "ساعتين" : h + (h <= 10 ? " ساعات" : " ساعة"));
   }
+  // نافذة «شوف السبام»: بتطلع كل ما ينبعت رمز (أول مرة ومع إعادة الإرسال)
+  function openSpamPop(email) {
+    $("spam-pop-email").textContent = email;
+    $("spam-pop").hidden = false;
+    $("spam-pop-ok").focus();
+  }
+  function closeSpamPop() {
+    if ($("spam-pop").hidden) return;
+    $("spam-pop").hidden = true;
+    $("code").focus();
+  }
+  $("spam-pop-ok").addEventListener("click", closeSpamPop);
+  $("spam-pop").addEventListener("click", function (e) { if (e.target === this) closeSpamPop(); });
+  document.addEventListener("keydown", function (e) { if (e.key === "Escape") closeSpamPop(); });
+
   function sendCode(isResend) {
     var email = $("email").value.trim().toLowerCase();
     if (!isResend) { msg("msg-email", ""); }
@@ -252,6 +301,7 @@
         show("step-code"); $("code").value = ""; $("code").focus();
         msg("msg-code", "");
         startCooldown(60);
+        openSpamPop(email);
       } else {
         var t = errText(res);
         if (res && res.error === "COOLDOWN" && res.wait) t = "استنى " + res.wait + " ثانية قبل ما تطلب رمز جديد.";

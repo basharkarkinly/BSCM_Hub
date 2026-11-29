@@ -142,6 +142,7 @@
       <li>بـ <bdi>Gmail</bdi> شوف كمان تبويب <b>العروض الترويجية</b> (<bdi>Promotions</bdi>).</li>
       <li>إذا لقيتو بالسبام، علّم عليه <b>«ليس رسالة غير مرغوب فيها»</b> (<bdi>Not spam</bdi>).</li>
       <li>ممكن ياخد دقيقة أو دقيقتين ليوصل.</li>
+      <li><b>ما تطلب رمز جديد قبل ما تدوّر منيح:</b> كل رمز جديد بيلغي يلي قبلو، فاستعمل <b>آخر رمز</b> وصلك.</li>
     </ul>
     <button class="btn btn-primary btn-block" id="spam-pop-ok" type="button">تمام، رح شوف 👍</button>
   </div>
@@ -173,7 +174,7 @@
     COOLDOWN: "استنى شوي قبل ما تطلب رمز جديد.",
     OTP_LOCKED: "طلبت رمز التحقق كتير لهالإيميل. حفاظاً على حسابك، جرّب بعد شوي.",
     MAIL_QUOTA: "في ضغط على الإرسال حالياً، جرّب بعد ساعة أو تواصل معنا.",
-    INVALID_CODE: "الرمز غير صحيح.",
+    INVALID_CODE: "الرمز غير صحيح. إذا طلبت أكتر من رمز، استعمل آخر واحد وصلك.",
     EXPIRED: "انتهت صلاحية الرمز، اطلب رمز جديد.",
     TOO_MANY: "محاولات كتيرة. اطلب رمز جديد، وإذا ضلّت الرسالة تطلع استنى ساعة وجرّب.",
     NAME_REQUIRED: "أهلاً فيك! هاد أول تسجيل إلك. شو بتحب نناديك؟ اكتب اسمك وكبس تأكيد.",
@@ -269,6 +270,19 @@
     var h = Math.round(m / 60);
     return h === 1 ? "ساعة" : (h === 2 ? "ساعتين" : h + (h <= 10 ? " ساعات" : " ساعة"));
   }
+  // رمز مبعوت ولسا ما انكتب: منحفظو بالجهاز 10 دقايق (صلاحية الرمز). إذا الطالب راح يشوف إيميلو ورجع
+  // والصفحة انفتحت من جديد (بيصير كتير بمتصفح تلغرام)، منرجّعو لخطوة الرمز بدل ما يطلب رمز جديد بيلغي القديم.
+  var PENDING_KEY = "sc_pending_otp", PENDING_MS = 10 * 60000;
+  function savePending(email) { try { localStorage.setItem(PENDING_KEY, JSON.stringify({ email: email, at: Date.now() })); } catch (e) {} }
+  function clearPending() { try { localStorage.removeItem(PENDING_KEY); } catch (e) {} }
+  function readPending() {
+    try {
+      var p = JSON.parse(localStorage.getItem(PENDING_KEY) || "null");
+      if (p && p.email && Date.now() - p.at < PENDING_MS) return p;
+    } catch (e) {}
+    clearPending(); return null;
+  }
+
   // نافذة «شوف السبام»: بتطلع كل ما ينبعت رمز (أول مرة ومع إعادة الإرسال)
   function openSpamPop(email) {
     $("spam-pop-email").textContent = email;
@@ -301,6 +315,7 @@
         show("step-code"); $("code").value = ""; $("code").focus();
         msg("msg-code", "");
         startCooldown(60);
+        savePending(email);
         openSpamPop(email);
       } else {
         var t = errText(res);
@@ -322,7 +337,7 @@
     $("btn-verify").disabled = true;
     SCAuth.api("verifyOtp", { email: state.email, code: code, name: $("name").value.trim(), device: device(), ref: savedRef(), vid: SCAuth.visitorId() })
       .then(function (res) {
-        if (res && res.ok) return saveAndGo(res);
+        if (res && res.ok) { clearPending(); return saveAndGo(res); }
         if (res && res.error === "NAME_REQUIRED") { $("name-field").hidden = false; $("name").focus(); return msg("msg-code", ERR.NAME_REQUIRED, true); }
         msg("msg-code", errText(res));
       })
@@ -382,7 +397,7 @@
   $("consent-check").addEventListener("change", function () { $("btn-consent").disabled = !this.checked; });
   $("btn-consent").addEventListener("click", acceptConsent);
   $("btn-decline").addEventListener("click", function () { SCAuth.logout(); });
-  $("btn-back").addEventListener("click", function () { clearInterval(state.cooldownTimer); show("step-email"); $("email").focus(); });
+  $("btn-back").addEventListener("click", function () { clearInterval(state.cooldownTimer); clearPending(); show("step-email"); $("email").focus(); });
   $("email").addEventListener("keydown", function (e) { if (e.key === "Enter") sendCode(false); });
   $("code").addEventListener("keydown", function (e) { if (e.key === "Enter") verify(); });
   $("name").addEventListener("keydown", function (e) { if (e.key === "Enter") verify(); });
@@ -416,6 +431,17 @@
   SCAuth.check().then(function (r) {
     if (r.state === "valid") return proceed();
     show("step-email"); initGoogle();
+    var pend = readPending();
+    if (pend) {
+      state.email = pend.email;
+      $("email").value = pend.email;
+      $("code-sub").textContent = "بعتنالك رمز لـ \u2068" + pend.email + "\u2069 من شوي. اكتبو هون، وما في داعي تطلب رمز جديد.";
+      $("help-email").textContent = pend.email;
+      $("spam-note").hidden = false;
+      show("step-code"); $("code").value = "";
+      var left = 60 - Math.floor((Date.now() - pend.at) / 1000);
+      if (left > 0) startCooldown(left);
+    }
     if (r.state === "offline") msg("msg-email", ERR.NET);
     if (/[?&]deleted=1/.test(location.search)) msg("msg-email", "انحذف حسابك وبياناتك. منتمنالك التوفيق 🤍", true);
   });

@@ -204,6 +204,7 @@ function requestOtp_(req) {
     to: email,
     subject: 'رمز التحقق: ' + code + ' — ' + CFG.SENDER_NAME,
     name: CFG.SENDER_NAME,
+    body: otpText_(code),        // نسخة نص عادي: الإيميل يلي فيه HTML بس بيروح عالسبام أكتر
     htmlBody: otpMail_(code)
   });
   otpRateSave_(rate.h, rate.n + 1);
@@ -843,6 +844,14 @@ function genCode_() {
 function iso_(d) { return Utilities.formatDate(d, 'UTC', "yyyy-MM-dd'T'HH:mm:ss'Z'"); }
 function toDate_(v) { if (v instanceof Date) return v; if (v === '' || v === null || v === undefined) return null; const d = new Date(String(v)); return isNaN(d) ? null : d; }
 function isTrue_(v) { return v === true || String(v).toUpperCase() === 'TRUE'; }
+
+/** نسخة النص العادي من إيميل الرمز (نفس محتوى otpMail_) */
+function otpText_(code) {
+  return 'رمز التحقق: ' + code + '\n\n' +
+    'استخدم هالرمز لتسجيل الدخول إلى منصة ' + CFG.SENDER_NAME + '.\n' +
+    'الرمز صالح لمدة ' + CFG.OTP_TTL_MIN + ' دقائق. إذا ما طلبته أنت، تجاهل هالرسالة.\n\n' +
+    '— ' + CFG.SENDER_NAME;
+}
 
 function otpMail_(code) {
   return '<div dir="rtl" style="font-family:Tahoma,Arial,sans-serif;max-width:420px;margin:auto;padding:24px;border:1px solid #E3E7F0;border-radius:14px;">' +

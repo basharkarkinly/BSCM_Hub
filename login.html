@@ -313,9 +313,11 @@
   document.addEventListener("keydown", function (e) { if (e.key === "Escape") closeSpamPop(); });
 
   function sendCode(isResend) {
-    var email = $("email").value.trim().toLowerCase();
+    var email = isResend ? state.email : readEmail();
     if (!isResend) { msg("msg-email", ""); }
     if (!email) { msg("msg-email", ERR.INVALID_EMAIL); return; }
+    // غلط أكيد (gmail.con، example.com...): ما منبعت لحد ما يصحّحو، حتى لو كبس مرة تانية
+    if (!isResend && hardTypo(email)) { showHint(); $("email").focus(); return; }
     // أول مرة بس: إذا الإيميل شكلو فيه غلطة، منوقّف ومنبيّن الاقتراح. الكبسة التانية بتبعت متل ما هو
     if (!isResend && state.warned !== email && showHint()) { state.warned = email; return; }
     var btn = isResend ? $("btn-resend") : $("btn-send");
@@ -359,6 +361,23 @@
       .then(function () { $("btn-verify").disabled = false; });
   }
 
+  // ---- تنظيف الإيميل: الأحرف المخفية (اتجاه الكتابة، مسافات بلا عرض) بتلزق مع النسخ واللصق، والرمز ما بيوصل ----
+  function cleanEmail(v) { return String(v || "").replace(/[\u200B-\u200F\u202A-\u202E\u2060-\u2069\uFEFF\u00A0\s]/g, "").toLowerCase(); }
+  function readEmail() { var e = cleanEmail($("email").value); if ($("email").value !== e) $("email").value = e; return e; }
+
+  // غلط أكيد: الرمز ما رح يوصل أبداً، فما منبعت لحد ما يصحّحو
+  // (gmail.con / gmail.co / gmail بلا .com، أو إيميل مثال متل example.com)
+  var FAKE = ["example.com", "exsample.com", "exampel.com", "example.org", "test.com", "domain.com"];
+  function hardTypo(email) {
+    var m = /^([^\s@]+)@([^\s@]+)$/.exec(email); if (!m) return null;
+    var dom = m[2].replace(/\.+$/, "");
+    if (FAKE.indexOf(dom) >= 0) return { msg: "هاد إيميل مثال، مو إيميلك. اكتب إيميلك الحقيقي (متل <bdi>name@gmail.com</bdi>)." };
+    var name = dom.split(".")[0], fix = "";
+    DOMAINS.forEach(function (d) { if (!fix && d.split(".")[0] === name && dom !== d) fix = d; });
+    if (fix) return { msg: "آخر الإيميل غلط: <bdi>@" + dom + "</bdi>", sug: m[1] + "@" + fix };
+    return null;
+  }
+
   // ---- اقتراح تصحيح الإيميل (gmial.com ← gmail.com). ما بيمنع الإرسال، بس بينبّه ----
   var DOMAINS = ["gmail.com", "hotmail.com", "outlook.com", "yahoo.com", "icloud.com", "live.com", "msn.com"];
   function dist(a, b) {
@@ -382,10 +401,11 @@
     return best && bd <= 2 ? m[1] + "@" + best : "";
   }
   function showHint() {
-    var email = $("email").value.trim().toLowerCase(), sug = suggestEmail(email), h = $("email-hint");
+    var email = readEmail(), hard = hardTypo(email), sug = hard ? (hard.sug || "") : suggestEmail(email), h = $("email-hint");
+    if (hard && !hard.sug) { h.innerHTML = "⚠️ " + hard.msg; h.hidden = false; return true; }
     if (!sug) { h.hidden = true; h.innerHTML = ""; return false; }
-    h.innerHTML = "قصدك <bdi></bdi>؟ <button type=\"button\" class=\"linkbtn\">إي، صحّحه</button>";
-    h.querySelector("bdi").textContent = sug;
+    h.innerHTML = (hard ? "⚠️ " + hard.msg + "<br>" : "") + "قصدك <bdi></bdi>؟ <button type=\"button\" class=\"linkbtn\">إي، صحّحه</button>";
+    var bd = h.querySelectorAll("bdi"); bd[bd.length - 1].textContent = sug;   // الأخير = الاقتراح
     h.querySelector("button").onclick = function () { $("email").value = sug; h.hidden = true; $("email").focus(); };
     h.hidden = false; return true;
   }
@@ -397,7 +417,7 @@
   $("btn-resend").addEventListener("click", function () { sendCode(true); });
   // رمز من الإدارة (adminLoginCode بالسيرفر): منروح لخطوة الرمز بدون ما نطلب رمز جديد (كان رح يبطّل رمز الإدارة)
   $("btn-have-code").addEventListener("click", function () {
-    var email = $("email").value.trim().toLowerCase();
+    var email = readEmail();
     msg("msg-email", "");
     if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) { msg("msg-email", "اكتب إيميلك أول، نفس الإيميل اللي بعتّو للإدارة."); $("email").focus(); return; }
     state.email = email;

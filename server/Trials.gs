@@ -172,13 +172,20 @@ function setupFunnel_() {
   }
   const T = {}, O = {}, U = {};
   ['vid', 'first_at', 'courses', 'passed', 'converted_at', 'new_account', 'code_at', 'ua'].forEach(function (c) { T[c] = L('trials', c); });
-  ['email', 'created_at', 'used', 'first_at', 'sends_total', 'wrong_total', 'sends', 'fails'].forEach(function (c) { O[c] = L('otp', c); });
+  ['email', 'created_at', 'used', 'first_at', 'sends_total', 'wrong_total', 'sends', 'fails', 'vid'].forEach(function (c) { O[c] = L('otp', c); });
   ['email', 'created_at'].forEach(function (c) { U[c] = L('users', c); });
 
   const D = '$E$3';   // التاريخ كنص yyyy-mm-dd (بـ E3 تحت، مخفي شوي)
   const M = '(LEN(' + T.vid + ')>0)*(LEFT(' + T.first_at + ',10)>=' + D + ')';   // زوار من التاريخ
   const otpFirst = 'IF(LEN(' + O.first_at + ')>0,' + O.first_at + ',' + O.created_at + ')';
-  const notDone = '(LEN(' + O.email + ')>0)*(' + O.used + '&""<>"TRUE")*(LEFT(' + otpFirst + ',10)>=' + D + ')';
+  // الإيميل بدون الأحرف المخفية (منها اتجاه الكتابة)، حتى يتطابق مع users
+  const oMail = 'LOWER(REGEXREPLACE(' + O.email + '&"","[\\x{200B}-\\x{200F}\\x{202A}-\\x{202E}\\x{2060}-\\x{2069}\\x{FEFF}\\s]",""))';
+  // «ما كمّل» فعلاً: ما دخل بهالرمز، وما عندو حساب بهالإيميل (ولا بغوغل)، وما سجّل من نفس الجهاز بإيميل تاني
+  const notDone = '(LEN(' + O.email + ')>0)*(' + O.used + '&""<>"TRUE")*(LEFT(' + otpFirst + ',10)>=' + D + ')' +
+    '*ISNA(MATCH(' + oMail + ',LOWER(' + U.email + '&""),0))' +
+    '*ISNA(MATCH(' + O.vid + '&"",IFERROR(FILTER(' + T.vid + '&"",LEN(' + T.converted_at + ')>0),"-"),0))';
+  // إيميل مكتوب غلط غالباً (الرمز ما وصلو أصلاً)
+  const typo = 'IF(REGEXMATCH(' + oMail + ',"@(example|exsample|exampel|test|domain)\\.|\\.(con|cm|co|om|comm|cpm|vom|xom)$|@(gmial|gmal|gamil|gmil|gnail|hotmial|hotmai|outlok|yahooo|iclod)\\.|@[^.]+$"),"⚠️ الإيميل غلط غالباً، الرمز ما وصل","")';
 
   const grid = [
     ['📈 رحلة الزائر (Conversion)', '', '', ''],
@@ -198,7 +205,7 @@ function setupFunnel_() {
     ['', '', '', ''],
     ['من جهة الإيميلات والحسابات', '', '', ''],
     ['حسابات جديدة بهالفترة', '=SUMPRODUCT((LEN(' + U.email + ')>0)*(LEFT(' + U.created_at + ',10)>=' + D + '))', '', 'من تبويب users، مهما كان الجهاز'],
-    ['إيميلات طلبت كود وما سجّلت', '=ARRAYFORMULA(SUMPRODUCT(' + notDone + '))', '', 'القائمة تحت. قبل 26 نوفمبر كانت بتنمسح كل ليلة'],
+    ['إيميلات طلبت كود وما سجّلت', '=ARRAYFORMULA(SUMPRODUCT(' + notDone + '))', '', 'القائمة تحت: ما عندهن حساب أبداً (لا بنفس الإيميل، ولا بغوغل، ولا من نفس الجهاز)'],
     ['', '', '', ''],
     ['📚 حسب المادة (نفس التاريخ)', '', '', ''],
     ['المادة', 'فتحوها', 'نجحوا بالفصل الأول', 'سجّلوا']
@@ -227,9 +234,10 @@ function setupFunnel_() {
   grid.push(['📋 طلبوا كود وما سجّلوا (الأحدث أول)', '', '', '']);
   grid.push(['الإيميل', 'أول طلب', 'مرات طلب الكود', 'محاولات غلط']);
   sh.getRange(1, 1, grid.length, 4).setValues(grid);
+  sh.getRange(grid.length, 5).setValue('ملاحظة').setFontWeight('bold').setBackground('#EEF1F6');
   sh.getRange('E3').setFormula('=IF(ISNUMBER(B3),TEXT(B3,"yyyy-mm-dd"),TRIM(B3&""))').setFontColor('#B0B7C3').setFontSize(8);
   sh.getRange(grid.length + 1, 1).setFormula(
-    '=ARRAYFORMULA(IFERROR(SORT(FILTER({' + O.email + ',' + otpFirst + ',IF(LEN(' + O.sends_total + ')>0,N(+' + O.sends_total + '),N(+' + O.sends + ')),IF(LEN(' + O.wrong_total + ')>0,N(+' + O.wrong_total + '),N(+' + O.fails + '))},' + notDone + '),2,FALSE),"ما في حدا 👌"))');
+    '=ARRAYFORMULA(IFERROR(SORT(FILTER({' + oMail + ',' + otpFirst + ',IF(LEN(' + O.sends_total + ')>0,N(+' + O.sends_total + '),N(+' + O.sends + ')),IF(LEN(' + O.wrong_total + ')>0,N(+' + O.wrong_total + '),N(+' + O.fails + ')),' + typo + '},' + notDone + '),2,FALSE),"ما في حدا 👌"))');
 
   // حسب نوع الجهاز والمتصفح (لنفهم التكرار): على اليمين
   sh.getRange('F5:H5').setValues([['الجهاز-المتصفح', 'زوار', 'سجّلوا']]);
@@ -246,7 +254,7 @@ function setupFunnel_() {
   sh.getRange('A6:B14').setFontWeight('bold');
   sh.getRange('A16').setFontWeight('bold');
   [courseHead - 1, listTitle].forEach(function (r) { sh.getRange(r, 1).setFontWeight('bold').setFontSize(12); });
-  sh.setColumnWidth(1, 260); sh.setColumnWidth(2, 170); sh.setColumnWidth(4, 330); sh.setColumnWidth(6, 170);
+  sh.setColumnWidth(1, 260); sh.setColumnWidth(2, 170); sh.setColumnWidth(4, 330); sh.setColumnWidth(5, 250); sh.setColumnWidth(6, 170);
   sh.setRightToLeft(true);
   console.log('funnel: جاهز (من ' + from + '، ' + courses.length + ' مادة).');
 }

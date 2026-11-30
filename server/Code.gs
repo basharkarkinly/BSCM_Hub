@@ -326,6 +326,11 @@ function googleLogin_(req) {
 
   const u = upsertLoggedInUser_(email, cleanName_(p.name).slice(0, 80), 'google');
   if (u.isNew) onNewUser_(email, req.ref);
+  // إذا كان طالب رمز بنفس الإيميل قبل وما كمّل: منعتبرو كمّل (ما بيطلع بقائمة «طلبوا كود وما سجّلوا»، وبينمسح بالتنظيف)
+  try {
+    const otp = table_('otp'), oi = findRow_(otp, 'email', email);
+    if (oi >= 0 && !isTrue_(otp.rows[oi][otp.col('used')])) updateRow_(otp, oi, { used: 'TRUE' });
+  } catch (e) { console.error(e); }
   trialLoggedIn_(req.vid, email);
   return newSession_(u, req.device);
 }
@@ -826,8 +831,11 @@ function json_(o) {
   return ContentService.createTextOutput(JSON.stringify(o)).setMimeType(ContentService.MimeType.JSON);
 }
 
+// أحرف مخفية بتلزق مع النسخ واللصق (اتجاه الكتابة، مسافات بلا عرض...): منشيلها قبل أي شي
+const INVISIBLE_RE_ = /[\u200B-\u200F\u202A-\u202E\u2060-\u2069\uFEFF\u00A0\s]/g;
+
 function normEmail_(v) {
-  const e = String(v || '').trim().toLowerCase();
+  const e = String(v || '').replace(INVISIBLE_RE_, '').toLowerCase();
   return /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(e) && e.length <= 120 ? e : '';
 }
 

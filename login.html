@@ -6,8 +6,8 @@
 <title>تسجيل الدخول — Support Channel</title>
 <link rel="icon" type="image/png" sizes="192x192" href="assets/img/favicon.png">
 <link rel="apple-touch-icon" href="assets/img/favicon.png">
-<link rel="stylesheet" href="assets/style.css?v=20261130b">
-<link rel="stylesheet" href="assets/hub.css?v=20261130b">
+<link rel="stylesheet" href="assets/style.css?v=20261201a">
+<link rel="stylesheet" href="assets/hub.css?v=20261201a">
 <style>
 .spam-pop{position:fixed;inset:0;z-index:95;background:rgba(15,28,46,.55);display:flex;align-items:center;justify-content:center;padding:18px}
 .spam-pop[hidden]{display:none}
@@ -171,12 +171,12 @@
   <div class="copyright"> جميع الحقوق محفوظة Support Channel 🔵 2026</div>
 </footer>
 
-<script src="assets/config.js?v=20261130b"></script>
-<script src="assets/support.js?v=20261130b" defer></script>
-<script src="assets/auth.js?v=20261130b"></script>
-<script src="assets/policy.js?v=20261130b"></script>
-<script src="assets/community.js?v=20261130b" defer></script>
-<script src="assets/slogan.js?v=20261130b" defer></script>
+<script src="assets/config.js?v=20261201a"></script>
+<script src="assets/support.js?v=20261201a" defer></script>
+<script src="assets/auth.js?v=20261201a"></script>
+<script src="assets/policy.js?v=20261201a"></script>
+<script src="assets/community.js?v=20261201a" defer></script>
+<script src="assets/slogan.js?v=20261201a" defer></script>
 <script>
 (function () {
   var $ = function (id) { return document.getElementById(id); };
@@ -248,7 +248,7 @@
     var s = SCAuth.getSession() || {}, v = termsVersion();
     $("btn-consent").disabled = true; msg("msg-consent", "");
     function done() {
-      SCAuth.saveSession({ token: s.token, email: s.email, name: s.name, terms: v, ok_at: s.ok_at });
+      SCAuth.saveSession({ token: s.token, email: s.email, name: s.name, terms: v, ok_at: s.ok_at, ref: s.ref || "" });
       goWelcome();
     }
     function fail() { msg("msg-consent", "ما انحفظت موافقتك، جرّب مرة كمان."); $("btn-consent").disabled = false; }
@@ -273,7 +273,7 @@
 
   function saveAndGo(res) {
     try { localStorage.removeItem("sc_ref"); } catch (e) {}
-    SCAuth.saveSession({ token: res.token, email: res.user.email, name: res.user.name, terms: res.user.terms || 0 });
+    SCAuth.saveSession({ token: res.token, email: res.user.email, name: res.user.name, terms: res.user.terms || 0, ref: res.user.ref || "" });
     proceed();
   }
 

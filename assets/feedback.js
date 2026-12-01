@@ -292,7 +292,7 @@
         open('<h2>شكراً! رأيك وصل ❤️</h2><p class="scf-p">رح نراجعه، ولما ينعرض بالصفحة الرئيسية بتاخد <b>3 نجوم ⭐</b> وبيوصلك إشعار.</p>' +
           '<div class="scf-row"><button type="button" class="scf-btn scf-ok">تمام</button></div>');
         ss("sc_fb_shown", shownThisVisit() - 1);
-        ov.querySelector(".scf-ok").onclick = function () { ov._close(); };
+        ov.querySelector(".scf-ok").onclick = function () { ov._close(); if (window.SCShare) SCShare.reviewDone(st); };   // 4-5 نجوم → «شارك المنصة»
       }).catch(function () { btn.disabled = false; btn.textContent = "إرسال"; err.textContent = "تأكد من النت وجرّب كمان مرة"; });
     };
   }

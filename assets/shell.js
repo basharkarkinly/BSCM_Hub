@@ -11,6 +11,7 @@
  * - بيحمي الصفحة (نفس requireLogin) وبيبني على يسار الشريط العلوي (.topbar):
  *   🏠 رجوع لكل المقررات · 🔔 الإشعارات · 🚪 خروج.
  * - بيحمّل support.js: زر «الدعم» العائم تحت عالشمال (بوت الدعم على تلغرام).
+ * - بيحمّل share.js: المشاركة بكود الدعوة (زر بالمادة، وبطاقة بعد النجاح بالامتحان أو الرأي).
  * - "أهلاً الاسم" بالشريط العلوي جنب الأيقونات.
  * - تحت الشريط العلوي: شريط أبيض فيو أخبار متحرّكة (من تبويب ticker بالشيت) بعرض كامل، وبيختفي إذا ما في أخبار.
  *   خبر فيه رابط بينكتب «النص || الرابط» (https:// أو مسار صفحة من الموقع) وبيصير قابل للكبس.
@@ -383,14 +384,14 @@
     document.head.appendChild(sc);
   }
 
-  /* زر الدعم العائم (support.js): بينحمّل بكل الصفحات، للزوار والأعضاء */
-  (function () {
-    if (window.SCSupport || !HUB) return;
+  /* زر الدعم العائم (support.js) والمشاركة بكود الدعوة (share.js): بينحمّلوا بكل الصفحات، للزوار والأعضاء */
+  ["support", "share"].forEach(function (n) {
+    if (!HUB || (n === "support" ? window.SCSupport : window.SCShare)) return;
     var sc = document.createElement("script");
-    sc.src = HUB + "assets/support.js" + (VER ? "?" + VER : "");
+    sc.src = HUB + "assets/" + n + ".js" + (VER ? "?" + VER : "");
     sc.defer = true;
     document.head.appendChild(sc);
-  })();
+  });
 
   /* نافذة «سجّل دخولك» لما الزائر يضغط على قسم مقفول من المقرر */
   var gate = null, gateBack = null;
@@ -535,6 +536,7 @@
     l.forEach(function (x) { sendExam(x.course_id, x.exam, x.score); });
   }
   function examDone(exam, score) {
+    if (window.SCShare) SCShare.examDone(exam, score);   // نجاح حلو → بطاقة «شارك مع رفقاتك» (share.js)
     if (!window.SCAuth || !(score >= 90)) return;
     var m = /\/courses\/([A-Za-z0-9_\-]+)\//.exec(location.pathname); if (!m) return;
     var s = SCAuth.getSession();

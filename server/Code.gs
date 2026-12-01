@@ -377,6 +377,7 @@ function checkSession_(req) {
   const s = sessionUser_(req);
   if (!s.ok) return s;
   return { ok: true, user: { email: s.email, name: s.user.obj.name, terms: termsOf_(s.user),
+                             ref: String(s.user.obj.ref_code || ''),   // كود الدعوة (share.js)
                              name_locked: !!String(s.user.obj.name_changed_at || '').trim(),
                              hide_top: isTrue_(s.user.obj.hide_top) } };
 }
@@ -695,7 +696,9 @@ function newSession_(user, device) {
     device: String(device || '').slice(0, 120),
     revoked: 'FALSE'
   });
-  return { ok: true, token: token, user: { email: user.email, name: user.name, terms: termsOf_(findUser_(user.email)) }, expires_at: iso_(expires) };
+  const fu = findUser_(user.email);
+  return { ok: true, token: token, user: { email: user.email, name: user.name, terms: termsOf_(fu),
+           ref: fu ? String(fu.obj.ref_code || '') : '' }, expires_at: iso_(expires) };
 }
 
 function findUser_(email) {

@@ -35,7 +35,7 @@
       if (res && res.ok) {
         // terms = رقم نسخة الخصوصية اللي وافق عليها الطالب (من السيرفر). إذا السيرفر ما رجّعو منحافظ على القيمة المحفوظة.
         var terms = (res.user.terms != null) ? res.user.terms : s.terms;
-        saveSession({ token: s.token, email: res.user.email, name: res.user.name, terms: terms });
+        saveSession({ token: s.token, email: res.user.email, name: res.user.name, terms: terms, ref: res.user.ref || s.ref || "" });
         res.user.terms = terms;
         return { state: "valid", user: res.user };
       }

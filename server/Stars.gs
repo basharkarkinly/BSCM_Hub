@@ -489,6 +489,7 @@ function setHideTop_(req) {
  *   exam_final       فحوص نهائية نجح فيها (90%+، أول مرة)
  *   referral         أصحاب دعاهم وبلّشوا يدرسوا
  *   stars            رصيد النجوم
+ *   gift_*           هدايا المناسبات (Celebrate.gs): الوسام بيبين بس للي أخدو
  */
 
 const LEVELS_DEFAULT_ = [
@@ -661,7 +662,10 @@ function newBadges_(o, stats, stars) {
 /** لصفحة نجومي: كل الأوسمة المفعّلة، اللي انكسب مع تاريخو، والباقي مع التقدّم */
 function myBadges_(o) {
   const stats = statsOf_(o), earned = earnedOf_(o), stars = Number(o.stars) || 0;
-  return badgeDefs_().map(function (b) {
+  return badgeDefs_()
+    // أوسمة المناسبات (metric بيبلّش بـ gift_): بتبين بس للي أخدها، مو كهدف للباقي
+    .filter(function (b) { return !/^gift_/.test(b.metric) || earned[b.key]; })
+    .map(function (b) {
     const v = metricVal_(stats, b.metric, stars);
     return { key: b.key, icon: b.icon, label: b.label, desc: b.desc, threshold: b.threshold,
              progress: Math.min(v, b.threshold), earned_at: earned[b.key] || '' };

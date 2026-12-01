@@ -12,6 +12,7 @@
  *   🏠 رجوع لكل المقررات · 🔔 الإشعارات · 🚪 خروج.
  * - بيحمّل support.js: زر «الدعم» العائم تحت عالشمال (بوت الدعم على تلغرام).
  * - بيحمّل share.js: المشاركة بكود الدعوة (زر بالمادة، وبطاقة بعد النجاح بالامتحان أو الرأي).
+ * - بيحمّل celebrate.js إذا في SC_CONFIG.CELEBRATION: ألعاب نارية وشريط احتفال.
  * - "أهلاً الاسم" بالشريط العلوي جنب الأيقونات.
  * - تحت الشريط العلوي: شريط أبيض فيو أخبار متحرّكة (من تبويب ticker بالشيت) بعرض كامل، وبيختفي إذا ما في أخبار.
  *   خبر فيه رابط بينكتب «النص || الرابط» (https:// أو مسار صفحة من الموقع) وبيصير قابل للكبس.
@@ -385,8 +386,9 @@
   }
 
   /* زر الدعم العائم (support.js) والمشاركة بكود الدعوة (share.js): بينحمّلوا بكل الصفحات، للزوار والأعضاء */
-  ["support", "share"].forEach(function (n) {
-    if (!HUB || (n === "support" ? window.SCSupport : window.SCShare)) return;
+  ["support", "share", "celebrate"].forEach(function (n) {
+    if (!HUB || window[{ support: "SCSupport", share: "SCShare", celebrate: "SCCelebrate" }[n]]) return;
+    if (n === "celebrate" && !(window.SC_CONFIG || {}).CELEBRATION) return;   // ما في احتفال → ما منحمّل شي
     var sc = document.createElement("script");
     sc.src = HUB + "assets/" + n + ".js" + (VER ? "?" + VER : "");
     sc.defer = true;

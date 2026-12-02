@@ -1,0 +1,31 @@
+/* بيان فصول المقرر — مصدر واحد يُستخدم بالصفحة الرئيسية وبالقائمة الجانبية معًا.
+   الروابط هون root-relative (بدون بادئة) ولازم تُقرأ دائمًا مع SITE_PREFIX.
+   الفصل التاسع محذوف من المقرر (حسب ملف الحلول)، فما إلو صفحة. */
+const COURSE_TITLE = "BEC403 — الاقتصاد الكلي";
+
+const COURSE_CHAPTERS = [
+  {num:1, key:"ch1", title:"أساسيات في النماذج الاقتصادية الكلية", href:"chapters/chapter-1-lesson.html"},
+  {num:2, key:"ch2", title:"مقاييس المؤشرات الكلية الأساسية", href:"chapters/chapter-2-lesson.html"},
+  {num:3, key:"ch3", title:"الناتج في الأمد القصير وعلى الأمد الطويل", href:"chapters/chapter-3-lesson.html"}
+];
+
+/* صفحات مساعدة تظهر بالقائمة الجانبية تحت الفصول (بتنضاف مع آخر دفعة: الفحص النهائي والمرجع السريع) */
+const COURSE_EXTRA_LINKS = [];
+
+/* يحسب حالة الفتح لكل فصل بالترتيب (فتح متسلسل: كل فصل بينفتح بعد ما يخلص الطالب امتحان الفصل اللي قبلو) */
+function computeChapterUnlockStatus(){
+  let unlocked = true;
+  return COURSE_CHAPTERS.map(ch => {
+    const withActive = { ...ch, active: unlocked };
+    if(unlocked){
+      const state = getChapterState(ch.key);
+      withActive.passed = !!state.passed;
+      withActive.attempted = state.attempts > 0;
+      // الفصل اللي بعدو بينفتح أول ما الطالب يخلّص امتحان هالفصل (أي علامة)، و90%+ = إتقان
+      unlocked = !!state.passed || state.attempts > 0;
+    } else {
+      withActive.passed = false;
+    }
+    return withActive;
+  });
+}

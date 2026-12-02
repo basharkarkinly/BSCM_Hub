@@ -1,0 +1,508 @@
+/* ============================================================
+   BEC403 — مكوّنات تفاعلية إضافية. تعتمد على app.js (shuffle, launchConfetti)
+   ============================================================ */
+
+
+/* ---------- لعبة التصنيف: اضغط على الفئة الصحيحة لكل بطاقة ----------
+   cfg = { buckets:[{key,label}], items:[{text, bucket, why}] } */
+function renderSortGame(containerId, cfg){
+  const root = document.getElementById(containerId);
+  const buckets = cfg.buckets;
+  let queue, idx, mistakes, placed, locked;
+
+  function start(){
+    queue = shuffle(cfg.items);
+    idx = 0; mistakes = 0; locked = false;
+    placed = {}; buckets.forEach(b => placed[b.key] = []);
+    draw();
+  }
+
+  function draw(){
+    if(idx >= queue.length){ return finish(); }
+    const cur = queue[idx];
+    root.innerHTML = `
+      <div class="x-sort">
+        <div class="x-sort-top">
+          <span>بطاقة <b>${idx + 1}</b> من <b>${queue.length}</b></span>
+          <div class="x-sort-bar"><div style="width:${(idx / queue.length) * 100}%"></div></div>
+          <span>أخطاء: <b>${mistakes}</b></span>
+        </div>
+        <div class="x-sort-card" id="${containerId}-card">${cur.text}</div>
+        <div class="x-sort-btns">
+          ${buckets.map(b => `<button data-k="${b.key}">${b.label}</button>`).join("")}
+        </div>
+        <div class="x-sort-hint" id="${containerId}-hint">${cfg.hint || "لوين بتنتمي هالبطاقة؟"}</div>
+      </div>`;
+    const card = document.getElementById(`${containerId}-card`);
+    const hint = document.getElementById(`${containerId}-hint`);
+    root.querySelectorAll(".x-sort-btns button").forEach(btn => {
+      btn.addEventListener("click", () => {
+        if(locked) return;
+        if(btn.dataset.k === cur.bucket){
+          locked = true;
+          card.classList.add("ok");
+          hint.innerHTML = `✓ <b>صح!</b> ${cur.why || ""}`;
+          placed[cur.bucket].push(cur.text);
+          root.querySelectorAll(".x-sort-btns button").forEach(b => b.disabled = true);
+          setTimeout(() => { idx++; locked = false; draw(); }, 1400);
+        } else {
+          mistakes++;
+          card.classList.remove("no"); void card.offsetWidth; card.classList.add("no");
+          btn.disabled = true;
+          hint.innerHTML = `✕ لا، جرّب فئة تانية.`;
+          root.querySelector(".x-sort-top b:last-of-type").textContent = mistakes;
+        }
+      });
+    });
+  }
+
+  function finish(){
+    const total = queue.length;
+    const msg = mistakes === 0 ? "ولا غلطة! 🔥" : mistakes <= 2 ? "ممتاز، قريب كتير 👏" : "كمّل تدريب وبتصير أحسن 💪";
+    root.innerHTML = `
+      <div class="x-sort"><div class="x-sort-done">
+        <div class="big">${total - Math.min(mistakes, total)} / ${total}</div>
+        <p>${msg} — عدد الأخطاء: ${mistakes}</p>
+        <div class="x-sort-buckets">
+          ${buckets.map(b => `<div><h5>${b.label}</h5><ul>${placed[b.key].map(t => `<li>${t}</li>`).join("")}</ul></div>`).join("")}
+        </div>
+        <button class="btn btn-teal" style="margin-top:14px;" id="${containerId}-again">🔄 العب من جديد</button>
+      </div></div>`;
+    document.getElementById(`${containerId}-again`).addEventListener("click", start);
+    if(mistakes <= 1 && typeof launchConfetti === "function") launchConfetti();
+  }
+
+  start();
+}
+
+
+
+/* ---------- حالة عملية ---------- */
+function renderCaseStudy(containerId, caseObj){
+  const container = document.getElementById(containerId);
+  container.innerHTML = `
+    <div class="case-card">
+      <span class="case-tag">📌 حالة عملية</span>
+      <h4>${caseObj.title}</h4>
+      <p class="case-scenario">${caseObj.scenario}</p>
+      <p class="case-question"><b>${caseObj.question}</b></p>
+      <div class="opt-list" id="${containerId}-opts"></div>
+      <div class="feedback" id="${containerId}-fb"></div>
+    </div>
+  `;
+  const optsEl = document.getElementById(`${containerId}-opts`);
+  const fb = document.getElementById(`${containerId}-fb`);
+  const shuffledOptions = shuffle(caseObj.options.map((opt,i)=>({opt, isCorrect: i===caseObj.answerIndex})));
+  shuffledOptions.forEach((o) => {
+    const el = document.createElement("label");
+    el.className = "opt";
+    el.innerHTML = `<input type="radio" name="${containerId}-case"> <span>${o.opt}</span>`;
+    el.addEventListener("click", () => {
+      if(el.classList.contains("locked-answer")) return;
+      Array.from(optsEl.children).forEach(c => c.classList.add("locked-answer"));
+      el.classList.add("selected", o.isCorrect ? "correct" : "wrong");
+      if(!o.isCorrect){
+        const correctEl = Array.from(optsEl.children).find((c,i2)=> shuffledOptions[i2].isCorrect);
+        if(correctEl) correctEl.classList.add("correct");
+      }
+      showFeedback(fb, o.isCorrect, caseObj.explanation, null, null);
+    });
+    optsEl.appendChild(el);
+  });
+  const resetBtn = document.createElement("button");
+  resetBtn.className = "btn btn-ghost btn-reset";
+  resetBtn.style.marginTop = "14px";
+  resetBtn.textContent = "🔄 جرّب الحالة من جديد";
+  resetBtn.addEventListener("click", () => renderCaseStudy(containerId, caseObj));
+  container.querySelector(".case-card").appendChild(resetBtn);
+}
+
+
+function xDragWire(root, onDrop, onTap){
+  let drag = null;
+  root.querySelectorAll(".x-chip").forEach(ch => {
+    ch.addEventListener("pointerdown", e => {
+      if(ch.disabled) return;
+      e.preventDefault();
+      const r = ch.getBoundingClientRect();
+      drag = { id:ch.dataset.id, el:ch, sx:e.clientX, sy:e.clientY, moved:false, ghost:null, dx:e.clientX - r.left, dy:e.clientY - r.top };
+      try{ ch.setPointerCapture(e.pointerId); }catch(_){}
+    });
+    ch.addEventListener("pointermove", e => {
+      if(!drag || drag.el !== ch) return;
+      if(!drag.moved && Math.hypot(e.clientX - drag.sx, e.clientY - drag.sy) < 6) return;
+      if(!drag.moved){
+        drag.moved = true;
+        const g = ch.cloneNode(true); g.classList.add("eqs-ghost"); document.body.appendChild(g); drag.ghost = g;
+        ch.classList.add("lifting");
+      }
+      drag.ghost.style.left = (e.clientX - drag.dx) + "px";
+      drag.ghost.style.top = (e.clientY - drag.dy) + "px";
+      root.querySelectorAll("[data-zone].over").forEach(x => x.classList.remove("over"));
+      const t = document.elementFromPoint(e.clientX, e.clientY);
+      const z = t && t.closest("[data-zone]"); if(z && root.contains(z)) z.classList.add("over");
+    });
+    const end = e => {
+      if(!drag || drag.el !== ch) return;
+      const d = drag; drag = null;
+      if(d.ghost) d.ghost.remove();
+      ch.classList.remove("lifting");
+      root.querySelectorAll("[data-zone].over").forEach(x => x.classList.remove("over"));
+      if(!d.moved){ onTap(d.id, ch); return; }
+      if(e.type === "pointercancel") return;
+      const t = document.elementFromPoint(e.clientX, e.clientY);
+      const z = t && t.closest("[data-zone]");
+      if(z && root.contains(z)) onDrop(d.id, z.dataset.zone);
+    };
+    ch.addEventListener("pointerup", end);
+    ch.addEventListener("pointercancel", end);
+  });
+}
+
+function renderOrderGame(containerId, cfg){
+  const root = document.getElementById(containerId);
+  let done, pool, mistakes;
+  function reset(){ done = []; mistakes = 0; pool = shuffle(cfg.steps.map((t, i) => ({ t, i }))); draw(); }
+  function draw(){
+    const fin = done.length === cfg.steps.length;
+    root.innerHTML = `
+      <div class="eqs og">
+        <div class="eqs-head"><span class="gp-tag">🔢 رتّب</span><h4>${cfg.title}</h4></div>
+        <ol class="og-done">${done.map(i => `<li>${cfg.steps[i]}</li>`).join("")}${fin ? "" : `<li class="og-next">؟</li>`}</ol>
+        ${fin ? `<div class="eqs-msg ok">✅ <b>رتّبتها كلها!</b> عدد الأخطاء: ${mistakes}. ${cfg.finish || ""}</div><button type="button" class="btn btn-teal og-again">🔁 عيد</button>`
+              : `<p class="eqs-hint">${cfg.hint || "اضغط على الخطوة الجاية بالترتيب."}</p><div class="eqs-tray">${pool.filter(p => !done.includes(p.i)).map(p => `<button type="button" class="eqs-chip og-chip" data-i="${p.i}">${p.t}</button>`).join("")}</div><div class="eqs-msg" id="${containerId}-msg"></div>`}
+      </div>`;
+    root.querySelectorAll(".og-chip").forEach(b => b.addEventListener("click", () => {
+      const i = +b.dataset.i;
+      if(i === done.length){ done.push(i); if(done.length === cfg.steps.length && typeof launchConfetti === "function") launchConfetti(); draw(); }
+      else { mistakes++; b.classList.remove("shake"); void b.offsetWidth; b.classList.add("shake");
+        const m = document.getElementById(`${containerId}-msg`); m.className = "eqs-msg bad"; m.innerHTML = "❌ مو هي الخطوة الجاية، فكّر شو لازم يصير قبلها."; }
+    }));
+    const a = root.querySelector(".og-again"); if(a) a.addEventListener("click", reset);
+  }
+  reset();
+}
+
+
+/* ============================================================
+   BEC403 — أدوات الاقتصاد الكلي (أحمد بالمصرف المركزي لسنابل)
+   ============================================================ */
+const _bx = {
+  f(v, d){ d = d === undefined ? 2 : d; const r = Math.round(v * Math.pow(10, d)) / Math.pow(10, d); return r.toLocaleString("en-US", {maximumFractionDigits:d}); },
+  plot(W, H, xMax, yMax, o){
+    o = o || {}; const L = o.L || 46, B = o.B || 34, T = o.T || 14, R = o.R || 16, xMin = o.xMin || 0, yMin = o.yMin || 0;
+    const X = x => L + (W - L - R) * (x - xMin) / (xMax - xMin), Y = y => H - B - (H - B - T) * (y - yMin) / (yMax - yMin);
+    function axes(xs, ys, xl, yl){
+      let g = `<line class="bx-ax" x1="${L}" y1="${Y(yMin)}" x2="${W - R}" y2="${Y(yMin)}"/><line class="bx-ax" x1="${L}" y1="${Y(yMin)}" x2="${L}" y2="${T}"/>`;
+      if(ys) for(let y = yMin; y <= yMax + 1e-9; y += ys) g += `<line class="bx-grid" x1="${L}" y1="${Y(y)}" x2="${W - R}" y2="${Y(y)}"/><text class="bx-tk" x="${L - 5}" y="${Y(y) + 4}" text-anchor="end">${_bx.f(y)}</text>`;
+      if(xs) for(let x = xMin; x <= xMax + 1e-9; x += xs) g += `<text class="bx-tk" x="${X(x)}" y="${Y(yMin) + 15}" text-anchor="middle">${_bx.f(x)}</text>`;
+      g += `<text class="bx-lb" x="${W - R}" y="${Y(yMin) + 29}" text-anchor="end">${xl || ""}</text><text class="bx-lb" x="${L + 4}" y="${T + 9}">${yl || ""}</text>`;
+      return g;
+    }
+    function path(fn, x0, x1, cls, n){
+      n = n || 60; const pts = [];
+      for(let i = 0; i <= n; i++){ const x = x0 + (x1 - x0) * i / n, y = fn(x); if(y >= yMin - 1e-9 && y <= yMax + 1e-9) pts.push(`${X(x).toFixed(1)},${Y(y).toFixed(1)}`); }
+      return `<polyline class="${cls}" points="${pts.join(" ")}"/>`;
+    }
+    return { X, Y, axes, path, W, H, L, B, T, R };
+  }
+};
+
+/* ---------- ✅❌ اختبر حالك: أسئلة «صح أو خطأ» تبع الكتاب ----------
+   items = [{q, a:true|false, why}] */
+function renderTFList(containerId, cfg){
+  const root = document.getElementById(containerId); if(!root) return;
+  const ans = {};
+  function draw(){
+    const done = Object.keys(ans).length, ok = cfg.items.filter((it, i) => ans[i] === it.a).length;
+    root.innerHTML = `<div class="eqs tfl">
+      <div class="eqs-head"><span class="gp-tag">✅❌ اختبر حالك</span><h4>${cfg.title}</h4></div>
+      <p class="eqs-hint">${cfg.hint || "قرّر: صح ولا خطأ؟ وبعدها بيطلعلك الجواب حسب حل المقرر مع السبب."}</p>
+      <ol class="tfl-list">${cfg.items.map((it, i) => {
+        const a = ans[i]; const st = a === undefined ? "" : (a === it.a ? " ok" : " no");
+        return `<li class="tfl-it${st}"><div class="tfl-q">${it.q}</div>
+          <div class="tfl-b"><button type="button" class="tri-sc-b${a === true ? " on" : ""}" data-i="${i}" data-v="1" ${a !== undefined ? "disabled" : ""}>✔️ صح</button><button type="button" class="tri-sc-b${a === false ? " on" : ""}" data-i="${i}" data-v="0" ${a !== undefined ? "disabled" : ""}>✖️ خطأ</button></div>
+          ${a !== undefined ? `<div class="tfl-why"><b>${a === it.a ? "👏 صح عليك" : "مو هيك"} — الجواب: ${it.a ? "صح ✔️" : "خطأ ✖️"}</b><br>${it.why}</div>` : ""}</li>`; }).join("")}</ol>
+      <div class="tfl-score">${done}/${cfg.items.length} جاوبت · ${ok} صح ${done === cfg.items.length ? `<button type="button" class="tri-sc-b tfl-again">🔁 عيد</button>` : ""}</div>
+    </div>`;
+    root.querySelectorAll(".tfl-b button").forEach(b => b.addEventListener("click", () => {
+      const i = +b.dataset.i; ans[i] = b.dataset.v === "1"; draw();
+      if(Object.keys(ans).length === cfg.items.length && cfg.items.every((it, k) => ans[k] === it.a) && typeof launchConfetti === "function") launchConfetti();
+    }));
+    const ag = root.querySelector(".tfl-again"); if(ag) ag.addEventListener("click", () => { Object.keys(ans).forEach(k => delete ans[k]); draw(); });
+  }
+  draw();
+}
+
+/* ---------- 🛒 مختبر تابع الاستهلاك C = C̄ + c·Yd (الفصل 1) ---------- */
+function renderConsLab(containerId, cfg){
+  const root = document.getElementById(containerId); if(!root) return;
+  const pre = cfg.presets; let p = Object.assign({}, pre[0]), yd = cfg.yd0 || 400;
+  const xMax = cfg.xMax || 1200;
+  function draw(){
+    const C = p.a + p.c * yd, S = yd - C, be = p.c < 1 ? p.a / (1 - p.c) : Infinity;
+    const pl = _bx.plot(380, 280, xMax, xMax, {});
+    let g = pl.axes(xMax / 4, xMax / 4, "الدخل المتاح Yd", "الاستهلاك C");
+    g += pl.path(x => x, 0, xMax, "bx-45") + `<text class="bx-note" x="${pl.X(xMax * .86)}" y="${pl.Y(xMax * .93)}">45°: C = Yd</text>`;
+    g += pl.path(x => p.a + p.c * x, 0, xMax, "bx-c");
+    if(be <= xMax) g += `<circle class="bx-pt be" cx="${pl.X(be)}" cy="${pl.Y(be)}" r="5"/><text class="bx-note" x="${pl.X(be) + 6}" y="${pl.Y(be) + 16}">C = Yd</text>`;
+    if(C <= xMax){
+      g += `<line class="bx-drop" x1="${pl.X(yd)}" y1="${pl.Y(0)}" x2="${pl.X(yd)}" y2="${pl.Y(Math.max(C, yd))}"/>`;
+      g += `<circle class="bx-pt" cx="${pl.X(yd)}" cy="${pl.Y(C)}" r="5"/>`;
+    }
+    const msg = S < -0.001 ? `<div class="eqs-msg bad">📉 الاستهلاك أكبر من الدخل بـ <b dir="ltr">${_bx.f(-S)}</b>: يعني العائلات عم تصرف من مدخراتها (ادخار سالب).</div>`
+      : S > 0.001 ? `<div class="eqs-msg ok">💰 الاستهلاك أصغر من الدخل، والباقي ادخار = <b dir="ltr">${_bx.f(S)}</b></div>`
+      : `<div class="eqs-msg ok">⚖️ هون بالضبط الاستهلاك = الدخل المتاح، والادخار صفر.</div>`;
+    root.innerHTML = `<div class="eqs bxl">
+      <div class="eqs-head"><span class="gp-tag">🛒 جرّب بإيدك</span><h4>${cfg.title}</h4></div>
+      <div class="bx-pre">${pre.map((q, i) => `<button type="button" class="tri-sc-b${q.name === p.name ? " on" : ""}" data-i="${i}">${q.name}</button>`).join("")}</div>
+      <div class="bx-grid">
+        <div><svg class="bx-svg" viewBox="0 0 380 280" dir="ltr">${g}</svg>
+        <div class="bx-leg"><span class="k c"></span> الاستهلاك C <span class="k g"></span> خط 45° (C = Yd)</div></div>
+        <div>
+          <div class="bx-eq" dir="ltr">C = ${_bx.f(p.a)} + ${_bx.f(p.c)} Yd</div>
+          <label class="bx-sl">الاستهلاك المستقل <b dir="ltr">C̄ = ${_bx.f(p.a)}</b><input type="range" data-k="a" min="0" max="300" step="10" value="${p.a}" dir="ltr"></label>
+          <label class="bx-sl">النزعة الحدية للاستهلاك (الميل) <b dir="ltr">c = ${_bx.f(p.c)}</b><input type="range" data-k="c" min="0.5" max="0.95" step="0.05" value="${p.c}" dir="ltr"></label>
+          <label class="bx-sl">الدخل المتاح <b dir="ltr">Yd = ${_bx.f(yd)}</b><input type="range" data-k="yd" min="0" max="${xMax}" step="50" value="${yd}" dir="ltr"></label>
+          <div class="bx-out"><div><small>الاستهلاك C</small><b dir="ltr">${_bx.f(C)}</b></div><div><small>الادخار S = Yd − C</small><b dir="ltr">${_bx.f(S)}</b></div><div><small>نقطة C = Yd</small><b dir="ltr">${be === Infinity ? "—" : _bx.f(be)}</b></div></div>
+          ${msg}
+          <p class="eqs-hint">جرّب: كبّر c وشوف المستقيم كيف بيصير أشد انحداراً، وكبّر C̄ وشوف كيف بيطلع كلو لفوق بالتوازي.</p>
+        </div>
+      </div></div>`;
+    root.querySelectorAll(".bx-pre button").forEach(b => b.addEventListener("click", () => { p = Object.assign({}, pre[+b.dataset.i]); draw(); }));
+    root.querySelectorAll(".bx-sl input").forEach(inp => inp.addEventListener("input", () => {
+      const k = inp.dataset.k, v = +inp.value;
+      if(k === "yd") yd = v; else { p[k] = v; p.name = "مخصّص"; }
+      draw(); const again = root.querySelector(`.bx-sl input[data-k="${k}"]`); if(again) again.focus();
+    }));
+  }
+  draw();
+}
+
+/* ---------- 📉 الأسعار المرنة مقابل غير المرنة (الشكل 4.1 بالفصل 1) ---------- */
+function renderFlexLab(containerId, cfg){
+  const root = document.getElementById(containerId); if(!root) return;
+  let mode = "flex", k = 0; const Y1 = 6, P1 = 8, shifts = [0, 1.2, 2.4, 3.6];
+  function draw(){
+    const pl = _bx.plot(380, 280, 10, 10, {});
+    let g = pl.axes(null, null, "الناتج الحقيقي Y", "مستوى الأسعار P");
+    g += `<line class="bx-as" x1="${pl.X(Y1)}" y1="${pl.Y(0.5)}" x2="${pl.X(Y1)}" y2="${pl.Y(9.8)}"/><text class="bx-note as" x="${pl.X(Y1) + 4}" y="${pl.Y(9.4)}">AS</text>`;
+    for(let i = 0; i <= k; i++){
+      const s = shifts[i]; const ad = y => P1 + (Y1 - s) - y;
+      g += pl.path(ad, 1, 9.5, "bx-ad" + (i < k ? " old" : ""));
+      g += `<text class="bx-note ad" x="${pl.X(9.5)}" y="${pl.Y(ad(9.5)) - 6}" text-anchor="end">AD${i + 1}</text>`;
+    }
+    let pts = "";
+    for(let i = 0; i <= k; i++){
+      const s = shifts[i];
+      const x = mode === "flex" ? Y1 : Y1 - s, y = mode === "flex" ? P1 - s : P1;
+      pts += `<circle class="bx-pt${i === k ? "" : " old"}" cx="${pl.X(x)}" cy="${pl.Y(y)}" r="5"/><text class="bx-note" x="${pl.X(x) - 22}" y="${pl.Y(y) - 8}">e${i + 1}</text>`;
+      if(mode === "flex") g += `<line class="bx-drop" x1="${pl.X(0)}" y1="${pl.Y(y)}" x2="${pl.X(x)}" y2="${pl.Y(y)}"/><text class="bx-tk" x="${pl.L - 5}" y="${pl.Y(y) + 4}" text-anchor="end">P${i + 1}</text>`;
+      else g += `<line class="bx-drop" x1="${pl.X(x)}" y1="${pl.Y(0)}" x2="${pl.X(x)}" y2="${pl.Y(y)}"/><text class="bx-tk" x="${pl.X(x)}" y="${pl.Y(0) + 15}" text-anchor="middle">Y${i + 1}</text>`;
+    }
+    if(mode === "sticky") g += `<line class="bx-pline" x1="${pl.X(0)}" y1="${pl.Y(P1)}" x2="${pl.X(9.6)}" y2="${pl.Y(P1)}"/><text class="bx-tk" x="${pl.L - 5}" y="${pl.Y(P1) + 4}" text-anchor="end">P1</text>`;
+    else g += `<text class="bx-tk" x="${pl.X(Y1)}" y="${pl.Y(0) + 15}" text-anchor="middle">Y1</text>`;
+    g += pts;
+    const info = k === 0 ? `<p class="eqs-hint">البداية: التوازن عند e1 (الناتج Y1 والأسعار P1). اضغط «الطلب الكلي نقص» وشوف شو بيصير.</p>`
+      : mode === "flex" ? `<div class="eqs-msg ok">🔻 <b>أسعار مرنة (التحليل الكلاسيكي):</b> كل نقص بالطلب الكلي بيضغط الأسعار لتحت: P${k + 1} أقل من P1، و<b>الناتج باقي عند Y1</b> ما تغيّر.</div>`
+      : `<div class="eqs-msg bad">🔒 <b>أسعار غير مرنة (النموذج الكينزي):</b> السعر عالق عند P1، فقطاع الأعمال بينتج قد ما بيقدر يبيع: <b>الناتج نزل لـ Y${k + 1}</b> بنفس مستوى الأسعار. هاد اختلال، وممكن يبرّر تدخل الحكومة.</div>`;
+    root.innerHTML = `<div class="eqs bxl">
+      <div class="eqs-head"><span class="gp-tag">📉 جرّب بإيدك</span><h4>${cfg.title}</h4></div>
+      <div class="bx-pre"><button type="button" class="tri-sc-b${mode === "flex" ? " on" : ""}" data-m="flex">🔓 أسعار مرنة</button><button type="button" class="tri-sc-b${mode === "sticky" ? " on" : ""}" data-m="sticky">🔒 أسعار غير مرنة</button></div>
+      <div class="bx-grid">
+        <div><svg class="bx-svg" viewBox="0 0 380 280" dir="ltr">${g}</svg>
+        <div class="bx-leg"><span class="k ad"></span> الطلب الكلي AD <span class="k as"></span> العرض الكلي AS</div></div>
+        <div>
+          <div class="bx-pre"><button type="button" class="btn btn-teal bx-down" ${k >= 3 ? "disabled" : ""}>⬇️ الطلب الكلي نقص (AD${k + 2})</button><button type="button" class="tri-sc-b bx-reset">🔄 من الأول</button></div>
+          ${info}
+          <div class="bx-cmp"><div><small>مستوى الأسعار</small><b>${mode === "flex" && k ? "⬇️ نزل" : "↔️ ثابت"}</b></div><div><small>الناتج</small><b>${mode === "sticky" && k ? "⬇️ نزل" : "↔️ ثابت"}</b></div></div>
+        </div>
+      </div></div>`;
+    root.querySelectorAll("[data-m]").forEach(b => b.addEventListener("click", () => { mode = b.dataset.m; draw(); }));
+    root.querySelector(".bx-down").addEventListener("click", () => { if(k < 3){ k++; draw(); } });
+    root.querySelector(".bx-reset").addEventListener("click", () => { k = 0; draw(); });
+  }
+  draw();
+}
+
+/* ---------- 🔄 املأ الفراغات بالتدفق الدوراني (الشكل 6.2) ----------
+   cfg = { title, fixed:[{t,v,pos}], blanks:[{t,v,pos,why}] } */
+function renderFlowFill(containerId, cfg){
+  const root = document.getElementById(containerId); if(!root) return;
+  const vals = {}; let checked = false;
+  function box(it, blank, i){
+    if(!blank) return `<div class="ff-f ${it.pos}"><small>${it.t}</small><b dir="ltr">${it.v}</b></div>`;
+    const v = vals[i] === undefined ? "" : vals[i]; const ok = checked && +v === it.v;
+    return `<div class="ff-f ${it.pos} blank${checked ? (ok ? " ok" : " no") : ""}"><small>${it.t}</small><input type="number" inputmode="decimal" data-i="${i}" value="${v}" placeholder="؟" dir="ltr"></div>`;
+  }
+  function draw(){
+    const allOk = cfg.blanks.every((b, i) => +vals[i] === b.v);
+    root.innerHTML = `<div class="eqs ff">
+      <div class="eqs-head"><span class="gp-tag">🔄 املأ الفراغات</span><h4>${cfg.title}</h4></div>
+      <div class="ff-map">
+        <div class="ff-sec biz">🏭 قطاع الأعمال</div><div class="ff-sec gov">🏛️ قطاع الحكومة</div><div class="ff-sec hh">👨‍👩‍👧 قطاع العائلات</div>
+        ${cfg.fixed.map(f => box(f, false)).join("")}
+        ${cfg.blanks.map((b, i) => box(b, true, i)).join("")}
+      </div>
+      <div class="bx-pre"><button type="button" class="btn btn-teal ff-chk">✔️ صحّحلي</button><button type="button" class="tri-sc-b ff-show">💡 ورجيني الحل</button></div>
+      <div class="ff-msg">${checked ? (allOk ? `<div class="eqs-msg ok">👏 <b>مزبوط!</b></div>` : `<div class="eqs-msg bad">في خانة لسا مو مزبوطة. فكّر: شو بيدخل لكل قطاع لازم يساوي شو بيطلع منو.</div>`) : ""}
+        ${checked && allOk || cfg._show ? `<div class="ff-why">${cfg.blanks.map(b => `<p>${b.why}</p>`).join("")}</div>` : ""}</div>
+    </div>`;
+    root.querySelectorAll(".ff-f input").forEach(inp => inp.addEventListener("input", () => { vals[inp.dataset.i] = inp.value; }));
+    root.querySelector(".ff-chk").addEventListener("click", () => { checked = true; draw(); if(allOkNow() && typeof launchConfetti === "function") launchConfetti(); });
+    root.querySelector(".ff-show").addEventListener("click", () => { cfg.blanks.forEach((b, i) => vals[i] = b.v); checked = true; cfg._show = true; draw(); });
+  }
+  function allOkNow(){ return cfg.blanks.every((b, i) => +vals[i] === b.v); }
+  draw();
+}
+
+/* ---------- 🧺 مختبر مؤشر أسعار المستهلك CPI ومعدل التضخم (الفصل 2) ---------- */
+function renderCPILab(containerId, cfg){
+  const root = document.getElementById(containerId); if(!root) return;
+  let pi = 0, rows = cfg.presets[0].rows.map(r => r.slice());
+  function draw(){
+    let c0 = 0, c1 = 0;
+    rows.forEach(r => { c0 += r[1] * r[2]; c1 += r[1] * r[3]; });
+    const inf = (c1 - c0) / c0 * 100;
+    root.innerHTML = `<div class="eqs cpil">
+      <div class="eqs-head"><span class="gp-tag">🧺 جرّب بإيدك</span><h4>${cfg.title}</h4></div>
+      <div class="bx-pre">${cfg.presets.map((q, i) => `<button type="button" class="tri-sc-b${i === pi ? " on" : ""}" data-i="${i}">${q.name}</button>`).join("")}</div>
+      <div class="tbl-wrap"><table class="memo cpi-t"><tr class="h"><td>الفئة</td><td>الوزن</td><td>مؤشر سنة الأساس</td><td>مؤشر سنة القياس</td><td>الوزن × الأساس</td><td>الوزن × القياس</td></tr>
+      ${rows.map((r, i) => `<tr><td>${r[0]}</td><td class="n">${r[1]}</td><td class="n">${r[2]}</td><td class="n"><span class="cpi-ctl"><button type="button" data-i="${i}" data-d="-10">−</button><b>${r[3]}</b><button type="button" data-i="${i}" data-d="10">+</button></span></td><td class="n">${_bx.f(r[1] * r[2])}</td><td class="n">${_bx.f(r[1] * r[3])}</td></tr>`).join("")}
+      <tr class="t"><td>المؤشر المرجّح (CPI)</td><td class="n">${_bx.f(rows.reduce((a, r) => a + r[1], 0), 3)}</td><td></td><td></td><td class="n">${_bx.f(c0)}</td><td class="n">${_bx.f(c1)}</td></tr></table></div>
+      <div class="m calc">(${_bx.f(c1)} − ${_bx.f(c0)}) ÷ ${_bx.f(c0)} = ${_bx.f(inf / 100, 4)} ≈ ${_bx.f(inf, 2)}%</div>
+      <div class="eqs-msg ${inf > 0 ? "bad" : "ok"}">${inf > 0.0001 ? `📈 معدل التضخم <b dir="ltr">${_bx.f(inf, 2)}%</b>: القدرة الشرائية للمستهلك نقصت بالمتوسط بهالنسبة.` : inf < -0.0001 ? `📉 المؤشر نزل: معدل التضخم سالب <b dir="ltr">${_bx.f(inf, 2)}%</b>.` : "↔️ ما تغيّر شي: معدل التضخم صفر."}</div>
+      <p class="eqs-hint">غيّر مؤشر سنة القياس بـ − و+ وشوف: الفئة اللي وزنها كبير (متل السكن) بتحرّك التضخم أكتر بكتير من فئة وزنها صغير.</p>
+    </div>`;
+    root.querySelectorAll(".bx-pre button").forEach(b => b.addEventListener("click", () => { pi = +b.dataset.i; rows = cfg.presets[pi].rows.map(r => r.slice()); draw(); }));
+    root.querySelectorAll(".cpi-ctl button").forEach(b => b.addEventListener("click", () => { const r = rows[+b.dataset.i]; r[3] = Math.max(10, r[3] + (+b.dataset.d)); draw(); }));
+  }
+  draw();
+}
+
+/* ---------- ⚖️ لعبة ميزان المدفوعات (الفصل 2) ----------
+   items = [{t, v, sign:+1|-1, acc:"cur"|"cap", why}] */
+function renderBOPGame(containerId, cfg){
+  const root = document.getElementById(containerId); if(!root) return;
+  let queue, idx, mistakes, placed, msg;
+  function start(){ queue = shuffle(cfg.items.slice()); idx = 0; mistakes = 0; placed = []; msg = ""; draw(); }
+  const opts = [{k:"+cur", l:"➕ دائن · جاري"}, {k:"-cur", l:"➖ مدين · جاري"}, {k:"+cap", l:"➕ دائن · رأسمالي"}, {k:"-cap", l:"➖ مدين · رأسمالي"}];
+  function draw(){
+    const cur = placed.filter(p => p.acc === "cur").reduce((a, p) => a + p.sign * p.v, 0);
+    const cap = placed.filter(p => p.acc === "cap").reduce((a, p) => a + p.sign * p.v, 0);
+    const fin = idx >= queue.length, it = queue[idx];
+    const tilt = Math.max(-12, Math.min(12, (cur - cap) / (cfg.scale || 200)));
+    root.innerHTML = `<div class="eqs bop">
+      <div class="eqs-head"><span class="gp-tag">⚖️ ميزان المدفوعات</span><h4>${cfg.title}</h4></div>
+      <div class="bop-scale"><div class="bop-beam" style="transform:rotate(${tilt}deg)"><span class="pan a">الحساب الجاري<b dir="ltr">${cur > 0 ? "+" : ""}${_bx.f(cur)}</b></span><span class="pan b">الحساب الرأسمالي<b dir="ltr">${cap > 0 ? "+" : ""}${_bx.f(cap)}</b></span></div><div class="bop-post"></div></div>
+      ${fin ? `<div class="eqs-msg ok">✅ <b>خلصت!</b> الأخطاء: ${mistakes}.<br>رصيد الحساب الجاري <b dir="ltr">${_bx.f(cur)}</b>، ورصيد الحساب الرأسمالي <b dir="ltr">${cap >= 0 ? "+" : ""}${_bx.f(cap)}</b>، والمجموع <b dir="ltr">${_bx.f(cur + cap)}</b>. ${cfg.finish || ""}</div><button type="button" class="btn btn-teal bop-again">🔁 عيد</button>`
+        : `<div class="x-sort-card bop-card">${it.t}<br><b dir="ltr">${_bx.f(it.v)} ¥</b></div>
+           <div class="x-sort-btns">${opts.map(o => `<button type="button" data-k="${o.k}">${o.l}</button>`).join("")}</div>
+           <div class="x-sort-hint">${msg || `بطاقة ${idx + 1} من ${queue.length}: <b>بتدخّل عملة أجنبية للبلد (دائن +) ولا بتطلّعها (مدين −)؟</b> وبأي حساب؟`}</div>`}
+    </div>`;
+    root.querySelectorAll(".x-sort-btns button").forEach(b => b.addEventListener("click", () => {
+      const k = b.dataset.k, sign = k[0] === "+" ? 1 : -1, acc = k.slice(1);
+      if(sign === it.sign && acc === it.acc){ placed.push(it); idx++; msg = `👍 <b>صح.</b> ${it.why}`; draw(); if(idx >= queue.length && typeof launchConfetti === "function") launchConfetti(); }
+      else { mistakes++; const c = root.querySelector(".bop-card"); c.classList.remove("no"); void c.offsetWidth; c.classList.add("no");
+        root.querySelector(".x-sort-hint").innerHTML = `❌ فكّر مرة تانية: ${sign !== it.sign ? "هالعملية بت" + (it.sign > 0 ? "دخّل" : "طلّع") + " عملة أجنبية؟" : "هي مبادلة " + (it.acc === "cur" ? "سلع وخدمات ودخول وتحويلات (جاري)" : "مالية ورساميل (رأسمالي)") + "."}`; }
+    }));
+    const ag = root.querySelector(".bop-again"); if(ag) ag.addEventListener("click", start);
+  }
+  start();
+}
+
+/* ---------- 👷 مقياس البطالة وحالة الاقتصاد (الفصل 2) ---------- */
+function renderUnempMeter(containerId, cfg){
+  const root = document.getElementById(containerId); if(!root) return;
+  let E = cfg.E, U = cfg.U, un = cfg.un;
+  function draw(){
+    const LF = E + U, u = U / LF * 100, d = u - un;
+    const st = Math.abs(d) < 0.05 ? {c:"ok", t:"⚖️ <b>تشغيل كامل</b>: معدل البطالة الفعلي = المعدل الطبيعي. البطالة الموجودة احتكاكية وبنيوية بس."}
+      : d > 0 ? {c:"bad", t:"🥶 <b>الناتج تحت المستوى الممكن</b>: البطالة الفعلية أعلى من الطبيعية ← في بطالة دورية، والخوف إنو استمرار هالشي يوصّل لانكماش."}
+      : {c:"bad", t:"🔥 <b>الاقتصاد عم يشتغل فوق المستوى الممكن</b>: البطالة الفعلية أقل من الطبيعية ← ضغوط تضخمية (ارتفاع بالمستوى العام للأسعار)."};
+    const pos = Math.max(3, Math.min(97, 50 + d * 16));
+    root.innerHTML = `<div class="eqs um">
+      <div class="eqs-head"><span class="gp-tag">👷 جرّب بإيدك</span><h4>${cfg.title}</h4></div>
+      <label class="bx-sl">المشتغلين: <b dir="ltr">${_bx.f(E)}</b> ألف<input type="range" data-k="E" min="400" max="1000" step="10" value="${E}" dir="ltr"></label>
+      <label class="bx-sl">العاطلين (بيدوّروا على شغل وما لاقيين): <b dir="ltr">${_bx.f(U)}</b> ألف<input type="range" data-k="U" min="0" max="200" step="5" value="${U}" dir="ltr"></label>
+      <label class="bx-sl">المعدل الطبيعي للبطالة: <b dir="ltr">${_bx.f(un, 1)}%</b><input type="range" data-k="un" min="2" max="10" step="0.5" value="${un}" dir="ltr"></label>
+      <div class="m calc">${_bx.f(U)} ÷ (${_bx.f(E)} + ${_bx.f(U)}) = ${_bx.f(U)} ÷ ${_bx.f(LF)} = ${_bx.f(u, 2)}%</div>
+      <div class="um-bar"><span class="z cold">ركود</span><span class="z ok">تشغيل كامل</span><span class="z hot">تضخم</span><i style="right:${100 - pos}%"></i></div>
+      <div class="eqs-msg ${st.c}">${st.t}</div>
+      <p class="eqs-hint">القوة العاملة = المشتغلين + العاطلين. اللي ما عم يدوّر على شغل أصلاً (طالب، ربة منزل…) <b>مو من القوة العاملة</b> ومو عاطل.</p>
+    </div>`;
+    root.querySelectorAll(".bx-sl input").forEach(inp => inp.addEventListener("input", () => {
+      const k = inp.dataset.k; if(k === "E") E = +inp.value; else if(k === "U") U = +inp.value; else un = +inp.value;
+      draw(); root.querySelector(`.bx-sl input[data-k="${k}"]`).focus();
+    }));
+  }
+  draw();
+}
+
+/* ---------- 🏭 مختبر تابع الإنتاج y = A·√(K·L) والإنتاجية الحدية (الفصل 3) ---------- */
+function renderProdLab(containerId, cfg){
+  const root = document.getElementById(containerId); if(!root) return;
+  let A = cfg.A, K = cfg.K, L = cfg.L, shock = 0;
+  const y = (a, k, l) => a * Math.sqrt(k * l);
+  function draw(){
+    const A2 = A + shock, yMax = cfg.yMax, Lmax = 12;
+    const pl = _bx.plot(380, 280, Lmax, yMax, {});
+    let g = pl.axes(2, yMax / 5, "العمل L", "الناتج y");
+    if(shock) g += pl.path(l => y(A, K, l), 0, Lmax, "bx-c old");
+    g += pl.path(l => y(A2, K, l), 0, Lmax, "bx-c");
+    const yl = y(A2, K, L), mpl = L > 1 ? yl - y(A2, K, L - 1) : null, mpk = y(A2, K + 1, L) - yl;
+    g += `<line class="bx-drop" x1="${pl.X(L)}" y1="${pl.Y(0)}" x2="${pl.X(L)}" y2="${pl.Y(yl)}"/><circle class="bx-pt" cx="${pl.X(L)}" cy="${pl.Y(yl)}" r="5"/>`;
+    if(L > 1){ const y0 = y(A2, K, L - 1); g += `<line class="bx-mp" x1="${pl.X(L - 1)}" y1="${pl.Y(y0)}" x2="${pl.X(L)}" y2="${pl.Y(y0)}"/><line class="bx-mp" x1="${pl.X(L)}" y1="${pl.Y(y0)}" x2="${pl.X(L)}" y2="${pl.Y(yl)}"/>`; }
+    root.innerHTML = `<div class="eqs bxl">
+      <div class="eqs-head"><span class="gp-tag">🏭 جرّب بإيدك</span><h4>${cfg.title}</h4></div>
+      <div class="bx-grid">
+        <div><svg class="bx-svg" viewBox="0 0 380 280" dir="ltr">${g}</svg>
+        <div class="bx-leg"><span class="k c"></span> تابع الإنتاج${shock ? ` <span class="k old"></span> قبل الصدمة` : ""} <span class="k mp"></span> الإنتاجية الحدية</div></div>
+        <div>
+          <div class="bx-eq" dir="ltr">y = ${_bx.f(A2)} · √(${K} × ${L})</div>
+          <label class="bx-sl">إنتاجية الموارد <b dir="ltr">A = ${_bx.f(A)}</b><input type="range" data-k="A" min="6" max="16" step="1" value="${A}" dir="ltr"></label>
+          <label class="bx-sl">رأس المال <b dir="ltr">K = ${K}</b><input type="range" data-k="K" min="4" max="36" step="1" value="${K}" dir="ltr"></label>
+          <label class="bx-sl">العمل <b dir="ltr">L = ${L}</b><input type="range" data-k="L" min="1" max="12" step="1" value="${L}" dir="ltr"></label>
+          <div class="bx-pre"><button type="button" class="tri-sc-b${shock < 0 ? " on" : ""}" data-s="-2">⛈️ صدمة عرض سلبية (A − 2)</button><button type="button" class="tri-sc-b${shock > 0 ? " on" : ""}" data-s="2">🚀 صدمة إيجابية (A + 2)</button>${shock ? `<button type="button" class="tri-sc-b" data-s="0">↩️ بلا صدمة</button>` : ""}</div>
+          <div class="bx-out"><div><small>الناتج y</small><b dir="ltr">${_bx.f(yl)}</b></div><div><small>MPL (للعامل رقم ${L})</small><b dir="ltr">${mpl === null ? "—" : _bx.f(mpl)}</b></div><div><small>MPK (وحدة رأس مال زيادة)</small><b dir="ltr">${_bx.f(mpk)}</b></div></div>
+          <p class="eqs-hint">حرّك L لفوق وراقب MPL: كل عامل جديد بيزيد الناتج <b>أقل</b> من اللي قبلو (تناقص الإنتاجية الحدية). وكبّر K: بتلاقي MPL زادت.</p>
+        </div>
+      </div></div>`;
+    root.querySelectorAll(".bx-sl input").forEach(inp => inp.addEventListener("input", () => {
+      const k = inp.dataset.k; if(k === "A") A = +inp.value; else if(k === "K") K = +inp.value; else L = +inp.value;
+      draw(); root.querySelector(`.bx-sl input[data-k="${k}"]`).focus();
+    }));
+    root.querySelectorAll("[data-s]").forEach(b => b.addEventListener("click", () => { shock = +b.dataset.s; draw(); }));
+  }
+  draw();
+}
+
+/* ---------- 🧑‍🔧 قرار التوظيف: MRP_L = P × MP_L مقابل الأجر (الفصل 3) ---------- */
+function renderHireLab(containerId, cfg){
+  const root = document.getElementById(containerId); if(!root) return;
+  let P = cfg.P, w = cfg.w, shock = false;
+  function draw(){
+    const A = shock ? cfg.A - cfg.dA : cfg.A, W = w * cfg.hours;
+    const rows = []; let hired = 0;
+    for(let l = 1; l <= cfg.Lmax; l++){
+      const r2 = v => Math.round(v * 100) / 100;
+      const yv = r2(A * Math.sqrt(cfg.K * l)), y0 = r2(A * Math.sqrt(cfg.K * (l - 1))), mp = r2(yv - y0), mrp = r2(P * mp);
+      const take = mrp >= W; if(take) hired = l;
+      rows.push({l, yv, mp, mrp, take});
+    }
+    root.innerHTML = `<div class="eqs hire">
+      <div class="eqs-head"><span class="gp-tag">🧑‍🔧 جرّب بإيدك</span><h4>${cfg.title}</h4></div>
+      <div class="bx-eq" dir="ltr">y = ${A} · √(${cfg.K} · L)</div>
+      <label class="bx-sl">سعر وحدة الناتج <b dir="ltr">P = ${P} ¥</b><input type="range" data-k="P" min="2" max="8" step="1" value="${P}" dir="ltr"></label>
+      <label class="bx-sl">أجر الساعة = <b dir="ltr">${w}</b> ¥ ← أجر العامل باليوم (${cfg.hours} ساعات) = <b dir="ltr">${W}</b> ¥<input type="range" data-k="w" min="2" max="12" step="1" value="${w}" dir="ltr"></label>
+      <div class="bx-pre"><button type="button" class="tri-sc-b${shock ? " on" : ""}" data-sh="1">⛈️ ${shock ? "في صدمة عرض سلبية (اضغط لتلغيها)" : "صدمة عرض سلبية"}</button></div>
+      <div class="tbl-wrap"><table class="memo hire-t"><tr class="h"><td>L</td><td>الناتج y</td><td>MP<sub>L</sub></td><td>MRP<sub>L</sub> = P × MP<sub>L</sub></td><td>منوظّفو؟</td></tr>
+      ${rows.map(r => `<tr class="${r.take ? "hl" : ""}"><td class="n">${r.l}</td><td class="n">${_bx.f(r.yv)}</td><td class="n">${r.l === 1 ? _bx.f(r.mp) : _bx.f(r.mp)}</td><td class="n">${_bx.f(r.mrp)}</td><td>${r.take ? `✅ <span dir="ltr">(${_bx.f(r.mrp)} ≥ ${W})</span>` : "❌"}</td></tr>`).join("")}</table></div>
+      <div class="eqs-msg ok">👉 المنشأة بتوظّف <b>${hired}</b> ${hired === 1 ? "عامل" : "عمّال"}: بتضل توظّف طالما الإيراد اللي بيجيبو العامل الإضافي (MRP<sub>L</sub>) ما بيقل عن أجرو (${W} ¥ باليوم)، وبتوقف قبل أول عامل بيجيب أقل من أجرو.</div>
+      <p class="eqs-hint">جرّب: غلّي P ← MRP<sub>L</sub> بيكبر ← بتوظّف أكتر (الطلب على العمل بيزيد). وغلّي الأجر ← بتوظّف أقل. والصدمة السلبية بتنقّص MP<sub>L</sub> ← بتوظّف أقل بنفس الأجر.</p>
+    </div>`;
+    root.querySelectorAll(".bx-sl input").forEach(inp => inp.addEventListener("input", () => { if(inp.dataset.k === "P") P = +inp.value; else w = +inp.value; draw(); root.querySelector(`.bx-sl input[data-k="${inp.dataset.k}"]`).focus(); }));
+    root.querySelector("[data-sh]").addEventListener("click", () => { shock = !shock; draw(); });
+  }
+  draw();
+}

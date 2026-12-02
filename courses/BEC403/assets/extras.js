@@ -854,3 +854,85 @@ function renderMultCalc(containerId, cfg){
   }
   draw();
 }
+
+/* ---------- 📉 من IS-LM لمنحنى الطلب الكلي AD (الفصل 8) ----------
+   y = γĀ + μ·(M/P) ، γ = hkₑ/(h+kbkₑ) ، μ = bkₑ/(h+kbkₑ) */
+function renderADBuilder(containerId, cfg){
+  const root = document.getElementById(containerId); if(!root) return;
+  const q = cfg.p, den = q.h + q.k * q.b * q.ke, ga = q.h * q.ke / den, mu = q.b * q.ke / den;
+  let P = 1, dA = 0, dM = 0;
+  const Y = (P, A, M) => ga * A + mu * M / P, I = (y, P, M) => (q.k * y - M / P) / q.h;
+  function draw(){
+    const A = q.A + dA, M = q.M + dM, y = Y(P, A, M), i = I(y, P, M);
+    const p1 = _bx.plot(360, 270, cfg.yMax, cfg.iMax, {xMin: cfg.yMin});
+    let g1 = p1.axes((cfg.yMax - cfg.yMin) / 4, cfg.iMax / 4, "الناتج y", "i %");
+    g1 += p1.path(x => (A - x / q.ke) / q.b, cfg.yMin, cfg.yMax, "bx-ad", 60);
+    if(Math.abs(P - 1) > 1e-9 || dM) g1 += p1.path(x => (q.k * x - q.M) / q.h, cfg.yMin, cfg.yMax, "bx-lm old", 60);
+    g1 += p1.path(x => (q.k * x - M / P) / q.h, cfg.yMin, cfg.yMax, "bx-lm", 60);
+    g1 += `<circle class="bx-pt" cx="${p1.X(y)}" cy="${p1.Y(i)}" r="5.5"/>`;
+    const p2 = _bx.plot(360, 270, cfg.yMax, cfg.pMax, {xMin: cfg.yMin, yMin: cfg.pMin});
+    let g2 = p2.axes((cfg.yMax - cfg.yMin) / 4, (cfg.pMax - cfg.pMin) / 4, "الناتج y", "P");
+    if(dA || dM) g2 += `<path class="bx-ad old" d="${(() => { let s = ""; for(let k = 0; k <= 60; k++){ const pp = cfg.pMin + (cfg.pMax - cfg.pMin) * k / 60, yy = Y(pp, q.A, q.M); if(yy >= cfg.yMin && yy <= cfg.yMax) s += (s ? "L" : "M") + p2.X(yy).toFixed(1) + "," + p2.Y(pp).toFixed(1); } return s; })()}"/>`;
+    let s = ""; for(let k = 0; k <= 60; k++){ const pp = cfg.pMin + (cfg.pMax - cfg.pMin) * k / 60, yy = Y(pp, A, M); if(yy >= cfg.yMin && yy <= cfg.yMax) s += (s ? "L" : "M") + p2.X(yy).toFixed(1) + "," + p2.Y(pp).toFixed(1); }
+    g2 += `<path class="bx-ad" d="${s}"/><text class="bx-note" x="${p2.X(Math.min(cfg.yMax - 30, Y(cfg.pMin + 0.05, A, M)))}" y="${p2.Y(cfg.pMin + 0.05) - 6}">AD</text>`;
+    g2 += `<line class="bx-drop" x1="${p2.X(y)}" y1="${p2.Y(cfg.pMin)}" x2="${p2.X(y)}" y2="${p2.Y(P)}"/><circle class="bx-pt" cx="${p2.X(y)}" cy="${p2.Y(P)}" r="5.5"/>`;
+    root.innerHTML = `<div class="eqs bxl">
+      <div class="eqs-head"><span class="gp-tag">📉 بناء الطلب الكلي</span><h4>${cfg.title}</h4></div>
+      <div class="bx-grid"><div><svg class="bx-svg" viewBox="0 0 360 270" dir="ltr">${g1}</svg><div class="bx-leg"><span class="k ad"></span> IS <span class="k lmk"></span> LM <span class="k old"></span> قبل</div></div>
+        <div><svg class="bx-svg" viewBox="0 0 360 270" dir="ltr">${g2}</svg><div class="bx-leg"><span class="k ad"></span> AD</div></div></div>
+      <label class="bx-sl">المستوى العام للأسعار <b dir="ltr">P = ${_bx.f(P)}</b> ← العرض النقدي الحقيقي <b dir="ltr">M/P = ${_bx.f(M / P)}</b><input type="range" data-k="P" min="${cfg.pMin + 0.1}" max="${cfg.pMax}" step="0.05" value="${P}" dir="ltr"></label>
+      <div class="bx-pre"><button type="button" class="tri-sc-b${dA ? " on" : ""}" data-a="G">🏛️ زيد الإنفاق المستقل ${cfg.dA}</button><button type="button" class="tri-sc-b${dM ? " on" : ""}" data-a="M">💵 زيد عرض النقود الاسمي ${cfg.dM}</button><button type="button" class="tri-sc-b" data-a="R">🔄</button></div>
+      <div class="bx-out"><div><small>الناتج التوازني y</small><b dir="ltr">${_bx.f(y)}</b></div><div><small>الفائدة i</small><b dir="ltr">${_bx.f(i)}%</b></div><div><small>γ ، μ</small><b dir="ltr">${_bx.f(ga)} ، ${_bx.f(mu)}</b></div></div>
+      <p class="eqs-hint">${P > 1 ? "الأسعار ارتفعت ← M/P نقص ← LM يسار ← الفائدة ↑ والناتج ↓: <b>حركة على AD لفوق</b>." : P < 1 ? "الأسعار انخفضت ← M/P زاد ← LM يمين ← الناتج ↑: <b>حركة على AD لتحت</b>." : "حرّك P وشوف كيف LM بيتحرك والنقطة بتمشي على AD."} ${dA ? ` الإنفاق المستقل زاد ← IS يمين ← <b>AD بينزاح يمين</b> بمقدار <span dir="ltr">γ·ΔĀ = ${_bx.f(ga * cfg.dA)}</span>.` : ""}${dM ? ` العرض الاسمي زاد ← LM يمين ← <b>AD بينزاح يمين</b> (عند P = 1 بمقدار <span dir="ltr">μ·ΔM = ${_bx.f(mu * cfg.dM)}</span>).` : ""}</p>
+    </div>`;
+    root.querySelector("input[data-k=P]").addEventListener("input", e => { P = +e.target.value; draw(); root.querySelector("input[data-k=P]").focus(); });
+    root.querySelectorAll("[data-a]").forEach(b => b.addEventListener("click", () => { const a = b.dataset.a; if(a === "G") dA = dA ? 0 : cfg.dA; else if(a === "M") dM = dM ? 0 : cfg.dM; else { dA = 0; dM = 0; P = 1; } draw(); }));
+  }
+  draw();
+}
+
+/* ---------- 👷 سوق العمل والعرض الكلي: نيوكلاسيكي مقابل أجر غير مرن (الفصل 8) ----------
+   طلب العمل W = P(a − dL) ، عرض العمل W = Pe(s + eL) حيث Pe = P (نيوكلاسيكي) أو مثبّت حتى نهاية العقد */
+function renderASLab(containerId, cfg){
+  const root = document.getElementById(containerId); if(!root) return;
+  let model = "neo", step = 0;
+  const a = cfg.a, d = cfg.d, s = cfg.s, e = cfg.e, P1 = cfg.P1;
+  const eqL = (P, Pe) => (P * a - Pe * s) / (P * d + Pe * e), out = L => a * L - d * L * L / 2;
+  function draw(){
+    const P = step >= 1 ? P1 : 1, Pe = model === "neo" ? P : (step >= 2 ? P1 : 1);
+    const L0 = eqL(1, 1), L = eqL(P, Pe), W0 = a - d * L0, W = P * (a - d * L);
+    const pl = _bx.plot(360, 270, cfg.Lmax, cfg.Wmax, {yMin: cfg.Wmin});
+    let g = pl.axes(cfg.Lmax / 4, (cfg.Wmax - cfg.Wmin) / 4, "العمل L", "الأجر الاسمي W");
+    if(step >= 1){ g += pl.path(x => a - d * x, 0, cfg.Lmax, "bx-ad old") + pl.path(x => s + e * x, 0, cfg.Lmax, "bx-lm old"); }
+    g += pl.path(x => P * (a - d * x), 0, cfg.Lmax, "bx-ad") + pl.path(x => Pe * (s + e * x), 0, cfg.Lmax, "bx-lm");
+    g += `<circle class="bx-pt${step ? " old" : ""}" cx="${pl.X(L0)}" cy="${pl.Y(W0)}" r="4.5"/>` + (step ? `<circle class="bx-pt" cx="${pl.X(L)}" cy="${pl.Y(W)}" r="5.5"/>` : "");
+    const p2 = _bx.plot(300, 270, cfg.yMax, 1.3, {xMin: cfg.yMin, yMin: 0.8});
+    let g2 = p2.axes(null, 0.1, "الناتج y", "P");
+    const y0 = out(L0), y1 = out(eqL(P1, 1));
+    if(model === "neo") g2 += `<line class="bx-lm" x1="${p2.X(y0)}" y1="${p2.Y(0.8)}" x2="${p2.X(y0)}" y2="${p2.Y(1.3)}"/><text class="bx-note" x="${p2.X(y0) + 5}" y="${p2.Y(1.27)}">AS عمودي</text>`;
+    else {
+      const slope = (P1 - 1) / (y1 - y0);
+      g2 += p2.path(x => 1 + slope * (x - y0), cfg.yMin, cfg.yMax, "bx-lm" + (step >= 2 ? " old" : ""), 40) + `<text class="bx-note" x="${p2.X(cfg.yMax) - 22}" y="${p2.Y(Math.min(1.28, 1 + slope * (cfg.yMax - y0))) + 16}">AS</text>`;
+      if(step >= 2) g2 += p2.path(x => P1 + slope * (x - y0), cfg.yMin, cfg.yMax, "bx-lm", 40) + `<text class="bx-note" x="${p2.X(cfg.yMin) + 6}" y="${p2.Y(P1 + slope * (cfg.yMin - y0)) - 8}">AS′</text>`;
+    }
+    const yy = out(L);
+    g2 += `<circle class="bx-pt${step ? " old" : ""}" cx="${p2.X(y0)}" cy="${p2.Y(1)}" r="4.5"/>` + (step ? `<circle class="bx-pt" cx="${p2.X(yy)}" cy="${p2.Y(P)}" r="5.5"/>` : "");
+    const msgs = {
+      neo: ["البداية: P = 1 والسوق متوازن.",
+            `الأسعار ارتفعت ${_bx.f((P1 - 1) * 100)}% ← طلب العمل (الإيراد الحدي = P × MPL) بينزاح لفوق، و<b>عرض العمل كمان بينزاح بنفس النسبة</b> لأنو العمال بيعرفوا الأجر الحقيقي ← الأجر الاسمي ارتفع <b dir="ltr">${_bx.f((W / W0 - 1) * 100)}%</b> والأجر الحقيقي ثابت والتشغيل ضل <b dir="ltr">${_bx.f(L)}</b> ← الناتج ما تغيّر: <b>AS عمودي</b>.`],
+      sticky: ["البداية: P = 1، والعمال موقّعين عقود بأجر اسمي محدد.",
+               `الأسعار ارتفعت ${_bx.f((P1 - 1) * 100)}% ← طلب العمل بينزاح لفوق، بس <b>عرض العمل ما بيتحرك</b> (العقد) ← الأجر الاسمي ارتفع <b dir="ltr">${_bx.f((W / W0 - 1) * 100)}%</b> بس (أقل من الأسعار) ← الأجر الحقيقي نزل ← التشغيل زاد لـ <b dir="ltr">${_bx.f(L)}</b> ← الناتج زاد: <b>AS صاعد</b>.`,
+               `العقود انتهت والعمال طالبوا بأجور بتلحق الأسعار ← عرض العمل بينزاح لفوق (يسار) ← التشغيل رجع <b dir="ltr">${_bx.f(L)}</b> ← <b>AS بينزاح يسار</b> لـ AS′ والناتج رجع لـ y₀ عند P الأعلى: على الأمد الطويل رجعنا نيوكلاسيكيين.`]};
+    const M = msgs[model], last = step >= M.length - 1;
+    root.innerHTML = `<div class="eqs bxl">
+      <div class="eqs-head"><span class="gp-tag">👷 سوق العمل ← العرض الكلي</span><h4>${cfg.title}</h4></div>
+      <div class="bx-pre"><button type="button" class="tri-sc-b${model === "neo" ? " on" : ""}" data-m="neo">🏛️ نيوكلاسيكي</button><button type="button" class="tri-sc-b${model === "sticky" ? " on" : ""}" data-m="sticky">📝 أجر غير مرن (عقود)</button></div>
+      <div class="bx-grid"><div><svg class="bx-svg" viewBox="0 0 360 270" dir="ltr">${g}</svg><div class="bx-leg"><span class="k ad"></span> طلب العمل Ld <span class="k lmk"></span> عرض العمل Ls <span class="k old"></span> قبل</div></div>
+        <div><svg class="bx-svg" viewBox="0 0 300 270" dir="ltr">${g2}</svg><div class="eqs-msg ${last && step ? "ok" : ""}">${M[step]}</div>
+        <div class="bx-pre"><button type="button" class="btn btn-teal as-next" ${last ? "disabled" : ""}>▶️ ${step === 0 ? "الأسعار ارتفعت" : "انتهت العقود"}</button><button type="button" class="tri-sc-b as-reset">🔄</button></div></div></div></div>`;
+    root.querySelectorAll("[data-m]").forEach(b => b.addEventListener("click", () => { model = b.dataset.m; step = 0; draw(); }));
+    root.querySelector(".as-next").addEventListener("click", () => { step++; draw(); });
+    root.querySelector(".as-reset").addEventListener("click", () => { step = 0; draw(); });
+  }
+  draw();
+}

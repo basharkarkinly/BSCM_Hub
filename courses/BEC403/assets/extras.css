@@ -303,3 +303,26 @@ table.cpi-t{ font-size:.86rem; } table.hire-t{ font-size:.86rem; }
 
 .wformula{ text-align:center; font-weight:800; color:#1D3557; background:#F5F9FF; border:1px solid #D9E6F7; border-radius:10px; padding:8px 12px; margin:6px auto; max-width:620px; line-height:1.9; }
 .mx{ unicode-bidi:isolate; }
+/* صليب كينز، المضاعف، IS-LM */
+.bx-gap{ stroke-width:4; } .bx-gap.surp{ stroke:#B4402B; } .bx-gap.short{ stroke:#0B7A57; }
+.bx-lm{ fill:none; stroke:#B4402B; stroke-width:3; } .bx-lm.old{ stroke:#E3A99F; stroke-width:1.8; stroke-dasharray:5 4; }
+.bx-note.lm{ fill:#B4402B; }
+.bx-leg .k.lmk{ background:#B4402B; }
+.mw-bars{ display:flex; flex-direction:column; gap:5px; }
+.mw-row{ display:grid; grid-template-columns:92px 1fr 64px; gap:8px; align-items:center; font-size:.82rem; }
+.mw-row .mw-l{ font-weight:700; color:#5B6478; }
+.mw-row .mw-b{ height:14px; background:#EEF1F6; border-radius:99px; overflow:hidden; direction:ltr; }
+.mw-row .mw-b i{ display:block; height:100%; background:linear-gradient(90deg,#0E7C86,#FF9F1C); border-radius:99px; transition:width .4s; }
+.mw-row b{ text-align:left; font-variant-numeric:tabular-nums; }
+.mw-sum{ margin-top:6px; font-weight:800; color:#1D3557; background:#FFF4E2; border-radius:10px; padding:6px 10px; }
+.mw-grid{ display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:0 14px; }
+@media (max-width:560px){ .mw-grid{ grid-template-columns:1fr; } }
+.islm-sl h5{ margin:6px 0 4px; font-size:.9rem; color:#1D3557; border-bottom:1px solid #E3E7F0; padding-bottom:3px; }
+.islm-sl .bx-sl{ font-size:.82rem; margin-bottom:4px; }
+.il-prog{ font-size:.8rem; font-weight:800; color:#5B6478; margin-bottom:6px; }
+.il-q{ font-weight:800; line-height:1.9; background:#F5F9FF; border:1px solid #D9E6F7; border-radius:12px; padding:8px 12px; margin-bottom:8px; }
+.il-opts{ display:grid; gap:6px; margin-bottom:8px; }
+.il-opt{ text-align:right; font:inherit; font-size:.88rem; font-weight:600; padding:8px 10px; border-radius:10px; border:1.5px solid #cfd8e3; background:#fff; cursor:pointer; color:#0F1C2E; line-height:1.7; }
+.il-opt:hover{ border-color:#FF9F1C; } .il-opt.ok{ background:#ECFDF5; border-color:#0B7A57; } .il-opt.no{ background:#FFF1F2; border-color:#B4402B; }
+.il-opt:disabled{ cursor:default; }
+.slope-t td, .slope-t th{ text-align:center; }

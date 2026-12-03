@@ -52,7 +52,6 @@
 
       <div class="block">
         <h2><span class="idx">🎮</span> الجولة الأولى — الأسس والمعادلات والمتتاليات</h2>
-        <p>اضغط على عنصر بالعمود الأول، وبعدين على قانونه بالعمود التاني.</p>
         <div id="match1-mount"></div>
       </div>
 
@@ -108,8 +107,8 @@
 <script src="../assets/math.js"></script>
 <script src="../assets/data/matching-formulas.js"></script>
 <script>
-renderMatchGame("match1-mount", FORMULAS_ROUND_1);
-renderMatchGame("match2-mount", FORMULAS_ROUND_2);
+renderMatchGame("match1-mount", FORMULAS_ROUND_1, {"right": "العبارة", "left": "القانون / الناتج"});
+renderMatchGame("match2-mount", FORMULAS_ROUND_2, {"right": "العبارة", "left": "القانون / الناتج"});
 </script>
 </body>
 </html>

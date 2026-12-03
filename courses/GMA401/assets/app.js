@@ -677,85 +677,62 @@ function launchConfetti(){
  * @param {string} containerId
  * @param {Array} pairs - [{left:"تايلور", right:"الإدارة العلمية"}, ...]
  */
-function renderMatchGame(containerId, pairs){
-  const container = document.getElementById(containerId);
-  buildMatchRound(container, containerId, pairs);
+function renderMatchGame(containerId, pairs, opts){
+  const container = document.getElementById(containerId); if(!container) return;
+  const o = Object.assign({right: "العبارة", left: "القانون / الناتج"}, opts || {});
+  buildMatchRound(container, pairs, o);
 }
 
-function buildMatchRound(container, containerId, pairs){
-  const left = shuffle(pairs.map((p,i)=>({...p, id:i})));
-  const right = shuffle(pairs.map((p,i)=>({...p, id:i})));
-  let selectedLeft = null, selectedRight = null, matchedCount = 0;
-
-  container.innerHTML = `
-    <div class="match-wrap">
-      <div class="match-col"><h4>العبارة</h4><div id="${containerId}-left"></div></div>
-      <div class="match-col"><h4>القانون / الناتج</h4><div id="${containerId}-right"></div></div>
+/* لعبة الوصل: شرح قبل اللعبة، عمودين جنب بعض حتى عالموبايل، رقم ولون مشترك لكل زوج صح، وشريط تقدّم.
+   pairs = [{left, right}] ← left بالعمود اليمين (①) وright بالعمود اليسار (②). opts = {right, left, intro} لعناوين الأعمدة وجملة شرح. */
+function buildMatchRound(container, pairs, o){
+  const COLORS = ["#0E7C66", "#2563EB", "#9333EA", "#C2410C", "#0891B2", "#BE185D", "#4D7C0F", "#B45309", "#475569", "#7C3AED"];
+  const A = shuffle(pairs.map((p, i) => ({t: p.left, id: i}))), B = shuffle(pairs.map((p, i) => ({t: p.right, id: i})));
+  let selA = null, selB = null, done = 0;
+  container.innerHTML = `<div class="mg">
+    <div class="mg-howto"><span class="mg-ico">🔗</span><div><b>تعال نطابق سوا!</b> ${o.intro || ""}<br>① اكبس على بطاقة من <b>العمود اليمين</b> (${o.right})، ② وبعدين اكبس على اللي بيطابقها من <b>العمود اليسار</b> (${o.left}). إذا صح، البطاقتين بيتلوّنوا بنفس اللون وبياخدوا نفس الرقم؛ وإذا غلط بيهتزّوا وبتجرّب مرة تانية.</div></div>
+    <div class="mg-bar"><span style="width:0%"></span></div>
+    <div class="mg-grid">
+      <div class="mg-col"><div class="mg-h">① ${o.right}</div><div class="mg-a"></div></div>
+      <div class="mg-col"><div class="mg-h">② ${o.left}</div><div class="mg-b"></div></div>
     </div>
-    <div class="match-status" id="${containerId}-status">0 من ${pairs.length} تطابقات صحيحة</div>
-  `;
-  const leftEl = document.getElementById(`${containerId}-left`);
-  const rightEl = document.getElementById(`${containerId}-right`);
-  const statusEl = document.getElementById(`${containerId}-status`);
-
-  left.forEach(item => {
-    const el = document.createElement("div");
-    el.className = "match-item";
-    el.textContent = item.left;
-    el.dataset.id = item.id;
+    <div class="mg-status">طابقت 0 من ${pairs.length}</div></div>`;
+  const colA = container.querySelector(".mg-a"), colB = container.querySelector(".mg-b"), bar = container.querySelector(".mg-bar span"), st = container.querySelector(".mg-status");
+  const mk = (item, col, side) => {
+    const el = document.createElement("button"); el.type = "button"; el.className = "mg-card"; el.textContent = item.t;
     el.addEventListener("click", () => {
-      if(el.classList.contains("matched")) return;
-      Array.from(leftEl.children).forEach(c => c.classList.remove("selected"));
-      el.classList.add("selected");
-      selectedLeft = { id: item.id, el };
-      tryMatch();
+      if(el.classList.contains("ok")) return;
+      col.querySelectorAll(".mg-card.sel").forEach(c => c.classList.remove("sel"));
+      el.classList.add("sel");
+      if(side === "a") selA = {id: item.id, el}; else selB = {id: item.id, el};
+      if(selA && !selB) st.textContent = "👈 هلأ اختار اللي بيطابقها من العمود اليسار";
+      if(selB && !selA) st.textContent = "👉 هلأ اختار البطاقة المقابلة من العمود اليمين";
+      check();
     });
-    leftEl.appendChild(el);
-  });
-
-  right.forEach(item => {
-    const el = document.createElement("div");
-    el.className = "match-item";
-    el.textContent = item.right;
-    el.dataset.id = item.id;
-    el.addEventListener("click", () => {
-      if(el.classList.contains("matched")) return;
-      Array.from(rightEl.children).forEach(c => c.classList.remove("selected"));
-      el.classList.add("selected");
-      selectedRight = { id: item.id, el };
-      tryMatch();
-    });
-    rightEl.appendChild(el);
-  });
-
-  function tryMatch(){
-    if(!selectedLeft || !selectedRight) return;
-    if(selectedLeft.id === selectedRight.id){
-      selectedLeft.el.classList.remove("selected");
-      selectedRight.el.classList.remove("selected");
-      selectedLeft.el.classList.add("matched");
-      selectedRight.el.classList.add("matched");
-      matchedCount++;
-      statusEl.textContent = `${matchedCount} من ${pairs.length} تطابقات صحيحة`;
-      if(matchedCount === pairs.length){
-        statusEl.innerHTML = `🎉 خلصت كل التطابقات صح! (${pairs.length}/${pairs.length})
-          <br><button class="btn btn-teal replay-btn" style="margin-top:12px;">🔄 العب من جديد</button>`;
-        statusEl.querySelector(".replay-btn").addEventListener("click", () => {
-          buildMatchRound(container, containerId, pairs);
-        });
-        launchConfetti();
+    col.appendChild(el);
+  };
+  A.forEach(it => mk(it, colA, "a")); B.forEach(it => mk(it, colB, "b"));
+  function check(){
+    if(!selA || !selB) return;
+    const a = selA, b = selB; selA = selB = null;
+    if(a.id === b.id){
+      done++; const c = COLORS[(done - 1) % COLORS.length];
+      [a.el, b.el].forEach(e => { e.classList.remove("sel"); e.classList.add("ok"); e.style.setProperty("--mg", c); e.dataset.n = done; });
+      bar.style.width = (done / pairs.length * 100) + "%";
+      st.textContent = `✅ صح! طابقت ${done} من ${pairs.length}`;
+      if(done === pairs.length){
+        st.innerHTML = `🎉 خلصت كل التطابقات صح! (${pairs.length}/${pairs.length})<br><button type="button" class="btn btn-teal mg-again" style="margin-top:10px;">🔄 العب من جديد</button>`;
+        st.querySelector(".mg-again").addEventListener("click", () => buildMatchRound(container, pairs, o));
+        if(typeof launchConfetti === "function") launchConfetti();
       }
     } else {
-      selectedLeft.el.classList.add("shake");
-      selectedRight.el.classList.add("shake");
-      setTimeout(() => {
-        selectedLeft.el.classList.remove("selected","shake");
-        selectedRight.el.classList.remove("selected","shake");
-      }, 350);
+      [a.el, b.el].forEach(e => e.classList.add("bad"));
+      st.textContent = "❌ مو متطابقين، جرّب مرة تانية";
+      setTimeout(() => [a.el, b.el].forEach(e => e.classList.remove("sel", "bad")), 450);
     }
-    selectedLeft = null; selectedRight = null;
   }
 }
+
 
 /* ---------- Flashcards ---------- */
 /**

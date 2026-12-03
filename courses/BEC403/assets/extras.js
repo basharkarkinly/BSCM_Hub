@@ -713,3 +713,144 @@ function renderISLMLab(containerId, cfg){
   }
   draw();
 }
+
+/* ---------- 🏛️💵 مختبر السياستين: أثر السيولة، أثر الناتج، الأثر الطارد (الفصل 6) ----------
+   IS: Y = kₑ(A − b·i) ، LM: Y = M/k + (h/k)·i ، وحالة خاصة: LM أفقي (مصيدة السيولة) عند i₀ */
+function renderPolicyLab(containerId, cfg){
+  const root = document.getElementById(containerId); if(!root) return;
+  let pi = 0, pol = "M", step = 0;
+  const P = cfg.presets;
+  const solve = (q, A, M) => {
+    if(q.trap){ const i = q.trap; return {Y: q.ke * (A - q.b * i), i}; }
+    if(q.h === 0){ const Y = M / q.k; return {Y, i: q.b > 0 ? (A - Y / q.ke) / q.b : NaN}; }
+    if(q.b === 0){ const Y = q.ke * A; return {Y, i: (q.k * Y - M) / q.h}; }
+    const i = (q.k * q.ke * A - M) / (q.h + q.k * q.ke * q.b); return {Y: q.ke * (A - q.b * i), i};
+  };
+  function draw(){
+    const q = Object.assign({}, cfg.base, P[pi].set), d = pol === "M" ? cfg.dM : cfg.dG;
+    const A1 = pol === "G" ? q.A + d : q.A, M1 = pol === "M" ? q.M + d : q.M;
+    const e0 = solve(q, q.A, q.M), e1 = solve(q, A1, M1);
+    const pl = _bx.plot(400, 300, cfg.yMax, cfg.iMax, {xMin: cfg.yMin});
+    let g = pl.axes((cfg.yMax - cfg.yMin) / 4, cfg.iMax / 4, "الناتج Y", "i %");
+    const isL = (A, cls) => q.b === 0 ? `<line class="${cls}" x1="${pl.X(q.ke * A)}" y1="${pl.Y(0)}" x2="${pl.X(q.ke * A)}" y2="${pl.Y(cfg.iMax)}"/>` : pl.path(y => (A - y / q.ke) / q.b, cfg.yMin, cfg.yMax, cls, 80);
+    const lmL = (M, cls) => q.trap ? `<line class="${cls}" x1="${pl.X(cfg.yMin)}" y1="${pl.Y(q.trap)}" x2="${pl.X(cfg.yMax)}" y2="${pl.Y(q.trap)}"/>` : q.h === 0 ? `<line class="${cls}" x1="${pl.X(M / q.k)}" y1="${pl.Y(0)}" x2="${pl.X(M / q.k)}" y2="${pl.Y(cfg.iMax)}"/>` : pl.path(y => (q.k * y - M) / q.h, cfg.yMin, cfg.yMax, cls, 80);
+    const moved = step >= 1;
+    g += isL(q.A, moved && pol === "G" ? "bx-ad old" : "bx-ad") + lmL(q.M, moved && pol === "M" && !q.trap ? "bx-lm old" : "bx-lm");
+    if(moved){ if(pol === "G") g += isL(A1, "bx-ad"); else if(!q.trap) g += lmL(M1, "bx-lm"); }
+    const pt = (e, cls, lb) => (e.Y >= cfg.yMin && e.Y <= cfg.yMax && e.i >= 0 && e.i <= cfg.iMax) ? `<circle class="bx-pt ${cls}" cx="${pl.X(e.Y)}" cy="${pl.Y(e.i)}" r="5.5"/><text class="bx-note" x="${pl.X(e.Y) + 7}" y="${pl.Y(e.i) - 7}">${lb}</text>` : "";
+    g += pt(e0, step ? "old" : "", "e₀");
+    let msg = "", mid = null;
+    const dY = e1.Y - e0.Y, di = e1.i - e0.i, fmtS = v => (v >= 0 ? "+" : "") + _bx.f(v);
+    if(pol === "M"){
+      // أثر السيولة: الفائدة عند Y₀ بعد زيادة العرض
+      const iL = q.trap ? q.trap : q.h === 0 ? null : (q.k * e0.Y - M1) / q.h;
+      if(step >= 1 && iL !== null && iL >= 0){ mid = {Y: e0.Y, i: iL}; g += `<line class="bx-drop" x1="${pl.X(e0.Y)}" y1="${pl.Y(e0.i)}" x2="${pl.X(e0.Y)}" y2="${pl.Y(iL)}"/>` + pt(mid, "be", "e_L"); }
+      if(step >= 2) g += pt(e1, "", "e₁");
+      msg = step === 0 ? `البنك المركزي رح يزيد عرض النقود <b dir="ltr">ΔM = ${d}</b>. اضغط الخطوة الجاية.`
+        : step === 1 ? (q.trap ? `🪤 <b>مصيدة السيولة:</b> الناس بيحتفظوا بكل النقود الزيادة بمحافظهن (طلب لانهائي)، فـ LM ما بيتحرك ← <b>ما في أثر سيولة ولا أثر ناتج</b>.`
+            : q.h === 0 ? `LM عمودي (h = 0): بينزاح كاملاً <b dir="ltr">ΔM/k = ${_bx.f(d / q.k)}</b>، والفائدة بتنزل لحد ما الناتج يمتص كل النقود.`
+            : `💧 <b>أثر السيولة:</b> عند نفس الناتج <span dir="ltr">Y₀</span> الفائدة لازم تنزل من <b dir="ltr">${_bx.f(e0.i)}%</b> لـ <b dir="ltr">${_bx.f(iL)}%</b> ليمتص الناس النقود الزيادة (النقطة e_L يسار IS: اختلال).`)
+        : q.trap ? `🪤 النتيجة: <b>لا أثر سيولة ولا أثر ناتج</b>، الفائدة ضلت <b dir="ltr">${_bx.f(e0.i)}%</b> والناتج ضل <b dir="ltr">${_bx.f(e0.Y)}</b>. السياسة النقدية هون بلا فاعلية.`
+        : q.b === 0 ? `⚠️ <b>IS عمودي (b = 0):</b> الفائدة نزلت لـ <b dir="ltr">${_bx.f(e1.i)}%</b> بس الاستثمار ما بيتأثر بالفائدة ← الناتج ضل <b dir="ltr">${_bx.f(e1.Y)}</b>: <b>أثر سيولة بلا أثر ناتج</b>.`
+        : `📈 <b>أثر الناتج:</b> الفائدة الأقل حفّزت الاستثمار ← الناتج <b dir="ltr">${fmtS(dY)}</b> (لـ <span dir="ltr">${_bx.f(e1.Y)}</span>)، والفائدة رجعت ارتفعت شوي لـ <b dir="ltr">${_bx.f(e1.i)}%</b> (أعلى من e_L وأقل من i₀).${q.h === 0 ? " <br>LM عمودي: الناتج زاد بكامل انزياح LM." : ""}`;
+    } else {
+      const Yfull = q.trap ? null : q.ke * d; // انزياح IS
+      if(step >= 1){ const ePrime = {Y: e0.Y + q.ke * d, i: e0.i}; g += `<line class="bx-drop" x1="${pl.X(e0.Y)}" y1="${pl.Y(e0.i)}" x2="${pl.X(Math.min(cfg.yMax, ePrime.Y))}" y2="${pl.Y(e0.i)}"/>` + pt(ePrime, "be", "Y′"); }
+      if(step >= 2) g += pt(e1, "", "e₁");
+      const crowd = q.ke * d - dY;
+      msg = step === 0 ? `الحكومة رح تزيد إنفاقها <b dir="ltr">ΔG = ${d}</b>. اضغط الخطوة الجاية.`
+        : step === 1 ? `🏛️ IS بينزاح يمين بمقدار <b dir="ltr">kₑ·ΔG = ${_bx.f(q.ke * d)}</b>. لو الفائدة ضلت <span dir="ltr">${_bx.f(e0.i)}%</span> كان الناتج وصل لـ <span dir="ltr">Y′</span>.`
+        : `📈 الناتج زاد <b dir="ltr">${fmtS(dY)}</b> بس، والفائدة ارتفعت <b dir="ltr">${fmtS(di)}</b> نقطة. ${crowd > 0.5 ? `🚫 <b>الأثر الطارد = ${_bx.f(crowd)}</b>: ارتفاع الفائدة طرد ${Math.abs(dY) < 0.5 ? "<b>كل</b> الزيادة" : "جزء من الزيادة"} عن طريق تراجع الاستثمار الخاص.` : "✅ <b>ما في أثر طارد</b>: الأثر الكامل للمضاعف."} ${q.h === 0 ? "<br>⚠️ LM عمودي: <b>طرد تام</b>، الناتج ما تغيّر." : q.trap ? "<br>LM أفقي: الفائدة ما تحركت ← ما في طرد." : q.b === 0 ? "<br>IS عمودي: الفائدة ارتفعت بس الاستثمار ما بيتأثر ← ما في طرد." : ""}`;
+    }
+    const mu = q.trap ? 0 : q.h === 0 ? 1 / q.k : q.ke * q.b / (q.h + q.k * q.ke * q.b);
+    const ga = q.trap ? q.ke : q.h === 0 ? 0 : q.h * q.ke / (q.h + q.k * q.ke * q.b);
+    root.innerHTML = `<div class="eqs bxl">
+      <div class="eqs-head"><span class="gp-tag">🏛️💵 مختبر السياستين</span><h4>${cfg.title}</h4></div>
+      <div class="bx-pre">${P.map((p, i) => `<button type="button" class="tri-sc-b${i === pi ? " on" : ""}" data-p="${i}">${p.name}</button>`).join("")}</div>
+      <div class="bx-grid">
+        <div><svg class="bx-svg" viewBox="0 0 400 300" dir="ltr">${g}</svg><div class="bx-leg"><span class="k ad"></span> IS <span class="k lmk"></span> LM <span class="k old"></span> قبل</div></div>
+        <div>
+          <div class="bx-pre"><button type="button" class="tri-sc-b${pol === "M" ? " on" : ""}" data-pol="M">💵 سياسة نقدية: ΔM = +${cfg.dM}</button><button type="button" class="tri-sc-b${pol === "G" ? " on" : ""}" data-pol="G">🏛️ سياسة مالية: ΔG = +${cfg.dG}</button></div>
+          <div class="eqs-msg ${step === 2 ? "ok" : ""}">${msg}</div>
+          <div class="bx-pre"><button type="button" class="btn btn-teal pl-next" ${step >= 2 ? "disabled" : ""}>▶️ الخطوة الجاية</button><button type="button" class="tri-sc-b pl-reset">🔄</button></div>
+          <div class="bx-out"><div><small>مضاعف النقود μ</small><b dir="ltr">${q.trap ? "0" : _bx.f(mu)}</b></div><div><small>مضاعف الإنفاق الحكومي γ</small><b dir="ltr">${_bx.f(ga)}</b></div><div><small>kₑ</small><b dir="ltr">${_bx.f(q.ke)}</b></div></div>
+          <p class="eqs-hint">${P[pi].hint}</p>
+        </div></div></div>`;
+    root.querySelectorAll("[data-p]").forEach(b => b.addEventListener("click", () => { pi = +b.dataset.p; step = 0; draw(); }));
+    root.querySelectorAll("[data-pol]").forEach(b => b.addEventListener("click", () => { pol = b.dataset.pol; step = 0; draw(); }));
+    root.querySelector(".pl-next").addEventListener("click", () => { if(step < 2){ step++; draw(); } });
+    root.querySelector(".pl-reset").addEventListener("click", () => { step = 0; draw(); });
+  }
+  draw();
+}
+
+/* ---------- 🌍 مختبر مندل-فليمنغ: الصرف المرن مقابل الثابت (الفصل 7) ----------
+   cases[key] = { title, flex:{steps:[{t, IS, LM}], verdict}, fixed:{...} } ، IS/LM = إزاحة المنحنى بوحدات */
+function renderMFLab(containerId, cfg){
+  const root = document.getElementById(containerId); if(!root) return;
+  let ck = Object.keys(cfg.cases)[0], reg = "flex", step = 0;
+  function draw(){
+    const C = cfg.cases[ck], R = C[reg], S = R.steps[Math.min(step, R.steps.length - 1)];
+    const pl = _bx.plot(380, 280, 10, 10, {});
+    let g = pl.axes(null, null, "الناتج Y", "i %");
+    const iw = C.iw || 5, iw2 = C.iw2;
+    g += `<line class="bx-world" x1="${pl.X(0)}" y1="${pl.Y(iw)}" x2="${pl.X(10)}" y2="${pl.Y(iw)}"/><text class="bx-note" x="${pl.X(9.9)}" y="${pl.Y(iw) - 5}" text-anchor="end">الفائدة العالمية</text>`;
+    if(iw2) g += `<line class="bx-world new" x1="${pl.X(0)}" y1="${pl.Y(iw2)}" x2="${pl.X(10)}" y2="${pl.Y(iw2)}"/>`;
+    const isY = (s, i) => 5 + s - (i - 5) * 0.8, lmY = (s, i) => 5 + s + (i - 5) * 0.8;
+    const isL = (s, cls) => `<line class="${cls}" x1="${pl.X(isY(s, 9.5))}" y1="${pl.Y(9.5)}" x2="${pl.X(isY(s, 0.5))}" y2="${pl.Y(0.5)}"/>`;
+    const lmL = (s, cls) => `<line class="${cls}" x1="${pl.X(lmY(s, 0.5))}" y1="${pl.Y(0.5)}" x2="${pl.X(lmY(s, 9.5))}" y2="${pl.Y(9.5)}"/>`;
+    if(step > 0){ g += isL(0, "bx-ad old") + lmL(0, "bx-lm old"); }
+    g += isL(S.IS, "bx-ad") + lmL(S.LM, "bx-lm");
+    const Ye = 5 + (S.IS + S.LM) / 2; // تقاطع
+    const ii = 5 + (S.IS - S.LM) / 1.6;
+    g += `<circle class="bx-pt" cx="${pl.X(Ye)}" cy="${pl.Y(ii)}" r="5.5"/>`;
+    g += `<circle class="bx-pt old" cx="${pl.X(5)}" cy="${pl.Y(5)}" r="4"/><text class="bx-note" x="${pl.X(5) - 18}" y="${pl.Y(5) + 16}">Y₀</text>`;
+    const fin = step >= R.steps.length - 1;
+    root.innerHTML = `<div class="eqs bxl mf">
+      <div class="eqs-head"><span class="gp-tag">🌍 مندل-فليمنغ</span><h4>${cfg.title}</h4></div>
+      <div class="bx-pre">${Object.keys(cfg.cases).map(k => `<button type="button" class="tri-sc-b${k === ck ? " on" : ""}" data-c="${k}">${cfg.cases[k].title}</button>`).join("")}</div>
+      <div class="bx-pre"><button type="button" class="tri-sc-b${reg === "flex" ? " on" : ""}" data-r="flex">🔄 سعر صرف مرن</button><button type="button" class="tri-sc-b${reg === "fixed" ? " on" : ""}" data-r="fixed">📌 سعر صرف ثابت</button></div>
+      <div class="bx-grid">
+        <div><svg class="bx-svg" viewBox="0 0 380 280" dir="ltr">${g}</svg><div class="bx-leg"><span class="k ad"></span> IS <span class="k lmk"></span> LM <span class="k wd"></span> الفائدة العالمية</div></div>
+        <div>
+          <ol class="mf-steps">${R.steps.slice(0, step + 1).map((s, i) => `<li class="${i === step ? "now" : ""}">${s.t}</li>`).join("")}</ol>
+          ${fin ? `<div class="eqs-msg ok">🏁 <b>النتيجة:</b> ${R.verdict}</div>` : ""}
+          <div class="bx-pre"><button type="button" class="btn btn-teal mf-next" ${fin ? "disabled" : ""}>▶️ شو بيصير بعدها؟</button><button type="button" class="tri-sc-b mf-reset">🔄</button></div>
+        </div></div>
+      <div class="mf-grid"><div class="h"></div><div class="h">🔄 مرن</div><div class="h">📌 ثابت</div>
+        <div class="h">🏛️ سياسة مالية</div><div class="bad">غير فعّالة (أثر مطفئ عبر صافي الصادرات)</div><div class="ok">فعّالة جداً (العرض النقدي بيتبعها)</div>
+        <div class="h">💵 سياسة نقدية</div><div class="ok">فعّالة (العملة بتنخفض والصادرات بتزيد)</div><div class="bad">غير فعّالة (مكرّسة لدعم سعر الصرف)</div></div>
+    </div>`;
+    root.querySelectorAll("[data-c]").forEach(b => b.addEventListener("click", () => { ck = b.dataset.c; step = 0; draw(); }));
+    root.querySelectorAll("[data-r]").forEach(b => b.addEventListener("click", () => { reg = b.dataset.r; step = 0; draw(); }));
+    root.querySelector(".mf-next").addEventListener("click", () => { step++; draw(); });
+    root.querySelector(".mf-reset").addEventListener("click", () => { step = 0; draw(); });
+  }
+  draw();
+}
+
+/* ---------- 🧮 حاسبة مضاعفَي السياستين μ وγ (الفصل 6) ---------- */
+function renderMultCalc(containerId, cfg){
+  const root = document.getElementById(containerId); if(!root) return;
+  const base = Object.assign({}, cfg.start); let p = Object.assign({}, base);
+  const mu = q => q.ke * q.b / (q.h + q.k * q.ke * q.b), ga = q => q.h * q.ke / (q.h + q.k * q.b * q.ke);
+  const arrow = (v, v0) => Math.abs(v - v0) < 1e-9 ? "" : v > v0 ? ` <span class="mc-up">▲</span>` : ` <span class="mc-dn">▼</span>`;
+  function draw(){
+    const m = mu(p), g = ga(p), m0 = mu(base), g0 = ga(base);
+    const sl = (k, lb, mn, mx, st) => `<label class="bx-sl">${lb} <b dir="ltr">${k === "ke" ? "kₑ" : k} = ${_bx.f(p[k])}</b><input type="range" data-k="${k}" min="${mn}" max="${mx}" step="${st}" value="${p[k]}" dir="ltr"></label>`;
+    root.innerHTML = `<div class="eqs bxl">
+      <div class="eqs-head"><span class="gp-tag">🧮 حاسبة المضاعفين</span><h4>${cfg.title}</h4></div>
+      <div class="bx-grid"><div>
+        ${sl("ke", "مضاعف الإنفاق", 1, 10, 1)}${sl("b", "حساسية الاستثمار للفائدة", 0, 12, 1)}${sl("h", "حساسية طلب النقود للفائدة", 0, 12, 1)}${sl("k", "طلب النقود للمبادلات", 0.1, 0.5, 0.05)}
+        <div class="bx-pre"><button type="button" class="tri-sc-b mc-reset">🔄 رجّع القيم (kₑ = ${base.ke}، b = ${base.b}، h = ${base.h}، k = ${base.k})</button></div>
+      </div><div>
+        <div class="bx-out"><div><small>💵 مضاعف النقود μ = ΔY/ΔM</small><b dir="ltr">${_bx.f(m)}</b>${arrow(m, m0)}</div><div><small>🏛️ مضاعف الإنفاق الحكومي γ = ΔY/ΔG</small><b dir="ltr">${_bx.f(g)}</b>${arrow(g, g0)}</div></div>
+        <div class="m calc eqline" dir="ltr">μ = kₑb ÷ (h + kₑbk) = ${_bx.f(p.ke * p.b)} ÷ ${_bx.f(p.h + p.ke * p.b * p.k)}</div>
+        <div class="m calc eqline" dir="ltr">γ = hkₑ ÷ (h + kbkₑ) = ${_bx.f(p.h * p.ke)} ÷ ${_bx.f(p.h + p.ke * p.b * p.k)}</div>
+        <p class="eqs-hint">${p.h === 0 ? "h = 0 ← LM عمودي: μ = 1/k (أقوى أثر نقدي) وγ = 0 (طرد تام)." : p.b === 0 ? "b = 0 ← IS عمودي: μ = 0 (ما في أثر ناتج) وγ = kₑ (ما في طرد)." : "جرّب: كبّر b ← μ بيزيد وγ بينقص. كبّر h ← العكس. كبّر k ← الاتنين بينقصوا. كبّر kₑ ← الاتنين بيزيدوا."}</p>
+      </div></div></div>`;
+    root.querySelectorAll("input[type=range]").forEach(r => r.addEventListener("input", () => { const k = r.dataset.k; p[k] = parseFloat(r.value); draw(); root.querySelector(`input[data-k="${k}"]`).focus(); }));
+    root.querySelector(".mc-reset").addEventListener("click", () => { p = Object.assign({}, base); draw(); });
+  }
+  draw();
+}

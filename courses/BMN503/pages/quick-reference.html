@@ -29,7 +29,6 @@
 
       <div class="block">
         <h2><span class="idx">🎮</span> الجولة الأولى — الفكر الكلاسيكي والإنساني وأصل التعريفات</h2>
-        <p>اضغط على اسم بالعمود الأول، وبعدين على الفكرة المطابقة إله بالعمود التاني.</p>
         <div id="match1-mount"></div>
       </div>
 
@@ -101,8 +100,8 @@
 <script src="../assets/data/course-manifest.js"></script>
 <script src="../assets/data/matching-thinkers.js"></script>
 <script>
-renderMatchGame("match1-mount", THINKERS_ROUND_1);
-renderMatchGame("match2-mount", THINKERS_ROUND_2);
+renderMatchGame("match1-mount", THINKERS_ROUND_1, {"right": "الاسم", "left": "الفكرة / النظرية"});
+renderMatchGame("match2-mount", THINKERS_ROUND_2, {"right": "الاسم", "left": "الفكرة / النظرية"});
 </script>
 </body>
 </html>

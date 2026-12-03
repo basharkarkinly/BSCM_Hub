@@ -338,24 +338,3 @@ table.cpi-t{ font-size:.86rem; } table.hire-t{ font-size:.86rem; }
 .mc-up{ color:#0B7A57; font-size:.8rem; } .mc-dn{ color:#B4402B; font-size:.8rem; }
 .bmq-opts{ list-style:arabic-indic; margin:0 0 10px; padding-inline-start:24px; line-height:1.9; }
 .bmq-opts li{ padding:2px 8px; border-radius:8px; } .bmq-opts li.ok{ background:#ECFDF5; color:#065F46; font-weight:700; }
-/* 🔗 لعبة الوصل */
-.mg{ margin:14px 0; }
-.mg-howto{ display:flex; gap:10px; align-items:flex-start; background:#EEF6FF; border:1px solid #BFDBFE; border-radius:14px; padding:12px 14px; line-height:1.85; font-size:.92rem; color:#1E3A5F; }
-.mg-ico{ font-size:1.5rem; line-height:1.2; }
-.mg-bar{ height:8px; background:#E5E9F0; border-radius:99px; margin:12px 0; overflow:hidden; }
-.mg-bar span{ display:block; height:100%; background:linear-gradient(90deg,#14B8A6,#0E7C66); border-radius:99px; transition:width .3s ease; }
-.mg-grid{ display:grid; grid-template-columns:1fr 1fr; gap:14px; }
-.mg-col > div:last-child{ display:flex; flex-direction:column; gap:8px; }
-.mg-h{ text-align:center; font-weight:800; font-size:.88rem; color:#1D3557; background:#F5F7FB; border-radius:10px; padding:6px 4px; margin-bottom:8px; }
-.mg-card{ position:relative; font:inherit; width:100%; min-height:48px; padding:10px 12px; border-radius:12px; border:1.5px solid #D6DCE6; background:#fff; color:#0F1C2E; cursor:pointer; font-size:.9rem; line-height:1.6; text-align:center; unicode-bidi:plaintext; transition:all .15s ease; }
-.mg-card:hover{ border-color:#14B8A6; }
-.mg-card.sel{ border-color:#F59E0B; background:#FFF8E6; box-shadow:0 0 0 3px #FDE68A; }
-.mg-card.bad{ border-color:#DC2626; background:#FEF2F2; animation:shake .35s ease; }
-.mg-card.ok{ border-color:var(--mg); background:color-mix(in srgb, var(--mg) 12%, #fff); color:#0F1C2E; cursor:default; padding-inline-start:30px; }
-.mg-card.ok::before{ content:attr(data-n); position:absolute; inset-inline-start:6px; top:50%; transform:translateY(-50%); width:20px; height:20px; border-radius:50%; background:var(--mg); color:#fff; font-size:.72rem; font-weight:800; line-height:20px; text-align:center; }
-.mg-status{ text-align:center; margin-top:12px; font-weight:700; color:#5B6478; }
-@media (max-width:560px){
-  .mg-grid{ gap:8px; } .mg-card{ font-size:.8rem; padding:8px 6px; min-height:44px; } .mg-card.ok{ padding-inline-start:24px; }
-  .mg-card.ok::before{ width:17px; height:17px; line-height:17px; font-size:.66rem; inset-inline-start:4px; }
-  .mg-howto{ font-size:.84rem; padding:10px; }
-}

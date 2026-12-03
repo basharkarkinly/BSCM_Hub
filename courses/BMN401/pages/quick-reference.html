@@ -100,7 +100,7 @@
   </div>
 
   <div class="block">
-    <h2><span class="idx">🎮</span>  لعبة: اضغط على اسم المفكر ثم على نظريته</h2>
+    <h2><span class="idx">🎮</span>  لعبة: وصّل كل مفكّر بنظريتو</h2>
     <div id="match-thinkers"></div>
   </div>
 
@@ -142,7 +142,7 @@ const THINKER_PAIRS = [
     {left:"إبراهام ماسلو", right:"هرم الحاجات الخمس"},
     {left:"بيتر دركر", right:"الإدارة بالأهداف (MBO)"},
   ];
-  renderMatchGame("match-thinkers", THINKER_PAIRS);
+  renderMatchGame("match-thinkers", THINKER_PAIRS, {"right": "المفكّر", "left": "نظريتو"});
 
   const TERM_CARDS = [
     {front:"وحدة الرئاسة", back:"المرؤوس يتلقى الأوامر من مصدر واحد"},

@@ -936,3 +936,59 @@ function renderASLab(containerId, cfg){
   }
   draw();
 }
+
+/* ---------- 🔗 لعبة الوصل (نسخة أوضح للموبايل) ----------
+   بتحلّ محل renderMatchGame تبع app.js بهالمقرر بس: شرح قبل اللعبة، عمودين جنب بعض حتى عالموبايل،
+   رقم ولون مشترك لكل زوج صح، وشريط تقدّم. الاستدعاء نفسو: renderMatchGame(id, pairs, {right, left, intro}) */
+function renderMatchGame(containerId, pairs, opts){
+  const container = document.getElementById(containerId); if(!container) return;
+  const o = Object.assign({right: "المصطلح", left: "المعنى"}, opts || {});
+  const COLORS = ["#0E7C66", "#2563EB", "#9333EA", "#C2410C", "#0891B2", "#BE185D", "#4D7C0F", "#B45309", "#475569", "#7C3AED"];
+  function build(){
+    const A = shuffle(pairs.map((p, i) => ({t: p.left, id: i}))), B = shuffle(pairs.map((p, i) => ({t: p.right, id: i})));
+    let selA = null, selB = null, done = 0;
+    container.innerHTML = `<div class="mg">
+      <div class="mg-howto"><span class="mg-ico">🔗</span><div><b>تعال نطابق سوا!</b> ${o.intro || ""}<br>① اكبس على بطاقة من <b>العمود اليمين</b> (${o.right})، ② وبعدين اكبس على اللي بيطابقها من <b>العمود اليسار</b> (${o.left}). إذا صح، البطاقتين بيتلوّنوا بنفس اللون وبياخدوا نفس الرقم؛ وإذا غلط بيهتزّوا وبتجرّب مرة تانية.</div></div>
+      <div class="mg-bar"><span style="width:0%"></span></div>
+      <div class="mg-grid">
+        <div class="mg-col"><div class="mg-h">① ${o.right}</div><div class="mg-a"></div></div>
+        <div class="mg-col"><div class="mg-h">② ${o.left}</div><div class="mg-b"></div></div>
+      </div>
+      <div class="mg-status">طابقت 0 من ${pairs.length}</div></div>`;
+    const colA = container.querySelector(".mg-a"), colB = container.querySelector(".mg-b"), bar = container.querySelector(".mg-bar span"), st = container.querySelector(".mg-status");
+    const mk = (item, col, side) => {
+      const el = document.createElement("button"); el.type = "button"; el.className = "mg-card"; el.textContent = item.t;
+      el.addEventListener("click", () => {
+        if(el.classList.contains("ok")) return;
+        col.querySelectorAll(".mg-card.sel").forEach(c => c.classList.remove("sel"));
+        el.classList.add("sel");
+        if(side === "a") selA = {id: item.id, el}; else selB = {id: item.id, el};
+        if(selA && !selB) st.textContent = "👈 هلأ اختار اللي بيطابقها من العمود اليسار";
+        if(selB && !selA) st.textContent = "👉 هلأ اختار البطاقة المقابلة من العمود اليمين";
+        check();
+      });
+      col.appendChild(el);
+    };
+    A.forEach(it => mk(it, colA, "a")); B.forEach(it => mk(it, colB, "b"));
+    function check(){
+      if(!selA || !selB) return;
+      const a = selA, b = selB; selA = selB = null;
+      if(a.id === b.id){
+        done++; const c = COLORS[(done - 1) % COLORS.length];
+        [a.el, b.el].forEach(e => { e.classList.remove("sel"); e.classList.add("ok"); e.style.setProperty("--mg", c); e.dataset.n = done; });
+        bar.style.width = (done / pairs.length * 100) + "%";
+        st.textContent = `✅ صح! طابقت ${done} من ${pairs.length}`;
+        if(done === pairs.length){
+          st.innerHTML = `🎉 خلصت كل التطابقات صح! (${pairs.length}/${pairs.length})<br><button type="button" class="btn btn-teal mg-again" style="margin-top:10px;">🔄 العب من جديد</button>`;
+          st.querySelector(".mg-again").addEventListener("click", build);
+          if(typeof launchConfetti === "function") launchConfetti();
+        }
+      } else {
+        [a.el, b.el].forEach(e => e.classList.add("bad"));
+        st.textContent = "❌ مو متطابقين، جرّب مرة تانية";
+        setTimeout(() => [a.el, b.el].forEach(e => e.classList.remove("sel", "bad")), 450);
+      }
+    }
+  }
+  build();
+}

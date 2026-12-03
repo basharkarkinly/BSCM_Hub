@@ -336,3 +336,5 @@ table.cpi-t{ font-size:.86rem; } table.hire-t{ font-size:.86rem; }
 .mf-grid .h{ font-weight:800; color:#1D3557; background:#F5F7FB; text-align:center; }
 .mf-grid .ok{ background:#ECFDF5; color:#065F46; font-weight:700; } .mf-grid .bad{ background:#FFF1F2; color:#9F1239; font-weight:700; }
 .mc-up{ color:#0B7A57; font-size:.8rem; } .mc-dn{ color:#B4402B; font-size:.8rem; }
+.bmq-opts{ list-style:arabic-indic; margin:0 0 10px; padding-inline-start:24px; line-height:1.9; }
+.bmq-opts li{ padding:2px 8px; border-radius:8px; } .bmq-opts li.ok{ background:#ECFDF5; color:#065F46; font-weight:700; }

@@ -33,6 +33,16 @@
 }
 #g-btn{min-height:44px}
 .join-100{display:inline-block;margin-top:4px;font-size:.88em;opacity:.95}
+.g-box{background:#F3F8FF;border:1.5px solid #C9DDFB;border-radius:16px;padding:14px 14px 12px;text-align:center}
+.g-title{margin:0 0 4px;font-weight:800;font-size:1.02rem;color:#0F1C2E}
+.g-sub{margin:0 0 12px;font-size:.86rem;color:#4A5568;line-height:1.7}
+#g-btn{display:flex;justify-content:center}
+#btn-other[hidden]{display:none}
+.other-btn{flex-direction:column;gap:2px;background:#fff;border:1.5px solid #D6DCE6;color:#1D3557;font-weight:700;line-height:1.5}
+.other-btn small{display:block;font-weight:500;font-size:.78rem;color:#5B6478}
+.other-btn:hover{border-color:#14B8A6}
+#email-form[hidden]{display:none}
+.g-nudge{margin:-4px 0 12px;font-size:.84rem;line-height:1.7;color:#1E3A5F;background:#EEF6FF;border-radius:10px;padding:8px 10px}
 .g-inapp{margin:8px 0 0;font-size:.8rem;line-height:1.7;color:#8A4B00;background:#FFF6E6;border-radius:10px;padding:8px 10px;text-align:center}
 </style>
 </head>
@@ -71,15 +81,23 @@
         <p class="notice" id="ref-note" hidden style="margin:0 0 14px;">👋 صديقك دعاك للمنصة! سجّل مجاناً وبتاخد نجوم ترحيب ⭐</p>
         <p class="notice" id="course-note" hidden style="margin:0 0 14px;">📚 سجّل دخولك <b>مجاناً</b> مشان تنحفظ تقدّمك بالمادة ولوين وصلت بالدراسة، وتكمل باقي الفصول ⭐</p>
         <div id="google-wrap" hidden>
-          <div id="g-btn"></div>
-          <p class="g-inapp" id="g-inapp" hidden>إذا ما اشتغل زر غوغل هون (بيصير جوا تلغرام وإنستغرام)، افتح الصفحة بـ <bdi>Chrome</bdi> أو <bdi>Safari</bdi>، أو كمّل بإيميلك تحت.</p>
-          <div class="divider">أو بأي إيميل تاني</div>
+          <div class="g-box">
+            <p class="g-title">عندك إيميل <bdi>Gmail</bdi>؟ سجّل من هون 👇</p>
+            <p class="g-sub">كبسة وحدة وبتدخل بحسابك على غوغل، <b>بلا رمز وبلا انتظار</b>.</p>
+            <div id="g-btn"></div>
+            <p class="g-inapp" id="g-inapp" hidden>إذا ما اشتغل زر غوغل هون (بيصير جوا تلغرام وإنستغرام)، افتح الصفحة بـ <bdi>Chrome</bdi> أو <bdi>Safari</bdi>، أو سجّل بإيميلك تحت.</p>
+          </div>
+          <div class="divider">ما عندك Gmail؟</div>
+          <button id="btn-other" class="btn btn-block other-btn" type="button">✉️ تسجيل بإيميل آخر <small>(الطريقة العادية برمز على الإيميل)</small></button>
         </div>
-        <label class="field"><span>الإيميل</span>
-          <input id="email" type="email" dir="ltr" autocomplete="email" inputmode="email" placeholder="name@example.com">
-        </label>
-        <p class="email-hint" id="email-hint" hidden></p>
-        <button id="btn-send" class="btn btn-primary btn-block" type="button">إرسال الرمز</button>
+        <div id="email-form">
+          <label class="field"><span>الإيميل</span>
+            <input id="email" type="email" dir="ltr" autocomplete="email" inputmode="email" placeholder="name@example.com">
+          </label>
+          <p class="email-hint" id="email-hint" hidden></p>
+          <p class="g-nudge" id="g-nudge" hidden>💡 هاد إيميل <bdi>Gmail</bdi>: أسهل وأسرع تسجّل بزر غوغل فوق، بلا رمز. <button type="button" class="linkbtn" id="g-nudge-go">طلّعني عالزر ⬆️</button></p>
+          <button id="btn-send" class="btn btn-primary btn-block" type="button">إرسال الرمز</button>
+        </div>
         <p id="msg-email" class="msg" role="alert"></p>
         <p style="text-align:center;margin:10px 0 0;"><button id="btn-have-code" class="linkbtn" type="button">عندي رمز من الإدارة</button></p>
       </div>
@@ -415,10 +433,20 @@
   $("email").addEventListener("input", function () { if (!$("email-hint").hidden) showHint(); });
 
   // أزرار
+  function openEmailForm(focus) { $("email-form").hidden = false; $("btn-other").hidden = true; if (focus) $("email").focus(); }
+  $("btn-other").addEventListener("click", function () { openEmailForm(true); });
+  // إيميل Gmail بالطريقة العادية: منذكّرو إنو زر غوغل أسهل (بس ما منمنعو)
+  function gmailNudge() {
+    var e = cleanEmail($("email").value), inApp = /-(Telegram|Instagram|Facebook|WhatsApp|WebView)$/.test(SCAuth.uaTag());
+    $("g-nudge").hidden = !(state.google && !inApp && /@(gmail|googlemail)\.com$/.test(e));
+  }
+  $("email").addEventListener("input", gmailNudge);
+  $("g-nudge-go").addEventListener("click", function () { try { $("google-wrap").scrollIntoView({ behavior: "smooth", block: "center" }); } catch (e) {} });
   $("btn-send").addEventListener("click", function () { sendCode(false); });
   $("btn-resend").addEventListener("click", function () { sendCode(true); });
   // رمز من الإدارة (adminLoginCode بالسيرفر): منروح لخطوة الرمز بدون ما نطلب رمز جديد (كان رح يبطّل رمز الإدارة)
   $("btn-have-code").addEventListener("click", function () {
+    if ($("email-form").hidden) { openEmailForm(true); msg("msg-email", "اكتب إيميلك (نفس الإيميل اللي بعتّو للإدارة) وبعدين كبس «عندي رمز من الإدارة» مرة تانية.", true); return; }
     var email = readEmail();
     msg("msg-email", "");
     if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) { msg("msg-email", "اكتب إيميلك أول، نفس الإيميل اللي بعتّو للإدارة."); $("email").focus(); return; }
@@ -433,7 +461,7 @@
   $("consent-check").addEventListener("change", function () { $("btn-consent").disabled = !this.checked; });
   $("btn-consent").addEventListener("click", acceptConsent);
   $("btn-decline").addEventListener("click", function () { SCAuth.logout(); });
-  $("btn-back").addEventListener("click", function () { clearInterval(state.cooldownTimer); clearPending(); show("step-email"); $("email").focus(); });
+  $("btn-back").addEventListener("click", function () { clearInterval(state.cooldownTimer); clearPending(); show("step-email"); openEmailForm(true); });
   $("email").addEventListener("keydown", function (e) { if (e.key === "Enter") sendCode(false); });
   $("code").addEventListener("keydown", function (e) { if (e.key === "Enter") verify(); });
   $("name").addEventListener("keydown", function (e) { if (e.key === "Enter") verify(); });
@@ -454,12 +482,16 @@
         }
       });
       $("google-wrap").hidden = false;
+      state.google = true;
+      var inApp = /-(Telegram|Instagram|Facebook|WhatsApp|WebView)$/.test(SCAuth.uaTag());
+      // غوغل أول شي، والإيميل العادي ورا زر «تسجيل بإيميل آخر». جوا التطبيقات (زر غوغل ممكن ما يشتغل) منفتح الإيميل كمان
+      if (!inApp && !$("email").value) { $("email-form").hidden = true; } else { $("btn-other").hidden = true; }
       var gw = Math.max(220, Math.min(400, $("g-btn").clientWidth || 300));
       google.accounts.id.renderButton($("g-btn"), { theme: "outline", size: "large", shape: "pill", text: "continue_with", locale: "ar", width: gw });
       // متصفحات جوا التطبيقات (تلغرام، إنستغرام، فيسبوك، WebView): غوغل ممكن يمنع الدخول فيها
       if (/-(Telegram|Instagram|Facebook|WhatsApp|WebView)$/.test(SCAuth.uaTag())) $("g-inapp").hidden = false;
       // نص الخطوة بيصير يدل على الطريقتين
-      $("email-sub").textContent = "عندك Gmail؟ كبسة وحدة وبتدخل. غير هيك، دخّل إيميلك وبنبعتلك رمز.";
+      $("email-sub").textContent = "اختار طريقة التسجيل 👇";
     };
     document.head.appendChild(s);
   }

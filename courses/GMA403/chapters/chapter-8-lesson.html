@@ -41,8 +41,8 @@
 <div class="sol-ans"><span class="sol-lbl">✅ الجواب</span><div class="m">\(\displaystyle 16\)</div></div>
 </div></details><div class="example"><span class="tag">⚠️ فخ امتحان</span><p>\([0\ 2\ 4\ 6]\) (1×4) ضرب عمود 3×1 ← <b>غير ممكن</b> (4 ≠ 3).</p></div></div>
 <div class="block" id="det"><h2><span class="idx">2</span> المحدد والمرافق والمقلوب</h2>
-<p>المحدد قيمة عددية لمصفوفة <b>مربعة</b> بس. للمرتبة 2: \(\begin{vmatrix}a&b\\c&d\end{vmatrix}=ad-bc\). وللمرتبة 3 بطريقة ساروس أو النشر. المرافق \(A_{ij}=(-1)^{i+j}\times\) محدد المصغرة.</p>
-<div class="quick-grid"><div class="quick-card"><b>مصفوفة شاذة (Singular)</b>محددها \(=0\) ← ما إلها مقلوب</div><div class="quick-card"><b>المقلوب</b>\(A^{-1}=\frac1{\det A}\,adj(A)\)</div><div class="quick-card"><b>\(\det I\)</b>\(=1\)</div></div><details class="accordion sol-v2">
+<p>المحدد قيمة عددية لمصفوفة <b>مربعة</b> بس. للمرتبة 2: \(\begin{vmatrix}a&b\\c&d\end{vmatrix}=ad-bc\). وللمرتبة 3 بطريقة ساروس أو النشر. المرافق \(A_{ij}=(-1)^{i+j}\) × محدد المصغرة.</p>
+<div class="quick-grid"><div class="quick-card"><b>مصفوفة شاذة (Singular)</b>محددها يساوي صفر ← ما إلها مقلوب</div><div class="quick-card"><b>المقلوب</b>\(A^{-1}=\frac1{\det A}\,adj(A)\)</div><div class="quick-card"><b>\(\det I\)</b>\(=1\)</div></div><details class="accordion sol-v2">
 <summary><span class="sum-body">
 <span class="sum-tag">✍️ تمرين</span>
 <span class="sum-q"><b>أوجد مقلوب المصفوفة التالية</b></span>
@@ -152,7 +152,7 @@ renderMathProblem("case-study-mount", {
   scenario: "بالجدول المعروض بالقسم 3 (مجموع المخرجات 1100، والطلب النهائي الكلي 270)، احسب \\(X_{11}\\). (سؤال دورات)",
   steps: [
     {type:"choice", q:"مخرجات القطاع الأول \\(P_1\\):", options:["400","500","1100","270"], answer:0,
-     hint:"\\(P_1+P_2+P_3=1100\\)، أو مدخلات القطاع 1 = 400.", explain:"\\(1100-500-200\\) ← \\(=400\\)", result:{label:"\\(P_1\\)", value:"400"}},
+     hint:"\\(P_1+P_2+P_3=1100\\)، أو مدخلات القطاع 1 = 400.", explain:"\\(1100-500-200=400\\)", result:{label:"\\(P_1\\)", value:"400"}},
     {type:"choice", q:"الطلب النهائي للقطاع الأول \\(D_1\\):", options:["130","270","140","70"], answer:0,
      hint:"\\(D_1+70+70=270\\).", explain:"\\(270-140\\) ← \\(=130\\)", result:{label:"\\(D_1\\)", value:"130"}},
     {type:"choice", q:"\\(X_{11}\\):", options:["200","400","250","330"], answer:0,

@@ -192,3 +192,6 @@ details.sol-v2 .sol-step .m{ margin-top:4px; padding:4px 0; overflow-x:auto; ove
 .sol-ans .sol-lbl{ color:#047857; font-size:.9rem; }
 .sol-ans .m{ direction:ltr; text-align:center; margin-top:4px; overflow-x:auto; }
 .sol-ans-txt{ text-align:center; font-weight:700; margin-top:4px; line-height:1.8; }
+
+/* علاقة بالكلمات (متل «الأول + 1 = الثالث + السادس»): سطر عربي معزول، والإشارات بمكانها بين الكلمات */
+.wq{ unicode-bidi:isolate; direction:rtl; display:inline-block; word-spacing:.15em; background:#F5F7FB; border-radius:8px; padding:1px 8px; }

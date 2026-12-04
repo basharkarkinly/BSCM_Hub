@@ -25,7 +25,7 @@
 <div class="wrap content">
 <div class="chapter-intro-box"><h4>🔑 كلمات مفتاحية</h4><div><span class="keyword-chip">Integration</span><span class="keyword-chip">Antiderivative</span><span class="keyword-chip">Indefinite integral</span><span class="keyword-chip">Definite integral</span><span class="keyword-chip">Consumer surplus</span><span class="keyword-chip">Producer surplus</span></div><h4 style="margin-top:14px;">🎯 بعد هالفصل لازم تقدر:</h4><ul><li>تعرف شرطي التابع الأصلي وتطبّق قواعد التكامل</li><li>توجد التكاليف أو الإيرادات الكلية من التابع الحدي وتحدد الثابت</li><li>تحسب تكامل محدود</li><li>تحسب <b>فائض المستهلك</b> و<b>فائض المنتج</b> هندسياً وجبرياً</li></ul></div>
 <div class="block" id="antideriv"><h2><span class="idx">1</span> التابع الأصلي وقواعد التكامل</h2>
-<p>\(Y\) تابع أصلي لـ\(y\) إذا: (1) \(Y'=y\)، و(2) إلهم نفس مجموعة التعريف. والتكامل غير المحدود دايماً معه ثابت \(+c\).</p>
+<p>\(Y\) تابع أصلي لـ\(y\) إذا: (1) \(Y'=y\)، و(2) إلهم نفس مجموعة التعريف. والتكامل غير المحدود دايماً بينضافلو ثابت \(c\).</p>
 <table class="cmp"><tr><th>التابع</th><th>التكامل</th></tr><tr><td>\(a\) (ثابت)</td><td>\(ax+c\)</td></tr><tr><td>\(x^n\) (\(n\ne-1\))</td><td>\(\frac{x^{n+1}}{n+1}+c\)</td></tr><tr><td>\(\frac1x\)</td><td>\(\ln x+c\)</td></tr><tr><td>\(e^{ax}\)</td><td>\(\frac1a e^{ax}+c\)</td></tr><tr><td>\(\sin x\) ، \(\cos x\)</td><td>\(-\cos x+c\) ، \(\sin x+c\)</td></tr></table><p style="margin-top:10px">وتكامل مجموع = مجموع التكاملات، والثابت المضروب بيطلع برّا.</p><div class="example"><span class="tag">⚠️ فخ امتحان</span><p>\(\int2\,dx=2x+c\) مو \(2+c\)، و \(\int x^4dx=\frac{x^5}5\) مو \(\frac{x^4}4\).</p></div></div>
 <div class="block" id="totals"><h2><span class="idx">2</span> من التابع الحدي إلى التابع الكلي</h2><table class="cmp"><tr><th>الحدي</th><th>بالتكامل بيعطي</th></tr><tr><td>التكاليف الحدية \(MC\)</td><td>التكاليف الكلية \(TC\) (الثابت = التكاليف الثابتة)</td></tr><tr><td>الإيرادات الحدية \(MR\)</td><td>الإيرادات الكلية \(TR\) (وغالباً \(TR(0)=0\) ← \(c=0\))</td></tr><tr><td>الأرباح الحدية</td><td>الأرباح الكلية (مو الإيرادات!)</td></tr></table><p style="margin-top:10px">ولإيجاد السعر (الطلب): \(P=AR=\frac{TR}{Q}\).</p><details class="accordion sol-v2">
 <summary><span class="sum-body">
@@ -82,7 +82,7 @@ $$\int_a^b f(x)\,dx=\big[F(x)\big]_a^b=F(b)-F(a)$$
 <div class="sol-arrow">⬇</div>
 <div class="sol-step"><div class="sol-why"><span class="sol-n">③</span>الكمية عند سعر السوق</div><div class="m">\(\displaystyle Q=100-0.5(40)=80\)</div></div>
 <div class="sol-part">هندسياً: مساحة مثلث</div>
-<div class="sol-step"><div class="sol-why"><span class="sol-n">④</span>القاعدة = 200 \(-40\)، والارتفاع = 80</div><div class="m">\(\displaystyle \frac{(200-40)\times80}{2}=6400\)</div></div>
+<div class="sol-step"><div class="sol-why"><span class="sol-n">④</span>القاعدة = \(200-40\)، والارتفاع = 80</div><div class="m">\(\displaystyle \frac{(200-40)\times80}{2}=6400\)</div></div>
 <div class="sol-part">جبرياً: بالتكامل (للتأكد)</div>
 <div class="sol-step"><div class="sol-why"><span class="sol-n">⑤</span>من سعر السوق لحد 200</div><div class="m">\(\displaystyle \int_{40}^{200}(100-0.5P)\,dP=\big[100P-0.25P^2\big]_{40}^{200}\)</div></div>
 <div class="sol-arrow">⬇</div>
@@ -99,7 +99,7 @@ $$\int_a^b f(x)\,dx=\big[F(x)\big]_a^b=F(b)-F(a)$$
 <div class="sol-arrow">⬇</div>
 <div class="sol-step"><div class="sol-why"><span class="sol-n">②</span>الكمية المعروضة عند سعر السوق</div><div class="m">\(\displaystyle S(50)=-100+250=150\)</div></div>
 <div class="sol-arrow">⬇</div>
-<div class="sol-step"><div class="sol-why"><span class="sol-n">③</span>مساحة مثلث: القاعدة = 50 \(-20\)، والارتفاع = 150</div><div class="m">\(\displaystyle \frac{(50-20)\times150}{2}\)</div></div>
+<div class="sol-step"><div class="sol-why"><span class="sol-n">③</span>مساحة مثلث: القاعدة = \(50-20\)، والارتفاع = 150</div><div class="m">\(\displaystyle \frac{(50-20)\times150}{2}\)</div></div>
 <div class="sol-ans"><span class="sol-lbl">✅ الجواب</span><div class="m">\(\displaystyle 2250\)</div></div>
 </div></details></div>
 <div id="case-study-mount"></div>

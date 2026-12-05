@@ -481,6 +481,9 @@ function prepQuestionForExam(q){
   const clone = {...q};
   if(clone.type === "mcq"){
     const correctText = clone.options[clone.answerIndex];
+    // إذا في خيار بيشير لخيارات تانية بالحرف أو الترتيب («a + b»، «الأول والثاني»...) فالترتيب مهم وما منخلط الخيارات
+    const refPos = o => !/\\\(|\^/.test(o) && /(^|[\s(])\(?[a-dA-Dأبجد]\)?\s*(\+|و|&)\s*\(?[a-dA-Dأبجد]\)?(?=$|[\s)])|(الأول|الأولى)\s*و\s*(الثاني|الثانية)|الإجابتين/.test(o);
+    if(clone.options.some(refPos)) return clone;
     // خيارات «جميع الأجوبة ...» / «كل ما سبق» بتضل آخر القائمة وما بتتبعثر مع الباقي
     const isAll = o => /^(جميع|كل ما|كل الأجوبة)/.test(o);
     const shuffled = shuffle(clone.options.filter(o => !isAll(o))).concat(clone.options.filter(isAll));

@@ -237,6 +237,9 @@ function prepQuestion(q){
   const clone = {...q};
   if(clone.type === "mcq"){
     const correctText = clone.options[clone.answerIndex];
+    // إذا في خيار بيشير لخيارات تانية بالحرف أو الترتيب («a + b»، «الأول والثاني»...) فالترتيب مهم وما منخلط الخيارات
+    const refPos = o => !/\\\(|\^/.test(o) && /(^|[\s(])\(?[a-dA-Dأبجد]\)?\s*(\+|و|&)\s*\(?[a-dA-Dأبجد]\)?(?=$|[\s)])|(الأول|الأولى)\s*و\s*(الثاني|الثانية)|الإجابتين/.test(o);
+    if(clone.options.some(refPos)) return clone;
     const shuffled = shuffle(clone.options);
     clone.options = shuffled;
     clone.answerIndex = shuffled.indexOf(correctText);

@@ -569,13 +569,15 @@ function dailyCleanup() {
       return !isTrue_(r[ses.col('revoked')]) && exp && exp.getTime() > now;
     });
 
-    // 2) رموز التحقق القديمة: بينمسح بس يلي صاحبها سجّل دخول (used = TRUE) ومرّ عليه OTP_KEEP_HOURS.
+    // 2) رموز التحقق القديمة: بينمسح بس يلي صاحبها سجّل (دخل بالرمز used = TRUE، أو إلو حساب بـ users
+    //    لأنو سجّل بطريقة تانية متل زر غوغل أو رمز الإدارة) ومرّ عليه OTP_KEEP_HOURS.
     //    يلي حط إيميله وما سجّل بيضل (منتابعو بتبويب funnel). ومنخلي كمان يلي إلها عدّاد محاولات خاطئة
     //    شغّال خلال الساعة الأخيرة، أو مقفولة/انقفلت خلال آخر OTP_LOCK_RESET_HOURS (حتى ما ترجع مدة القفل تبلّش من الأول)
     const otp = table_('otp');
     const fsCol = otp.col('fails_since'), luCol = otp.col('lock_until');
+    const reg = registeredEmails_();
     const oDel = keepRows_(otp, function (r) {
-      if (!isTrue_(r[otp.col('used')])) return true;
+      if (!isTrue_(r[otp.col('used')]) && !reg[normEmail_(r[otp.col('email')])]) return true;
       const c = toDate_(r[otp.col('created_at')]);
       const f = fsCol >= 0 ? toDate_(r[fsCol]) : null;
       const lu = luCol >= 0 ? toDate_(r[luCol]) : null;
@@ -592,6 +594,13 @@ function dailyCleanup() {
 
     console.log('تنظيف: جلسات ' + sDel + ' · رموز ' + oDel + ' · تعليقات مؤرشفة ' + aMoved + ' · تذكيرات ' + rSent);
   }, 60000);
+}
+
+/** كل إيميلات الحسابات (بعد شيل الأحرف المخفية) → { email: true } */
+function registeredEmails_() {
+  const u = table_('users'), c = u.col('email'), o = {};
+  u.rows.forEach(function (r) { const e = normEmail_(r[c]); if (e) o[e] = true; });
+  return o;
 }
 
 /** نقاش (تعليق + ردوده) آخر نشاط فيه قبل cutoff → بينتقل لتبويب comments_archive */

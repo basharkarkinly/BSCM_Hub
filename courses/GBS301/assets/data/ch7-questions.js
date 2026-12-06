@@ -511,14 +511,9 @@ const CH7_POOL = [
   "origin": "gen",
   "type": "mcq",
   "question": "من المواقع التي تساعد في تصميم ونشر الاستبيان وجمع النتائج:",
-  "options": [
-   "Google Forms",
-   "Survey Monkey",
-   "a+b",
-   "Outlook"
-  ],
-  "answerIndex": 2,
-  "explanation": "التنين.",
+  "options": ["«Google Forms» و«Outlook»", "«Google Forms» و«Survey Monkey»", "«Outlook» و«Microsoft Word»", "«Survey Monkey» و«Outlook»"],
+  "answerIndex": 1,
+  "explanation": "Google Forms وSurvey Monkey. أما Outlook فللبريد وWord لتحرير النصوص.",
   "ref": {
    "url": "chapters/chapter-7-lesson.html#google-forms",
    "label": "بناء الاستبيان على Google Forms"

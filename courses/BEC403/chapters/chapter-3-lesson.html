@@ -6,8 +6,8 @@
 <link rel="icon" type="image/png" sizes="192x192" href="../../../assets/img/favicon.png">
 <link rel="apple-touch-icon" href="../../../assets/img/favicon.png">
 <style>.guard{visibility:hidden}</style>
-<link rel="stylesheet" href="../assets/style.css?v=20261203m">
-<link rel="stylesheet" href="../assets/extras.css?v=20261203m">
+<link rel="stylesheet" href="../assets/style.css?v=20261206a">
+<link rel="stylesheet" href="../assets/extras.css?v=20261206a">
 </head>
 <body class="guard">
 <div class="topbar">
@@ -43,7 +43,7 @@
 <div class="m calc eqline">⁨<span class="mx" dir="ltr">y = A·K^α·L^(1−α)</span>⁩</div>
 <p><b>α</b> = حصة الدخل اللي بياخدها رأس المال، و<b><span class="mx" dir="ltr">1 − α</span></b> = حصة العمل. ومع <span class="mx" dir="ltr">α = ½</span> بيصير التابع <span dir="ltr"><span class="mx" dir="ltr">y = A·K^½·L^½ = A·√(K·L)</span></span> اللي بيمشي عليه المقرر.</p>
 <table class="cmp"><tr><th>⏳ على الأمد الطويل</th><th>⚡ بالأمد القصير</th></tr>
-<tr><td>الناتج بيزيد مع الزمن نتيجة <b>تطوّر الإنتاجية</b> والزيادة <b>بالعمل ورأس المال</b> والموارد البشرية.</td><td>أهم ما بيأثر: <b>الصدمات اللي بتطرأ على العرض</b> و<b>التغيرات بكمية العمل</b>. صدمة العرض بتنقّص الإنتاجية، وبيانياً بينزاح تابع الإنتاج على التوازي (لتحت).</td></tr></table>
+<tr><td>الناتج بيزيد مع الزمن نتيجة <b>تطوّر الإنتاجية</b> (<span id="knowledge">والزيادة بالإنتاجية بتجي من <b>الزيادة بالمعرفة</b> وتطور التكنولوجيا</span>) والزيادة <b>بالعمل ورأس المال</b> والموارد البشرية.</td><td>أهم ما بيأثر: <b>الصدمات اللي بتطرأ على العرض</b> و<b>التغيرات بكمية العمل</b>. صدمة العرض بتنقّص الإنتاجية، وبيانياً بينزاح تابع الإنتاج على التوازي (لتحت).</td></tr></table>
 <div id="prod-lab"></div>
 <details class="accordion sol-v2"><summary><span class="sum-body"><span class="sum-tag">📘 صح أو خطأ (1) · حسبة تابع الإنتاج</span><span class="sum-q">من أجل تابع إنتاج من الشكل <b class="ltr"><span class="mx" dir="ltr">y = A·k^½·L^½</span></b> مع <span class="mx" dir="ltr">A = 10</span> و <span class="mx" dir="ltr">k = 3</span> و <span class="mx" dir="ltr">L = 3</span>، فإن الناتج يساوي ¥30. <b>تحقّق</b>.</span><span class="sol-hint">اضغط لتشوف الحل خطوة خطوة ⬇</span></span></summary><div class="sol"><div class="sol-step"><div class="sol-why"><span class="sol-n">①</span>القوة ½ يعني جذر تربيعي، وبما إنو الأساس نفسو (3) منجمع الأسس: <span class="mx" dir="ltr">½ + ½ = 1</span></div><div class="m calc">⁨<span class="mx" dir="ltr">3^0.5 × 3^0.5 = 3^1 = 3</span>⁩</div></div><div class="sol-arrow">⬇</div><div class="sol-step"><div class="sol-why"><span class="sol-n">②</span>منضرب بالإنتاجية A</div><div class="m calc">⁨<span class="mx" dir="ltr">y = 10 × 3 = 30</span>⁩</div></div><div class="sol-ans"><span class="sol-lbl">✅ الجواب</span><div class="calc-t">صح ✔️ · <span class="mx" dir="ltr">y = 30</span></div><div class="sol-ans-txt">طريقة أسرع: <span class="mx" dir="ltr">k^½·L^½ = √(k·L) = √9 = 3</span>.</div></div></div></details>
 <details class="accordion sol-v2"><summary><span class="sum-body"><span class="sum-tag">✍️ مثال 1 · ناتج سنابل الممكن</span><span class="sum-q">تابع إنتاج سنابل <b class="ltr"><span class="mx" dir="ltr">y = 8·K^½·L^½</span></b>، ورأس المال ثابت بالأمد القصير عند <span class="mx" dir="ltr">K = 16</span>. أ. <b>احسب</b> الناتج الممكن لما <span class="mx" dir="ltr">L = 9</span>. ب. صار جفاف (صدمة عرض سلبية) نزّل الإنتاجية من 8 لـ 6. <b>احسب</b> الناتج الممكن الجديد بنفس العمل. ج. كم لازم يصير L ليرجع الناتج لمستواه الأول؟</span><span class="sol-hint">اضغط لتشوف الحل خطوة خطوة ⬇</span></span></summary><div class="sol"><div class="sol-part">أ) قبل الصدمة</div><div class="sol-step"><div class="sol-why"><span class="sol-n">①</span>منعوّض</div><div class="m calc">⁨<span class="mx" dir="ltr">y = 8 × √(16 × 9) = 8 × √144</span>⁩</div><div class="m calc">⁨<span class="mx" dir="ltr">8 × 12 = 96</span>⁩</div></div><div class="sol-part">ب) بعد الصدمة <span class="mx" dir="ltr">(A = 6)</span></div><div class="sol-step"><div class="sol-why"><span class="sol-n">②</span>نفس رأس المال ونفس العمل، بس إنتاجية أقل</div><div class="m calc">⁨<span class="mx" dir="ltr">y = 6 × √144 = 6 × 12 = 72</span>⁩</div></div><div class="sol-arrow">⬇</div><div class="sol-step"><div class="sol-why"><span class="sol-n">③</span>الصدمة نزّلت الناتج</div><div class="m calc">⁨<span class="mx" dir="ltr">96 − 72 = 24</span>⁩</div></div><div class="sol-part">ج) قديش لازم عمل ليرجع 96؟</div><div class="sol-step"><div class="sol-why"><span class="sol-n">④</span>منحل: <span class="mx" dir="ltr">6 × √(16 × L) = 96</span></div><div class="m calc">√⁨<span class="mx" dir="ltr">(16L) = 96 ÷ 6 = 16</span>⁩</div><div class="m calc">⁨<span class="mx" dir="ltr">16 × L = 16 × 16 = 256</span>⁩</div><div class="m calc">⁨<span class="mx" dir="ltr">L = 256 ÷ 16 = 16</span>⁩</div></div><div class="sol-ans"><span class="sol-lbl">✅ الجواب</span><div class="calc-t">أ) 96 · ب) 72 · ج) <span class="mx" dir="ltr">L = 16</span></div><div class="sol-ans-txt">الصدمة السلبية بتزيح تابع الإنتاج لتحت؛ لنعوّضها بالعمل بس لازم نزيد العمل من 9 لـ 16 (قانون التناقص).</div></div></div></details>
@@ -52,6 +52,7 @@
 <div class="block" id="mpl">
 <h2><span class="idx">2</span> الإنتاجية الحدية للعمل ولرأس المال</h2>
 
+<div id="mpl-shock"><div class="callout"><span class="tag">⛈️ صدمة العرض والإنتاجية الحدية</span><p>صدمة العرض <b>السلبية</b> بتنقّص إنتاجية الموارد A، فكل عامل إضافي بيضيف ناتج أقل: منحنى <b>الإنتاجية الحدية للعمل بينزاح لتحت</b>. والصدمة الإيجابية بتعمل العكس.</p></div></div>
 <div class="quick-grid">
 <div class="quick-card"><b>الإنتاجية الحدية للعمل MPL</b>الزيادة بالناتج المرافقة لزيادة عنصر العمل <strong>وحدة واحدة</strong> (مع ثبات رأس المال والتكنولوجيا).</div>
 <div class="quick-card"><b>الإنتاجية الحدية لرأس المال MPK</b>الزيادة بالناتج المرافقة لزيادة رأس المال <strong>وحدة واحدة</strong> مع ثبات العمل ومستوى التكنولوجيا.</div>
@@ -99,6 +100,7 @@
 <div class="block" id="fluctuations">
 <h2><span class="idx">5</span> التقلبات الاقتصادية: الكلاسيكي مقابل الكينزي</h2>
 
+<div id="cycle-shape"><div class="example">⚠️ <b>من أسئلة الفصل:</b> «على الأمد الطويل الناتج الممكن بيظهر نمط دوري، والارتفاعات والانخفاضات بنفس الطول والشدة» ← <b>خطأ</b>: الارتفاعات والانخفاضات <b>مختلفة الطول والشدة</b>، والاتجاه العام على الأمد الطويل <b>صاعد</b> (الناتج بيزيد كاتجاه عام وبيمرّ بفترات تراجع).</div></div>
 <p>ما في اقتصاد بيضل مزدهر لما لا نهاية، ولا بيتراجع لما لا نهاية. بمعظم الدول الناتج بيزيد على الأمد الطويل <b>كاتجاه عام</b>، بس ممكن يمرّ بفترات تراجع. ولما تصير عدة تراجعات متوالية متبوعة بعدة ارتفاعات متوالية، منسميها <b>دورة الأعمال</b> (أقرب مثال: أزمة Covid19 اللي أبطأت الإنتاج والتوظيف).</p>
 <table class="cmp"><tr><th>الكلاسيكيون</th><th>الكينزيون</th></tr>
 <tr><td>بيفسّروا دورة الأعمال (الانكماشات) بحدوث <b>صدمة بالعرض</b> أو <b>تغيرات بسوق العمل</b> أو مزيج منهما.</td><td>بيرجعوا الانكماش لـ<b>تباطؤ الأجور أو الأسعار</b> (أو كليهما) بالاستجابة <b>لتغيرات الطلب</b>: الإنفاق الكلي بيتراجع بدون تراجع متناسب بالأسعار.</td></tr></table>
@@ -157,9 +159,9 @@
 <script>SCComments.mount(document.getElementById("comments"),{course_id:"BEC403",chapter_id:"3",lazy:true});</script>
 <script>window.SITE_PREFIX = "../";</script>
 <script src="../assets/app.js?v=20261206a"></script>
-<script src="../assets/data/course-manifest.js?v=20261203m"></script>
-<script src="../assets/extras.js?v=20261203m"></script>
-<script src="../assets/data/ch3-flashcards.js?v=20261203m"></script>
+<script src="../assets/data/course-manifest.js?v=20261206a"></script>
+<script src="../assets/extras.js?v=20261206a"></script>
+<script src="../assets/data/ch3-flashcards.js?v=20261206a"></script>
 <script>
 
 renderProdLab("prod-lab", { title:"مختبر تابع الإنتاج: y = A·√(K·L)", A:10, K:9, L:4, yMax:250 });

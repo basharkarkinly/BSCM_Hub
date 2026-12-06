@@ -5,8 +5,8 @@
 import html, os, re, sys
 
 BASE = "https://basharkarkinly.github.io/BSCM_Hub/"
-IMG = BASE + "assets/img/og-cover.jpg"
-HUB_DESC = "مقررات SVU مبسّطة ومجانية: شرح بالعامية، تدريب، وامتحانات تفاعلية لكل فصل — Support Channel."
+IMG = BASE + "assets/img/og-cover.jpg?v=2"
+HUB_DESC = "ملخصات علوم الإدارة مبسّطة ومجانية: شرح بالعامية، تدريب، وامتحانات تفاعلية لكل فصل — Support Channel."
 COURSE_DESC = "شرح مبسّط، تدريب وامتحانات تفاعلية لمقرر {code} — مجاناً على Support Channel."
 BLOCK = re.compile(r"\n?<!-- og -->.*?<!-- /og -->", re.S)
 

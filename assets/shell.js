@@ -56,6 +56,41 @@
     "@keyframes scsTk{from{transform:translateX(0)}to{transform:translateX(var(--scs-w,0px))}}",
     "@media (prefers-reduced-motion:reduce){.scs-tk{animation:none}.scs-sa{overflow-x:auto;-webkit-mask-image:none;mask-image:none}}",
     "@media (max-width:700px){.topbar{padding:10px 14px;gap:8px 10px}.topbar .brand{flex:1 1 calc(100% - 140px);min-width:0;font-size:.88rem;line-height:1.35}.topbar nav{flex:1 1 100%;order:2}.scs-ico{width:38px;height:38px;font-size:1rem}.scs-cluster{gap:4px 6px;margin-inline-start:0;flex:none;width:126px;flex-wrap:wrap;justify-content:center}.scs-hi{order:2;flex:1 1 100%;max-width:100%;text-align:center;font-size:.74rem;margin:0;opacity:.92}}",
+    /* شريط مضغوط: سطر واحد (🏠 + 🔔 + ⋮) وكل الباقي جوّا قائمة ⋮ */
+    ".topbar.scs-menued{padding:9px 22px;flex-wrap:nowrap;gap:10px}",
+    ".topbar.scs-menued .brand{flex:1 1 auto;min-width:0;white-space:nowrap;overflow:hidden;font-size:1rem}",
+    ".topbar.scs-menued .brand a:last-child{overflow:hidden;text-overflow:ellipsis;min-width:0}",
+    ".topbar.scs-menued .brand .brand-logo{height:30px}",
+    ".topbar.scs-menued nav{display:none}",
+    ".topbar.scs-menued .scs-cluster{flex:none;width:auto;flex-wrap:nowrap;gap:8px;margin-inline-start:0}",
+    "@media (max-width:700px){.topbar.scs-menued{padding:8px 14px}.topbar.scs-menued .brand{font-size:.9rem;flex:1 1 auto}.topbar.scs-menued .scs-ico{width:36px;height:36px;font-size:.95rem}}",
+    "#scs-more{font-size:1.35rem;font-weight:900}",
+    ".scs-menu{position:fixed;z-index:85;background:#fff;color:#16232E;border-radius:14px;box-shadow:0 12px 34px rgba(15,28,46,.28);width:250px;max-width:calc(100vw - 24px);max-height:calc(100vh - 80px);overflow-y:auto;padding:8px;font-family:'Alexandria',system-ui,sans-serif;direction:rtl;text-align:right}",
+    ".scs-menu[hidden]{display:none}",
+    ".scs-mh{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:6px 8px 10px;border-bottom:1px solid #E3E7F0;margin-bottom:6px}",
+    ".scs-menu .scs-hi{color:#16232E;font-size:.95rem;max-width:150px;margin:0;opacity:1;order:0;flex:0 1 auto;text-align:right}",
+    ".scs-menu .scs-star{order:0;margin:0;height:28px;font-size:.82rem;background:#FFF4E0;border-color:#FFD79A;color:#8A5200}",
+    ".scs-mi{display:flex;width:100%;gap:10px;align-items:center;padding:11px 10px;border:0;border-radius:10px;background:none;text-decoration:none;color:inherit;font:inherit;font-weight:700;font-size:.95rem;text-align:right;cursor:pointer;box-sizing:border-box}",
+    ".scs-mi:hover,.scs-mi:focus-visible{background:#F5F7FB;outline:none}",
+    ".scs-msep{height:1px;background:#E3E7F0;margin:6px 4px}",
+    ".scs-msep:first-child,.scs-mnav:empty+.scs-msep{display:none}",
+    ".scs-mi.out{color:#B3261E}",
+    /* صفحات المقررات: مساحة غامقة أقل فوق، والمقدمة بتنطوى مع «اقرأ المزيد» */
+    ".scs-course .lesson-header{padding:22px 0 20px}",
+    ".scs-course .lesson-header .eyebrow{margin-bottom:4px}",
+    ".scs-course .lesson-header h1{font-size:1.65rem;margin:0 0 8px}",
+    ".scs-course .hero{padding:30px 0 34px}",
+    ".scs-course .hero h1{font-size:1.9rem;margin:0 0 10px}",
+    ".scs-course .hero p.lead{margin:0 0 6px}",
+    ".scs-course .hero .cta-row{margin-top:14px}",
+    ".scs-course .progress-ring-wrap{padding:16px 22px;min-width:160px}",
+    ".scs-course .progress-ring-wrap svg{width:110px;height:110px}",
+    ".scs-clamp{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:3;overflow:hidden}",
+    ".lesson-header .scs-clamp{-webkit-line-clamp:2}",
+    ".scs-xtra.scs-hide{display:none}",
+    ".scs-more{display:inline-block;margin-top:4px;background:none;border:0;padding:2px 0;color:#FFB84D;font:inherit;font-weight:700;font-size:.85rem;cursor:pointer}",
+    ".scs-more:hover{text-decoration:underline}",
+    "@media (max-width:700px){.scs-course .lesson-header{padding:16px 0 16px}.scs-course .lesson-header h1{font-size:1.4rem}.scs-course .lesson-header p{font-size:.93rem}.scs-course .hero{padding:20px 0 24px}.scs-course .hero-inner{flex-direction:column;flex-wrap:nowrap;align-items:stretch;gap:14px}.scs-course .hero-inner>div{min-width:0!important}.scs-course .hero h1{font-size:1.45rem}.scs-course .hero p.lead{font-size:.93rem}.scs-course .hero .btn{padding:10px 18px;font-size:.9rem}.scs-course .hero .cta-row{gap:8px}.scs-course .progress-ring-wrap{order:-1;flex-direction:row;align-self:flex-start;gap:10px;min-width:0;padding:6px 16px 6px 8px;border-radius:999px}.scs-course .progress-ring-wrap svg{width:46px;height:46px}}",
     ".scs-login{flex:none;display:inline-flex;align-items:center;gap:6px;text-decoration:none;background:var(--amber,#FF9F1C);color:#1A1200;font-weight:800;font-size:.9rem;border-radius:999px;padding:9px 18px;white-space:nowrap}",
     ".scs-login:hover{filter:brightness(.95)}",
     "@media (max-width:700px){.scs-guest{width:auto}.scs-login{font-size:.82rem;padding:8px 14px}}",
@@ -139,12 +174,22 @@
     try { onHub = location.pathname.replace(/index\.html$/, "") === new URL(HUB).pathname; } catch (e) {}
 
     c.innerHTML =
-      (opts.greet !== false ? '<a class="scs-hi" id="scs-hi" href="' + HUB + 'profile.html" title="حسابي"></a>' : "") +
-      '<a class="scs-star" id="scs-star" href="' + HUB + 'stars.html" title="نجومي" hidden><i style="font-style:normal"></i>⭐ <b>0</b></a>' +
       (onHub ? "" : '<a class="scs-ico" id="scs-home" href="' + esc(homeHref) + '" aria-label="كل المقررات" title="كل المقررات">🏠</a>') +
       '<button class="scs-ico" id="scs-bell" type="button" aria-label="الإشعارات" title="الإشعارات">🔔<span class="scs-n" id="scs-n" hidden>0</span></button>' +
-      '<button class="scs-ico" id="scs-out" type="button" aria-label="تسجيل خروج" title="تسجيل خروج">🚪</button>';
+      '<button class="scs-ico" id="scs-more" type="button" aria-label="القائمة" title="القائمة" aria-haspopup="true" aria-expanded="false">⋮</button>';
     bar.appendChild(c);
+    bar.classList.add("scs-menued");
+
+    // قائمة ⋮: التحية والنجوم، روابط الصفحة (الفصول والتقدّم، خارطة المقرر...)، حسابي، تسجيل الخروج
+    var mn = document.createElement("div"); mn.className = "scs-menu"; mn.id = "scs-menu"; mn.hidden = true; mn.setAttribute("role", "menu");
+    mn.innerHTML = '<div class="scs-mh">' +
+      '<a class="scs-hi" id="scs-hi" href="' + HUB + 'profile.html" title="حسابي">أهلاً بك 👋</a>' +
+      '<a class="scs-star" id="scs-star" href="' + HUB + 'stars.html" title="نجومي" hidden><i style="font-style:normal"></i>⭐ <b>0</b></a></div>' +
+      '<div class="scs-mnav" id="scs-mnav"></div><div class="scs-msep"></div>' +
+      '<a class="scs-mi" role="menuitem" href="' + HUB + 'profile.html">👤 حسابي</a>' +
+      '<button class="scs-mi out" id="scs-out" type="button" role="menuitem">🚪 تسجيل خروج</button>';
+    document.body.appendChild(mn);
+    initMenu(bar, c.querySelector("#scs-more"), mn);
 
     if (opts.greet !== false) {
       var sp = document.createElement("div"); sp.className = "scs-strip"; sp.id = "scs-strip";
@@ -161,8 +206,8 @@
 
     els = {
       bell: c.querySelector("#scs-bell"), n: c.querySelector("#scs-n"),
-      out: c.querySelector("#scs-out"), strip: document.getElementById("scs-strip"),
-      hi: c.querySelector("#scs-hi"), sa: document.getElementById("scs-sa"), star: c.querySelector("#scs-star"),
+      out: document.getElementById("scs-out"), strip: document.getElementById("scs-strip"),
+      hi: document.getElementById("scs-hi"), sa: document.getElementById("scs-sa"), star: document.getElementById("scs-star"),
       ov: ov, body: ov.querySelector("#scs-body")
     };
 
@@ -171,6 +216,68 @@
     ov.querySelector("#scs-close").addEventListener("click", closeNotifs);
     ov.addEventListener("click", function (e) { if (e.target === ov) closeNotifs(); });
     document.addEventListener("keydown", function (e) { if (e.key === "Escape" && !ov.hidden) closeNotifs(); });
+  }
+
+  function initMenu(bar, btn, mn) {
+    var nav = mn.querySelector("#scs-mnav");
+    function icon(t) { return /خارطة/.test(t) ? "🗺️ " : /مرجع/.test(t) ? "🧭 " : /امتحان|فحص/.test(t) ? "📝 " : ""; }
+    function fill() {   // روابط وأزرار <nav> بالشريط (منها زر «الفصول والتقدّم» يلي بيضيفو app.js) بتنعرض جوّا القائمة
+      nav.innerHTML = "";
+      var src = bar.querySelector("nav"); if (!src) return;
+      Array.prototype.forEach.call(src.children, function (el) {
+        var t = (el.textContent || "").trim(); if (!t) return;
+        var it;
+        if (el.tagName === "A") { it = document.createElement("a"); it.href = el.getAttribute("href"); it.textContent = icon(t) + t; }
+        else { it = document.createElement("button"); it.type = "button"; it.textContent = t; it.addEventListener("click", function () { close(); el.click(); }); }
+        it.className = "scs-mi"; it.setAttribute("role", "menuitem"); nav.appendChild(it);
+      });
+    }
+    function place() {
+      var r = btn.getBoundingClientRect();
+      mn.style.top = Math.round(r.bottom + 8) + "px";
+      mn.style.left = Math.max(12, Math.round(Math.min(r.left, window.innerWidth - mn.offsetWidth - 12))) + "px";
+    }
+    function open() { fill(); mn.hidden = false; place(); btn.setAttribute("aria-expanded", "true"); }
+    function close() { if (mn.hidden) return; mn.hidden = true; btn.setAttribute("aria-expanded", "false"); }
+    btn.addEventListener("click", function (e) { e.stopPropagation(); if (mn.hidden) open(); else close(); });
+    document.addEventListener("click", function (e) { if (!mn.hidden && !mn.contains(e.target)) close(); });
+    document.addEventListener("keydown", function (e) { if (e.key === "Escape") close(); });
+    window.addEventListener("resize", close);
+    mn.addEventListener("click", function (e) { if (e.target.closest("a")) close(); });
+  }
+
+  /* صفحات المقررات: مقدمة الدرس (سطرين) ووصف المقرر (3 أسطر) بينطووا، وزر «اقرأ المزيد» بيفتحهن */
+  function isCoursePage() { return /\/courses\/[^\/]+\//.test(location.pathname); }
+  function setupMore() {
+    var root = document.documentElement;
+    if (root.classList.contains("scs-course")) return;
+    root.classList.add("scs-course");
+    function wire(p, extras, more) {
+      if (!p) return;
+      p.classList.add("scs-clamp");
+      extras.forEach(function (x) { x.classList.add("scs-xtra", "scs-hide"); });
+      var b = document.createElement("button"); b.type = "button"; b.className = "scs-more";
+      var shut = true;
+      function label() { b.textContent = shut ? more + " ⌄" : "أقل ⌃"; }
+      b.addEventListener("click", function () {
+        shut = !shut; p.classList.toggle("scs-clamp", shut);
+        extras.forEach(function (x) { x.classList.toggle("scs-hide", shut); });
+        label();
+      });
+      label();
+      var last = extras.length ? extras[extras.length - 1] : p;
+      last.parentNode.insertBefore(b, last.nextSibling);
+      // إذا النص قصير وما في شي مخبّى، ما في داعي للزر
+      requestAnimationFrame(function () { if (!extras.length && p.scrollHeight <= p.clientHeight + 2) { p.classList.remove("scs-clamp"); b.remove(); } });
+    }
+    var lp = document.querySelector(".lesson-header p");
+    wire(lp, [], "اقرأ المقدمة");
+    var hl = document.querySelector(".hero p.lead");
+    if (hl) {
+      var ex = [], n = hl.nextElementSibling;
+      while (n && n.tagName === "P") { ex.push(n); n = n.nextElementSibling; }
+      wire(hl, ex, "اقرأ المزيد");
+    }
   }
 
   function setUser(user) {
@@ -493,6 +600,7 @@
   function init(opts) {
     opts = opts || {};
     onDom(function () {
+      if (isCoursePage()) setupMore();
       var open = opts.guest || isTrialPage();
       if (open && window.SCAuth) {
         var s0 = SCAuth.getSession();

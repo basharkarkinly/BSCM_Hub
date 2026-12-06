@@ -863,8 +863,8 @@ const CH1_POOL = [
   "answer": false,
   "explanation": "هو <b>متعلم حقيقي</b> بس ببيئة إلكترونية.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#compare",
-   "label": "مقارنة بين أنواع التعلم"
+   "url": "chapters/chapter-1-lesson.html#virtual",
+   "label": "التعلم الافتراضي"
   }
  },
  {

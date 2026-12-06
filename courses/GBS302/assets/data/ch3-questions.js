@@ -19,7 +19,7 @@ const CH3_POOL = [
   "answer": true,
   "explanation": "صح ✔️ — وما فيه فأرة، فبدو خبرة عالية من المستخدم.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#intro",
+   "url": "chapters/chapter-3-lesson.html#qn-3-1",
    "label": "شو الجديد بويندوز 10"
   }
  },

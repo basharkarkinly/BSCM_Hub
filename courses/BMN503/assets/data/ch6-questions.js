@@ -8,7 +8,7 @@ const CH6_POOL = [
   "explanation": "هذا غير صحيح؛ التكنولوجيا مفهوم أوسع من ذلك بكثير.",
   "answer": false,
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#perrow",
+   "url": "chapters/chapter-6-lesson.html#qn-6-0",
    "label": "الفصل 6"
   }
  },

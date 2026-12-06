@@ -501,7 +501,7 @@ const CH2_POOL = [
   "answerIndex": 0,
   "explanation": "كل هذه الطرق الأربع مذكورة كطرق صحيحة لإدخال البيانات.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#c2-if-args",
+   "url": "chapters/chapter-2-lesson.html#qn-2-29",
    "label": "وسائط دالة IF"
   }
  },

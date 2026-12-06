@@ -74,7 +74,7 @@ const CH6_POOL = [
   "answer": false,
   "explanation": "خطأ: العرض والإيضاح مهمان جداً، وإخفاء التفاصيل يضطرنا لرسالة أخرى وهذا يكلف وقتاً ومالاً.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#letter-types",
+   "url": "chapters/chapter-6-lesson.html#qn-6-6",
    "label": "الفرق بين الرسائل"
   }
  },

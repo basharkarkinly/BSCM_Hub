@@ -428,7 +428,7 @@ const CH11_POOL = [
   "answer": true,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#definition",
+   "url": "chapters/chapter-11-lesson.html#qn-11-31",
    "label": "تعريف الواقع المعزز"
   }
  },

@@ -510,7 +510,7 @@ const CH6_POOL = [
   "answer": true,
   "explanation": "صح — ولمقارنة أسعار وأداء عدة موردين عبر الزمن.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#stages",
+   "url": "chapters/chapter-6-lesson.html#qn-6-32",
    "label": "مراحل اتخاذ قرار الشراء لدى منظمات الأعمال"
   }
  },

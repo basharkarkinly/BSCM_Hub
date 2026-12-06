@@ -182,7 +182,7 @@ const CH6_POOL = [
   "answer": true,
   "explanation": "<b>✅ الجواب الصحيح: صح</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step\">نقطة استقرار</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step\">المماس أفقي</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(F'=0\\)</div></div>",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#optimum",
+   "url": "chapters/chapter-6-lesson.html#qn-6-12",
    "label": "النهايات الحدية والحل الأمثل"
   }
  },

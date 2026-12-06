@@ -741,8 +741,8 @@ const CH1_POOL = [
   "answer": true,
   "explanation": "صح حسب المقرر، وهو الأكثر تطوراً بين التوجهات.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#societal",
-   "label": "التسويق الموجه بالمجتمع"
+   "url": "chapters/chapter-1-lesson.html#orientations",
+   "label": "توجهات التسويق"
   }
  },
  {

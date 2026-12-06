@@ -331,8 +331,8 @@ const CH3_POOL = [
   "answer": true,
   "explanation": "صحيح: هذا تعريف تطبيق قاعدة البيانات.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#c3-db-def",
-   "label": "قاعدة البيانات"
+   "url": "chapters/chapter-3-lesson.html#c3-extended",
+   "label": "من أسئلة الدورات السابقة"
   }
  },
  {

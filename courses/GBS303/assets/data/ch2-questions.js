@@ -74,7 +74,7 @@ const CH2_POOL = [
   "answer": false,
   "explanation": "خطأ: التحضير الجيد وتقييم نفسك ومعرفة المطلوب من الوظيفة بيحدد هدفك.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#prepare",
+   "url": "chapters/chapter-2-lesson.html#qn-2-6",
    "label": "كيف تحضّر للمقابلة"
   }
  },

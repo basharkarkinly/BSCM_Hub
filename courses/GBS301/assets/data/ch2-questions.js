@@ -776,7 +776,7 @@ const CH2_POOL = [
   "answer": false,
   "explanation": "<b>مو إجباري</b>، فبعض المواقع ما بتستخدمو.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#url",
+   "url": "chapters/chapter-2-lesson.html#qn-2-48",
    "label": "قراءة عنوان الويب"
   }
  },
@@ -793,7 +793,7 @@ const CH2_POOL = [
   "answerIndex": 0,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#url",
+   "url": "chapters/chapter-2-lesson.html#qn-2-49",
    "label": "قراءة عنوان الويب"
   }
  },

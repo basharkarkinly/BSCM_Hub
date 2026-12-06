@@ -19,7 +19,7 @@ const CH5_POOL = [
   "answer": true,
   "explanation": "صحيح، لكن بخطوة أو خطوتين دون تجمّد أو تمشٍّ مستمر.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#delivery",
+   "url": "chapters/chapter-5-lesson.html#qn-5-1",
    "label": "تقديم العرض"
   }
  },

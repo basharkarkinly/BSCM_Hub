@@ -761,7 +761,7 @@ const CH5_POOL = [
   "answerIndex": 0,
   "explanation": "التوزيعات (متل المسحوبات) بتنقص حقوق الملكية.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#income-statement",
+   "url": "chapters/chapter-5-lesson.html#qn-5-44",
    "label": "قائمة الدخل متعددة الخطوات"
   }
  },
@@ -812,7 +812,7 @@ const CH5_POOL = [
   "answerIndex": 1,
   "explanation": "<b>مصروف</b>.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#merch",
+   "url": "chapters/chapter-5-lesson.html#qn-5-47",
    "label": "المشروع التجاري وقياس الربح"
   }
  },

@@ -114,7 +114,7 @@ const CH2_POOL = [
   "answerIndex": 0,
   "explanation": "المدير الأعلى يحدد الهدف أو الخطوط العريضة، ويترك للأعضاء حرية تحديد الأنشطة اللازمة.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#approaches",
+   "url": "chapters/chapter-2-lesson.html#qn-2-8",
    "label": "مناهج بناء الفريق"
   }
  },

@@ -129,7 +129,7 @@ const CH4_POOL = [
   "explanation": "صحيح، حسب المقرر بعض المنظمات الصغيرة قد تفضل اللامركزية.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#types",
+   "url": "chapters/chapter-4-lesson.html#qn-4-10",
    "label": "الفصل 4"
   }
  },

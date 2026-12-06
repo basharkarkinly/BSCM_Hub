@@ -7,7 +7,7 @@ const CH5_POOL = [
   "answer": true,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#tips",
+   "url": "chapters/chapter-5-lesson.html#qn-5-0",
    "label": "نصائح تنظيم المراسلات"
   }
  },

@@ -30,7 +30,7 @@ const CH5_POOL = [
   "explanation": "العكس صحيح: Objectives محددة بفترة، وGoals هي الأهم والأعم.",
   "answer": false,
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#planning-goals",
+   "url": "chapters/chapter-5-lesson.html#qn-5-2",
    "label": "الأهداف التنظيمية"
   }
  },
@@ -63,7 +63,7 @@ const CH5_POOL = [
   "explanation": "لا يمكن تحديد كل التفاصيل لكل قسم وعامل بهذا الشكل المطلق.",
   "answer": false,
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#planning-goals",
+   "url": "chapters/chapter-5-lesson.html#qn-5-5",
    "label": "الأهداف التنظيمية"
   }
  },
@@ -96,7 +96,7 @@ const CH5_POOL = [
   "explanation": "هذا وصف التخطيط القصير الأجل، أما المتوسط فأطول من سنة.",
   "answer": false,
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#planning-forms",
+   "url": "chapters/chapter-5-lesson.html#qn-5-8",
    "label": "أشكال التخطيط"
   }
  },
@@ -140,7 +140,7 @@ const CH5_POOL = [
   "explanation": "الموازنة غالبًا سنوية.",
   "answer": false,
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#planning-forms",
+   "url": "chapters/chapter-5-lesson.html#qn-5-12",
    "label": "أشكال التخطيط"
   }
  },

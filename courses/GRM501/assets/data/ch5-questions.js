@@ -149,7 +149,7 @@ const CH5_POOL = [
   "answer": false,
   "explanation": "خطأ: توليد الأفكار الجديدة من ميزات مجموعات التركيز.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#in-depth",
+   "url": "chapters/chapter-5-lesson.html#qn-5-9",
    "label": "المقابلات المعمقة"
   }
  },

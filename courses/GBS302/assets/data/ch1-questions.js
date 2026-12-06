@@ -1040,7 +1040,7 @@ const CH1_POOL = [
   ],
   "explanation": "المجموعة Package متل Office، وبتعتبر من البرامج المكتبية.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#software",
+   "url": "chapters/chapter-1-lesson.html#qn-1-77",
    "label": "البرمجيات وأنواعها"
   }
  }

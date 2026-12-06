@@ -85,6 +85,7 @@
     ".scs-course .hero .cta-row{margin-top:14px}",
     ".scs-course .progress-ring-wrap{padding:16px 22px;min-width:160px}",
     ".scs-course .progress-ring-wrap svg{width:110px;height:110px}",
+    ".scs-course [id]{scroll-margin-top:78px}",
     ".scs-clamp{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:3;overflow:hidden}",
     ".lesson-header .scs-clamp{-webkit-line-clamp:2}",
     ".scs-xtra.scs-hide{display:none}",

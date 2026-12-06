@@ -610,7 +610,7 @@ const CH4_POOL = [
   "answerIndex": 3,
   "explanation": "التلاتة.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#wbs",
+   "url": "chapters/chapter-4-lesson.html#qn-4-39",
    "label": "هيكل تقسيم العمل WBS"
   }
  },
@@ -719,7 +719,7 @@ const CH4_POOL = [
   "answer": false,
   "explanation": "بتكون <b>منفصلة</b>.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#rule-100",
+   "url": "chapters/chapter-4-lesson.html#qn-4-48",
    "label": "قاعدة 100% وقواعد بناء WBS"
   }
  },

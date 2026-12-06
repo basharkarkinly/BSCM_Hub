@@ -336,7 +336,7 @@ const CH3_POOL = [
   "answerIndex": 3,
   "explanation": "<b>توزيعات الأرباح</b> (متل المسحوبات) حساب مؤقت بينقفل آخر الفترة. الباقي حسابات ميزانية دائمة.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#adjusted-tb",
+   "url": "chapters/chapter-3-lesson.html#qn-3-19",
    "label": "ميزان المراجعة المعدّل والقوائم"
   }
  },

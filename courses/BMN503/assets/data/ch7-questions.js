@@ -60,7 +60,8 @@ const CH7_POOL = [
   "ref": {
    "url": "chapters/chapter-7-lesson.html#power",
    "label": "الفصل 7"
-  }
+  },
+  "book": 4
  },
  {
   "origin": "bank",
@@ -137,7 +138,8 @@ const CH7_POOL = [
   "ref": {
    "url": "chapters/chapter-7-lesson.html#power",
    "label": "الفصل 7"
-  }
+  },
+  "book": 3
  },
  {
   "origin": "gen",
@@ -283,7 +285,8 @@ const CH7_POOL = [
   "ref": {
    "url": "chapters/chapter-7-lesson.html#size",
    "label": "علاقة الحجم بالأبعاد"
-  }
+  },
+  "book": 1
  },
  {
   "origin": "bank",
@@ -294,7 +297,8 @@ const CH7_POOL = [
   "ref": {
    "url": "chapters/chapter-7-lesson.html#size",
    "label": "خصائص المنظمات الصغيرة"
-  }
+  },
+  "book": 2
  },
  {
   "origin": "bank",
@@ -311,7 +315,8 @@ const CH7_POOL = [
   "ref": {
    "url": "chapters/chapter-7-lesson.html#size",
    "label": "خصائص المنظمات الصغيرة"
-  }
+  },
+  "book": 5
  },
  {
   "origin": "bank",
@@ -323,5 +328,23 @@ const CH7_POOL = [
    "url": "chapters/chapter-7-lesson.html#size",
    "label": "طرق قياس الحجم"
   }
+ },
+ {
+  "origin": "bank",
+  "type": "mcq",
+  "question": "توجد عدة طرق لقياس حجم المنظمات تتمثل في التالي:",
+  "explanation": "كلها من طرق قياس حجم المنظمة.",
+  "options": [
+   "الحصة السوقية",
+   "فروع المنظمة",
+   "حجم الموجودات",
+   "كل ما سبق"
+  ],
+  "answerIndex": 3,
+  "ref": {
+   "url": "chapters/chapter-7-lesson.html#size",
+   "label": "طرق قياس حجم المنظمة"
+  },
+  "book": 6
  }
 ];

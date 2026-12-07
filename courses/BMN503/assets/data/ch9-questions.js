@@ -59,7 +59,8 @@ const CH9_POOL = [
   "ref": {
    "url": "chapters/chapter-9-lesson.html#design-dims",
    "label": "الفصل 9"
-  }
+  },
+  "book": 3
  },
  {
   "origin": "bank",
@@ -152,7 +153,8 @@ const CH9_POOL = [
   "ref": {
    "url": "chapters/chapter-9-lesson.html#contemporary",
    "label": "الفصل 9"
-  }
+  },
+  "book": 7
  },
  {
   "origin": "bank",
@@ -285,7 +287,8 @@ const CH9_POOL = [
   "ref": {
    "url": "chapters/chapter-9-lesson.html#design-dims",
    "label": "تصميم الهيكل"
-  }
+  },
+  "book": 2
  },
  {
   "origin": "gen",
@@ -375,7 +378,8 @@ const CH9_POOL = [
   "ref": {
    "url": "chapters/chapter-9-lesson.html#design-dims",
    "label": "أبعاد تصميم الهيكل"
-  }
+  },
+  "book": 1
  },
  {
   "origin": "bank",
@@ -386,7 +390,8 @@ const CH9_POOL = [
   "ref": {
    "url": "chapters/chapter-9-lesson.html#design-dims",
    "label": "أبعاد تصميم الهيكل"
-  }
+  },
+  "book": 4
  },
  {
   "origin": "bank",
@@ -403,7 +408,8 @@ const CH9_POOL = [
   "ref": {
    "url": "chapters/chapter-9-lesson.html#contemporary",
    "label": "الهياكل المعاصرة"
-  }
+  },
+  "book": 5
  },
  {
   "origin": "bank",
@@ -420,7 +426,8 @@ const CH9_POOL = [
   "ref": {
    "url": "chapters/chapter-9-lesson.html#contemporary",
    "label": "الهياكل المعاصرة"
-  }
+  },
+  "book": 6
  },
  {
   "origin": "bank",
@@ -443,5 +450,41 @@ const CH9_POOL = [
    "url": "chapters/chapter-9-lesson.html#structure-options",
    "label": "مناهج تصميم الهيكل"
   }
+ },
+ {
+  "origin": "bank",
+  "type": "mcq",
+  "question": "هيكل تنظيمي يمكن أن يظهر فيه ازدواج السلطة:",
+  "explanation": "المصفوفي يجمع الوظيفي والأقسام فتظهر فيه السلطة المزدوجة.",
+  "options": [
+   "هيكل الأقسام",
+   "الهيكل الوظيفي",
+   "الهيكل المصفوفي",
+   "الهيكل الافتراضي"
+  ],
+  "answerIndex": 2,
+  "ref": {
+   "url": "chapters/chapter-9-lesson.html#traditional",
+   "label": "الهياكل التقليدية"
+  },
+  "book": 8
+ },
+ {
+  "origin": "bank",
+  "type": "mcq",
+  "question": "واحدة من بين الآتي ليست من أنماط التكامل والتنسيق المعروفة:",
+  "explanation": "التكيف المتبادل والإشراف المباشر والتقييس آليات تنسيق، أما تجميع المهام فأساس للتجميع.",
+  "options": [
+   "التكيف المتبادل",
+   "الإشراف المباشر",
+   "تقييس العمليات",
+   "تجميع المهام"
+  ],
+  "answerIndex": 3,
+  "ref": {
+   "url": "chapters/chapter-9-lesson.html#design-dims",
+   "label": "أبعاد التصميم"
+  },
+  "book": 9
  }
 ];

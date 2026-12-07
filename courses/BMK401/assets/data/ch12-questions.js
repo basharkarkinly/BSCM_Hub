@@ -205,8 +205,7 @@ const CH12_POOL = [
    "label": "البيع الشخصي"
   }
  },
- {
-  "origin": "bank",
+ {book:1, "origin": "bank",
   "type": "mcq",
   "question": "أي من العبارات التالية المتعلقة بالبيع الشخصي غير صحيحة؟",
   "options": [
@@ -273,8 +272,7 @@ const CH12_POOL = [
    "label": "تنشيط المبيعات"
   }
  },
- {
-  "origin": "bank",
+ {book:2, "origin": "bank",
   "type": "mcq",
   "question": "أي من العبارات التالية المتعلقة بتنشيط المبيعات غير صحيحة؟",
   "options": [
@@ -392,8 +390,7 @@ const CH12_POOL = [
    "label": "التسويق المباشر"
   }
  },
- {
-  "origin": "bank",
+ {book:3, "origin": "bank",
   "type": "mcq",
   "question": "من أشكال التسويق المباشر:",
   "options": [
@@ -460,8 +457,7 @@ const CH12_POOL = [
    "label": "تصميم مزيج الاتصالات: الجمهور والأهداف"
   }
  },
- {
-  "origin": "bank",
+ {book:4, "origin": "bank",
   "type": "mcq",
   "question": "يدل الحرف I في نموذج AIDA على:",
   "options": [

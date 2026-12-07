@@ -1,6 +1,6 @@
 /* BQM607 — بنك أسئلة الفصل 5: تخطيط الزمن (1): الأنشطة والمخطط الشبكي (مولّد من build.py) */
 const CH5_POOL = [
- {
+ {book:1, 
   "origin": "bank",
   "type": "mcq",
   "question": "أين يُستخدم مفهوم النشاط الوهمي Dummy Activity؟",
@@ -17,7 +17,7 @@ const CH5_POOL = [
    "label": "الأنشطة على الأسهم AOA"
   }
  },
- {
+ {book:2, 
   "origin": "bank",
   "type": "mcq",
   "question": "ما معنى علاقة Finish-to-Start؟",
@@ -34,7 +34,7 @@ const CH5_POOL = [
    "label": "علاقات التبعية الأربعة"
   }
  },
- {
+ {book:3, 
   "origin": "bank",
   "type": "mcq",
   "question": "ما هو الفرق بين مفهومي التخلف Lag والقيادة Lead؟",
@@ -51,7 +51,7 @@ const CH5_POOL = [
    "label": "التخلف والقيادة"
   }
  },
- {
+ {book:4, 
   "origin": "bank",
   "type": "mcq",
   "question": "ما معنى علاقة Finish-to-Finish؟",
@@ -68,7 +68,7 @@ const CH5_POOL = [
    "label": "علاقات التبعية الأربعة"
   }
  },
- {
+ {book:5, 
   "origin": "bank",
   "type": "mcq",
   "question": "ما هو الفرق بين مخططي AON وAOA؟",

@@ -1,6 +1,6 @@
 /* BQM607 — بنك أسئلة الفصل 4: تعريف المشروع: النطاق وهيكل تقسيم العمل (مولّد من build.py) */
 const CH4_POOL = [
- {
+ {book:1, 
   "origin": "bank",
   "type": "mcq",
   "question": "ما هي الوثيقة التي تنتج عن تعريف نطاق المشروع؟",
@@ -17,7 +17,7 @@ const CH4_POOL = [
    "label": "نطاق المشروع"
   }
  },
- {
+ {book:2, 
   "origin": "bank",
   "type": "mcq",
   "question": "WBS هو اختصار لـ:",
@@ -34,7 +34,7 @@ const CH4_POOL = [
    "label": "هيكل تقسيم العمل WBS"
   }
  },
- {
+ {book:3, 
   "origin": "bank",
   "type": "mcq",
   "question": "ماذا يُسمّى أصغر عنصر في هيكل تقسيم العمل؟",
@@ -51,7 +51,7 @@ const CH4_POOL = [
    "label": "حزمة العمل"
   }
  },
- {
+ {book:4, 
   "origin": "bank",
   "type": "mcq",
   "question": "لماذا يُستخدم هيكل تقسيم المنظمة OBS؟",
@@ -68,7 +68,7 @@ const CH4_POOL = [
    "label": "هيكل تقسيم المنظمة OBS"
   }
  },
- {
+ {book:5, 
   "origin": "bank",
   "type": "mcq",
   "question": "ما هي وظيفة مصفوفة المسؤوليات؟",

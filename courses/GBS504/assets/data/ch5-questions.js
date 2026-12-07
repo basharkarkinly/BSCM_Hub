@@ -938,5 +938,128 @@ const CH5_POOL = [
    "url": "chapters/chapter-5-lesson.html#c5-autoid",
    "label": "الحقل التلقائي «المعرّف»"
   }
+ },
+ {book:1, 
+  "origin": "bank",
+  "type": "tf",
+  "question": "لا يحافظ اختيار «تتالي تحديث الحقول المرتبطة» على سلامة التكامل المرجعي في قاعدة البيانات.",
+  "explanation": "خطأ: تتالي التحديث بيحدّث الحقول المرتبطة تلقائياً لما يتغير المفتاح الرئيسي، فهو بيحافظ على التكامل المرجعي.",
+  "answer": false,
+  "ref": {
+   "url": "chapters/chapter-5-lesson.html#c5-relationships",
+   "label": "العلاقات والتكامل المرجعي"
+  }
+ },
+ {book:2, 
+  "origin": "bank",
+  "type": "tf",
+  "question": "لا يمكن الاستعلام من جدولين لا يوجد بينهما حقل مشترك.",
+  "explanation": "خطأ: حسب المقرر، لما ما يكون في حقل مشترك بين جدولين منضيف جدول وسيط يربطهن ومنستعلم منهن.",
+  "answer": false,
+  "ref": {
+   "url": "chapters/chapter-5-lesson.html#c5-joins",
+   "label": "الربط بين الجداول"
+  }
+ },
+ {book:3, 
+  "origin": "bank",
+  "type": "tf",
+  "question": "يعرض النموذج المنقسم فقط الحقول التي نختارها من الجدول.",
+  "explanation": "خطأ: النموذج المنقسم بيعرض طريقتين بنفس الوقت: طريقة عرض النموذج وطريقة عرض ورقة البيانات، ومتزامنين مع بعض.",
+  "answer": false,
+  "ref": {
+   "url": "chapters/chapter-5-lesson.html#c5-forms-reports",
+   "label": "النماذج والتقارير"
+  }
+ },
+ {book:4, 
+  "origin": "bank",
+  "type": "tf",
+  "question": "يمكن إدخال البيانات إلى جدول افتراضي عن طريق استعلام.",
+  "explanation": "خطأ حسب المقرر: الجدول الافتراضي بيعرض بيانات مسترجعة من الجداول بدون ما يقدر المستخدم يعدّلها أو يحذفها.",
+  "answer": false,
+  "ref": {
+   "url": "chapters/chapter-5-lesson.html#c5-queries",
+   "label": "الاستعلامات"
+  }
+ },
+ {book:5, 
+  "origin": "bank",
+  "type": "tf",
+  "question": "الاستعلام SELECT DISTINCT City FROM Customer; يعرض قائمة بالمدن الموجودة في الجدول Customer بدون تكرار.",
+  "explanation": "صح: DISTINCT بتشيل القيم المكررة من النتيجة.",
+  "answer": true,
+  "ref": {
+   "url": "chapters/chapter-5-lesson.html#c5-queries",
+   "label": "الاستعلامات"
+  }
+ },
+ {book:6, 
+  "origin": "bank",
+  "type": "mcq",
+  "question": "عند إنشاء حقل في جدول يجب:",
+  "explanation": "كل حقل لازم ينعطى اسم ونوع بيانات وحجم.",
+  "options": [
+   "تسميته",
+   "تحديد نوع بياناته",
+   "تحديد حجمه",
+   "جميع الإجابات السابقة"
+  ],
+  "answerIndex": 3,
+  "ref": {
+   "url": "chapters/chapter-5-lesson.html#c5-access-basics",
+   "label": "أساسيات Access"
+  }
+ },
+ {book:7, 
+  "origin": "bank",
+  "type": "mcq",
+  "question": "الخاصية التي تعطي الاسم الظاهر للحقل هي:",
+  "explanation": "Caption (التسمية التوضيحية) بتعطي اسم ظاهر للحقل بدون ما يتغير اسمه الحقيقي.",
+  "options": [
+   "Caption",
+   "Label",
+   "Name",
+   "جميع الإجابات السابقة خاطئة"
+  ],
+  "answerIndex": 0,
+  "ref": {
+   "url": "chapters/chapter-5-lesson.html#c5-access-basics",
+   "label": "أساسيات Access"
+  }
+ },
+ {book:8, 
+  "origin": "bank",
+  "type": "mcq",
+  "question": "يستخدم النموذج في Access:",
+  "explanation": "النموذج بيستخدم لعرض البيانات بشكل مرتب ولإدخالها كمان.",
+  "options": [
+   "لعرض بيانات الجدول بشكل مرتب",
+   "لإدخال بيانات إلى الجدول",
+   "كل ما سبق",
+   "غير ذلك"
+  ],
+  "answerIndex": 2,
+  "ref": {
+   "url": "chapters/chapter-5-lesson.html#c5-forms-reports",
+   "label": "النماذج والتقارير"
+  }
+ },
+ {book:9, 
+  "origin": "bank",
+  "type": "mcq",
+  "question": "عند استخدام استعلام فرعي فإن:",
+  "explanation": "الاستعلام الفرعي بينفّذ أولاً، ونتائج الاستعلام الرئيسي بتتعلق بنتيجته.",
+  "options": [
+   "نتائج الاستعلام الفرعي تعتمد على الاستعلام الأساسي",
+   "نتائج الاستعلام الأساسي تعتمد على الفرعي",
+   "لا علاقة للنتائج ببعضها",
+   "جميع الإجابات خاطئة"
+  ],
+  "answerIndex": 1,
+  "ref": {
+   "url": "chapters/chapter-5-lesson.html#c5-queries",
+   "label": "الاستعلامات"
+  }
  }
 ];

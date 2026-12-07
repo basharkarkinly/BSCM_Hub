@@ -18,7 +18,7 @@ const CH4_POOL = [
    "label": "المفتاح الرئيسي (Primary Key)"
   }
  },
- {
+ {book:3, 
   "origin": "bank",
   "type": "mcq",
   "question": "يقوم المفتاح الرئيسي بتمييز:",
@@ -154,7 +154,7 @@ const CH4_POOL = [
    "label": "الربط بين جدولين"
   }
  },
- {
+ {book:4, 
   "origin": "bank",
   "type": "mcq",
   "question": "يعتمد النموذج العلائقي (الترابطي) على مفهوم:",
@@ -686,6 +686,45 @@ const CH4_POOL = [
   "ref": {
    "url": "chapters/chapter-4-lesson.html#c4-rea-notes",
    "label": "علاقة الوكيل بالحدث"
+  }
+ },
+ {book:1, 
+  "origin": "bank",
+  "type": "tf",
+  "question": "يتم تصنيف الكيانات في النموذج REA إلى: الموارد والأحداث والوكلاء.",
+  "explanation": "صح: REA = Resources, Events, Agents.",
+  "answer": true,
+  "ref": {
+   "url": "chapters/chapter-4-lesson.html#c4-rea",
+   "label": "نموذج REA"
+  }
+ },
+ {book:2, 
+  "origin": "bank",
+  "type": "tf",
+  "question": "يتم في التصميم المنطقي لقاعدة البيانات تمثيل الواقع الفعلي على شكل تراكيب بيانات شكلية.",
+  "explanation": "صح: التصميم المنطقي بيحوّل واقع العمل لنموذج بيانات (تراكيب شكلية)، وبعدين التصميم الفيزيائي بيحوّلها لملفات بلغة DDL.",
+  "answer": true,
+  "ref": {
+   "url": "chapters/chapter-4-lesson.html#c4-erd",
+   "label": "التصميم ونموذج الكيان-العلاقة"
+  }
+ },
+ {book:5, 
+  "origin": "bank",
+  "type": "mcq",
+  "question": "يتكون النموذج REA من:",
+  "explanation": "REA = الموارد + الأحداث + الوكلاء.",
+  "options": [
+   "الموارد",
+   "الأحداث",
+   "الوكلاء",
+   "كل ما سبق"
+  ],
+  "answerIndex": 3,
+  "ref": {
+   "url": "chapters/chapter-4-lesson.html#c4-rea",
+   "label": "نموذج REA"
   }
  }
 ];

@@ -9,4 +9,6 @@ const FINAL_POOL = [
   ...CH8_POOL,
   ...CH9_POOL,
   ...CH10_POOL,
+  ...CH11_POOL,
+  ...CH12_POOL,
 ];

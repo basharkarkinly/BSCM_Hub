@@ -300,5 +300,150 @@ const CH3_POOL = [
    "url": "chapters/chapter-3-lesson.html#mbo-drucker",
    "label": "بيتر دركر"
   }
+ },
+ {
+  "origin": "bank",
+  "type": "tf",
+  "question": "تقوم سياسة المنظمات اليابانية على أساس التعجل في الترقية.",
+  "explanation": "خطأ: على أساس عدم التعجل بالترقية؛ الموظف العادي بيترقى لمساعد رئيس قسم بمدة ما بتقل عن 8 سنين.",
+  "answer": false,
+  "ref": {
+   "url": "chapters/chapter-3-lesson.html#japanese",
+   "label": "الإدارة اليابانية"
+  }
+ },
+ {
+  "origin": "bank",
+  "type": "tf",
+  "question": "إن فلسفة الإدارة بالأهداف حول القيادة تختلف عنها في ظل النظريات والممارسات الإدارية الأخرى.",
+  "explanation": "صحيح: القائد بالإدارة بالأهداف عضو بفريق متكامل وبيقود بالمشاركة.",
+  "answer": true,
+  "ref": {
+   "url": "chapters/chapter-3-lesson.html#mbo-drucker",
+   "label": "دعائم الإدارة بالأهداف"
+  }
+ },
+ {
+  "origin": "bank",
+  "type": "tf",
+  "question": "تؤمن الإدارة اليابانية بأن التخصص الدقيق في مسار وظيفي معين يقلل من الولاء التنظيمي.",
+  "explanation": "صحيح، ولهيك بتعتمد عدم التخصص والتناوب الوظيفي.",
+  "answer": true,
+  "ref": {
+   "url": "chapters/chapter-3-lesson.html#japanese",
+   "label": "الإدارة اليابانية"
+  }
+ },
+ {
+  "origin": "bank",
+  "type": "mcq",
+  "question": "تستند فلسفة الإدارة بالأهداف على مجموعة من الدعائم والقيم والتي من أهمها:",
+  "explanation": "المشاركة من دعائم الإدارة بالأهداف؛ الوظيفة مدى الحياة وعدم التخصص من خصائص الإدارة اليابانية.",
+  "options": [
+   "المشاركة",
+   "الوظيفة مدى الحياة",
+   "عدم التخصص في المهنة",
+   "لا شيء مما سبق"
+  ],
+  "answerIndex": 0,
+  "ref": {
+   "url": "chapters/chapter-3-lesson.html#mbo-drucker",
+   "label": "دعائم الإدارة بالأهداف"
+  }
+ },
+ {
+  "origin": "bank",
+  "type": "tf",
+  "question": "تُعد الإدارة التي تعتنق نظرية X هي الإدارة المؤهلة لتطبيق أسلوب الإدارة بالأهداف.",
+  "explanation": "خطأ: الإدارة اللي بتعتنق نظرية Y هي المؤهلة، لأنو الأسلوب بيتطلب انضباط وتحفيز ذاتي وقبول تطوعي للمسؤولية.",
+  "answer": false,
+  "ref": {
+   "url": "chapters/chapter-3-lesson.html#mbo-drucker",
+   "label": "دعائم الإدارة بالأهداف"
+  }
+ },
+ {
+  "origin": "bank",
+  "type": "tf",
+  "question": "يعد الفرد هو الوحدة الأساسية في تنظيم الشركات اليابانية وليس فريق العمل.",
+  "explanation": "خطأ: فريق العمل هو الوحدة الأساسية مش الفرد.",
+  "answer": false,
+  "ref": {
+   "url": "chapters/chapter-3-lesson.html#japanese",
+   "label": "الإدارة اليابانية"
+  }
+ },
+ {
+  "origin": "bank",
+  "type": "tf",
+  "question": "القيادة الإدارية في اليابان جماعية وليست فردية، والأفكار تنطلق من أسفل إلى أعلى.",
+  "explanation": "صحيح حسب المقرر.",
+  "answer": true,
+  "ref": {
+   "url": "chapters/chapter-3-lesson.html#japanese",
+   "label": "الإدارة اليابانية"
+  }
+ },
+ {
+  "origin": "bank",
+  "type": "mcq",
+  "question": "نظرية Z التي قدمها وليم أوتشي هي:",
+  "explanation": "نظرية Z (1981) توفيقية بين النموذجين.",
+  "options": [
+   "نظرية أمريكية خالصة",
+   "نظرية يابانية خالصة",
+   "نظرية توفيقية بين النموذج الأمريكي والنموذج الياباني",
+   "نظرية في الحوافز المادية"
+  ],
+  "answerIndex": 2,
+  "ref": {
+   "url": "chapters/chapter-3-lesson.html#japanese",
+   "label": "نظرية Z"
+  }
+ },
+ {
+  "origin": "bank",
+  "type": "mcq",
+  "question": "في نظرية Z يكون اتخاذ القرار:",
+  "explanation": "نظرية Z: قرار بالمشاركة والإجماع مع مسؤولية فردية.",
+  "options": [
+   "فردياً",
+   "بالمشاركة والإجماع",
+   "مركزياً بالإدارة العليا فقط",
+   "جماعياً دون مسؤولية فردية"
+  ],
+  "answerIndex": 1,
+  "ref": {
+   "url": "chapters/chapter-3-lesson.html#japanese",
+   "label": "نظرية Z"
+  }
+ },
+ {
+  "origin": "bank",
+  "type": "mcq",
+  "question": "تعتمد الإدارة اليابانية في الرقابة على:",
+  "explanation": "الإدارة اليابانية بتعتمد الرقابة الذاتية، وهاد بيعكس ثقة الرؤساء بمرؤوسيهم.",
+  "options": [
+   "الرقابة الخارجية المباشرة من الرؤساء",
+   "الرقابة الذاتية (الضمنية)",
+   "الرقابة المالية فقط",
+   "رقابة الجهات الحكومية"
+  ],
+  "answerIndex": 1,
+  "ref": {
+   "url": "chapters/chapter-3-lesson.html#japanese",
+   "label": "الإدارة اليابانية"
+  }
+ },
+ {
+  "origin": "bank",
+  "type": "tf",
+  "question": "يعتبر الهدف في فلسفة الإدارة بالأهداف بمثابة الرباط النفسي الذي يجمع الأفراد ويوحد جهودهم.",
+  "explanation": "صحيح حسب المقرر.",
+  "answer": true,
+  "ref": {
+   "url": "chapters/chapter-3-lesson.html#mbo-drucker",
+   "label": "دعائم الإدارة بالأهداف"
+  }
  }
 ];

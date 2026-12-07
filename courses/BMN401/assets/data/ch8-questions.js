@@ -354,5 +354,161 @@ const CH8_POOL = [
    "url": "chapters/chapter-8-lesson.html#communication",
    "label": "الاتصال"
   }
+ },
+ {
+  "origin": "bank",
+  "type": "tf",
+  "question": "إن مبدأ وحدة الرئاسة هو مبدأ عملية التوجيه، وهذا المبدأ ينادي بأن التوجيه الفعال يتوقف على تجانس أهداف النشاط الفردي مع أهداف النشاط الجماعي لخلق الرضا والوفاء والانتماء والولاء.",
+  "explanation": "خطأ: الشق التاني هو مبدأ تجانس الأهداف (مبدأ غرض التوجيه). وحدة الرئاسة بتعني إنو يكون للمرؤوس رئيس واحد.",
+  "answer": false,
+  "ref": {
+   "url": "chapters/chapter-8-lesson.html#directing-definition-principles",
+   "label": "مبادئ التوجيه"
+  }
+ },
+ {
+  "origin": "bank",
+  "type": "tf",
+  "question": "يشبه القائد الأوتوقراطي القائد الديكتاتوري من حيث مركزية السلطة وعدم فسح المجال أمام المرؤوسين في المشاركة بعملية القيادة.",
+  "explanation": "صحيح، بس الأوتوقراطي متابع وفعال وبيحط إنجاز العمل بالمقدمة.",
+  "answer": true,
+  "ref": {
+   "url": "chapters/chapter-8-lesson.html#leadership-definition-styles",
+   "label": "أنماط القيادة"
+  }
+ },
+ {
+  "origin": "bank",
+  "type": "tf",
+  "question": "تعمل القيادة الخدماتية من أجل إنجاز حاجات وأهداف العاملين فقط.",
+  "explanation": "خطأ: بتشتغل لإنجاز حاجات وأهداف العاملين وكمان لتحقيق أهداف المنظمة ورسالتها.",
+  "answer": false,
+  "ref": {
+   "url": "chapters/chapter-8-lesson.html#leader-vs-manager",
+   "label": "القيادة الخدماتية"
+  }
+ },
+ {
+  "origin": "bank",
+  "type": "tf",
+  "question": "ليس كل مدير أو رئيس يشغل مركزاً رئاسياً سيصبح قائداً، والمركز الرسمي وحده لا يجعل المدير قائداً.",
+  "explanation": "صحيح حسب المقرر.",
+  "answer": true,
+  "ref": {
+   "url": "chapters/chapter-8-lesson.html#leader-vs-manager",
+   "label": "القائد والمدير"
+  }
+ },
+ {
+  "origin": "bank",
+  "type": "mcq",
+  "question": "يقوم أسلوب القيادة الحرة الطليقة على:",
+  "explanation": "الحرة الطليقة: حرية كاملة مع أدنى تدخل من القائد.",
+  "options": [
+   "عدم فسح المجال أمام المرؤوسين في المشاركة بعملية القيادة",
+   "الثقة المتبادلة بين الرئيس والمرؤوس",
+   "العلاقات الإنسانية والمشاركة في اتخاذ القرارات",
+   "إعطاء الحرية الكاملة للمرؤوسين في تحديد المهمات والأنشطة"
+  ],
+  "answerIndex": 3,
+  "ref": {
+   "url": "chapters/chapter-8-lesson.html#leadership-definition-styles",
+   "label": "أنماط القيادة"
+  }
+ },
+ {
+  "origin": "bank",
+  "type": "mcq",
+  "question": "إن مستوى أداء الفرد يتوقف على تفاعل عاملين أساسيين وهما:",
+  "explanation": "الأداء = تفاعل قدرات الفرد ومهاراته مع الدافعية للعمل.",
+  "options": [
+   "المرونة",
+   "الدافعية للعمل",
+   "قدرات الفرد ومهاراته",
+   "الجواب الثاني والثالث"
+  ],
+  "answerIndex": 3,
+  "ref": {
+   "url": "chapters/chapter-8-lesson.html#motivation",
+   "label": "التحفيز"
+  }
+ },
+ {
+  "origin": "bank",
+  "type": "mcq",
+  "question": "عناصر عملية الاتصال حسب المقرر:",
+  "explanation": "العناصر الخمسة: المرسل، الرسالة، المستقبل، الوسيلة، والتغذية الراجعة.",
+  "options": [
+   "المرسل، الرسالة، المستقبل، الوسيلة، التغذية الراجعة",
+   "المرسل، المستقبل، الهدف فقط",
+   "الرسالة والوسيلة فقط",
+   "المرسل، القائد، المدير، المرؤوس"
+  ],
+  "answerIndex": 0,
+  "ref": {
+   "url": "chapters/chapter-8-lesson.html#communication",
+   "label": "عناصر الاتصال"
+  }
+ },
+ {
+  "origin": "bank",
+  "type": "tf",
+  "question": "من مزايا الاتصال الكتابي إمكانية الاحتفاظ بالمعلومات والرجوع إليها وحمايتها من التحريف.",
+  "explanation": "صحيح، وعيوبو البطء وتراكم الأوراق واحتمال الفهم الخاطئ.",
+  "answer": true,
+  "ref": {
+   "url": "chapters/chapter-8-lesson.html#communication",
+   "label": "طرائق الاتصال"
+  }
+ },
+ {
+  "origin": "bank",
+  "type": "tf",
+  "question": "يُعد الحافز قوى داخلية تحرك الفرد، بينما الدافعية شيء خارجي تقدمه المنظمة.",
+  "explanation": "خطأ: العكس؛ الدافعية قوى داخلية، والحافز شي خارجي بتقدمو المنظمة وبيخفف الحاجة.",
+  "answer": false,
+  "ref": {
+   "url": "chapters/chapter-8-lesson.html#motivation",
+   "label": "التحفيز"
+  }
+ },
+ {
+  "origin": "bank",
+  "type": "tf",
+  "question": "أهم صفة للقادة في المستوى الخامس للقيادة هي التواضع وعدم وجود مشاعر الأنانية.",
+  "explanation": "صحيح، وهاد بيناقض نظرية القائد العظيم.",
+  "answer": true,
+  "ref": {
+   "url": "chapters/chapter-8-lesson.html#leader-vs-manager",
+   "label": "القيادة ببيئة العمل الجديدة"
+  }
+ },
+ {
+  "origin": "bank",
+  "type": "mcq",
+  "question": "من المهارات القيادية الأساسية الخمس:",
+  "explanation": "المهارات الخمس: التمكين، الحدس، فهم الذات، التبصر، والتوفيق بين القيم.",
+  "options": [
+   "التمكين",
+   "الحدس أو البديهة",
+   "التبصر/الرؤية",
+   "كل ما سبق"
+  ],
+  "answerIndex": 3,
+  "ref": {
+   "url": "chapters/chapter-8-lesson.html#leader-vs-manager",
+   "label": "المهارات القيادية"
+  }
+ },
+ {
+  "origin": "bank",
+  "type": "tf",
+  "question": "يرى جون كوتر أن الإدارة تعنى بالتكيف والتعامل مع التغيير، بينما القيادة تعنى بالتعامل مع التعقيد.",
+  "explanation": "خطأ: العكس؛ الإدارة بتتعامل مع التعقيد، والقيادة مع التغيير.",
+  "answer": false,
+  "ref": {
+   "url": "chapters/chapter-8-lesson.html#leader-vs-manager",
+   "label": "القائد والمدير"
+  }
  }
 ];

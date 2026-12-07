@@ -13,6 +13,8 @@ const COURSE_CHAPTERS = [
   {num:8, key:"ch8", title:"التوجيه والقيادة والتحفيز والاتصال", href:"chapters/chapter-8-lesson.html"},
   {num:9, key:"ch9", title:"الرقابة", href:"chapters/chapter-9-lesson.html"},
   {num:10, key:"ch10", title:"اتخاذ القرار", href:"chapters/chapter-10-lesson.html"},
+  {num:11, key:"ch11", title:"الوظائف الفنية في المنظمة (الجزء 1)", href:"chapters/chapter-11-lesson.html"},
+  {num:12, key:"ch12", title:"الوظائف الفنية في المنظمة (الجزء 2)", href:"chapters/chapter-12-lesson.html"},
 ];
 
 /* صفحات مساعدة تظهر بالقائمة الجانبية تحت الفصول (تنضاف لما تنبني) */

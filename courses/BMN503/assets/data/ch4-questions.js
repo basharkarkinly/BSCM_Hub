@@ -327,7 +327,8 @@ const CH4_POOL = [
   "ref": {
    "url": "chapters/chapter-4-lesson.html#types",
    "label": "أنواع الاستراتيجيات"
-  }
+  },
+  "book": 1
  },
  {
   "origin": "bank",
@@ -338,7 +339,8 @@ const CH4_POOL = [
   "ref": {
    "url": "chapters/chapter-4-lesson.html#types",
    "label": "أنواع الاستراتيجيات"
-  }
+  },
+  "book": 2
  },
  {
   "origin": "bank",
@@ -349,7 +351,8 @@ const CH4_POOL = [
   "ref": {
    "url": "chapters/chapter-4-lesson.html#miles-snow",
    "label": "مايلز وسنو"
-  }
+  },
+  "book": 3
  },
  {
   "origin": "bank",
@@ -360,7 +363,8 @@ const CH4_POOL = [
   "ref": {
    "url": "chapters/chapter-4-lesson.html#miles-snow",
    "label": "مايلز وسنو"
-  }
+  },
+  "book": 4
  },
  {
   "origin": "bank",
@@ -377,7 +381,8 @@ const CH4_POOL = [
   "ref": {
    "url": "chapters/chapter-4-lesson.html#types",
    "label": "أنواع الاستراتيجيات"
-  }
+  },
+  "book": 5
  },
  {
   "origin": "bank",
@@ -394,7 +399,8 @@ const CH4_POOL = [
   "ref": {
    "url": "chapters/chapter-4-lesson.html#miles-snow",
    "label": "مايلز وسنو"
-  }
+  },
+  "book": 6
  },
  {
   "origin": "bank",

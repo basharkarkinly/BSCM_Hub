@@ -473,5 +473,10 @@ const CH6_POOL = [
    "url": "chapters/chapter-6-lesson.html#jsc",
    "label": "شيوع الشركات المساهمة"
   }
- }
+ },
+  /* ===== أسئلة الكتاب (آخر الفصل) ===== */
+  {book:1, "origin": "bank", "type": "tf", "question": "في حال عدم وجود رصيد لحساب اكتتابات محصّلة بالزيادة يتوجب على المساهمين سداد كامل قيمة الأقساط اللاحقة.", "answer": true, "explanation": "صح.", "ref": {"url": "chapters/chapter-6-lesson.html#subscription", "label": "الاكتتاب"}},
+  {book:2, "origin": "bank", "type": "tf", "question": "لا يمكن استخدام رصيد حساب اكتتابات محصّلة بالزيادة لسداد الأقساط اللاحقة.", "answer": false, "explanation": "خطأ: فيك تستخدمه لسداد الأقساط اللاحقة.", "ref": {"url": "chapters/chapter-6-lesson.html#subscription", "label": "الاكتتاب"}},
+  {book:3, "origin": "bank", "type": "tf", "question": "يتم إقفال جميع الحسابات التي يتم فتحها عند تأسيس الشركة المساهمة بما فيها حساب البنك.", "answer": false, "explanation": "خطأ: حساب البنك ما بينقفل، بيضل رصيده بالميزانية.", "ref": {"url": "chapters/chapter-6-lesson.html#issuance", "label": "إصدار الأسهم"}},
+  {book:4, "origin": "bank", "type": "tf", "question": "يمكن للشركة المساهمة متابعة التأسيس في حال تم الاكتتاب بأقل من الأسهم المُصدرة.", "answer": true, "explanation": "صح حسب المقرر.", "ref": {"url": "chapters/chapter-6-lesson.html#subscription", "label": "الاكتتاب"}}
 ];

@@ -443,5 +443,14 @@ const CH5_POOL = [
    "url": "chapters/chapter-5-lesson.html#liquidation",
    "label": "أولى خطوات التصفية"
   }
- }
+ },
+  /* ===== أسئلة الكتاب (آخر الفصل) ===== */
+  {book:1, "origin": "bank", "type": "tf", "question": "قرض الشريك المتضامن له الأولوية في السداد قبل سداد الدائنين.", "answer": false, "explanation": "خطأ: قروض الشركاء آخر أولوية بعد الديون للغير.", "ref": {"url": "chapters/chapter-5-lesson.html#priority", "label": "أولوية سداد الالتزامات"}},
+  {book:2, "origin": "bank", "type": "tf", "question": "إذا لم يتفق الشركاء على تعيين المصفي أو انقضت الشركة بحكم قضائي يقوم الدائنون بتعيين المصفي وتحديد أجره.", "answer": false, "explanation": "خطأ: المحكمة هي اللي بتعيّن المصفي وبتحدد أجره.", "ref": {"url": "chapters/chapter-5-lesson.html#methods", "label": "طرق التصفية"}},
+  {book:3, "origin": "bank", "type": "tf", "question": "في حال الاتفاق على تصفية الشركة تقفل قروض الشركاء وحساباتهم الجارية في حساب رأس مال الشركاء.", "answer": true, "explanation": "صح.", "ref": {"url": "chapters/chapter-5-lesson.html#liquidation", "label": "حساب التصفية"}},
+  {book:4, "origin": "bank", "type": "tf", "question": "تقفل الخسائر المدورة وغير الموزعة في تاريخ التصفية في حساب التصفية.", "answer": false, "explanation": "خطأ: بتنقفل برؤوس أموال الشركاء بنسبة توزيع الأرباح والخسائر.", "ref": {"url": "chapters/chapter-5-lesson.html#liquidation", "label": "حساب التصفية"}},
+  {book:5, "origin": "bank", "type": "tf", "question": "إذا كانت نتيجة التصفية خسارة تتعدى حقوق أحد الشركاء وكان معسراً، يتوجب عليه سداد الرصيد المدين لحصته من أمواله الخاصة.", "answer": false, "explanation": "خطأ: هاد حكم الشريك الموسر. المعسر ما بيقدر يدفع، فرصيده المدين بيتوزع على الباقين.", "ref": {"url": "chapters/chapter-5-lesson.html#liquidation", "label": "حساب التصفية"}},
+  {book:6, "origin": "bank", "type": "tf", "question": "إذا كانت نتيجة التصفية خسارة تتعدى حقوق أحد الشركاء وكان موسراً، يتوجب عليه سداد الرصيد المدين لحصته من أمواله الخاصة حتى يتمكن المصفي من سداد باقي حقوق الشركاء.", "answer": true, "explanation": "صح.", "ref": {"url": "chapters/chapter-5-lesson.html#liquidation", "label": "حساب التصفية"}},
+  {book:7, "origin": "bank", "type": "tf", "question": "إذا كانت نتيجة التصفية خسارة تتعدى حقوق أحد الشركاء وكان معسراً، يتم توزيع الرصيد المدين لحصته على الشركاء الباقين بنسبة توزيع الأرباح والخسائر.", "answer": true, "explanation": "صح.", "ref": {"url": "chapters/chapter-5-lesson.html#liquidation", "label": "حساب التصفية"}},
+  {book:8, "origin": "bank", "type": "tf", "question": "تعتبر نتيجة التصفية ربحاً إذا كانت النقدية المتبقية بعد تحصيل الديون وبيع الأصول وسداد الالتزامات أكبر من حقوق الشركاء.", "answer": true, "explanation": "صح.", "ref": {"url": "chapters/chapter-5-lesson.html#liquidation", "label": "حساب التصفية"}}
 ];

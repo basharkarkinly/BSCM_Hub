@@ -19,7 +19,7 @@ const CH5_POOL = [
    "label": "تابع الإنتاج كوب-دوغلاس ودرجة التجانس"
   }
  },
- {
+ {book:23, 
   "origin": "bank",
   "type": "mcq",
   "question": "يُحسب معدل النمو \\(r\\) لناتج محلي من الشكل \\(G=A\\,e^{r t}\\) بين اللحظة الحالية واللحظة \\(t\\) كما يلي:",
@@ -37,8 +37,7 @@ const CH5_POOL = [
    "label": "النمو الاقتصادي بالشكل الأسي"
   }
  },
- {
-  "origin": "bank",
+ {book:1, "origin": "bank",
   "type": "tf",
   "question": "ناتج الصيغة \\(M=2^5\\) يساوي 32.",
   "answer": true,
@@ -48,8 +47,7 @@ const CH5_POOL = [
    "label": "قواعد الأسس"
   }
  },
- {
-  "origin": "bank",
+ {book:2, "origin": "bank",
   "type": "tf",
   "question": "ناتج الصيغة \\(M=2^{-2}\\) يساوي \\(\\frac14\\).",
   "answer": true,
@@ -59,8 +57,7 @@ const CH5_POOL = [
    "label": "قواعد الأسس"
   }
  },
- {
-  "origin": "bank",
+ {book:4, "origin": "bank",
   "type": "tf",
   "question": "الجذر التربيعي للعدد \\(-4\\): \\((-4)^{\\frac12}\\) يساوي \\(+2\\) أو \\(-2\\).",
   "answer": false,
@@ -70,8 +67,7 @@ const CH5_POOL = [
    "label": "قواعد الأسس"
   }
  },
- {
-  "origin": "bank",
+ {book:7, "origin": "bank",
   "type": "tf",
   "question": "التعبير الأسي \\(4^2=16\\) يكافئ التعبير اللوغاريتمي \\(\\log_4 16=2\\).",
   "answer": true,
@@ -81,8 +77,7 @@ const CH5_POOL = [
    "label": "اللوغاريتم وخواصه"
   }
  },
- {
-  "origin": "bank",
+ {book:8, "origin": "bank",
   "type": "tf",
   "question": "ناتج العملية \\(\\log_4(2)=n\\) يؤدي إلى \\(n=2\\).",
   "answer": false,
@@ -103,8 +98,7 @@ const CH5_POOL = [
    "label": "اللوغاريتم وخواصه"
   }
  },
- {
-  "origin": "bank",
+ {book:10, "origin": "bank",
   "type": "tf",
   "question": "لوغاريتم العدد 64 للأساس 4 يساوي 4.",
   "answer": false,
@@ -114,8 +108,7 @@ const CH5_POOL = [
    "label": "اللوغاريتم وخواصه"
   }
  },
- {
-  "origin": "bank",
+ {book:12, "origin": "bank",
   "type": "tf",
   "question": "الصيغة \\(\\log x+\\log y-\\log z\\) تكافئ الصيغة \\(\\log\\frac{xy}z\\).",
   "answer": true,
@@ -136,8 +129,7 @@ const CH5_POOL = [
    "label": "اللوغاريتم وخواصه"
   }
  },
- {
-  "origin": "bank",
+ {book:15, "origin": "bank",
   "type": "tf",
   "question": "اللوغاريتم العشري لعدد سالب غير معرّف، لكن اللوغاريتم الطبيعي لعدد سالب دوماً معرّف.",
   "answer": false,
@@ -147,7 +139,7 @@ const CH5_POOL = [
    "label": "اللوغاريتم وخواصه"
   }
  },
- {
+ {book:16, 
   "origin": "bank",
   "type": "mcq",
   "question": "الصيغة اللوغاريتمية \\(M=4\\ln x-3\\ln y+5\\ln z\\) تكافئ:",
@@ -165,8 +157,7 @@ const CH5_POOL = [
    "label": "اللوغاريتم وخواصه"
   }
  },
- {
-  "origin": "bank",
+ {book:19, "origin": "bank",
   "type": "mcq",
   "question": "لوغاريتم العدد 125 للأساس 5، أي \\(\\log_5125\\) هو:",
   "options": [
@@ -201,7 +192,7 @@ const CH5_POOL = [
    "label": "قواعد الأسس"
   }
  },
- {
+ {book:18, 
   "origin": "bank",
   "type": "mcq",
   "question": "حل المعادلة \\(18e^{-3x}=2e^{-5x}\\) هو:",
@@ -219,8 +210,7 @@ const CH5_POOL = [
    "label": "النمو الاقتصادي بالشكل الأسي"
   }
  },
- {
-  "origin": "bank",
+ {book:22, "origin": "bank",
   "type": "mcq",
   "question": "يمكن إعادة كتابة صيغة الناتج المحلي الإجمالي \\(GNP=A\\,e^{r t}\\) بشكل لوغاريتمي كما يلي:",
   "options": [
@@ -272,5 +262,17 @@ const CH5_POOL = [
    "url": "chapters/chapter-5-lesson.html#cobb",
    "label": "تابع الإنتاج كوب-دوغلاس ودرجة التجانس"
   }
- }
+ },
+  /* ===== أسئلة الكتاب (آخر الفصل) ===== */
+  {book:3, "origin": "bank", "type": "tf", "question": "الصيغة الأسية \\(M=a^{-n}\\) تكافئ \\(M=\\frac1{a^n}\\).", "answer": true, "explanation": "صح.", "ref": {"url": "chapters/chapter-5-lesson.html#powers", "label": "القوى والأسس"}},
+  {book:5, "origin": "bank", "type": "tf", "question": "حاصل القسمة \\(\\frac{a^n}{a^m}\\) يساوي \\(a^{n-m}\\).", "answer": true, "explanation": "صح.", "ref": {"url": "chapters/chapter-5-lesson.html#powers", "label": "القوى والأسس"}},
+  {book:6, "origin": "bank", "type": "tf", "question": "يُقصد بالتعبير الرياضي \\(\\log_a M=n\\) أن لوغاريتم العدد \\(M\\) للأساس \\(a\\) يساوي \\(n\\).", "answer": true, "explanation": "صح، ويكافئ \\(a^n=M\\).", "ref": {"url": "chapters/chapter-5-lesson.html#logs", "label": "اللوغاريتمات"}},
+  {book:9, "origin": "bank", "type": "tf", "question": "ناتج العملية \\(\\log_5\\frac15=n\\) يؤدي إلى \\(n=-1\\).", "answer": true, "explanation": "صح: \\(5^{-1}=\\frac15\\).", "ref": {"url": "chapters/chapter-5-lesson.html#logs", "label": "اللوغاريتمات"}},
+  {book:11, "origin": "bank", "type": "tf", "question": "لوغاريتم جداء عددين \\(x\\) و \\(y\\) يُعطى بالصيغة \\(\\log(x\\cdot y)=\\log x+\\log y\\).", "answer": true, "explanation": "صح.", "ref": {"url": "chapters/chapter-5-lesson.html#logs", "label": "اللوغاريتمات"}},
+  {"origin": "bank", "type": "tf", "question": "الصيغة \\(\\log x+\\log y-\\log z\\) تكافئ الصيغة \\(\\log\\frac{x\\,y}{z}\\).", "answer": true, "explanation": "صح.", "ref": {"url": "chapters/chapter-5-lesson.html#logs", "label": "اللوغاريتمات"}},
+  {book:13, "origin": "bank", "type": "tf", "question": "قيمة \\(n\\) التي تحقق الصيغة \\(10^n=\\frac1{10}\\) تساوي 1.", "answer": false, "explanation": "خطأ: \\(n=-1\\).", "ref": {"url": "chapters/chapter-5-lesson.html#logs", "label": "اللوغاريتمات"}},
+  {book:14, "origin": "bank", "type": "tf", "question": "الصيغة \\(5^x=2\\cdot3^x\\) تكافئ الصيغة \\(x\\,[\\ln5-\\ln3]=\\ln2\\).", "answer": true, "explanation": "صح: \\(x\\ln5=\\ln2+x\\ln3\\).", "ref": {"url": "chapters/chapter-5-lesson.html#logs", "label": "اللوغاريتمات"}},
+  {book:17, "origin": "bank", "type": "mcq", "question": "يمكن إعادة كتابة الصيغة \\(y=a\\,e^{bx}\\) بالشكل اللوغاريتمي كما يلي:", "options": ["\\(y=\\ln(a\\,b\\,x)\\)", "\\(y=\\ln\\frac{a\\,x}{b}\\)", "\\(\\ln y=\\ln a+b\\,x\\)", "جميع الأجوبة السابقة خاطئة"], "answerIndex": 2, "explanation": "منآخد \\(\\ln\\) للطرفين: \\(\\ln y=\\ln a+bx\\). (بالكتاب مكتوبة بالمتغير \\(x\\) بالطرفين.)", "ref": {"url": "chapters/chapter-5-lesson.html#logs", "label": "اللوغاريتمات"}},
+  {book:20, "origin": "bank", "type": "mcq", "question": "ناتج الصيغة \\(M=\\frac{4^7}{4^5}\\) يساوي:", "options": ["\\(M=2\\)", "\\(M=12\\)", "\\(M=16\\)", "جميع الأجوبة السابقة خاطئة"], "answerIndex": 2, "explanation": "\\(4^{7-5}=4^2=16\\).", "ref": {"url": "chapters/chapter-5-lesson.html#powers", "label": "القوى والأسس"}},
+  {book:21, "origin": "bank", "type": "mcq", "question": "ناتج الصيغة \\(M=\\left(\\frac{-4}{5}\\right)^2\\) يساوي:", "options": ["\\(\\frac{16}{25}\\)", "1", "25", "جميع الأجوبة السابقة خاطئة"], "answerIndex": 0, "explanation": "المربع بيلغي الإشارة: \\(\\frac{16}{25}\\).", "ref": {"url": "chapters/chapter-5-lesson.html#powers", "label": "القوى والأسس"}}
 ];

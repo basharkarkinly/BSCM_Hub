@@ -1,8 +1,7 @@
 /* بنك أسئلة الفصل 3 — GMA403 الرياضيات الاقتصادية والإدارية.
    origin:"bank" = من أسئلة الدورات أو أسئلة المقرر (الإجابة محقّقة من المقرر وبالحساب)، origin:"gen" = مكتوب من محتوى المقرر والملخص. */
 const CH3_POOL = [
- {
-  "origin": "bank",
+ {book:2, "origin": "bank",
   "type": "tf",
   "question": "ضرب طرفي المتراجحة بعدد حقيقي لا يغير اتجاه المتراجحة.",
   "answer": false,
@@ -48,8 +47,7 @@ const CH3_POOL = [
    "label": "حل متراجحة بمتغير وحيد"
   }
  },
- {
-  "origin": "bank",
+ {book:3, "origin": "bank",
   "type": "tf",
   "question": "قلب طرفي المتراجحة لا يُغير اتجاه المتراجحة.",
   "answer": false,
@@ -59,7 +57,7 @@ const CH3_POOL = [
    "label": "خواص المتراجحات"
   }
  },
- {
+ {book:14, 
   "origin": "bank",
   "type": "mcq",
   "question": "حلول المتراجحة \\(x^2\\gt0\\) هي:",
@@ -77,8 +75,7 @@ const CH3_POOL = [
    "label": "حل متراجحة بمتغير وحيد"
   }
  },
- {
-  "origin": "bank",
+ {book:10, "origin": "bank",
   "type": "tf",
   "question": "يمكن عبر التمثيل البياني إيجاد حلول جميع أنواع المتراجحات مهما كان عدد متغيراتها.",
   "answer": false,
@@ -88,8 +85,7 @@ const CH3_POOL = [
    "label": "جملة متراجحات بمتغيرين"
   }
  },
- {
-  "origin": "bank",
+ {book:1, "origin": "bank",
   "type": "tf",
   "question": "ضرب طرفي المتراجحة بعدد حقيقي موجب تماماً لا يغير اتجاه المتراجحة.",
   "answer": true,
@@ -99,8 +95,7 @@ const CH3_POOL = [
    "label": "خواص المتراجحات"
   }
  },
- {
-  "origin": "bank",
+ {book:4, "origin": "bank",
   "type": "tf",
   "question": "جمع متراجحتين من نفس الاتجاه يعطي متراجحة جديدة لها نفس الاتجاه.",
   "answer": true,
@@ -110,8 +105,7 @@ const CH3_POOL = [
    "label": "خواص المتراجحات"
   }
  },
- {
-  "origin": "bank",
+ {book:7, "origin": "bank",
   "type": "tf",
   "question": "المتراجحة \\(2x^2+5\\gt0\\) هي محققة دوماً.",
   "answer": true,
@@ -132,7 +126,7 @@ const CH3_POOL = [
    "label": "حل متراجحة بمتغير وحيد"
   }
  },
- {
+ {book:11, 
   "origin": "bank",
   "type": "mcq",
   "question": "إن ضرب طرفي المتراجحة بعدد حقيقي \\(c\\) يؤدي إلى:",
@@ -150,7 +144,7 @@ const CH3_POOL = [
    "label": "خواص المتراجحات"
   }
  },
- {
+ {book:12, 
   "origin": "bank",
   "type": "mcq",
   "question": "إن إضافة عدد حقيقي \\(c\\) إلى طرفي المتراجحة يؤدي إلى:",
@@ -168,7 +162,7 @@ const CH3_POOL = [
    "label": "خواص المتراجحات"
   }
  },
- {
+ {book:13, 
   "origin": "bank",
   "type": "mcq",
   "question": "حلول المتراجحة \\(2x-3\\gt x+5\\) هي:",
@@ -186,7 +180,7 @@ const CH3_POOL = [
    "label": "حل متراجحة بمتغير وحيد"
   }
  },
- {
+ {book:16, 
   "origin": "bank",
   "type": "mcq",
   "question": "لدينا المتراجحة \\(x^2+x\\gt20\\)، فإن القيمة \\(x=4\\):",
@@ -204,7 +198,7 @@ const CH3_POOL = [
    "label": "حل متراجحة بمتغير وحيد"
   }
  },
- {
+ {book:17, 
   "origin": "bank",
   "type": "mcq",
   "question": "لدينا المتراجحة \\(\\frac{x^2-9x}{2x+1}\\lt0\\)، فإن القيمة \\(x=1\\):",
@@ -268,5 +262,13 @@ const CH3_POOL = [
    "url": "chapters/chapter-3-lesson.html#lp",
    "label": "البرمجة الخطية"
   }
- }
+ },
+  /* ===== أسئلة الكتاب (آخر الفصل) ===== */
+  {book:5, "origin": "bank", "type": "tf", "question": "ضرب متراجحتين من نفس الاتجاه يعطي متراجحة جديدة لها نفس الاتجاه.", "answer": false, "explanation": "خطأ: هالشي مضمون بس للجمع. الضرب ما بيصح بشكل عام (إلا إذا كل الأطراف موجبة).", "ref": {"url": "chapters/chapter-3-lesson.html#props", "label": "خصائص المتراجحات"}},
+  {book:6, "origin": "bank", "type": "tf", "question": "حل متراجحة يعني إيجاد قيم متغيراتها التي لا تحقق المتراجحة.", "answer": false, "explanation": "خطأ: الحل = القيم اللي بتحققها.", "ref": {"url": "chapters/chapter-3-lesson.html#props", "label": "خصائص المتراجحات"}},
+  {book:8, "origin": "bank", "type": "tf", "question": "حل المتراجحة \\(3x-12<0\\) هو \\(x>4\\).", "answer": false, "explanation": "خطأ: \\(3x<12\\Rightarrow x<4\\).", "ref": {"url": "chapters/chapter-3-lesson.html#onevar", "label": "متراجحات بمتغير واحد"}},
+  {book:9, "origin": "bank", "type": "tf", "question": "يمكن تمثيل قيود الموارد الاقتصادية على شكل متراجحات أو معادلات.", "answer": true, "explanation": "صح، وهاد أساس البرمجة الخطية.", "ref": {"url": "chapters/chapter-3-lesson.html#lp", "label": "البرمجة الخطية"}},
+  {book:15, "origin": "bank", "type": "mcq", "question": "لدينا المتراجحة \\(2x^2+3x-7>0\\)، فإن القيمة \\(x=2\\):", "options": ["تحقق المتراجحة", "لا تحقق المتراجحة", "حسب إشارة المميز", "جميع الأجوبة السابقة خاطئة"], "answerIndex": 0, "explanation": "\\(8+6-7=7>0\\).", "ref": {"url": "chapters/chapter-3-lesson.html#onevar", "label": "متراجحات بمتغير واحد"}},
+  {book:18, "origin": "bank", "type": "mcq", "question": "لدينا جملة المتراجحتين \\(x-1>0\\) و \\(2x<4\\)، فإن القيمة \\(x=-2\\):", "options": ["حل مشترك للمتراجحتين", "لا تحقق المتراجحتين معاً", "حسب اتجاه المتراجحتين", "جميع الأجوبة السابقة خاطئة"], "answerIndex": 1, "explanation": "\\(-2-1=-3\\) مو أكبر من صفر، فما بتحقق الأولى.", "ref": {"url": "chapters/chapter-3-lesson.html#twovar", "label": "جمل المتراجحات"}},
+  {book:19, "origin": "bank", "type": "mcq", "question": "لدينا جملة المتراجحتين \\(x^2-9\\ge0\\) و \\(x-3<0\\)، فإن القيمة \\(x=6\\):", "options": ["حل مشترك للمتراجحتين", "لا تحقق المتراجحتين معاً", "حسب اتجاه المتراجحتين", "جميع الأجوبة السابقة خاطئة"], "answerIndex": 1, "explanation": "الأولى محققة (27 ≥ 0) بس التانية لا (3 مو أصغر من 0).", "ref": {"url": "chapters/chapter-3-lesson.html#twovar", "label": "جمل المتراجحات"}}
 ];

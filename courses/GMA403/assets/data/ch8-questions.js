@@ -1,8 +1,7 @@
 /* بنك أسئلة الفصل 8 — GMA403 الرياضيات الاقتصادية والإدارية.
    origin:"bank" = من أسئلة الدورات أو أسئلة المقرر (الإجابة محقّقة من المقرر وبالحساب)، origin:"gen" = مكتوب من محتوى المقرر والملخص. */
 const CH8_POOL = [
- {
-  "origin": "bank",
+ {book:16, "origin": "bank",
   "type": "tf",
   "question": "ندعو المصفوفة أحادية (Singular) إذا كان محددها لا يساوي الصفر.",
   "answer": false,
@@ -12,8 +11,7 @@ const CH8_POOL = [
    "label": "المحدد والمرافق والمقلوب"
   }
  },
- {
-  "origin": "bank",
+ {book:7, "origin": "bank",
   "type": "tf",
   "question": "حاصل جمع/طرح المصفوفة \\(A\\) إلى المصفوفة الصفرية هو نفس المصفوفة: \\(A\\pm0=A\\).",
   "answer": true,
@@ -77,8 +75,7 @@ const CH8_POOL = [
    "label": "المعامل الفني وحجم الإنتاج"
   }
  },
- {
-  "origin": "bank",
+ {book:1, "origin": "bank",
   "type": "tf",
   "question": "يُقصد برتبة المصفوفة \\(m\\times n\\): مصفوفة عدد أسطرها \\(m\\) وعدد أعمدتها \\(n\\).",
   "answer": true,
@@ -88,8 +85,7 @@ const CH8_POOL = [
    "label": "المصفوفة وعملياتها"
   }
  },
- {
-  "origin": "bank",
+ {book:2, "origin": "bank",
   "type": "tf",
   "question": "لا يمكن أبداً أن تكون المصفوفة من الرتبة \\(m\\times1\\) حيث \\(m\\gt1\\).",
   "answer": false,
@@ -99,8 +95,7 @@ const CH8_POOL = [
    "label": "المصفوفة وعملياتها"
   }
  },
- {
-  "origin": "bank",
+ {book:6, "origin": "bank",
   "type": "tf",
   "question": "منقول جداء معرّف على مصفوفتين: \\((A\\cdot B)^T=A^T\\cdot B^T\\).",
   "answer": false,
@@ -110,8 +105,7 @@ const CH8_POOL = [
    "label": "المصفوفة وعملياتها"
   }
  },
- {
-  "origin": "bank",
+ {book:12, "origin": "bank",
   "type": "tf",
   "question": "حاصل جداء مصفوفة \\(A\\) من الرتبة \\(4\\times3\\) بمصفوفة \\(B\\) من الرتبة \\(3\\times5\\) هو مصفوفة رتبتها \\(4\\times5\\).",
   "answer": true,
@@ -150,7 +144,7 @@ const CH8_POOL = [
    "label": "المصفوفة وعملياتها"
   }
  },
- {
+ {book:27, 
   "origin": "bank",
   "type": "mcq",
   "question": "محدد المصفوفة \\(A=\\begin{bmatrix}2&2\\\\1&4\\end{bmatrix}\\):",
@@ -168,7 +162,7 @@ const CH8_POOL = [
    "label": "المحدد والمرافق والمقلوب"
   }
  },
- {
+ {book:28, 
   "origin": "bank",
   "type": "mcq",
   "question": "مقلوب المصفوفة \\(A=\\begin{bmatrix}2&2\\\\1&4\\end{bmatrix}\\):",
@@ -186,7 +180,7 @@ const CH8_POOL = [
    "label": "المحدد والمرافق والمقلوب"
   }
  },
- {
+ {book:29, 
   "origin": "bank",
   "type": "mcq",
   "question": "محدد المصفوفة \\(A=\\begin{bmatrix}2&4\\\\5&10\\end{bmatrix}\\):",
@@ -222,8 +216,7 @@ const CH8_POOL = [
    "label": "المحدد والمرافق والمقلوب"
   }
  },
- {
-  "origin": "bank",
+ {book:26, "origin": "bank",
   "type": "mcq",
   "question": "محدد المصفوفة الواحدية \\(I=\\begin{bmatrix}1&0\\\\0&1\\end{bmatrix}\\):",
   "options": [
@@ -239,5 +232,27 @@ const CH8_POOL = [
    "url": "chapters/chapter-8-lesson.html#det",
    "label": "المحدد والمرافق والمقلوب"
   }
- }
+ },
+  /* ===== أسئلة الكتاب (آخر الفصل) ===== */
+  {book:3, "origin": "bank", "type": "tf", "question": "ندعو المصفوفة من الرتبة \\(1\\times n\\) حيث \\(n>1\\) بشعاع سطر Row Vector.", "answer": true, "explanation": "صح.", "ref": {"url": "chapters/chapter-8-lesson.html#matrix", "label": "المصفوفات والعمليات عليها"}},
+  {book:4, "origin": "bank", "type": "tf", "question": "يُقصد بمنقول المصفوفة \\(A\\) المصفوفة \\(A^T\\) الناتجة عن التبديل بين مواضع الأعمدة ومواضع الأسطر.", "answer": true, "explanation": "صح.", "ref": {"url": "chapters/chapter-8-lesson.html#matrix", "label": "المصفوفات والعمليات عليها"}},
+  {book:5, "origin": "bank", "type": "tf", "question": "منقول جمع مصفوفتين هو جمع المنقولين: \\((A+B)^T=A^T+B^T\\).", "answer": true, "explanation": "صح.", "ref": {"url": "chapters/chapter-8-lesson.html#matrix", "label": "المصفوفات والعمليات عليها"}},
+  {book:8, "origin": "bank", "type": "tf", "question": "ضرب مصفوفة بعدد سلمي \\(c\\) هي عملية غير توزيعية: \\(c(A+B)\\neq cA+cB\\).", "answer": false, "explanation": "خطأ: هي توزيعية \\(c(A+B)=cA+cB\\).", "ref": {"url": "chapters/chapter-8-lesson.html#matrix", "label": "المصفوفات والعمليات عليها"}},
+  {book:9, "origin": "bank", "type": "tf", "question": "ضرب مصفوفة بعدد سلمي هي عملية تجميعية: \\(c\\,(kA)=(ck)A\\).", "answer": true, "explanation": "صح.", "ref": {"url": "chapters/chapter-8-lesson.html#matrix", "label": "المصفوفات والعمليات عليها"}},
+  {book:10, "origin": "bank", "type": "tf", "question": "يتم الحصول على حاصل الجداء المعرّف لشعاع سطر \\(a\\) وشعاع عمود \\(b\\) بجمع حاصل جداء كل عنصر من \\(a\\) بالعنصر المقابل له من \\(b\\).", "answer": true, "explanation": "صح، والنتيجة عدد.", "ref": {"url": "chapters/chapter-8-lesson.html#matrix", "label": "المصفوفات والعمليات عليها"}},
+  {book:11, "origin": "bank", "type": "tf", "question": "جداء مصفوفة \\(A\\) رتبتها \\(n\\times s\\) بالمصفوفة \\(B\\) رتبتها \\(h\\times m\\) حيث \\(h\\neq s\\) هو مصفوفة رتبتها \\(h\\times s\\).", "answer": false, "explanation": "خطأ: الجداء \\(A\\cdot B\\) معرّف بس لما \\(s=h\\)، والناتج رتبته \\(n\\times m\\).", "ref": {"url": "chapters/chapter-8-lesson.html#matrix", "label": "المصفوفات والعمليات عليها"}},
+  {book:13, "origin": "bank", "type": "tf", "question": "جمع المصفوفات توزيعي على الضرب: \\((A+B)C=AC+BC\\) بشرط أن يكون الضرب معرّفاً.", "answer": true, "explanation": "صح.", "ref": {"url": "chapters/chapter-8-lesson.html#matrix", "label": "المصفوفات والعمليات عليها"}},
+  {book:14, "origin": "bank", "type": "tf", "question": "لدينا المصفوفتان \\(A\\) من الرتبة \\(3\\times3\\) و \\(B\\) من الرتبة \\(2\\times3\\)، فإن عملية الجمع \\(A+B\\) ممكنة.", "answer": false, "explanation": "خطأ: الجمع بيحتاج نفس الرتبة.", "ref": {"url": "chapters/chapter-8-lesson.html#matrix", "label": "المصفوفات والعمليات عليها"}},
+  {book:15, "origin": "bank", "type": "tf", "question": "المصفوفة الحيادية \\(I\\) هي مصفوفة مربعة من الرتبة \\(n\\times n\\) جميع عناصرها تساوي الصفر عدا عناصر القطر الرئيسي تساوي الواحد.", "answer": true, "explanation": "صح.", "ref": {"url": "chapters/chapter-8-lesson.html#matrix", "label": "المصفوفات والعمليات عليها"}},
+  {book:17, "origin": "bank", "type": "tf", "question": "إذا كان لدينا مصفوفة مربعة من الرتبة \\(n\\) فإن عدد المرافقات يساوي \\(n^2\\) مرافقاً.", "answer": true, "explanation": "صح: مرافق لكل عنصر.", "ref": {"url": "chapters/chapter-8-lesson.html#det", "label": "المحددات والمقلوب"}},
+  {book:18, "origin": "bank", "type": "tf", "question": "في جداول المدخلات والمخرجات، يُدعى مقلوب مصفوفة ليونتيف \\((I-A)^{-1}\\) بمصفوفة مضاعفات الإنتاج المحلي.", "answer": true, "explanation": "صح.", "ref": {"url": "chapters/chapter-8-lesson.html#io", "label": "جداول المدخلات والمخرجات"}},
+  {book:19, "origin": "bank", "type": "mcq", "question": "لدينا شعاع العمود \\(B\\) وعناصره من الأعلى للأسفل 5، 9، 4، فإن منقوله \\(B^T\\) هو:", "options": ["شعاع السطر \\([4\\ \\ 9\\ \\ 5]\\)", "العدد 18", "شعاع السطر \\([5\\ \\ 9\\ \\ 4]\\)", "جميع الأجوبة السابقة خاطئة"], "answerIndex": 2, "explanation": "المنقول بيحوّل العمود لسطر بنفس الترتيب.", "ref": {"url": "chapters/chapter-8-lesson.html#matrix", "label": "المصفوفات والعمليات عليها"}},
+  {book:20, "origin": "bank", "type": "mcq", "question": "لدينا المصفوفة \\(A=\\begin{bmatrix}5&-4\\\\3&7\\end{bmatrix}\\)، فإن منقولها \\(A^T\\) هو:", "options": ["\\(\\begin{bmatrix}5&-4\\\\3&7\\end{bmatrix}\\)", "\\(\\begin{bmatrix}5&3\\\\-4&7\\end{bmatrix}\\)", "لا يمكن إيجاد المنقول لأنها مربعة", "جميع الأجوبة السابقة خاطئة"], "answerIndex": 1, "explanation": "الأسطر بتصير أعمدة.", "ref": {"url": "chapters/chapter-8-lesson.html#matrix", "label": "المصفوفات والعمليات عليها"}},
+  {book:21, "origin": "bank", "type": "mcq", "question": "لدينا \\(A=\\begin{bmatrix}5&-4\\\\3&7\\end{bmatrix}\\) و \\(B=\\begin{bmatrix}-4&0\\\\8&4\\end{bmatrix}\\)، فإن \\(A-B\\) هو:", "options": ["\\(\\begin{bmatrix}9&-4\\\\-5&3\\end{bmatrix}\\)", "\\(\\begin{bmatrix}1&-4\\\\11&11\\end{bmatrix}\\)", "لا يمكن إيجاد حاصل الطرح لأنهما مربعتان", "جميع الأجوبة السابقة خاطئة"], "answerIndex": 0, "explanation": "طرح عنصر من عنصر: \\(5-(-4)=9\\)، \\(-4-0=-4\\)، \\(3-8=-5\\)، \\(7-4=3\\).", "ref": {"url": "chapters/chapter-8-lesson.html#matrix", "label": "المصفوفات والعمليات عليها"}},
+  {book:22, "origin": "bank", "type": "mcq", "question": "لدينا المصفوفة \\(A=\\begin{bmatrix}2&0\\\\1&4\\end{bmatrix}\\)، فإن جداءها بالثابت \\(c=3\\) هو:", "options": ["\\(\\begin{bmatrix}6&0\\\\3&12\\end{bmatrix}\\)", "\\(\\begin{bmatrix}6\\\\12\\end{bmatrix}\\)", "لا يمكن إيجاد الجداء", "جميع الأجوبة السابقة خاطئة"], "answerIndex": 0, "explanation": "كل عنصر بينضرب بـ 3.", "ref": {"url": "chapters/chapter-8-lesson.html#matrix", "label": "المصفوفات والعمليات عليها"}},
+  {book:23, "origin": "bank", "type": "mcq", "question": "لدينا المصفوفة \\(A=\\begin{bmatrix}2&0\\\\1&4\\end{bmatrix}\\)، فإن جداءها بالصفر \\(c=0\\) هو:", "options": ["\\(\\begin{bmatrix}0&0\\\\0&0\\end{bmatrix}\\)", "\\(\\begin{bmatrix}0\\\\0\\end{bmatrix}\\)", "لا يمكن إيجاد الجداء", "جميع الأجوبة السابقة خاطئة"], "answerIndex": 0, "explanation": "المصفوفة الصفرية بنفس الرتبة.", "ref": {"url": "chapters/chapter-8-lesson.html#matrix", "label": "المصفوفات والعمليات عليها"}},
+  {book:24, "origin": "bank", "type": "mcq", "question": "لدينا شعاع العمود \\(A\\) بعناصره 1، 2، 3 وشعاع السطر \\(B=[0\\ \\ 2\\ \\ 4]\\)، فإن حاصل الجداء \\(B\\times A\\) هو:", "options": ["16", "لا يمكن إيجاد الجداء بسبب اختلاف الرتب", "\\([0\\ \\ 4\\ \\ 12]\\)", "جميع الأجوبة السابقة خاطئة"], "answerIndex": 0, "explanation": "\\(0\\times1+2\\times2+4\\times3=16\\).", "ref": {"url": "chapters/chapter-8-lesson.html#matrix", "label": "المصفوفات والعمليات عليها"}},
+  {book:25, "origin": "bank", "type": "mcq", "question": "لدينا شعاع العمود \\(A\\) بعناصره 1، 2، 3 وشعاع السطر \\(B=[0\\ \\ 2\\ \\ 4\\ \\ 6]\\)، فإن حاصل الجداء \\(B\\times A\\) هو:", "options": ["22", "لا يمكن إيجاد الجداء بسبب اختلاف الرتب", "\\([0\\ \\ 4\\ \\ 12\\ \\ 18]\\)", "جميع الأجوبة السابقة خاطئة"], "answerIndex": 1, "explanation": "\\(B\\) فيه 4 عناصر و \\(A\\) فيه 3، فالجداء غير معرّف.", "ref": {"url": "chapters/chapter-8-lesson.html#matrix", "label": "المصفوفات والعمليات عليها"}},
+  {book:30, "origin": "bank", "type": "mcq", "question": "لدينا المصفوفة \\(A=\\begin{bmatrix}2&4&4\\\\1&3&7\\\\2&1&3\\end{bmatrix}\\)، فإن مرافق العنصر \\(a_{11}\\) هو:", "options": ["2", "9", "المصفوفة \\(\\begin{bmatrix}3&7\\\\1&3\\end{bmatrix}\\)", "جميع الأجوبة السابقة خاطئة"], "answerIndex": 0, "explanation": "منشطب السطر والعمود الأول: \\(3\\times3-7\\times1=2\\)، والإشارة \\((+)\\).", "ref": {"url": "chapters/chapter-8-lesson.html#det", "label": "المحددات والمقلوب"}},
+  {book:31, "origin": "bank", "type": "mcq", "question": "لدينا شعاع السطر \\(A=[3\\ \\ 2\\ \\ 0]\\) وشعاع العمود \\(B\\) بعناصره 0، 4، \\(-5\\)، فإن الجداء \\(A\\cdot B\\) هو:", "options": ["8", "0", "لا يمكن حسابه بسبب اختلاف الرتب", "جميع الأجوبة السابقة خاطئة"], "answerIndex": 0, "explanation": "\\(0+8+0=8\\).", "ref": {"url": "chapters/chapter-8-lesson.html#matrix", "label": "المصفوفات والعمليات عليها"}}
 ];

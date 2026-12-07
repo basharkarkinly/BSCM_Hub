@@ -429,5 +429,88 @@ const CH3_POOL = [
    "url": "chapters/chapter-3-lesson.html#recruitment",
    "label": "مراحل التوظيف"
   }
+ },
+ {
+  "origin": "bank",
+  "type": "tf",
+  "question": "إدارة الوقت تعني أداء العمل بشكل أكثر سرعة.",
+  "explanation": "خطأ: تعني أداء العمل الصحيح الذي يخدم الأهداف بشكل فعال، مع تحديد أولويات المهام.",
+  "answer": false,
+  "ref": {
+   "url": "chapters/chapter-3-lesson.html#skills",
+   "label": "المهارات"
+  }
+ },
+ {
+  "origin": "bank",
+  "type": "tf",
+  "question": "يرى كثير من أرباب العمل أن وسائل الاتصال الحديثة قللت قدرة الخريجين على التواصل وجهاً لوجه.",
+  "explanation": "صحيح حسب المقرر.",
+  "answer": true,
+  "ref": {
+   "url": "chapters/chapter-3-lesson.html#skills",
+   "label": "المهارات"
+  }
+ },
+ {
+  "origin": "bank",
+  "type": "tf",
+  "question": "خدمات البحث عن الوظائف عبر شبكات الهاتف الخلوي مجانية دائماً.",
+  "explanation": "خطأ: قد لا تكون مجانية في بعض الشبكات.",
+  "answer": false,
+  "ref": {
+   "url": "chapters/chapter-3-lesson.html#steps",
+   "label": "خطوات البحث عن عمل"
+  }
+ },
+ {
+  "origin": "bank",
+  "type": "tf",
+  "question": "العمل في الشركات العملاقة يعلّمك غالباً النظام والعمل المهني، بينما تعلّمك الشركات الناشئة الإبداع.",
+  "explanation": "صحيح حسب المقرر.",
+  "answer": true,
+  "ref": {
+   "url": "chapters/chapter-3-lesson.html#steps",
+   "label": "خطوات البحث عن عمل"
+  }
+ },
+ {
+  "origin": "bank",
+  "type": "mcq",
+  "question": "أكثر أساليب الاختيار والتوظيف كفاءة حسب ترتيب المقرر:",
+  "explanation": "الترتيب: مراكز التقييم، الاختبارات، طلب التوظيف، المقابلات.",
+  "options": [
+   "مراكز التقييم",
+   "الاختبارات",
+   "طلب التوظيف والسيرة الذاتية",
+   "المقابلات الشخصية"
+  ],
+  "answerIndex": 0,
+  "ref": {
+   "url": "chapters/chapter-3-lesson.html#career-path",
+   "label": "دور الموارد البشرية"
+  }
+ },
+ {
+  "origin": "bank",
+  "type": "tf",
+  "question": "التدريب الصيفي للطلاب يساعد في القضاء على الرهبة والخوف من العمل والصدمة الأولى.",
+  "explanation": "صحيح حسب المقرر.",
+  "answer": true,
+  "ref": {
+   "url": "chapters/chapter-3-lesson.html#career-path",
+   "label": "دور الموارد البشرية"
+  }
+ },
+ {
+  "origin": "bank",
+  "type": "tf",
+  "question": "وظيفة رئيس مجلس الإدارة من الوظائف التكرارية.",
+  "explanation": "خطأ: هي وظيفة فريدة يشغلها فرد واحد، بعكس المحاسب أو العامل الماهر.",
+  "answer": false,
+  "ref": {
+   "url": "chapters/chapter-3-lesson.html#know-company",
+   "label": "ما يجب معرفته عن الشركة"
+  }
  }
 ];

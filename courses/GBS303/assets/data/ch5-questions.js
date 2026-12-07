@@ -423,5 +423,77 @@ const CH5_POOL = [
    "url": "chapters/chapter-5-lesson.html#preparation",
    "label": "تحضير العرض"
   }
+ },
+ {
+  "origin": "bank",
+  "type": "tf",
+  "question": "أفضل اتصال بصري مع الجمهور يكون من 1 إلى 3 ثوانٍ لكل شخص.",
+  "explanation": "صحيح حسب المقرر، ومع الجمهور الكبير قسّمه لمجموعات.",
+  "answer": true,
+  "ref": {
+   "url": "chapters/chapter-5-lesson.html#delivery",
+   "label": "تفاصيل التقديم"
+  }
+ },
+ {
+  "origin": "bank",
+  "type": "tf",
+  "question": "وضع اليدين في الجيوب أو على الخاصرتين أثناء العرض إيماءات طبيعية تزيد قناعة الجمهور.",
+  "explanation": "خطأ: هي إيماءات غير طبيعية تشتت انتباه الجمهور.",
+  "answer": false,
+  "ref": {
+   "url": "chapters/chapter-5-lesson.html#delivery",
+   "label": "تفاصيل التقديم"
+  }
+ },
+ {
+  "origin": "bank",
+  "type": "tf",
+  "question": "إذا شككت أن أحد الحضور لم يسمع السؤال فاطلب تكراره.",
+  "explanation": "صحيح، فذلك يعطيك وقتاً أكثر للتفكير.",
+  "answer": true,
+  "ref": {
+   "url": "chapters/chapter-5-lesson.html#delivery",
+   "label": "تفاصيل التقديم"
+  }
+ },
+ {
+  "origin": "bank",
+  "type": "mcq",
+  "question": "عند استخدامك للمؤشر، العبارة الخاطئة هي:",
+  "explanation": "المؤشر للإشارة السريعة ولا يُعبث به.",
+  "options": [
+   "حرّك المؤشر بحركة لولبية حتى تلفت الانتباه",
+   "وجّه كتفك نحو الجمهور وأمسك المؤشر باليد الأقرب",
+   "استخدمه لإعطاء إشارة بصرية سريعة",
+   "لا تعبث بالمؤشر في حالة عدم استخدامه"
+  ],
+  "answerIndex": 0,
+  "ref": {
+   "url": "chapters/chapter-5-lesson.html#visual-aids",
+   "label": "استخدام المؤشر"
+  }
+ },
+ {
+  "origin": "bank",
+  "type": "tf",
+  "question": "عند استخدام مؤشر الليزر يُنصح بالإشارة إلى أشكال ورسومات بدلاً من نقطة محددة لإخفاء ارتعاش اليد.",
+  "explanation": "صحيح حسب المقرر.",
+  "answer": true,
+  "ref": {
+   "url": "chapters/chapter-5-lesson.html#visual-aids",
+   "label": "وسائل الإيضاح"
+  }
+ },
+ {
+  "origin": "bank",
+  "type": "tf",
+  "question": "يُنصح بالتدرب على العرض واقفاً في مكان مشابه لقاعة العرض وتصويره بالفيديو ومراجعته.",
+  "explanation": "صحيح حسب المقرر.",
+  "answer": true,
+  "ref": {
+   "url": "chapters/chapter-5-lesson.html#preparation",
+   "label": "تحضير العرض"
+  }
  }
 ];

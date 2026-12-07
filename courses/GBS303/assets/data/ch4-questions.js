@@ -484,5 +484,200 @@ const CH4_POOL = [
    "url": "chapters/chapter-4-lesson.html#romance",
    "label": "العلاقات العاطفية"
   }
+ },
+ {
+  "origin": "bank",
+  "type": "mcq",
+  "question": "أفضل مثال على ملاحظة وصفية بدلاً من التقويمية لشخص يتأخر عن الاجتماعات:",
+  "explanation": "الوصفية تصف السلوك بدقة دون حكم على الشخص.",
+  "options": [
+   "أنت شخص مهمل",
+   "أنت غير موثوق ومتأخر دائماً",
+   "لقد تأخرت 30 دقيقة اليوم وفاتك الكثير من النقاش",
+   "أنت مشتت بالكثير من المشاريع"
+  ],
+  "answerIndex": 2,
+  "ref": {
+   "url": "chapters/chapter-4-lesson.html#collaboration",
+   "label": "التغذية الراجعة البناءة"
+  }
+ },
+ {
+  "origin": "bank",
+  "type": "tf",
+  "question": "ليس بالضرورة أن تكون التغذية الراجعة البناءة محددة ومباشرة وجيدة التوقيت.",
+  "explanation": "خطأ: يجب أن تكون مباشرة ومحددة وبوقت مناسب وبجرعات صغيرة.",
+  "answer": false,
+  "ref": {
+   "url": "chapters/chapter-4-lesson.html#collaboration",
+   "label": "التغذية الراجعة البناءة"
+  }
+ },
+ {
+  "origin": "bank",
+  "type": "tf",
+  "question": "الضوضاء هي أي شيء يتعارض مع فعالية عملية الاتصال.",
+  "explanation": "صحيح، ومن مصادرها سوء اختيار القنوات وسوء التعبير والتدخلات المادية.",
+  "answer": true,
+  "ref": {
+   "url": "chapters/chapter-4-lesson.html#barriers",
+   "label": "حواجز التواصل"
+  }
+ },
+ {
+  "origin": "bank",
+  "type": "tf",
+  "question": "الشفافية تعني نقل معلومات صادقة وكاملة للآخرين، وهي طريقة مهمة لتحسين التواصل في مكان العمل.",
+  "explanation": "صحيح حسب المقرر.",
+  "answer": true,
+  "ref": {
+   "url": "chapters/chapter-4-lesson.html#collaboration",
+   "label": "تحسين التعاون"
+  }
+ },
+ {
+  "origin": "bank",
+  "type": "mcq",
+  "question": "إعادة صياغة ما يقوله الآخر للوصول إلى فهم أفضل هي سمة من سمات:",
+  "explanation": "من قواعد الإصغاء الفعال إعادة الصياغة والتأكيد على الرسالة.",
+  "options": [
+   "الإصغاء الفعال",
+   "التفاوض الإفرادي",
+   "تصفية المعلومات",
+   "النزاع المعطل"
+  ],
+  "answerIndex": 0,
+  "ref": {
+   "url": "chapters/chapter-4-lesson.html#collaboration",
+   "label": "الإصغاء الفعال"
+  }
+ },
+ {
+  "origin": "bank",
+  "type": "tf",
+  "question": "تعدّ مستويات النزاع المعتدلة وظيفية للأداء، أما القليل جداً أو الكثير جداً من النزاع فيسبب خللاً.",
+  "explanation": "صحيح (منحنى U المقلوب).",
+  "answer": true,
+  "ref": {
+   "url": "chapters/chapter-4-lesson.html#conflict",
+   "label": "إدارة النزاع"
+  }
+ },
+ {
+  "origin": "bank",
+  "type": "tf",
+  "question": "سمّى توم بيترز تصفية المعلومات «العدو رقم 1» للاتصال.",
+  "explanation": "صحيح حسب المقرر.",
+  "answer": true,
+  "ref": {
+   "url": "chapters/chapter-4-lesson.html#barriers",
+   "label": "حواجز التواصل"
+  }
+ },
+ {
+  "origin": "bank",
+  "type": "mcq",
+  "question": "منطقة المساومة هي:",
+  "explanation": "إذا تداخلت النقاط تكون المنطقة إيجابية.",
+  "options": [
+   "الفرق بين العرضين الأوليين للطرفين",
+   "المسافة بين الحد الأدنى لنقطة طرف والحد الأقصى للطرف الآخر",
+   "السعر الذي يحدده المُحكّم",
+   "متوسط مطالب الطرفين"
+  ],
+  "answerIndex": 1,
+  "ref": {
+   "url": "chapters/chapter-4-lesson.html#negotiation",
+   "label": "منطقة المساومة"
+  }
+ },
+ {
+  "origin": "bank",
+  "type": "tf",
+  "question": "إذا كان الحد الأدنى لأحد الطرفين أكبر من الحد الأقصى للطرف الآخر فلن يكون هناك مجال للمساومة.",
+  "explanation": "صحيح حسب المقرر.",
+  "answer": true,
+  "ref": {
+   "url": "chapters/chapter-4-lesson.html#negotiation",
+   "label": "منطقة المساومة"
+  }
+ },
+ {
+  "origin": "bank",
+  "type": "tf",
+  "question": "عند التفاوض على الراتب يجب أن تبادر أنت أولاً بطرح موضوع الراتب.",
+  "explanation": "خطأ: لا تسأل فوراً؛ يجب أن يكون رئيسك أو من يجري المقابلة أول من يطرح الراتب.",
+  "answer": false,
+  "ref": {
+   "url": "chapters/chapter-4-lesson.html#negotiation",
+   "label": "التفاوض على الراتب"
+  }
+ },
+ {
+  "origin": "bank",
+  "type": "tf",
+  "question": "يصدر الوسيط قراراً ملزماً بعد الاستماع للطرفين.",
+  "explanation": "خطأ: الوسيط لا يصدر قراراً؛ المُحكّم هو من يصدر القرار الملزم.",
+  "answer": false,
+  "ref": {
+   "url": "chapters/chapter-4-lesson.html#negotiation",
+   "label": "حل نزاع الطرف الثالث"
+  }
+ },
+ {
+  "origin": "bank",
+  "type": "tf",
+  "question": "تقاطع اليدين أمام الصدر رسالة قوية للتحدي وانغلاق التفكير.",
+  "explanation": "صحيح، وكلما كان أقوى وإلى الأعلى زادت العدوانية.",
+  "answer": true,
+  "ref": {
+   "url": "chapters/chapter-4-lesson.html#body-language",
+   "label": "لغة الجسد"
+  }
+ },
+ {
+  "origin": "bank",
+  "type": "mcq",
+  "question": "رفع الحاجبين كثيراً أثناء حديث الآخر يعني:",
+  "explanation": "رفع الحاجبين والنظر من فوق النظارة يعنيان عدم التصديق.",
+  "options": [
+   "الموافقة",
+   "الملل",
+   "عدم التصديق",
+   "الثقة بالنفس"
+  ],
+  "answerIndex": 2,
+  "ref": {
+   "url": "chapters/chapter-4-lesson.html#body-language",
+   "label": "لغة الجسد"
+  }
+ },
+ {
+  "origin": "bank",
+  "type": "mcq",
+  "question": "مبادئ أدير الستة للتحدث الفعال تشمل:",
+  "explanation": "المبادئ: كن واضحاً، مستعداً، بسيطاً، حيوياً، عفوياً، موجزاً.",
+  "options": [
+   "الوضوح والاستعداد",
+   "البساطة والحيوية",
+   "العفوية والإيجاز",
+   "جميع ما سبق"
+  ],
+  "answerIndex": 3,
+  "ref": {
+   "url": "chapters/chapter-4-lesson.html#collaboration",
+   "label": "التحدث الفعال"
+  }
+ },
+ {
+  "origin": "bank",
+  "type": "tf",
+  "question": "من أغراض الاجتماع إيقاف التوتر والمساهمة في تغيير المواقف.",
+  "explanation": "صحيح، إلى جانب تجميع المعلومات واتخاذ القرارات والتعلم.",
+  "answer": true,
+  "ref": {
+   "url": "chapters/chapter-4-lesson.html#meetings",
+   "label": "إدارة الاجتماعات"
+  }
  }
 ];

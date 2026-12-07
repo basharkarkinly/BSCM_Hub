@@ -81,7 +81,7 @@ const CH6_POOL = [
   "answerIndex": 2,
   "explanation": "الترقية ممكن تزيد الحساسيات والصراعات بين الأفراد — مو تقللها.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#internal",
+   "url": "chapters/chapter-6-lesson.html#qn-6-5",
    "label": "المصادر الداخلية للاستقطاب"
   }
  },

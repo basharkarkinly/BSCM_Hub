@@ -591,7 +591,7 @@ const CH6_POOL = [
   "answer": false,
   "explanation": "خطأ، العكس: أوراق القبض أصول وأوراق الدفع خصوم.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#parties",
+   "url": "chapters/chapter-6-lesson.html#qn-6-36",
    "label": "أطراف الكمبيالة والسند"
   }
  },

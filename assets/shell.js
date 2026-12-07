@@ -85,6 +85,13 @@
     ".scs-course .hero .cta-row{margin-top:14px}",
     ".scs-course .progress-ring-wrap{padding:16px 22px;min-width:160px}",
     ".scs-course .progress-ring-wrap svg{width:110px;height:110px}",
+    ".scs-course [id]{scroll-margin-top:78px}",
+    /* إشارة صفرا على الجملة يلي فيها جواب السؤال (رابط «راجع الموضوع» مع ?hl=) */
+    ".scs-hl{background:#FFF1A8!important;color:#1A1200!important;box-shadow:0 0 0 3px #FFD23F;border-radius:8px;scroll-margin-top:90px;animation:scsHl 1s ease-in-out 3}",
+    ".scs-hl *{color:inherit}",
+    ".scs-hl-soft{box-shadow:0 0 0 3px #FFD23F;border-radius:14px}",
+    "@keyframes scsHl{0%,100%{box-shadow:0 0 0 3px #FFD23F}50%{box-shadow:0 0 0 7px rgba(255,210,63,.45)}}",
+    ".scs-hl-tip{display:inline-block;margin:0 0 6px;background:#FFD23F;color:#1A1200;font-weight:800;font-size:.8rem;border-radius:999px;padding:2px 10px}",
     ".scs-clamp{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:3;overflow:hidden}",
     ".lesson-header .scs-clamp{-webkit-line-clamp:2}",
     ".scs-xtra.scs-hide{display:none}",
@@ -280,6 +287,57 @@
     }
   }
 
+
+  /* «راجع الموضوع»: منلاقي بالفقرة الجملة الأقرب لنص السؤال وجوابو ومنعلّم عليها بالأصفر */
+  function refHighlight() {
+    var m = /[?&]hl=([^&#]*)/.exec(location.search); if (!m) return;
+    var text = "", ans = ""; try { text = decodeURIComponent(m[1].replace(/\+/g, " ")); } catch (e) { return; }
+    var ma = /[?&]ha=([^&#]*)/.exec(location.search); if (ma) { try { ans = decodeURIComponent(ma[1].replace(/\+/g, " ")); } catch (e) {} }
+    try { history.replaceState(null, "", location.pathname + location.search.replace(/([?&])hl=[^&#]*&?/, "$1").replace(/([?&])ha=[^&#]*&?/, "$1").replace(/[?&]$/, "") + location.hash); } catch (e) {}
+    var STOP = "في من على الى عن مع او ان ما لا هو هي هذا هذه ذلك التي الذي كل بين عند لم لن قد ثم كما اي ليس غير بعد قبل اذا كان تكون يكون يمكن جميع مما سبق التالي التاليه يلي يعد تعد عباره اكثر اقل خطا صح صحيح الصحيح خاطي احد عدم حسب المقرر الجواب الاجابه بيكون منها فيها انو هاد هيك لانو".split(" ");
+    function toks(t) {
+      t = String(t || "").replace(/[ً-ْـ]/g, "").replace(/[أإآ]/g, "ا").replace(/ة/g, "ه").replace(/ى/g, "ي").toLowerCase();
+      var out = {}, ws = t.match(/[ء-يa-z0-9]+/g) || [];
+      ws.forEach(function (w) {
+        var pre = ["وال", "بال", "فال", "كال", "لل", "ال"];
+        for (var i = 0; i < pre.length; i++) if (w.indexOf(pre[i]) === 0 && w.length - pre[i].length >= 3) { w = w.slice(pre[i].length); break; }
+        if (w.length >= 3 && STOP.indexOf(w) < 0) out[w.slice(0, 5)] = 1;
+      });
+      return Object.keys(out);
+    }
+    function mark(el, strong) {
+      var d = el.closest("details"); if (d) d.open = true;
+      el.classList.add(strong ? "scs-hl" : "scs-hl-soft");
+      if (strong && el.tagName !== "TR" && !el.querySelector(".scs-hl-tip")) {
+        var t = document.createElement("span"); t.className = "scs-hl-tip"; t.textContent = "📍 هون الجواب";
+        el.insertBefore(t, el.firstChild);
+      }
+      setTimeout(function () { try { el.scrollIntoView({ block: "center", behavior: "smooth" }); } catch (e) { el.scrollIntoView(); } }, 60);
+    }
+    function run() {
+      var id = ""; try { id = decodeURIComponent((location.hash || "").slice(1)); } catch (e) {}
+      var root = (id && document.getElementById(id)) || document.querySelector(".content") || document.body;
+      if (root.classList.contains("qnote")) { mark(root, true); return; }
+      var cands = Array.prototype.filter.call(root.querySelectorAll("p,li,tr,.quick-card,.callout,.example,h3,h4,blockquote,summary,dd,.book-q"), function (e) {
+        var l = (e.textContent || "").trim().length; return l >= 12 && l <= 900 && !e.closest(".question-card,.flash-card,.mg-wrap,#comments");
+      });
+      var T = toks(text + " " + ans); if (!T.length || !cands.length) { mark(root, false); return; }
+      var sets = cands.map(function (e) { var o = {}; toks(e.textContent).forEach(function (k) { o[k] = 1; }); return o; });
+      var df = {}; sets.forEach(function (o) { T.forEach(function (k) { if (o[k]) df[k] = (df[k] || 0) + 1; }); });
+      var N = sets.length, wsum = 0, W = {};
+      var A = {}; toks(ans).forEach(function (k) { A[k] = 1; });
+      T.forEach(function (k) { W[k] = (Math.log((N + 1) / ((df[k] || 0) + 1)) + 1) * (A[k] ? 2.5 : 1); wsum += W[k]; });
+      var best = -1, bi = -1, bhits = 0;
+      sets.forEach(function (o, i) {
+        var sc = 0, h = 0; T.forEach(function (k) { if (o[k]) { sc += W[k]; h++; } });
+        sc = sc / wsum / Math.pow(Math.max(1, Object.keys(o).length) / 12, 0.15);
+        if (sc > best) { best = sc; bi = i; bhits = h; }
+      });
+      if (bi < 0 || bhits < 2 || best < 0.18) { mark(root, false); return; }
+      mark(cands[bi], true);
+    }
+    setTimeout(run, 700);
+  }
   function setUser(user) {
     var first = ((user && user.name) || "").split(" ")[0];
     if (els.hi) els.hi.textContent = (first ? "أهلاً " + first : "أهلاً بك") + " 👋";
@@ -600,7 +658,7 @@
   function init(opts) {
     opts = opts || {};
     onDom(function () {
-      if (isCoursePage()) setupMore();
+      if (isCoursePage()) { setupMore(); refHighlight(); }
       var open = opts.guest || isTrialPage();
       if (open && window.SCAuth) {
         var s0 = SCAuth.getSession();

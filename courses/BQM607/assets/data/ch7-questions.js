@@ -13,7 +13,7 @@ const CH7_POOL = [
   "answerIndex": 2,
   "explanation": "الموارد الشحيحة منعطيها <b>للأنشطة الحرجة</b> أولاً، مو غير الحرجة.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#management",
+   "url": "chapters/chapter-7-lesson.html#qn-7-0",
    "label": "إدارة الموارد والموارد البشرية"
   }
  },
@@ -64,7 +64,7 @@ const CH7_POOL = [
   "answerIndex": 3,
   "explanation": "بقيد زمني المشروع <b>ما بيتأخر أصلاً</b>؛ «تأخير المشروع بأقل قدر» بيخص قيد الموارد.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#time-constrained",
+   "url": "chapters/chapter-7-lesson.html#qn-7-3",
    "label": "التسوية بقيد زمني"
   }
  },

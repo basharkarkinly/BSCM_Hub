@@ -390,7 +390,7 @@ const CH10_POOL = [
   "answer": true,
   "explanation": "صحيح.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#step6-7",
+   "url": "chapters/chapter-10-lesson.html#qn-10-26",
    "label": "الكلمات والترتيب"
   }
  },

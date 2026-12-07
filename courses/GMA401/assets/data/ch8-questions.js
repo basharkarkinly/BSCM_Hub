@@ -95,8 +95,8 @@ const CH8_POOL = [
   "answerIndex": 0,
   "explanation": "<b>✅ الجواب الصحيح: \\(\\log_a x\\)</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step m\">\\(y=a^x\\iff x=\\log_a y\\)</div></div>",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#def",
-   "label": "تعريف التابع والتوابع وحيدة الطرد والعكسية"
+   "url": "chapters/chapter-8-lesson.html#types",
+   "label": "أنواع التوابع"
   }
  },
  {

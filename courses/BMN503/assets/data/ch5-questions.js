@@ -36,8 +36,8 @@ const CH5_POOL = [
   "explanation": "صحيح.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#perspectives",
-   "label": "الفصل 5"
+   "url": "chapters/chapter-5-lesson.html#env-sectors",
+   "label": "قطاعات بيئة المنظمة العامة"
   }
  },
  {
@@ -69,8 +69,8 @@ const CH5_POOL = [
   "explanation": "صحيح.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#perspectives",
-   "label": "الفصل 5"
+   "url": "chapters/chapter-5-lesson.html#env-sectors",
+   "label": "قطاعات بيئة المنظمة العامة"
   }
  },
  {
@@ -102,8 +102,8 @@ const CH5_POOL = [
   "explanation": "صحيح.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#perspectives",
-   "label": "الفصل 5"
+   "url": "chapters/chapter-5-lesson.html#env-sectors",
+   "label": "قطاعات بيئة المنظمة العامة"
   }
  },
  {
@@ -246,8 +246,8 @@ const CH5_POOL = [
    "الدولي"
   ],
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#perspectives",
-   "label": "مكونات البيئة"
+   "url": "chapters/chapter-5-lesson.html#env-sectors",
+   "label": "قطاعات بيئة المنظمة العامة"
   }
  },
  {

@@ -151,7 +151,7 @@ const CH9_POOL = [
   "explanation": "كلما تعقّد الهيكل احتاج نظامًا رقابيًا متكاملاً معه، لا بسيطًا.",
   "answer": false,
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#control-types-tools",
+   "url": "chapters/chapter-9-lesson.html#qn-9-13",
    "label": "أنواع وأدوات الرقابة"
   }
  },

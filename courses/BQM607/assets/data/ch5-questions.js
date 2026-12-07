@@ -379,7 +379,7 @@ const CH5_POOL = [
   "answer": true,
   "explanation": "الكتاب بيذكر إمكانية الـ Lag مع كل نوع.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#lag-lead",
+   "url": "chapters/chapter-5-lesson.html#qn-5-24",
    "label": "التخلف والقيادة"
   }
  },

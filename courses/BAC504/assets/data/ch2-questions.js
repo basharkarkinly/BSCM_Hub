@@ -165,8 +165,8 @@ const CH2_POOL = [
   "answer": true,
   "explanation": "صحيح: يكون مديناً بحصص الشركاء وينتهي رصيده إلى <b>صفر</b> بعد سداد كامل الحصص.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#capital",
-   "label": "حساب حصص الشركاء"
+   "url": "chapters/chapter-2-lesson.html#cash",
+   "label": "السداد النقدي لحصص الشركاء"
   }
  },
  {
@@ -182,8 +182,8 @@ const CH2_POOL = [
   "answerIndex": 2,
   "explanation": "الحساب مدين بقيد التعهّد ودائن بقيود السداد، وعند السداد الكامل يتساويان فيصبح رصيده <b>صفراً</b>.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#capital",
-   "label": "حساب حصص الشركاء"
+   "url": "chapters/chapter-2-lesson.html#cash",
+   "label": "السداد النقدي لحصص الشركاء"
   }
  },
  {
@@ -255,8 +255,8 @@ const CH2_POOL = [
   "answerIndex": 3,
   "explanation": "شهرة المحل <b>الموجبة</b> بتظهر لما يكون صافي الأصول <b>أقل</b> من الحصة. بحالة الزيادة الخيارات: سداد نقدي، قرض من الشريك، أو احتياطي رأسمالي (شهرة سالبة).",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#compare",
-   "label": "المقارنة مع الحصة"
+   "url": "chapters/chapter-2-lesson.html#summary",
+   "label": "خلاصة الفصل"
   }
  },
  {
@@ -300,8 +300,8 @@ const CH2_POOL = [
   "answer": true,
   "explanation": "صحيح: الفرق الزائد بيعتبر احتياطياً رأسمالياً، فهو مصدر من مصادر أموال الشركة.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#compare",
-   "label": "الشهرة السالبة"
+   "url": "chapters/chapter-2-lesson.html#summary",
+   "label": "خلاصة الفصل"
   }
  },
  {

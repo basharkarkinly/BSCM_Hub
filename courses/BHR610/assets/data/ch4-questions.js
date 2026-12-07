@@ -19,7 +19,7 @@ const CH4_POOL = [
   "answer": false,
   "explanation": "خطأ: الإبداع أوسع من ذلك، ويشمل تطوير الأفكار وتطبيقها.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#creativity",
+   "url": "chapters/chapter-4-lesson.html#qn-4-1",
    "label": "تشجيع التفكير الإبداعي"
   }
  },

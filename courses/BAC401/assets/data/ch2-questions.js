@@ -370,7 +370,7 @@ const CH2_POOL = [
   "answerIndex": 3,
   "explanation": "حقوق الملكية <b>حق المالك</b> مو مورد بيملكو المشروع.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#rules",
+   "url": "chapters/chapter-2-lesson.html#qn-2-21",
    "label": "قواعد المدين والدائن"
   }
  },
@@ -387,7 +387,7 @@ const CH2_POOL = [
   "answerIndex": 2,
   "explanation": "<b>الضرائب المستحقة</b> دين على المشروع ← التزام. الباقي أصول.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#rules",
+   "url": "chapters/chapter-2-lesson.html#qn-2-22",
    "label": "قواعد المدين والدائن"
   }
  },

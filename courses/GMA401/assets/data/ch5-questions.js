@@ -395,7 +395,7 @@ const CH5_POOL = [
   "answer": false,
   "explanation": "<b>✅ الجواب الصحيح: خطأ</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step\">المصفوفة: كل العناصر</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step\">المعين: سطر واحد أو عمود واحد بس (رح نشوفها بالفصل 6)</div></div>",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#add",
+   "url": "chapters/chapter-5-lesson.html#qn-5-25",
    "label": "جمع المصفوفات وضربها بعدد"
   }
  },

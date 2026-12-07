@@ -19,8 +19,8 @@ const CH5_POOL = [
   "answer": false,
   "explanation": "خطأ — عقد الشركة <b>لازم يكون مكتوب</b> وما بيصح إثباته أمام المحكمة بغير ذلك.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#concept",
-   "label": "مفهوم الشركة وعقد الشركة"
+   "url": "chapters/chapter-5-lesson.html#formal",
+   "label": "الأركان الشكلية"
   }
  },
  {
@@ -120,7 +120,7 @@ const CH5_POOL = [
   "answer": true,
   "explanation": "صح ✔️",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#general",
+   "url": "chapters/chapter-5-lesson.html#qn-5-8",
    "label": "الأركان الموضوعية العامة"
   }
  },

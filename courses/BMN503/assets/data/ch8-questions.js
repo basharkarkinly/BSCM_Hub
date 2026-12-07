@@ -8,7 +8,7 @@ const CH8_POOL = [
   "explanation": "صحيح.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#coordination",
+   "url": "chapters/chapter-8-lesson.html#qn-8-0",
    "label": "الفصل 8"
   }
  },
@@ -135,7 +135,7 @@ const CH8_POOL = [
   "explanation": "صحيح.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#coordination",
+   "url": "chapters/chapter-8-lesson.html#qn-8-10",
    "label": "آليات التنسيق"
   }
  },

@@ -519,7 +519,7 @@ function buildQuestionCard(q, idx, mode, onAnswered){
         const isCorrect = i === q.answerIndex;
         el.classList.add("selected", isCorrect ? "correct" : "wrong");
         if(!isCorrect) list.children[q.answerIndex].classList.add("correct");
-        showFeedback(feedback, isCorrect, q.explanation, null, q.ref);
+        showFeedback(feedback, isCorrect, q.explanation, null, q.ref, q.type === "mcq" ? q.options[q.answerIndex] : "");
         onAnswered(isCorrect, i);
       });
       list.appendChild(el);
@@ -542,7 +542,7 @@ function buildQuestionCard(q, idx, mode, onAnswered){
         el.classList.add("selected", isCorrect ? "correct" : "wrong");
         const correctIdx = q.answer ? 0 : 1;
         list.children[correctIdx].classList.add("correct");
-        showFeedback(feedback, isCorrect, q.explanation, null, q.ref);
+        showFeedback(feedback, isCorrect, q.explanation, null, q.ref, q.type === "mcq" ? q.options[q.answerIndex] : "");
         onAnswered(isCorrect, i);
       });
       list.appendChild(el);
@@ -585,13 +585,26 @@ function buildQuestionCard(q, idx, mode, onAnswered){
   return card;
 }
 
-function showFeedback(el, isCorrect, explanation, correctAnswerHint, ref){
+function showFeedback(el, isCorrect, explanation, correctAnswerHint, ref, answerText){
   el.classList.add("show", isCorrect ? "ok" : "no");
   const icon = isCorrect ? "✓" : "✕";
   const lead = isCorrect ? "صحيح!" : "مو هيك بالضبط.";
   const hint = correctAnswerHint ? ` الإجابة المتوقعة: «${correctAnswerHint}».` : "";
-  const refLink = (ref && ref.url)
-    ? `<a class="review-link" href="${(window.SITE_PREFIX || "")}${ref.url}" target="_blank" rel="noopener">📍 راجع الموضوع: ${ref.label || "افتح الصفحة"}</a>`
+  // رابط «راجع الموضوع» بيحمل نص السؤال وجوابو (?hl=)، وصفحة الدرس بتعلّم بالأصفر الجملة يلي فيها الجواب (shell.js)
+  let refHref = "";
+  if(ref && ref.url){
+    const card = el.closest(".question-card");
+    const qText = card ? ((card.querySelector(".q-text") || {}).textContent || "") : "";
+    const hl = [qText, answerText || "", correctAnswerHint || "", String(explanation || "").replace(/<[^>]+>/g, " ")]
+      .join(" ").replace(/\s+/g, " ").trim().slice(0, 700);
+    const full = (window.SITE_PREFIX || "") + ref.url;
+    const cut = full.indexOf("#");
+    const path = cut < 0 ? full : full.slice(0, cut), hash = cut < 0 ? "" : full.slice(cut);
+    const ha = String(answerText || correctAnswerHint || "").replace(/<[^>]+>/g, " ").trim().slice(0, 200);
+    refHref = path + (path.indexOf("?") < 0 ? "?" : "&") + "hl=" + encodeURIComponent(hl) + (ha ? "&ha=" + encodeURIComponent(ha) : "") + hash;
+  }
+  const refLink = refHref
+    ? `<a class="review-link" href="${refHref}" target="_blank" rel="noopener">📍 راجع الموضوع: ${ref.label || "افتح الصفحة"}</a>`
     : "";
   el.innerHTML = `<span>${icon}</span><span class="fb-body"><b>${lead}</b> ${explanation || ""}${hint}${refLink}</span>`;
 }

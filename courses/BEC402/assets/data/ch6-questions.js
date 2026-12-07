@@ -215,7 +215,7 @@ const CH6_POOL = [
   "answer": false,
   "explanation": "منحنى العرض <b>صاعد</b> (علاقة طردية). اللي صار هو <b>انزياح</b> العرض لليمين، مو منحنى هابط.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#supply",
+   "url": "chapters/chapter-6-lesson.html#qn-6-14",
    "label": "مرونة العرض السعرية"
   }
  },
@@ -248,7 +248,7 @@ const CH6_POOL = [
   "answer": true,
   "explanation": "زيادة العرض بثبات الطلب هي اللي بتنزّل السعر.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#supply",
+   "url": "chapters/chapter-6-lesson.html#qn-6-17",
    "label": "مرونة العرض السعرية"
   }
  },
@@ -270,7 +270,7 @@ const CH6_POOL = [
   "answer": false,
   "explanation": "السعر <b>غير محدد</b>: بيرتفع إذا زيادة الطلب أكبر، وبينزل إذا زيادة العرض أكبر. الأكيد إنو الكمية بتزيد.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#supply",
+   "url": "chapters/chapter-6-lesson.html#qn-6-19",
    "label": "مرونة العرض السعرية"
   }
  },

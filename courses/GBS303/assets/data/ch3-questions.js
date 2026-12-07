@@ -52,7 +52,7 @@ const CH3_POOL = [
   "answer": false,
   "explanation": "خطأ: هي مسؤولية مشتركة، ومنها الشركات والمؤسسات والخريجين أنفسهم.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#counseling",
+   "url": "chapters/chapter-3-lesson.html#qn-3-4",
    "label": "الإرشاد الوظيفي"
   }
  },
@@ -192,7 +192,7 @@ const CH3_POOL = [
   "answerIndex": 1,
   "explanation": "المناطق الصناعية بسوريا مثل: عدرا الصناعية، حسيا، الشيخ نجار.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#steps",
+   "url": "chapters/chapter-3-lesson.html#qn-3-14",
    "label": "خطوات البحث عن عمل"
   }
  },

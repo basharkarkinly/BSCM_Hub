@@ -86,7 +86,7 @@ const CH1_POOL = [
   "explanation": "خطأ — البحث يساعد على اتخاذ القرارات المناسبة حيث يكون مجدياً، مش بالضرورة كل قرار بالمنظمة.",
   "answer": false,
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#importance",
+   "url": "chapters/chapter-1-lesson.html#qn-1-6",
    "label": "ليش البحوث الإدارية مهمة؟"
   }
  },

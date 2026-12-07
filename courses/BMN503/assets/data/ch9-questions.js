@@ -14,7 +14,7 @@ const CH9_POOL = [
   ],
   "answerIndex": 1,
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#design-dims",
+   "url": "chapters/chapter-9-lesson.html#qn-9-0",
    "label": "الفصل 9"
   }
  },
@@ -234,7 +234,7 @@ const CH9_POOL = [
   "explanation": "صحيح.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#design-dims",
+   "url": "chapters/chapter-9-lesson.html#qn-9-15",
    "label": "أبعاد التصميم"
   }
  },

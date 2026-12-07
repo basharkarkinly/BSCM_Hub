@@ -525,7 +525,7 @@ const CH3_POOL = [
   "answer": true,
   "explanation": "<b>✅ الجواب الصحيح: صح</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step\">ملاحظة المقرر بهامش المتراجحات الكسرية</div></div>",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#product",
+   "url": "chapters/chapter-3-lesson.html#qn-3-33",
    "label": "المتراجحات ذات الجداء والكسرية"
   }
  },
@@ -612,7 +612,7 @@ const CH3_POOL = [
   "answer": true,
   "explanation": "<b>✅ الجواب الصحيح: صح</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step\">ملاحظة المقرر</div></div>",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#twovar",
+   "url": "chapters/chapter-3-lesson.html#qn-3-39",
    "label": "المتراجحات بمجهولين"
   }
  },

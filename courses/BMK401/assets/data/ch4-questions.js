@@ -521,7 +521,7 @@ const CH4_POOL = [
   "answer": true,
   "explanation": "صح حسب المقرر.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#steps",
+   "url": "chapters/chapter-4-lesson.html#qn-4-33",
    "label": "خطوات البحث التسويقي"
   }
  }

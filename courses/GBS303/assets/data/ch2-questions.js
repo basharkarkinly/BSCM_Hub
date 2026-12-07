@@ -546,5 +546,217 @@ const CH2_POOL = [
    "url": "chapters/chapter-2-lesson.html#hiring-stages",
    "label": "مراحل عملية التوظيف"
   }
+ },
+ {
+  "origin": "bank",
+  "type": "tf",
+  "question": "تهدف مقابلة الموارد البشرية إلى تقييم مستوى المعرفة والمهارة الفنية للمتقدم.",
+  "explanation": "خطأ: مقابلة الموارد البشرية تقيّم صفاتك الشخصية ودقة معلومات سيرتك، أما المعرفة الفنية فتقيّمها المقابلة الفنية مع المدير المعني.",
+  "answer": false,
+  "ref": {
+   "url": "chapters/chapter-2-lesson.html#impression",
+   "label": "إدارة الانطباع"
+  }
+ },
+ {
+  "origin": "bank",
+  "type": "tf",
+  "question": "يجب التأكد من مكان العمل قبل يوم أو يومين من موعد المقابلة.",
+  "explanation": "صحيح حسب المقرر.",
+  "answer": true,
+  "ref": {
+   "url": "chapters/chapter-2-lesson.html#prepare",
+   "label": "التحضير للمقابلة"
+  }
+ },
+ {
+  "origin": "bank",
+  "type": "tf",
+  "question": "من الصعب تغيير الانطباع الأولي السلبي ليصبح إيجابياً بعد تشكّله.",
+  "explanation": "صحيح: الإيجابي قد ينقلب بسهولة، أما العكس فهو الأصعب.",
+  "answer": true,
+  "ref": {
+   "url": "chapters/chapter-2-lesson.html#impression",
+   "label": "إدارة الانطباع"
+  }
+ },
+ {
+  "origin": "bank",
+  "type": "tf",
+  "question": "المصافحة الرخوة تترك انطباعاً إيجابياً لدى المقابِل.",
+  "explanation": "خطأ: المصافحة الجيدة هي المصافحة الحازمة.",
+  "answer": false,
+  "ref": {
+   "url": "chapters/chapter-2-lesson.html#impression",
+   "label": "إدارة الانطباع"
+  }
+ },
+ {
+  "origin": "bank",
+  "type": "tf",
+  "question": "ليس هناك تأثير سلبي لمقاطعة المقابِل أثناء الحديث.",
+  "explanation": "خطأ: الاستماع قبل الإجابة وعدم المقاطعة من خطوات الانطباع الإيجابي.",
+  "answer": false,
+  "ref": {
+   "url": "chapters/chapter-2-lesson.html#impression",
+   "label": "إدارة الانطباع"
+  }
+ },
+ {
+  "origin": "bank",
+  "type": "tf",
+  "question": "يحتاج الانطباع الأولي حوالي 30 ثانية ليتشكل لدى الآخرين.",
+  "explanation": "صحيح حسب المقرر.",
+  "answer": true,
+  "ref": {
+   "url": "chapters/chapter-2-lesson.html#impression",
+   "label": "إدارة الانطباع"
+  }
+ },
+ {
+  "origin": "bank",
+  "type": "mcq",
+  "question": "التحدث بصوت منخفض أثناء المقابلة يدل على:",
+  "explanation": "الصوت المرتفع يدل على التوتر، والمنخفض على ضعف الثقة والتردد.",
+  "options": [
+   "التوتر",
+   "ضعف الثقة بالنفس والتردد",
+   "الحماسة",
+   "الكسل"
+  ],
+  "answerIndex": 1,
+  "ref": {
+   "url": "chapters/chapter-2-lesson.html#impression",
+   "label": "إدارة الانطباع"
+  }
+ },
+ {
+  "origin": "bank",
+  "type": "mcq",
+  "question": "يهدف هذا النوع من المقابلات إلى اختصار الوقت وجمع المعلومات الأولية اللازمة عن المتقدم:",
+  "explanation": "المقابلة الهاتفية للفرز وجمع المعلومات الأولية.",
+  "options": [
+   "المقابلة الهاتفية",
+   "المقابلة التقليدية",
+   "مقابلة الإجهاد",
+   "المقابلة الفنية"
+  ],
+  "answerIndex": 0,
+  "ref": {
+   "url": "chapters/chapter-2-lesson.html#phone",
+   "label": "أنواع المقابلات"
+  }
+ },
+ {
+  "origin": "bank",
+  "type": "mcq",
+  "question": "يجعل المقابِل المتقدم ينتظر مدة طويلة نسبياً في:",
+  "explanation": "ترك المتقدم ينتظر طويلاً من تقنيات مقابلة الإجهاد.",
+  "options": [
+   "المقابلة الهاتفية",
+   "المقابلة التقليدية",
+   "مقابلة الإجهاد",
+   "المقابلة السلوكية"
+  ],
+  "answerIndex": 2,
+  "ref": {
+   "url": "chapters/chapter-2-lesson.html#stress",
+   "label": "مقابلة الإجهاد"
+  }
+ },
+ {
+  "origin": "bank",
+  "type": "mcq",
+  "question": "«لنفرض أنك مشرف القسم وحصل نزاع بين موظفين لديك، كيف ستتصرف؟» من أسئلة:",
+  "explanation": "حالة افتراضية مستقبلية = المقابلة الموقفية.",
+  "options": [
+   "المقابلة التقليدية",
+   "المقابلة الافتراضية (الموقفية)",
+   "مقابلة الإجهاد",
+   "المقابلة السلوكية"
+  ],
+  "answerIndex": 1,
+  "ref": {
+   "url": "chapters/chapter-2-lesson.html#situational",
+   "label": "المقابلة الموقفية"
+  }
+ },
+ {
+  "origin": "bank",
+  "type": "mcq",
+  "question": "«حدثني عن موقف اضطررت فيه إلى التعامل مع زبون غاضب» من أسئلة:",
+  "explanation": "سؤال عن تجربة سابقة = المقابلة السلوكية.",
+  "options": [
+   "المقابلة التقليدية",
+   "المقابلة الافتراضية",
+   "مقابلة الإجهاد",
+   "المقابلة السلوكية"
+  ],
+  "answerIndex": 3,
+  "ref": {
+   "url": "chapters/chapter-2-lesson.html#behavioral",
+   "label": "المقابلة السلوكية"
+  }
+ },
+ {
+  "origin": "bank",
+  "type": "mcq",
+  "question": "صاحب فكرة تقييم الكفاءات ببحثه عام 1973 هو:",
+  "explanation": "ماكليلاند (هارفارد) أثبت أن نتائج الاختبارات الدراسية لا تتنبأ بالنجاح بالعمل.",
+  "options": [
+   "ديفيد ماكليلاند",
+   "روجر فيشر",
+   "توم بيترز",
+   "جون أدير"
+  ],
+  "answerIndex": 0,
+  "ref": {
+   "url": "chapters/chapter-2-lesson.html#competencies",
+   "label": "الكفاءات"
+  }
+ },
+ {
+  "origin": "bank",
+  "type": "tf",
+  "question": "الفرق بين المهارة والقدرة أن المهارة نتاج التدريب والخبرة بينما القدرة فطرية.",
+  "explanation": "صحيح حسب المقرر.",
+  "answer": true,
+  "ref": {
+   "url": "chapters/chapter-2-lesson.html#competencies",
+   "label": "الكفاءات"
+  }
+ },
+ {
+  "origin": "bank",
+  "type": "tf",
+  "question": "خلال الأشهر الثلاثة الأولى (فترة الاختبار) يحق للطرفين قانوناً إنهاء العمل فوراً دون التزامات.",
+  "explanation": "صحيح، وهي اختبار لك أيضاً لتقييم مكان العمل.",
+  "answer": true,
+  "ref": {
+   "url": "chapters/chapter-2-lesson.html#probation",
+   "label": "فترة الاختبار"
+  }
+ },
+ {
+  "origin": "bank",
+  "type": "tf",
+  "question": "إذا رفضت الشركة طلبك بزيادة الراتب بشكل قاطع، أخبرهم أنك ستردّ على عرضهم خلال يومي عمل.",
+  "explanation": "صحيح حسب المقرر، والتزم بذلك.",
+  "answer": true,
+  "ref": {
+   "url": "chapters/chapter-2-lesson.html#accepted",
+   "label": "عند قبولك"
+  }
+ },
+ {
+  "origin": "bank",
+  "type": "tf",
+  "question": "الهدف من أسئلة مقابلة الإجهاد غالباً هو الوصول إلى الجواب الصحيح.",
+  "explanation": "خطأ: الهدف غالباً طريقة الإجابة والتصرف بهدوء.",
+  "answer": false,
+  "ref": {
+   "url": "chapters/chapter-2-lesson.html#stress",
+   "label": "مقابلة الإجهاد"
+  }
  }
 ];

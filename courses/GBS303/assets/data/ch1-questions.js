@@ -265,7 +265,7 @@ const CH1_POOL = [
  {
   "origin": "gen",
   "type": "tf",
-  "question": "أول سيرة ذاتية عُرفت في التاريخ كتبها ليوناردو دافنشي سنة 1482م وأرسلها إلى دوق ميلانو.",
+  "question": "أول سيرة ذاتية عُرفت في التاريخ كتبها ليوناردو دافنشي وأرسلها إلى دوق ميلانو.",
   "answer": true,
   "explanation": "صحيح.",
   "ref": {
@@ -571,6 +571,100 @@ const CH1_POOL = [
   "ref": {
    "url": "chapters/chapter-1-lesson.html#types",
    "label": "أنواع السيرة الذاتية"
+  }
+ },
+ {
+  "origin": "bank",
+  "type": "tf",
+  "question": "إذا كنت تتقدم لعمل غير معروف ولم يكن هدفك الوظيفي محدداً فمن المرجح أن يتم تجاهل سيرتك الذاتية.",
+  "explanation": "صحيح حسب المقرر: الهدف هو أداة الفلترة الأولى، فاجعله محدداً وذا معنى.",
+  "answer": true,
+  "ref": {
+   "url": "chapters/chapter-1-lesson.html#contact",
+   "label": "نصائح الهدف الوظيفي"
+  }
+ },
+ {
+  "origin": "bank",
+  "type": "tf",
+  "question": "يُنصح بذكر اسم الشركة في الهدف الوظيفي إذا كنت تعرفه.",
+  "explanation": "صحيح، مع إضافة المهارات المرتبطة بصلب العمل.",
+  "answer": true,
+  "ref": {
+   "url": "chapters/chapter-1-lesson.html#contact",
+   "label": "نصائح الهدف الوظيفي"
+  }
+ },
+ {
+  "origin": "bank",
+  "type": "tf",
+  "question": "ترجمة نتائج عملك إلى أرقام وبدء الجمل بالأفعال يعطي انطباعاً بأنك شخص فاعل.",
+  "explanation": "صحيح حسب المقرر: الأرقام لغة يفهمها أصحاب العمل.",
+  "answer": true,
+  "ref": {
+   "url": "chapters/chapter-1-lesson.html#experience",
+   "label": "نصائح الخبرة والتعليم"
+  }
+ },
+ {
+  "origin": "bank",
+  "type": "tf",
+  "question": "يجب دائماً ذكر المدرسة الثانوية في قسم التعليم.",
+  "explanation": "خطأ: لا تُذكر إلا إذا كانت مدرسة متميزة ولها سجل مميز.",
+  "answer": false,
+  "ref": {
+   "url": "chapters/chapter-1-lesson.html#experience",
+   "label": "نصائح الخبرة والتعليم"
+  }
+ },
+ {
+  "origin": "bank",
+  "type": "tf",
+  "question": "يمكن ذكر العمل التطوعي أثناء الدراسة في قسم الخبرة العملية.",
+  "explanation": "صحيح حسب المقرر.",
+  "answer": true,
+  "ref": {
+   "url": "chapters/chapter-1-lesson.html#experience",
+   "label": "نصائح الخبرة والتعليم"
+  }
+ },
+ {
+  "origin": "bank",
+  "type": "mcq",
+  "question": "عند كتابة قسم المهارات يُفضَّل:",
+  "explanation": "ذكر طريقة الاكتساب يزيد فرص مطابقة مهاراتك مع المطلوب.",
+  "options": [
+   "ذكر المهارات فقط دون تفاصيل",
+   "ذكر كيف اكتسبت كل مهارة",
+   "ذكر المهارات غير المرتبطة بالوظيفة",
+   "وضعها في نهاية السيرة دائماً"
+  ],
+  "answerIndex": 1,
+  "ref": {
+   "url": "chapters/chapter-1-lesson.html#skills-courses",
+   "label": "المهارات والدورات"
+  }
+ },
+ {
+  "origin": "bank",
+  "type": "tf",
+  "question": "تعدّ الهوايات نقطة قوة في السيرة الذاتية فقط إذا كانت لها صلة بمجال العمل.",
+  "explanation": "صحيح؛ أغلب أصحاب العمل لا يهمهم أنك تحب السباحة أو الشطرنج.",
+  "answer": true,
+  "ref": {
+   "url": "chapters/chapter-1-lesson.html#others",
+   "label": "تفاصيل بقية الأقسام"
+  }
+ },
+ {
+  "origin": "bank",
+  "type": "tf",
+  "question": "يُكتب قسم المنشورات والأبحاث في جميع أنواع السير الذاتية.",
+  "explanation": "خطأ: يُضاف فقط في السير الأكاديمية وللمناصب الأكاديمية.",
+  "answer": false,
+  "ref": {
+   "url": "chapters/chapter-1-lesson.html#others",
+   "label": "تفاصيل بقية الأقسام"
   }
  }
 ];

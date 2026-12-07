@@ -1,7 +1,6 @@
 /* GBS301 — بنك أسئلة الفصل 9: نظام إدارة الامتحانات (مولّد من build.py) */
 const CH9_POOL = [
- {book:1, 
-  "origin": "bank",
+ {book:1, "origin": "bank",
   "type": "tf",
   "question": "يجري تصنيف جميع المستخدمين الذين يقومون بنفس الدور الوظيفي أو الذين يمتلكون نفس الصلاحيات ضمن فئات.",
   "answer": true,
@@ -11,8 +10,7 @@ const CH9_POOL = [
    "label": "المستخدمين والمجموعات والصلاحيات"
   }
  },
- {book:2, 
-  "origin": "bank",
+ {book:2, "origin": "bank",
   "type": "tf",
   "question": "المتعلمون الذين لا ينتمون إلى المؤسسة التعليمية التي تستخدم نظام الامتحانات هم المتعلمون الداخليون.",
   "answer": false,
@@ -22,8 +20,7 @@ const CH9_POOL = [
    "label": "المستخدمين والمجموعات والصلاحيات"
   }
  },
- {book:3, 
-  "origin": "bank",
+ {book:3, "origin": "bank",
   "type": "tf",
   "question": "التقارير التي تعطي معلومات تفصيلية عن كل جزء في النظام هي التقارير الإحصائية.",
   "answer": false,
@@ -33,8 +30,7 @@ const CH9_POOL = [
    "label": "الجدولة والتقارير والمراقبة"
   }
  },
- {book:4, 
-  "origin": "bank",
+ {book:4, "origin": "bank",
   "type": "tf",
   "question": "التقارير التي تساعد على اتخاذ القرارات والتي تقوم بتقييم العملية التعليمية ككل هي التقارير الكلاسيكية.",
   "answer": false,
@@ -44,8 +40,7 @@ const CH9_POOL = [
    "label": "الجدولة والتقارير والمراقبة"
   }
  },
- {book:5, 
-  "origin": "bank",
+ {book:5, "origin": "bank",
   "type": "tf",
   "question": "بشكل عام تكون الامتحانات الرسمية من النمط التجميعي.",
   "answer": true,
@@ -55,8 +50,7 @@ const CH9_POOL = [
    "label": "أنواع الامتحانات"
   }
  },
- {book:6, 
-  "origin": "bank",
+ {book:6, "origin": "bank",
   "type": "mcq",
   "question": "مع ظهور التعلم الإلكتروني ودخول الحاسوب والإنترنت عالم التعلم، تطورت نظم إدارة الامتحانات وأصبحت تضم:",
   "options": [
@@ -72,8 +66,7 @@ const CH9_POOL = [
    "label": "خدمات أنظمة إدارة الامتحانات"
   }
  },
- {book:7, 
-  "origin": "bank",
+ {book:7, "origin": "bank",
   "type": "mcq",
   "question": "واحد مما يلي يعتبر من مزايا نظام إدارة الامتحانات:",
   "options": [
@@ -89,8 +82,7 @@ const CH9_POOL = [
    "label": "خدمات أنظمة إدارة الامتحانات"
   }
  },
- {book:8, 
-  "origin": "bank",
+ {book:8, "origin": "bank",
   "type": "mcq",
   "question": "يعتبر نظام إدارة الصلاحيات نظاماً جزئياً من:",
   "options": [
@@ -106,8 +98,7 @@ const CH9_POOL = [
    "label": "الأنظمة الجزئية لـAMS"
   }
  },
- {book:9, 
-  "origin": "bank",
+ {book:9, "origin": "bank",
   "type": "mcq",
   "question": "واحد مما يلي يعتبر من المزايا التي يوفرها نظام إدارة بنك الأسئلة:",
   "options": [

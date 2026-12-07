@@ -1,8 +1,7 @@
 /* بنك أسئلة الفصل 9 — القياس والمقياس.
    origin:"bank" = أصله من أسئلة الدورات السابقة (الإجابة محقّقة من نص المقرر)، origin:"gen" = مولّد من محتوى المقرر. */
 const CH9_POOL = [
- {book:1, 
-  "origin": "bank",
+ {book:1, "origin": "bank",
   "type": "tf",
   "question": "صلاحية المحتوى هي حكم شخصي يشير إلى مدى تمثيل المقياس لكافة جوانب الفكرة التي يتم قياسها، وهي ذاتية وليست موضوعية.",
   "explanation": "صحيح — هيك بالضبط تعريف صلاحية المحتوى.",
@@ -108,8 +107,7 @@ const CH9_POOL = [
    "label": "أنواع الصلاحية"
   }
  },
- {book:3, 
-  "origin": "bank",
+ {"origin": "bank",
   "type": "tf",
   "question": "ثبات المقياس يشير إلى مدى قدرة المقياس على إنتاج نتائج متماثلة أو متشابهة إذا تكرر القياس.",
   "explanation": "صحيح — هيك بالضبط تعريف ثبات المقياس.",
@@ -130,7 +128,7 @@ const CH9_POOL = [
    "label": "المقياس متعدد العبارات"
   }
  },
- {
+ {book:5, 
   "origin": "bank",
   "type": "mcq",
   "question": "مقاييس التصنيف المبنية على مجموعة من الفئات تعني:",
@@ -158,8 +156,7 @@ const CH9_POOL = [
    "label": "أنواع الصلاحية"
   }
  },
- {book:2, 
-  "origin": "bank",
+ {book:2, "origin": "bank",
   "type": "tf",
   "question": "يتم تقييم المقاييس متعددة العبارات في كل مرة تُستخدم فيها حتى لو أثبتت الدراسات السابقة جودتها.",
   "answer": true,
@@ -180,8 +177,7 @@ const CH9_POOL = [
    "label": "أنواع الصلاحية"
   }
  },
- {book:4, 
-  "origin": "bank",
+ {book:3, "origin": "bank",
   "type": "mcq",
   "question": "صلاحية البناء:",
   "options": [
@@ -510,6 +506,22 @@ const CH9_POOL = [
   "ref": {
    "url": "chapters/chapter-9-lesson.html#multi-item",
    "label": "المقياس متعدد العبارات"
+  }
+ },
+ {book:4, "origin": "bank",
+  "type": "mcq",
+  "question": "مقياس التصنيف المتصل أو المستمر يشتمل على:",
+  "explanation": "ليكرت وستابل والصفات المتضادة مقاييس تصنيف مبنية على فئات (Itemized)، وليست مقاييس متصلة.",
+  "options": [
+   "مقياس Likert",
+   "مقياس Staple",
+   "مقياس الصفات المتضادة",
+   "كل ما سبق غير صحيح"
+  ],
+  "answerIndex": 3,
+  "ref": {
+   "url": "chapters/chapter-9-lesson.html#noncomparative",
+   "label": "المقاييس غير المقارنة"
   }
  }
 ];

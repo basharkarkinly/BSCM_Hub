@@ -18,8 +18,7 @@ const CH6_POOL = [
    "label": "البحوث الكمية والوصفية"
   }
  },
- {book:2, 
-  "origin": "bank",
+ {book:2, "origin": "bank",
   "type": "tf",
   "question": "العينات البريدية المستمرة تتضمن عينة كبيرة وعلى مستوى جغرافي كبير.",
   "explanation": "صحيح — وتتكون من أفراد وافقوا على المشاركة الدورية.",
@@ -63,8 +62,7 @@ const CH6_POOL = [
    "label": "أساليب الاستقصاء"
   }
  },
- {book:1, 
-  "origin": "bank",
+ {book:1, "origin": "bank",
   "type": "tf",
   "question": "المنهج الكمي أفضل من المنهج النوعي في البحوث الإدارية.",
   "answer": false,
@@ -74,8 +72,7 @@ const CH6_POOL = [
    "label": "البحوث الكمية والوصفية"
   }
  },
- {book:3, 
-  "origin": "bank",
+ {book:3, "origin": "bank",
   "type": "tf",
   "question": "الرقابة والسيطرة على بيئة الإجابة من العوامل المتعلقة بالمستجوبين.",
   "answer": false,
@@ -85,8 +82,7 @@ const CH6_POOL = [
    "label": "معايير المقارنة بين أساليب الاستقصاء"
   }
  },
- {book:4, 
-  "origin": "bank",
+ {book:4, "origin": "bank",
   "type": "tf",
   "question": "تنوع الأسئلة ومرونتها من الأمور المتعلقة بالمهمة في المفاضلة بين أنواع الاستقصاء.",
   "answer": true,
@@ -96,8 +92,7 @@ const CH6_POOL = [
    "label": "معايير المقارنة بين أساليب الاستقصاء"
   }
  },
- {book:5, 
-  "origin": "bank",
+ {book:5, "origin": "bank",
   "type": "tf",
   "question": "الاستقصاء في أماكن العمل مناسب خصوصاً للأبحاث المتعلقة بالموارد البشرية.",
   "answer": true,
@@ -107,8 +102,7 @@ const CH6_POOL = [
    "label": "الاستقصاء الشخصي"
   }
  },
- {book:6, 
-  "origin": "bank",
+ {book:6, "origin": "bank",
   "type": "mcq",
   "question": "البحوث الكمية هي:",
   "options": [
@@ -124,8 +118,7 @@ const CH6_POOL = [
    "label": "البحوث الكمية والوصفية"
   }
  },
- {book:7, 
-  "origin": "bank",
+ {book:7, "origin": "bank",
   "type": "mcq",
   "question": "تستخدم البحوث الكمية:",
   "options": [

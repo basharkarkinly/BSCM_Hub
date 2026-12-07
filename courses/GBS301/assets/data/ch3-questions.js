@@ -1,7 +1,6 @@
 /* GBS301 — بنك أسئلة الفصل 3: مهارات التعلم الافتراضي: كتابة التقارير (مولّد من build.py) */
 const CH3_POOL = [
- {book:1, 
-  "origin": "bank",
+ {book:1, "origin": "bank",
   "type": "tf",
   "question": "يهدف التقرير إلى الإبلاغ والإعلام بأكثر وضوح وإيجاز ممكن.",
   "answer": true,
@@ -11,8 +10,7 @@ const CH3_POOL = [
    "label": "شو هو التقرير؟"
   }
  },
- {book:2, 
-  "origin": "bank",
+ {book:2, "origin": "bank",
   "type": "tf",
   "question": "يتشابه التقرير والمقال إلى حد التطابق.",
   "answer": false,
@@ -22,8 +20,7 @@ const CH3_POOL = [
    "label": "الفرق بين التقرير والمقال"
   }
  },
- {book:3, 
-  "origin": "bank",
+ {book:3, "origin": "bank",
   "type": "tf",
   "question": "يكتب الملخص (التنفيذي) بعد كتابة التقرير.",
   "answer": true,
@@ -33,8 +30,7 @@ const CH3_POOL = [
    "label": "الملخص التنفيذي"
   }
  },
- {book:4, 
-  "origin": "bank",
+ {book:4, "origin": "bank",
   "type": "tf",
   "question": "يجب أن ترتبط الخاتمة بأهداف التقرير بشكل واضح.",
   "answer": true,
@@ -44,8 +40,7 @@ const CH3_POOL = [
    "label": "الخاتمة والتوصيات"
   }
  },
- {book:5, 
-  "origin": "bank",
+ {book:5, "origin": "bank",
   "type": "tf",
   "question": "يحتوي الملحق على المواد المفصلة والتقنية للغاية أو المواد المعقدة لإدراجها في متن التقرير.",
   "answer": false,
@@ -55,8 +50,7 @@ const CH3_POOL = [
    "label": "المراجع والملاحق"
   }
  },
- {book:6, 
-  "origin": "bank",
+ {book:6, "origin": "bank",
   "type": "mcq",
   "question": "واحد مما يلي ليس من خصائص التقرير:",
   "options": [
@@ -72,8 +66,7 @@ const CH3_POOL = [
    "label": "الفرق بين التقرير والمقال"
   }
  },
- {book:7, 
-  "origin": "bank",
+ {book:7, "origin": "bank",
   "type": "mcq",
   "question": "واحد مما يلي من خصائص المقال:",
   "options": [
@@ -106,8 +99,7 @@ const CH3_POOL = [
    "label": "الأقسام الرئيسية للتقرير"
   }
  },
- {book:8, 
-  "origin": "bank",
+ {book:8, "origin": "bank",
   "type": "mcq",
   "question": "واحد مما يلي من الأقسام الضرورية في هيكل التقرير:",
   "options": [
@@ -123,8 +115,7 @@ const CH3_POOL = [
    "label": "الأقسام الرئيسية للتقرير"
   }
  },
- {book:9, 
-  "origin": "bank",
+ {book:9, "origin": "bank",
   "type": "mcq",
   "question": "الرسالة التي يحملها الشخص المكلف بكتابة التقرير لتقديم تقريره:",
   "options": [

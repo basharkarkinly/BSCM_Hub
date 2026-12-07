@@ -1,7 +1,6 @@
 /* GBS301 — بنك أسئلة الفصل 8: نظام إدارة التعلم LMS (مولّد من build.py) */
 const CH8_POOL = [
- {book:1, 
-  "origin": "bank",
+ {book:1, "origin": "bank",
   "type": "tf",
   "question": "يؤمن LMS الأدوات اللازمة لتتبع عمل المعلمين والمتعلمين وإصدار تقارير بذلك.",
   "answer": true,
@@ -11,8 +10,7 @@ const CH8_POOL = [
    "label": "ميزات نظام إدارة التعلم"
   }
  },
- {book:2, 
-  "origin": "bank",
+ {book:2, "origin": "bank",
   "type": "tf",
   "question": "يؤمن LCMS وسائل التواصل بين المعلمين والمتعلمين مثل منتديات الحوار وغرف الدردشة والبريد الإلكتروني.",
   "answer": false,
@@ -22,8 +20,7 @@ const CH8_POOL = [
    "label": "ميزات نظام إدارة التعلم"
   }
  },
- {book:3, 
-  "origin": "bank",
+ {book:3, "origin": "bank",
   "type": "tf",
   "question": "يحدد معيار SCORM أسلوباً معيارياً لبناء المحتوى التعليمي الذي تستقبله أنظمة إدارة التعلم مما يضمن توافق هذا المحتوى مع أي نظام إدارة تعلم.",
   "answer": true,
@@ -33,8 +30,7 @@ const CH8_POOL = [
    "label": "معيرة المحتوى: SCORM وxAPI"
   }
  },
- {book:4, 
-  "origin": "bank",
+ {book:4, "origin": "bank",
   "type": "tf",
   "question": "نعرف RLO بأنه كيان رقمي تم تصميمه ليحقق هدفاً تعليمياً محدداً ويمكن إعادة استخدامه لدعم عملية التعلم.",
   "answer": true,
@@ -44,8 +40,7 @@ const CH8_POOL = [
    "label": "LCMS والغرض التعليمي RLO"
   }
  },
- {book:5, 
-  "origin": "bank",
+ {book:5, "origin": "bank",
   "type": "mcq",
   "question": "أي من الميزات التالية ليست بالضرورة من ميزات نظم إدارة التعلم:",
   "options": [
@@ -61,8 +56,7 @@ const CH8_POOL = [
    "label": "ميزات نظام إدارة التعلم"
   }
  },
- {book:6, 
-  "origin": "bank",
+ {book:6, "origin": "bank",
   "type": "mcq",
   "question": "أي من العناصر التالية متضمنة في بنية RLO:",
   "options": [

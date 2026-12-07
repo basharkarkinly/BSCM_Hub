@@ -511,7 +511,12 @@ const CH7_POOL = [
   "origin": "gen",
   "type": "mcq",
   "question": "من المواقع التي تساعد في تصميم ونشر الاستبيان وجمع النتائج:",
-  "options": ["«Google Forms» و«Outlook»", "«Google Forms» و«Survey Monkey»", "«Outlook» و«Microsoft Word»", "«Survey Monkey» و«Outlook»"],
+  "options": [
+   "«Google Forms» و«Outlook»",
+   "«Google Forms» و«Survey Monkey»",
+   "«Outlook» و«Microsoft Word»",
+   "«Survey Monkey» و«Outlook»"
+  ],
   "answerIndex": 1,
   "explanation": "Google Forms وSurvey Monkey. أما Outlook فللبريد وWord لتحرير النصوص.",
   "ref": {
@@ -613,6 +618,23 @@ const CH7_POOL = [
   "ref": {
    "url": "chapters/chapter-7-lesson.html#results",
    "label": "عرض النتائج"
+  }
+ },
+ {book:10, 
+  "origin": "bank",
+  "type": "mcq",
+  "question": "يعتبر السؤال التالي من أي نمط: (عبّر عن رأيك تجاه ما يلي) موافق جداً / موافق / حيادي / غير موافق / غير موافق بشدة",
+  "explanation": "هذا مقياس ليكرت، وتُقاس به الأسئلة توافقية الإجابة.",
+  "options": [
+   "توافقي الإجابة",
+   "تقديري الإجابة",
+   "متعدد الإجابة",
+   "جميع الأجوبة خاطئة"
+  ],
+  "answerIndex": 0,
+  "ref": {
+   "url": "chapters/chapter-7-lesson.html#closed",
+   "label": "أنواع الأسئلة المغلقة"
   }
  }
 ];

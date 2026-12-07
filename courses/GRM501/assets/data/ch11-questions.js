@@ -23,8 +23,7 @@ const CH11_POOL = [
    "label": "العشوائية وغير العشوائية"
   }
  },
- {book:3, 
-  "origin": "bank",
+ {book:4, "origin": "bank",
   "type": "mcq",
   "question": "العينة والمجتمع:",
   "options": [
@@ -40,8 +39,7 @@ const CH11_POOL = [
    "label": "مجتمع البحث والعينة"
   }
  },
- {book:4, 
-  "origin": "bank",
+ {book:5, "origin": "bank",
   "type": "mcq",
   "question": "العينة التحكمية هي:",
   "options": [
@@ -57,8 +55,7 @@ const CH11_POOL = [
    "label": "أنواع العينات غير العشوائية"
   }
  },
- {book:5, 
-  "origin": "bank",
+ {book:6, "origin": "bank",
   "type": "mcq",
   "question": "يتم تحديد حجم العينة بناءً على:",
   "options": [
@@ -74,8 +71,7 @@ const CH11_POOL = [
    "label": "حجم العينة"
   }
  },
- {book:1, 
-  "origin": "bank",
+ {book:2, "origin": "bank",
   "type": "tf",
   "question": "يتم تحديد مجتمع البحث بناءً على نوع العينة المطلوبة.",
   "answer": false,
@@ -85,8 +81,7 @@ const CH11_POOL = [
    "label": "مجتمع البحث والعينة"
   }
  },
- {book:2, 
-  "origin": "bank",
+ {book:3, "origin": "bank",
   "type": "tf",
   "question": "العينة الطبقية تستخدم عندما يكون مجتمع البحث متجانساً تماماً.",
   "answer": false,
@@ -448,6 +443,16 @@ const CH11_POOL = [
   "ref": {
    "url": "chapters/chapter-11-lesson.html#sample-size",
    "label": "حجم العينة"
+  }
+ },
+ {book:1, "origin": "bank",
+  "type": "tf",
+  "question": "عينة البحث هي الأفراد الذين تنطبق عليهم نتائج البحث.",
+  "explanation": "خطأ: هذا وصف مجتمع البحث؛ العينة جزء منه تُسحب لتمثيله.",
+  "answer": false,
+  "ref": {
+   "url": "chapters/chapter-11-lesson.html#population-sample",
+   "label": "المجتمع والعينة"
   }
  }
 ];

@@ -1,8 +1,7 @@
 /* بنك أسئلة الفصل 3 — تطوير معالجة لمشكلة البحث.
    origin:"bank" = أصله من أسئلة الدورات السابقة (الإجابة محقّقة من نص المقرر)، origin:"gen" = مولّد من محتوى المقرر. */
 const CH3_POOL = [
- {book:3, 
-  "origin": "bank",
+ {book:5, "origin": "bank",
   "type": "tf",
   "question": "يؤثر المتغير التابع على المتغير المستقل.",
   "explanation": "خطأ — العكس هو الصحيح: المتغير المستقل يؤثر على المتغير التابع.",
@@ -191,8 +190,7 @@ const CH3_POOL = [
    "label": "قاعدة الصياغة"
   }
  },
- {book:1, 
-  "origin": "bank",
+ {book:3, "origin": "bank",
   "type": "tf",
   "question": "يمكن للباحث أن يصيغ الفرضية بطريقة العدم والبديلة في آن واحد.",
   "answer": false,
@@ -202,8 +200,7 @@ const CH3_POOL = [
    "label": "قاعدة الصياغة"
   }
  },
- {book:2, 
-  "origin": "bank",
+ {book:4, "origin": "bank",
   "type": "tf",
   "question": "يحصل الباحث على تساؤلاته البحثية من الخطوة الأولى للبحث.",
   "answer": true,
@@ -213,8 +210,7 @@ const CH3_POOL = [
    "label": "تساؤلات البحث"
   }
  },
- {book:4, 
-  "origin": "bank",
+ {book:6, "origin": "bank",
   "type": "tf",
   "question": "الفرضية عبارة عن إجابة على التساؤل البحثي.",
   "answer": true,
@@ -224,8 +220,7 @@ const CH3_POOL = [
    "label": "فرضيات البحث"
   }
  },
- {book:5, 
-  "origin": "bank",
+ {book:7, "origin": "bank",
   "type": "tf",
   "question": "ليس من الضروري أن تكون الفرضيات قابلة للاختبار.",
   "answer": false,
@@ -235,8 +230,7 @@ const CH3_POOL = [
    "label": "فرضيات البحث"
   }
  },
- {book:6, 
-  "origin": "bank",
+ {book:8, "origin": "bank",
   "type": "tf",
   "question": "يجب أن يكون المتغير قابلاً للقياس.",
   "answer": true,
@@ -246,8 +240,7 @@ const CH3_POOL = [
    "label": "المتغيرات وأنواعها"
   }
  },
- {book:7, 
-  "origin": "bank",
+ {book:9, "origin": "bank",
   "type": "mcq",
   "question": "أي من التالي لا ينتمي للخطوة الثانية من البحث؟",
   "options": [
@@ -263,8 +256,7 @@ const CH3_POOL = [
    "label": "تحديد المعلومات المطلوبة"
   }
  },
- {book:9, 
-  "origin": "bank",
+ {book:11, "origin": "bank",
   "type": "mcq",
   "question": "من صفات المتغير:",
   "options": [
@@ -280,8 +272,7 @@ const CH3_POOL = [
    "label": "المتغيرات وأنواعها"
   }
  },
- {book:8, 
-  "origin": "bank",
+ {book:10, "origin": "bank",
   "type": "mcq",
   "question": "الخطوة التي تلي تطوير معالجة للمشكلة هي:",
   "options": [
@@ -514,6 +505,32 @@ const CH3_POOL = [
   "ref": {
    "url": "chapters/chapter-3-lesson.html#variables",
    "label": "المتغيرات وأنواعها"
+  }
+ },
+ {book:1, "origin": "bank",
+  "type": "tf",
+  "question": "تساعد نتائج الخطوة الثانية من البحث على اتخاذ القرارات الإدارية.",
+  "explanation": "خطأ: الخطوة الثانية هي تطوير معالجة للمشكلة (النظرية والتساؤلات والفرضيات)، أما النتائج اللي بتساعد بالقرار فبتجي بآخر خطوات البحث.",
+  "answer": false,
+  "ref": {
+   "url": "chapters/chapter-3-lesson.html#research-questions",
+   "label": "التساؤلات البحثية"
+  }
+ },
+ {book:2, "origin": "bank",
+  "type": "mcq",
+  "question": "إن الخطوة التي تلي تطوير معالجة للمشكلة هي:",
+  "explanation": "بعد تحديد المشكلة وتطوير معالجة لها يأتي تصميم البحث.",
+  "options": [
+   "تصميم البحث",
+   "التحديد الأولي للمشكلة",
+   "جمع البيانات",
+   "تحليل البيانات"
+  ],
+  "answerIndex": 0,
+  "ref": {
+   "url": "chapters/chapter-3-lesson.html#required-info",
+   "label": "المعلومات المطلوبة"
   }
  }
 ];

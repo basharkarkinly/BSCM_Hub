@@ -1,8 +1,7 @@
 /* بنك أسئلة الفصل 10 — تصميم الاستبيان والأسئلة.
    origin:"bank" = أصله من أسئلة الدورات السابقة (الإجابة محقّقة من نص المقرر)، origin:"gen" = مولّد من محتوى المقرر. */
 const CH10_POOL = [
- {
-  "origin": "bank",
+ {book:5, "origin": "bank",
   "type": "mcq",
   "question": "التصميم الفعال للاستبيان يشمل:",
   "options": [
@@ -18,8 +17,7 @@ const CH10_POOL = [
    "label": "الكلمات والترتيب"
   }
  },
- {
-  "origin": "bank",
+ {book:6, "origin": "bank",
   "type": "mcq",
   "question": "يعني اختبار الصدق:",
   "options": [
@@ -35,8 +33,7 @@ const CH10_POOL = [
    "label": "الخطوات 8–10"
   }
  },
- {
-  "origin": "bank",
+ {book:7, "origin": "bank",
   "type": "mcq",
   "question": "من خلال الأسئلة المفتوحة:",
   "options": [
@@ -52,8 +49,7 @@ const CH10_POOL = [
    "label": "الخطوة الخامسة: شكل السؤال"
   }
  },
- {
-  "origin": "bank",
+ {book:1, "origin": "bank",
   "type": "tf",
   "question": "الأسئلة المفتوحة تعطي إمكانية اختيار إجابة من بين عدة إجابات.",
   "answer": false,
@@ -63,8 +59,7 @@ const CH10_POOL = [
    "label": "الخطوة الخامسة: شكل السؤال"
   }
  },
- {
-  "origin": "bank",
+ {book:2, "origin": "bank",
   "type": "tf",
   "question": "اختبار الصدق يعني إعطاء نتائج متقاربة عند إعادة توزيع الاستبيان بفترات غير متقاربة.",
   "answer": false,
@@ -74,8 +69,7 @@ const CH10_POOL = [
    "label": "الخطوات 8–10"
   }
  },
- {
-  "origin": "bank",
+ {book:3, "origin": "bank",
   "type": "tf",
   "question": "في الأسئلة المغلقة لا يمكن للمجيب الخروج عن الخيارات المحددة له.",
   "answer": true,
@@ -85,8 +79,7 @@ const CH10_POOL = [
    "label": "الخطوة الخامسة: شكل السؤال"
   }
  },
- {
-  "origin": "bank",
+ {book:4, "origin": "bank",
   "type": "tf",
   "question": "لا مشكلة بأن تكون صفحات الاستبيان حوالي 10 صفحات.",
   "answer": false,

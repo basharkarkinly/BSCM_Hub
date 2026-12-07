@@ -44,7 +44,8 @@ const CH1_POOL = [
   "ref": {
    "url": "chapters/chapter-1-lesson.html#components-causes",
    "label": "الفصل 1"
-  }
+  },
+  "book": 5
  },
  {
   "origin": "bank",
@@ -384,7 +385,8 @@ const CH1_POOL = [
   "ref": {
    "url": "chapters/chapter-1-lesson.html#components-causes",
    "label": "مكوّنات المنظمة"
-  }
+  },
+  "book": 1
  },
  {
   "origin": "bank",
@@ -395,7 +397,8 @@ const CH1_POOL = [
   "ref": {
    "url": "chapters/chapter-1-lesson.html#components-causes",
    "label": "مسببات تكوين المنظمة"
-  }
+  },
+  "book": 2
  },
  {
   "origin": "bank",
@@ -406,7 +409,8 @@ const CH1_POOL = [
   "ref": {
    "url": "chapters/chapter-1-lesson.html#types-challenges",
    "label": "التحديات"
-  }
+  },
+  "book": 3
  },
  {
   "origin": "bank",
@@ -417,7 +421,8 @@ const CH1_POOL = [
   "ref": {
    "url": "chapters/chapter-1-lesson.html#theory",
    "label": "معنى نظرية المنظمة"
-  }
+  },
+  "book": 4
  },
  {
   "origin": "bank",
@@ -434,6 +439,7 @@ const CH1_POOL = [
   "ref": {
    "url": "chapters/chapter-1-lesson.html#types-challenges",
    "label": "التحديات"
-  }
+  },
+  "book": 6
  }
 ];

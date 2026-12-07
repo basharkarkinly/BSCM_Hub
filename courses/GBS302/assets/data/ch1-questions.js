@@ -836,8 +836,7 @@ const CH1_POOL = [
    "label": "البرمجيات وأنواعها"
   }
  },
- {
-  "origin": "bank",
+ {book:3, "origin": "bank",
   "type": "tf",
   "question": "نظام DOS تطبيق برمجي.",
   "answer": false,
@@ -1042,6 +1041,93 @@ const CH1_POOL = [
   "ref": {
    "url": "chapters/chapter-1-lesson.html#qn-1-77",
    "label": "البرمجيات وأنواعها"
+  }
+ },
+ {book:1, "origin": "bank",
+  "type": "tf",
+  "question": "يتم ربط مكونات النظام بما يسمى اللوحة الأم.",
+  "explanation": "صح: كل مكونات الحاسوب بتنربط باللوحة الأم (Motherboard).",
+  "answer": true,
+  "ref": {
+   "url": "chapters/chapter-1-lesson.html#cpu",
+   "label": "وحدة المعالجة واللوحة الأم"
+  }
+ },
+ {book:2, "origin": "bank",
+  "type": "tf",
+  "question": "برنامج معالج النصوص مثال عن نظام تشغيل.",
+  "explanation": "خطأ: معالج النصوص (Word) برنامج تطبيقي، أما أنظمة التشغيل فمتل Windows وLINUX وMAC OS.",
+  "answer": false,
+  "ref": {
+   "url": "chapters/chapter-1-lesson.html#software",
+   "label": "البرمجيات"
+  }
+ },
+ {book:4, "origin": "bank",
+  "type": "tf",
+  "question": "لوحة المفاتيح جهاز إدخال.",
+  "explanation": "صح: لوحة المفاتيح من أجهزة الإدخال.",
+  "answer": true,
+  "ref": {
+   "url": "chapters/chapter-1-lesson.html#io",
+   "label": "أجهزة الإدخال والإخراج"
+  }
+ },
+ {book:5, "origin": "bank",
+  "type": "tf",
+  "question": "من أنواع الحواسيب: حاسوب محطة العمل.",
+  "explanation": "صح: حاسوب محطة العمل (Workstation) من أنواع الحواسيب.",
+  "answer": true,
+  "ref": {
+   "url": "chapters/chapter-1-lesson.html#types",
+   "label": "أنواع الحواسيب"
+  }
+ },
+ {book:6, "origin": "bank",
+  "type": "mcq",
+  "question": "أمثلة عن البرمجيات التطبيقية:",
+  "explanation": "كلها برمجيات تطبيقية.",
+  "options": [
+   "معالجة النصوص Word processing",
+   "الجداول الإلكترونية Spreadsheets",
+   "قواعد البيانات Database",
+   "جميع ما سبق"
+  ],
+  "answerIndex": 3,
+  "ref": {
+   "url": "chapters/chapter-1-lesson.html#software",
+   "label": "البرمجيات"
+  }
+ },
+ {book:7, "origin": "bank",
+  "type": "mcq",
+  "question": "أنظمة التشغيل مثل LINUX وMAC OS X:",
+  "explanation": "حسب المقرر: هالأنظمة بتستخدم GUI وبتتيح استخدام الفأرة وبتسمح بتعدد المستخدمين. (بالكتاب الخياران أ وب صحيحين، فجمعناهن بخيار واحد.)",
+  "options": [
+   "تستخدم واجهات المستخدم الرسومية GUI وتتيح التعامل مع الحاسوب باستخدام الفأرة",
+   "تتيح التعامل مع الحاسوب من خلال نظام Dos فقط",
+   "لا تسمح بتعدد المستخدمين",
+   "لا شيء مما سبق"
+  ],
+  "answerIndex": 0,
+  "ref": {
+   "url": "chapters/chapter-1-lesson.html#software",
+   "label": "البرمجيات"
+  }
+ },
+ {book:8, "origin": "bank",
+  "type": "mcq",
+  "question": "تعتبر من منافذ الإدخال والإخراج:",
+  "explanation": "HDMI وUSB تنيناتهن من منافذ الإدخال والإخراج.",
+  "options": [
+   "المنفذ متعدد الوسائط عالي الوضوح HDMI",
+   "المنفذ المتسلسل الشامل USB",
+   "جميع الأجوبة صحيحة"
+  ],
+  "answerIndex": 2,
+  "ref": {
+   "url": "chapters/chapter-1-lesson.html#io",
+   "label": "أجهزة الإدخال والإخراج"
   }
  }
 ];

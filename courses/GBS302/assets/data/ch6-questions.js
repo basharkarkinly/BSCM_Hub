@@ -806,5 +806,94 @@ const CH6_POOL = [
    "url": "chapters/chapter-6-lesson.html#proof",
    "label": "التدقيق والطباعة"
   }
+ },
+ {book:1, "origin": "bank",
+  "type": "tf",
+  "question": "لجعل الخط من نمط «غامق Bold» نستخدم الاختصار Ctrl + B.",
+  "explanation": "صح: Ctrl + B (أو Ctrl + 2) للغامق.",
+  "answer": true,
+  "ref": {
+   "url": "chapters/chapter-6-lesson.html#text",
+   "label": "تنسيق النص"
+  }
+ },
+ {book:2, "origin": "bank",
+  "type": "tf",
+  "question": "يتم إدراج جدول من خلال علامة التبويب «التصميم Design».",
+  "explanation": "خطأ: إدراج جدول من تبويب «إدراج Insert» ← جدول Table.",
+  "answer": false,
+  "ref": {
+   "url": "chapters/chapter-6-lesson.html#tables",
+   "label": "الجداول"
+  }
+ },
+ {book:3, "origin": "bank",
+  "type": "tf",
+  "question": "عند الرغبة بإضافة صف جديد تحت الصف المحدد يتم استخدام أمر «إدراج تحت Insert Below».",
+  "explanation": "صح.",
+  "answer": true,
+  "ref": {
+   "url": "chapters/chapter-6-lesson.html#tables",
+   "label": "الجداول"
+  }
+ },
+ {book:4, "origin": "bank",
+  "type": "tf",
+  "question": "يمكن تخصيص هوامش Margins الصفحة حسب القيم التي يرغب بها المستخدم.",
+  "explanation": "صح: من Custom Margins.",
+  "answer": true,
+  "ref": {
+   "url": "chapters/chapter-6-lesson.html#layout",
+   "label": "تخطيط الصفحة"
+  }
+ },
+ {book:5, 
+  "origin": "bank",
+  "type": "mcq",
+  "question": "لإدراج صورة Picture في Word نتبع المسار:",
+  "explanation": "الصور من تبويب إدراج ← مجموعة الرسوم التوضيحية.",
+  "options": [
+   "إدراج Insert ← الرسوم التوضيحية Illustrations ← صورة Picture ← إدراج",
+   "الصفحة الرئيسية Home ← الرسوم التوضيحية ← صورة ← إدراج",
+   "تخطيط الصفحة Page Layout ← الرسوم التوضيحية ← صورة ← إدراج",
+   "لا شيء مما سبق"
+  ],
+  "answerIndex": 0,
+  "ref": {
+   "url": "chapters/chapter-6-lesson.html#objects",
+   "label": "الأغراض والصور"
+  }
+ },
+ {book:6, "origin": "bank",
+  "type": "mcq",
+  "question": "لإدراج فاصل صفحة:",
+  "explanation": "الطريقتين بيدرجوا فاصل صفحة. (بالكتاب الخياران ب وت مكررين.)",
+  "options": [
+   "نضغط Ctrl + Enter",
+   "تخطيط الصفحة Page Layout ← إعداد الصفحة ← الفواصل Breaks ← صفحة Page",
+   "الطريقتان صحيحتان",
+   "لا شيء مما سبق"
+  ],
+  "answerIndex": 2,
+  "ref": {
+   "url": "chapters/chapter-6-lesson.html#layout",
+   "label": "تخطيط الصفحة"
+  }
+ },
+ {book:7, "origin": "bank",
+  "type": "mcq",
+  "question": "لتحديد خلية في جدول Word:",
+  "explanation": "حسب المقرر: نقر مزدوج جوّا الخلية بيحددها. هامش الصف بيحدد صف، وحافة العمود العلوية بتحدد عمود.",
+  "options": [
+   "انقر نقراً مزدوجاً داخل الخلية",
+   "انقر داخل الخلية نقرة واحدة",
+   "انقر على هامش الصف من خارج الجدول",
+   "انقر على حافة العمود العلوية"
+  ],
+  "answerIndex": 0,
+  "ref": {
+   "url": "chapters/chapter-6-lesson.html#tables",
+   "label": "الجداول"
+  }
  }
 ];

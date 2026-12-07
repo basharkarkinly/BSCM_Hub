@@ -73,8 +73,7 @@ const CH6_POOL = [
    "label": "المرونة"
   }
  },
- {
-  "origin": "bank",
+ {book:15, "origin": "bank",
   "type": "tf",
   "question": "مرونة السعر بالنسبة للطلب هي مقلوب مرونة الطلب بالنسبة للسعر.",
   "answer": true,
@@ -84,8 +83,7 @@ const CH6_POOL = [
    "label": "المرونة"
   }
  },
- {
-  "origin": "bank",
+ {book:8, "origin": "bank",
   "type": "tf",
   "question": "يكون تقعر منحني التابع نحو العينات السالبة إذا كانت إشارة المشتق الثاني موجبة.",
   "answer": false,
@@ -95,8 +93,7 @@ const CH6_POOL = [
    "label": "قواعد الاشتقاق"
   }
  },
- {
-  "origin": "bank",
+ {book:14, "origin": "bank",
   "type": "tf",
   "question": "إذا كانت مرونة الطلب بالنسبة للسعر أصغر من واحد، نقول إن الطلب مرن.",
   "answer": false,
@@ -106,7 +103,7 @@ const CH6_POOL = [
    "label": "المرونة"
   }
  },
- {
+ {book:24, 
   "origin": "bank",
   "type": "mcq",
   "question": "مشتق التابع الجيبي \\(F(x)=\\cos x\\) هو:",
@@ -124,7 +121,7 @@ const CH6_POOL = [
    "label": "قواعد الاشتقاق"
   }
  },
- {
+ {book:26, 
   "origin": "bank",
   "type": "mcq",
   "question": "مشتق التابع \\(F(x)=e^{ax}\\) هو:",
@@ -142,8 +139,7 @@ const CH6_POOL = [
    "label": "قواعد الاشتقاق"
   }
  },
- {
-  "origin": "bank",
+ {book:3, "origin": "bank",
   "type": "tf",
   "question": "مشتق التابع \\(F(x)=a\\) حيث \\(a\\) عدد حقيقي هو الصفر.",
   "answer": true,
@@ -153,8 +149,7 @@ const CH6_POOL = [
    "label": "قواعد الاشتقاق"
   }
  },
- {
-  "origin": "bank",
+ {book:7, "origin": "bank",
   "type": "tf",
   "question": "يكون التابع متناقصاً إذا كان مشتقه الأول موجباً.",
   "answer": false,
@@ -164,8 +159,7 @@ const CH6_POOL = [
    "label": "قواعد الاشتقاق"
   }
  },
- {
-  "origin": "bank",
+ {book:9, "origin": "bank",
   "type": "tf",
   "question": "ميل التابع \\(F(x)=3x-12\\) هو دوماً ثابت ويساوي 3.",
   "answer": true,
@@ -175,8 +169,7 @@ const CH6_POOL = [
    "label": "قواعد الاشتقاق"
   }
  },
- {
-  "origin": "bank",
+ {book:12, "origin": "bank",
   "type": "tf",
   "question": "تحقق نقاط الاستقرار (سواء كانت دنيا أو عليا أو انعطاف) المعادلة \\(F'(x)=0\\).",
   "answer": true,
@@ -186,7 +179,7 @@ const CH6_POOL = [
    "label": "النهايات الحدية والحل الأمثل"
   }
  },
- {
+ {book:18, 
   "origin": "bank",
   "type": "mcq",
   "question": "المشتق الأول للتابع \\(F(x)=3x^2-4x+2\\) هو:",
@@ -204,7 +197,7 @@ const CH6_POOL = [
    "label": "قواعد الاشتقاق"
   }
  },
- {
+ {book:21, 
   "origin": "bank",
   "type": "mcq",
   "question": "المشتق الثاني لتابع من الدرجة الثانية \\(F(x)=ax^2+bx+c\\) (\\(a\\ne0\\)) هو:",
@@ -222,7 +215,7 @@ const CH6_POOL = [
    "label": "قواعد الاشتقاق"
   }
  },
- {
+ {book:23, 
   "origin": "bank",
   "type": "mcq",
   "question": "مشتق تابع لوغاريتم طبيعي \\(y=\\ln F(x)\\) هو:",
@@ -240,8 +233,7 @@ const CH6_POOL = [
    "label": "قواعد الاشتقاق"
   }
  },
- {
-  "origin": "bank",
+ {book:29, "origin": "bank",
   "type": "mcq",
   "question": "لدينا تابع التكاليف الكلية \\(TC(Q)=Q^2-10Q\\)، فإن وسطي تكلفة القطعة \\(AC(Q)\\):",
   "options": [
@@ -258,8 +250,7 @@ const CH6_POOL = [
    "label": "التوابع الحدية"
   }
  },
- {
-  "origin": "bank",
+ {book:33, "origin": "bank",
   "type": "mcq",
   "question": "المشتق الجزئي للتابع \\(F(x,y)=2x^2+y^2\\) بالنسبة لـ\\(x\\) هو:",
   "options": [
@@ -311,5 +302,26 @@ const CH6_POOL = [
    "url": "chapters/chapter-6-lesson.html#marginal",
    "label": "التوابع الحدية"
   }
- }
+ },
+  /* ===== أسئلة الكتاب (آخر الفصل) ===== */
+  {book:1, "origin": "bank", "type": "tf", "question": "يُعبّر مماس المنحني البياني لتابع عند نقطة ما منه عن ظل الزاوية التي يصنعها المماس مع المحور الأفقي.", "answer": true, "explanation": "صح: المشتق عند النقطة = ميل المماس = ظل زاويته مع المحور الأفقي.", "ref": {"url": "chapters/chapter-6-lesson.html#rules", "label": "قواعد الاشتقاق"}},
+  {book:2, "origin": "bank", "type": "tf", "question": "ندعو عملية البحث عن مشتق تابع عددي بعملية التكامل Integration.", "answer": false, "explanation": "خطأ: اسمها الاشتقاق (التفاضل)، والتكامل عكسها.", "ref": {"url": "chapters/chapter-6-lesson.html#rules", "label": "قواعد الاشتقاق"}},
+  {book:4, "origin": "bank", "type": "tf", "question": "مشتق تابع عددي مضروب بعدد ثابت يساوي مشتق التابع مطروحاً منه الثابت.", "answer": false, "explanation": "خطأ: \\((c\\,f)'=c\\,f'\\).", "ref": {"url": "chapters/chapter-6-lesson.html#rules", "label": "قواعد الاشتقاق"}},
+  {book:5, "origin": "bank", "type": "tf", "question": "مشتق التابع الأسي \\(x^n\\) يساوي حاصل جداء الأس بالتابع بعد إنقاص الأس واحداً.", "answer": true, "explanation": "صح: \\((x^n)'=n\\,x^{n-1}\\).", "ref": {"url": "chapters/chapter-6-lesson.html#rules", "label": "قواعد الاشتقاق"}},
+  {book:6, "origin": "bank", "type": "tf", "question": "مشتق تابع لوغاريتم طبيعي يساوي مشتق ما داخل اللوغاريتم مقسوماً على التابع.", "answer": true, "explanation": "صح: \\((\\ln F)'=\\frac{F'}{F}\\).", "ref": {"url": "chapters/chapter-6-lesson.html#rules", "label": "قواعد الاشتقاق"}},
+  {book:10, "origin": "bank", "type": "tf", "question": "مشتق التابع \\(F(x)=x^n\\) هو \\(F'(x)=n\\,x^{n-1}\\).", "answer": true, "explanation": "صح.", "ref": {"url": "chapters/chapter-6-lesson.html#rules", "label": "قواعد الاشتقاق"}},
+  {book:11, "origin": "bank", "type": "tf", "question": "يُعبّر المشتق الثاني للتابع العددي عن تزايد أو تناقص التابع.", "answer": false, "explanation": "خطأ: التزايد والتناقص من إشارة المشتق الأول، والمشتق الثاني بيحدد التقعر.", "ref": {"url": "chapters/chapter-6-lesson.html#optimum", "label": "القيم القصوى"}},
+  {book:13, "origin": "bank", "type": "tf", "question": "مرونة الطلب بالنسبة للسعر هي النسبة المئوية للتغير في الطلب مقسومة على النسبة المئوية للتغير في السعر.", "answer": true, "explanation": "صح.", "ref": {"url": "chapters/chapter-6-lesson.html#elasticity", "label": "المرونة"}},
+  {book:16, "origin": "bank", "type": "tf", "question": "يمكن مقاربة التغير الإجمالي في تابع متعدد المتغيرات بتقريبات مقبولة للتغيرات المستقلة في المجاهيل (Small Increments Formula).", "answer": true, "explanation": "صح.", "ref": {"url": "chapters/chapter-6-lesson.html#partial", "label": "المشتقات الجزئية"}},
+  {book:17, "origin": "bank", "type": "tf", "question": "يمكن حساب المعدل الهامشي للتعويض التقني (MRTS) بين رأس المال والعمالة بالمشتق الضمني \\(\\frac{dK}{dL}\\) لتابع الإنتاج \\(F(K,L)\\).", "answer": true, "explanation": "صح.", "ref": {"url": "chapters/chapter-6-lesson.html#partial", "label": "المشتقات الجزئية"}},
+  {book:19, "origin": "bank", "type": "mcq", "question": "المشتق الثاني لتابع من الدرجة الأولى \\(F(x)=ax+b\\) (حيث \\(a\\neq0\\)) هو:", "options": ["دوماً ثابت ويساوي \\(a\\)", "دوماً ثابت ويساوي الصفر", "دوماً ثابت ويساوي \\(b\\)", "جميع الأجوبة السابقة خاطئة"], "answerIndex": 1, "explanation": "\\(F'=a\\) ثابت، فـ \\(F''=0\\).", "ref": {"url": "chapters/chapter-6-lesson.html#rules", "label": "قواعد الاشتقاق"}},
+  {book:20, "origin": "bank", "type": "mcq", "question": "يكون التابع \\(F(x)\\) متناقصاً على مجال معرّف عليه إذا كان:", "options": ["مشتقه الأول \\(F'(x)\\) سالباً", "مشتقه الأول موجباً أو سالباً", "مشتقه الأول \\(F'(x)\\) موجباً", "جميع الأجوبة السابقة خاطئة"], "answerIndex": 0, "explanation": "\\(F'<0\\Rightarrow\\) متناقص.", "ref": {"url": "chapters/chapter-6-lesson.html#optimum", "label": "القيم القصوى"}},
+  {book:22, "origin": "bank", "type": "mcq", "question": "مشتق مقلوب التابع \\(G(x)=\\frac1{F(x)}\\) هو:", "options": ["\\(G'(x)=\\frac1{F'(x)}\\)", "\\(G'(x)=\\frac{F'(x)}{F(x)}\\)", "\\(G'(x)=-\\frac{F'(x)}{(F(x))^2}\\)", "جميع الأجوبة السابقة خاطئة"], "answerIndex": 2, "explanation": "\\(\\left(\\frac1F\\right)'=-\\frac{F'}{F^2}\\). (إشارة الناقص غايبة بنص الكتاب المستخرج.)", "ref": {"url": "chapters/chapter-6-lesson.html#rules", "label": "قواعد الاشتقاق"}},
+  {book:25, "origin": "bank", "type": "mcq", "question": "مشتق التابع \\(F(x)=x^{\\frac1n}\\) هو:", "options": ["\\(F'(x)=\\frac1n\\,x^{n-1}\\)", "\\(F'(x)=n\\,x^{\\frac1n}\\)", "\\(F'(x)=\\frac1n\\,x^{\\frac{1-n}{n}}\\)", "جميع الأجوبة السابقة خاطئة"], "answerIndex": 2, "explanation": "\\(\\frac1n\\,x^{\\frac1n-1}=\\frac1n\\,x^{\\frac{1-n}{n}}\\).", "ref": {"url": "chapters/chapter-6-lesson.html#rules", "label": "قواعد الاشتقاق"}},
+  {book:27, "origin": "bank", "type": "mcq", "question": "المشتق الثاني للتابع \\(F(x)=x^2+2x\\) هو:", "options": ["\\(F''(x)=4\\)", "\\(F''(x)=2x+x\\)", "\\(F''(x)=2x\\)", "جميع الأجوبة السابقة خاطئة"], "answerIndex": 3, "explanation": "\\(F'=2x+2\\Rightarrow F''=2\\)، ومو موجودة بالخيارات.", "ref": {"url": "chapters/chapter-6-lesson.html#rules", "label": "قواعد الاشتقاق"}},
+  {book:28, "origin": "bank", "type": "mcq", "question": "لدينا تابع الإيرادات الكلية \\(TR(Q)=Q^2+5Q+100\\)، فإن تابع الإيرادات الحدية \\(MR(Q)\\) هو:", "options": ["\\(MR(Q)=TR(Q)\\)", "\\(MR(Q)=Q^2+100\\)", "\\(MR(Q)=2Q+5\\)", "جميع الأجوبة السابقة خاطئة"], "answerIndex": 2, "explanation": "\\(MR=\\frac{dTR}{dQ}=2Q+5\\).", "ref": {"url": "chapters/chapter-6-lesson.html#marginal", "label": "التحليل الحدي"}},
+  {book:30, "origin": "bank", "type": "mcq", "question": "تُحسب مرونة الطلب \\(Q\\) بالنسبة للسعر \\(P\\) كما يلي:", "options": ["\\(E=\\frac{dQ}{dP}\\)", "\\(E=\\frac PQ\\cdot\\frac{dQ}{dP}\\)", "\\(E=\\frac1P\\cdot\\frac{dQ}{dP}\\)", "جميع الأجوبة السابقة خاطئة"], "answerIndex": 1, "explanation": "المرونة = المشتق × (السعر/الكمية).", "ref": {"url": "chapters/chapter-6-lesson.html#elasticity", "label": "المرونة"}},
+  {book:31, "origin": "bank", "type": "mcq", "question": "ليكن تابع الإيرادات \\(TR(Q)=P\\cdot Q\\)، فإن العلاقة بين مرونة الطلب \\(E\\) والإيرادات الهامشية \\(MR\\) هي:", "options": ["\\(MR=P\\left(1+\\frac1E\\right)\\)", "\\(MR=1+E\\)", "\\(MR=1+\\frac1E\\)", "جميع الأجوبة السابقة خاطئة"], "answerIndex": 0, "explanation": "\\(MR=P+Q\\frac{dP}{dQ}=P\\left(1+\\frac1E\\right)\\).", "ref": {"url": "chapters/chapter-6-lesson.html#elasticity", "label": "المرونة"}},
+  {book:32, "origin": "bank", "type": "mcq", "question": "لدينا تابع الطلب \\(P=aQ+b\\) حيث \\(P\\neq b\\)، فإن مرونة الطلب بالنسبة للسعر \\(E\\) تُحسب كما يلي:", "options": ["\\(E=\\frac{P}{P-b}\\)", "\\(E=\\frac PQ\\)", "\\(E=-b\\)", "جميع الأجوبة السابقة خاطئة"], "answerIndex": 0, "explanation": "\\(\\frac{dQ}{dP}=\\frac1a\\) و \\(aQ=P-b\\)، فـ \\(E=\\frac{P}{aQ}=\\frac{P}{P-b}\\).", "ref": {"url": "chapters/chapter-6-lesson.html#elasticity", "label": "المرونة"}},
+  {book:34, "origin": "bank", "type": "mcq", "question": "المشتق الجزئي للتابع \\(F(x,y)=\\frac{x^2}{y}+x\\) بالنسبة للمجهول \\(y\\) هو:", "options": ["\\(\\frac{\\partial F}{\\partial y}=y+x\\)", "\\(\\frac{\\partial F}{\\partial y}=-\\frac{x^2}{y^2}\\)", "\\(\\frac{\\partial F}{\\partial y}=-\\frac{x^2}{y^2}+x\\)", "جميع الأجوبة السابقة خاطئة"], "answerIndex": 1, "explanation": "\\(x\\) ثابت بالنسبة لـ \\(y\\)، و \\(\\left(\\frac1y\\right)'=-\\frac1{y^2}\\).", "ref": {"url": "chapters/chapter-6-lesson.html#partial", "label": "المشتقات الجزئية"}}
 ];

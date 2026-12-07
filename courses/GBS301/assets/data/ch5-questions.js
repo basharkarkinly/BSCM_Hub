@@ -1,7 +1,6 @@
 /* GBS301 — بنك أسئلة الفصل 5: مهارات التعلم الافتراضي: البريد الإلكتروني (مولّد من build.py) */
 const CH5_POOL = [
- {book:1, 
-  "origin": "bank",
+ {book:1, "origin": "bank",
   "type": "tf",
   "question": "يفضل دائماً إرسال الرسالة الإلكترونية للمعنيين بها فقط.",
   "answer": true,
@@ -11,8 +10,7 @@ const CH5_POOL = [
    "label": "نصائح تنظيم المراسلات"
   }
  },
- {book:2, 
-  "origin": "bank",
+ {book:2, "origin": "bank",
   "type": "tf",
   "question": "التوقيع Signature مهم لتحديد شخصية المرسل وموقعه الوظيفي.",
   "answer": true,
@@ -22,8 +20,7 @@ const CH5_POOL = [
    "label": "التوقيع والمرفقات"
   }
  },
- {book:3, 
-  "origin": "bank",
+ {book:3, "origin": "bank",
   "type": "tf",
   "question": "ليس مهماً التدقيق في العنوان المرسل لأن الإكمال التلقائي سيختار العنوان الصحيح.",
   "answer": false,
@@ -33,8 +30,7 @@ const CH5_POOL = [
    "label": "عنوان البريد الإلكتروني"
   }
  },
- {book:4, 
-  "origin": "bank",
+ {book:4, "origin": "bank",
   "type": "tf",
   "question": "يفضل قراءة دليل استخدام البريد الإلكتروني وأدواته قبل استخدامه.",
   "answer": true,
@@ -44,8 +40,7 @@ const CH5_POOL = [
    "label": "أهمية قواعد وأدبيات البريد"
   }
  },
- {book:5, 
-  "origin": "bank",
+ {book:5, "origin": "bank",
   "type": "tf",
   "question": "لا يفضل استخدام الاختصارات في الرسائل الرسمية.",
   "answer": true,
@@ -55,8 +50,7 @@ const CH5_POOL = [
    "label": "محتوى الرسالة"
   }
  },
- {book:6, 
-  "origin": "bank",
+ {book:6, "origin": "bank",
   "type": "tf",
   "question": "لا يوجد مشكلة في استخدام البريد الإلكتروني الرسمي للمحادثات الخاصة.",
   "answer": false,
@@ -66,8 +60,7 @@ const CH5_POOL = [
    "label": "نصائح تنظيم المراسلات"
   }
  },
- {book:7, 
-  "origin": "bank",
+ {book:7, "origin": "bank",
   "type": "tf",
   "question": "يفضل كتابة موضوع واحد في كل رسالة بريد إلكتروني.",
   "answer": true,
@@ -77,8 +70,7 @@ const CH5_POOL = [
    "label": "نصائح تنظيم المراسلات"
   }
  },
- {book:8, 
-  "origin": "bank",
+ {book:8, "origin": "bank",
   "type": "tf",
   "question": "يفضل وضع صور فكاهية ونكات في البريد الرسمي لكسر روتين العمل.",
   "answer": false,
@@ -88,8 +80,7 @@ const CH5_POOL = [
    "label": "محتوى الرسالة"
   }
  },
- {book:9, 
-  "origin": "bank",
+ {book:9, "origin": "bank",
   "type": "mcq",
   "question": "يفضل أن تحوي كلمة مرور البريد الإلكتروني:",
   "options": [
@@ -105,8 +96,7 @@ const CH5_POOL = [
    "label": "السرية والأمان"
   }
  },
- {book:10, 
-  "origin": "bank",
+ {book:10, "origin": "bank",
   "type": "mcq",
   "question": "يفضل أن تكون رسالة البريد الإلكتروني:",
   "options": [
@@ -122,8 +112,7 @@ const CH5_POOL = [
    "label": "محتوى الرسالة"
   }
  },
- {book:11, 
-  "origin": "bank",
+ {book:11, "origin": "bank",
   "type": "mcq",
   "question": "من برامج البريد الإلكتروني:",
   "options": [
@@ -139,8 +128,7 @@ const CH5_POOL = [
    "label": "نصائح تنظيم المراسلات"
   }
  },
- {book:12, 
-  "origin": "bank",
+ {book:12, "origin": "bank",
   "type": "mcq",
   "question": "عنوان الرسالة (Subject) يجب أن يكون:",
   "options": [

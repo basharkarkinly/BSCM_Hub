@@ -1,7 +1,7 @@
 /* بنك أسئلة الفصل 2 — فصل 2.
    origin:"bank" = أصله من أسئلة الدورات السابقة (الإجابة محقّقة من نص المقرر)، origin:"gen" = مولّد من محتوى المقرر. */
 const CH2_POOL = [
- {
+ {book:5, 
   "origin": "bank",
   "type": "tf",
   "question": "لا يمكن استخدام برنامج Excel في مجال إدارة المشروع بشكل مباشر.",
@@ -63,7 +63,7 @@ const CH2_POOL = [
    "label": "حالة التأكد (Certainty)"
   }
  },
- {
+ {book:9, 
   "origin": "bank",
   "type": "mcq",
   "question": "من الشروط الواجب توافرها في قاعدة بيانات Excel:",
@@ -1493,6 +1493,151 @@ const CH2_POOL = [
   "ref": {
    "url": "chapters/chapter-2-lesson.html#c2-order-ops",
    "label": "ترتيب العمليات الحسابية"
+  }
+ },
+ {book:1, 
+  "origin": "bank",
+  "type": "tf",
+  "question": "في ورقة عمل من برنامج Excel، الخلية الواقعة في السطر الثاني والعمود الثالث عنوانها B3.",
+  "explanation": "خطأ: العنوان = حرف العمود ثم رقم السطر، فالعمود الثالث C والسطر الثاني 2 ← العنوان C2.",
+  "answer": false,
+  "ref": {
+   "url": "chapters/chapter-2-lesson.html#c2-cell-file",
+   "label": "الخلية وملف العمل"
+  }
+ },
+ {book:2, 
+  "origin": "bank",
+  "type": "tf",
+  "question": "في Excel، يمكن الاعتماد على خط الاتجاه عندما تكون قيمة معامل التحديد (R²) قريبة من الصفر.",
+  "explanation": "خطأ: كلما اقترب R² من الواحد زاد الاعتماد على خط الاتجاه (بالكتاب مكتوبة «الجذر التربيعي» والمقصود R²).",
+  "answer": false,
+  "ref": {
+   "url": "chapters/chapter-2-lesson.html#c2-advanced",
+   "label": "أدوات التحليل المتقدمة"
+  }
+ },
+ {book:3, 
+  "origin": "bank",
+  "type": "tf",
+  "question": "من قواعد البيانات الفردية أو التي تخدم عدداً قليلاً من المستخدمين، قاعدة بيانات Excel.",
+  "explanation": "صح: قاعدة بيانات Excel مناسبة لاستخدام فردي أو لعدد قليل من المستخدمين، أما الاستخدام الواسع فبيحتاج DBMS.",
+  "answer": true,
+  "ref": {
+   "url": "chapters/chapter-2-lesson.html#c2-database",
+   "label": "قاعدة البيانات في Excel"
+  }
+ },
+ {book:4, 
+  "origin": "bank",
+  "type": "tf",
+  "question": "إن إجراء تحليل (ماذا-لو) يساعد متخذ القرار في تقييم بدائل الحل المختلفة لاختيار الحل الأنسب.",
+  "explanation": "صح: تحليل What-If بيقيّم بدائل الحل عبر سيناريوهات مختلفة.",
+  "answer": true,
+  "ref": {
+   "url": "chapters/chapter-2-lesson.html#c2-advanced",
+   "label": "أدوات التحليل المتقدمة"
+  }
+ },
+ {book:6, 
+  "origin": "bank",
+  "type": "tf",
+  "question": "لإضافة زر تغيير لون الخط على نافذة برنامج Excel 2003 نذهب إلى شريط الأدوات القياسي.",
+  "explanation": "خطأ: زر لون الخط من شريط أدوات التنسيق (Formatting) مو القياسي (Standard).",
+  "answer": false,
+  "ref": {
+   "url": "chapters/chapter-2-lesson.html#c2-cell-file",
+   "label": "الخلية وملف العمل"
+  }
+ },
+ {book:7, 
+  "origin": "bank",
+  "type": "tf",
+  "question": "تهدف برمجيات الحل الأمثل في الإدارة إلى مراقبة المشاريع الضخمة والمعقدة من خلال التخطيط والجدولة.",
+  "explanation": "خطأ: برمجيات الحل الأمثل وظيفتها إيجاد أفضل قيمة لدالة الهدف (أكبر ربح/أقل تكلفة)، أما مراقبة وجدولة المشاريع فشغل برمجيات إدارة المشاريع.",
+  "answer": false,
+  "ref": {
+   "url": "chapters/chapter-2-lesson.html#c2-advanced",
+   "label": "أدوات التحليل المتقدمة"
+  }
+ },
+ {book:8, 
+  "origin": "bank",
+  "type": "tf",
+  "question": "إن القيمة الافتراضية لخيار عدد تكرارات الحل في الأداة Solver هي 1000 دورة.",
+  "explanation": "خطأ: القيمة الافتراضية لعدد التكرارات (Iterations) في Solver هي 100.",
+  "answer": false,
+  "ref": {
+   "url": "chapters/chapter-2-lesson.html#c2-advanced",
+   "label": "أدوات التحليل المتقدمة"
+  }
+ },
+ {book:10, 
+  "origin": "bank",
+  "type": "mcq",
+  "question": "جميع الدوال في برنامج Excel تبدأ بالعناصر الثلاثة التالية وبالترتيب:",
+  "explanation": "أي دالة بتنكتب: = ثم اسم الدالة ثم ( والوسائط، متل ‎=NPV(…)‎.",
+  "options": [
+   "إشارة المساواة ثم اسم الدالة ثم القوس",
+   "إشارة المساواة ثم القوس ثم معدل الخصم",
+   "إشارة المساواة ثم معدل الخصم ثم اسم الدالة",
+   "إشارة المساواة ثم عدد سنوات الاستثمار ثم القوس"
+  ],
+  "answerIndex": 0,
+  "ref": {
+   "url": "chapters/chapter-2-lesson.html#c2-financial",
+   "label": "الدوال المالية"
+  }
+ },
+ {book:11, 
+  "origin": "bank",
+  "type": "mcq",
+  "question": "الـ ___ هي عملية إظهار جميع الأسطر الموافقة لمعيار نحدده وإخفاء الأسطر غير الموافقة له.",
+  "explanation": "التصفية بتعرض بس السجلات المطابقة للمعيار وبتخفي الباقي.",
+  "options": [
+   "التصفية Filter",
+   "الفرز Sort",
+   "التنسيق Format",
+   "البحث Search"
+  ],
+  "answerIndex": 0,
+  "ref": {
+   "url": "chapters/chapter-2-lesson.html#c2-sort-filter",
+   "label": "الفرز والتصفية"
+  }
+ },
+ {book:12, 
+  "origin": "bank",
+  "type": "mcq",
+  "question": "أي عنوان خلية سيتغير إذا نسخنا الصيغة ‎=A1+$A$2‎ إلى مكان آخر من ورقة العمل؟",
+  "explanation": "A1 مرجع نسبي فبيتغيّر مع النسخ، و$A$2 مرجع مطلق ثابت.",
+  "options": [
+   "A1",
+   "$A$2",
+   "كل من A1 و$A$2",
+   "لا A1 ولا $A$2"
+  ],
+  "answerIndex": 0,
+  "ref": {
+   "url": "chapters/chapter-2-lesson.html#c2-references",
+   "label": "المراجع"
+  }
+ },
+ {book:13, 
+  "origin": "bank",
+  "type": "mcq",
+  "question": "أي من أجزاء نافذة Excel تعرض محتوى الخلية النشطة؟",
+  "explanation": "شريط الصيغ بيعرض محتوى الخلية النشطة (القيمة أو الصيغة).",
+  "options": [
+   "مربع الاسم Name box",
+   "شريط الصيغ Formula bar",
+   "لسان الورقة Sheet tab",
+   "شريط المعلومات Status bar"
+  ],
+  "answerIndex": 1,
+  "ref": {
+   "url": "chapters/chapter-2-lesson.html#c2-cell-file",
+   "label": "الخلية وملف العمل"
   }
  }
 ];

@@ -19,8 +19,7 @@ const CH1_POOL = [
    "label": "النسب المئوية وتطبيقاتها"
   }
  },
- {
-  "origin": "bank",
+ {book:24, "origin": "bank",
   "type": "mcq",
   "question": "يبلغ راتب أحد العاملين 50000 ل.س، وحصل على مكافأة مقدارها 10000، فإن نسبة المكافأة من الراتب تبلغ:",
   "options": [
@@ -37,8 +36,7 @@ const CH1_POOL = [
    "label": "النسب المئوية وتطبيقاتها"
   }
  },
- {
-  "origin": "bank",
+ {book:10, "origin": "bank",
   "type": "tf",
   "question": "رفع العدد \\(a\\) إلى القوة \\(n\\) يعني ضرب العدد \\(a\\) بنفسه \\(n\\) مرة.",
   "answer": true,
@@ -48,8 +46,7 @@ const CH1_POOL = [
    "label": "الأسس والجذور واللوغاريتم (تذكير)"
   }
  },
- {
-  "origin": "bank",
+ {book:3, "origin": "bank",
   "type": "tf",
   "question": "يُقصد بالمجال \\(]a,b]\\) جميع الأعداد بين \\(a\\) و \\(b\\) بما فيها \\(a\\).",
   "answer": false,
@@ -59,8 +56,7 @@ const CH1_POOL = [
    "label": "الأعداد الحقيقية وقواعد الحساب"
   }
  },
- {
-  "origin": "bank",
+ {book:1, "origin": "bank",
   "type": "tf",
   "question": "مجموعة الأعداد الحقيقية \\(\\mathbb{R}\\) ليست تبديلية بالنسبة للجمع أو بالنسبة للضرب.",
   "answer": false,
@@ -70,8 +66,7 @@ const CH1_POOL = [
    "label": "الأعداد الحقيقية وقواعد الحساب"
   }
  },
- {
-  "origin": "bank",
+ {book:9, "origin": "bank",
   "type": "tf",
   "question": "لا فرق على الإطلاق في إيجاد العمليات الحسابية بأي ترتيب.",
   "answer": false,
@@ -81,8 +76,7 @@ const CH1_POOL = [
    "label": "الأعداد الحقيقية وقواعد الحساب"
   }
  },
- {
-  "origin": "bank",
+ {book:14, "origin": "bank",
   "type": "tf",
   "question": "نقول عن التابع إنه متزايد على مجال قابل للاشتقاق عليه إذا كان مشتقه موجباً على المجال.",
   "answer": true,
@@ -92,8 +86,7 @@ const CH1_POOL = [
    "label": "تذكير بالمشتق: التزايد والتقعر"
   }
  },
- {
-  "origin": "bank",
+ {book:2, "origin": "bank",
   "type": "tf",
   "question": "حاصل قسمة عددين كسريين هو جداء الأول في مقلوب الثاني.",
   "answer": true,
@@ -103,8 +96,7 @@ const CH1_POOL = [
    "label": "الأعداد الحقيقية وقواعد الحساب"
   }
  },
- {
-  "origin": "bank",
+ {book:8, "origin": "bank",
   "type": "tf",
   "question": "نسبة 20% من العدد 300 هي القيمة 60.",
   "answer": true,
@@ -114,8 +106,7 @@ const CH1_POOL = [
    "label": "النسب المئوية وتطبيقاتها"
   }
  },
- {
-  "origin": "bank",
+ {book:11, "origin": "bank",
   "type": "tf",
   "question": "يأخذ الجذر النوني للعدد صفر \\(\\sqrt[n]{0}\\) قيماً عديدة حسب قيمة \\(n\\).",
   "answer": false,
@@ -125,8 +116,7 @@ const CH1_POOL = [
    "label": "الأسس والجذور واللوغاريتم (تذكير)"
   }
  },
- {
-  "origin": "bank",
+ {book:23, "origin": "bank",
   "type": "mcq",
   "question": "إذا كانت ضريبة الدخل هي 12% من الراتب، فإن قيمة هذه الضريبة لموظف راتبه 40 ألف ل.س هي:",
   "options": [
@@ -161,7 +151,7 @@ const CH1_POOL = [
    "label": "الأسس والجذور واللوغاريتم (تذكير)"
   }
  },
- {
+ {book:18, 
   "origin": "bank",
   "type": "mcq",
   "question": "الكتابة على شكل مجال مفتوح من الجهتين \\(x\\in]a,b[\\) تكافئ:",
@@ -243,5 +233,21 @@ const CH1_POOL = [
    "url": "chapters/chapter-1-lesson.html#deriv",
    "label": "تذكير بالمشتق: التزايد والتقعر"
   }
- }
+ },
+  /* ===== أسئلة الكتاب (آخر الفصل) ===== */
+  {book:4, "origin": "bank", "type": "tf", "question": "القيمة المطلقة للعدد \\(a\\) تعني تجاهل الإشارة، أي القيمة الموجبة فقط للعدد.", "answer": true, "explanation": "صح: \\(\\lvert a\\rvert\\) هي العدد بدون إشارة، فدايماً موجبة أو صفر.", "ref": {"url": "chapters/chapter-1-lesson.html#numbers", "label": "الأعداد والعمليات"}},
+  {book:5, "origin": "bank", "type": "tf", "question": "يمكن إجراء جميع العمليات الرياضية على طرفي المعادلة دون قيود.", "answer": false, "explanation": "خطأ: في قيود، أهمها ما منقسم الطرفين على صفر، وما منضرب أو منقسم على مقدار ممكن يساوي صفر بدون ما ننتبه.", "ref": {"url": "chapters/chapter-1-lesson.html#numbers", "label": "الأعداد والعمليات"}},
+  {book:6, "origin": "bank", "type": "tf", "question": "يُقصد بدراسة إشارة كثير الحدود \\(F(x)\\) تحديد قيم \\(x\\) التي تجعل \\(F(x)\\) سالباً أو موجباً.", "answer": true, "explanation": "صح.", "ref": {"url": "chapters/chapter-1-lesson.html#numbers", "label": "الأعداد والعمليات"}},
+  {book:7, "origin": "bank", "type": "tf", "question": "الخط البياني لتابع من الدرجة الأولى هو دوماً مستقيم.", "answer": true, "explanation": "صح: \\(y=ax+b\\) بيترسم دايماً كمستقيم.", "ref": {"url": "chapters/chapter-1-lesson.html#deriv", "label": "التوابع والمشتقات"}},
+  {book:12, "origin": "bank", "type": "tf", "question": "مجموعة تعريف تابع هي القيم التي يأخذها التابع من مجموعة الأعداد الحقيقية.", "answer": false, "explanation": "خطأ: مجموعة التعريف هي قيم \\(x\\) اللي بيكون التابع معرّف عندها، أما القيم اللي بياخدها التابع فهي مجموعة القيم (المدى).", "ref": {"url": "chapters/chapter-1-lesson.html#deriv", "label": "التوابع والمشتقات"}},
+  {book:13, "origin": "bank", "type": "tf", "question": "كل تابع قابل للاشتقاق عند نقطة ما، فهو مستمر عند هذه النقطة.", "answer": true, "explanation": "صح: الاشتقاق بيستلزم الاستمرار (والعكس مو صحيح دايماً).", "ref": {"url": "chapters/chapter-1-lesson.html#deriv", "label": "التوابع والمشتقات"}},
+  {book:15, "origin": "bank", "type": "mcq", "question": "قيمة العبارة الجبرية \\(\\sqrt{4a^2}\\) عندما \\(a=5\\) هي:", "options": ["10", "25", "100", "جميع الأجوبة خاطئة"], "answerIndex": 0, "explanation": "\\(\\sqrt{4\\times25}=\\sqrt{100}=10\\).", "ref": {"url": "chapters/chapter-1-lesson.html#powers", "label": "القوى والجذور"}},
+  {book:16, "origin": "bank", "type": "mcq", "question": "حاصل جداء أو جمع عددين طبيعيين هو دوماً:", "options": ["عدد سالب", "عدد طبيعي", "عدد حقيقي سالب أو موجب", "جميع الأجوبة خاطئة"], "answerIndex": 1, "explanation": "مجموعة الأعداد الطبيعية مغلقة بالنسبة للجمع والضرب.", "ref": {"url": "chapters/chapter-1-lesson.html#numbers", "label": "الأعداد والعمليات"}},
+  {book:17, "origin": "bank", "type": "mcq", "question": "حاصل قسمة الكسر \\(\\frac{c}{d}\\) على العدد \\(a\\) (حيث \\(a\\neq0\\)) هو:", "options": ["\\(\\frac{c}{a\\,d}\\)", "\\(a\\,c\\,d\\)", "\\(\\frac{c\\,a}{d}\\)", "جميع الأجوبة خاطئة"], "answerIndex": 0, "explanation": "القسمة على \\(a\\) = الضرب بمقلوبه: \\(\\frac{c}{d}\\times\\frac1a=\\frac{c}{a\\,d}\\).", "ref": {"url": "chapters/chapter-1-lesson.html#numbers", "label": "الأعداد والعمليات"}},
+  {book:19, "origin": "bank", "type": "mcq", "question": "القيمة المطلقة للعدد \\(-5\\) هي:", "options": ["العدد \\(-5\\)", "العدد \\(5\\)", "العددان \\(5\\) أو \\(-5\\)", "جميع الأجوبة خاطئة"], "answerIndex": 1, "explanation": "القيمة المطلقة دايماً موجبة: 5.", "ref": {"url": "chapters/chapter-1-lesson.html#numbers", "label": "الأعداد والعمليات"}},
+  {book:20, "origin": "bank", "type": "mcq", "question": "حلول المعادلة \\(x^2-4=0\\) في \\(\\mathbb R\\) هي:", "options": ["ليس لها حلول في \\(\\mathbb R\\)", "\\(x=-2\\) أو \\(x=+2\\)", "\\(x=0\\) أو \\(x=4\\)", "جميع الأجوبة السابقة خاطئة"], "answerIndex": 1, "explanation": "\\(x^2=4\\Rightarrow x=\\pm2\\).", "ref": {"url": "chapters/chapter-1-lesson.html#numbers", "label": "الأعداد والعمليات"}},
+  {book:21, "origin": "bank", "type": "mcq", "question": "حلول المتراجحة \\(4x<20\\) في \\(\\mathbb R\\) هي:", "options": ["ليس لها حلول في \\(\\mathbb R\\)", "\\(x>5\\)", "\\(x<5\\)", "جميع الأجوبة السابقة خاطئة"], "answerIndex": 2, "explanation": "منقسم على 4 (موجب) فما بيتغير الاتجاه: \\(x<5\\).", "ref": {"url": "chapters/chapter-1-lesson.html#numbers", "label": "الأعداد والعمليات"}},
+  {book:22, "origin": "bank", "type": "mcq", "question": "المتراجحة \\(x^2+1>0\\) هي:", "options": ["غير محققة في \\(\\mathbb R\\)", "محققة وغير محققة حسب قيم \\(x\\)", "دوماً محققة في \\(\\mathbb R\\)", "جميع الأجوبة السابقة خاطئة"], "answerIndex": 2, "explanation": "\\(x^2\\ge0\\) فـ \\(x^2+1\\ge1>0\\) دايماً.", "ref": {"url": "chapters/chapter-1-lesson.html#numbers", "label": "الأعداد والعمليات"}},
+  {book:25, "origin": "bank", "type": "mcq", "question": "حاصل الجداء \\(2^3\\times3^2\\) هو:", "options": ["72", "36", "لا يمكن حسابه", "جميع الأجوبة خاطئة"], "answerIndex": 0, "explanation": "\\(8\\times9=72\\).", "ref": {"url": "chapters/chapter-1-lesson.html#powers", "label": "القوى والجذور"}},
+  {book:26, "origin": "bank", "type": "mcq", "question": "الحد الأعلى للتابع \\(F(x)=2\\sin x+4\\) هو:", "options": ["2", "6", "غير معرّف", "جميع الأجوبة السابقة خاطئة"], "answerIndex": 1, "explanation": "أكبر قيمة لـ \\(\\sin x\\) هي 1، فالحد الأعلى \\(2+4=6\\).", "ref": {"url": "chapters/chapter-1-lesson.html#deriv", "label": "التوابع والمشتقات"}}
 ];

@@ -1,7 +1,6 @@
 /* GBS301 — بنك أسئلة الفصل 4: مهارات التعلم الافتراضي: العروض التقديمية (مولّد من build.py) */
 const CH4_POOL = [
- {book:1, 
-  "origin": "bank",
+ {book:1, "origin": "bank",
   "type": "tf",
   "question": "تتكون العروض التقديمية من جانبين: تعليمي هو المادة العلمية، وفني هو العناصر والوسائط المتعددة التي سيتم توظيفها.",
   "answer": true,
@@ -11,8 +10,7 @@ const CH4_POOL = [
    "label": "مكونات العرض: التعليمي والفني"
   }
  },
- {book:2, 
-  "origin": "bank",
+ {book:2, "origin": "bank",
   "type": "tf",
   "question": "يجب تجنّب درجات اللون الفاتحة على الخلفيات الفاتحة أيضاً عند تصميم العرض التقديمي.",
   "answer": true,
@@ -22,8 +20,7 @@ const CH4_POOL = [
    "label": "اللون والخلفية"
   }
  },
- {book:3, 
-  "origin": "bank",
+ {book:3, "origin": "bank",
   "type": "tf",
   "question": "يجب استخدام الألوان الغامقة دائماً للنصوص ضمن العرض التقديمي.",
   "answer": false,
@@ -33,8 +30,7 @@ const CH4_POOL = [
    "label": "اللون والخلفية"
   }
  },
- {book:4, 
-  "origin": "bank",
+ {book:4, "origin": "bank",
   "type": "tf",
   "question": "لا مانع من استخدام الصور كخلفية في العرض التقديمي.",
   "answer": false,
@@ -44,8 +40,7 @@ const CH4_POOL = [
    "label": "اللون والخلفية"
   }
  },
- {book:5, 
-  "origin": "bank",
+ {book:5, "origin": "bank",
   "type": "tf",
   "question": "يستحسن التنويع في أنواع الخطوط المستخدمة في الشريحة لجذب المتلقي.",
   "answer": false,
@@ -55,8 +50,7 @@ const CH4_POOL = [
    "label": "النص"
   }
  },
- {book:6, 
-  "origin": "bank",
+ {book:6, "origin": "bank",
   "type": "mcq",
   "question": "من ضمن العناصر الفنية لتصميم عرض تقديمي:",
   "options": [
@@ -72,8 +66,7 @@ const CH4_POOL = [
    "label": "المبادئ العامة للتصميم"
   }
  },
- {book:7, 
-  "origin": "bank",
+ {book:7, "origin": "bank",
   "type": "mcq",
   "question": "أيّ من البنود التالية صحيحة بخصوص إضافة الأصوات للعرض التقديمي؟",
   "options": [
@@ -89,8 +82,7 @@ const CH4_POOL = [
    "label": "الصور والصوت والفيديو"
   }
  },
- {book:8, 
-  "origin": "bank",
+ {book:8, "origin": "bank",
   "type": "mcq",
   "question": "أيّ من البنود التالية تعتبر من الأخطاء الشائعة في تصميم العروض التقديمية؟",
   "options": [

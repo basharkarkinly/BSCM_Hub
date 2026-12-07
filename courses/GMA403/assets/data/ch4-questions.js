@@ -19,8 +19,7 @@ const CH4_POOL = [
    "label": "القيمة المستقبلية والحالية لجملة دفعات"
   }
  },
- {
-  "origin": "bank",
+ {book:21, "origin": "bank",
   "type": "mcq",
   "question": "القيمة المستقبلية \\(FV\\) لمبلغ 10000 ل.س بعد سنتين بمعدل فائدة مركب يساوي 10% سنوياً هي:",
   "options": [
@@ -48,8 +47,7 @@ const CH4_POOL = [
    "label": "المتتالية الحسابية"
   }
  },
- {
-  "origin": "bank",
+ {book:22, "origin": "bank",
   "type": "mcq",
   "question": "القيمة الحالية \\(PV\\) لسلسلة تدفقات مالية قسطها الثابت \\(A\\) لمدة \\(n\\) سنة وبمعدل تراكم سنوي \\(t\\) تُحسب كمجموع متتالية هندسية أساسها:",
   "options": [
@@ -66,7 +64,7 @@ const CH4_POOL = [
    "label": "القيمة المستقبلية والحالية لجملة دفعات"
   }
  },
- {
+ {book:18, 
   "origin": "bank",
   "type": "mcq",
   "question": "لدينا المتتالية \\(81,\\ 27,\\ 9,\\ 3,\\dots\\) فإن الحد العام لهذه المتتالية:",
@@ -84,8 +82,7 @@ const CH4_POOL = [
    "label": "المتتالية الهندسية"
   }
  },
- {
-  "origin": "bank",
+ {book:5, "origin": "bank",
   "type": "tf",
   "question": "إذا كان الفرق بين حدين متتاليين من المتتالية \\(U_n\\) ثابتاً ويساوي \\(q\\) نقول إن المتتالية حسابية أساسها \\(q\\).",
   "answer": true,
@@ -95,8 +92,7 @@ const CH4_POOL = [
    "label": "المتتالية الحسابية"
   }
  },
- {
-  "origin": "bank",
+ {book:3, "origin": "bank",
   "type": "tf",
   "question": "المتتالية \\(-6,\\ -9,\\ -12,\\ -15,\\dots\\) هي متتالية حسابية أساسها 3.",
   "answer": false,
@@ -106,8 +102,7 @@ const CH4_POOL = [
    "label": "المتتالية الحسابية"
   }
  },
- {
-  "origin": "bank",
+ {book:7, "origin": "bank",
   "type": "tf",
   "question": "كل متتالية هندسية أساسها موجب وأصغر من الواحد تكون متزايدة.",
   "answer": false,
@@ -117,8 +112,7 @@ const CH4_POOL = [
    "label": "المتتالية الهندسية"
   }
  },
- {
-  "origin": "bank",
+ {book:9, "origin": "bank",
   "type": "tf",
   "question": "المتتالية \\(\\frac14,\\ \\frac18,\\ \\frac1{16},\\ \\frac1{32},\\dots\\) هي متتالية هندسية أساسها \\(q=2\\).",
   "answer": false,
@@ -128,8 +122,7 @@ const CH4_POOL = [
    "label": "المتتالية الهندسية"
   }
  },
- {
-  "origin": "bank",
+ {book:11, "origin": "bank",
   "type": "tf",
   "question": "نهاية المتتالية \\(U_n=\\frac1{\\sqrt n}\\) عندما تسعى \\(n\\) إلى اللانهاية هي الصفر.",
   "answer": true,
@@ -139,7 +132,7 @@ const CH4_POOL = [
    "label": "المتتالية الهندسية"
   }
  },
- {
+ {book:14, 
   "origin": "bank",
   "type": "mcq",
   "question": "الحد العام للمتتالية \\(1,\\ 4,\\ 9,\\ 16,\\ 25,\\dots\\) هو:",
@@ -157,8 +150,7 @@ const CH4_POOL = [
    "label": "المتتالية الهندسية"
   }
  },
- {
-  "origin": "bank",
+ {book:17, "origin": "bank",
   "type": "mcq",
   "question": "الحد العام لمتتالية الأرباح الشهرية \\(12,\\ 17,\\ 22,\\ 27,\\dots\\) هو:",
   "options": [
@@ -175,7 +167,7 @@ const CH4_POOL = [
    "label": "المتتالية الحسابية"
   }
  },
- {
+ {book:19, 
   "origin": "bank",
   "type": "mcq",
   "question": "المجموع \\(S\\) لأول \\(N\\) حد من متتالية الأعداد الطبيعية \\(U_n=n\\) هو:",
@@ -193,8 +185,7 @@ const CH4_POOL = [
    "label": "المتتالية الحسابية"
   }
  },
- {
-  "origin": "bank",
+ {book:23, "origin": "bank",
   "type": "mcq",
   "question": "نهاية المتتالية \\(U_n=\\frac{8n+6}{4n-7}\\) عندما \\(n\\to\\infty\\) هي:",
   "options": [
@@ -264,5 +255,17 @@ const CH4_POOL = [
    "url": "chapters/chapter-4-lesson.html#annuity",
    "label": "القيمة المستقبلية والحالية لجملة دفعات"
   }
- }
+ },
+  /* ===== أسئلة الكتاب (آخر الفصل) ===== */
+  {book:1, "origin": "bank", "type": "tf", "question": "نقول عن متتالية أنها متزايدة إذا تحقق الشرط \\(U_n<U_{n+1}\\) من أجل كل \\(n\\in\\mathbb N\\).", "answer": true, "explanation": "صح.", "ref": {"url": "chapters/chapter-4-lesson.html#arith", "label": "المتتاليات الحسابية"}},
+  {book:2, "origin": "bank", "type": "tf", "question": "نقول عن متتالية أنها متناقصة إذا تحقق الشرط \\(U_n<U_{n+1}\\) من أجل كل \\(n\\in\\mathbb N\\).", "answer": false, "explanation": "خطأ: هاد شرط التزايد. المتناقصة: \\(U_{n+1}<U_n\\).", "ref": {"url": "chapters/chapter-4-lesson.html#arith", "label": "المتتاليات الحسابية"}},
+  {book:4, "origin": "bank", "type": "tf", "question": "نقول عن متتالية عددية أنها حسابية إذا أمكن استنتاج أي حد من حدودها من الحد الذي يسبقه بإضافة عدد ثابت.", "answer": true, "explanation": "صح: \\(U_{n+1}=U_n+r\\).", "ref": {"url": "chapters/chapter-4-lesson.html#arith", "label": "المتتاليات الحسابية"}},
+  {book:6, "origin": "bank", "type": "tf", "question": "إذا كان حاصل قسمة أي حدين متتاليين من المتتالية \\(U_n\\) ثابتاً ويساوي \\(q\\)، نقول إن المتتالية هندسية وأساسها \\(q\\).", "answer": true, "explanation": "صح.", "ref": {"url": "chapters/chapter-4-lesson.html#geo", "label": "المتتاليات الهندسية"}},
+  {book:8, "origin": "bank", "type": "tf", "question": "المتتالية \\(4,\\ 8,\\ 16,\\ 32,\\ \\dots\\) هي متتالية هندسية أساسها \\(q=2\\).", "answer": true, "explanation": "صح: كل حد = الحد اللي قبله × 2.", "ref": {"url": "chapters/chapter-4-lesson.html#geo", "label": "المتتاليات الهندسية"}},
+  {book:10, "origin": "bank", "type": "tf", "question": "القيمة المستقبلية \\(FV\\) لسلسلة تدفقات مالية ثابتة سنوياً وبمعدل فائدة سنوي ثابت \\(t\\) هي مجموع متتالية هندسية أساسها \\(q=1+t\\).", "answer": true, "explanation": "صح.", "ref": {"url": "chapters/chapter-4-lesson.html#annuity", "label": "الدفعات المتساوية"}},
+  {book:12, "origin": "bank", "type": "tf", "question": "نهاية المتتالية \\(U_n=(\\sqrt9)^n\\) عندما تسعى \\(n\\) إلى اللانهاية هي الصفر.", "answer": false, "explanation": "خطأ: \\((\\sqrt9)^n=3^n\\to\\infty\\).", "ref": {"url": "chapters/chapter-4-lesson.html#geo", "label": "المتتاليات الهندسية"}},
+  {book:13, "origin": "bank", "type": "mcq", "question": "المتتالية \\(U_n=n^2+2\\) هي متتالية:", "options": ["حسابية", "هندسية", "حسابية وهندسية بنفس الوقت", "جميع الإجابات السابقة خاطئة"], "answerIndex": 3, "explanation": "حدودها 3، 6، 11، 18… لا الفرق ثابت ولا النسبة ثابتة.", "ref": {"url": "chapters/chapter-4-lesson.html#arith", "label": "المتتاليات الحسابية"}},
+  {book:15, "origin": "bank", "type": "mcq", "question": "نهاية المتتالية \\(U_n=\\frac{3n^2}{n^3}\\) عندما \\(n\\to\\infty\\) هي:", "options": ["واحد", "اللانهاية", "صفر", "جميع الإجابات السابقة خاطئة"], "answerIndex": 2, "explanation": "\\(\\frac{3n^2}{n^3}=\\frac3n\\to0\\).", "ref": {"url": "chapters/chapter-4-lesson.html#geo", "label": "المتتاليات الهندسية"}},
+  {book:16, "origin": "bank", "type": "mcq", "question": "نهاية المتتالية \\(U_n=\\frac{8n^2+n}{n^2}\\) عندما \\(n\\to\\infty\\) هي:", "options": ["8", "اللانهاية", "5", "جميع الإجابات السابقة خاطئة"], "answerIndex": 0, "explanation": "\\(8+\\frac1n\\to8\\).", "ref": {"url": "chapters/chapter-4-lesson.html#geo", "label": "المتتاليات الهندسية"}},
+  {book:20, "origin": "bank", "type": "mcq", "question": "في المتتالية الهندسية \\(U_n\\)، الصيغة \\(U_1\\cdot U_n=U_2\\cdot U_{n-1}=U_i\\cdot U_{n-i+1}\\):", "options": ["محققة للحدين الأول والأخير فقط", "دوماً محققة", "محققة فقط إذا كانت المتتالية متناوبة", "جميع الإجابات السابقة خاطئة"], "answerIndex": 1, "explanation": "جداء الحدود المتناظرة عن الطرفين ثابت بالمتتالية الهندسية.", "ref": {"url": "chapters/chapter-4-lesson.html#geo", "label": "المتتاليات الهندسية"}}
 ];

@@ -78,8 +78,7 @@ const CH8_POOL = [
    "label": "المصنفات"
   }
  },
- {
-  "origin": "gen",
+ {book:3, "origin": "gen",
   "type": "tf",
   "question": "يحتوي كل مصنف جديد على ورقة عمل افتراضية واحدة.",
   "answer": true,
@@ -150,8 +149,7 @@ const CH8_POOL = [
    "label": "أوراق العمل"
   }
  },
- {
-  "origin": "bank",
+ {book:7, "origin": "bank",
   "type": "tf",
   "question": "يمكن حذف أوراق العمل لكن يجب أن تبقى ورقة واحدة على الأقل ضمن المصنف.",
   "answer": true,
@@ -194,8 +192,7 @@ const CH8_POOL = [
    "label": "أوراق العمل"
   }
  },
- {
-  "origin": "bank",
+ {book:5, "origin": "bank",
   "type": "tf",
   "question": "اختصار الانتقال لآخر ورقة عمل: Ctrl مع السهم الأيمن ضمن شريط أوراق العمل.",
   "answer": true,
@@ -548,8 +545,7 @@ const CH8_POOL = [
    "label": "البحث والاستبدال والفرز"
   }
  },
- {
-  "origin": "bank",
+ {book:1, "origin": "bank",
   "type": "tf",
   "question": "اختصار البحث هو Ctrl + F.",
   "answer": true,
@@ -648,6 +644,84 @@ const CH8_POOL = [
   "ref": {
    "url": "chapters/chapter-8-lesson.html#fill",
    "label": "التعبئة"
+  }
+ },
+ {book:2, "origin": "bank",
+  "type": "tf",
+  "question": "لإغلاق مصنف دون إغلاق برنامج Excel نستخدم الاختصار Alt + F4.",
+  "explanation": "خطأ: Alt + F4 بيسكّر البرنامج كله. لإغلاق المصنف بس: Ctrl + W أو Ctrl + F4.",
+  "answer": false,
+  "ref": {
+   "url": "chapters/chapter-8-lesson.html#workbook",
+   "label": "المصنفات"
+  }
+ },
+ {book:4, "origin": "bank",
+  "type": "tf",
+  "question": "لكل خلية عنوان يُدعى مرجع الخلية Cell Reference يتكون من حرف يحدد العمود ورقم يحدد الصف.",
+  "explanation": "صح: متل B3.",
+  "answer": true,
+  "ref": {
+   "url": "chapters/chapter-8-lesson.html#cells",
+   "label": "الخلايا"
+  }
+ },
+ {book:6, "origin": "bank",
+  "type": "tf",
+  "question": "للانتقال إلى الخلية الأولى A1 في ورقة العمل نستخدم الاختصار Ctrl + End.",
+  "explanation": "خطأ: Ctrl + Home بيروح على A1، وCtrl + End بيروح لآخر خلية فيها بيانات.",
+  "answer": false,
+  "ref": {
+   "url": "chapters/chapter-8-lesson.html#cells",
+   "label": "الخلايا"
+  }
+ },
+ {book:8, "origin": "bank",
+  "type": "mcq",
+  "question": "لتعديل محتوى خلية بحيث يتم الاحتفاظ بالمحتوى القديم وإضافة محتوى جديد عليه:",
+  "explanation": "النقر المزدوج (أو F2) بيدخلك على محتوى الخلية للتعديل، أما النقرة الوحدة والكتابة فبتستبدل المحتوى.",
+  "options": [
+   "نستخدم Shift + Delete ثم نعدّل القيمة القديمة",
+   "ننقر على الخلية نقرة واحدة ثم نعدّل",
+   "ننقر على الخلية نقراً مزدوجاً ثم نعدّل القيمة القديمة",
+   "نضغط Delete ثم نعدّل القيمة القديمة"
+  ],
+  "answerIndex": 2,
+  "ref": {
+   "url": "chapters/chapter-8-lesson.html#cells",
+   "label": "الخلايا"
+  }
+ },
+ {book:9, "origin": "bank",
+  "type": "mcq",
+  "question": "لتحديد خلايا غير متجاورة:",
+  "explanation": "Ctrl لغير المتجاورة، وShift للمتجاورة.",
+  "options": [
+   "نضغط باستمرار على Ctrl وننقر على الخلايا المطلوبة",
+   "نضغط باستمرار على Shift وننقر على الخلايا المطلوبة",
+   "نضغط باستمرار على Alt وننقر على الخلايا المطلوبة",
+   "نضغط باستمرار على Tab وننقر على الخلايا المطلوبة"
+  ],
+  "answerIndex": 0,
+  "ref": {
+   "url": "chapters/chapter-8-lesson.html#cells",
+   "label": "الخلايا"
+  }
+ },
+ {book:10, "origin": "bank",
+  "type": "mcq",
+  "question": "للانتقال إلى آخر ورقة عمل:",
+  "explanation": "حسب المقرر: Ctrl + السهم الأيمن على أزرار التمرير بشريط الأوراق بيوصلك لآخر ورقة.",
+  "options": [
+   "Alt مع السهم الأيمن ضمن شريط أوراق العمل",
+   "Ctrl مع السهم الأيمن ضمن شريط أوراق العمل",
+   "Ctrl مع السهم الأيسر ضمن شريط أوراق العمل",
+   "Alt مع السهم الأيسر ضمن شريط أوراق العمل"
+  ],
+  "answerIndex": 1,
+  "ref": {
+   "url": "chapters/chapter-8-lesson.html#sheets",
+   "label": "أوراق العمل"
   }
  }
 ];

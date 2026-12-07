@@ -1,7 +1,6 @@
 /* GBS301 — بنك أسئلة الفصل 2: مهارات التعلم الافتراضي: البحث (مولّد من build.py) */
 const CH2_POOL = [
- {book:1, 
-  "origin": "bank",
+ {book:1, "origin": "bank",
   "type": "tf",
   "question": "تستخدم محركات البحث المعتمدة على الأدلة البشرية الزواحف في بناء قاعدة بياناتها.",
   "answer": false,
@@ -11,8 +10,7 @@ const CH2_POOL = [
    "label": "محركات البحث المعتمدة على الأدلة"
   }
  },
- {book:2, 
-  "origin": "bank",
+ {book:2, "origin": "bank",
   "type": "tf",
   "question": "تجلب محركات البحث الفائقة النتائج من عدة محركات بحث في ذات الوقت.",
   "answer": true,
@@ -22,8 +20,7 @@ const CH2_POOL = [
    "label": "محركات البحث الفائقة"
   }
  },
- {book:3, 
-  "origin": "bank",
+ {book:3, "origin": "bank",
   "type": "tf",
   "question": "الإنترنت العميق هو كل مكان من الإنترنت الذي لا يمكن للمتصفحات العادية ومحركات البحث الوصول إليه دون أذونات إضافية.",
   "answer": true,
@@ -33,8 +30,7 @@ const CH2_POOL = [
    "label": "طبقات شبكة الإنترنت"
   }
  },
- {book:4, 
-  "origin": "bank",
+ {book:4, "origin": "bank",
   "type": "mcq",
   "question": "أيّ من المحتويات التالية تندرج ضمن مواقع الإنترنت المظلم؟",
   "options": [
@@ -50,8 +46,7 @@ const CH2_POOL = [
    "label": "طبقات شبكة الإنترنت"
   }
  },
- {book:5, 
-  "origin": "bank",
+ {book:5, "origin": "bank",
   "type": "mcq",
   "question": "أيّ من الرموز التالية يمكن استخدامها في عبارة البحث لاستبعاد كلمة من نتائج البحث؟",
   "options": [

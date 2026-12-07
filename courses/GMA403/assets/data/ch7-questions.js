@@ -19,8 +19,7 @@ const CH7_POOL = [
    "label": "فائض المستهلك وفائض المنتج"
   }
  },
- {
-  "origin": "bank",
+ {book:1, "origin": "bank",
   "type": "tf",
   "question": "عملية التكامل هي العملية المعاكسة لعملية التفاضل.",
   "answer": true,
@@ -30,8 +29,7 @@ const CH7_POOL = [
    "label": "التابع الأصلي وقواعد التكامل"
   }
  },
- {
-  "origin": "bank",
+ {book:2, "origin": "bank",
   "type": "tf",
   "question": "تكامل التابع \\(f(x)=\\frac1x\\) هو \\(F(x)=\\ln x+c\\).",
   "answer": true,
@@ -41,8 +39,7 @@ const CH7_POOL = [
    "label": "التابع الأصلي وقواعد التكامل"
   }
  },
- {
-  "origin": "bank",
+ {book:3, "origin": "bank",
   "type": "tf",
   "question": "تكامل التابع \\(f(x)=2\\) هو \\(F(x)=2+c\\).",
   "answer": false,
@@ -52,8 +49,7 @@ const CH7_POOL = [
    "label": "التابع الأصلي وقواعد التكامل"
   }
  },
- {
-  "origin": "bank",
+ {book:4, "origin": "bank",
   "type": "tf",
   "question": "تكامل التابع \\(f(x)=x\\) هو \\(F(x)=\\frac12x^2+c\\).",
   "answer": true,
@@ -63,8 +59,7 @@ const CH7_POOL = [
    "label": "التابع الأصلي وقواعد التكامل"
   }
  },
- {
-  "origin": "bank",
+ {book:9, "origin": "bank",
   "type": "tf",
   "question": "الصيغة \\(\\int\\cos x\\,dx=-\\sin x+c\\) صحيحة.",
   "answer": false,
@@ -74,8 +69,7 @@ const CH7_POOL = [
    "label": "التابع الأصلي وقواعد التكامل"
   }
  },
- {
-  "origin": "bank",
+ {book:10, "origin": "bank",
   "type": "tf",
   "question": "تكامل تابع التكاليف الهامشية لمنتج ما هو تابع التكاليف الكلية لنفس المنتج.",
   "answer": true,
@@ -85,8 +79,7 @@ const CH7_POOL = [
    "label": "من التابع الحدي إلى التابع الكلي"
   }
  },
- {
-  "origin": "bank",
+ {book:11, "origin": "bank",
   "type": "tf",
   "question": "تكامل تابع الأرباح الهامشية لمنتج ما هو تابع الإيرادات الكلية لنفس المنتج.",
   "answer": false,
@@ -107,8 +100,7 @@ const CH7_POOL = [
    "label": "التابع الأصلي وقواعد التكامل"
   }
  },
- {
-  "origin": "bank",
+ {book:15, "origin": "bank",
   "type": "tf",
   "question": "تكامل التابع \\(f(x)=\\sqrt x\\) هو \\(F(x)=\\frac1{1.5}x^{1.5}+c\\).",
   "answer": true,
@@ -118,7 +110,7 @@ const CH7_POOL = [
    "label": "التابع الأصلي وقواعد التكامل"
   }
  },
- {
+ {book:16, 
   "origin": "bank",
   "type": "mcq",
   "question": "التابع الأصلي للتكامل \\(\\int\\frac1{x^2}\\,dx\\) هو:",
@@ -136,7 +128,7 @@ const CH7_POOL = [
    "label": "التابع الأصلي وقواعد التكامل"
   }
  },
- {
+ {book:17, 
   "origin": "bank",
   "type": "mcq",
   "question": "التابع الأصلي للتكامل \\(\\int e^{2x}\\,dx\\) هو:",
@@ -154,7 +146,7 @@ const CH7_POOL = [
    "label": "التابع الأصلي وقواعد التكامل"
   }
  },
- {
+ {book:18, 
   "origin": "bank",
   "type": "mcq",
   "question": "ليكن تابع الإيرادات الهامشية \\(MR=10-Q\\)، فإن تابع الإيرادات الكلية \\(TR\\):",
@@ -190,8 +182,7 @@ const CH7_POOL = [
    "label": "من التابع الحدي إلى التابع الكلي"
   }
  },
- {
-  "origin": "bank",
+ {book:20, "origin": "bank",
   "type": "mcq",
   "question": "قيمة التكامل المحدود \\(\\int_1^2 3x^2\\,dx\\):",
   "options": [
@@ -208,8 +199,7 @@ const CH7_POOL = [
    "label": "التكامل المحدود"
   }
  },
- {
-  "origin": "bank",
+ {book:21, "origin": "bank",
   "type": "mcq",
   "question": "قيمة التكامل المحدود \\(\\int_0^2(x+2)\\,dx\\):",
   "options": [
@@ -226,8 +216,7 @@ const CH7_POOL = [
    "label": "التكامل المحدود"
   }
  },
- {
-  "origin": "bank",
+ {book:24, "origin": "bank",
   "type": "mcq",
   "question": "قيمة التكامل المحدود \\(\\int_{-2}^{2}x^3\\,dx\\):",
   "options": [
@@ -261,5 +250,16 @@ const CH7_POOL = [
    "url": "chapters/chapter-7-lesson.html#surplus",
    "label": "فائض المستهلك وفائض المنتج"
   }
- }
+ },
+  /* ===== أسئلة الكتاب (آخر الفصل) ===== */
+  {book:5, "origin": "bank", "type": "tf", "question": "تكامل مجموع تابعين يساوي مجموع تكاملي التابعين.", "answer": true, "explanation": "صح.", "ref": {"url": "chapters/chapter-7-lesson.html#antideriv", "label": "التكامل غير المحدود"}},
+  {book:6, "origin": "bank", "type": "tf", "question": "ليكن \\(u(x)\\) و \\(v(x)\\) تابعين قابلين للاشتقاق، فإن \\(\\int u\\,dv=u\\,v-\\int v\\,du\\).", "answer": true, "explanation": "صح: قاعدة التكامل بالتجزئة.", "ref": {"url": "chapters/chapter-7-lesson.html#antideriv", "label": "التكامل غير المحدود"}},
+  {book:8, "origin": "bank", "type": "tf", "question": "الصيغة \\(\\int\\sin x\\,dx=-\\cos x+c\\) صحيحة.", "answer": true, "explanation": "صح: مشتق \\(-\\cos x\\) هو \\(\\sin x\\).", "ref": {"url": "chapters/chapter-7-lesson.html#antideriv", "label": "التكامل غير المحدود"}},
+  {book:12, "origin": "bank", "type": "tf", "question": "التكامل المحدود لتابع \\(f(x)\\) بين القيمتين \\(a\\) و \\(b\\) هو الفرق بين قيمتي التابع الأصلي \\(F(x)\\) عند هاتين القيمتين.", "answer": true, "explanation": "صح: \\(F(b)-F(a)\\).", "ref": {"url": "chapters/chapter-7-lesson.html#definite", "label": "التكامل المحدود"}},
+  {book:13, "origin": "bank", "type": "tf", "question": "يمكن إيجاد رأس المال \\(K(t)\\) بتكامل تابع الاستثمار الصافي \\(I(t)\\).", "answer": true, "explanation": "صح: \\(I=\\frac{dK}{dt}\\).", "ref": {"url": "chapters/chapter-7-lesson.html#totals", "label": "التوابع الكلية من الحدية"}},
+  {book:14, "origin": "bank", "type": "tf", "question": "المبلغ الحالي \\(P\\) لمبلغ مستقبلي \\(A\\) بعد \\(t\\) سنة بمعدل تراكم سنوي مستمر \\(r\\) هو \\(P=A\\,e^{-rt}\\).", "answer": true, "explanation": "صح.", "ref": {"url": "chapters/chapter-7-lesson.html#totals", "label": "التوابع الكلية من الحدية"}},
+  {book:19, "origin": "bank", "type": "mcq", "question": "ليكن تابع التكاليف الهامشية \\(MC=aQ+b\\)، والتكاليف الثابتة تساوي الصفر، فإن تابع التكاليف الكلية \\(TC\\) يساوي:", "options": ["\\(TC=aQ+c\\)", "\\(TC=aQ^2+bQ^2\\)", "\\(TC=\\frac a2Q^2+bQ\\)", "جميع الأجوبة السابقة خاطئة"], "answerIndex": 2, "explanation": "\\(\\int(aQ+b)dQ=\\frac a2Q^2+bQ+FC\\) و \\(FC=0\\).", "ref": {"url": "chapters/chapter-7-lesson.html#totals", "label": "التوابع الكلية من الحدية"}},
+  {book:22, "origin": "bank", "type": "mcq", "question": "يُحسب فائض المستهلك \\(CS\\) لتابع الطلب \\(f(Q)\\) من أجل كمية \\(Q_0\\) كما يلي:", "options": ["\\(CS=F(Q_0)-F(0)\\)", "\\(CS=Q_0\\,F(Q_0)\\)", "\\(CS=\\int_0^{Q_0}f(Q)\\,dQ-Q_0P_0\\)", "جميع الأجوبة السابقة خاطئة"], "answerIndex": 2, "explanation": "المساحة تحت منحني الطلب ناقص المبلغ المدفوع فعلياً \\(Q_0P_0\\).", "ref": {"url": "chapters/chapter-7-lesson.html#surplus", "label": "فائض المستهلك والمنتج"}},
+  {book:23, "origin": "bank", "type": "mcq", "question": "يُعرّف الاستثمار الصافي \\(I(t)\\) كمعدل التغير في رأس المال \\(K\\) خلال الزمن كما يلي:", "options": ["\\(I=\\frac{dt}{dK}\\)", "\\(I=\\frac{dK}{dt}\\)", "\\(I=K(t)-K(0)\\)", "جميع الأجوبة السابقة خاطئة"], "answerIndex": 1, "explanation": "معدل التغير = المشتق بالنسبة للزمن.", "ref": {"url": "chapters/chapter-7-lesson.html#totals", "label": "التوابع الكلية من الحدية"}},
+  {book:7, "origin": "bank", "type": "tf", "question": "تكامل التابع \\(f(x)=a\\) (حيث \\(a\\) عدد ثابت) هو \\(F(x)=a+c\\).", "answer": false, "explanation": "خطأ: \\(\\int a\\,dx=a\\,x+c\\).", "ref": {"url": "chapters/chapter-7-lesson.html#antideriv", "label": "التكامل غير المحدود"}}
 ];

@@ -176,8 +176,7 @@ const CH4_POOL = [
    "label": "الحفظ وحالة القراءة فقط وإعادة التسمية"
   }
  },
- {
-  "origin": "gen",
+ {book:7, "origin": "gen",
   "type": "tf",
   "question": "يؤدي تعيين مجلد للقراءة فقط Read-only إلى أن تصبح كافة الملفات ضمنه للقراءة فقط.",
   "answer": true,
@@ -204,8 +203,7 @@ const CH4_POOL = [
    "label": "الحفظ وحالة القراءة فقط وإعادة التسمية"
   }
  },
- {
-  "origin": "gen",
+ {book:6, "origin": "gen",
   "type": "tf",
   "question": "الحالة الافتراضية للملف عند حفظه هي للقراءة فقط Read-only.",
   "answer": false,
@@ -325,8 +323,7 @@ const CH4_POOL = [
    "label": "الحذف والاستعادة وسلة المحذوفات"
   }
  },
- {
-  "origin": "gen",
+ {book:3, "origin": "gen",
   "type": "tf",
   "question": "إذا تعذّر حذف ملف فمن المحتمل أن يكون قيد الاستخدام من برنامج يعمل حالياً.",
   "answer": true,
@@ -363,8 +360,7 @@ const CH4_POOL = [
    "label": "طرق العرض والترتيب"
   }
  },
- {
-  "origin": "bank",
+ {book:5, "origin": "bank",
   "type": "tf",
   "question": "عند ترتيب الملفات ترتيباً تصاعدياً يتم ترتيب الملفات أولاً ثم المجلدات.",
   "answer": false,
@@ -533,6 +529,83 @@ const CH4_POOL = [
    "Winrar"
   ],
   "explanation": "WinRAR مثال بالمقرر.",
+  "ref": {
+   "url": "chapters/chapter-4-lesson.html#search",
+   "label": "البحث وضغط الملفات"
+  }
+ },
+ {book:1, "origin": "bank",
+  "type": "tf",
+  "question": "يستخدم نظام التشغيل ويندوز 10 المجلدات كوسيلة لتنظيم الملفات على القرص الصلب.",
+  "explanation": "صح: المجلدات وسيلة لتنظيم الملفات.",
+  "answer": true,
+  "ref": {
+   "url": "chapters/chapter-4-lesson.html#intro",
+   "label": "الملفات والمجلدات"
+  }
+ },
+ {book:2, "origin": "bank",
+  "type": "tf",
+  "question": "المجلد هو المكان الذي يتم فيه تخزين البيانات بشكل فعلي.",
+  "explanation": "خطأ: البيانات بتتخزن فعلياً بالملفات، والمجلد وعاء لتنظيم الملفات.",
+  "answer": false,
+  "ref": {
+   "url": "chapters/chapter-4-lesson.html#intro",
+   "label": "الملفات والمجلدات"
+  }
+ },
+ {book:4, "origin": "bank",
+  "type": "tf",
+  "question": "لا يمكن استعادة الملف من سلة المحذوفات عند حذفه باستخدام Shift + Delete.",
+  "explanation": "صح: Shift + Delete بيحذف نهائياً بدون ما يمر على سلة المحذوفات.",
+  "answer": true,
+  "ref": {
+   "url": "chapters/chapter-4-lesson.html#delete",
+   "label": "الحذف والاستعادة"
+  }
+ },
+ {book:8, "origin": "bank",
+  "type": "mcq",
+  "question": "من أجل عملية نقل Move ملف أو مجلد أو أكثر نضغط من لوحة المفاتيح:",
+  "explanation": "النقل = قص Ctrl + X ثم لصق Ctrl + V. (Ctrl + C للنسخ.)",
+  "options": [
+   "Ctrl + C",
+   "Ctrl + V",
+   "Ctrl + X"
+  ],
+  "answerIndex": 2,
+  "ref": {
+   "url": "chapters/chapter-4-lesson.html#copymove",
+   "label": "النسخ والنقل"
+  }
+ },
+ {book:9, "origin": "bank",
+  "type": "mcq",
+  "question": "لحذف العناصر نهائياً دون إرسالها إلى سلة المحذوفات، نضغط من لوحة المفاتيح على:",
+  "explanation": "Shift + Delete للحذف النهائي.",
+  "options": [
+   "Alt + Delete",
+   "Ctrl + Delete",
+   "Esc",
+   "Shift + Delete"
+  ],
+  "answerIndex": 3,
+  "ref": {
+   "url": "chapters/chapter-4-lesson.html#delete",
+   "label": "الحذف والاستعادة"
+  }
+ },
+ {book:10, "origin": "bank",
+  "type": "mcq",
+  "question": "يساعد ضغط الملفات Files Compression في:",
+  "explanation": "الضغط بيصغّر الحجم وبيوفّر مساحة وبيسرّع الإرسال.",
+  "options": [
+   "تقليص حجم الملف",
+   "توفير مساحة للتخزين على وسائط التخزين",
+   "تقليل وقت إرسال الملفات عند إرفاقها بالبريد الإلكتروني",
+   "جميع الأجوبة صحيحة"
+  ],
+  "answerIndex": 3,
   "ref": {
    "url": "chapters/chapter-4-lesson.html#search",
    "label": "البحث وضغط الملفات"

@@ -13,7 +13,9 @@ const COURSE_CHAPTERS = [
 ];
 
 /* صفحات مساعدة تظهر بالقائمة الجانبية تحت الفصول (تنضاف لما تنبني) */
-const COURSE_EXTRA_LINKS = [];
+const COURSE_EXTRA_LINKS = [
+  {title:"📘 أسئلة المقرر (آخر الفصول)", href:"pages/book-questions.html"}
+];
 
 /* يحسب حالة الفتح لكل فصل بالترتيب (فتح متسلسل: كل فصل بينفتح بعد ما يخلص الطالب امتحان الفصل اللي قبلو) */
 function computeChapterUnlockStatus(){

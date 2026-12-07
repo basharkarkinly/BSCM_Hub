@@ -103,8 +103,7 @@ const CH3_POOL = [
    "label": "البيئة الاقتصادية"
   }
  },
- {
-  "origin": "bank",
+ {book:2, "origin": "bank",
   "type": "mcq",
   "question": "من العوامل الاقتصادية التي تؤثر في البرنامج التسويقي للمنظمة:",
   "options": [
@@ -154,8 +153,7 @@ const CH3_POOL = [
    "label": "البيئة الخارجية الكلية وصفاتها"
   }
  },
- {
-  "origin": "bank",
+ {book:3, "origin": "bank",
   "type": "mcq",
   "question": "ليس من قوى البيئة الخارجية الجزئية:",
   "options": [
@@ -239,8 +237,7 @@ const CH3_POOL = [
    "label": "البيئة الداخلية"
   }
  },
- {
-  "origin": "bank",
+ {book:1, "origin": "bank",
   "type": "mcq",
   "question": "ليس من صفات البيئة الخارجية الكلية:",
   "options": [
@@ -256,8 +253,7 @@ const CH3_POOL = [
    "label": "البيئة الخارجية الكلية وصفاتها"
   }
  },
- {
-  "origin": "bank",
+ {book:4, "origin": "bank",
   "type": "mcq",
   "question": "من الوسطاء التجار:",
   "options": [

@@ -1,7 +1,7 @@
 /* بنك أسئلة الفصل 4 — تصميم البحث.
    origin:"bank" = أصله من أسئلة الدورات السابقة (الإجابة محقّقة من نص المقرر)، origin:"gen" = مولّد من محتوى المقرر. */
 const CH4_POOL = [
- {
+ {book:15, 
   "origin": "bank",
   "type": "mcq",
   "question": "أي مما يلي ليس من خصائص البحوث الاستكشافية؟ (بالسؤال الأصلي بالمقرر مكتوب «الاستنتاجية» لكن المقصود فعلياً «الاستكشافية» — خطأ معروف بالمنهج)",
@@ -46,8 +46,7 @@ const CH4_POOL = [
    "label": "شو هو تصميم البحث؟"
   }
  },
- {book:1, 
-  "origin": "bank",
+ {book:1, "origin": "bank",
   "type": "mcq",
   "question": "أي مما يلي ليس ضمن مرحلة تصميم البحث؟",
   "explanation": "التحليل الفعلي للبيانات يحصل لاحقاً بخطوة «تحضير وتحليل البيانات»، أما التصميم فيضع خطة التحليل فقط.",
@@ -233,8 +232,7 @@ const CH4_POOL = [
    "label": "العلاقة بين أنواع التصاميم"
   }
  },
- {book:12, 
-  "origin": "bank",
+ {book:14, "origin": "bank",
   "type": "mcq",
   "question": "من أهم أدواتها الاستبيان والعينات الدائمة والملاحظة وغيرها، إنها البحوث:",
   "explanation": "هاي أدوات البحوث الوصفية بالتحديد.",
@@ -250,8 +248,7 @@ const CH4_POOL = [
    "label": "مقارنة بين التصاميم الثلاثة"
   }
  },
- {book:2, 
-  "origin": "bank",
+ {book:2, "origin": "bank",
   "type": "tf",
   "question": "تصنف البحوث إلى وصفية وتجريبية.",
   "answer": false,
@@ -261,8 +258,7 @@ const CH4_POOL = [
    "label": "تصنيف تصاميم البحوث"
   }
  },
- {book:3, 
-  "origin": "bank",
+ {book:3, "origin": "bank",
   "type": "tf",
   "question": "من الأفضل البدء ببحث استكشافي عندما لا يعرف الباحث الكثير عن المشكلة التي يقابلها.",
   "answer": true,
@@ -272,8 +268,7 @@ const CH4_POOL = [
    "label": "العلاقة بين أنواع التصاميم"
   }
  },
- {book:4, 
-  "origin": "bank",
+ {book:5, "origin": "bank",
   "type": "tf",
   "question": "يمنح التصميم المقطعي سلسلة من الصور التي تقدم نظرة عميقة للحالة والتغيرات التي تحدث عبر الوقت.",
   "answer": false,
@@ -283,8 +278,7 @@ const CH4_POOL = [
    "label": "المقطعي والمستمر"
   }
  },
- {book:5, 
-  "origin": "bank",
+ {book:7, "origin": "bank",
   "type": "tf",
   "question": "تعد الدراسات السابقة من الأدوات الاستكشافية.",
   "answer": true,
@@ -294,8 +288,7 @@ const CH4_POOL = [
    "label": "البحث الاستكشافي"
   }
  },
- {book:6, 
-  "origin": "bank",
+ {book:8, "origin": "bank",
   "type": "tf",
   "question": "تستطيع البحوث الوصفية أن تحدد العلاقة السببية بين المتغيرات.",
   "answer": false,
@@ -305,8 +298,7 @@ const CH4_POOL = [
    "label": "البحوث السببية"
   }
  },
- {book:7, 
-  "origin": "bank",
+ {book:9, "origin": "bank",
   "type": "tf",
   "question": "تحتاج البحوث الوصفية إلى عزل تأثير المتغيرات الخارجية.",
   "answer": false,
@@ -316,8 +308,7 @@ const CH4_POOL = [
    "label": "البحوث السببية"
   }
  },
- {book:8, 
-  "origin": "bank",
+ {book:10, "origin": "bank",
   "type": "mcq",
   "question": "أي من العبارات التالية غير صحيحة حول تصميم البحث؟",
   "options": [
@@ -333,8 +324,7 @@ const CH4_POOL = [
    "label": "شو هو تصميم البحث؟"
   }
  },
- {book:9, 
-  "origin": "bank",
+ {book:11, "origin": "bank",
   "type": "mcq",
   "question": "أي من المهام التالية ليست عنصراً من عناصر تصميم البحث؟",
   "options": [
@@ -350,8 +340,7 @@ const CH4_POOL = [
    "label": "شو هو تصميم البحث؟"
   }
  },
- {book:10, 
-  "origin": "bank",
+ {book:12, "origin": "bank",
   "type": "mcq",
   "question": "تستخدم البحوث الاستكشافية في كل الحالات التالية ما عدا:",
   "options": [
@@ -367,8 +356,7 @@ const CH4_POOL = [
    "label": "البحث الاستكشافي"
   }
  },
- {book:11, 
-  "origin": "bank",
+ {book:13, "origin": "bank",
   "type": "mcq",
   "question": "مديرة البحوث بشركة مالية تحتاج لتحديد المتغيرات والعلاقات التي ستدرسها. هي على وشك الشروع في بحث:",
   "options": [
@@ -550,6 +538,26 @@ const CH4_POOL = [
   "ref": {
    "url": "chapters/chapter-4-lesson.html#design-relations",
    "label": "العلاقة بين أنواع التصاميم"
+  }
+ },
+ {book:4, "origin": "bank",
+  "type": "tf",
+  "question": "البحث الذي تُستخدم نتائجه كمدخلات في عملية اتخاذ القرار التسويقي هو البحث الاستنتاجي.",
+  "explanation": "صحيح: نتائج البحث الاستنتاجي نهائية وتُستخدم كمدخلات للقرار.",
+  "answer": true,
+  "ref": {
+   "url": "chapters/chapter-4-lesson.html#design-types",
+   "label": "أنواع تصميم البحث"
+  }
+ },
+ {book:6, "origin": "bank",
+  "type": "tf",
+  "question": "البحث المُصمَّم لمساعدة متخذ القرار في تحديد وتقييم واختيار أفضل قرار ممكن لمواجهة حالة ما هو البحث الاستكشافي.",
+  "explanation": "خطأ: هذا هو البحث الاستنتاجي؛ الاستكشافي يقدّم رؤى أولية وفهماً للمشكلة.",
+  "answer": false,
+  "ref": {
+   "url": "chapters/chapter-4-lesson.html#design-types",
+   "label": "أنواع تصميم البحث"
   }
  }
 ];

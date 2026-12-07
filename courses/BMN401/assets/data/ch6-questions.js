@@ -299,5 +299,133 @@ const CH6_POOL = [
    "url": "chapters/chapter-6-lesson.html#planning-tools",
    "label": "أدوات وأساليب التخطيط"
   }
+ },
+ {
+  "origin": "bank",
+  "type": "tf",
+  "question": "تتم عملية التخطيط عادة في إطار مؤسسة تتأثر بمجموعة من المؤثرات ذات مصدر داخلي فقط.",
+  "explanation": "خطأ: بتتأثر بمؤثرات داخلية (حجم الموارد) وخارجية (الفرص والمخاطر).",
+  "answer": false,
+  "ref": {
+   "url": "chapters/chapter-6-lesson.html#planning-factors",
+   "label": "العوامل المؤثرة بالتخطيط"
+  }
+ },
+ {
+  "origin": "bank",
+  "type": "tf",
+  "question": "تواجه عملية التخطيط العديد من الصعوبات، منها ما يتعلق بطبيعة عملية التخطيط، ومنها ما يتعلق بالأفراد المعنيين بوضع الخطط وتنفيذها.",
+  "explanation": "صحيح حسب المقرر.",
+  "answer": true,
+  "ref": {
+   "url": "chapters/chapter-6-lesson.html#planning-difficulties",
+   "label": "صعوبات التخطيط"
+  }
+ },
+ {
+  "origin": "bank",
+  "type": "tf",
+  "question": "تقوم المقارنة المرجعية على أساس استخدام مؤشرات أسوأ أداء في مجال معين لغرض مقارنته مع الأداء في المنظمة.",
+  "explanation": "خطأ: على أساس مؤشرات أفضل أداء.",
+  "answer": false,
+  "ref": {
+   "url": "chapters/chapter-6-lesson.html#planning-tools",
+   "label": "أدوات التخطيط"
+  }
+ },
+ {
+  "origin": "bank",
+  "type": "tf",
+  "question": "التخطيط التشاركي هو نوع من التخطيط يحوي جميع العاملين الذين يحتمل أن يؤثروا أو يتأثروا وينفذوا الخطط الناتجة.",
+  "explanation": "صحيح حسب المقرر.",
+  "answer": true,
+  "ref": {
+   "url": "chapters/chapter-6-lesson.html#planning-tools",
+   "label": "أدوات التخطيط"
+  }
+ },
+ {
+  "origin": "bank",
+  "type": "mcq",
+  "question": "من أهم الصعوبات المتعلقة بعملية التخطيط (وليس بالأفراد) ما يلي:",
+  "explanation": "صعوبة تحديد الأهداف من صعوبات عملية التخطيط نفسها؛ الباقي صعوبات ناشئة عن الأفراد.",
+  "options": [
+   "عدم استخدام أسلوب تحفيزي مناسب",
+   "عدم توفير الموارد اللازمة للقيام بالتخطيط",
+   "عدم وجود التزام حقيقي بالتخطيط على جميع المستويات",
+   "صعوبة تحديد الأهداف الواضحة القابلة للقياس والتحقيق"
+  ],
+  "answerIndex": 3,
+  "ref": {
+   "url": "chapters/chapter-6-lesson.html#planning-difficulties",
+   "label": "صعوبات التخطيط"
+  }
+ },
+ {
+  "origin": "bank",
+  "type": "mcq",
+  "question": "لزيادة فعالية التخطيط وللتكيف مع الصعوبات التي تواجهه، يجب على الإدارة أن تأخذ في الحسبان:",
+  "explanation": "المرونة والواقعية من اعتبارات زيادة الفعالية؛ مقاومة التغيير صعوبة ناشئة عن الأفراد.",
+  "options": [
+   "المرونة",
+   "مقاومة التغيير",
+   "الواقعية في التخطيط",
+   "الجواب الأول والثالث"
+  ],
+  "answerIndex": 3,
+  "ref": {
+   "url": "chapters/chapter-6-lesson.html#planning-effectiveness",
+   "label": "زيادة فعالية التخطيط"
+  }
+ },
+ {
+  "origin": "bank",
+  "type": "tf",
+  "question": "كلما زادت المخاطر في البيئة الخارجية تقلصت قدرة المؤسسة على وضع أهداف طموحة.",
+  "explanation": "صحيح حسب المقرر.",
+  "answer": true,
+  "ref": {
+   "url": "chapters/chapter-6-lesson.html#planning-factors",
+   "label": "العوامل المؤثرة بالتخطيط"
+  }
+ },
+ {
+  "origin": "bank",
+  "type": "mcq",
+  "question": "من الطرق النوعية للتنبؤ التي تعتمد على استطلاع آراء الخبراء:",
+  "explanation": "طريقة دلفي تنبؤ نوعي بآراء الخبراء؛ أما الأساليب الإحصائية والرياضية فهي الأدق.",
+  "options": [
+   "الاقتصاد القياسي",
+   "طريقة دلفي",
+   "المقارنة المرجعية",
+   "الموازنة"
+  ],
+  "answerIndex": 1,
+  "ref": {
+   "url": "chapters/chapter-6-lesson.html#planning-tools",
+   "label": "التنبؤ"
+  }
+ },
+ {
+  "origin": "bank",
+  "type": "tf",
+  "question": "من المشكلات المحتملة عند استخدام الكوادر التخطيطية حصول فجوة في الاتصالات والتفكير بين كادر التخطيط ومدراء التنفيذ المباشرين.",
+  "explanation": "صحيح، ولهيك لازم يشتغلوا بشكل مشترك وباتصال مستمر.",
+  "answer": true,
+  "ref": {
+   "url": "chapters/chapter-6-lesson.html#planning-tools",
+   "label": "الكوادر التخطيطية"
+  }
+ },
+ {
+  "origin": "bank",
+  "type": "tf",
+  "question": "طوّرت ريتا ماكغراث وإيان ماكميلان منهجية التخطيط المدفوع بالاكتشاف للمشاريع الجديدة غير مضمونة النتائج.",
+  "explanation": "صحيح حسب المقرر.",
+  "answer": true,
+  "ref": {
+   "url": "chapters/chapter-6-lesson.html#planning-discovery",
+   "label": "التخطيط المدفوع بالاكتشاف"
+  }
  }
 ];

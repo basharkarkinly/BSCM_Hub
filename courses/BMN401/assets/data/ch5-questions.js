@@ -71,8 +71,8 @@ const CH5_POOL = [
   "origin": "bank",
   "type": "tf",
   "question": "يجب أن تكون الأهداف مثيرة للتحدي وواقعية بنفس الوقت، وهذا من مسؤولية العاملين.",
-  "explanation": "صحيح.",
-  "answer": true,
+  "explanation": "خطأ حسب المقرر: إيجاد الموازنة بين التحدي والواقعية من مسؤولية الإدارة، لأنو عدم ضبطها بيأدي للإحباط وانخفاض المعنويات أو لنتائج متواضعة جداً.",
+  "answer": false,
   "ref": {
    "url": "chapters/chapter-5-lesson.html#planning-goals",
    "label": "الأهداف التنظيمية"
@@ -371,6 +371,134 @@ const CH5_POOL = [
   "ref": {
    "url": "chapters/chapter-5-lesson.html#planning-definition",
    "label": "ما هو التخطيط"
+  }
+ },
+ {
+  "origin": "bank",
+  "type": "tf",
+  "question": "يستخدم مصطلح Goals للدلالة على الأهداف المقاسة والمحددة بفترة زمنية معينة.",
+  "explanation": "خطأ: هاد Objectives. أما Goals فهي أهداف عامة غير مقاسة.",
+  "answer": false,
+  "ref": {
+   "url": "chapters/chapter-5-lesson.html#planning-goals",
+   "label": "مفهوم الأهداف"
+  }
+ },
+ {
+  "origin": "bank",
+  "type": "tf",
+  "question": "وفقاً للمدخل الشرطي أو الظرفي يجب أن يبدأ التخطيط بتحليل الموقف المتعلق بالنشاط المطلوب تخطيطه.",
+  "explanation": "صحيح، الخطوة الأولى هي التحليل الموقفي (SWOT).",
+  "answer": true,
+  "ref": {
+   "url": "chapters/chapter-5-lesson.html#planning-steps",
+   "label": "خطوات التخطيط"
+  }
+ },
+ {
+  "origin": "bank",
+  "type": "tf",
+  "question": "يمكن تحديد أهداف لجميع جوانب سلوك العاملين وأقسام المنظمة بكل تفاصيلها.",
+  "explanation": "خطأ: هاد بيجعل الإدارة معقدة جداً، فالأهداف بتغطي المجالات الرئيسية للعمل.",
+  "answer": false,
+  "ref": {
+   "url": "chapters/chapter-5-lesson.html#planning-goals",
+   "label": "خصائص الأهداف"
+  }
+ },
+ {
+  "origin": "bank",
+  "type": "tf",
+  "question": "يقوم المخطط في مرحلة وضع خطة العمل من مراحل التخطيط بانتقاء البديل الأفضل بالنسبة للمنظمة.",
+  "explanation": "صحيح حسب المقرر.",
+  "answer": true,
+  "ref": {
+   "url": "chapters/chapter-5-lesson.html#planning-steps",
+   "label": "خطوات التخطيط"
+  }
+ },
+ {
+  "origin": "bank",
+  "type": "mcq",
+  "question": "لكي تكون الأهداف ممكنة التحقيق وتساهم في نجاح المنظمة من الضروري أن تصاغ بشكل دقيق وتتسم بالصفات التالية:",
+  "explanation": "من خصائص الأهداف: محددة بفترة زمنية. أما الخياران الأول والتاني فعكس الخصائص الصحيحة.",
+  "options": [
+   "لا تثير التحدي",
+   "يجب ألا تغطي الأهداف المجالات الرئيسية للعمل",
+   "محددة بفترة زمنية للإنجاز",
+   "لا شيء مما سبق"
+  ],
+  "answerIndex": 2,
+  "ref": {
+   "url": "chapters/chapter-5-lesson.html#planning-goals",
+   "label": "خصائص الأهداف"
+  }
+ },
+ {
+  "origin": "bank",
+  "type": "mcq",
+  "question": "يغطي التخطيط قصير الأمد:",
+  "explanation": "قصير المدى: من شهور لسنة؛ المتوسط: من سنة لخمس سنين؛ الطويل: أكتر من خمس سنين.",
+  "options": [
+   "مدة زمنية طويلة يصعب تحديدها",
+   "فترة ليست طويلة ولا قصيرة من سنة إلى خمس سنوات",
+   "فترة زمنية تمتد من شهور إلى سنة",
+   "لا شيء مما سبق"
+  ],
+  "answerIndex": 2,
+  "ref": {
+   "url": "chapters/chapter-5-lesson.html#planning-forms",
+   "label": "أشكال التخطيط"
+  }
+ },
+ {
+  "origin": "bank",
+  "type": "tf",
+  "question": "تبدأ خطوات التخطيط بالمتابعة والرقابة وتنتهي بالتحليل الموقفي.",
+  "explanation": "خطأ: بتبلش بالتحليل الموقفي وبتنتهي بالمتابعة والرقابة (5 خطوات).",
+  "answer": false,
+  "ref": {
+   "url": "chapters/chapter-5-lesson.html#planning-steps",
+   "label": "خطوات التخطيط"
+  }
+ },
+ {
+  "origin": "bank",
+  "type": "tf",
+  "question": "في إطار هرمية الأهداف فإن تحقيق أهداف المستوى الأدنى يقود إلى تحقيق أهداف المستوى الأعلى.",
+  "explanation": "صحيح، وهي سلسلة الوسائل والغايات.",
+  "answer": true,
+  "ref": {
+   "url": "chapters/chapter-5-lesson.html#planning-goals",
+   "label": "هرمية الأهداف"
+  }
+ },
+ {
+  "origin": "bank",
+  "type": "mcq",
+  "question": "من الخطط الدائمة عديدة الاستخدام:",
+  "explanation": "الدائمة: السياسات والإجراءات والقواعد. الأحادية: البرامج والمشروعات والموازنة.",
+  "options": [
+   "السياسات",
+   "الإجراءات",
+   "القواعد",
+   "كل ما سبق"
+  ],
+  "answerIndex": 3,
+  "ref": {
+   "url": "chapters/chapter-5-lesson.html#planning-forms",
+   "label": "أشكال التخطيط"
+  }
+ },
+ {
+  "origin": "bank",
+  "type": "tf",
+  "question": "من مزايا التخطيط أنه يؤدي إلى الشعور بالأمن الوظيفي للعاملين.",
+  "explanation": "صحيح، لأنو التخطيط الجيد بيقلل الأخطاء فبيعطي ارتياح نفسي.",
+  "answer": true,
+  "ref": {
+   "url": "chapters/chapter-5-lesson.html#planning-importance-advantages",
+   "label": "مزايا التخطيط"
   }
  }
 ];

@@ -304,5 +304,161 @@ const CH7_POOL = [
    "url": "chapters/chapter-7-lesson.html#org-structure-forms",
    "label": "أشكال الهياكل"
   }
+ },
+ {
+  "origin": "bank",
+  "type": "tf",
+  "question": "يهتم التنظيم غير الرسمي بالهيكل التنظيمي للمنظمة وبشكلها وبتحديد العلاقات وتقسيم الأعمال وتوزيع الاختصاصات وتسلسل السلطات.",
+  "explanation": "خطأ: هاد التنظيم الرسمي. غير الرسمي شبكة علاقات اجتماعية بتنشأ بعفوية.",
+  "answer": false,
+  "ref": {
+   "url": "chapters/chapter-7-lesson.html#org-types-formal-informal",
+   "label": "رسمي وغير رسمي"
+  }
+ },
+ {
+  "origin": "bank",
+  "type": "tf",
+  "question": "يحقق التنظيم التقسيم السليم للعمل والتنسيق الفعال بين جهود الأفراد في المنظمة.",
+  "explanation": "صحيح، من فوائد التنظيم.",
+  "answer": true,
+  "ref": {
+   "url": "chapters/chapter-7-lesson.html#organizing-elements-importance",
+   "label": "فوائد التنظيم"
+  }
+ },
+ {
+  "origin": "bank",
+  "type": "tf",
+  "question": "يتم في التنظيم الوظيفي تجميع الأعمال المتصلة بإنتاج سلعة أو تقديم خدمة معينة في مجموعة واحدة.",
+  "explanation": "خطأ: هاد التنظيم على أساس الإنتاج (المنتج). الوظيفي بيجمع الأعمال حسب الوظائف (إنتاج، تسويق، مالية).",
+  "answer": false,
+  "ref": {
+   "url": "chapters/chapter-7-lesson.html#org-structure-forms",
+   "label": "أشكال الهياكل"
+  }
+ },
+ {
+  "origin": "bank",
+  "type": "tf",
+  "question": "يجمع الهيكل المصفوفي بين النمط الوظيفي ونمط الأقسام.",
+  "explanation": "صحيح حسب المقرر.",
+  "answer": true,
+  "ref": {
+   "url": "chapters/chapter-7-lesson.html#org-structure-forms",
+   "label": "الهيكل المصفوفي"
+  }
+ },
+ {
+  "origin": "bank",
+  "type": "mcq",
+  "question": "إن من أهم مزايا الهيكل على أساس الأقسام ما يلي:",
+  "explanation": "إمكانية إزالة أو إضافة أقسام من مزايا هيكل الأقسام؛ الباقي مزايا الهيكل المصفوفي.",
+  "options": [
+   "تطوير المهارات الإدارية العامة منها والمتخصصة",
+   "تعاون بين فرق العمل والخبراء وتوفرهم لكل الأقسام",
+   "توسيع الوظائف للعاملين",
+   "إمكانية إزالة بعض الأقسام أو إضافة أقسام جديدة"
+  ],
+  "answerIndex": 3,
+  "ref": {
+   "url": "chapters/chapter-7-lesson.html#org-structure-forms",
+   "label": "هيكل الأقسام"
+  }
+ },
+ {
+  "origin": "bank",
+  "type": "mcq",
+  "question": "إن من أهم عيوب هيكل الفريق ما يلي:",
+  "explanation": "كلها عيوب لهيكل الفريق، ومعها الحاجة لموارد كتيرة.",
+  "options": [
+   "تعقّد إجراءات فرق العمل",
+   "حدوث تضارب بالولاء بين الفريق والوحدة الوظيفية",
+   "كثرة الاجتماعات واللقاءات التي تتسبب بضياع وقت طويل",
+   "كل ما سبق"
+  ],
+  "answerIndex": 3,
+  "ref": {
+   "url": "chapters/chapter-7-lesson.html#org-structure-forms",
+   "label": "هيكل الفريق"
+  }
+ },
+ {
+  "origin": "bank",
+  "type": "mcq",
+  "question": "عرّف هربرت سايمون السلطة بأنها:",
+  "explanation": "تعريف سايمون؛ أما «الحق في إصدار الأوامر والقوة في الحصول على الطاعة» فتعريف فايول.",
+  "options": [
+   "الحق في إصدار الأوامر والقوة في الحصول على الطاعة",
+   "قوة اتخاذ القرارات التي تحكم وتقود تصرفات الآخرين",
+   "التزام الفرد بتأدية الواجبات الموكلة إليه",
+   "منح السلطة من الرئيس إلى المرؤوس"
+  ],
+  "answerIndex": 1,
+  "ref": {
+   "url": "chapters/chapter-7-lesson.html#org-authority-levels",
+   "label": "السلطة"
+  }
+ },
+ {
+  "origin": "bank",
+  "type": "mcq",
+  "question": "من محددات اللامركزية التي تدفع المنظمة نحو المركزية:",
+  "explanation": "الحاجة لسياسة موحدة ← مركزية؛ الباقي بيدفع للامركزية.",
+  "options": [
+   "كبر حجم المنظمة",
+   "الانتشار الجغرافي الواسع",
+   "الحاجة إلى اتباع سياسة موحدة لجميع الوحدات",
+   "الرغبة في تدريب المديرين صغار السن"
+  ],
+  "answerIndex": 2,
+  "ref": {
+   "url": "chapters/chapter-7-lesson.html#centralization-decentralization",
+   "label": "محددات اللامركزية"
+  }
+ },
+ {
+  "origin": "bank",
+  "type": "tf",
+  "question": "عندما يكون المهم للمنظمة هو الاستجابة السريعة للفرص والتهديدات تتجه عادة نحو المركزية.",
+  "explanation": "خطأ: الاستجابة ← اللامركزية (الفورية بالوقت والمكان). أما الموثوقية والكفاءة والاستمرارية ← المركزية.",
+  "answer": false,
+  "ref": {
+   "url": "chapters/chapter-7-lesson.html#centralization-decentralization",
+   "label": "المركزية واللامركزية"
+  }
+ },
+ {
+  "origin": "bank",
+  "type": "tf",
+  "question": "من مزايا تفويض السلطة خلق قيادات جديدة قادرة على تحمل المسؤولية.",
+  "explanation": "صحيح، ومعها تفرغ المدير للمهام القيادية وسرعة القرارات.",
+  "answer": true,
+  "ref": {
+   "url": "chapters/chapter-7-lesson.html#org-authority-levels",
+   "label": "التفويض"
+  }
+ },
+ {
+  "origin": "bank",
+  "type": "tf",
+  "question": "من سلبيات اللامركزية أنها تتطلب توفير عدد أكبر من المديرين الكفوئين لنجاحها.",
+  "explanation": "صحيح حسب المقرر.",
+  "answer": true,
+  "ref": {
+   "url": "chapters/chapter-7-lesson.html#centralization-decentralization",
+   "label": "سلبيات اللامركزية"
+  }
+ },
+ {
+  "origin": "bank",
+  "type": "tf",
+  "question": "يُعد الهيكل التنظيمي غاية بحد ذاته وليس وسيلة.",
+  "explanation": "خطأ: الهيكل وسيلة مش غاية، لمساعدة المنظمة على تحقيق أهدافها.",
+  "answer": false,
+  "ref": {
+   "url": "chapters/chapter-7-lesson.html#organizing-elements-importance",
+   "label": "الهيكل التنظيمي"
+  }
  }
 ];

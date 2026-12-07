@@ -310,5 +310,150 @@ const CH9_POOL = [
    "url": "chapters/chapter-9-lesson.html#control-steps",
    "label": "خطوات العملية الرقابية"
   }
+ },
+ {
+  "origin": "bank",
+  "type": "tf",
+  "question": "إن العملية الرقابية تحتوي على ثلاثة مراحل متسلسلة تبدأ بقياس الأداء الفعلي وتنتهي باتخاذ إجراءات تصحيحية.",
+  "explanation": "خطأ: أربع مراحل بتبلش بتحديد الأهداف والمعايير وبتنتهي باتخاذ الإجراءات التصحيحية.",
+  "answer": false,
+  "ref": {
+   "url": "chapters/chapter-9-lesson.html#control-steps",
+   "label": "مراحل العملية الرقابية"
+  }
+ },
+ {
+  "origin": "bank",
+  "type": "tf",
+  "question": "يمكن القول بأن الرقابة هي وسيلة وليست غاية.",
+  "explanation": "صحيح، وسيلة لتحسين مستوى أداء المنظمة.",
+  "answer": true,
+  "ref": {
+   "url": "chapters/chapter-9-lesson.html#control-definition-goals",
+   "label": "تعريف الرقابة"
+  }
+ },
+ {
+  "origin": "bank",
+  "type": "tf",
+  "question": "تمارس الرقابة من قبل جهاز رقابي داخلي فقط (Internal Controllers).",
+  "explanation": "خطأ: بتنمارس من جهاز رقابي داخلي أو خارجي (شركات التدقيق، ديوان الرقابة المالية…).",
+  "answer": false,
+  "ref": {
+   "url": "chapters/chapter-9-lesson.html#control-types-tools",
+   "label": "أنواع الرقابة"
+  }
+ },
+ {
+  "origin": "bank",
+  "type": "tf",
+  "question": "إن من فوائد الرقابة واستخداماتها تقييد السلطة.",
+  "explanation": "صحيح: وضع حدود لممارسة السلطة المفوضة بدون موافقة سلطة أعلى.",
+  "answer": true,
+  "ref": {
+   "url": "chapters/chapter-9-lesson.html#control-benefits",
+   "label": "فوائد الرقابة"
+  }
+ },
+ {
+  "origin": "bank",
+  "type": "mcq",
+  "question": "تمثل الوسيلة الأكثر رسمية في الحصول على المعلومات حول الأداء الفعلي للأفراد:",
+  "explanation": "التقارير الإدارية هي الأكثر رسمية والأقدم والأهم.",
+  "options": [
+   "الملاحظة",
+   "المتابعة",
+   "التقارير الإدارية",
+   "الشكاوى"
+  ],
+  "answerIndex": 2,
+  "ref": {
+   "url": "chapters/chapter-9-lesson.html#control-types-tools",
+   "label": "وسائل الرقابة"
+  }
+ },
+ {
+  "origin": "bank",
+  "type": "mcq",
+  "question": "تحدد مواصفات العمل الذي يتوجب على الفرد المعني إنجازه وجودته مقارنة مع مثيله لدى المنافسين:",
+  "explanation": "المعايير النوعية بتحدد مواصفات العمل وجودتو مقارنة بالمنافسين.",
+  "options": [
+   "معايير كمية",
+   "معايير كمية نوعية",
+   "معايير نوعية",
+   "لا شيء مما سبق"
+  ],
+  "answerIndex": 2,
+  "ref": {
+   "url": "chapters/chapter-9-lesson.html#control-steps",
+   "label": "المعايير"
+  }
+ },
+ {
+  "origin": "bank",
+  "type": "mcq",
+  "question": "نوع الرقابة الذي يجري قبل البدء بالتنفيذ ويحاول تجنب الانحرافات قبل وقوعها:",
+  "explanation": "الرقابة قبل الإنجاز وقائية/مبدئية، مثل اختيار العاملين وتدقيق ملاءة طالبي القروض.",
+  "options": [
+   "الرقابة قبل الإنجاز (Feed Forward)",
+   "الرقابة المتزامنة (Concurrent)",
+   "الرقابة بعد التنفيذ (Feedback)",
+   "الرقابة المالية"
+  ],
+  "answerIndex": 0,
+  "ref": {
+   "url": "chapters/chapter-9-lesson.html#control-types-tools",
+   "label": "أنواع الرقابة حسب الموعد"
+  }
+ },
+ {
+  "origin": "bank",
+  "type": "tf",
+  "question": "الرقابة المتزامنة مع التنفيذ هي النوع الأكثر استخداماً من أنواع الرقابة حسب موعد إجرائها.",
+  "explanation": "صحيح حسب المقرر.",
+  "answer": true,
+  "ref": {
+   "url": "chapters/chapter-9-lesson.html#control-types-tools",
+   "label": "أنواع الرقابة حسب الموعد"
+  }
+ },
+ {
+  "origin": "bank",
+  "type": "tf",
+  "question": "يعني التوقيت كخاصية للنظام الرقابي الفعال السرعة في إيصال المعلومات.",
+  "explanation": "خطأ: التوقيت ما بيعني السرعة، بل وصول المعلومة بالوقت المناسب وللجهة المستفيدة.",
+  "answer": false,
+  "ref": {
+   "url": "chapters/chapter-9-lesson.html#control-types-tools",
+   "label": "خصائص النظام الرقابي"
+  }
+ },
+ {
+  "origin": "bank",
+  "type": "mcq",
+  "question": "من أغراض الرقابة:",
+  "explanation": "الأغراض الأربعة: التكيف، تقليل تراكم الأخطاء، المواكبة مع التعقيد، تخفيض التكاليف.",
+  "options": [
+   "التكيف مع التغيرات البيئية",
+   "تقليل تراكم الأخطاء",
+   "تخفيض التكاليف",
+   "كل ما سبق"
+  ],
+  "answerIndex": 3,
+  "ref": {
+   "url": "chapters/chapter-9-lesson.html#control-definition-goals",
+   "label": "أغراض الرقابة"
+  }
+ },
+ {
+  "origin": "bank",
+  "type": "tf",
+  "question": "إذا كان الأداء الفعلي أكبر من الأداء المرغوب فهذا قد يؤشر إلى أن المعايير المحددة متواضعة أو لم توضع على أسس سليمة.",
+  "explanation": "صحيح، فلازم يتحلل الأمر بدقة.",
+  "answer": true,
+  "ref": {
+   "url": "chapters/chapter-9-lesson.html#control-steps",
+   "label": "مقارنة النتائج"
+  }
  }
 ];

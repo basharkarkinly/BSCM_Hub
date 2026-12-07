@@ -305,5 +305,150 @@ const CH10_POOL = [
    "url": "chapters/chapter-10-lesson.html#decision-types",
    "label": "أنواع القرارات"
   }
+ },
+ {
+  "origin": "bank",
+  "type": "tf",
+  "question": "تتضمن عملية اتخاذ القرار مجموعة من البدائل الإيجابية فقط أمام متخذ القرار.",
+  "explanation": "خطأ: بتتضمن بدائل إيجابية وسلبية.",
+  "answer": false,
+  "ref": {
+   "url": "chapters/chapter-10-lesson.html#decision-definition-stages",
+   "label": "تعريف القرار"
+  }
+ },
+ {
+  "origin": "bank",
+  "type": "tf",
+  "question": "تتداخل عملية اتخاذ القرار مع الوظائف الأساسية للإدارة.",
+  "explanation": "صحيح: عملية حيوية مستمرة بتتداخل مع التخطيط والتنظيم والتوجيه والرقابة.",
+  "answer": true,
+  "ref": {
+   "url": "chapters/chapter-10-lesson.html#decision-definition-stages",
+   "label": "علاقة القرار بالوظائف"
+  }
+ },
+ {
+  "origin": "bank",
+  "type": "tf",
+  "question": "هناك أربع مراحل لعملية اتخاذ القرار.",
+  "explanation": "خطأ حسب المقرر: عملية حل المشكلة إلها 5 مراحل، واتخاذ القرار بيمثل المراحل التلاتة الأولى منها (تحديد المشكلة، وضع البدائل، الاختيار).",
+  "answer": false,
+  "ref": {
+   "url": "chapters/chapter-10-lesson.html#decision-definition-stages",
+   "label": "مراحل اتخاذ القرار"
+  }
+ },
+ {
+  "origin": "bank",
+  "type": "tf",
+  "question": "تجمع القرارات شبه المهيكلة بين بعض خصائص القرارات المهيكلة وبعض خصائص القرارات غير المهيكلة.",
+  "explanation": "صحيح، وغالباً بتنتخذ بالإدارة الوسطى.",
+  "answer": true,
+  "ref": {
+   "url": "chapters/chapter-10-lesson.html#decision-types",
+   "label": "أنواع القرارات"
+  }
+ },
+ {
+  "origin": "bank",
+  "type": "mcq",
+  "question": "إن عملية اتخاذ القرار في المؤسسة مستمدة من:",
+  "explanation": "كلها مصادر عملية اتخاذ القرار حسب المقرر.",
+  "options": [
+   "التفويض الرسمي والقانوني لمتخذ القرار",
+   "الدور التنظيمي لمتخذ القرار والمستمد من مركزه الوظيفي",
+   "المواقف التي تملي على متخذ القرار التصرف استجابة للمشكلة",
+   "كل ما سبق"
+  ],
+  "answerIndex": 3,
+  "ref": {
+   "url": "chapters/chapter-10-lesson.html#decision-definition-stages",
+   "label": "تعريف القرار"
+  }
+ },
+ {
+  "origin": "bank",
+  "type": "mcq",
+  "question": "تشير حالة عدم التأكد إلى أن متخذ القرار:",
+  "explanation": "الخيار الأول حالة التأكد، والتالت حالة المخاطرة.",
+  "options": [
+   "يكون على علم تام بكل المعلومات اللازمة لاتخاذ القرار",
+   "لا يكون لديه أية معلومات عن القرار المراد اتخاذه",
+   "يتوافر لديه عدة بدائل لكل منها نتائج متعددة احتمال حدوثها معروف لديه",
+   "لا شيء مما سبق"
+  ],
+  "answerIndex": 1,
+  "ref": {
+   "url": "chapters/chapter-10-lesson.html#decision-states",
+   "label": "حالات اتخاذ القرار"
+  }
+ },
+ {
+  "origin": "bank",
+  "type": "tf",
+  "question": "يمثل الموظف الذي يجمع البيانات ويحلل البدائل ويوصي بأفضلها متخذاً للقرار، بينما المدير الذي يوافق ويأمر بالتنفيذ صانع للقرار.",
+  "explanation": "خطأ: العكس؛ الموظف صانع القرار (قدرة مهنية وتقنية)، والمدير متخذ القرار (بحكم مركزو الوظيفي).",
+  "answer": false,
+  "ref": {
+   "url": "chapters/chapter-10-lesson.html#decision-taking-making",
+   "label": "اتخاذ وصنع القرار"
+  }
+ },
+ {
+  "origin": "bank",
+  "type": "mcq",
+  "question": "يفترض معيار لابلاس أن:",
+  "explanation": "لابلاس: احتمالات متساوية ومنختار أفضل قيمة متوقعة.",
+  "options": [
+   "البيئة تعمل لصالح متخذ القرار",
+   "البيئة لا تعمل لصالح متخذ القرار",
+   "احتمالات حدوث حالات الطبيعة المختلفة متساوية",
+   "احتمال كل نتيجة معروف بدقة"
+  ],
+  "answerIndex": 2,
+  "ref": {
+   "url": "chapters/chapter-10-lesson.html#decision-states",
+   "label": "معايير عدم التأكد"
+  }
+ },
+ {
+  "origin": "bank",
+  "type": "mcq",
+  "question": "القرارات المتعلقة بمواجهة إضراب العاملين أو الارتفاع المفاجئ في أسعار النفط هي قرارات:",
+  "explanation": "قرارات الأزمات غير مهيكلة وبتنتخذها الإدارة العليا.",
+  "options": [
+   "مهيكلة",
+   "شبه مهيكلة",
+   "غير مهيكلة",
+   "روتينية"
+  ],
+  "answerIndex": 2,
+  "ref": {
+   "url": "chapters/chapter-10-lesson.html#decision-types",
+   "label": "أنواع القرارات"
+  }
+ },
+ {
+  "origin": "bank",
+  "type": "tf",
+  "question": "تُعد القرارات الجماعية أكثر كلفة من القرارات الفردية من حيث الوقت والجهد والمال.",
+  "explanation": "صحيح، بس بتنبرر الكلفة لما تكون الفائدة الاحتمالية عالية.",
+  "answer": true,
+  "ref": {
+   "url": "chapters/chapter-10-lesson.html#decision-types",
+   "label": "أنواع القرارات"
+  }
+ },
+ {
+  "origin": "bank",
+  "type": "tf",
+  "question": "يمكن أن يكون صنع القرار داخلياً أو خارجياً، بينما يكون اتخاذ القرار محصوراً داخل البناء الرسمي للمؤسسة.",
+  "explanation": "صحيح حسب المقرر.",
+  "answer": true,
+  "ref": {
+   "url": "chapters/chapter-10-lesson.html#decision-taking-making",
+   "label": "اتخاذ وصنع القرار"
+  }
  }
 ];

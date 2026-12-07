@@ -26,8 +26,11 @@
     var st = document.createElement("style"); st.textContent = CSS; document.head.appendChild(st);
 
     var chapters = (opts.chapters || (typeof COURSE_CHAPTERS !== "undefined" ? COURSE_CHAPTERS : [])).map(function(c){
-      var qs = poolFor(c.num).filter(function(q){ return q.book; })
-        .slice().sort(function(a, b){ return a.book - b.book; });
+      // book = رقم السؤال بترتيب الكتاب (أو true إذا البنك أصلاً مرتّب متل الكتاب)
+      var qs = poolFor(c.num).map(function(q, i){ return { q: q, k: typeof q.book === "number" ? q.book : i }; })
+        .filter(function(o){ return o.q.book; })
+        .sort(function(a, b){ return a.k - b.k; })
+        .map(function(o){ return o.q; });
       return { num: c.num, title: c.title, qs: qs };
     }).filter(function(c){ return c.qs.length; });
 

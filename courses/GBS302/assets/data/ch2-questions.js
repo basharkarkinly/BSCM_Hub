@@ -1,8 +1,7 @@
 /* بنك أسئلة الفصل 2 — GBS302 مهارات الحاسوب.
    origin:"bank" = من النماذج المحلولة وأسئلة الدورات (الإجابة محقّقة من الملخص)، origin:"gen" = مكتوب من محتوى المقرر. */
 const CH2_POOL = [
- {
-  "origin": "gen",
+ {book:1, "origin": "gen",
   "type": "tf",
   "question": "الشبكة هي جهازان أو أكثر مرتبطان معاً بخطوط اتصال لها القدرة على نقل البيانات والمعلومات.",
   "answer": true,
@@ -540,6 +539,84 @@ const CH2_POOL = [
   "ref": {
    "url": "chapters/chapter-2-lesson.html#concepts",
    "label": "عناوين الإنترنت والإنترانت والإكسترانت"
+  }
+ },
+ {book:2, "origin": "bank",
+  "type": "tf",
+  "question": "ADSL هو الخط المشترك الرقمي غير المتماثل (Asymmetric Digital Subscriber Line).",
+  "explanation": "صح: ADSL خط غير متماثل — سرعة التنزيل أكبر من سرعة التحميل.",
+  "answer": true,
+  "ref": {
+   "url": "chapters/chapter-2-lesson.html#tech",
+   "label": "تقنيات الاتصال بالإنترنت"
+  }
+ },
+ {book:3, "origin": "bank",
+  "type": "tf",
+  "question": "تتألف شبكة الإنترانت من مجموعة شبكات إنترانت ترتبط فيما بينها عن طريق الإنترنت.",
+  "explanation": "خطأ: هاد تعريف الإكسترانت. الإنترانت شبكة خاصة داخل المؤسسة بتستخدم تقنيات الإنترنت.",
+  "answer": false,
+  "ref": {
+   "url": "chapters/chapter-2-lesson.html#concepts",
+   "label": "مفاهيم متعلقة بالشبكات"
+  }
+ },
+ {book:4, "origin": "bank",
+  "type": "tf",
+  "question": "الشبكة الإقليمية هي الشبكة التي تصل عدداً من الحواسب والأجهزة داخل منطقة جغرافية صغيرة أو محدودة مثل المدرسة والمكتب.",
+  "explanation": "خطأ: هاد تعريف الشبكة المحلية LAN. الإقليمية MAN بتغطي مدينة أو منطقة.",
+  "answer": false,
+  "ref": {
+   "url": "chapters/chapter-2-lesson.html#geo",
+   "label": "أنواع الشبكات حسب الامتداد الجغرافي"
+  }
+ },
+ {book:5, "origin": "bank",
+  "type": "mcq",
+  "question": "من أنواع الشبكات:",
+  "explanation": "حسب الامتداد الجغرافي: محلية LAN وإقليمية MAN وواسعة WAN.",
+  "options": [
+   "المحلية",
+   "الإقليمية",
+   "الواسعة",
+   "كل ما سبق"
+  ],
+  "answerIndex": 3,
+  "ref": {
+   "url": "chapters/chapter-2-lesson.html#geo",
+   "label": "أنواع الشبكات حسب الامتداد الجغرافي"
+  }
+ },
+ {book:6, "origin": "bank",
+  "type": "mcq",
+  "question": "لا تعتبر الشبكة سلكية إذا كانت الأجهزة متصلة ببعضها من خلال:",
+  "explanation": "سؤال الكتاب «تعتبر الشبكة سلكية عندما…» وفيه تلات خيارات سلكية (المحوري والمزدوج المجدول والألياف)، والأقمار الصناعية وسط لاسلكي.",
+  "options": [
+   "الكبل المحوري",
+   "الكبل المزدوج المجدول",
+   "نظام الأقمار الصناعية",
+   "كبل الألياف البصرية"
+  ],
+  "answerIndex": 2,
+  "ref": {
+   "url": "chapters/chapter-2-lesson.html#media",
+   "label": "أنواع الشبكات حسب وسط النقل"
+  }
+ },
+ {book:7, "origin": "bank",
+  "type": "mcq",
+  "question": "من تقنيات الاتصال بالإنترنت:",
+  "explanation": "كلها تقنيات اتصال بالإنترنت.",
+  "options": [
+   "الاتصال الهاتفي Dial up",
+   "الاتصال عبر الألياف البصرية Optical Fiber",
+   "الاتصال عبر الهاتف النقال باستخدام تقنية الجيل الثالث",
+   "كل ما سبق"
+  ],
+  "answerIndex": 3,
+  "ref": {
+   "url": "chapters/chapter-2-lesson.html#tech",
+   "label": "تقنيات الاتصال بالإنترنت"
   }
  }
 ];

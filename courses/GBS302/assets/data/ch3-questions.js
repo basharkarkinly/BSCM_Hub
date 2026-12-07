@@ -260,8 +260,7 @@ const CH3_POOL = [
    "label": "خيارات التشغيل"
   }
  },
- {
-  "origin": "bank",
+ {book:10, "origin": "bank",
   "type": "mcq",
   "question": "أيقونات سطح المكتب الأساسية:",
   "options": [
@@ -277,8 +276,7 @@ const CH3_POOL = [
    "label": "العمل مع الأيقونات"
   }
  },
- {
-  "origin": "bank",
+ {book:9, "origin": "bank",
   "type": "mcq",
   "question": "لتحديد الأيقونات المتباعدة (غير المتجاورة) نضغط بشكل مستمر على:",
   "options": [
@@ -702,6 +700,92 @@ const CH3_POOL = [
   "ref": {
    "url": "chapters/chapter-3-lesson.html#shortcuts",
    "label": "أهم اختصارات ويندوز 10"
+  }
+ },
+ {book:1, "origin": "bank",
+  "type": "tf",
+  "question": "يتم فقدان جلسة العمل الحالية للمستخدم عند وضع الحاسوب على حالة السكون Sleep.",
+  "explanation": "خطأ: السكون بيحافظ على جلسة العمل وبيخفّض استهلاك الطاقة.",
+  "answer": false,
+  "ref": {
+   "url": "chapters/chapter-3-lesson.html#power",
+   "label": "خيارات الطاقة"
+  }
+ },
+ {book:2, "origin": "bank",
+  "type": "tf",
+  "question": "تعتبر أيقونة ملفات المستخدم User's Files من أيقونات سطح المكتب الأساسية.",
+  "explanation": "صح: من أيقونات سطح المكتب الأساسية: هذا الحاسوب، ملفات المستخدم، الشبكة، سلة المحذوفات، لوحة التحكم.",
+  "answer": true,
+  "ref": {
+   "url": "chapters/chapter-3-lesson.html#icons",
+   "label": "الأيقونات"
+  }
+ },
+ {book:3, "origin": "bank",
+  "type": "tf",
+  "question": "حذف اختصار لعنصر يؤدي بالضرورة إلى حذف الملف الأصلي.",
+  "explanation": "خطأ: الاختصار مجرد رابط، وحذفه ما بيحذف العنصر الأصلي.",
+  "answer": false,
+  "ref": {
+   "url": "chapters/chapter-3-lesson.html#icons",
+   "label": "الأيقونات"
+  }
+ },
+ {book:4, "origin": "bank",
+  "type": "tf",
+  "question": "للتبديل بين النوافذ المفتوحة يتم الضغط على المفتاحين Alt + Tab معاً.",
+  "explanation": "صح: Alt + Tab للتبديل بين النوافذ المفتوحة.",
+  "answer": true,
+  "ref": {
+   "url": "chapters/chapter-3-lesson.html#shortcuts",
+   "label": "اختصارات ويندوز"
+  }
+ },
+ {book:5, "origin": "bank",
+  "type": "tf",
+  "question": "تمكّن لوحة التحكم المستخدم من تعديل العديد من خصائص وإعدادات ويندوز.",
+  "explanation": "صح: لوحة التحكم مخصصة لتغيير إعدادات النظام.",
+  "answer": true,
+  "ref": {
+   "url": "chapters/chapter-3-lesson.html#control",
+   "label": "لوحة التحكم"
+  }
+ },
+ {book:6, "origin": "bank",
+  "type": "tf",
+  "question": "لعرض نافذة مهام الطباعة Print Jobs الحالية، ننقر نقراً مزدوجاً على أيقونة الطابعة الظاهرة ضمن شريط المهام في منطقة الإعلام.",
+  "explanation": "صح: النقر المزدوج على أيقونة الطابعة بمنطقة الإعلام بيفتح قائمة مهام الطباعة.",
+  "answer": true,
+  "ref": {
+   "url": "chapters/chapter-3-lesson.html#control",
+   "label": "لوحة التحكم وإدارة الطباعة"
+  }
+ },
+ {book:7, "origin": "bank",
+  "type": "tf",
+  "question": "لإغلاق أي نافذة في نظام التشغيل ويندوز، يتم الضغط على المفتاحين Alt + F1 معاً.",
+  "explanation": "خطأ: الإغلاق بـ Alt + F4.",
+  "answer": false,
+  "ref": {
+   "url": "chapters/chapter-3-lesson.html#shortcuts",
+   "label": "اختصارات ويندوز"
+  }
+ },
+ {book:8, "origin": "bank",
+  "type": "mcq",
+  "question": "عند وضع الحاسوب في وضع السبات Hibernate فإن ذلك يعني:",
+  "explanation": "السبات بيحفظ الجلسة وبيفصل التغذية. (أ = تبديل المستخدم، ب = تسجيل الخروج، د = التأمين Lock.)",
+  "options": [
+   "إمكانية تسجيل دخول مستخدم آخر دون فقدان جلسة العمل الحالية",
+   "الخروج من جلسة العمل الحالية",
+   "الحفاظ على جلسة العمل الحالية وفصل التغذية عن الحاسوب لتوفير الطاقة",
+   "قفل الحاسوب مع الحفاظ على جلسة العمل الحالية"
+  ],
+  "answerIndex": 2,
+  "ref": {
+   "url": "chapters/chapter-3-lesson.html#power",
+   "label": "خيارات الطاقة"
   }
  }
 ];

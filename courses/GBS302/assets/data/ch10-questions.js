@@ -68,8 +68,7 @@ const CH10_POOL = [
    "label": "المخططات العمودية والدائرية والخطية"
   }
  },
- {
-  "origin": "bank",
+ {book:1, "origin": "bank",
   "type": "tf",
   "question": "تعد المخططات المحورية مفيدة في عرض البيانات التي تغيرت خلال فترة من الزمن أو لتوضيح المقارنات بين العناصر.",
   "answer": false,
@@ -90,8 +89,7 @@ const CH10_POOL = [
    "label": "المخططات العمودية والدائرية والخطية"
   }
  },
- {
-  "origin": "bank",
+ {book:2, "origin": "bank",
   "type": "tf",
   "question": "المخطط العمودي لا يصلح إلا لتمثيل عنصر واحد.",
   "answer": false,
@@ -101,8 +99,7 @@ const CH10_POOL = [
    "label": "المخططات العمودية والدائرية والخطية"
   }
  },
- {
-  "origin": "bank",
+ {book:4, "origin": "bank",
   "type": "tf",
   "question": "تعد المخططات الخطية خياراً مثالياً لإظهار اتجاهات البيانات عبر فترات زمنية متساوية أو عبر فئات أخرى.",
   "answer": true,
@@ -501,6 +498,48 @@ const CH10_POOL = [
   "ref": {
    "url": "chapters/chapter-10-lesson.html#pivotchart",
    "label": "المخططات المحورية"
+  }
+ },
+ {book:3, "origin": "bank",
+  "type": "tf",
+  "question": "لا يمكن استخدام المخطط الدائري عندما يكون أي من القيم المطلوب رسمها سالبة.",
+  "explanation": "صح: من شروط المخطط الدائري: سلسلة بيانات وحدة وما في قيم سالبة.",
+  "answer": true,
+  "ref": {
+   "url": "chapters/chapter-10-lesson.html#types",
+   "label": "أنواع المخططات"
+  }
+ },
+ {book:5, "origin": "bank",
+  "type": "mcq",
+  "question": "أي من عناصر المخطط Chart Elements التالية يُستخدم لإظهار نسبة الخطأ والانحراف المعياري؟",
+  "explanation": "Error Bars لنسبة الخطأ والانحراف المعياري.",
+  "options": [
+   "Trendline",
+   "Legends",
+   "Error Bars",
+   "Gridlines"
+  ],
+  "answerIndex": 2,
+  "ref": {
+   "url": "chapters/chapter-10-lesson.html#elements",
+   "label": "عناصر المخطط"
+  }
+ },
+ {book:6, "origin": "bank",
+  "type": "mcq",
+  "question": "أي نوع من المخططات يُفضل استخدامه لتمثيل مبيعات شركة واحدة خلال أرباع السنة؟",
+  "explanation": "حسب المقرر: المخطط الدائري بيمثّل عنصر واحد بس، ومثاله بالكتاب «مبيعات شركة واحدة خلال أرباع السنة».",
+  "options": [
+   "المخطط الدائري Pie Chart",
+   "المخطط العمودي Column Chart",
+   "المخطط الخطي Line Chart",
+   "جميع الإجابات خاطئة"
+  ],
+  "answerIndex": 0,
+  "ref": {
+   "url": "chapters/chapter-10-lesson.html#types",
+   "label": "أنواع المخططات"
   }
  }
 ];

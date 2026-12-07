@@ -286,8 +286,7 @@ const CH5_POOL = [
    "label": "الحفظ وصيغ الملفات والإغلاق والفتح"
   }
  },
- {
-  "origin": "gen",
+ {book:1, "origin": "gen",
   "type": "tf",
   "question": "لإغلاق برنامج Word بالكامل نستخدم الاختصار Ctrl + W.",
   "answer": false,
@@ -420,8 +419,7 @@ const CH5_POOL = [
    "label": "تحديد النصوص"
   }
  },
- {
-  "origin": "bank",
+ {book:5, "origin": "bank",
   "type": "mcq",
   "question": "لتحديد ...: انقر ثلاث مرات متتالية على الفقرة نفسها، أو انقر نقراً مزدوجاً على الهامش الأيمن من المستند:",
   "options": [
@@ -684,6 +682,57 @@ const CH5_POOL = [
   "ref": {
    "url": "chapters/chapter-5-lesson.html#views",
    "label": "طرق عرض المستند والنوافذ"
+  }
+ },
+ {book:2, "origin": "bank",
+  "type": "tf",
+  "question": "طريقة عرض «تخطيط ويب Web Layout» تعرض المستند كما سيظهر على متصفح الويب.",
+  "explanation": "صح.",
+  "answer": true,
+  "ref": {
+   "url": "chapters/chapter-5-lesson.html#views",
+   "label": "طرق عرض المستند"
+  }
+ },
+ {book:3, "origin": "bank",
+  "type": "tf",
+  "question": "البحث هو نفسه الاستبدال.",
+  "explanation": "خطأ: البحث Find (Ctrl + F) بيلاقي النص بس، أما الاستبدال Replace (Ctrl + H) فبيلاقيه وبيبدّله.",
+  "answer": false,
+  "ref": {
+   "url": "chapters/chapter-5-lesson.html#edit",
+   "label": "تحرير النصوص"
+  }
+ },
+ {book:4, "origin": "bank",
+  "type": "mcq",
+  "question": "للتنقل بين المستندات المفتوحة في Word نتبع المسار:",
+  "explanation": "المسار الصحيح: View ← Window ← Switch Windows.",
+  "options": [
+   "عرض View ← المجموعة عرض Show ← تبديل النوافذ Switch Windows",
+   "الصفحة الرئيسية Home ← المجموعة النافذة Window ← تبديل النوافذ",
+   "عرض View ← المجموعة النافذة Window ← تبديل النوافذ Switch Windows",
+   "جميع ما سبق"
+  ],
+  "answerIndex": 2,
+  "ref": {
+   "url": "chapters/chapter-5-lesson.html#views",
+   "label": "طرق عرض المستند"
+  }
+ },
+ {book:6, "origin": "bank",
+  "type": "mcq",
+  "question": "شريط الحالة في Word:",
+  "explanation": "شريط الحالة بأسفل النافذة: معلومات المستند + التكبير/التصغير + طرق العرض. (أ = نقطة الإدراج، ج = منطقة العمل.)",
+  "options": [
+   "يوضح المكان الذي سيظهر فيه الحرف المكتوب التالي (المؤشر الوامض)",
+   "يعطي معلومات حول المستند المفتوح وأدوات التكبير والتصغير وطرق عرض المستند",
+   "مساحة العمل الرئيسية التي تعرض المستند الحالي"
+  ],
+  "answerIndex": 1,
+  "ref": {
+   "url": "chapters/chapter-5-lesson.html#interface",
+   "label": "بيئة عمل Word"
   }
  }
 ];

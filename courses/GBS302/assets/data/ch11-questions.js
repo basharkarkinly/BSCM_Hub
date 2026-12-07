@@ -67,8 +67,7 @@ const CH11_POOL = [
    "label": "تنسيق أوراق العمل (التفاف، محاذاة، دمج، حدود)"
   }
  },
- {
-  "origin": "bank",
+ {book:5, "origin": "bank",
   "type": "tf",
   "question": "عند دمج خلايا غير فارغة تظهر رسالة تحذيرية بأن محتوى الخلية العلوية اليمينية فقط هو الذي سيبقى.",
   "answer": false,
@@ -419,8 +418,7 @@ const CH11_POOL = [
    "label": "التنسيق الشرطي"
   }
  },
- {
-  "origin": "bank",
+ {book:2, "origin": "bank",
   "type": "tf",
   "question": "الهوامش هي المنطقة الفارغة المحيطة بحدود الصفحة ويتم إضافة النص ضمنها.",
   "answer": false,
@@ -452,8 +450,7 @@ const CH11_POOL = [
    "label": "ضبط إعدادات ورقة العمل"
   }
  },
- {
-  "origin": "bank",
+ {book:1, "origin": "bank",
   "type": "tf",
   "question": "رؤوس وتذييل الصفحة هي المناطق خارج الهوامش العلوية والسفلية لورقة العمل.",
   "answer": false,
@@ -602,6 +599,58 @@ const CH11_POOL = [
   "ref": {
    "url": "chapters/chapter-11-lesson.html#print",
    "label": "الطباعة"
+  }
+ },
+ {book:3, "origin": "bank",
+  "type": "tf",
+  "question": "التفاف النص هو إمكانية كتابة النص على أكثر من سطر في الخلية نفسها.",
+  "explanation": "صح: Wrap Text.",
+  "answer": true,
+  "ref": {
+   "url": "chapters/chapter-11-lesson.html#cellfmt",
+   "label": "تنسيق الخلايا"
+  }
+ },
+ {book:4, "origin": "bank",
+  "type": "tf",
+  "question": "تختفي خطوط الشبكة حول الخلايا في الوضع الافتراضي أثناء تحرير البيانات في ورقة العمل.",
+  "explanation": "خطأ: خطوط الشبكة ظاهرة افتراضياً أثناء التحرير، وفيك تخفيها من خيار Gridlines.",
+  "answer": false,
+  "ref": {
+   "url": "chapters/chapter-11-lesson.html#sheetfmt",
+   "label": "تنسيق ورقة العمل"
+  }
+ },
+ {book:6, "origin": "bank",
+  "type": "mcq",
+  "question": "أي من الخيارات التالية يُعتبر من أنواع التنسيق الشرطي؟",
+  "explanation": "كلهن من أنواع التنسيق الشرطي.",
+  "options": [
+   "قواعد تمييز الخلايا Highlight Cells Rules",
+   "القواعد العليا/الدنيا Top/Bottom Rules",
+   "أشرطة البيانات Data Bars",
+   "جميع الإجابات السابقة"
+  ],
+  "answerIndex": 3,
+  "ref": {
+   "url": "chapters/chapter-11-lesson.html#cond",
+   "label": "التنسيق الشرطي"
+  }
+ },
+ {book:7, "origin": "bank",
+  "type": "mcq",
+  "question": "لتطبيق نمط الخط «غامق Bold» يُستخدم الاختصار:",
+  "explanation": "Ctrl + 2 (أو Ctrl + B) للغامق. Ctrl + 1 بيفتح تنسيق الخلايا، Ctrl + 3 مائل، Ctrl + 4 تسطير.",
+  "options": [
+   "Ctrl + 1",
+   "Ctrl + 2",
+   "Ctrl + 3",
+   "Ctrl + 4"
+  ],
+  "answerIndex": 1,
+  "ref": {
+   "url": "chapters/chapter-11-lesson.html#cellfmt",
+   "label": "تنسيق الخلايا"
   }
  }
 ];

@@ -146,8 +146,7 @@ const CH12_POOL = [
    "label": "إيجابيات وسلبيات البريد الإلكتروني"
   }
  },
- {
-  "origin": "bank",
+ {book:7, "origin": "bank",
   "type": "tf",
   "question": "يعتبر البريد الإلكتروني آمناً.",
   "answer": false,
@@ -563,8 +562,7 @@ const CH12_POOL = [
    "label": "إنشاء الرسائل وإرسالها"
   }
  },
- {
-  "origin": "bank",
+ {book:9, "origin": "bank",
   "type": "mcq",
   "question": "يمكن إرسال نسخة مخفية بإضافة عنوان المستقبل في الحقل:",
   "options": [
@@ -885,6 +883,98 @@ const CH12_POOL = [
   "ref": {
    "url": "chapters/chapter-12-lesson.html#contacts",
    "label": "جهات ومجموعات الاتصال"
+  }
+ },
+ {book:1, "origin": "bank",
+  "type": "tf",
+  "question": "وجود علامة سهم متجه للأسفل على يسار رسالة البريد الإلكتروني تدل على أن الرسالة ذات أولوية عادية.",
+  "explanation": "خطأ: السهم لتحت بيدل على أولوية منخفضة، وإشارة التعجب على أولوية عالية.",
+  "answer": false,
+  "ref": {
+   "url": "chapters/chapter-12-lesson.html#inbox",
+   "label": "البريد الوارد"
+  }
+ },
+ {book:2, "origin": "bank",
+  "type": "tf",
+  "question": "من الممكن للفيروس Virus أن يقوم بإرسال نفسه إلى بعض أو جميع العناوين في قائمة عناوين البريد الإلكتروني لديك.",
+  "explanation": "صح: وهاد من مخاطر أمن البريد الإلكتروني.",
+  "answer": true,
+  "ref": {
+   "url": "chapters/chapter-12-lesson.html#security",
+   "label": "أمن البريد الإلكتروني"
+  }
+ },
+ {book:3, "origin": "bank",
+  "type": "tf",
+  "question": "في البريد الإلكتروني، عند الضغط على زر الرد Reply سيتم الرد على المرسل فقط.",
+  "explanation": "صح: Reply للمرسل بس، وReply All للمرسل ومين بالحقل CC.",
+  "answer": true,
+  "ref": {
+   "url": "chapters/chapter-12-lesson.html#inbox",
+   "label": "البريد الوارد"
+  }
+ },
+ {book:4, "origin": "bank",
+  "type": "tf",
+  "question": "تحتوي مجموعة الاتصال Contact Group على عدد من جهات الاتصال، وبالتالي يمكننا إرسال رسالة لكامل أعضاء المجموعة دون أن نضطر إلى تحديدهم فرداً فرداً.",
+  "explanation": "صح.",
+  "answer": true,
+  "ref": {
+   "url": "chapters/chapter-12-lesson.html#contacts",
+   "label": "جهات الاتصال"
+  }
+ },
+ {book:5, "origin": "bank",
+  "type": "tf",
+  "question": "في العنوان Username@hotmail.com يدل الرمز .com على أن مزود الخدمة هو منظمة تعليمية.",
+  "explanation": "خطأ: .com منظمة تجارية، والتعليمية .edu.",
+  "answer": false,
+  "ref": {
+   "url": "chapters/chapter-12-lesson.html#intro",
+   "label": "مفهوم البريد الإلكتروني"
+  }
+ },
+ {book:6, "origin": "bank",
+  "type": "tf",
+  "question": "عند إرسال رسالة إلكترونية إذا لم يكن المستخدم متصلاً بالإنترنت، سيتم نقل الرسالة إلى المجلد Inbox.",
+  "explanation": "خطأ: بتروح على البريد الصادر Outbox لحتى يرجع الاتصال.",
+  "answer": false,
+  "ref": {
+   "url": "chapters/chapter-12-lesson.html#compose",
+   "label": "إنشاء الرسائل وإرسالها"
+  }
+ },
+ {book:8, "origin": "bank",
+  "type": "mcq",
+  "question": "عند الضغط على زر الرد على الكل Reply All سيتم الرد على:",
+  "explanation": "عناوين BCC مخفية فما بيوصلها الرد على الكل.",
+  "options": [
+   "المرسل فقط",
+   "المرسل وجميع العناوين الموجودة ضمن الحقلين CC وBCC",
+   "المرسل وجميع العناوين الموجودة ضمن الحقل CC",
+   "المرسل وجميع العناوين الموجودة ضمن الحقل BCC"
+  ],
+  "answerIndex": 2,
+  "ref": {
+   "url": "chapters/chapter-12-lesson.html#inbox",
+   "label": "البريد الوارد"
+  }
+ },
+ {book:10, "origin": "bank",
+  "type": "mcq",
+  "question": "ليكن لدينا عنوان البريد الإلكتروني Students@svuonline.org، نسمي الجزء svuonline:",
+  "explanation": "بعد @ بيجي اسم مزود الخدمة، وبعده نوع الجهة (.org منظمة غير ربحية).",
+  "options": [
+   "رمز البريد الإلكتروني",
+   "اسم مزود خدمة البريد الإلكتروني",
+   "منظمة تجارية",
+   "ليس كل مما سبق"
+  ],
+  "answerIndex": 1,
+  "ref": {
+   "url": "chapters/chapter-12-lesson.html#intro",
+   "label": "مفهوم البريد الإلكتروني"
   }
  }
 ];

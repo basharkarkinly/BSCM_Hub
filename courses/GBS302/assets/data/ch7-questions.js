@@ -525,8 +525,7 @@ const CH7_POOL = [
    "label": "تقديم العرض والتنقل وإنهاؤه"
   }
  },
- {
-  "origin": "bank",
+ {book:5, "origin": "bank",
   "type": "mcq",
   "question": "اختصار بدء العرض التقديمي من الشريحة الحالية هو:",
   "options": [
@@ -727,6 +726,78 @@ const CH7_POOL = [
   "ref": {
    "url": "chapters/chapter-7-lesson.html#effects",
    "label": "تأثيرات الانتقال والحركة والطباعة"
+  }
+ },
+ {book:1, "origin": "bank",
+  "type": "tf",
+  "question": "يمكن تغيير لون خلفية شريحة واحدة فقط.",
+  "explanation": "صح: فيك تطبّق الخلفية على الشريحة الحالية بس أو على كل الشرائح.",
+  "answer": true,
+  "ref": {
+   "url": "chapters/chapter-7-lesson.html#format",
+   "label": "تنسيق العرض"
+  }
+ },
+ {book:2, "origin": "bank",
+  "type": "tf",
+  "question": "اختصار بدء العرض هو F4.",
+  "explanation": "خطأ: بدء العرض من أول شريحة F5، ومن الشريحة الحالية Shift + F5.",
+  "answer": false,
+  "ref": {
+   "url": "chapters/chapter-7-lesson.html#show",
+   "label": "عرض الشرائح"
+  }
+ },
+ {book:3, "origin": "bank",
+  "type": "tf",
+  "question": "يمكنك حذف شريحة بعد إضافتها للعرض التقديمي.",
+  "explanation": "صح.",
+  "answer": true,
+  "ref": {
+   "url": "chapters/chapter-7-lesson.html#slides",
+   "label": "التعامل مع الشرائح"
+  }
+ },
+ {book:4, "origin": "bank",
+  "type": "tf",
+  "question": "اختصار النسخ هو Shift + C.",
+  "explanation": "خطأ: النسخ Ctrl + C.",
+  "answer": false,
+  "ref": {
+   "url": "chapters/chapter-7-lesson.html#slides",
+   "label": "التعامل مع الشرائح"
+  }
+ },
+ {book:6, "origin": "bank",
+  "type": "mcq",
+  "question": "السمة هي مجموعة موحدة من عناصر ________ التي يمكن تطبيقها على عرض تقديمي.",
+  "explanation": "حسب المقرر: السمة مجموعة موحدة من خيارات التصميم والتنسيق بتعطي العرض مظهر متناسق.",
+  "options": [
+   "الألوان فقط",
+   "التصميم",
+   "التحليل",
+   "لا شيء مما سبق"
+  ],
+  "answerIndex": 1,
+  "ref": {
+   "url": "chapters/chapter-7-lesson.html#format",
+   "label": "تنسيق العرض"
+  }
+ },
+ {book:7, "origin": "bank",
+  "type": "mcq",
+  "question": "يمكن إضافة ما يلي للشريحة:",
+  "explanation": "كلهن بينضافوا للشريحة.",
+  "options": [
+   "رأس وتذييل",
+   "رقم الشريحة",
+   "صورة",
+   "كل ما سبق"
+  ],
+  "answerIndex": 3,
+  "ref": {
+   "url": "chapters/chapter-7-lesson.html#slides",
+   "label": "التعامل مع الشرائح"
   }
  }
 ];

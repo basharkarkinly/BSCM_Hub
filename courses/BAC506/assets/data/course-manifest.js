@@ -16,6 +16,7 @@ const COURSE_CHAPTERS = [
 /* صفحات مساعدة تظهر بالقائمة الجانبية تحت الفصول */
 const COURSE_EXTRA_LINKS = [
   {title:"📝 الفحص النهائي الشامل (25 سؤال)", href:"pages/final-exam.html"},
+  {title:"📘 أسئلة المقرر (آخر الفصول)", href:"pages/book-questions.html"},
   {title:"🧮 المرجع السريع والقوانين", href:"pages/quick-reference.html"}
 ];
 

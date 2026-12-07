@@ -23,7 +23,7 @@ const CH11_POOL = [
    "label": "العشوائية وغير العشوائية"
   }
  },
- {
+ {book:3, 
   "origin": "bank",
   "type": "mcq",
   "question": "العينة والمجتمع:",
@@ -40,7 +40,7 @@ const CH11_POOL = [
    "label": "مجتمع البحث والعينة"
   }
  },
- {
+ {book:4, 
   "origin": "bank",
   "type": "mcq",
   "question": "العينة التحكمية هي:",
@@ -57,7 +57,7 @@ const CH11_POOL = [
    "label": "أنواع العينات غير العشوائية"
   }
  },
- {
+ {book:5, 
   "origin": "bank",
   "type": "mcq",
   "question": "يتم تحديد حجم العينة بناءً على:",
@@ -74,7 +74,7 @@ const CH11_POOL = [
    "label": "حجم العينة"
   }
  },
- {
+ {book:1, 
   "origin": "bank",
   "type": "tf",
   "question": "يتم تحديد مجتمع البحث بناءً على نوع العينة المطلوبة.",
@@ -85,7 +85,7 @@ const CH11_POOL = [
    "label": "مجتمع البحث والعينة"
   }
  },
- {
+ {book:2, 
   "origin": "bank",
   "type": "tf",
   "question": "العينة الطبقية تستخدم عندما يكون مجتمع البحث متجانساً تماماً.",

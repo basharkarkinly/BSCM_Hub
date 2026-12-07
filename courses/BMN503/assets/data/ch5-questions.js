@@ -264,5 +264,66 @@ const CH5_POOL = [
    "url": "chapters/chapter-5-lesson.html#studies",
    "label": "دراسة برنز وستالكر"
   }
+ },
+ {
+  "origin": "bank",
+  "type": "tf",
+  "question": "تمثل المنظمة جزءاً ينفصل ويتجزأ عن محيطها البيئي.",
+  "explanation": "خطأ: ما في منظمة بتشتغل بعيد عن محيطها البيئي المحلي والدولي؛ بتنولد فيه وبتنمو وبتعيد تشكيل حالها حسب متطلباتو.",
+  "answer": false,
+  "ref": {
+   "url": "chapters/chapter-5-lesson.html#perspectives",
+   "label": "ماهية بيئة المنظمة"
+  }
+ },
+ {
+  "origin": "bank",
+  "type": "tf",
+  "question": "إن المهمة الرئيسية لإدارة بيئة المنظمة هي اختيار حزمة العلاقات التي تعزز استعدادات المنظمة في بيئتها الحالية وتعزز استعداداتها المتوقعة للتعامل مع بيئتها المستقبلية.",
+  "explanation": "صحيح حسب المقرر.",
+  "answer": true,
+  "ref": {
+   "url": "chapters/chapter-5-lesson.html#perspectives",
+   "label": "إدارة بيئة المنظمة"
+  }
+ },
+ {
+  "origin": "bank",
+  "type": "mcq",
+  "question": "إن من مصادر عدم التأكد البيئي ما يلي:",
+  "explanation": "مصادر عدم التأكد التلاتة: التعقيد والحركية والغنى.",
+  "options": [
+   "التعقيد البيئي",
+   "الحركية البيئية",
+   "الغنى البيئي",
+   "كل ما سبق"
+  ],
+  "answerIndex": 3,
+  "ref": {
+   "url": "chapters/chapter-5-lesson.html#uncertainty",
+   "label": "مصادر عدم التأكد"
+  }
+ },
+ {
+  "origin": "bank",
+  "type": "tf",
+  "question": "يتوزع أصحاب المصالح ضمن مجموعتين: داخل المنظمة (المساهمون والمديرون والموارد البشرية) وفي البيئة الخارجية (الزبائن والموردون والحكومات والمنافسون والمجتمع).",
+  "explanation": "صحيح حسب المقرر.",
+  "answer": true,
+  "ref": {
+   "url": "chapters/chapter-5-lesson.html#stakeholders",
+   "label": "أصحاب المصالح"
+  }
+ },
+ {
+  "origin": "bank",
+  "type": "tf",
+  "question": "يعني التوازن في المصالح بين أصحاب المصالح المساواة في طبيعة المساهمات وأشكال المكافآت التي يحصلون عليها من المنظمة.",
+  "explanation": "خطأ: التوازن ما بيعني المساواة بالمساهمات والمكافآت.",
+  "answer": false,
+  "ref": {
+   "url": "chapters/chapter-5-lesson.html#stakeholders",
+   "label": "أصحاب المصالح"
+  }
  }
 ];

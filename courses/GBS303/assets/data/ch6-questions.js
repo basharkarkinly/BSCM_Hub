@@ -23,7 +23,7 @@ const CH6_POOL = [
    "label": "البريد الإلكتروني"
   }
  },
- {
+ {book:9, 
   "origin": "bank",
   "type": "tf",
   "question": "من أنواع الرسائل: الكتب التجارية الشخصية والتجارية فقط.",
@@ -67,7 +67,7 @@ const CH6_POOL = [
    "label": "التوقيع الإلكتروني"
   }
  },
- {
+ {book:1, 
   "origin": "bank",
   "type": "tf",
   "question": "من الضروري إخفاء بعض التفاصيل المهمة في الرسائل التجارية.",
@@ -78,7 +78,7 @@ const CH6_POOL = [
    "label": "الفرق بين الرسائل"
   }
  },
- {
+ {book:2, 
   "origin": "bank",
   "type": "tf",
   "question": "يجب إدراج عنوان المرسل إليه وتاريخ إنشاء الرسالة والمرجع في الرسائل الرسمية.",
@@ -89,7 +89,7 @@ const CH6_POOL = [
    "label": "الفرق بين الرسائل"
   }
  },
- {
+ {book:3, 
   "origin": "bank",
   "type": "tf",
   "question": "الـ user name في عنوان البريد الإلكتروني يمثل اسم مزود خدمة البريد.",
@@ -100,7 +100,7 @@ const CH6_POOL = [
    "label": "البريد الإلكتروني"
   }
  },
- {
+ {book:5, 
   "origin": "bank",
   "type": "tf",
   "question": "الغاية من زر Recall في Outlook هي استرجاع إيميل مرسل.",
@@ -111,7 +111,7 @@ const CH6_POOL = [
    "label": "مفاتيح Outlook"
   }
  },
- {
+ {book:6, 
   "origin": "bank",
   "type": "tf",
   "question": "المذكرة رسالة قصيرة مكتوبة بطريقة غير رسمية لتداول المعلومات داخل الشركة.",
@@ -122,7 +122,7 @@ const CH6_POOL = [
    "label": "المذكرات والتعاميم"
   }
  },
- {
+ {book:7, 
   "origin": "bank",
   "type": "tf",
   "question": "عند كتابة التقرير يجب ترتيب التقسيمات بشكل متسلسل ووضع رقم لكل تقسيم.",
@@ -133,7 +133,7 @@ const CH6_POOL = [
    "label": "التقرير"
   }
  },
- {
+ {book:8, 
   "origin": "bank",
   "type": "tf",
   "question": "ليس ضرورياً أن يلتزم الأعضاء المجتمعون بتنفيذ القرارات بعد الموافقة عليها.",
@@ -161,7 +161,7 @@ const CH6_POOL = [
    "label": "أنواع الرسائل"
   }
  },
- {
+ {book:10, 
   "origin": "bank",
   "type": "mcq",
   "question": "الترويسة والتاريخ والمرجع وتفاصيل المرسل إليه، إضافة إلى أحد الخيارات التالية هي بعض أجزاء الرسالة:",
@@ -178,7 +178,7 @@ const CH6_POOL = [
    "label": "أجزاء الرسالة"
   }
  },
- {
+ {book:11, 
   "origin": "bank",
   "type": "mcq",
   "question": "في MS Outlook نستخدم زر Forward من أجل:",
@@ -428,5 +428,8 @@ const CH6_POOL = [
    "url": "chapters/chapter-6-lesson.html#letter-types",
    "label": "الفرق بين الرسائل"
   }
- }
+ },
+  /* ===== أسئلة الكتاب (آخر الفصل) ===== */
+  {book:4, "origin": "bank", "type": "tf", "question": "لا بد من استخدام الألقاب قبل الاسم عند إرسال بريد إلكتروني.", "answer": true, "explanation": "صح حسب المقرر.", "ref": {"url": "chapters/chapter-6-lesson.html#dos-donts", "label": "ما يجب وما لا يجب بالبريد"}},
+  {book:12, "origin": "bank", "type": "mcq", "question": "____ هو عرض مختصر لمجموعة من المعلومات والبيانات التي تتعلق بقضية معينة، بالإضافة إلى كتابة معلومات وحقائق جديدة ومقترحات وتوصيات تخدم القضية التي تم طرحها.", "options": ["المذكرة", "التقرير", "التعميم", "جميع الأجوبة خاطئة"], "answerIndex": 1, "explanation": "هاد تعريف التقرير.", "ref": {"url": "chapters/chapter-6-lesson.html#documents", "label": "الوثائق والتقارير"}}
 ];

@@ -547,7 +547,7 @@ const CH2_POOL = [
    "label": "مراحل عملية التوظيف"
   }
  },
- {
+ {book:1, 
   "origin": "bank",
   "type": "tf",
   "question": "تهدف مقابلة الموارد البشرية إلى تقييم مستوى المعرفة والمهارة الفنية للمتقدم.",
@@ -558,7 +558,7 @@ const CH2_POOL = [
    "label": "إدارة الانطباع"
   }
  },
- {
+ {book:3, 
   "origin": "bank",
   "type": "tf",
   "question": "يجب التأكد من مكان العمل قبل يوم أو يومين من موعد المقابلة.",
@@ -580,7 +580,7 @@ const CH2_POOL = [
    "label": "إدارة الانطباع"
   }
  },
- {
+ {book:6, 
   "origin": "bank",
   "type": "tf",
   "question": "المصافحة الرخوة تترك انطباعاً إيجابياً لدى المقابِل.",
@@ -591,7 +591,7 @@ const CH2_POOL = [
    "label": "إدارة الانطباع"
   }
  },
- {
+ {book:8, 
   "origin": "bank",
   "type": "tf",
   "question": "ليس هناك تأثير سلبي لمقاطعة المقابِل أثناء الحديث.",
@@ -630,7 +630,7 @@ const CH2_POOL = [
    "label": "إدارة الانطباع"
   }
  },
- {
+ {book:9, 
   "origin": "bank",
   "type": "mcq",
   "question": "يهدف هذا النوع من المقابلات إلى اختصار الوقت وجمع المعلومات الأولية اللازمة عن المتقدم:",
@@ -758,5 +758,13 @@ const CH2_POOL = [
    "url": "chapters/chapter-2-lesson.html#stress",
    "label": "مقابلة الإجهاد"
   }
- }
+ },
+  /* ===== أسئلة الكتاب (آخر الفصل) ===== */
+  {book:2, "origin": "bank", "type": "tf", "question": "ليس للملابس التي نرتديها إلى مقابلة العمل أي تأثير على نتيجة المقابلة.", "answer": false, "explanation": "خطأ: المظهر جزء أساسي من الانطباع الأولي.", "ref": {"url": "chapters/chapter-2-lesson.html#impression", "label": "الانطباع الأول"}},
+  {book:4, "origin": "bank", "type": "tf", "question": "من الصعب تغيير الانطباعات الأولية لدى الآخرين بعد تشكلها.", "answer": true, "explanation": "صح.", "ref": {"url": "chapters/chapter-2-lesson.html#impression", "label": "الانطباع الأول"}},
+  {book:5, "origin": "bank", "type": "tf", "question": "يؤثر التواصل البصري الجيد بشكل إيجابي على الانطباع الأولي.", "answer": true, "explanation": "صح.", "ref": {"url": "chapters/chapter-2-lesson.html#impression", "label": "الانطباع الأول"}},
+  {book:7, "origin": "bank", "type": "tf", "question": "الابتسام والتحدث بصوت واضح يتركان انطباعات أولية إيجابية.", "answer": true, "explanation": "صح.", "ref": {"url": "chapters/chapter-2-lesson.html#impression", "label": "الانطباع الأول"}},
+  {book:10, "origin": "bank", "type": "mcq", "question": "يقوم المقابِل في هذا النوع من المقابلات بجعل المتقدم ينتظر مدة زمنية طويلة نسبياً:", "options": ["المقابلة الهاتفية", "المقابلة التقليدية", "مقابلة الإجهاد", "جميع الأجوبة صحيحة"], "answerIndex": 2, "explanation": "مقابلة الإجهاد بتختبر ردة فعلك تحت الضغط.", "ref": {"url": "chapters/chapter-2-lesson.html#types", "label": "أنواع المقابلات"}},
+  {book:11, "origin": "bank", "type": "mcq", "question": "«لنفرض أنك مشرف القسم وحصل نزاع ما بين موظفين اثنين لديك، كيف ستتصرف؟» هذا النوع من الأسئلة هو من أسئلة:", "options": ["المقابلة التقليدية", "المقابلة الافتراضية", "مقابلة الإجهاد", "المقابلة السلوكية"], "answerIndex": 1, "explanation": "موقف افتراضي «لنفرض…كيف ستتصرف» = مقابلة افتراضية.", "ref": {"url": "chapters/chapter-2-lesson.html#techniques", "label": "أساليب المقابلة"}},
+  {book:12, "origin": "bank", "type": "mcq", "question": "«حدثني عن موقف اضطررت فيه إلى التعامل مع زبون غاضب بدأ في الصراخ عليك»، هذا النوع من الأسئلة هو من أسئلة:", "options": ["المقابلة التقليدية", "المقابلة الافتراضية", "مقابلة الإجهاد", "المقابلة السلوكية"], "answerIndex": 3, "explanation": "سؤال عن موقف حقيقي صار معك = مقابلة سلوكية.", "ref": {"url": "chapters/chapter-2-lesson.html#techniques", "label": "أساليب المقابلة"}}
 ];

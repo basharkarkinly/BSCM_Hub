@@ -327,7 +327,8 @@ const CH3_POOL = [
   "ref": {
    "url": "chapters/chapter-3-lesson.html#effectiveness",
    "label": "الفاعلية والكفاءة"
-  }
+  },
+  "book": 1
  },
  {
   "origin": "bank",
@@ -338,7 +339,8 @@ const CH3_POOL = [
   "ref": {
    "url": "chapters/chapter-3-lesson.html#effectiveness",
    "label": "الفاعلية والكفاءة"
-  }
+  },
+  "book": 3
  },
  {
   "origin": "bank",
@@ -349,7 +351,8 @@ const CH3_POOL = [
   "ref": {
    "url": "chapters/chapter-3-lesson.html#approaches3",
    "label": "مداخل قياس الفعالية"
-  }
+  },
+  "book": 2
  },
  {
   "origin": "bank",
@@ -360,7 +363,8 @@ const CH3_POOL = [
   "ref": {
    "url": "chapters/chapter-3-lesson.html#approaches3",
    "label": "مداخل قياس الفعالية"
-  }
+  },
+  "book": 4
  },
  {
   "origin": "bank",
@@ -377,7 +381,8 @@ const CH3_POOL = [
   "ref": {
    "url": "chapters/chapter-3-lesson.html#structure-dims",
    "label": "المركزية واللامركزية"
-  }
+  },
+  "book": 6
  },
  {
   "origin": "bank",
@@ -395,5 +400,23 @@ const CH3_POOL = [
    "url": "chapters/chapter-3-lesson.html#approaches3",
    "label": "محددات اختيار المدخل"
   }
+ },
+ {
+  "origin": "bank",
+  "type": "mcq",
+  "question": "يعكس التمايز العمودي:",
+  "explanation": "التمايز العمودي = عمق الهيكل (عدد المستويات الإدارية)؛ الخيار الأول تمايز مكاني والثاني أفقي.",
+  "options": [
+   "مدى انتشار مكاتب المنظمة وأقسامها وفروعها على مساحة جغرافية واسعة",
+   "عدد الوحدات والأقسام في المنظمة التي تُنشأ بالاعتماد على طبيعة المهام",
+   "مدى عمق الهيكل التنظيمي، أي عدد المستويات الإدارية الموجودة في المنظمة",
+   "كل ما سبق"
+  ],
+  "answerIndex": 2,
+  "ref": {
+   "url": "chapters/chapter-3-lesson.html#structure-dims",
+   "label": "أبعاد الهيكل التنظيمي"
+  },
+  "book": 5
  }
 ];

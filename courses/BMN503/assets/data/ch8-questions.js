@@ -10,7 +10,8 @@ const CH8_POOL = [
   "ref": {
    "url": "chapters/chapter-8-lesson.html#qn-8-0",
    "label": "الفصل 8"
-  }
+  },
+  "book": 4
  },
  {
   "origin": "bank",
@@ -60,7 +61,8 @@ const CH8_POOL = [
   "ref": {
    "url": "chapters/chapter-8-lesson.html#parts",
    "label": "الفصل 8"
-  }
+  },
+  "book": 5
  },
  {
   "origin": "bank",
@@ -71,7 +73,8 @@ const CH8_POOL = [
   "ref": {
    "url": "chapters/chapter-8-lesson.html#coordination",
    "label": "الفصل 8"
-  }
+  },
+  "book": 2
  },
  {
   "origin": "bank",
@@ -148,7 +151,8 @@ const CH8_POOL = [
   "ref": {
    "url": "chapters/chapter-8-lesson.html#parts",
    "label": "الأجزاء الأساسية"
-  }
+  },
+  "book": 3
  },
  {
   "origin": "gen",
@@ -256,7 +260,8 @@ const CH8_POOL = [
   "ref": {
    "url": "chapters/chapter-8-lesson.html#coordination",
    "label": "مستويات التقييس"
-  }
+  },
+  "book": 1
  },
  {
   "origin": "bank",
@@ -273,7 +278,8 @@ const CH8_POOL = [
   "ref": {
    "url": "chapters/chapter-8-lesson.html#parts",
    "label": "الخط الوسط"
-  }
+  },
+  "book": 6
  },
  {
   "origin": "bank",

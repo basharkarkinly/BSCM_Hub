@@ -27,7 +27,8 @@ const CH5_POOL = [
   "ref": {
    "url": "chapters/chapter-5-lesson.html#perspectives",
    "label": "الفصل 5"
-  }
+  },
+  "book": 1
  },
  {
   "origin": "bank",
@@ -38,7 +39,8 @@ const CH5_POOL = [
   "ref": {
    "url": "chapters/chapter-5-lesson.html#env-sectors",
    "label": "قطاعات بيئة المنظمة العامة"
-  }
+  },
+  "book": 2
  },
  {
   "origin": "bank",
@@ -120,7 +122,8 @@ const CH5_POOL = [
   "ref": {
    "url": "chapters/chapter-5-lesson.html#studies",
    "label": "الفصل 5"
-  }
+  },
+  "book": 6
  },
  {
   "origin": "bank",
@@ -274,7 +277,8 @@ const CH5_POOL = [
   "ref": {
    "url": "chapters/chapter-5-lesson.html#perspectives",
    "label": "ماهية بيئة المنظمة"
-  }
+  },
+  "book": 3
  },
  {
   "origin": "bank",
@@ -285,7 +289,8 @@ const CH5_POOL = [
   "ref": {
    "url": "chapters/chapter-5-lesson.html#perspectives",
    "label": "إدارة بيئة المنظمة"
-  }
+  },
+  "book": 4
  },
  {
   "origin": "bank",
@@ -302,7 +307,8 @@ const CH5_POOL = [
   "ref": {
    "url": "chapters/chapter-5-lesson.html#uncertainty",
    "label": "مصادر عدم التأكد"
-  }
+  },
+  "book": 5
  },
  {
   "origin": "bank",

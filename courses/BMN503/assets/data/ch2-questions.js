@@ -10,7 +10,8 @@ const CH2_POOL = [
   "ref": {
    "url": "chapters/chapter-2-lesson.html#approaches",
    "label": "الفصل 2"
-  }
+  },
+  "book": 2
  },
  {
   "origin": "bank",
@@ -27,7 +28,8 @@ const CH2_POOL = [
   "ref": {
    "url": "chapters/chapter-2-lesson.html#approaches",
    "label": "الفصل 2"
-  }
+  },
+  "book": 5
  },
  {
   "origin": "bank",
@@ -133,7 +135,8 @@ const CH2_POOL = [
   "ref": {
    "url": "chapters/chapter-2-lesson.html#approaches",
    "label": "الفصل 2"
-  }
+  },
+  "book": 1
  },
  {
   "origin": "bank",
@@ -144,7 +147,8 @@ const CH2_POOL = [
   "ref": {
    "url": "chapters/chapter-2-lesson.html#systems",
    "label": "الفصل 2"
-  }
+  },
+  "book": 3
  },
  {
   "origin": "bank",
@@ -390,7 +394,8 @@ const CH2_POOL = [
   "ref": {
    "url": "chapters/chapter-2-lesson.html#lifecycle",
    "label": "دورة حياة المنظمة"
-  }
+  },
+  "book": 4
  },
  {
   "origin": "bank",
@@ -407,6 +412,7 @@ const CH2_POOL = [
   "ref": {
    "url": "chapters/chapter-2-lesson.html#approaches",
    "label": "المداخل الأساسية"
-  }
+  },
+  "book": 6
  }
 ];

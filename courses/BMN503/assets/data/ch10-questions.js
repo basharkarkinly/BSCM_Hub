@@ -65,7 +65,8 @@ const CH10_POOL = [
   "ref": {
    "url": "chapters/chapter-10-lesson.html#thinkers",
    "label": "الفصل 10"
-  }
+  },
+  "book": 1
  },
  {
   "origin": "bank",
@@ -201,7 +202,8 @@ const CH10_POOL = [
   "ref": {
    "url": "chapters/chapter-10-lesson.html#thinkers",
    "label": "مفكرو الفكر المعاصر"
-  }
+  },
+  "book": 6
  },
  {
   "origin": "gen",
@@ -304,7 +306,8 @@ const CH10_POOL = [
   "ref": {
    "url": "chapters/chapter-10-lesson.html#thinkers",
    "label": "أبرز مفكري الفكر المعاصر"
-  }
+  },
+  "book": 3
  },
  {
   "origin": "bank",
@@ -332,7 +335,8 @@ const CH10_POOL = [
   "ref": {
    "url": "chapters/chapter-10-lesson.html#perspectives10",
    "label": "المنظورات المفسرة"
-  }
+  },
+  "book": 2
  },
  {
   "origin": "bank",
@@ -343,7 +347,8 @@ const CH10_POOL = [
   "ref": {
    "url": "chapters/chapter-10-lesson.html#perspectives10",
    "label": "المنظورات المفسرة"
-  }
+  },
+  "book": 4
  },
  {
   "origin": "bank",
@@ -360,7 +365,8 @@ const CH10_POOL = [
   "ref": {
    "url": "chapters/chapter-10-lesson.html#perspectives10",
    "label": "المنظورات المفسرة"
-  }
+  },
+  "book": 5
  },
  {
   "origin": "bank",

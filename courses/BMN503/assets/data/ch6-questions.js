@@ -98,7 +98,8 @@ const CH6_POOL = [
   "ref": {
    "url": "chapters/chapter-6-lesson.html#thompson",
    "label": "الفصل 6"
-  }
+  },
+  "book": 5
  },
  {
   "origin": "bank",
@@ -125,7 +126,8 @@ const CH6_POOL = [
   "ref": {
    "url": "chapters/chapter-6-lesson.html#perrow",
    "label": "الفصل 6"
-  }
+  },
+  "book": 4
  },
  {
   "origin": "bank",
@@ -158,7 +160,8 @@ const CH6_POOL = [
   "ref": {
    "url": "chapters/chapter-6-lesson.html#perrow",
    "label": "الفصل 6"
-  }
+  },
+  "book": 3
  },
  {
   "origin": "gen",
@@ -347,7 +350,8 @@ const CH6_POOL = [
   "ref": {
    "url": "chapters/chapter-6-lesson.html#perrow",
    "label": "تصنيف بيرو"
-  }
+  },
+  "book": 1
  },
  {
   "origin": "bank",
@@ -358,7 +362,8 @@ const CH6_POOL = [
   "ref": {
    "url": "chapters/chapter-6-lesson.html#perrow",
    "label": "تصنيف بيرو"
-  }
+  },
+  "book": 2
  },
  {
   "origin": "bank",
@@ -375,7 +380,8 @@ const CH6_POOL = [
   "ref": {
    "url": "chapters/chapter-6-lesson.html#perrow",
    "label": "تصنيف بيرو"
-  }
+  },
+  "book": 6
  },
  {
   "origin": "bank",

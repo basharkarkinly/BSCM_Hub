@@ -30,7 +30,8 @@ const STAR_RULES_DEFAULT_ = [
   ['exam_chapter', 'نجحت بامتحان فصل (أول مرة)', 1, '', 'TRUE', 'TRUE'],
   ['exam_final', 'خلّصت الفحص النهائي لمقرر بـ 90% أو أكتر (أول مرة)', 3, '', 'TRUE', 'TRUE'],
   ['welcome', 'نجوم الترحيب بالتسجيل', 5, '', 'TRUE', 'TRUE'],
-  ['referral', 'صديق سجّل برابطك وبلّش يدرس', 3, 15, 'TRUE', 'TRUE']
+  ['referral', 'صديق سجّل برابطك وبلّش يدرس', 2, 15, 'TRUE', 'TRUE'],
+  ['referral_join', 'صديق سجّل برابطك', 1, 15, 'TRUE', 'TRUE']
 ];
 
 /* ============ إعداد النسخة 4 (مرة وحدة) ============ */
@@ -78,6 +79,7 @@ function emailKey_(email) {
 /** مراجع ثابتة حتى لو انحذف الحساب وانعمل من جديد: نفس الإيميل ما بياخد ترحيب مرتين، وما بيجيب نجوم دعوة مرتين */
 function welcomeRef_(email) { return 'wh:' + hash_('welcome|' + emailKey_(email)).slice(0, 24); }
 function referralRef_(email) { return 'rh:' + hash_('referral|' + emailKey_(email)).slice(0, 24); }
+function referralJoinRef_(email) { return 'rj:' + hash_('referral_join|' + emailKey_(email)).slice(0, 24); }
 
 /** رمز دعوة: 6 أحرف/أرقام بدون الملتبسة (0/O و 1/I/L) */
 function newRefCode_(users) {
@@ -120,6 +122,43 @@ function onNewUser_(email, refCode) {
   }
   if (Object.keys(patch).length) updateRow_(users, i, patch);
   grantStars_(uid, 'welcome', welcomeRef_(email));
+  // اللي دعاه بياخد نجمة التسجيل هلّق، ونجوم «بلّش يدرس» بعدين (activateReferral_)
+  if (patch.referred_by) grantStars_(patch.referred_by, 'referral_join', referralJoinRef_(email), 'صديق سجّل برابطك 👋');
+}
+
+/**
+ * مرة وحدة من المحرر (بعد لصق الملف): بتضيف قاعدة referral_join لتبويب star_rules (نجمة 1)،
+ * بتخلّي نجوم referral (بلّش يدرس) = 2، وبتعطي نجمة التسجيل بأثر رجعي عن كل صديق سجّل برابط دعوة
+ * وما بلّش يدرس لسا (اللي بلّشوا أصلاً اللي دعاهم أخد عنهم 3 نجوم). آمنة إذا انعادت: ما بتعطي نفس النجمة مرتين.
+ */
+function setupReferralJoin() {
+  const t = table_('star_rules');
+  const sh = ss_().getSheetByName('star_rules');
+  const keyCol = t.col('key'), starsCol = t.col('stars');
+  const have = t.rows.map(function (r) { return String(r[keyCol]); });
+  if (have.indexOf('referral_join') < 0) {
+    sh.appendRow(STAR_RULES_DEFAULT_.filter(function (r) { return r[0] === 'referral_join'; })[0]);
+    console.log('star_rules: انضافت referral_join (نجمة 1)');
+  }
+  const ri = have.indexOf('referral');
+  if (ri >= 0) { sh.getRange(ri + 2, starsCol + 1).setValue(2); console.log('star_rules: referral صارت 2'); }
+  clearStarsCaches_();
+
+  const rule = starRules_()['referral_join'];
+  const users = table_('users');
+  const list = users.rows.map(function (r) { return rowObj_(users, r); })
+    .filter(function (o) { return String(o.status) === 'active' && String(o.referred_by || '').trim() && !String(o.ref_paid || '').trim(); });
+  let n = 0;
+  list.forEach(function (o) {
+    const ref = referralJoinRef_(o.email);
+    const r = withLock_(function () {
+      if (ledgerFind_(ref).length) return { ok: false, error: 'DUPLICATE' };
+      return applyStars_(String(o.referred_by), rule.stars, 'referral_join', ref, 'صديق سجّل برابطك 👋', 0);   // بدون سقف يومي
+    });
+    if (r && r.ok) n++;
+  });
+  console.log('نجمة التسجيل بأثر رجعي: ' + n + ' من أصل ' + list.length);
+  return n;
 }
 
 /**

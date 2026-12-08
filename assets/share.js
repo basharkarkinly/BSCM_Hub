@@ -119,7 +119,7 @@
           '<button type="button" class="scsh-b scsh-cp">🔗 نسخ الرابط</button>' +
           (navigator.share ? '<button type="button" class="scsh-b scsh-more">مشاركة…</button>' : '<span></span>') +
         '</div>' +
-        (ref ? '<p class="scsh-hint">الرابط فيه كودك: لما حدا يسجّل منو ويبلّش يدرس، بتاخد نجوم ⭐</p>' : '') +
+        (ref ? '<p class="scsh-hint">الرابط فيه كودك: لما حدا يسجّل منو بتاخد نجوم ⭐، ولما يبلّش يدرس بتاخد كمان</p>' : '') +
         '<button type="button" class="scsh-x">سكّر</button>'
       );
       d.el.querySelector(".scsh-x").onclick = d.close;

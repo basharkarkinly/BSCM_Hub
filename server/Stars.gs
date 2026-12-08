@@ -177,7 +177,7 @@ function starRules_() {
   return out;
 }
 
-function clearStarsCaches_() { cache_().removeAll(['star_rules', 'banned_words', 'courses_ids', 'pub_stats', 'levels', 'badges_def', 'lvl_map']); }
+function clearStarsCaches_() { cache_().removeAll(['star_rules', 'banned_words', 'courses_ids', 'pub_stats2', 'levels', 'badges_def', 'lvl_map']); }
 
 /* ============ منح وسحب النجوم ============ */
 

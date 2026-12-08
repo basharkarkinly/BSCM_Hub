@@ -62,7 +62,7 @@
 
   <section class="pf-card st-invite">
     <h2>ادعِ أصحابك 🤝</h2>
-    <p class="pf-hint" id="inv-why" style="margin:0 0 12px;">ابعت رابطك لأصحابك. لما صاحبك يسجّل <b>ويبلّش يدرس</b> (ينجح بأول امتحان أو يسأل أو يجاوب أول مرة) بتاخد نجوم ⭐</p>
+    <p class="pf-hint" id="inv-why" style="margin:0 0 12px;">ابعت رابطك لأصحابك. بتاخد نجوم ⭐ لما صاحبك <b>يسجّل</b>، ونجوم كمان لما <b>يبلّش يدرس</b> (ينجح بأول امتحان أو يسأل أو يجاوب أول مرة).</p>
     <div class="inv-box"><input id="inv-link" type="text" dir="ltr" readonly value="..."><button id="inv-copy" class="btn btn-primary" type="button">نسخ</button></div>
     <div class="inv-share">
       <a id="inv-wa" class="inv-btn" target="_blank" rel="noopener">واتساب</a>
@@ -107,7 +107,7 @@
 
 <script src="assets/config.js?v=20261201b"></script>
 <script src="assets/auth.js?v=20261201b"></script>
-<script src="assets/shell.js?v=20261207b"></script>
+<script src="assets/shell.js?v=20261208a"></script>
 <script>
 (function () {
   var $ = function (id) { return document.getElementById(id); };
@@ -186,7 +186,9 @@
       else { $("inv-link").select(); document.execCommand("copy"); done(); }
     };
     var ref = (d.rules || []).filter(function (r) { return r.key === "referral"; })[0];
-    if (ref) $("inv-why").innerHTML = "ابعت رابطك لأصحابك. لما صاحبك يسجّل <b>ويبلّش يدرس</b> (ينجح بأول امتحان أو يسأل أو يجاوب أول مرة) بتاخد <b>" + ref.stars + " " + starsWord(ref.stars) + " ⭐</b>";
+    var join = (d.rules || []).filter(function (r) { return r.key === "referral_join"; })[0];
+    if (ref && join) $("inv-why").innerHTML = "ابعت رابطك لأصحابك. لما صاحبك <b>يسجّل</b> بتاخد <b>" + join.stars + " " + starsWord(join.stars) + " ⭐</b>، ولما <b>يبلّش يدرس</b> (ينجح بأول امتحان أو يسأل أو يجاوب أول مرة) بتاخد <b>" + ref.stars + " " + starsWord(ref.stars) + " ⭐</b> كمان.";
+    else if (ref) $("inv-why").innerHTML = "ابعت رابطك لأصحابك. لما صاحبك يسجّل <b>ويبلّش يدرس</b> (ينجح بأول امتحان أو يسأل أو يجاوب أول مرة) بتاخد <b>" + ref.stars + " " + starsWord(ref.stars) + " ⭐</b>";
     $("inv-stats").textContent = d.invited
       ? "سجّل عن طريقك " + d.invited + (d.invited === 1 ? " صديق" : " أصدقاء") + "، منهم " + (d.invited_active || 0) + " بلّشوا يدرسوا."
       : "لسا ما حدا سجّل عن طريقك. ابعت الرابط لأول صديق 😉";

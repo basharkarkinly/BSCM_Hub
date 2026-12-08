@@ -389,6 +389,11 @@ a.course-card:hover{ transform:translateY(-3px); box-shadow:var(--shadow); borde
 .cm-podium .cm-name{ color:var(--ink); }
 .cm-stars{ flex:none; font-weight:800; color:var(--amber-dark); }
 .cm-stars small{ font-weight:600; color:var(--muted); font-size:.75rem; }
+.cm-list .cm-stars, .cm-head .cm-stars{ min-width:84px; text-align:left; }
+.cm-inv{ flex:none; width:48px; text-align:center; font-weight:800; color:var(--ink); }
+.cm-head{ display:flex; align-items:center; gap:12px; padding:0 4px 6px; border-bottom:1px solid var(--border); font-size:.74rem; font-weight:700; color:var(--muted); }
+.cm-head .cm-name, .cm-head .cm-stars, .cm-head .cm-inv{ color:var(--muted); font-weight:700; }
+.cm-head .cm-rank{ font-size:inherit; }
 .cm-empty{ margin:6px 0; color:var(--muted); font-size:.9rem; }
 .cm-how{ margin:10px 0 0; font-size:.78rem; color:var(--muted); }
 @media (max-width:700px){ .community{ grid-template-columns:1fr; } .cm-num{ font-size:2.3rem; } }
@@ -413,6 +418,9 @@ a.course-card:hover{ transform:translateY(-3px); box-shadow:var(--shadow); borde
 .cm-hero .cm-name, .cm-hero .cm-podium .cm-name{ color:#fff; }
 .cm-hero .cm-rank{ color:#C9D3E3; }
 .cm-hero .cm-stars{ color:#FFD27A; }
+.cm-hero .cm-inv{ color:#fff; }
+.cm-hero .cm-head{ border-bottom-color:rgba(255,255,255,.18); }
+.cm-hero .cm-head .cm-name, .cm-hero .cm-head .cm-inv, .cm-hero .cm-head .cm-stars{ color:#C9D3E3; }
 .cm-hero .cm-stars small, .cm-hero .cm-how, .cm-hero .cm-empty{ color:#C9D3E3; }
 
 /* ===== المستويات والأوسمة 🏅 ===== */

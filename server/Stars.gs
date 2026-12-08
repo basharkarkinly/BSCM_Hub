@@ -440,23 +440,26 @@ const PUBLIC_TTL_ = 600;   // 10 دقايق: الأرقام بتتحدّث كل 
 
 /**
  * req: { action:'getPublicStats' } — ما بيحتاج تسجيل دخول.
- * بيرجّع بس: عدد الطلاب المفعّلين، وأول 5 (الاسم الأول + عدد النجوم).
+ * بيرجّع بس: عدد الطلاب المفعّلين، وأول 5 (الاسم الأول + عدد النجوم + كم حدا سجّل عن طريق دعوتو).
  * الترتيب: أكتر نجوم، وإذا تساووا: اللي سجّل أول. اللي اختار يخفي اسمو (users.hide_top) ما بيطلع.
  */
 function getPublicStats_() {
-  const c = cache_().get('pub_stats');
+  const c = cache_().get('pub_stats2');
   if (c) { try { return JSON.parse(c); } catch (e) {} }
   const users = table_('users');
   const active = users.rows.map(function (r) { return rowObj_(users, r); })
     .filter(function (o) { return o.user_id && String(o.status) === 'active'; });
+  // كم صديق سجّل عن طريق كل واحد (من عمود referred_by للطلاب المفعّلين)
+  const invited = {};
+  active.forEach(function (o) { const r = String(o.referred_by || '').trim(); if (r) invited[r] = (invited[r] || 0) + 1; });
   const top = active
     .filter(function (o) { return (Number(o.stars) || 0) > 0 && !isTrue_(o.hide_top); })
     .map(function (o) { const d = toDate_(o.created_at); return { o: o, s: Number(o.stars) || 0, t: d ? d.getTime() : Infinity }; })
     .sort(function (x, y) { return (y.s - x.s) || (x.t - y.t); })
     .slice(0, 5)
-    .map(function (x) { return { name: firstName_(x.o.name), stars: x.s, level: levelTag_(levelOf_(x.s)) }; });
+    .map(function (x) { return { name: firstName_(x.o.name), stars: x.s, invited: invited[String(x.o.user_id)] || 0, level: levelTag_(levelOf_(x.s)) }; });
   const out = { ok: true, members: active.length, top: top, at: new Date().toISOString() };
-  cache_().put('pub_stats', JSON.stringify(out), PUBLIC_TTL_);
+  cache_().put('pub_stats2', JSON.stringify(out), PUBLIC_TTL_);
   return out;
 }
 
@@ -469,7 +472,7 @@ function setHideTop_(req) {
   if (i < 0) return { ok: false, error: 'NO_SESSION' };
   const hide = req.hide === true || req.hide === 'true';
   updateRow_(users, i, { hide_top: hide ? 'TRUE' : '' });
-  cache_().remove('pub_stats');
+  cache_().remove('pub_stats2');
   return { ok: true, hide_top: hide };
 }
 

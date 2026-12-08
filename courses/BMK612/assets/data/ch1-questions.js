@@ -847,7 +847,7 @@ const CH1_POOL = [
  {
   "origin": "gen",
   "type": "tf",
-  "question": "Harley-Davidson and Waterford serve world markets from the US and Ireland respectively, keeping their association with a headquarters country — an example of a geocentric orientation.",
+  "question": "Harley‑Davidson and Waterford serve world markets from the US and Ireland respectively, keeping their association with a headquarters country — an example of a geocentric orientation.",
   "answer": true,
   "explanation": "✅ صح. مثال الكتاب عن Geocentric.",
   "ref": {
@@ -855,7 +855,7 @@ const CH1_POOL = [
    "label": "Geocentric — Harley & Waterford"
   },
   "ar": {
-   "q": "Harley-Davidson وWaterford بيخدموا أسواق العالم من أمريكا وإيرلندا على الترتيب، وبيضلّوا مرتبطين ببلد المقر، وهاد مثال عن التوجه العالمي."
+   "q": "Harley‑Davidson وWaterford بيخدموا أسواق العالم من أمريكا وإيرلندا على الترتيب، وبيضلّوا مرتبطين ببلد المقر، وهاد مثال عن التوجه العالمي."
   }
  },
  {
@@ -1082,6 +1082,32 @@ const CH1_POOL = [
     "scale economies": "وفورات الحجم",
     "resource utilization": "استغلال الموارد",
     "experience transfers": "نقل الخبرات"
+   }
+  }
+ },
+ {
+  "origin": "bank",
+  "type": "mcq",
+  "question": "Which type of leverage is built on an information system that scans the world business environment to identify opportunities, trends, threats and resources?",
+  "options": [
+   "Experience transfers",
+   "Scale economies",
+   "Resource utilization",
+   "Global strategy"
+  ],
+  "answerIndex": 3,
+  "explanation": "✅ Global strategy. انتبه: Resource utilization كمان فيها «scan the world» بس لتلاقي ناس ومال ومواد خام، أما نظام المعلومات اللي بيلاقي الفرص والتهديدات فهو Global strategy.",
+  "ref": {
+   "url": "chapters/chapter-1-lesson.html#lev-strategy",
+   "label": "Global Strategy"
+  },
+  "ar": {
+   "q": "أي نوع من الرافعة مبني على نظام معلومات بيمسح بيئة الأعمال بالعالم ليلاقي الفرص والاتجاهات والتهديدات والموارد؟",
+   "o": {
+    "Experience transfers": "نقل الخبرات",
+    "Scale economies": "وفورات الحجم",
+    "Resource utilization": "استغلال الموارد",
+    "Global strategy": "الاستراتيجية العالمية"
    }
   }
  },

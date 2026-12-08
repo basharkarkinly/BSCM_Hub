@@ -145,3 +145,14 @@ td.fx-pic svg{ display:block; width:160px; height:auto; margin:auto; }
 .quick-card * b{ display:inline; margin:0; font-size:inherit; color:var(--ink); }
 .lesson-header .en-title{ text-align:right; }
 .case-card .btn-ghost{ color:var(--ink); background:#fff; border:1.5px solid var(--border); }
+/* ---------- «📌 الفكرة» من شرح الجلسة + كلمات مفتاح ---------- */
+.key-line{ background:#EEF6FF; border:1px solid #CFE3FA; border-radius:12px; padding:10px 14px; margin:6px 0 12px; font-weight:600; line-height:1.9; }
+.key-line .k{ display:inline-block; background:#1F4E79; color:#fff; font-size:.74rem; font-weight:800; padding:2px 10px; border-radius:99px; margin-left:8px; }
+.timeline p.kw{ font-size:.82rem; color:#1F4E79; background:#F4F8FD; border-radius:8px; padding:4px 10px; margin:4px 0 0; text-align:left; font-weight:700; }
+.h-en{ font-size:.75em; opacity:.65; font-weight:700; }
+ul.mini{ margin:6px 0; padding-inline-start:18px; font-size:.9rem; }
+ul.mini li{ margin-bottom:4px; }
+.quick-card p{ margin:6px 0; }
+.quick-grid.two{ grid-template-columns:repeat(auto-fit,minmax(340px,1fr)); }
+.quick-card > b .t-en{ display:block; text-align:right; font-size:.86em; opacity:.8; unicode-bidi:plaintext; }
+@media (max-width:640px){ .quick-grid.two{ grid-template-columns:1fr; } }

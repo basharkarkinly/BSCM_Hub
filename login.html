@@ -50,12 +50,17 @@
 .g-title{margin:0 0 4px;font-weight:800;font-size:1.02rem;color:#0F1C2E}
 .g-sub{margin:0 0 12px;font-size:.86rem;color:#4A5568;line-height:1.7}
 #g-btn{display:flex;justify-content:center}
-#btn-other[hidden]{display:none}
+#btn-other[hidden],#g-btn[hidden]{display:none}
 .other-btn{flex-direction:column;gap:2px;background:#fff;border:1.5px solid #D6DCE6;color:#1D3557;font-weight:700;line-height:1.5}
 .other-btn small{display:block;font-weight:500;font-size:.78rem;color:#5B6478}
 .other-btn:hover{border-color:#14B8A6}
 #email-form[hidden]{display:none}
 .g-nudge{margin:-4px 0 12px;font-size:.84rem;line-height:1.7;color:#1E3A5F;background:#EEF6FF;border-radius:10px;padding:8px 10px}
+.g-ext{display:inline-flex;align-items:center;justify-content:center;gap:10px;width:100%;max-width:400px;min-height:44px;padding:8px 18px;border:1px solid #DADCE0;border-radius:999px;background:#fff;color:#3C4043;font:inherit;font-weight:700;font-size:.95rem;cursor:pointer}
+.g-ext[hidden]{display:none}
+.g-ext:active{background:#F1F3F4}
+.g-ext svg{flex:none}
+.g-back{margin:0 0 10px;font-size:.86rem;line-height:1.7;color:#0B5E3B;background:#E8F7EF;border-radius:10px;padding:8px 10px}
 .g-inapp{margin:8px 0 0;font-size:.8rem;line-height:1.7;color:#8A4B00;background:#FFF6E6;border-radius:10px;padding:8px 10px;text-align:center}
 </style>
 </head>
@@ -97,8 +102,11 @@
           <div class="g-box">
             <p class="g-title">عندك إيميل <bdi>Gmail</bdi>؟ سجّل من هون 👇</p>
             <p class="g-sub">كبسة وحدة وبتدخل بحسابك على غوغل، <b>بلا رمز وبلا انتظار</b>.</p>
+            <p class="g-back" id="g-back" hidden>✅ انفتحت الصفحة بالمتصفح. كبس زر <bdi>Gmail</bdi> (غوغل) تحت لتكمل تسجيلك 👇</p>
             <div id="g-btn"></div>
-            <p class="g-inapp" id="g-inapp" hidden>إذا ما اشتغل زر غوغل هون (بيصير جوا تلغرام وإنستغرام)، افتح الصفحة بـ <bdi>Chrome</bdi> أو <bdi>Safari</bdi>، أو سجّل بإيميلك تحت.</p>
+            <!-- جوا تلغرام وإنستغرام: غوغل بيمنع الدخول، فالزر بيفتح الصفحة بالمتصفح (كروم/سفاري) وبيكمل هونيك -->
+            <button id="g-ext" class="g-ext" type="button" hidden><svg width="20" height="20" viewBox="0 0 48 48" aria-hidden="true"><path fill="#EA4335" d="M24 9.5c3.54 0 6.71 1.22 9.21 3.6l6.85-6.85C35.9 2.38 30.47 0 24 0 14.62 0 6.51 5.38 2.56 13.22l7.98 6.19C12.43 13.72 17.74 9.5 24 9.5z"/><path fill="#4285F4" d="M46.98 24.55c0-1.57-.15-3.09-.38-4.55H24v9.02h12.94c-.58 2.96-2.26 5.48-4.78 7.18l7.73 6c4.51-4.18 7.09-10.36 7.09-17.65z"/><path fill="#FBBC05" d="M10.53 28.59c-.48-1.45-.76-2.99-.76-4.59s.27-3.14.76-4.59l-7.98-6.19C.92 16.46 0 20.12 0 24c0 3.88.92 7.54 2.56 10.78l7.97-6.19z"/><path fill="#34A853" d="M24 48c6.48 0 11.93-2.13 15.89-5.81l-7.73-6c-2.15 1.45-4.92 2.3-8.16 2.3-6.26 0-11.57-4.22-13.47-9.91l-7.98 6.19C6.51 42.62 14.62 48 24 48z"/></svg> المتابعة باستخدام <bdi>Gmail</bdi></button>
+            <p class="g-inapp" id="g-inapp" hidden>إذا ما انفتح المتصفح لحالو: كبس <b>⋮</b> أو <b>•••</b> فوق ← <b>فتح في المتصفح</b>، أو <button type="button" class="linkbtn" id="g-copy">انسخ رابط الصفحة</button> والصقو بـ <bdi>Chrome</bdi> أو <bdi>Safari</bdi>. أو سجّل بإيميلك تحت.</p>
           </div>
           <div class="divider">ما عندك Gmail؟</div>
           <button id="btn-other" class="btn btn-block other-btn" type="button">✉️ تسجيل بإيميل آخر <small>(الطريقة العادية برمز على الإيميل)</small></button>
@@ -499,15 +507,46 @@
       var inApp = /-(Telegram|Instagram|Facebook|WhatsApp|WebView)$/.test(SCAuth.uaTag());
       // غوغل أول شي، والإيميل العادي ورا زر «تسجيل بإيميل آخر». جوا التطبيقات (زر غوغل ممكن ما يشتغل) منفتح الإيميل كمان
       if (!inApp && !$("email").value) { $("email-form").hidden = true; } else { $("btn-other").hidden = true; }
-      var gw = Math.max(220, Math.min(400, $("g-btn").clientWidth || 300));
-      google.accounts.id.renderButton($("g-btn"), { theme: "outline", size: "large", shape: "pill", text: "continue_with", locale: "ar", width: gw });
-      // متصفحات جوا التطبيقات (تلغرام، إنستغرام، فيسبوك، WebView): غوغل ممكن يمنع الدخول فيها
-      if (/-(Telegram|Instagram|Facebook|WhatsApp|WebView)$/.test(SCAuth.uaTag())) $("g-inapp").hidden = false;
+      if (inApp) {
+        // جوا تلغرام وغيرو غوغل بيمنع الدخول (disallowed_useragent): بدل زر غوغل، زرّنا بيفتح الصفحة بالمتصفح
+        $("g-btn").hidden = true; $("g-ext").hidden = false;
+      } else {
+        var gw = Math.max(220, Math.min(400, $("g-btn").clientWidth || 300));
+        google.accounts.id.renderButton($("g-btn"), { theme: "outline", size: "large", shape: "pill", text: "continue_with", locale: "ar", width: gw });
+        // جاي من تلغرام (g=1): منذكّرو يكبس زر غوغل، ومنطلّعلو نافذة غوغل الصغيرة إذا بيقدر
+        if (/[?&]g=1(&|$)/.test(location.search)) {
+          $("g-back").hidden = false;
+          try { $("google-wrap").scrollIntoView({ block: "center" }); } catch (e) {}
+          try { google.accounts.id.prompt(); } catch (e) {}
+        }
+      }
       // نص الخطوة بيصير يدل على الطريقتين
       $("email-sub").textContent = "اختار طريقة التسجيل 👇";
     };
     document.head.appendChild(s);
   }
+
+  // زر غوغل جوا التطبيقات: نفس الصفحة (مع next ورابط الدعوة) بتنفتح بكروم/سفاري ومنكمّل هونيك
+  function browserUrl() {
+    var u = new URL(location.href);
+    u.searchParams.set("g", "1");
+    var r = savedRef();   // رابط الدعوة محفوظ بمتصفح تلغرام بس، فمنبعتو بالرابط
+    if (r) { u.searchParams.set("ref", r); if (!u.searchParams.get("next")) u.searchParams.set("next", "index.html"); }
+    return u.href;
+  }
+  $("g-ext").addEventListener("click", function () {
+    var url = browserUrl(), os = SCAuth.uaTag().split("-")[0];
+    if (os === "Android") location.href = "intent://" + url.replace(/^https?:\/\//, "") + "#Intent;scheme=https;package=com.android.chrome;end";
+    else if (os === "iOS") location.href = "x-safari-" + url;
+    // إذا بعد شوي لسا نحنا بنفس الصفحة: ما انفتح المتصفح، فمنوضّحلو الطريقة اليدوية
+    setTimeout(function () { if (document.visibilityState !== "hidden") $("g-inapp").hidden = false; }, os === "Android" || os === "iOS" ? 1800 : 0);
+  });
+  $("g-copy").addEventListener("click", function () {
+    var url = browserUrl(), b = this;
+    function ok() { b.textContent = "✅ انتسخ الرابط"; }
+    try { navigator.clipboard.writeText(url).then(ok, function () { prompt("انسخ الرابط:", url); }); }
+    catch (e) { prompt("انسخ الرابط:", url); }
+  });
 
   // عند الفتح: إذا في جلسة محفوظة وصالحة، مباشرة للترحيب
   if (SC_CONFIG.API_URL.indexOf("PUT_YOUR") === 0) {

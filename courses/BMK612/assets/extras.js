@@ -128,7 +128,10 @@ function bmkAddArabicToggle(card, q){
   btn.type = "button";
   btn.className = "ar-toggle";
   btn.innerHTML = "🌐 عربي";
-  qt.insertAdjacentElement("afterend", btn);
+  const row = document.createElement("div"); row.className = "q-tools";
+  row.appendChild(btn);
+  row.appendChild(bmkSpeakBtn(() => q.question.replace(/<[^>]+>/g, " ") + ". " + (q.type === "mcq" ? q.options.join(". ") : ""), "🔊 اسمع السؤال"));
+  qt.insertAdjacentElement("afterend", row);
   let ar = false;
   btn.addEventListener("click", ev => {
     ev.preventDefault(); ev.stopPropagation();
@@ -178,6 +181,7 @@ function bmkShowTerm(id, anchor){
     ${g.defAr ? `<div class="term-defar">${g.defAr}</div>` : ""}
     <a class="term-more" href="${pre}pages/glossary.html#${g.id}">📚 قاموس المادة</a>`;
   bmkPop.querySelector(".term-x").addEventListener("click", () => bmkPop.classList.remove("show"));
+  bmkPop.querySelector(".term-en").appendChild(bmkSpeakBtn(g.en));
   bmkPop.classList.add("show");
   // مكان البطاقة: تحت الكلمة، وعالموبايل بتطلع من تحت الشاشة (CSS)
   const r = anchor.getBoundingClientRect();
@@ -261,6 +265,7 @@ function renderGlossary(containerId){
         ${g.ref ? `<a class="gl-ref" href="${(window.SITE_PREFIX || "") + g.ref}">↩ شوفو بالدرس</a>` : ""}
       </div>`).join("");
     root.querySelector(".gl-empty").hidden = sel.length > 0;
+    list.querySelectorAll(".gl-card").forEach(c => { const g = items.find(x => x.id === c.id); if(g) c.querySelector(".gl-en").appendChild(bmkSpeakBtn(g.en)); });
   };
   root.querySelector(".gl-search").addEventListener("input", e => { q = e.target.value.trim(); draw(); });
   root.querySelectorAll(".gl-chips button").forEach(b => b.addEventListener("click", () => {
@@ -272,4 +277,226 @@ function renderGlossary(containerId){
     const t = document.getElementById(location.hash.slice(1));
     if(t){ t.classList.add("gl-hit"); setTimeout(() => t.scrollIntoView({block:"center"}), 60); }
   }
+}
+
+/* ============================================================
+   ألعاب BMK612 (بتشتغل بكل الفصول، والداتا بـ chN-games.js)
+   ============================================================ */
+function bmkEsc(s){ return String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c])); }
+function bmkNorm(w){ return String(w).toLowerCase().replace(/[^a-z0-9%$\-']/g, ""); }
+
+/* 🔊 لفظ إنكليزي من المتصفح نفسو */
+function bmkSpeak(text){
+  try{
+    if(!("speechSynthesis" in window)) return false;
+    speechSynthesis.cancel();
+    const u = new SpeechSynthesisUtterance(String(text).replace(/<[^>]+>/g, " ").replace(/_{2,}/g, "blank"));
+    u.lang = "en-US"; u.rate = 0.9;
+    const v = speechSynthesis.getVoices().find(v => /^en(-|_)/i.test(v.lang));
+    if(v) u.voice = v;
+    speechSynthesis.speak(u); return true;
+  }catch(e){ return false; }
+}
+function bmkSpeakBtn(text, label){
+  const b = document.createElement("button");
+  b.type = "button"; b.className = "speak-btn"; b.innerHTML = label || "🔊";
+  b.title = "اسمع اللفظ";
+  b.addEventListener("click", e => { e.preventDefault(); e.stopPropagation(); bmkSpeak(typeof text === "function" ? text() : text); });
+  return b;
+}
+
+/* ---------- 1) لاقي الكلمة الغلط ---------- */
+function renderWrongWord(id, cfg){
+  const root = document.getElementById(id); if(!root) return;
+  const items = shuffle(cfg.items.slice());
+  let i = 0, score = 0;
+  const box = document.createElement("div"); box.className = "g-box"; root.innerHTML = ""; root.appendChild(box);
+  const draw = () => {
+    if(i >= items.length){
+      box.innerHTML = `<div class="g-done"><div class="big">${score} / ${items.length}</div><p>${score === items.length ? "ولا فخ مرق عليك 👏" : "الفخاخ هي نفسها بالامتحان، عيد اللعبة لتثبت."}</p><button class="btn btn-teal" type="button">🔄 العب من جديد</button></div>`;
+      box.querySelector("button").onclick = () => renderWrongWord(id, cfg); return;
+    }
+    const it = items[i];
+    const words = it.s.split(/\s+/);
+    box.innerHTML = `<div class="g-top"><span>جملة <b>${i + 1}</b> من ${items.length}</span><span>✅ ${score}</span></div>
+      <p class="g-hint">${cfg.hint || "اكبس عالكلمة الغلط بالجملة، أو «الجملة صح» إذا ما في غلط:"}</p>
+      <div class="g-sent" dir="ltr" lang="en"></div>
+      <div class="g-row"><button type="button" class="g-ok">الجملة صح كلها ✅</button></div>
+      <div class="g-fb"></div>`;
+    const sent = box.querySelector(".g-sent"), fb = box.querySelector(".g-fb");
+    sent.appendChild(bmkSpeakBtn(it.s));
+    let done = false, tries = 0;
+    const finish = (ok) => {
+      done = true; if(ok && tries === 0) score++;
+      const right = it.wrong ? `الكلمة الغلط: <b dir="ltr">${bmkEsc(it.wrong)}</b> ← الصح <b dir="ltr">${bmkEsc(it.right)}</b>.` : "الجملة صح متل ما هي بالكتاب.";
+      fb.className = "g-fb show " + (ok ? "ok" : "no");
+      fb.innerHTML = `${ok ? "✔️ برافو!" : "✖️ لا."} ${right} ${it.why || ""} ${it.page ? `<span class="g-pg">📖 ص ${it.page}</span>` : ""}<br><button type="button" class="btn btn-primary g-next">التالي ⬅</button>`;
+      fb.querySelector(".g-next").onclick = () => { i++; draw(); };
+      if(it.wrong) sent.querySelectorAll(".g-w").forEach(w => { if(bmkNorm(w.textContent) === bmkNorm(it.wrong)){ w.classList.add("bad"); w.insertAdjacentHTML("afterend", `<span class="g-fix">${bmkEsc(it.right)}</span>`); } });
+    };
+    words.forEach(w => {
+      const s = document.createElement("span"); s.className = "g-w"; s.textContent = w;
+      s.onclick = () => {
+        if(done) return;
+        if(it.wrong && bmkNorm(w) === bmkNorm(it.wrong)) finish(true);
+        else { tries++; s.classList.add("miss"); setTimeout(() => s.classList.remove("miss"), 500); if(tries >= 2) finish(false); }
+      };
+      sent.appendChild(s); sent.appendChild(document.createTextNode(" "));
+    });
+    box.querySelector(".g-ok").onclick = () => { if(done) return; if(!it.wrong) finish(true); else { tries++; finish(false); } };
+  };
+  draw();
+}
+
+/* ---------- 2) صياد الكلمات المفتاح ---------- */
+function renderKeywordHunt(id, cfg){
+  const root = document.getElementById(id); if(!root) return;
+  const items = shuffle(cfg.items.slice());
+  let i = 0, score = 0;
+  const box = document.createElement("div"); box.className = "g-box"; root.innerHTML = ""; root.appendChild(box);
+  const draw = () => {
+    if(i >= items.length){
+      box.innerHTML = `<div class="g-done"><div class="big">${score} / ${items.length}</div><p>صار عندك عين بتلقط الكلمة اللي بتفضح الجواب 🔑</p><button class="btn btn-teal" type="button">🔄 العب من جديد</button></div>`;
+      box.querySelector("button").onclick = () => renderKeywordHunt(id, cfg); return;
+    }
+    const it = items[i];
+    const toks = it.s.split(/\s+/);
+    // كل كلمة بتنتمي لأي عبارة مفتاح؟
+    const keyOf = new Array(toks.length).fill(-1);
+    it.keys.forEach((k, ki) => {
+      const kt = k.split(/\s+/).map(bmkNorm);
+      for(let a = 0; a + kt.length <= toks.length; a++){
+        if(kt.every((w, j) => bmkNorm(toks[a + j]) === w)){ for(let j = 0; j < kt.length; j++) keyOf[a + j] = ki; break; }
+      }
+    });
+    const found = new Set(); let miss = 0;
+    box.innerHTML = `<div class="g-top"><span>سؤال <b>${i + 1}</b> من ${items.length}</span><span>✅ ${score}</span></div>
+      <p class="g-hint">١) اكبس عالكلمات اللي بتفضح الجواب (<b>${it.keys.length}</b>)، ٢) اختار الجواب:</p>
+      <div class="g-sent" dir="ltr" lang="en"></div><div class="g-opts"></div><div class="g-fb"></div>`;
+    const sent = box.querySelector(".g-sent"), opts = box.querySelector(".g-opts"), fb = box.querySelector(".g-fb");
+    sent.appendChild(bmkSpeakBtn(it.s));
+    const spans = toks.map((w, ti) => {
+      const s = document.createElement("span"); s.className = "g-w"; s.textContent = w;
+      s.onclick = () => {
+        if(found.size === it.keys.length) return;
+        const k = keyOf[ti];
+        if(k < 0){ miss++; s.classList.add("miss"); setTimeout(() => s.classList.remove("miss"), 500); return; }
+        found.add(k); spans.forEach((x, xi) => { if(keyOf[xi] === k) x.classList.add("key"); });
+        if(found.size === it.keys.length) showOpts();
+      };
+      sent.appendChild(s); sent.appendChild(document.createTextNode(" ")); return s;
+    });
+    const showOpts = () => {
+      opts.innerHTML = it.options.map((o, oi) => `<button type="button" data-i="${oi}" dir="ltr">${bmkEsc(o)}</button>`).join("");
+      opts.querySelectorAll("button").forEach(b => b.onclick = () => {
+        const ok = +b.dataset.i === it.answer;
+        opts.querySelectorAll("button").forEach(x => { x.disabled = true; if(+x.dataset.i === it.answer) x.classList.add("ok"); });
+        if(!ok) b.classList.add("no");
+        if(ok && miss <= 1) score++;
+        fb.className = "g-fb show " + (ok ? "ok" : "no");
+        fb.innerHTML = `${ok ? "✔️ صح!" : "✖️ لا."} <b dir="ltr">${bmkEsc(it.keys.join(" + "))}</b> ← <b dir="ltr">${bmkEsc(it.options[it.answer])}</b>. ${it.why || ""}<br><button type="button" class="btn btn-primary g-next">التالي ⬅</button>`;
+        fb.querySelector(".g-next").onclick = () => { i++; draw(); };
+      });
+    };
+  };
+  draw();
+}
+
+/* ---------- 3) شات: مين حكى هالحكي؟ ---------- */
+function renderChatGuess(id, cfg){
+  const root = document.getElementById(id); if(!root) return;
+  let i = 0, score = 0;
+  root.innerHTML = `<div class="chat"><div class="chat-head">${cfg.title}</div><div class="chat-body"></div><div class="chat-ask"></div></div>`;
+  const body = root.querySelector(".chat-body"), ask = root.querySelector(".chat-ask");
+  if(cfg.intro) body.insertAdjacentHTML("beforeend", `<div class="chat-sys">${cfg.intro}</div>`);
+  const next = () => {
+    if(i >= cfg.msgs.length){
+      ask.innerHTML = `<div class="g-done"><div class="big">${score} / ${cfg.msgs.length}</div><button class="btn btn-teal" type="button">🔄 عيد الاجتماع</button></div>`;
+      ask.querySelector("button").onclick = () => renderChatGuess(id, cfg); return;
+    }
+    const m = cfg.msgs[i];
+    body.insertAdjacentHTML("beforeend", `<div class="chat-msg"><span class="av">${m.av || "👤"}</span><div class="bub"><b>${m.who}</b><p>${m.text}</p></div></div>`);
+    body.scrollTop = body.scrollHeight;
+    ask.innerHTML = `<p class="g-hint">${cfg.ask || "هاد الحكي بيعكس أي توجه؟"}</p><div class="g-opts">${cfg.options.map((o, oi) => `<button type="button" data-i="${oi}" dir="ltr">${bmkEsc(o)}</button>`).join("")}</div><div class="g-fb"></div>`;
+    ask.querySelectorAll(".g-opts button").forEach(b => b.onclick = () => {
+      const ok = +b.dataset.i === m.answer; if(ok) score++;
+      ask.querySelectorAll(".g-opts button").forEach(x => { x.disabled = true; if(+x.dataset.i === m.answer) x.classList.add("ok"); });
+      if(!ok) b.classList.add("no");
+      const fb = ask.querySelector(".g-fb"); fb.className = "g-fb show " + (ok ? "ok" : "no");
+      fb.innerHTML = `${ok ? "✔️" : "✖️"} <b dir="ltr">${bmkEsc(cfg.options[m.answer])}</b>: ${m.why} <br><button type="button" class="btn btn-primary g-next">${i + 1 < cfg.msgs.length ? "الرسالة الجاية ⬅" : "النتيجة"}</button>`;
+      body.lastElementChild.insertAdjacentHTML("beforeend", `<span class="chat-tag" dir="ltr">${bmkEsc(cfg.options[m.answer])}</span>`);
+      fb.querySelector(".g-next").onclick = () => { i++; next(); };
+    });
+  };
+  next();
+}
+
+/* ---------- 4) ركّب التعريف ---------- */
+function renderBuildDef(id, cfg){
+  const root = document.getElementById(id); if(!root) return;
+  const defs = cfg.items;
+  let d = 0;
+  const draw = () => {
+    const it = defs[d];
+    let pos = 0, miss = 0;
+    root.innerHTML = `<div class="g-box"><div class="g-top"><span>${bmkEsc(it.title)}</span><span>${d + 1} / ${defs.length}</span></div>
+      <p class="g-hint">اكبس القطع بالترتيب الصح لتركّب الجملة متل ما هي بالكتاب:</p>
+      <div class="bd-out" dir="ltr" lang="en"></div><div class="bd-pool" dir="ltr"></div><div class="g-fb"></div></div>`;
+    const out = root.querySelector(".bd-out"), pool = root.querySelector(".bd-pool"), fb = root.querySelector(".g-fb");
+    shuffle(it.chunks.map((c, ci) => ({c, ci}))).forEach(o => {
+      const b = document.createElement("button"); b.type = "button"; b.textContent = o.c;
+      b.onclick = () => {
+        if(o.ci === pos){ b.remove(); out.insertAdjacentHTML("beforeend", `<span class="bd-c">${bmkEsc(o.c)}</span> `); pos++;
+          if(pos === it.chunks.length){
+            fb.className = "g-fb show ok";
+            fb.innerHTML = `✔️ ${miss === 0 ? "ولا غلطة! 👏" : `خلصت بـ${miss} غلطات.`} ${it.page ? `<span class="g-pg">📖 ص ${it.page}</span>` : ""} ${it.ar ? `<div style="margin-top:6px">${it.ar}</div>` : ""}<br>`;
+            fb.prepend(bmkSpeakBtn(it.chunks.join(" "), "🔊 اسمعها"));
+            const nb = document.createElement("button"); nb.className = "btn btn-primary g-next"; nb.type = "button";
+            nb.textContent = d + 1 < defs.length ? "التعريف الجاي ⬅" : "🔄 من الأول";
+            nb.onclick = () => { d = (d + 1) % defs.length; draw(); }; fb.appendChild(nb);
+          }
+        } else { miss++; b.classList.add("miss"); setTimeout(() => b.classList.remove("miss"), 450); }
+      };
+      pool.appendChild(b);
+    });
+  };
+  draw();
+}
+
+/* ---------- 6) قبل ما تبلّش: كلمات لازم تعرفها + اختبار 30 ثانية ---------- */
+function renderWarmup(id, words){
+  const root = document.getElementById(id); if(!root) return;
+  root.innerHTML = `<div class="wu-list">${words.map((w, i) => `<div class="wu-w"><span class="en" dir="ltr" lang="en">${bmkEsc(w.en)}</span><span class="ar">${bmkEsc(w.ar)}</span></div>`).join("")}</div>
+    <div class="g-row"><button type="button" class="btn btn-primary wu-go">⏱ اختبرني (30 ثانية)</button></div><div class="wu-q"></div>`;
+  root.querySelectorAll(".wu-w").forEach((el, i) => el.prepend(bmkSpeakBtn(words[i].en)));
+  root.querySelector(".wu-go").onclick = () => {
+    const q = root.querySelector(".wu-q"); const order = shuffle(words.slice());
+    let k = 0, score = 0, left = 30;
+    const timer = setInterval(() => { left--; const t = q.querySelector(".wu-t"); if(t) t.textContent = left; if(left <= 0){ clearInterval(timer); end(); } }, 1000);
+    const end = () => { clearInterval(timer); q.innerHTML = `<div class="g-done"><div class="big">${score} / ${order.length}</div><p>${score === order.length ? "جاهز للدرس 💪" : "رجاع ألقي نظرة عالكلمات وجرّب كمان مرة."}</p></div>`; };
+    const ask = () => {
+      if(k >= order.length) return end();
+      const w = order[k];
+      const opts = shuffle([w.ar].concat(shuffle(words.filter(x => x !== w)).slice(0, 3).map(x => x.ar)));
+      q.innerHTML = `<div class="g-top"><span>⏱ <b class="wu-t">${left}</b> ثانية</span><span>✅ ${score}</span></div><div class="wu-big" dir="ltr" lang="en">${bmkEsc(w.en)}</div><div class="g-opts">${opts.map(o => `<button type="button">${bmkEsc(o)}</button>`).join("")}</div>`;
+      q.querySelectorAll(".g-opts button").forEach(b => b.onclick = () => {
+        const ok = b.textContent === w.ar; if(ok) score++;
+        b.classList.add(ok ? "ok" : "no"); q.querySelectorAll(".g-opts button").forEach(x => x.disabled = true);
+        setTimeout(() => { k++; ask(); }, ok ? 350 : 900);
+      });
+    };
+    ask();
+  };
+}
+
+/* ---------- ورقة ليلة الامتحان ---------- */
+function renderCheatSheet(id, sheets){
+  const root = document.getElementById(id); if(!root) return;
+  root.innerHTML = sheets.map(sh => `
+    <div class="block cs-ch" id="cs-${sh.ch}"><h2><span class="idx">${sh.ch}</span> ${sh.title}</h2>
+      <table class="cmp cs"><tr><th>إذا شفت بالسؤال…</th><th>الجواب</th></tr>
+      ${sh.rows.map(r => `<tr><td dir="ltr" lang="en">${r.k}</td><td dir="ltr" lang="en"><b>${r.a}</b>${r.note ? `<div class="cs-note" dir="rtl">${r.note}</div>` : ""}</td></tr>`).join("")}
+      </table>
+      ${sh.traps && sh.traps.length ? `<div class="example"><span class="tag">⚠️ فخاخ الصح والغلط</span><ul>${sh.traps.map(t => `<li>${t}</li>`).join("")}</ul></div>` : ""}
+    </div>`).join("");
 }

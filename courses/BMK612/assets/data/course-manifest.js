@@ -18,6 +18,7 @@ const COURSE_EXTRA_LINKS = [
   {title:"📝 الفحص النهائي الشامل (50 سؤال)", href:"pages/final-exam.html"},
   {title:"📘 أسئلة المقرر (آخر الفصول)", href:"pages/book-questions.html"},
   {title:"📚 قاموس المادة", href:"pages/glossary.html"},
+  {title:"📄 ورقة ليلة الامتحان", href:"pages/cheat-sheet.html"},
   {title:"🧭 المرجع السريع ولعبة الوصل", href:"pages/quick-reference.html"},
 ];
 

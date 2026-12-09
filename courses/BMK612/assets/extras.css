@@ -156,3 +156,57 @@ ul.mini li{ margin-bottom:4px; }
 .quick-grid.two{ grid-template-columns:repeat(auto-fit,minmax(340px,1fr)); }
 .quick-card > b .t-en{ display:block; text-align:right; font-size:.86em; opacity:.8; unicode-bidi:plaintext; }
 @media (max-width:640px){ .quick-grid.two{ grid-template-columns:1fr; } }
+/* ============ ألعاب BMK612 ============ */
+.speak-btn{ border:0; background:#EEF4FB; border-radius:99px; cursor:pointer; font-size:.82rem; padding:3px 9px; margin:0 6px; font-family:inherit; font-weight:700; color:#1F4E79; vertical-align:middle; }
+.speak-btn:hover{ background:#DCEBFA; }
+.q-tools{ display:flex; gap:6px; flex-wrap:wrap; align-items:center; margin:2px 0 12px; }
+.q-tools .ar-toggle{ margin:0; }
+.g-box{ background:var(--card); border:1px solid var(--border); border-radius:var(--radius); padding:16px; box-shadow:var(--shadow-sm); }
+.g-top{ display:flex; justify-content:space-between; gap:10px; font-size:.85rem; color:var(--muted); margin-bottom:6px; }
+.g-hint{ font-size:.9rem; color:var(--muted); margin:4px 0 10px; }
+.g-sent{ background:#F7F9FC; border-radius:12px; padding:14px; line-height:2.3; font-size:1.02rem; text-align:left; }
+.g-w{ cursor:pointer; padding:3px 5px; border-radius:6px; transition:background .15s; }
+.g-w:hover{ background:#E6EEF9; }
+.g-w.miss{ background:#FDE2E7; animation:shake .35s ease; }
+.g-w.bad{ background:#FDE2E7; text-decoration:line-through; color:#B4233F; }
+.g-w.key{ background:#FFE9A8; font-weight:800; }
+.g-fix{ background:#D9F5EA; color:#07694A; font-weight:800; padding:3px 6px; border-radius:6px; margin-inline-start:4px; }
+.g-row{ margin-top:10px; display:flex; gap:8px; flex-wrap:wrap; }
+.g-ok, .g-opts button{ font-family:inherit; font-weight:700; font-size:.92rem; padding:10px 14px; border-radius:12px; border:2px solid var(--border); background:#fff; color:var(--ink); cursor:pointer; }
+.g-opts{ display:grid; grid-template-columns:repeat(auto-fit,minmax(200px,1fr)); gap:8px; margin-top:10px; }
+.g-opts button.ok{ border-color:var(--success); background:var(--success-bg); }
+.g-opts button.no{ border-color:var(--danger); background:var(--danger-bg); }
+.g-fb{ display:none; margin-top:12px; border-radius:12px; padding:12px 14px; font-size:.93rem; line-height:1.9; }
+.g-fb.show{ display:block; }
+.g-fb.ok{ background:var(--success-bg); color:#07553C; }
+.g-fb.no{ background:var(--danger-bg); color:#8E1B33; }
+.g-fb .g-next{ margin-top:10px; }
+.g-pg{ font-size:.78rem; opacity:.75; margin-inline-start:6px; }
+.g-done{ text-align:center; padding:10px; }
+.g-done .big{ font-size:2rem; font-weight:900; color:var(--teal-dark); }
+.chat{ border:1px solid var(--border); border-radius:var(--radius); overflow:hidden; background:#ECE5DD; }
+.chat-head{ background:#075E54; color:#fff; font-weight:800; padding:10px 14px; }
+.chat-body{ padding:12px; max-height:380px; overflow-y:auto; display:flex; flex-direction:column; gap:8px; }
+.chat-sys{ align-self:center; background:#FFF3C4; font-size:.8rem; padding:4px 12px; border-radius:8px; text-align:center; }
+.chat-msg{ display:flex; gap:8px; align-items:flex-end; }
+.chat-msg .av{ font-size:1.5rem; }
+.chat-msg .bub{ background:#fff; border-radius:12px 12px 12px 2px; padding:8px 12px; max-width:85%; box-shadow:0 1px 1px rgba(0,0,0,.08); }
+.chat-msg .bub b{ font-size:.8rem; color:#075E54; }
+.chat-msg .bub p{ margin:2px 0 0; font-size:.93rem; }
+.chat-tag{ align-self:center; font-size:.72rem; background:#075E54; color:#fff; padding:2px 8px; border-radius:99px; }
+.chat-ask{ background:#fff; padding:12px; }
+.bd-out{ min-height:56px; background:#F7F9FC; border:2px dashed var(--border); border-radius:12px; padding:12px; line-height:2; text-align:left; }
+.bd-c{ background:#D9F5EA; border-radius:6px; padding:2px 6px; }
+.bd-pool{ display:flex; flex-wrap:wrap; gap:8px; margin-top:12px; }
+.bd-pool button{ font-family:inherit; font-size:.9rem; padding:8px 12px; border-radius:10px; border:1.5px solid var(--border); background:#fff; cursor:pointer; }
+.bd-pool button.miss{ border-color:var(--danger); background:var(--danger-bg); animation:shake .35s ease; }
+.wu-list{ display:grid; grid-template-columns:repeat(auto-fill,minmax(230px,1fr)); gap:8px; }
+.wu-w{ display:flex; align-items:center; gap:6px; flex-wrap:wrap; background:#F7F9FC; border-radius:10px; padding:8px 10px; }
+.wu-w .en{ font-weight:800; color:#1F4E79; }
+.wu-w .ar{ width:100%; font-size:.86rem; color:var(--text); }
+.wu-q{ margin-top:12px; }
+.wu-big{ font-size:1.5rem; font-weight:900; text-align:center; color:#1F4E79; margin:10px 0; }
+.cs td{ font-size:.9rem; }
+.cs-note{ font-weight:400; font-size:.82rem; color:var(--muted); }
+@media print{ .topbar, .site-footer, .next-actions, #sc-sidebar, .lesson-header p{ display:none !important; } .block{ break-inside:avoid; box-shadow:none; } }
+@keyframes shake{ 0%,100%{transform:translateX(0)} 25%{transform:translateX(-4px)} 75%{transform:translateX(4px)} }

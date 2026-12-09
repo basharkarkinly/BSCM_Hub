@@ -210,3 +210,22 @@ ul.mini li{ margin-bottom:4px; }
 .cs-note{ font-weight:400; font-size:.82rem; color:var(--muted); }
 @media print{ .topbar, .site-footer, .next-actions, #sc-sidebar, .lesson-header p{ display:none !important; } .block{ break-inside:avoid; box-shadow:none; } }
 @keyframes shake{ 0%,100%{transform:translateX(0)} 25%{transform:translateX(-4px)} 75%{transform:translateX(4px)} }
+/* ---------- طباعة ورقة ليلة الامتحان مع اللوغو وحقوق النشر ---------- */
+.print-brand, .print-foot{ display:none; }
+@media print{
+  @page{ margin:16mm 12mm 16mm; }
+  body{ background:#fff !important; }
+  .sidebar-panel, .sidebar-overlay, .sidebar-toggle, .no-print, .lesson-header, #sc-support, .sc-support, [class*="support-fab"]{ display:none !important; }
+  .print-brand{ display:flex !important; align-items:center; gap:12px; border-bottom:2px solid #1F4E79; padding-bottom:8px; margin-bottom:12px; }
+  .print-brand img{ height:44px; }
+  .print-brand b{ display:block; font-size:16pt; color:#1F4E79; }
+  .print-brand span{ font-size:10pt; color:#444; }
+  .print-brand .pb-url{ margin-inline-start:auto; font-size:8.5pt; color:#666; }
+  .print-foot{ display:block !important; position:fixed; bottom:0; left:0; right:0; text-align:center; font-size:8pt; color:#777; border-top:1px solid #ccc; padding-top:4px; background:#fff; }
+  .cs-ch, .cs-ch.block{ break-inside:auto !important; margin-bottom:10px; } .cs tr{ break-inside:avoid; }
+  body > *:not(.print-brand):not(.print-foot):not(.wrap):not(script){ box-shadow:none !important; }
+  .wrap.content{ max-width:none !important; padding:0 !important; margin:0 !important; }
+  .cs td, .cs th{ font-size:9.5pt; padding:5px 7px; }
+  * { -webkit-print-color-adjust:exact; print-color-adjust:exact; }
+}
+.cs td[dir="ltr"]{ text-align:left; } .print-brand span{ white-space:nowrap; }

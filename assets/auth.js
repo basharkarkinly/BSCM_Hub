@@ -7,15 +7,16 @@
   try { HUB = new URL("../", document.currentScript.src).href; } catch (e) { HUB = ""; }
   function hubUrl(page) { return (HUB || "") + page; }
 
-  // مهلة قصوى للسيرفر: إذا النت بطيء أو Apps Script علّق، ما منخلّي الصفحة مخفية (شاشة سودا/بيضا) للأبد.
-  // بعد المهلة بنعتبرها "offline" والصفحة بتفتح مع رسالة ضعف الاتصال.
-  var API_TIMEOUT_MS = 10000;
+  // مهلة قصوى (اختيارية) للسيرفر: بنستعملها بس لتحقق الجلسة اللي الصفحة بتستناه لتظهر، حتى ما تضل مخفية
+  // (شاشة سودا/بيضا) للأبد إذا النت بطيء أو Apps Script علّق. باقي الطلبات (الإشعارات والنجوم...) بلا مهلة
+  // لأنها بتشتغل بالخلفية وممكن تاخد أكتر من 10 ثواني.
+  var CHECK_TIMEOUT_MS = 10000;
 
-  function api(action, payload) {
-    var ctrl = (typeof AbortController !== "undefined") ? new AbortController() : null;
+  function api(action, payload, timeoutMs) {
+    var ctrl = (timeoutMs && typeof AbortController !== "undefined") ? new AbortController() : null;
     var timer;
-    var timeout = new Promise(function (_, reject) {
-      timer = setTimeout(function () { if (ctrl) ctrl.abort(); reject(new Error("TIMEOUT")); }, API_TIMEOUT_MS);
+    var timeout = !timeoutMs ? null : new Promise(function (_, reject) {
+      timer = setTimeout(function () { if (ctrl) ctrl.abort(); reject(new Error("TIMEOUT")); }, timeoutMs);
     });
     var req = fetch(SC_CONFIG.API_URL, {
       method: "POST",
@@ -24,6 +25,7 @@
       body: JSON.stringify(Object.assign({ action: action }, payload || {})),
       signal: ctrl ? ctrl.signal : undefined
     }).then(function (r) { return r.json(); });
+    if (!timeout) return req;
     return Promise.race([req, timeout]).then(
       function (v) { clearTimeout(timer); return v; },
       function (e) { clearTimeout(timer); throw e; });
@@ -44,7 +46,7 @@
   function check() {
     var s = getSession();
     if (!s || !s.token) return Promise.resolve({ state: "invalid" });
-    return api("checkSession", { token: s.token }).then(function (res) {
+    return api("checkSession", { token: s.token }, CHECK_TIMEOUT_MS).then(function (res) {
       if (res && res.ok) {
         // terms = رقم نسخة الخصوصية اللي وافق عليها الطالب (من السيرفر). إذا السيرفر ما رجّعو منحافظ على القيمة المحفوظة.
         var terms = (res.user.terms != null) ? res.user.terms : s.terms;

@@ -658,3 +658,47 @@ function renderEntryLadder(id){
   };
   ask();
 }
+
+/* ---------- الفصل 8: شبكة المنتج × الترويج (2×2) + حط حالات هاديا ---------- */
+function renderProductGrid(id){
+  const root = document.getElementById(id); if(!root) return;
+  const C = {
+    ee:{n:"Dual extension", ex:"Apple iPhone · CPC (فشل الشوربات الناشفة)", d:"نفس المنتج + نفس الإعلان: رخيصة بس خطرة."},
+    ea:{n:"Product extension / Communication adaptation", ex:"LUX (UK موحّد، الهند لمسة محلية)", d:"المنتج نفسو، الترويج بيتعدّل."},
+    ae:{n:"Product adaptation / Communication extension", ex:"الأجهزة الكهربائية والفولتاج", d:"المنتج بيتعدّل، الإعلان أو الاسم نفسو."},
+    aa:{n:"Dual adaptation", ex:"Nike بالصين (إعلان + تسعير)", d:"المنتج والترويج بيتعدّلوا."},
+  };
+  const cases = [
+    {t:"نفس كيس «هاديا» ونفس إعلان الضيافة بالكويت", k:"ee"},
+    {t:"نفس القهوة ببرلين، والإعلان عن «دفا الشتا»", k:"ea"},
+    {t:"كبسولات للألمان، ونفس الشعار والإعلان", k:"ae"},
+    {t:"عبوات صغيرة بنكهة أخف لليابان، وإعلان جديد كلياً", k:"aa"},
+  ];
+  root.innerHTML = `<div class="pg"><h3 style="margin:10px 0 6px">🔲 شبكة المنتج × الترويج</h3><p class="g-hint">اكبس عالمربع لتشوف الاستراتيجية ومثال الكتاب، وبعدين حط حالة «هاديا» بمربعها.</p>
+    <div class="pg-wrap"><div class="pg-axis-y">المنتج</div>
+    <div class="pg-grid">
+      <div class="pg-h"></div><div class="pg-h">الترويج: نفسو<br><small dir="ltr">Extension</small></div><div class="pg-h">الترويج: متعدّل<br><small dir="ltr">Adaptation</small></div>
+      <div class="pg-h">نفسو<br><small dir="ltr">Extension</small></div><button type="button" class="pg-c" data-k="ee"></button><button type="button" class="pg-c" data-k="ea"></button>
+      <div class="pg-h">متعدّل<br><small dir="ltr">Adaptation</small></div><button type="button" class="pg-c" data-k="ae"></button><button type="button" class="pg-c" data-k="aa"></button>
+    </div></div>
+    <p class="g-pg">+ الاستراتيجية الخامسة <b dir="ltr">Innovation</b>: منتج جديد لأسواق كبيرة بالدول الأقل تطوراً.</p>
+    <div class="pg-task g-box"></div></div>`;
+  root.querySelectorAll(".pg-c").forEach(b => { const c = C[b.dataset.k]; b.innerHTML = `<b dir="ltr">${c.n}</b><span>${c.d}</span><small>📖 ${c.ex}</small>`; });
+  const task = root.querySelector(".pg-task");
+  let i = 0, sc = 0;
+  const ask = () => {
+    root.querySelectorAll(".pg-c").forEach(x => x.classList.remove("ok", "no"));
+    if(i >= cases.length){ task.innerHTML = `<div class="g-done"><div class="big">${sc} / ${cases.length}</div><button class="btn btn-teal" type="button">🔄 من جديد</button></div>`; task.querySelector("button").onclick = () => { i = 0; sc = 0; ask(); }; return; }
+    task.innerHTML = `<b>☕ حالة ${i + 1}/${cases.length}:</b> ${cases[i].t}<div class="g-fb"></div>`;
+  };
+  root.querySelectorAll(".pg-c").forEach(b => b.onclick = () => {
+    if(i >= cases.length) return;
+    const fb = task.querySelector(".g-fb"); if(!fb || fb.classList.contains("show")) return;
+    const ok = b.dataset.k === cases[i].k; if(ok) sc++;
+    b.classList.add(ok ? "ok" : "no"); root.querySelector(`.pg-c[data-k="${cases[i].k}"]`).classList.add("ok");
+    fb.className = "g-fb show " + (ok ? "ok" : "no");
+    fb.innerHTML = `${ok ? "✔️ صح" : "✖️ لا"}: <b dir="ltr">${C[cases[i].k].n}</b><br><button type="button" class="btn btn-primary g-next">التالي ⬅</button>`;
+    fb.querySelector(".g-next").onclick = () => { i++; ask(); };
+  });
+  ask();
+}

@@ -195,7 +195,6 @@ const CHEAT_SHEETS = [
    "Culture is <b>learned</b>، مو inherited genetically.",
    "اللي بيتجاوزوا لمرحلة الاتفاق هنّي <b>Americans</b> مو Russians.",
    "Caterpillar لونها <b>yellow</b>.",
-   "الأسود حداد بأمريكا وأوروبا بس، فـ«most countries» = <b>False</b>.",
    "ألمانيا وبريطانيا <b>low</b> power distance.",
    "Low uncertainty avoidance: <b>China, Malaysia</b>."
   ]
@@ -625,6 +624,119 @@ const CHEAT_SHEETS = [
    "«image developed in the market» = <b>عيب</b> بالترخيص.",
    "«exposure to political risks» = <b>عيب</b> بالـFDI.",
    "الطرق الهرمية <b>الأقل</b> مرونة."
+  ]
+ },
+ {
+  "ch": 8,
+  "title": "قرارات المنتج بالأسواق الدولية",
+  "rows": [
+   {
+    "k": "platform · essential technology",
+    "a": "Core component"
+   },
+   {
+    "k": "packaging, labeling, brand name, quality, price",
+    "a": "Product attributes"
+   },
+   {
+    "k": "repair, instructions, warranties, spare parts",
+    "a": "Support services"
+   },
+   {
+    "k": "protect or contain during shipping…",
+    "a": "Consumer packaged goods"
+   },
+   {
+    "k": "recycling, sustainable forestry",
+    "a": "Eco-packaging"
+   },
+   {
+    "k": "same or similar product on all markets",
+    "a": "Standardization"
+   },
+   {
+    "k": "durable vs non-durable",
+    "a": "Durable easier to standardize"
+   },
+   {
+    "k": "usage conditions / market factors / government / history / financial / pressure (EU)",
+    "a": "Adaptation factors"
+   },
+   {
+    "k": "forced: legal regulations, technical conditions",
+    "a": "Market-driven individualization"
+   },
+   {
+    "k": "firm-controlled: income, education, tastes",
+    "a": "Voluntary individualization"
+   },
+   {
+    "k": "Coca-Cola 2L Spain / Campbell Mexico / animals Asia / yellow teeth",
+    "a": "Packaging / Size / Symbol / Colour"
+   },
+   {
+    "k": "same product + same advertising · iPhone",
+    "a": "Dual extension"
+   },
+   {
+    "k": "communications only · LUX",
+    "a": "Product extension / Communication adaptation"
+   },
+   {
+    "k": "voltages · same brand name",
+    "a": "Product adaptation / Communication extension"
+   },
+   {
+    "k": "Nike China",
+    "a": "Dual adaptation"
+   },
+   {
+    "k": "mass markets in less-developed countries",
+    "a": "Innovation"
+   },
+   {
+    "k": "perceptions · associations in memory",
+    "a": "Brand image"
+   },
+   {
+    "k": "total value · cumulative investments",
+    "a": "Brand equity"
+   },
+   {
+    "k": "cement, metals, salt, beef",
+    "a": "No brand (commodities)"
+   },
+   {
+    "k": "store brands · UK · 8% margins",
+    "a": "Private label"
+   },
+   {
+    "k": "two or more brands prominently · Intel Inside",
+    "a": "Co-branding"
+   },
+   {
+    "k": "watch industry · Bulova",
+    "a": "Multiple brands"
+   },
+   {
+    "k": "good reputation → extend name",
+    "a": "Global brand"
+   },
+   {
+    "k": "umbrella · Virgin",
+    "a": "Brand extensions"
+   },
+   {
+    "k": "German / Italian / French",
+    "a": "engineering / style / chic"
+   }
+  ],
+  "traps": [
+   "<b>Durable</b> أسهل للتنميط.",
+   "Consumer loyalty = عامل <b>تنميط</b>.",
+   "Co-branding = منتجات <b>بتكمّل</b> بعض.",
+   "Weak loyalty <b>مو</b> من فوايد brand equity.",
+   "Private label أكتر شي بالـ<b>UK</b>."
   ]
  }
 ];

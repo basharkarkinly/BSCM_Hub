@@ -1606,5 +1606,213 @@ const GLOSSARY = [
   "ref": "chapters/chapter-7-lesson.html#alliances",
   "def": "A broader form of partnership: a coalition of two or more organizations to achieve strategically significant goals that are mutually beneficial.",
   "ch": 7
+ },
+ {
+  "id": "core-component",
+  "en": "Core component",
+  "ar": "المكوّن الجوهري",
+  "defAr": "المنتج المادي والتكنولوجيا والتصميم.",
+  "ref": "chapters/chapter-8-lesson.html#components",
+  "def": "The physical product — the platform that contains the essential technology — and all its design and functional features.",
+  "ch": 8
+ },
+ {
+  "id": "product-attributes",
+  "en": "Product attributes",
+  "ar": "خصائص المنتج",
+  "defAr": "الستايل والتغليف والملصق والاسم والجودة والسعر.",
+  "ref": "chapters/chapter-8-lesson.html#components",
+  "def": "Style features, packaging, labeling, trademarks, brand name, quality, price, and all other aspects of a product's package.",
+  "ch": 8
+ },
+ {
+  "id": "support-services",
+  "en": "Support services",
+  "ar": "خدمات الدعم",
+  "defAr": "صيانة، تعليمات، تركيب، كفالة، توصيل، قطع غيار.",
+  "ref": "chapters/chapter-8-lesson.html#components",
+  "def": "Repair and maintenance, instructions, installation, warranties, deliveries, and the availability of spare parts.",
+  "ch": 8
+ },
+ {
+  "id": "cpg",
+  "en": "Consumer packaged goods",
+  "ar": "السلع الاستهلاكية المعبأة",
+  "defAr": "منتجات تغليفها بيحميها بالشحن والمحل والاستعمال.",
+  "ref": "chapters/chapter-8-lesson.html#components",
+  "def": "Products whose packaging is designed to protect or contain the product during shipping, at retail locations, and at the point of use.",
+  "ch": 8
+ },
+ {
+  "id": "eco-packaging",
+  "en": "Eco-packaging",
+  "ar": "التغليف البيئي",
+  "defAr": "تغليف بيراعي إعادة التدوير والغابات المستدامة.",
+  "ref": "chapters/chapter-8-lesson.html#components",
+  "def": "A key issue today: package designers must address environmental issues such as recycling and sustainable forestry.",
+  "ch": 8
+ },
+ {
+  "id": "standardization8",
+  "en": "Standardization",
+  "ar": "التنميط",
+  "defAr": "نفس المنتج بكل الأسواق.",
+  "ref": "chapters/chapter-8-lesson.html#std-adapt",
+  "def": "Offering the same or similar product on all foreign markets.",
+  "ch": 8
+ },
+ {
+  "id": "adaptation8",
+  "en": "Adaptation (individualization)",
+  "ar": "التكييف",
+  "defAr": "تعديل المنتج حسب فروقات الأسواق.",
+  "ref": "chapters/chapter-8-lesson.html#std-adapt",
+  "def": "Adjusting the product to requirements resulting from cultural, social, political and economic differences between foreign markets.",
+  "ch": 8
+ },
+ {
+  "id": "market-driven",
+  "en": "Market-driven individualization",
+  "ar": "التكييف المفروض من السوق",
+  "defAr": "تعديل مفروض (قوانين أو شروط تقنية).",
+  "ref": "chapters/chapter-8-lesson.html#adapt-strategy",
+  "def": "Forced adjustment of product features to foreign requirements, usually due to legal regulations or technical conditions.",
+  "ch": 8
+ },
+ {
+  "id": "voluntary-ind",
+  "en": "Voluntary individualization",
+  "ar": "التكييف الطوعي",
+  "defAr": "تعديل باختيار الشركة لأسباب ثقافية واقتصادية.",
+  "ref": "chapters/chapter-8-lesson.html#adapt-strategy",
+  "def": "Adaptation largely controlled by the firm, influenced by cultural and economic factors (income, education, tastes).",
+  "ch": 8
+ },
+ {
+  "id": "dual-extension",
+  "en": "Dual extension",
+  "ar": "التوسيع المزدوج",
+  "aka": [
+   "Product-Communication Extension"
+  ],
+  "defAr": "نفس المنتج ونفس الإعلان.",
+  "ref": "chapters/chapter-8-lesson.html#strategies",
+  "def": "Selling the same product with virtually no adaptation, using the same advertising and promotional appeals, in two or more markets.",
+  "ch": 8
+ },
+ {
+  "id": "dual-adaptation",
+  "en": "Dual adaptation",
+  "ar": "التكييف المزدوج",
+  "aka": [
+   "Product-Communication Adaptation"
+  ],
+  "defAr": "تعديل المنتج والترويج سوا.",
+  "ref": "chapters/chapter-8-lesson.html#strategies",
+  "def": "Both the product and one or more promotional elements are adapted for a particular country or region.",
+  "ch": 8
+ },
+ {
+  "id": "innovation8",
+  "en": "Innovation (strategy 5)",
+  "ar": "الابتكار",
+  "defAr": "منتج جديد لأسواق كبيرة بالدول النامية.",
+  "ref": "chapters/chapter-8-lesson.html#strategies",
+  "def": "A demanding but potentially rewarding strategy for reaching mass markets in less-developed countries and important segments in industrialized countries.",
+  "ch": 8
+ },
+ {
+  "id": "brand",
+  "en": "Brand",
+  "ar": "العلامة التجارية",
+  "defAr": "اسم أو رمز أو تصميم بيعرّف المنتج وبيميّزو.",
+  "ref": "chapters/chapter-8-lesson.html#brand-basics",
+  "def": "A name, term, sign, symbol, or design, or a combination of them, intended to identify the goods or services of one seller and to differentiate them from competitors (AMA).",
+  "ch": 8
+ },
+ {
+  "id": "brand-image",
+  "en": "Brand image",
+  "ar": "صورة العلامة",
+  "defAr": "انطباعات الزبون عن العلامة بذاكرتو.",
+  "ref": "chapters/chapter-8-lesson.html#brand-basics",
+  "def": "The sum of a consumer's impressions: perceptions about a brand as reflected by brand associations held in memory.",
+  "ch": 8
+ },
+ {
+  "id": "brand-equity",
+  "en": "Brand equity",
+  "ar": "قيمة العلامة",
+  "defAr": "القيمة الكلية الناتجة عن الاستثمار التراكمي بتسويق العلامة.",
+  "ref": "chapters/chapter-8-lesson.html#brand-basics",
+  "def": "The total value that accrues to a product as a result of a company's cumulative investments in marketing the brand.",
+  "ch": 8
+ },
+ {
+  "id": "private-label",
+  "en": "Private label",
+  "ar": "العلامة الخاصة (علامة المتجر)",
+  "aka": [
+   "store brands",
+   "own label"
+  ],
+  "defAr": "منتجات باسم المتجر نفسو.",
+  "ref": "chapters/chapter-8-lesson.html#private-label",
+  "def": "The intermediaries' own branded products or 'store brands'; most developed in the UK.",
+  "ch": 8
+ },
+ {
+  "id": "co-branding",
+  "en": "Co-branding",
+  "ar": "العلامة المشتركة",
+  "defAr": "علامتين أو أكتر سوا عالكيس أو الإعلان.",
+  "ref": "chapters/chapter-8-lesson.html#co-branding",
+  "def": "A variation on combination branding in which two or more company or product brands are featured prominently on packaging or in advertising.",
+  "ch": 8
+ },
+ {
+  "id": "single-brand",
+  "en": "Single brand",
+  "ar": "العلامة الواحدة",
+  "defAr": "علامة وحدة لكل المنتجات بالسوق.",
+  "ref": "chapters/chapter-8-lesson.html#single-multi",
+  "def": "A single or family brand helps convince consumers each product has the same quality; the brand gets full attention for maximum impact.",
+  "ch": 8
+ },
+ {
+  "id": "multiple-brands",
+  "en": "Multiple brands",
+  "ar": "علامات متعددة",
+  "defAr": "أكتر من علامة لشرائح مختلفة بنفس السوق.",
+  "ref": "chapters/chapter-8-lesson.html#single-multi",
+  "def": "Several brands in a single market for different segments (e.g., the watch industry: Bulova, Accutron, Caravelle).",
+  "ch": 8
+ },
+ {
+  "id": "global-brand",
+  "en": "Global brand",
+  "ar": "العلامة العالمية",
+  "defAr": "نفس العلامة بكل الأسواق.",
+  "ref": "chapters/chapter-8-lesson.html#local-global",
+  "def": "Appropriate when a product has a good reputation or is known for quality; the brand name can be extended to other products.",
+  "ch": 8
+ },
+ {
+  "id": "brand-extension",
+  "en": "Brand extensions",
+  "ar": "توسيع العلامة",
+  "defAr": "استعمال اسم قوي كمظلة لمنتجات جديدة.",
+  "ref": "chapters/chapter-8-lesson.html#local-global",
+  "def": "Using an established brand name as an umbrella when entering new businesses or new product categories (e.g., the Virgin Group).",
+  "ch": 8
+ },
+ {
+  "id": "coo",
+  "en": "Country-of-origin effect",
+  "ar": "أثر بلد المنشأ",
+  "defAr": "نظرة الناس للبلد بتنتقل لمنتجاتو.",
+  "ref": "chapters/chapter-8-lesson.html#coo",
+  "def": "Perceptions about particular countries extend to products from those countries; they become part of a brand's image and contribute to brand equity.",
+  "ch": 8
  }
 ];

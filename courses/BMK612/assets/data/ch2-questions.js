@@ -938,20 +938,6 @@ const CH2_POOL = [
   }
  },
  {
-  "origin": "bank",
-  "type": "tf",
-  "question": "In most countries, black is the color of mourning.",
-  "answer": false,
-  "explanation": "❌ خطأ حسب الكتاب: الأسود لون الحداد بأمريكا وأوروبا، بس بالصين والهند وأغلب الشرق الأقصى اللون هو <b>الأبيض</b>. فما فينا نعمّم.",
-  "ref": {
-   "url": "chapters/chapter-2-lesson.html#colors",
-   "label": "Colors"
-  },
-  "ar": {
-   "q": "بأغلب الدول، الأسود لون الحداد."
-  }
- },
- {
   "origin": "gen",
   "type": "tf",
   "question": "Music exemplifies the 'think global, act local' theme, so marketers must understand what music style is appropriate in a given market.",
@@ -996,12 +982,12 @@ const CH2_POOL = [
   "type": "mcq",
   "question": "______ is the most obvious and easily identifiable difference between cultures, and it reflects the nature and values of a particular culture.",
   "options": [
-   "Religion",
    "Aesthetics",
    "Language",
-   "Education"
+   "Education",
+   "Religion"
   ],
-  "answerIndex": 2,
+  "answerIndex": 1,
   "explanation": "✅ Language.",
   "ref": {
    "url": "chapters/chapter-2-lesson.html#language",
@@ -1010,10 +996,10 @@ const CH2_POOL = [
   "ar": {
    "q": "______ أوضح وأسهل فرق بين الثقافات، وبتعكس طبيعة الثقافة وقيمها.",
    "o": {
-    "Religion": "الدين",
     "Aesthetics": "الجماليات",
     "Language": "اللغة",
-    "Education": "التعليم"
+    "Education": "التعليم",
+    "Religion": "الدين"
    }
   }
  },
@@ -1078,12 +1064,12 @@ const CH2_POOL = [
   "type": "mcq",
   "question": "______ tend to value time highly because 'time is money', and feel things need to be settled as soon as possible.",
   "options": [
-   "Americans",
    "Russians",
    "Asians",
-   "Chinese"
+   "Chinese",
+   "Americans"
   ],
-  "answerIndex": 0,
+  "answerIndex": 3,
   "explanation": "✅ Americans.",
   "ref": {
    "url": "chapters/chapter-2-lesson.html#nv-time",
@@ -1092,10 +1078,10 @@ const CH2_POOL = [
   "ar": {
    "q": "______ بيقدّروا الوقت كتير لأنو «الوقت مصاري»، وبدهن يخلّصوا كل شي بأسرع وقت.",
    "o": {
-    "Americans": "الأمريكان",
     "Russians": "الروس",
     "Asians": "الآسيويين",
-    "Chinese": "الصينيين"
+    "Chinese": "الصينيين",
+    "Americans": "الأمريكان"
    }
   }
  },
@@ -1202,12 +1188,12 @@ const CH2_POOL = [
   "type": "mcq",
   "question": "Which people prefer substantial conversational distance and no physical contact?",
   "options": [
-   "Poles",
    "Latin Americans",
    "Asians",
-   "Americans"
+   "Americans",
+   "Poles"
   ],
-  "answerIndex": 2,
+  "answerIndex": 1,
   "explanation": "✅ Asians.",
   "ref": {
    "url": "chapters/chapter-2-lesson.html#nv-space",
@@ -1216,10 +1202,10 @@ const CH2_POOL = [
   "ar": {
    "q": "مين بيفضّلوا مسافة كبيرة بالحديث وبلا لمس؟",
    "o": {
-    "Poles": "البولنديين",
     "Latin Americans": "أهل أمريكا اللاتينية",
     "Asians": "الآسيويين",
-    "Americans": "الأمريكان"
+    "Americans": "الأمريكان",
+    "Poles": "البولنديين"
    }
   }
  },
@@ -1228,12 +1214,12 @@ const CH2_POOL = [
   "type": "mcq",
   "question": "In a ______, messages are explicit and specific and the words carry most of the communication power.",
   "options": [
-   "low-context culture",
    "high power distance culture",
    "high-context culture",
-   "collectivist culture"
+   "collectivist culture",
+   "low-context culture"
   ],
-  "answerIndex": 0,
+  "answerIndex": 3,
   "explanation": "✅ low-context culture.",
   "ref": {
    "url": "chapters/chapter-2-lesson.html#context",
@@ -1242,10 +1228,10 @@ const CH2_POOL = [
   "ar": {
    "q": "بـ______ الرسائل صريحة ومحددة والكلمات بتحمل أغلب قوة التواصل.",
    "o": {
-    "low-context culture": "ثقافة منخفضة السياق",
     "high power distance culture": "ثقافة بمسافة سلطة عالية",
     "high-context culture": "ثقافة عالية السياق",
-    "collectivist culture": "ثقافة جماعية"
+    "collectivist culture": "ثقافة جماعية",
+    "low-context culture": "ثقافة منخفضة السياق"
    }
   }
  },
@@ -1254,12 +1240,12 @@ const CH2_POOL = [
   "type": "mcq",
   "question": "In which culture are non-verbal cues and the speaker's body language less important in interpreting meaning?",
   "options": [
-   "High-context culture",
    "Collectivist culture",
    "Feminine culture",
-   "Low-context culture"
+   "Low-context culture",
+   "High-context culture"
   ],
-  "answerIndex": 3,
+  "answerIndex": 2,
   "explanation": "✅ Low-context.",
   "ref": {
    "url": "chapters/chapter-2-lesson.html#context",
@@ -1268,10 +1254,10 @@ const CH2_POOL = [
   "ar": {
    "q": "بأي ثقافة الإشارات غير المنطوقة ولغة الجسد أقل أهمية بفهم المعنى؟",
    "o": {
-    "High-context culture": "عالية السياق",
     "Collectivist culture": "جماعية",
     "Feminine culture": "أنثوية",
-    "Low-context culture": "منخفضة السياق"
+    "Low-context culture": "منخفضة السياق",
+    "High-context culture": "عالية السياق"
    }
   }
  },
@@ -1280,12 +1266,12 @@ const CH2_POOL = [
   "type": "mcq",
   "question": "In which culture is less information contained in the verbal part of a message?",
   "options": [
-   "Collectivist culture",
    "High-context culture",
    "Social distance",
-   "Low-context culture"
+   "Low-context culture",
+   "Collectivist culture"
   ],
-  "answerIndex": 1,
+  "answerIndex": 0,
   "explanation": "✅ High-context. (📖 سؤال الكتاب 4، ص 48؛ الجواب ص 41)",
   "ref": {
    "url": "chapters/chapter-2-lesson.html#context",
@@ -1294,10 +1280,10 @@ const CH2_POOL = [
   "ar": {
    "q": "بأي ثقافة المعلومات بالجزء المنطوق من الرسالة أقل؟",
    "o": {
-    "Collectivist culture": "الجماعية",
     "High-context culture": "عالية السياق",
     "Social distance": "المسافة الاجتماعية",
-    "Low-context culture": "منخفضة السياق"
+    "Low-context culture": "منخفضة السياق",
+    "Collectivist culture": "الجماعية"
    }
   },
   "book": 4
@@ -1335,12 +1321,12 @@ const CH2_POOL = [
   "type": "mcq",
   "question": "Which dimension reflects the degree to which individuals in a society are integrated into groups?",
   "options": [
-   "Individualism / collectivism",
    "Masculinity",
    "Power distance",
-   "Uncertainty avoidance"
+   "Uncertainty avoidance",
+   "Individualism / collectivism"
   ],
-  "answerIndex": 0,
+  "answerIndex": 3,
   "explanation": "✅ Individualism/collectivism.",
   "ref": {
    "url": "chapters/chapter-2-lesson.html#hof-ind",
@@ -1349,10 +1335,10 @@ const CH2_POOL = [
   "ar": {
    "q": "أي بعد بيعكس قديش الأفراد بالمجتمع مندمجين بمجموعات؟",
    "o": {
-    "Individualism / collectivism": "الفردية / الجماعية",
     "Masculinity": "الذكورية",
     "Power distance": "مسافة السلطة",
-    "Uncertainty avoidance": "تجنّب عدم التأكد"
+    "Uncertainty avoidance": "تجنّب عدم التأكد",
+    "Individualism / collectivism": "الفردية / الجماعية"
    }
   }
  },
@@ -1361,12 +1347,12 @@ const CH2_POOL = [
   "type": "mcq",
   "question": "In ______, each member of society is primarily concerned with his or her own interests and those of the immediate family, as in the US and Europe.",
   "options": [
-   "high-context cultures",
    "feminine cultures",
    "individualist cultures",
-   "collectivist cultures"
+   "collectivist cultures",
+   "high-context cultures"
   ],
-  "answerIndex": 2,
+  "answerIndex": 1,
   "explanation": "✅ individualist cultures.",
   "ref": {
    "url": "chapters/chapter-2-lesson.html#hof-ind",
@@ -1375,10 +1361,10 @@ const CH2_POOL = [
   "ar": {
    "q": "بـ______ كل واحد همّو مصالحو ومصالح عيلتو القريبة، متل أمريكا وأوروبا.",
    "o": {
-    "high-context cultures": "الثقافات عالية السياق",
     "feminine cultures": "الثقافات الأنثوية",
     "individualist cultures": "الثقافات الفردية",
-    "collectivist cultures": "الثقافات الجماعية"
+    "collectivist cultures": "الثقافات الجماعية",
+    "high-context cultures": "الثقافات عالية السياق"
    }
   }
  },
@@ -1387,12 +1373,12 @@ const CH2_POOL = [
   "type": "mcq",
   "question": "In ______, all of society's members are integrated into cohesive in-groups, as in Japan and other Asian countries.",
   "options": [
-   "collectivist cultures",
    "low-context cultures",
    "masculine cultures",
-   "individualist cultures"
+   "individualist cultures",
+   "collectivist cultures"
   ],
-  "answerIndex": 0,
+  "answerIndex": 3,
   "explanation": "✅ collectivist cultures.",
   "ref": {
    "url": "chapters/chapter-2-lesson.html#hof-ind",
@@ -1401,10 +1387,10 @@ const CH2_POOL = [
   "ar": {
    "q": "بـ______ كل أفراد المجتمع مندمجين بمجموعات متماسكة، متل اليابان وآسيا.",
    "o": {
-    "collectivist cultures": "الثقافات الجماعية",
     "low-context cultures": "الثقافات منخفضة السياق",
     "masculine cultures": "الثقافات الذكورية",
-    "individualist cultures": "الثقافات الفردية"
+    "individualist cultures": "الثقافات الفردية",
+    "collectivist cultures": "الثقافات الجماعية"
    }
   }
  },
@@ -1413,12 +1399,12 @@ const CH2_POOL = [
   "type": "mcq",
   "question": "It refers to the degree of inequality among people that is viewed as being acceptable.",
   "options": [
-   "Risk averse",
    "Power distance",
    "Uncertainty avoidance",
-   "Behavior"
+   "Behavior",
+   "Risk averse"
   ],
-  "answerIndex": 1,
+  "answerIndex": 0,
   "explanation": "✅ Power distance. (📖 سؤال الكتاب 3، ص 48؛ الجواب ص 42؛ وطلع بالدورات)",
   "ref": {
    "url": "chapters/chapter-2-lesson.html#hof-pd",
@@ -1427,10 +1413,10 @@ const CH2_POOL = [
   "ar": {
    "q": "بيشير لدرجة عدم المساواة بين الناس اللي بتعتبر مقبولة.",
    "o": {
-    "Risk averse": "تجنّب المخاطرة",
     "Power distance": "مسافة السلطة",
     "Uncertainty avoidance": "تجنّب عدم التأكد",
-    "Behavior": "السلوك"
+    "Behavior": "السلوك",
+    "Risk averse": "تجنّب المخاطرة"
    }
   },
   "book": 3
@@ -1468,12 +1454,12 @@ const CH2_POOL = [
   "type": "mcq",
   "question": "In low uncertainty avoidance cultures, people tend to be more easygoing, innovative and entrepreneurial. Examples are:",
   "options": [
-   "Poland",
    "Russia",
    "Argentina",
-   "China and Malaysia"
+   "China and Malaysia",
+   "Poland"
   ],
-  "answerIndex": 3,
+  "answerIndex": 2,
   "explanation": "✅ China and Malaysia. أما بولندا وروسيا والأرجنتين فعالية.",
   "ref": {
    "url": "chapters/chapter-2-lesson.html#hof-ua",
@@ -1482,10 +1468,10 @@ const CH2_POOL = [
   "ar": {
    "q": "بثقافات تجنّب عدم التأكد المنخفض، الناس مرتاحين ومبدعين ورياديين. أمثلة:",
    "o": {
-    "Poland": "بولندا",
     "Russia": "روسيا",
     "Argentina": "الأرجنتين",
-    "China and Malaysia": "الصين وماليزيا"
+    "China and Malaysia": "الصين وماليزيا",
+    "Poland": "بولندا"
    }
   }
  },
@@ -1522,12 +1508,12 @@ const CH2_POOL = [
   "type": "mcq",
   "question": "Cultures that favor solidarity, preserving the environment and quality of life are classified as 'feminine'. Examples are:",
   "options": [
-   "China and Japan",
    "the USA and the UK",
    "Hungary and Australia",
-   "Spain, Taiwan, the Netherlands and the Scandinavian countries"
+   "Spain, Taiwan, the Netherlands and the Scandinavian countries",
+   "China and Japan"
   ],
-  "answerIndex": 3,
+  "answerIndex": 2,
   "explanation": "✅ Spain, Taiwan, the Netherlands and Scandinavia. وهنغاريا وأستراليا ذكورية.",
   "ref": {
    "url": "chapters/chapter-2-lesson.html#hof-mas",
@@ -1536,10 +1522,10 @@ const CH2_POOL = [
   "ar": {
    "q": "الثقافات اللي بتفضّل التضامن والبيئة وجودة الحياة بتنصنّف «أنثوية». أمثلة:",
    "o": {
-    "China and Japan": "الصين واليابان",
     "the USA and the UK": "أمريكا وبريطانيا",
     "Hungary and Australia": "هنغاريا وأستراليا",
-    "Spain, Taiwan, the Netherlands and the Scandinavian countries": "إسبانيا وتايوان وهولندا والدول الإسكندنافية"
+    "Spain, Taiwan, the Netherlands and the Scandinavian countries": "إسبانيا وتايوان وهولندا والدول الإسكندنافية",
+    "China and Japan": "الصين واليابان"
    }
   }
  },
@@ -1548,12 +1534,12 @@ const CH2_POOL = [
   "type": "mcq",
   "question": "People in ______ societies are oriented primarily on the present and the future, focusing on means to prepare for the future.",
   "options": [
-   "long-term-oriented",
    "short-term-oriented",
    "collectivist",
-   "high-context"
+   "high-context",
+   "long-term-oriented"
   ],
-  "answerIndex": 0,
+  "answerIndex": 3,
   "explanation": "✅ long-term-oriented.",
   "ref": {
    "url": "chapters/chapter-2-lesson.html#hof-lto",
@@ -1562,10 +1548,10 @@ const CH2_POOL = [
   "ar": {
    "q": "الناس بالمجتمعات ______ موجّهين للحاضر والمستقبل، وبيحضّروا للمستقبل.",
    "o": {
-    "long-term-oriented": "طويلة الأمد",
     "short-term-oriented": "قصيرة الأمد",
     "collectivist": "الجماعية",
-    "high-context": "عالية السياق"
+    "high-context": "عالية السياق",
+    "long-term-oriented": "طويلة الأمد"
    }
   }
  },
@@ -1574,12 +1560,12 @@ const CH2_POOL = [
   "type": "mcq",
   "question": "Members of ______ cultures value the past, prefer time-honored traditions, are wary of change and save little for the future.",
   "options": [
-   "low power distance",
    "short-term-oriented",
    "long-term-oriented",
-   "individualist"
+   "individualist",
+   "low power distance"
   ],
-  "answerIndex": 1,
+  "answerIndex": 0,
   "explanation": "✅ short-term-oriented.",
   "ref": {
    "url": "chapters/chapter-2-lesson.html#hof-lto",
@@ -1588,10 +1574,10 @@ const CH2_POOL = [
   "ar": {
    "q": "أفراد الثقافات ______ بيقدّروا الماضي والتقاليد، وبيحذروا من التغيير، وبيدّخروا قليل.",
    "o": {
-    "low power distance": "بمسافة سلطة منخفضة",
     "short-term-oriented": "قصيرة الأمد",
     "long-term-oriented": "طويلة الأمد",
-    "individualist": "الفردية"
+    "individualist": "الفردية",
+    "low power distance": "بمسافة سلطة منخفضة"
    }
   }
  },
@@ -1642,12 +1628,12 @@ const CH2_POOL = [
   "type": "mcq",
   "question": "People's unconscious tendency to resort to their own cultural experience and value systems to interpret a given business situation is called:",
   "options": [
-   "Attitudes",
    "SRC",
    "Masculinity",
-   "Values"
+   "Values",
+   "Attitudes"
   ],
-  "answerIndex": 1,
+  "answerIndex": 0,
   "explanation": "✅ SRC.",
   "ref": {
    "url": "chapters/chapter-2-lesson.html#src",
@@ -1656,10 +1642,10 @@ const CH2_POOL = [
   "ar": {
    "q": "ميل الناس اللاواعي للرجوع لتجربتهم الثقافية وقيمهم لتفسير موقف عمل معيّن اسمو:",
    "o": {
-    "Attitudes": "المواقف",
     "SRC": "معيار المرجعية الذاتية",
     "Masculinity": "الذكورية",
-    "Values": "القيم"
+    "Values": "القيم",
+    "Attitudes": "المواقف"
    }
   }
  },
@@ -1696,12 +1682,12 @@ const CH2_POOL = [
   "type": "mcq",
   "question": "The mental stages from the first knowledge of an innovation to product adoption or purchase are called:",
   "options": [
-   "the adoption process",
    "diffusion barriers",
    "characteristics of innovations",
-   "adopter categories"
+   "adopter categories",
+   "the adoption process"
   ],
-  "answerIndex": 0,
+  "answerIndex": 3,
   "explanation": "✅ the adoption process.",
   "ref": {
    "url": "chapters/chapter-2-lesson.html#adoption",
@@ -1710,10 +1696,10 @@ const CH2_POOL = [
   "ar": {
    "q": "المراحل الذهنية من أول معرفة بالابتكار لحد تبنيه أو شرائه اسمها:",
    "o": {
-    "the adoption process": "عملية التبنّي",
     "diffusion barriers": "حواجز الانتشار",
     "characteristics of innovations": "خصائص الابتكار",
-    "adopter categories": "فئات المتبنّين"
+    "adopter categories": "فئات المتبنّين",
+    "the adoption process": "عملية التبنّي"
    }
   }
  },
@@ -1722,12 +1708,12 @@ const CH2_POOL = [
   "type": "mcq",
   "question": "What is the correct order of the adoption process?",
   "options": [
-   "Awareness → Interest → Evaluation → Trial → Adoption",
    "Interest → Awareness → Trial → Evaluation → Adoption",
    "Awareness → Evaluation → Interest → Adoption → Trial",
-   "Trial → Awareness → Interest → Evaluation → Adoption"
+   "Trial → Awareness → Interest → Evaluation → Adoption",
+   "Awareness → Interest → Evaluation → Trial → Adoption"
   ],
-  "answerIndex": 0,
+  "answerIndex": 3,
   "explanation": "✅ Awareness → Interest → Evaluation → Trial → Adoption.",
   "ref": {
    "url": "chapters/chapter-2-lesson.html#adoption",
@@ -1736,10 +1722,10 @@ const CH2_POOL = [
   "ar": {
    "q": "شو الترتيب الصح لعملية التبنّي؟",
    "o": {
-    "Awareness → Interest → Evaluation → Trial → Adoption": "إدراك ← اهتمام ← تقييم ← تجربة ← تبنّي",
     "Interest → Awareness → Trial → Evaluation → Adoption": "اهتمام ← إدراك ← تجربة ← تقييم ← تبنّي",
     "Awareness → Evaluation → Interest → Adoption → Trial": "إدراك ← تقييم ← اهتمام ← تبنّي ← تجربة",
-    "Trial → Awareness → Interest → Evaluation → Adoption": "تجربة ← إدراك ← اهتمام ← تقييم ← تبنّي"
+    "Trial → Awareness → Interest → Evaluation → Adoption": "تجربة ← إدراك ← اهتمام ← تقييم ← تبنّي",
+    "Awareness → Interest → Evaluation → Trial → Adoption": "إدراك ← اهتمام ← تقييم ← تجربة ← تبنّي"
    }
   }
  },
@@ -1774,12 +1760,12 @@ const CH2_POOL = [
   "type": "mcq",
   "question": "How easy it is to try a product on a limited basis without great expense is called:",
   "options": [
-   "Complexity",
    "Divisibility",
    "Compatibility",
-   "Communicability"
+   "Communicability",
+   "Complexity"
   ],
-  "answerIndex": 1,
+  "answerIndex": 0,
   "explanation": "✅ Divisibility.",
   "ref": {
    "url": "chapters/chapter-2-lesson.html#innov-char",
@@ -1788,10 +1774,10 @@ const CH2_POOL = [
   "ar": {
    "q": "قديش سهل تجرّب المنتج بشكل محدود بلا كلفة كبيرة اسمو:",
    "o": {
-    "Complexity": "التعقيد",
     "Divisibility": "قابلية التجزئة",
     "Compatibility": "التوافق",
-    "Communicability": "قابلية التواصل"
+    "Communicability": "قابلية التواصل",
+    "Complexity": "التعقيد"
    }
   }
  },
@@ -1800,12 +1786,12 @@ const CH2_POOL = [
   "type": "mcq",
   "question": "______ are classifications of individuals in a market on the basis of innovativeness.",
   "options": [
-   "Characteristics of innovations",
    "Adopter categories",
    "The adoption process",
-   "Hofstede dimensions"
+   "Hofstede dimensions",
+   "Characteristics of innovations"
   ],
-  "answerIndex": 1,
+  "answerIndex": 0,
   "explanation": "✅ Adopter categories.",
   "ref": {
    "url": "chapters/chapter-2-lesson.html#adopters",
@@ -1814,10 +1800,10 @@ const CH2_POOL = [
   "ar": {
    "q": "______ تصنيفات الأفراد بالسوق حسب قابليتهم للابتكار.",
    "o": {
-    "Characteristics of innovations": "خصائص الابتكار",
     "Adopter categories": "فئات المتبنّين",
     "The adoption process": "عملية التبنّي",
-    "Hofstede dimensions": "أبعاد هوفستيد"
+    "Hofstede dimensions": "أبعاد هوفستيد",
+    "Characteristics of innovations": "خصائص الابتكار"
    }
   }
  },
@@ -1826,12 +1812,12 @@ const CH2_POOL = [
   "type": "mcq",
   "question": "The first 2.5 percent to purchase a product are:",
   "options": [
-   "late majority",
    "innovators",
    "early adopters",
-   "laggards"
+   "laggards",
+   "late majority"
   ],
-  "answerIndex": 1,
+  "answerIndex": 0,
   "explanation": "✅ innovators. (📖 سؤال الكتاب 2، ص 48؛ الجواب ص 45)",
   "ref": {
    "url": "chapters/chapter-2-lesson.html#adopters",
@@ -1840,10 +1826,10 @@ const CH2_POOL = [
   "ar": {
    "q": "أول 2.5% بيشتروا المنتج هنّي:",
    "o": {
-    "late majority": "الأغلبية المتأخرة",
     "innovators": "المبتكرين",
     "early adopters": "المتبنّين الأوائل",
-    "laggards": "المتأخرين"
+    "laggards": "المتأخرين",
+    "late majority": "الأغلبية المتأخرة"
    }
   },
   "book": 2
@@ -1853,12 +1839,12 @@ const CH2_POOL = [
   "type": "mcq",
   "question": "The next 13.5 percent to purchase a product are:",
   "options": [
-   "early adopters",
    "late majority",
    "laggards",
-   "innovators"
+   "innovators",
+   "early adopters"
   ],
-  "answerIndex": 0,
+  "answerIndex": 3,
   "explanation": "✅ early adopters.",
   "ref": {
    "url": "chapters/chapter-2-lesson.html#adopters",
@@ -1867,10 +1853,10 @@ const CH2_POOL = [
   "ar": {
    "q": "الـ13.5% اللي بعدهن هنّي:",
    "o": {
-    "early adopters": "المتبنّين الأوائل",
     "late majority": "الأغلبية المتأخرة",
     "laggards": "المتأخرين",
-    "innovators": "المبتكرين"
+    "innovators": "المبتكرين",
+    "early adopters": "المتبنّين الأوائل"
    }
   }
  },
@@ -1879,12 +1865,12 @@ const CH2_POOL = [
   "type": "mcq",
   "question": "The final 16 percent to purchase a product are:",
   "options": [
-   "early adopters",
    "laggards",
    "late majority",
-   "innovators"
+   "innovators",
+   "early adopters"
   ],
-  "answerIndex": 1,
+  "answerIndex": 0,
   "explanation": "✅ laggards.",
   "ref": {
    "url": "chapters/chapter-2-lesson.html#adopters",
@@ -1893,10 +1879,10 @@ const CH2_POOL = [
   "ar": {
    "q": "آخر 16% بيشتروا المنتج هنّي:",
    "o": {
-    "early adopters": "المتبنّين الأوائل",
     "laggards": "المتأخرين",
     "late majority": "الأغلبية المتأخرة",
-    "innovators": "المبتكرين"
+    "innovators": "المبتكرين",
+    "early adopters": "المتبنّين الأوائل"
    }
   }
  }

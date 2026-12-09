@@ -246,3 +246,12 @@ ul.mini li{ margin-bottom:4px; }
 .adopt-bar{ display:flex; border-radius:12px; overflow:hidden; margin:10px 0; font-size:.72rem; font-weight:700; text-align:center; color:#fff; }
 .adopt-bar span{ padding:8px 2px; min-width:58px; line-height:1.4; }
 .adopt-bar span:nth-child(1){ background:#1F4E79; } .adopt-bar span:nth-child(2){ background:#2C8FD6; } .adopt-bar span:nth-child(3){ background:#14B8A6; } .adopt-bar span:nth-child(4){ background:#F4A62A; } .adopt-bar span:nth-child(5){ background:#D7263D; }
+/* ---------- الفصل 6: ميزان مخاطرة الدفع ---------- */
+.pm-range{ width:100%; accent-color:#1F4E79; margin-top:6px; direction:ltr; }
+.pm-ticks{ display:flex; justify-content:space-between; font-size:.74rem; font-weight:700; color:var(--muted); margin-bottom:10px; }
+.pm-card{ background:#F7F9FC; border-radius:12px; padding:12px 14px; }
+.pm-name{ font-weight:900; color:#1F4E79; font-size:1.05rem; margin-bottom:8px; text-align:left; }
+.pm-bar{ display:flex; height:34px; border-radius:10px; overflow:hidden; margin-bottom:10px; font-size:.75rem; font-weight:800; color:#fff; direction:rtl; }
+.pm-bar span{ display:flex; align-items:center; justify-content:center; white-space:nowrap; overflow:hidden; transition:width .3s; }
+.pm-bar .ex{ background:#D7263D; } .pm-bar .im{ background:#1F4E79; } .pm-bar .bk{ background:#14B8A6; }
+.pm-quiz{ margin-top:12px; }

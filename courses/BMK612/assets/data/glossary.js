@@ -1138,5 +1138,314 @@ const GLOSSARY = [
   "ref": "chapters/chapter-4-lesson.html#analysis",
   "def": "Groups variables into clusters that maximize within-group similarities and between-group differences; well suited to international research.",
   "ch": 4
+ },
+ {
+  "id": "export-selling",
+  "en": "Export selling",
+  "ar": "البيع التصديري",
+  "defAr": "نفس المنتج والسعر والترويج، بس البلد تغيّر.",
+  "ref": "chapters/chapter-6-lesson.html#exp-sell",
+  "def": "Does not involve tailoring the product, the price, or the promotional material to suit global markets; the only mix element that differs is the 'place'.",
+  "ch": 6
+ },
+ {
+  "id": "export-marketing",
+  "en": "Export marketing",
+  "ar": "التسويق التصديري",
+  "defAr": "تسويق متكامل للزبون الدولي مع فهم بيئتو.",
+  "ref": "chapters/chapter-6-lesson.html#exp-sell",
+  "def": "The integrated marketing of goods and services destined for customers in international markets; targets the customer in the context of the total market environment.",
+  "ch": 6
+ },
+ {
+  "id": "subsidies",
+  "en": "Subsidies",
+  "ar": "الإعانات (الدعم)",
+  "defAr": "دعم مالي للمنتجين بيشوّه التجارة.",
+  "ref": "chapters/chapter-6-lesson.html#gov-support",
+  "def": "Direct or indirect financial contributions or incentives that benefit producers; can severely distort trade patterns.",
+  "ch": 6
+ },
+ {
+  "id": "fsc",
+  "en": "Foreign sales corporation (FSC)",
+  "ar": "شركة المبيعات الأجنبية",
+  "aka": [
+   "FSC"
+  ],
+  "defAr": "حافز ضريبي أمريكي: استثناء 15% من أرباح التصدير.",
+  "ref": "chapters/chapter-6-lesson.html#gov-support",
+  "def": "The major U.S. tax incentive: American exporters could obtain a 15 percent exclusion on earnings from international sales.",
+  "ch": 6
+ },
+ {
+  "id": "ftz",
+  "en": "Free trade zones (FTZ)",
+  "ar": "المناطق الحرة",
+  "aka": [
+   "FTZ",
+   "special economic zones",
+   "SEZ"
+  ],
+  "defAr": "مناطق بإجراءات جمركية أسهل وقوانين مرنة.",
+  "ref": "chapters/chapter-6-lesson.html#gov-support",
+  "def": "Geographic entities (also SEZ) offering simplified customs procedures, operational flexibility, and relaxed regulations.",
+  "ch": 6
+ },
+ {
+  "id": "tariffs6",
+  "en": "Tariffs (three Rs)",
+  "ar": "الرسوم الجمركية",
+  "defAr": "قواعد وجداول رسوم وأنظمة.",
+  "ref": "chapters/chapter-6-lesson.html#gov-discourage",
+  "def": "The 'three Rs' of global business: rules, rate schedules (duties), and regulations of individual countries.",
+  "ch": 6
+ },
+ {
+  "id": "duties",
+  "en": "Duties",
+  "ar": "الرسوم",
+  "defAr": "ضرايب بتعاقب الناس على اختيارات الحكومة ما بتحبها.",
+  "ref": "chapters/chapter-6-lesson.html#gov-discourage",
+  "def": "Listed in the schedule of rates; 'taxes that punish individuals for making choices of which their governments disapprove'.",
+  "ch": 6
+ },
+ {
+  "id": "ntb",
+  "en": "Nontariff barrier (NTB)",
+  "ar": "الحاجز غير الجمركي",
+  "aka": [
+   "NTB",
+   "nontariff barriers"
+  ],
+  "defAr": "أي عائق غير الجمارك (حواجز مخفية).",
+  "ref": "chapters/chapter-6-lesson.html#gov-discourage",
+  "def": "Any measure other than a tariff that is a deterrent or obstacle to the sale of products in a foreign market; hidden trade barriers.",
+  "ch": 6
+ },
+ {
+  "id": "quota6",
+  "en": "Quota (import limit)",
+  "ar": "الحصة",
+  "defAr": "حد للكمية أو القيمة المستوردة.",
+  "ref": "chapters/chapter-6-lesson.html#gov-discourage",
+  "def": "A government-imposed limit on the number of units or total value of a product that can be imported; designed to protect domestic producers.",
+  "ch": 6
+ },
+ {
+  "id": "indirect-export",
+  "en": "Indirect exporting",
+  "ar": "التصدير غير المباشر",
+  "defAr": "وسيط بنفس بلدك، والصفقة كأنها محلية.",
+  "ref": "chapters/chapter-6-lesson.html#indirect",
+  "def": "The manufacturer uses independent export intermediaries in its own country; no direct contact with international customers; treated as a domestic transaction.",
+  "ch": 6
+ },
+ {
+  "id": "export-merchant",
+  "en": "Export merchants",
+  "ar": "التجار المصدّرون",
+  "defAr": "بيشتروا وبيبيعوا لحسابن، والمنتج بيخسر التحكم.",
+  "ref": "chapters/chapter-6-lesson.html#indirect",
+  "def": "Buy and sell on their own accounts and assume all responsibilities of exporting; the manufacturer loses control.",
+  "ch": 6
+ },
+ {
+  "id": "ech",
+  "en": "Export commission house (ECH)",
+  "ar": "بيت العمولة التصديري",
+  "aka": [
+   "ECH"
+  ],
+  "defAr": "ممثل المشترين الأجانب ببلد المصدّر.",
+  "ref": "chapters/chapter-6-lesson.html#indirect",
+  "def": "A representative of foreign buyers located in the exporter's home country; identifies sellers and negotiates prices; assumes no financial risk.",
+  "ch": 6
+ },
+ {
+  "id": "broker",
+  "en": "Export/import broker",
+  "ar": "سمسار التصدير/الاستيراد",
+  "defAr": "بيجمع البايع والشاري مقابل أجرة، وما بيلمس البضاعة.",
+  "ref": "chapters/chapter-6-lesson.html#indirect",
+  "def": "A specialist in the contractual function; does not handle the products; brings buyer and seller together for a fee; takes no title and no financial responsibility.",
+  "ch": 6
+ },
+ {
+  "id": "emc",
+  "en": "Export management company (EMC)",
+  "ar": "شركة إدارة التصدير",
+  "aka": [
+   "EMC"
+  ],
+  "defAr": "قسم تصدير خارجي لعدة مصنّعين مش متنافسين.",
+  "ref": "chapters/chapter-6-lesson.html#indirect",
+  "def": "An independent intermediary acting as the export department for two or more non-competing manufacturers; usually operates in the name of its principals.",
+  "ch": 6
+ },
+ {
+  "id": "mea",
+  "en": "Manufacturer's export agent (MEA)",
+  "ar": "وكيل التصدير للمصنّع",
+  "aka": [
+   "MEA"
+  ],
+  "defAr": "باسمو هوّ، عمولة ثابتة، وما بيشتري ويبيع.",
+  "ref": "chapters/chapter-6-lesson.html#indirect",
+  "def": "Retains its own identity by operating in its own name; paid a straight commission; does not engage in buy-and-sell arrangements.",
+  "ch": 6
+ },
+ {
+  "id": "coop-exporter",
+  "en": "Cooperative exporter",
+  "ar": "المصدّر التعاوني",
+  "aka": [
+   "mother hen",
+   "piggyback exporter",
+   "export vendor"
+  ],
+  "defAr": "قسم تصدير لشركة بيبيع منتجات شركات تانية.",
+  "ref": "chapters/chapter-6-lesson.html#indirect",
+  "def": "Also called a mother hen, piggyback exporter, or export vendor: the export organization of a manufacturer retained by other manufacturers to sell their products abroad.",
+  "ch": 6
+ },
+ {
+  "id": "direct-export",
+  "en": "Direct exporting",
+  "ar": "التصدير المباشر",
+  "defAr": "بتبيع مباشرة للمستورد برّا.",
+  "ref": "chapters/chapter-6-lesson.html#direct",
+  "def": "A manufacturer or exporter sells directly to an importer or buyer located in a foreign market.",
+  "ch": 6
+ },
+ {
+  "id": "export-dept",
+  "en": "Export department",
+  "ar": "قسم التصدير",
+  "defAr": "قسم مستقل عن الشغل المحلي.",
+  "ref": "chapters/chapter-6-lesson.html#direct",
+  "def": "Largely self-contained and operates independently of domestic operations; structured by function, geography, product, or customer.",
+  "ch": 6
+ },
+ {
+  "id": "export-sub",
+  "en": "Export sales subsidiary",
+  "ar": "شركة مبيعات تصديرية تابعة",
+  "defAr": "كيان قانوني منفصل بيشتري من الأم.",
+  "ref": "chapters/chapter-6-lesson.html#direct",
+  "def": "A separate legal entity that must purchase the products from its parent (transfer pricing); an independent profit center.",
+  "ch": 6
+ },
+ {
+  "id": "sales-branch",
+  "en": "Foreign sales branch",
+  "ar": "فرع مبيعات خارجي",
+  "defAr": "مو كيان منفصل، بيبيع للجملة والوكلاء.",
+  "ref": "chapters/chapter-6-lesson.html#direct",
+  "def": "Not a separate legal entity; handles sales, distribution and promotion in a market area and sells mainly to wholesalers and dealers.",
+  "ch": 6
+ },
+ {
+  "id": "gray6",
+  "en": "Gray market channels",
+  "ar": "قنوات السوق الرمادية",
+  "defAr": "قنوات ما وافق عليها المصدّر.",
+  "ref": "chapters/chapter-6-lesson.html#gray",
+  "def": "Channels not 'authorized' by the exporter for a particular foreign market.",
+  "ch": 6
+ },
+ {
+  "id": "lc",
+  "en": "Letter of credit (L/C)",
+  "ar": "الاعتماد المستندي",
+  "aka": [
+   "Documentary credit",
+   "L/C"
+  ],
+  "defAr": "البنك بيحط ثقتو المالية مكان المستورد.",
+  "ref": "chapters/chapter-6-lesson.html#pay-lc",
+  "def": "A document stating that a bank has substituted its creditworthiness for that of the importer-buyer.",
+  "ch": 6
+ },
+ {
+  "id": "bill-exchange",
+  "en": "Bill of exchange",
+  "ar": "الكمبيالة",
+  "defAr": "أداة قابلة للتحويل بسهولة.",
+  "ref": "chapters/chapter-6-lesson.html#pay-dc",
+  "def": "A negotiable instrument that is easily transferable from one party to another.",
+  "ch": 6
+ },
+ {
+  "id": "draft",
+  "en": "Draft",
+  "ar": "السند / الحوالة",
+  "defAr": "كل خطر عدم الدفع على المصدّر.",
+  "ref": "chapters/chapter-6-lesson.html#pay-dc",
+  "def": "A payment instrument that transfers all the risk of nonpayment onto the exporter/seller; banks do not bear financial risk.",
+  "ch": 6
+ },
+ {
+  "id": "sight-draft",
+  "en": "Sight draft (D/P)",
+  "ar": "سند الاطلاع",
+  "defAr": "بيدفع لما يشوف السند والمستندات.",
+  "ref": "chapters/chapter-6-lesson.html#pay-dc",
+  "def": "Documents against payment: the importer pays when presented with the draft and the shipping documents.",
+  "ch": 6
+ },
+ {
+  "id": "arrival-draft",
+  "en": "Arrival draft",
+  "ar": "سند الوصول",
+  "defAr": "بيدفع لما تستلم البضاعة.",
+  "ref": "chapters/chapter-6-lesson.html#pay-dc",
+  "def": "A time draft: payment is due when the importer/buyer receives the goods.",
+  "ch": 6
+ },
+ {
+  "id": "date-draft",
+  "en": "Date draft",
+  "ar": "سند بتاريخ",
+  "defAr": "الدفع بتاريخ محدد.",
+  "ref": "chapters/chapter-6-lesson.html#pay-dc",
+  "def": "A time draft that requires payment on a particular date.",
+  "ch": 6
+ },
+ {
+  "id": "cash-advance",
+  "en": "Cash in advance",
+  "ar": "الدفع المسبق",
+  "defAr": "المستورد بيدفع قبل.",
+  "ref": "chapters/chapter-6-lesson.html#pay-cash",
+  "def": "Requested when credit risks abroad are high, exchange restrictions delay funds, or the exporter is unwilling to sell on credit.",
+  "ch": 6
+ },
+ {
+  "id": "open-account",
+  "en": "Open account",
+  "ar": "الحساب المفتوح",
+  "defAr": "الدفع بعد الاستلام، بلا التزام ملموس.",
+  "ref": "chapters/chapter-6-lesson.html#pay-open",
+  "def": "Goods paid for after delivery; prevails when exchange controls are minimal and relations are long-standing; main objection: absence of tangible obligation.",
+  "ch": 6
+ },
+ {
+  "id": "sourcing",
+  "en": "Sourcing decision",
+  "ar": "قرار التوريد",
+  "defAr": "تصنع ولا تشتري؟ ووين؟",
+  "ref": "chapters/chapter-6-lesson.html#sourcing",
+  "def": "Whether a company makes or buys its products, and where it makes or buys them.",
+  "ch": 6
+ },
+ {
+  "id": "outsourcing",
+  "en": "Outsourcing",
+  "ar": "الاستعانة بمصادر خارجية",
+  "defAr": "نقل شغل لشركة تانية لتخفيف الكلفة.",
+  "ref": "chapters/chapter-6-lesson.html#sourcing",
+  "def": "Shifting production jobs or work assignments to another company to cut costs.",
+  "ch": 6
  }
 ];

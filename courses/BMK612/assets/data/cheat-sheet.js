@@ -428,5 +428,122 @@ const CHEAT_SHEETS = [
    "Focus group = <b>qualitative</b>.",
    "Observation = <b>what</b> مو why."
   ]
+ },
+ {
+  "ch": 6,
+  "title": "الاستيراد والتصدير والتوريد",
+  "rows": [
+   {
+    "k": "only 'place' differs",
+    "a": "Export selling"
+   },
+   {
+    "k": "integrated marketing… destined for customers in international markets",
+    "a": "Export marketing"
+   },
+   {
+    "k": "15 percent exclusion",
+    "a": "Foreign sales corporation (FSC)"
+   },
+   {
+    "k": "financial contributions · distort trade",
+    "a": "Subsidies"
+   },
+   {
+    "k": "simplified customs · relaxed regulations",
+    "a": "FTZ / SEZ"
+   },
+   {
+    "k": "three Rs",
+    "a": "Tariffs"
+   },
+   {
+    "k": "taxes that punish individuals",
+    "a": "Duties"
+   },
+   {
+    "k": "limit on number of units or total value",
+    "a": "Quota"
+   },
+   {
+    "k": "compliance difficult and expensive",
+    "a": "Customs procedures"
+   },
+   {
+    "k": "purchase from domestic companies",
+    "a": "Discriminatory procurement policies"
+   },
+   {
+    "k": "antidumping, product size, safety & health",
+    "a": "Restrictive administrative & technical regulations"
+   },
+   {
+    "k": "buy and sell on their own accounts",
+    "a": "Export merchants"
+   },
+   {
+    "k": "representative of foreign buyers · no financial risk",
+    "a": "ECH"
+   },
+   {
+    "k": "brings buyer and seller together · fee · no title",
+    "a": "Export/import broker"
+   },
+   {
+    "k": "export dept for 2+ non-competing manufacturers",
+    "a": "EMC"
+   },
+   {
+    "k": "own name · straight commission · no buy-and-sell",
+    "a": "MEA"
+   },
+   {
+    "k": "mother hen · piggyback",
+    "a": "Cooperative exporter"
+   },
+   {
+    "k": "self-contained · independent of domestic operations",
+    "a": "Export department"
+   },
+   {
+    "k": "not authorized by the exporter",
+    "a": "Gray market"
+   },
+   {
+    "k": "bank substituted its creditworthiness",
+    "a": "Letter of credit"
+   },
+   {
+    "k": "all risk of nonpayment on exporter",
+    "a": "Draft"
+   },
+   {
+    "k": "easily transferable negotiable instrument",
+    "a": "Bill of exchange"
+   },
+   {
+    "k": "when goods received / particular date",
+    "a": "Arrival draft / Date draft"
+   },
+   {
+    "k": "no tangible obligation · long-standing relations",
+    "a": "Open account"
+   },
+   {
+    "k": "shifting jobs to another company to cut costs",
+    "a": "Outsourcing"
+   },
+   {
+    "k": "India $12,000 vs US $80,000",
+    "a": "Factor costs and conditions"
+   }
+  ],
+  "traps": [
+   "MEA <b>does not</b> engage in buy-and-sell.",
+   "خطر الـTriad السياسي <b>quite limited</b>.",
+   "ECH و Broker: <b>no</b> financial risk.",
+   "Draft: الخطر على <b>المصدّر</b>.",
+   "«culture risk» مو من عوامل التوريد."
+  ]
  }
 ];

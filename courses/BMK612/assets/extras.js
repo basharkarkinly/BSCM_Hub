@@ -562,3 +562,52 @@ function renderColorMap(id, colors){
     sw.appendChild(b);
   });
 }
+
+/* ---------- الفصل 6: ميزان مخاطرة طرق الدفع (مين بيتحمّل الخطر؟) ---------- */
+function renderPaymentMeter(id){
+  const root = document.getElementById(id); if(!root) return;
+  const M = [
+    {k:"Cash in advance", ex:5, im:95, when:"لما مخاطر الائتمان عالية، أو قيود الصرف بتأخّر المصاري، أو المصدّر ما بدو يبيع بالدين.", note:"المستورد بيدفع قبل الشحن، فالخطر كلو عليه."},
+    {k:"Letter of credit (L/C)", ex:20, im:45, bank:35, when:"شاري جديد أو خطر عالي، والطرفين بدهن ضمان.", note:"البنك بيحط جدارتو الائتمانية مكان المستورد، وبيدفع لما المستندات تطابق الـL/C."},
+    {k:"Draft (documentary collection)", ex:75, im:25, when:"صفقات قيمتها قليلة لأنو رسوم البنك أقل من L/C.", note:"كل خطر عدم الدفع على المصدّر، والبنوك وسطاء بلا خطر (sight / arrival / date draft)."},
+    {k:"Open account", ex:95, im:5, when:"رقابة الصرف قليلة والعلاقة قديمة (متل البيع لفروع الشركة).", note:"الدفع بعد التسليم، وما في التزام ملموس، فالخطر الأكبر عالمصدّر."},
+  ];
+  root.innerHTML = `<div class="pm"><h3 style="margin:16px 0 6px">⚖️ ميزان المخاطرة: مين بيتحمّل الخطر بكل طريقة؟</h3>
+    <p class="g-hint">حرّك المؤشر بين طرق الدفع وشوف خطر المصدّر («هاديا») مقابل خطر المستورد.</p>
+    <input type="range" min="0" max="3" step="1" value="0" class="pm-range" aria-label="طريقة الدفع">
+    <div class="pm-ticks" dir="ltr">${M.map(m => `<span>${m.k.split(" (")[0]}</span>`).join("")}</div>
+    <div class="pm-card"></div>
+    <div class="pm-quiz"></div></div>`;
+  const card = root.querySelector(".pm-card"), range = root.querySelector(".pm-range");
+  const draw = i => {
+    const m = M[i];
+    card.innerHTML = `<div class="pm-name" dir="ltr">${m.k}</div>
+      <div class="pm-bar"><span class="ex" style="width:${m.ex}%">${m.ex >= 15 ? "خطر المصدّر " + m.ex + "%" : ""}</span>${m.bank ? `<span class="bk" style="width:${m.bank}%">البنك</span>` : ""}<span class="im" style="width:${m.im}%">${m.im >= 15 ? "خطر المستورد " + m.im + "%" : ""}</span></div>
+      <p><b>إمتى؟</b> ${m.when}</p><p><b>ليش؟</b> ${m.note}</p>
+      <p class="g-pg">النسب للتوضيح بس، مو من الكتاب. المطلوب تعرف مين عليه الخطر.</p>`;
+  };
+  range.oninput = () => draw(+range.value); draw(0);
+  // اختبار صغير
+  const Q = [
+    {q:"الطريقة اللي بتنقل كل خطر عدم الدفع عالمصدّر؟", a:2},
+    {q:"الطريقة اللي البنك فيها بيحط جدارتو مكان المستورد؟", a:1},
+    {q:"الطريقة الأنسب لما قيود الصرف بتأخّر المصاري؟", a:0},
+    {q:"الطريقة اللي أكبر عيب فيها «absence of tangible obligation»؟", a:3},
+  ];
+  let k = 0, sc = 0;
+  const qz = root.querySelector(".pm-quiz");
+  const ask = () => {
+    if(k >= Q.length){ qz.innerHTML = `<div class="g-done"><div class="big">${sc} / ${Q.length}</div><button class="btn btn-teal" type="button">🔄 من جديد</button></div>`; qz.querySelector("button").onclick = () => { k = 0; sc = 0; ask(); }; return; }
+    qz.innerHTML = `<div class="g-box"><b>${Q[k].q}</b><div class="g-opts">${M.map((m, i) => `<button type="button" data-i="${i}" dir="ltr">${m.k}</button>`).join("")}</div><div class="g-fb"></div></div>`;
+    qz.querySelectorAll(".g-opts button").forEach(b => b.onclick = () => {
+      const ok = +b.dataset.i === Q[k].a; if(ok) sc++;
+      qz.querySelectorAll(".g-opts button").forEach(x => { x.disabled = true; if(+x.dataset.i === Q[k].a) x.classList.add("ok"); });
+      if(!ok) b.classList.add("no");
+      range.value = Q[k].a; draw(Q[k].a);
+      const fb = qz.querySelector(".g-fb"); fb.className = "g-fb show " + (ok ? "ok" : "no");
+      fb.innerHTML = `${ok ? "✔️ صح" : "✖️ لا"}: <b dir="ltr">${M[Q[k].a].k}</b><br><button type="button" class="btn btn-primary g-next">التالي ⬅</button>`;
+      fb.querySelector(".g-next").onclick = () => { k++; ask(); };
+    });
+  };
+  ask();
+}

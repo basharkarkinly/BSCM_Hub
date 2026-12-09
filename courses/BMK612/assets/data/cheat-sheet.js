@@ -199,5 +199,130 @@ const CHEAT_SHEETS = [
    "ألمانيا وبريطانيا <b>low</b> power distance.",
    "Low uncertainty avoidance: <b>China, Malaysia</b>."
   ]
+ },
+ {
+  "ch": 3,
+  "title": "البيئة السياسية والقانونية",
+  "rows": [
+   {
+    "k": "powers in relation to other countries + supreme powers over its members",
+    "a": "Sovereignty"
+   },
+   {
+    "k": "stage of development + political & economic system",
+    "a": "Sovereignty criteria"
+   },
+   {
+    "k": "restrains free trade → ?",
+    "a": "illegal (advanced nations)"
+   },
+   {
+    "k": "without compensation · China 1949",
+    "a": "Confiscation"
+   },
+   {
+    "k": "some compensation, not necessarily just · agrees to sell under pressure",
+    "a": "Expropriation"
+   },
+   {
+    "k": "government owns & operates · whole industry · Burma, Mexico banks",
+    "a": "Nationalization"
+   },
+   {
+    "k": "hand over to nationals · France 36 banks · Pepsi South Africa",
+    "a": "Domestication"
+   },
+   {
+    "k": "instant upheaval / organized violence / deliberate act",
+    "a": "Turmoil / Internal war / Conspiracy"
+   },
+   {
+    "k": "restrictions on free use of foreign exchange · luxuries",
+    "a": "Exchange controls"
+   },
+   {
+    "k": "national security · foreign policy · short supply · nonproliferation",
+    "a": "US export controls"
+   },
+   {
+    "k": "tax on imports / self-imposed / reduce volume",
+    "a": "Tariffs / VRA / Quota"
+   },
+   {
+    "k": "Arab boycott of Israel · Japan telecom",
+    "a": "Market control"
+   },
+   {
+    "k": "90% smuggled cigarettes in China",
+    "a": "Tax control"
+   },
+   {
+    "k": "pharmaceuticals, food, gasoline, sugar",
+    "a": "Price control"
+   },
+   {
+    "k": "adversarial and political purposes · Cuba & Iran",
+    "a": "Trade sanctions"
+   },
+   {
+    "k": "stable & predictable but no guarantee",
+    "a": "Single-party"
+   },
+   {
+    "k": "binding upon themselves / disputes between companies of different nations",
+    "a": "International law / Private international law"
+   },
+   {
+    "k": "Roman Empire · clearly spelt out · literal",
+    "a": "Civil law (Europe, Japan)"
+   },
+   {
+    "k": "precedent · stare decisis",
+    "a": "Common law (US, UK, Canada, India)"
+   },
+   {
+    "k": "court's authority outside borders",
+    "a": "Jurisdiction"
+   },
+   {
+    "k": "exclusive right… specified period",
+    "a": "Patent"
+   },
+   {
+    "k": "written, recorded, performed or filmed work",
+    "a": "Copyright"
+   },
+   {
+    "k": "unauthorized copying and production",
+    "a": "Counterfeiting"
+   },
+   {
+    "k": "without consent + intent of confusing",
+    "a": "Infringement"
+   },
+   {
+    "k": "unauthorized publication of copyrighted work",
+    "a": "Piracy"
+   },
+   {
+    "k": "combat restrictive practices",
+    "a": "Antitrust"
+   },
+   {
+    "k": "below cost abroad",
+    "a": "Dumping"
+   },
+   {
+    "k": "unintended / parallel channel · unauthorized importer",
+    "a": "Gray market"
+   }
+  ],
+  "traps": [
+   "الدول المتقدمة: تقييد التجارة <b>illegal</b>.",
+   "«past judicial decisions» = <b>common</b> law مو civil.",
+   "التأميم بيأثر على <b>صناعة كاملة</b>.",
+   "Quota بتقلّل <b>الحجم</b>، وTariffs بترفع <b>السعر</b>.",
+   "العقوبات غالباً <b>unsuccessful</b>."
+  ]
  }
 ];

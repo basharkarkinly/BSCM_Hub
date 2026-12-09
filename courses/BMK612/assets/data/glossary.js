@@ -588,5 +588,321 @@ const GLOSSARY = [
   "ref": "chapters/chapter-2-lesson.html#adopters",
   "def": "The final 16 percent to purchase a product.",
   "ch": 2
+ },
+ {
+  "id": "sovereignty",
+  "en": "Sovereignty",
+  "ar": "السيادة",
+  "defAr": "سلطة الدولة تجاه الدول التانية، وسلطتها العليا على ناسها.",
+  "ref": "chapters/chapter-3-lesson.html#sovereignty",
+  "def": "Both the powers exercised by a state in relation to other countries and the supreme powers exercised over its own members.",
+  "ch": 3
+ },
+ {
+  "id": "political-risk",
+  "en": "Political risk",
+  "ar": "المخاطر السياسية",
+  "defAr": "خطر الخسارة بسبب تغيّر السياسات (ضرايب، جمارك، مصادرة، منع تحويل الأرباح).",
+  "ref": "chapters/chapter-3-lesson.html#political-risk",
+  "def": "Risk of loss when investing in a given country caused by changes in a country's political structure or policies, such as tax laws, tariffs, expropriation of assets, or restriction in repatriation of profits.",
+  "ch": 3
+ },
+ {
+  "id": "confiscation",
+  "en": "Confiscation",
+  "ar": "المصادرة بلا تعويض",
+  "defAr": "الحكومة بتاخد الملكية بلا تعويض.",
+  "ref": "chapters/chapter-3-lesson.html#pr-confiscation",
+  "def": "A government's taking ownership of a property without compensation.",
+  "ch": 3
+ },
+ {
+  "id": "expropriation",
+  "en": "Expropriation",
+  "ar": "نزع الملكية (بتعويض)",
+  "defAr": "أخد الملكية مع تعويض، مو بالضرورة عادل.",
+  "ref": "chapters/chapter-3-lesson.html#pr-expropriation",
+  "def": "Differs from confiscation in that there is some compensation, though not necessarily just compensation.",
+  "ch": 3
+ },
+ {
+  "id": "nationalization",
+  "en": "Nationalization",
+  "ar": "التأميم",
+  "defAr": "الحكومة بتملك وبتشغّل، وعادةً لصناعة كاملة.",
+  "ref": "chapters/chapter-3-lesson.html#pr-nationalization",
+  "def": "Government ownership; the government operates the business taken over; generally affects a whole industry.",
+  "ch": 3
+ },
+ {
+  "id": "domestication",
+  "en": "Domestication",
+  "ar": "التوطين",
+  "defAr": "الشركة الأجنبية بتسلّم الملكية أو جزء منها للمواطنين.",
+  "ref": "chapters/chapter-3-lesson.html#pr-domestication",
+  "def": "Foreign companies hand over control and ownership, completely or partially, to the nationals.",
+  "ch": 3
+ },
+ {
+  "id": "turmoil",
+  "en": "Turmoil",
+  "ar": "الاضطراب",
+  "defAr": "انتفاضة مفاجئة وواسعة ضد النظام.",
+  "ref": "chapters/chapter-3-lesson.html#conflict",
+  "def": "Instant upheaval on a massive scale against a regime (e.g., the overthrow of the Shah of Iran).",
+  "ch": 3
+ },
+ {
+  "id": "internal-war",
+  "en": "Internal war",
+  "ar": "الحرب الداخلية",
+  "defAr": "عنف منظم واسع ضد الحكومة.",
+  "ref": "chapters/chapter-3-lesson.html#conflict",
+  "def": "Large-scale, organized violence against a government (e.g., Sudan, Afghanistan).",
+  "ch": 3
+ },
+ {
+  "id": "conspiracy",
+  "en": "Conspiracy",
+  "ar": "المؤامرة",
+  "defAr": "عمل عنف متعمّد ضد اللي بالسلطة.",
+  "ref": "chapters/chapter-3-lesson.html#conflict",
+  "def": "An immediate, deliberate act of violence against those in power (e.g., the assassination of Anwar Sadat).",
+  "ch": 3
+ },
+ {
+  "id": "exchange-controls",
+  "en": "Exchange controls",
+  "ar": "الرقابة على الصرف",
+  "defAr": "قيود على استعمال القطع الأجنبي.",
+  "ref": "chapters/chapter-3-lesson.html#er-exchange",
+  "def": "Countries with balance-of-trade difficulties impose restrictions on the free use of foreign exchange.",
+  "ch": 3
+ },
+ {
+  "id": "export-control",
+  "en": "Export control",
+  "ar": "الرقابة على التصدير",
+  "defAr": "منع أو تأخير وصول البضائع الاستراتيجية للخصوم.",
+  "ref": "chapters/chapter-3-lesson.html#er-export",
+  "def": "Systems designed to deny or delay the acquisition of strategically important goods by adversaries.",
+  "ch": 3
+ },
+ {
+  "id": "import-restrictions",
+  "en": "Import restrictions",
+  "ar": "قيود الاستيراد",
+  "defAr": "قيود بتجبر الشركة الأجنبية تشتري من البلد.",
+  "ref": "chapters/chapter-3-lesson.html#er-import",
+  "def": "Selective restrictions on imports of raw materials, machines and spare parts to force foreign industry to buy locally.",
+  "ch": 3
+ },
+ {
+  "id": "tariff3",
+  "en": "Tariffs",
+  "ar": "الرسوم الجمركية",
+  "defAr": "ضريبة عالمستوردات بترفع الأسعار.",
+  "ref": "chapters/chapter-3-lesson.html#er-import",
+  "def": "Tariffs place a tax on imports and raise prices.",
+  "ch": 3
+ },
+ {
+  "id": "vra",
+  "en": "Voluntary restraint agreements",
+  "ar": "اتفاقيات التقييد الطوعي",
+  "defAr": "قيود الشركة/البلد بيفرضها على حالو ليتجنب عقوبات.",
+  "ref": "chapters/chapter-3-lesson.html#er-import",
+  "def": "Self-imposed restrictions and cutbacks aimed at avoiding punishing trade actions from the host.",
+  "ch": 3
+ },
+ {
+  "id": "quota",
+  "en": "Quota",
+  "ar": "الحصة (الكوتا)",
+  "aka": [
+   "Quota systems",
+   "quota system"
+  ],
+  "defAr": "بتحدد كمية المستوردات.",
+  "ref": "chapters/chapter-3-lesson.html#er-import",
+  "def": "Quota systems reduce the volume of imports accepted by a country.",
+  "ch": 3
+ },
+ {
+  "id": "market-control",
+  "en": "Market control",
+  "ar": "الرقابة على السوق",
+  "defAr": "منع الشركات الأجنبية من أسواق معيّنة.",
+  "ref": "chapters/chapter-3-lesson.html#er-market",
+  "def": "Controls to prevent foreign companies from competing in certain markets (e.g., the Arab boycott of companies doing business with Israel).",
+  "ch": 3
+ },
+ {
+  "id": "trade-sanctions",
+  "en": "Trade sanctions",
+  "ar": "العقوبات التجارية",
+  "defAr": "إجراءات حكومية بتعطّل التجارة لأهداف سياسية.",
+  "ref": "chapters/chapter-3-lesson.html#sanctions",
+  "def": "Governmental actions that distort the free flow of trade for adversarial and political, rather than strictly economic, purposes.",
+  "ch": 3
+ },
+ {
+  "id": "international-law",
+  "en": "International law",
+  "ar": "القانون الدولي",
+  "defAr": "القواعد اللي الدول بتعتبرها ملزمة إلها.",
+  "ref": "chapters/chapter-3-lesson.html#law-systems",
+  "def": "The rules and principles that nation-states consider binding upon themselves.",
+  "ch": 3
+ },
+ {
+  "id": "private-intl-law",
+  "en": "Private international law",
+  "ar": "القانون الدولي الخاص",
+  "defAr": "قانون النزاعات التجارية بين شركات من دول مختلفة.",
+  "ref": "chapters/chapter-3-lesson.html#law-systems",
+  "def": "The body of law that applies to disputes arising from commercial transactions between companies of different nations.",
+  "ch": 3
+ },
+ {
+  "id": "civil-law",
+  "en": "Civil law",
+  "ar": "القانون المدني",
+  "defAr": "كل شي مكتوب ومفصّل وتفسير حرفي.",
+  "ref": "chapters/chapter-3-lesson.html#civil-law",
+  "def": "Reflects the structural concepts and principles of the Roman Empire in the sixth century; every circumstance is clearly spelt out; strict and literal interpretation (most of Europe and Japan).",
+  "ch": 3
+ },
+ {
+  "id": "common-law",
+  "en": "Common law",
+  "ar": "القانون العام (السوابق)",
+  "defAr": "بيعتمد على السوابق القضائية.",
+  "ref": "chapters/chapter-3-lesson.html#common-law",
+  "def": "Based on the concept of precedent (stare decisis): past judicial decisions bind the court (USA, UK, Canada, India).",
+  "ch": 3
+ },
+ {
+  "id": "sharia",
+  "en": "Sharia (Islamic law)",
+  "ar": "الشريعة الإسلامية",
+  "aka": [
+   "Islamic law"
+  ],
+  "defAr": "منظومة شاملة مصدرها القرآن والحديث.",
+  "ref": "chapters/chapter-3-lesson.html#islamic-law",
+  "def": "A comprehensive code governing Muslim conduct in all areas of life, including business; derived from the Koran and the Hadith.",
+  "ch": 3
+ },
+ {
+  "id": "jurisdiction",
+  "en": "Jurisdiction",
+  "ar": "الولاية القضائية",
+  "defAr": "صلاحية المحكمة تحكم بقضايا برّا حدودها أو على أجانب.",
+  "ref": "chapters/chapter-3-lesson.html#jurisdiction",
+  "def": "A court's authority to rule on issues arising outside a nation's borders or to exercise power over individuals or entities from different countries.",
+  "ch": 3
+ },
+ {
+  "id": "patent",
+  "en": "Patent",
+  "ar": "براءة الاختراع",
+  "defAr": "حق حصري للمخترع لفترة محددة.",
+  "ref": "chapters/chapter-3-lesson.html#ip",
+  "def": "A formal legal document that gives an inventor the exclusive right to make, use, and sell an invention for a specified period of time.",
+  "ch": 3
+ },
+ {
+  "id": "trademark",
+  "en": "Trademark",
+  "ar": "العلامة التجارية",
+  "defAr": "علامة أو شعار بيميّز المنتج.",
+  "ref": "chapters/chapter-3-lesson.html#ip",
+  "def": "A distinctive mark, slogan, device or symbol attached to a product or package to distinguish it from goods of other manufacturers.",
+  "ch": 3
+ },
+ {
+  "id": "copyright",
+  "en": "Copyright",
+  "ar": "حقوق النشر",
+  "defAr": "ملكية عمل إبداعي مكتوب أو مسجّل أو مصوّر.",
+  "ref": "chapters/chapter-3-lesson.html#ip",
+  "def": "Establishes ownership of a written, recorded, performed, or filmed creative work.",
+  "ch": 3
+ },
+ {
+  "id": "counterfeiting",
+  "en": "Counterfeiting",
+  "ar": "التزييف (التقليد)",
+  "defAr": "نسخ وإنتاج المنتج بلا إذن.",
+  "ref": "chapters/chapter-3-lesson.html#ip",
+  "def": "The unauthorized copying and production of a product.",
+  "ch": 3
+ },
+ {
+  "id": "infringement",
+  "en": "Infringement",
+  "ar": "التعدّي",
+  "defAr": "استعمال تجاري بلا إذن بنية تضليل الناس.",
+  "ref": "chapters/chapter-3-lesson.html#ip",
+  "def": "Commercial use (copying or imitating) without the owner's consent, with the intent of confusing or deceiving the public.",
+  "ch": 3
+ },
+ {
+  "id": "piracy",
+  "en": "Piracy",
+  "ar": "القرصنة",
+  "defAr": "نشر أو نسخ عمل محمي بلا إذن.",
+  "ref": "chapters/chapter-3-lesson.html#ip",
+  "def": "The unauthorized publication or reproduction of copyrighted work.",
+  "ch": 3
+ },
+ {
+  "id": "antitrust",
+  "en": "Antitrust laws",
+  "ar": "قوانين مكافحة الاحتكار",
+  "defAr": "بتحارب الممارسات المقيّدة وبتشجّع المنافسة.",
+  "ref": "chapters/chapter-3-lesson.html#antitrust",
+  "def": "Designed to combat restrictive business practices and to encourage competition.",
+  "ch": 3
+ },
+ {
+  "id": "dumping",
+  "en": "Dumping",
+  "ar": "الإغراق",
+  "defAr": "بيع برّا بأقل من الكلفة أو من السعر المحلي.",
+  "ref": "chapters/chapter-3-lesson.html#ethics",
+  "def": "A pricing strategy for selling products in foreign markets below cost, or below the price charged to domestic consumers.",
+  "ch": 3
+ },
+ {
+  "id": "gray-market",
+  "en": "Gray market",
+  "ar": "السوق الرمادية",
+  "defAr": "قناة توزيع موازية غير مقصودة، والمستورد غير مخوّل.",
+  "ref": "chapters/chapter-3-lesson.html#ethics",
+  "def": "An unintended channel of distribution that performs activities similar to the planned channel (parallel distribution); a product imported by an unauthorized party.",
+  "ch": 3
+ },
+ {
+  "id": "bribery",
+  "en": "Bribery",
+  "ar": "الرشوة",
+  "defAr": "طلب أو عرض مقابل (غالباً مصاري) بصفقة بين دول.",
+  "ref": "chapters/chapter-3-lesson.html#ethics",
+  "def": "Demanding or offering some type of consideration, typically cash, when negotiating a cross-border deal.",
+  "ch": 3
+ },
+ {
+  "id": "fcpa",
+  "en": "Foreign Corrupt Practices Act (FCPA)",
+  "ar": "قانون الممارسات الأجنبية الفاسدة",
+  "aka": [
+   "FCPA"
+  ],
+  "defAr": "بيجرّم رشوة الشركات الأمريكية لمسؤولين أجانب.",
+  "ref": "chapters/chapter-3-lesson.html#ethics",
+  "def": "Made it a crime for U.S. corporations to bribe an official of a foreign government or political party to obtain or retain business.",
+  "ch": 3
  }
 ];

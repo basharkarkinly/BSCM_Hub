@@ -323,5 +323,270 @@ const GLOSSARY = [
   "ref": "chapters/chapter-1-lesson.html#cases",
   "def": "Offering a global brand while adapting menu items to the customs and tastes of individual countries (McDonald's).",
   "ch": 1
+ },
+ {
+  "id": "culture",
+  "en": "Culture",
+  "ar": "الثقافة",
+  "defAr": "مجموع القيم والطقوس والرموز والمعتقدات وطرق التفكير اللي بتنتعلّم وبتنتشارك وبتنتقل من جيل لجيل.",
+  "ref": "chapters/chapter-2-lesson.html#culture",
+  "def": "Sum of the values, rituals, symbols, beliefs, and thought processes that are learned and shared by a group of people, then transmitted from generation to generation.",
+  "ch": 2
+ },
+ {
+  "id": "software-mind",
+  "en": "Software of the mind",
+  "ar": "برمجيات العقل (تعريف هوفستيد)",
+  "defAr": "الثقافة دليل لكيف نفكّر ونتصرف، وأداة لحل المشاكل.",
+  "ref": "chapters/chapter-2-lesson.html#culture",
+  "def": "Geert Hofstede refers to culture as the 'software of the mind'; it provides a guide for humans on how to think and behave; it is a problem-solving tool.",
+  "ch": 2
+ },
+ {
+  "id": "prescriptive",
+  "en": "Culture is prescriptive",
+  "ar": "الثقافة توجيهية (بتحدد المقبول)",
+  "defAr": "بتحدد شو السلوك المقبول، فبتسهّل قرار الشراء.",
+  "ref": "chapters/chapter-2-lesson.html#char-1",
+  "def": "It prescribes the kinds of behavior considered acceptable in the society; it simplifies decision making by limiting product choices to those which are socially acceptable.",
+  "ch": 2
+ },
+ {
+  "id": "material-culture",
+  "en": "Material Culture",
+  "ar": "الثقافة المادية",
+  "defAr": "الأدوات والتكنولوجيا والبنية (نقل، طاقة، اتصالات).",
+  "ref": "chapters/chapter-2-lesson.html#material",
+  "def": "Tools, artifacts and technology; it affects the level of demand, the quality and types of products demanded, their functional features, production and distribution.",
+  "ch": 2
+ },
+ {
+  "id": "attitude",
+  "en": "Attitude",
+  "ar": "الموقف / الاتجاه",
+  "defAr": "ميل متعلَّم للاستجابة بنفس الطريقة تجاه شي معيّن.",
+  "ref": "chapters/chapter-2-lesson.html#attitude",
+  "def": "A learned tendency to respond in a consistent way to a given object or entity. Attitudes are clusters of interrelated beliefs.",
+  "ch": 2
+ },
+ {
+  "id": "belief",
+  "en": "Belief",
+  "ar": "المعتقد",
+  "defAr": "معرفة منظمة الشخص مقتنع إنها صحيحة عن العالم.",
+  "ref": "chapters/chapter-2-lesson.html#attitude",
+  "def": "An organized pattern of knowledge that an individual holds to be true about the world.",
+  "ch": 2
+ },
+ {
+  "id": "value",
+  "en": "Value",
+  "ar": "القيمة",
+  "defAr": "قناعة دائمة إنو سلوك معيّن أفضل من غيرو، وهي أعمق مستوى بالثقافة.",
+  "ref": "chapters/chapter-2-lesson.html#attitude",
+  "def": "An enduring belief or feeling that a specific mode of conduct is personally or socially preferable to another; values represent the deepest level of culture.",
+  "ch": 2
+ },
+ {
+  "id": "subculture",
+  "en": "Subcultures",
+  "ar": "الثقافات الفرعية",
+  "defAr": "مجموعات أصغر جوّا الثقافة الكبيرة، وفرص لأسواق متخصصة (niche).",
+  "ref": "chapters/chapter-2-lesson.html#abv-sub",
+  "def": "Smaller groups with their own shared subset of attitudes, beliefs, and values; they represent attractive niche marketing opportunities.",
+  "ch": 2
+ },
+ {
+  "id": "religion",
+  "en": "Religion",
+  "ar": "الدين",
+  "defAr": "منظومة معتقدات بتجاوب عالأسئلة الروحية.",
+  "ref": "chapters/chapter-2-lesson.html#religion",
+  "def": "A belief system that answers spiritual questions.",
+  "ch": 2
+ },
+ {
+  "id": "aesthetics",
+  "en": "Aesthetics",
+  "ar": "الجماليات (الذوق)",
+  "defAr": "مفهوم الجمال والذوق: ألوان، أشكال، موسيقا، تصميم، تغليف.",
+  "ref": "chapters/chapter-2-lesson.html#aesthetics",
+  "def": "Ideas in a culture concerning beauty and good taste as expressed in art, drama, dancing, color and form; affects design, colors, packaging, brand names and media messages.",
+  "ch": 2
+ },
+ {
+  "id": "education",
+  "en": "Education",
+  "ar": "التعليم",
+  "defAr": "مستوى التعليم بيأثر عالإعلان والملصقات وبحوث السوق والتعليمات.",
+  "ref": "chapters/chapter-2-lesson.html#education",
+  "def": "Can transmit cultural ideas or be used for change; education levels affect advertising and labeling, market research, complex products with instructions, and relations with distributors.",
+  "ch": 2
+ },
+ {
+  "id": "language",
+  "en": "Language",
+  "ar": "اللغة",
+  "defAr": "أوضح فرق بين الثقافات، ومراية الثقافة.",
+  "ref": "chapters/chapter-2-lesson.html#language",
+  "def": "The most obvious and easily identifiable difference between cultures; the mirror of the culture.",
+  "ch": 2
+ },
+ {
+  "id": "nonverbal",
+  "en": "Non-verbal language",
+  "ar": "اللغة غير المنطوقة (لغة الجسد)",
+  "defAr": "الوقت والمسافة والاتفاق والصداقة والتفاوض.",
+  "ref": "chapters/chapter-2-lesson.html#nonverbal",
+  "def": "Culturally derived behavioral displays: time, space, negotiation, friendship patterns, and business agreements.",
+  "ch": 2
+ },
+ {
+  "id": "low-context",
+  "en": "Low-context culture",
+  "ar": "ثقافة منخفضة السياق",
+  "defAr": "الكلام صريح وواضح، والكلمات بتحمل المعنى.",
+  "ref": "chapters/chapter-2-lesson.html#context",
+  "def": "Messages are explicit and specific and the words carry most of the communication power; non-verbal cues are less important.",
+  "ch": 2
+ },
+ {
+  "id": "high-context",
+  "en": "High-context culture",
+  "ar": "ثقافة عالية السياق",
+  "defAr": "المعنى بالسياق ولغة الجسد أكتر من الكلمات.",
+  "ref": "chapters/chapter-2-lesson.html#context",
+  "def": "Less information is contained in the verbal part of a message; more resides in the context: background, associations, body language and basic values.",
+  "ch": 2
+ },
+ {
+  "id": "hofstede",
+  "en": "Hofstede's cultural typology",
+  "ar": "أبعاد هوفستيد الثقافية",
+  "defAr": "خمس أبعاد لمقارنة ثقافات الدول.",
+  "ref": "chapters/chapter-2-lesson.html#hofstede",
+  "def": "Cultures of different nations can be compared in terms of five dimensions: individualism/collectivism, power distance, uncertainty avoidance, masculinity, long-term orientation.",
+  "ch": 2
+ },
+ {
+  "id": "individualism",
+  "en": "Individualist / Collectivist",
+  "ar": "الفردية / الجماعية",
+  "aka": [
+   "Individualist cultures",
+   "Collectivist cultures"
+  ],
+  "defAr": "قديش الأفراد مندمجين بمجموعات.",
+  "ref": "chapters/chapter-2-lesson.html#hof-ind",
+  "def": "The degree to which individuals in a society are integrated into groups.",
+  "ch": 2
+ },
+ {
+  "id": "power-distance",
+  "en": "Power distance",
+  "ar": "مسافة السلطة",
+  "defAr": "قديش عدم المساواة بين الناس مقبول.",
+  "ref": "chapters/chapter-2-lesson.html#hof-pd",
+  "def": "The degree of inequality among people that is viewed as being acceptable.",
+  "ch": 2
+ },
+ {
+  "id": "uncertainty-avoidance",
+  "en": "Uncertainty avoidance",
+  "ar": "تجنّب عدم التأكد",
+  "defAr": "قديش الناس بيحاولوا يسيطروا عالمستقبل ويخافوا من الغموض.",
+  "ref": "chapters/chapter-2-lesson.html#hof-ua",
+  "def": "In some cultures people try to control the future; in others they feel less threatened by ambiguous situations and let the future happen.",
+  "ch": 2
+ },
+ {
+  "id": "masculinity",
+  "en": "Masculinity / Femininity",
+  "ar": "الذكورية / الأنثوية",
+  "aka": [
+   "Masculinity"
+  ],
+  "defAr": "قيم المنافسة والنجاح مقابل قيم التضامن وجودة الحياة.",
+  "ref": "chapters/chapter-2-lesson.html#hof-mas",
+  "def": "'Male' values (assertiveness, status, success, competitive drive) versus 'female' values (people-oriented, solidarity, quality of life).",
+  "ch": 2
+ },
+ {
+  "id": "long-term",
+  "en": "Long-term orientation",
+  "ar": "التوجه طويل الأمد",
+  "aka": [
+   "Short-term orientation"
+  ],
+  "defAr": "طويل الأمد: المستقبل والادخار. قصير الأمد: الماضي والتقاليد.",
+  "ref": "chapters/chapter-2-lesson.html#hof-lto",
+  "def": "Long-term societies focus on the present and the future and prepare for it; short-term cultures value the past and time-honored traditions.",
+  "ch": 2
+ },
+ {
+  "id": "src",
+  "en": "Self-Reference Criterion (SRC)",
+  "ar": "معيار المرجعية الذاتية",
+  "aka": [
+   "SRC"
+  ],
+  "defAr": "نميل بلا وعي نفسّر أي موقف من خلال ثقافتنا نحنا.",
+  "ref": "chapters/chapter-2-lesson.html#src",
+  "def": "People's unconscious tendency to resort to their own cultural experience and value systems to interpret a given business situation.",
+  "ch": 2
+ },
+ {
+  "id": "diffusion",
+  "en": "Diffusion theory",
+  "ar": "نظرية الانتشار",
+  "defAr": "كيف بينتشر المنتج الجديد بين الناس.",
+  "ref": "chapters/chapter-2-lesson.html#diffusion",
+  "def": "Everett Rogers: three concepts — the adoption process, characteristics of innovations, and adopter categories.",
+  "ch": 2
+ },
+ {
+  "id": "adoption-process",
+  "en": "Adoption process",
+  "ar": "عملية التبنّي",
+  "defAr": "مراحل ذهنية من أول ما تسمع بالمنتج لحد ما تشتريه.",
+  "ref": "chapters/chapter-2-lesson.html#adoption",
+  "def": "The mental stages from the first knowledge of an innovation to product adoption or purchase: awareness, interest, evaluation, trial, adoption.",
+  "ch": 2
+ },
+ {
+  "id": "innov-char",
+  "en": "Characteristics of innovations",
+  "ar": "خصائص الابتكار",
+  "defAr": "خمس عوامل بتسرّع أو بتبطّئ تبني المنتج.",
+  "ref": "chapters/chapter-2-lesson.html#innov-char",
+  "def": "Five factors affecting the rate of adoption: relative advantage, compatibility, complexity, divisibility, communicability.",
+  "ch": 2
+ },
+ {
+  "id": "adopter-cat",
+  "en": "Adopter categories",
+  "ar": "فئات المتبنّين",
+  "defAr": "تصنيف الناس حسب سرعة تبنيهم للجديد.",
+  "ref": "chapters/chapter-2-lesson.html#adopters",
+  "def": "Classifications of individuals in a market on the basis of innovativeness: innovators 2.5%, early adopters 13.5%, early majority 34%, late majority 34%, laggards 16%.",
+  "ch": 2
+ },
+ {
+  "id": "innovators",
+  "en": "Innovators",
+  "ar": "المبتكرون (أول 2.5%)",
+  "defAr": "أول 2.5% بيشتروا.",
+  "ref": "chapters/chapter-2-lesson.html#adopters",
+  "def": "The first 2.5 percent to purchase a product.",
+  "ch": 2
+ },
+ {
+  "id": "laggards",
+  "en": "Laggards",
+  "ar": "المتأخرون (آخر 16%)",
+  "defAr": "آخر 16% بيشتروا.",
+  "ref": "chapters/chapter-2-lesson.html#adopters",
+  "def": "The final 16 percent to purchase a product.",
+  "ch": 2
  }
 ];

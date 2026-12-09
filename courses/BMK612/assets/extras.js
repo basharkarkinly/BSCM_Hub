@@ -500,3 +500,65 @@ function renderCheatSheet(id, sheets){
       ${sh.traps && sh.traps.length ? `<div class="example"><span class="tag">⚠️ فخاخ الصح والغلط</span><ul>${sh.traps.map(t => `<li>${t}</li>`).join("")}</ul></div>` : ""}
     </div>`).join("");
 }
+
+/* ---------- الفصل 2: مختبر هوفستيد (تبويب لكل بعد + لعبة تصنيف الدول حسب أمثلة الكتاب) ---------- */
+function renderHofstedeLab(id){
+  const root = document.getElementById(id); if(!root) return;
+  const D = [
+    {k:"pd", t:"Power distance", ar:"مسافة السلطة", def:"The degree of inequality among people that is viewed as being acceptable.", hi:"High", lo:"Low",
+     items:[["Malaysia","hi"],["Russia","hi"],["Mexico","hi"],["India","hi"],["China","hi"],["Germany","lo"],["UK","lo"]]},
+    {k:"ind", t:"Individualism / Collectivism", ar:"الفردية / الجماعية", def:"The degree to which individuals in a society are integrated into groups.", hi:"Individualist", lo:"Collectivist",
+     items:[["US","hi"],["Europe","hi"],["Japan","lo"],["Other Asian countries","lo"]]},
+    {k:"ua", t:"Uncertainty avoidance", ar:"تجنّب عدم التأكد", def:"Some cultures try to control the future; others feel less threatened by ambiguity and let the future happen.", hi:"High", lo:"Low",
+     items:[["Poland","hi"],["Russia","hi"],["Argentina","hi"],["China","lo"],["Malaysia","lo"]]},
+    {k:"mas", t:"Masculinity", ar:"الذكورية / الأنثوية", def:"'Male' values (assertiveness, status, success) vs 'female' values (solidarity, environment, quality of life).", hi:"Masculine", lo:"Feminine",
+     items:[["Hungary","hi"],["Australia","hi"],["Spain","lo"],["Taiwan","lo"],["The Netherlands","lo"],["Scandinavian countries","lo"]]},
+    {k:"lto", t:"Long-term orientation", ar:"طويل / قصير الأمد", def:"Long-term: present and future, preparing for it. Short-term: values of the past, traditions, low saving.", hi:"Long-term", lo:"Short-term",
+     items:[["Japanese companies: R&D even in tough times","hi"],["Focus on quarterly profits","lo"],["Time-honored traditions, wary of change","lo"],["Market share as a long-term metric","hi"]]},
+  ];
+  root.innerHTML = `<div class="hof-lab"><h3 style="margin:14px 0 8px">🧪 مختبر هوفستيد: صنّف أمثلة الكتاب</h3>
+    <div class="hof-tabs">${D.map((d, i) => `<button type="button" data-i="${i}" dir="ltr">${d.t}</button>`).join("")}</div>
+    <div class="hof-body"></div></div>`;
+  const body = root.querySelector(".hof-body");
+  const show = i => {
+    root.querySelectorAll(".hof-tabs button").forEach((b, j) => b.classList.toggle("on", i === j));
+    const d = D[i];
+    body.innerHTML = `<div class="hof-def"><b>${d.ar}</b><span dir="ltr" lang="en">${d.def}</span></div><div id="${id}-sort"></div>`;
+    body.querySelector(".hof-def b").appendChild(bmkSpeakBtn(d.t + ". " + d.def));
+    renderSortGame(`${id}-sort`, {
+      hint: "وين بيجي هالمثال حسب الكتاب؟",
+      buckets: [{key:"hi", label:d.hi}, {key:"lo", label:d.lo}],
+      items: d.items.map(([n, b]) => ({text: n, bucket: b, why: `${n} ← ${b === "hi" ? d.hi : d.lo} (${d.t})`}))
+    });
+  };
+  root.querySelectorAll(".hof-tabs button").forEach(b => b.onclick = () => show(+b.dataset.i));
+  show(0);
+}
+
+/* ---------- الفصل 2: خريطة الألوان ---------- */
+function renderColorMap(id, colors){
+  const root = document.getElementById(id); if(!root) return;
+  let score = 0, done = 0;
+  root.innerHTML = `<p class="g-hint">اكبس عكل لون وجاوب: شو بيعني حسب الكتاب؟</p><div class="cm-sw"></div><div class="cm-q"></div><div class="cm-score"></div>`;
+  const sw = root.querySelector(".cm-sw"), q = root.querySelector(".cm-q"), sc = root.querySelector(".cm-score");
+  colors.forEach((c, i) => {
+    const b = document.createElement("button"); b.type = "button"; b.className = "cm-c";
+    b.innerHTML = `<span style="background:${c.color}"></span><b dir="ltr">${c.name}</b>`;
+    b.onclick = () => {
+      if(b.classList.contains("done")) return;
+      sw.querySelectorAll(".cm-c").forEach(x => x.classList.remove("on")); b.classList.add("on");
+      q.innerHTML = `<div class="g-box"><b>${c.q}</b><div class="g-opts">${c.options.map((o, oi) => `<button type="button" data-i="${oi}">${bmkEsc(o)}</button>`).join("")}</div><div class="g-fb"></div></div>`;
+      q.querySelectorAll(".g-opts button").forEach(ob => ob.onclick = () => {
+        const ok = +ob.dataset.i === c.answer; if(ok) score++; done++;
+        q.querySelectorAll(".g-opts button").forEach(x => { x.disabled = true; if(+x.dataset.i === c.answer) x.classList.add("ok"); });
+        if(!ok) ob.classList.add("no");
+        const fb = q.querySelector(".g-fb"); fb.className = "g-fb show " + (ok ? "ok" : "no");
+        fb.innerHTML = `${ok ? "✔️" : "✖️"} <span dir="ltr">${c.why}</span>`;
+        b.classList.add("done", ok ? "good" : "bad");
+        sc.innerHTML = done === colors.length ? `<div class="g-done"><div class="big">${score} / ${colors.length}</div><button class="btn btn-teal" type="button">🔄 من جديد</button></div>` : `جاوبت ${done} من ${colors.length}`;
+        const rb = sc.querySelector("button"); if(rb) rb.onclick = () => renderColorMap(id, colors);
+      });
+    };
+    sw.appendChild(b);
+  });
+}

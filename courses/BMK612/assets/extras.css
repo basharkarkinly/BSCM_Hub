@@ -229,3 +229,20 @@ ul.mini li{ margin-bottom:4px; }
   * { -webkit-print-color-adjust:exact; print-color-adjust:exact; }
 }
 .cs td[dir="ltr"]{ text-align:left; } .print-brand span{ white-space:nowrap; }
+/* ---------- الفصل 2: مختبر هوفستيد + خريطة الألوان + شريط المتبنّين ---------- */
+.hof-tabs{ display:flex; flex-wrap:wrap; gap:6px; margin-bottom:10px; }
+.hof-tabs button{ font-family:inherit; font-size:.82rem; font-weight:700; padding:7px 12px; border-radius:99px; border:1.5px solid var(--border); background:#fff; cursor:pointer; }
+.hof-tabs button.on{ background:#1F4E79; color:#fff; border-color:#1F4E79; }
+.hof-def{ background:#EEF6FF; border-radius:12px; padding:10px 14px; margin-bottom:10px; }
+.hof-def b{ display:block; margin-bottom:4px; }
+.hof-def span{ display:block; text-align:left; font-size:.9rem; }
+.cm-sw{ display:flex; flex-wrap:wrap; gap:10px; margin-bottom:12px; }
+.cm-c{ display:flex; align-items:center; gap:8px; font-family:inherit; padding:8px 14px; border-radius:12px; border:2px solid var(--border); background:#fff; cursor:pointer; }
+.cm-c span{ width:26px; height:26px; border-radius:50%; border:1px solid #bbb; }
+.cm-c.on{ border-color:#1F4E79; }
+.cm-c.good{ border-color:var(--success); background:var(--success-bg); }
+.cm-c.bad{ border-color:var(--danger); background:var(--danger-bg); }
+.cm-score{ margin-top:8px; font-size:.88rem; color:var(--muted); }
+.adopt-bar{ display:flex; border-radius:12px; overflow:hidden; margin:10px 0; font-size:.72rem; font-weight:700; text-align:center; color:#fff; }
+.adopt-bar span{ padding:8px 2px; min-width:58px; line-height:1.4; }
+.adopt-bar span:nth-child(1){ background:#1F4E79; } .adopt-bar span:nth-child(2){ background:#2C8FD6; } .adopt-bar span:nth-child(3){ background:#14B8A6; } .adopt-bar span:nth-child(4){ background:#F4A62A; } .adopt-bar span:nth-child(5){ background:#D7263D; }

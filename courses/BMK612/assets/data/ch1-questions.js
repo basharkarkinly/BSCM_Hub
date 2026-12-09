@@ -7,12 +7,12 @@ const CH1_POOL = [
   "type": "mcq",
   "question": "According to the AMA, ______ is the multinational process of planning and executing the conception, pricing, promotion and distribution of ideas, goods and services to create exchanges that satisfy individual and organizational objectives.",
   "options": [
+   "Export selling",
    "International marketing",
    "Domestic marketing",
-   "Strategic marketing",
-   "Export selling"
+   "Strategic marketing"
   ],
-  "answerIndex": 0,
+  "answerIndex": 1,
   "explanation": "✅ International marketing. هاد تعريف AMA حرفياً، وكلمة multinational هي المفتاح: النشاط بأكتر من بلد ومنسّق بيناتهن.",
   "ref": {
    "url": "chapters/chapter-1-lesson.html#definition",
@@ -21,10 +21,10 @@ const CH1_POOL = [
   "ar": {
    "q": "حسب جمعية التسويق الأمريكية AMA، ______ هو العملية متعددة الجنسيات لتخطيط وتنفيذ تصميم وتسعير وترويج وتوزيع الأفكار والسلع والخدمات لخلق تبادلات ترضي أهداف الأفراد والمنظمات.",
    "o": {
+    "Export selling": "البيع التصديري",
     "International marketing": "التسويق الدولي",
     "Domestic marketing": "التسويق المحلي",
-    "Strategic marketing": "التسويق الاستراتيجي",
-    "Export selling": "البيع التصديري"
+    "Strategic marketing": "التسويق الاستراتيجي"
    }
   }
  },
@@ -113,12 +113,12 @@ const CH1_POOL = [
   "type": "mcq",
   "question": "Temporary surpluses caused by variations in production levels or demand may lead to occasional marketing overseas. This is:",
   "options": [
-   "Global marketing",
-   "International marketing",
    "Regular foreign marketing",
-   "Infrequent foreign marketing"
+   "Infrequent foreign marketing",
+   "Global marketing",
+   "International marketing"
   ],
-  "answerIndex": 3,
+  "answerIndex": 1,
   "explanation": "✅ Infrequent foreign marketing: الكلمة المفتاح temporary surpluses.",
   "ref": {
    "url": "chapters/chapter-1-lesson.html#stage-2",
@@ -127,10 +127,10 @@ const CH1_POOL = [
   "ar": {
    "q": "فائض مؤقت بسبب تغيّر مستويات الإنتاج أو الطلب ممكن يؤدي لتسويق متقطع برّا. هاد هو:",
    "o": {
-    "Global marketing": "التسويق العالمي",
-    "International marketing": "التسويق الدولي",
     "Regular foreign marketing": "تسويق خارجي منتظم",
-    "Infrequent foreign marketing": "تسويق خارجي متقطّع"
+    "Infrequent foreign marketing": "تسويق خارجي متقطّع",
+    "Global marketing": "التسويق العالمي",
+    "International marketing": "التسويق الدولي"
    }
   }
  },
@@ -139,12 +139,12 @@ const CH1_POOL = [
   "type": "mcq",
   "question": "In which phase is there little or no change in company organization or product lines?",
   "options": [
+   "International marketing",
    "No direct foreign marketing",
    "Infrequent foreign marketing",
-   "Regular foreign marketing",
-   "International marketing"
+   "Regular foreign marketing"
   ],
-  "answerIndex": 1,
+  "answerIndex": 2,
   "explanation": "✅ Infrequent foreign marketing. البيع لبرّا مؤقت، فالشركة ما بتغيّر لا تنظيمها ولا منتجاتها.",
   "ref": {
    "url": "chapters/chapter-1-lesson.html#stage-2",
@@ -153,10 +153,10 @@ const CH1_POOL = [
   "ar": {
    "q": "بأي مرحلة ما في تغيير (أو في تغيير قليل) بتنظيم الشركة أو خطوط منتجاتها؟",
    "o": {
+    "International marketing": "التسويق الدولي",
     "No direct foreign marketing": "لا يوجد تسويق خارجي مباشر",
     "Infrequent foreign marketing": "تسويق خارجي متقطّع",
-    "Regular foreign marketing": "تسويق خارجي منتظم",
-    "International marketing": "التسويق الدولي"
+    "Regular foreign marketing": "تسويق خارجي منتظم"
    }
   }
  },
@@ -179,12 +179,12 @@ const CH1_POOL = [
   "type": "mcq",
   "question": "At this level, the firm has permanent productive capacity devoted to producing goods marketed on a continuing basis in foreign markets.",
   "options": [
+   "International marketing",
    "No direct foreign marketing",
    "Infrequent foreign marketing",
-   "Regular foreign marketing",
-   "International marketing"
+   "Regular foreign marketing"
   ],
-  "answerIndex": 2,
+  "answerIndex": 3,
   "explanation": "✅ Regular foreign marketing: permanent productive capacity + continuing basis.",
   "ref": {
    "url": "chapters/chapter-1-lesson.html#stage-3",
@@ -193,10 +193,10 @@ const CH1_POOL = [
   "ar": {
    "q": "بهالمستوى، الشركة عندها طاقة إنتاجية دائمة مخصصة لإنتاج سلع بتتسوّق بشكل مستمر بالأسواق الخارجية.",
    "o": {
+    "International marketing": "التسويق الدولي",
     "No direct foreign marketing": "لا يوجد تسويق خارجي مباشر",
     "Infrequent foreign marketing": "تسويق خارجي متقطّع",
-    "Regular foreign marketing": "تسويق خارجي منتظم",
-    "International marketing": "التسويق الدولي"
+    "Regular foreign marketing": "تسويق خارجي منتظم"
    }
   }
  },
@@ -205,12 +205,12 @@ const CH1_POOL = [
   "type": "mcq",
   "question": "Investments in marketing and management effort, and in overseas manufacturing and/or assembly, are generally begun in which phase?",
   "options": [
-   "No direct foreign marketing",
    "Infrequent foreign marketing",
    "Regular foreign marketing",
-   "International marketing"
+   "International marketing",
+   "No direct foreign marketing"
   ],
-  "answerIndex": 2,
+  "answerIndex": 1,
   "explanation": "✅ Regular foreign marketing. الكتاب حرفياً: Investments … are generally begun in this phase. (مو International.)",
   "ref": {
    "url": "chapters/chapter-1-lesson.html#stage-3",
@@ -219,10 +219,10 @@ const CH1_POOL = [
   "ar": {
    "q": "الاستثمار بالجهد التسويقي والإداري، وبالتصنيع أو التجميع برّا، بيبلّش عادةً بأي مرحلة؟",
    "o": {
-    "No direct foreign marketing": "لا يوجد تسويق خارجي مباشر",
     "Infrequent foreign marketing": "تسويق خارجي متقطّع",
     "Regular foreign marketing": "تسويق خارجي منتظم",
-    "International marketing": "التسويق الدولي"
+    "International marketing": "التسويق الدولي",
+    "No direct foreign marketing": "لا يوجد تسويق خارجي مباشر"
    }
   }
  },
@@ -245,12 +245,12 @@ const CH1_POOL = [
   "type": "mcq",
   "question": "Companies that are fully committed to and involved in international marketing activities are in the stage of:",
   "options": [
-   "Infrequent foreign marketing",
-   "Regular foreign marketing",
    "International marketing",
-   "Global marketing"
+   "Global marketing",
+   "Infrequent foreign marketing",
+   "Regular foreign marketing"
   ],
-  "answerIndex": 2,
+  "answerIndex": 0,
   "explanation": "✅ International marketing: fully committed and involved.",
   "ref": {
    "url": "chapters/chapter-1-lesson.html#stage-4",
@@ -259,10 +259,10 @@ const CH1_POOL = [
   "ar": {
    "q": "الشركات الملتزمة بالكامل والمنخرطة بنشاطات التسويق الدولي بتكون بمرحلة:",
    "o": {
-    "Infrequent foreign marketing": "تسويق خارجي متقطّع",
-    "Regular foreign marketing": "تسويق خارجي منتظم",
     "International marketing": "التسويق الدولي",
-    "Global marketing": "التسويق العالمي"
+    "Global marketing": "التسويق العالمي",
+    "Infrequent foreign marketing": "تسويق خارجي متقطّع",
+    "Regular foreign marketing": "تسويق خارجي منتظم"
    }
   }
  },
@@ -404,12 +404,12 @@ const CH1_POOL = [
   "type": "mcq",
   "question": "In some companies, this orientation means that opportunities outside the home country are routinely ignored.",
   "options": [
-   "Polycentric orientation",
-   "Ethnocentric orientation",
    "Regiocentric orientation",
-   "Geocentric orientation"
+   "Geocentric orientation",
+   "Polycentric orientation",
+   "Ethnocentric orientation"
   ],
-  "answerIndex": 1,
+  "answerIndex": 3,
   "explanation": "✅ Ethnocentric: opportunities outside of the home country are routinely ignored (domestic companies).",
   "ref": {
    "url": "chapters/chapter-1-lesson.html#ethno",
@@ -418,10 +418,10 @@ const CH1_POOL = [
   "ar": {
    "q": "ببعض الشركات، هالتوجه معناه إنو الفرص برّا البلد الأم بتنتجاهل بشكل روتيني.",
    "o": {
-    "Polycentric orientation": "التوجه متعدد المراكز",
-    "Ethnocentric orientation": "التوجه المتمركز حول البلد الأم",
     "Regiocentric orientation": "التوجه الإقليمي",
-    "Geocentric orientation": "التوجه العالمي"
+    "Geocentric orientation": "التوجه العالمي",
+    "Polycentric orientation": "التوجه متعدد المراكز",
+    "Ethnocentric orientation": "التوجه المتمركز حول البلد الأم"
    }
   }
  },
@@ -430,12 +430,12 @@ const CH1_POOL = [
   "type": "mcq",
   "question": "The ethnocentric orientation leads to a standardized (extension) approach: the belief that products can be sold everywhere without ______.",
   "options": [
+   "promotion",
    "adoption",
    "adaptation",
-   "standardization",
-   "promotion"
+   "standardization"
   ],
-  "answerIndex": 1,
+  "answerIndex": 2,
   "explanation": "✅ adaptation (تكييف). انتبه للفرق: adoption = تبنّي، adaptation = تكييف/تعديل.",
   "ref": {
    "url": "chapters/chapter-1-lesson.html#ethno-std",
@@ -444,10 +444,10 @@ const CH1_POOL = [
   "ar": {
    "q": "التوجه المتمركز حول البلد الأم بيقود لنهج التنميط (التوسيع): الاعتقاد إنو المنتجات ممكن تنباع بكل مكان بدون ______.",
    "o": {
+    "promotion": "ترويج",
     "adoption": "تبنّي",
     "adaptation": "تكييف",
-    "standardization": "تنميط",
-    "promotion": "ترويج"
+    "standardization": "تنميط"
    }
   }
  },
@@ -456,12 +456,12 @@ const CH1_POOL = [
   "type": "mcq",
   "question": "Under which orientation are foreign operations or markets viewed as inferior or subordinate to the home market?",
   "options": [
+   "Geocentric orientation",
    "Ethnocentric orientation",
    "Polycentric orientation",
-   "Regiocentric orientation",
-   "Geocentric orientation"
+   "Regiocentric orientation"
   ],
-  "answerIndex": 0,
+  "answerIndex": 1,
   "explanation": "✅ Ethnocentric.",
   "ref": {
    "url": "chapters/chapter-1-lesson.html#ethno-inferior",
@@ -470,10 +470,10 @@ const CH1_POOL = [
   "ar": {
    "q": "بأي توجه العمليات أو الأسواق الخارجية بتنشاف أدنى أو تابعة للسوق الأم؟",
    "o": {
+    "Geocentric orientation": "التوجه العالمي",
     "Ethnocentric orientation": "التوجه المتمركز حول البلد الأم",
     "Polycentric orientation": "التوجه متعدد المراكز",
-    "Regiocentric orientation": "التوجه الإقليمي",
-    "Geocentric orientation": "التوجه العالمي"
+    "Regiocentric orientation": "التوجه الإقليمي"
    }
   }
  },
@@ -482,12 +482,12 @@ const CH1_POOL = [
   "type": "mcq",
   "question": "Under which orientation are foreign markets seen mainly as an opportunity to dispose of surplus domestic production?",
   "options": [
+   "Regiocentric orientation",
    "Polycentric orientation",
    "Geocentric orientation",
-   "Ethnocentric orientation",
-   "Regiocentric orientation"
+   "Ethnocentric orientation"
   ],
-  "answerIndex": 2,
+  "answerIndex": 3,
   "explanation": "✅ Ethnocentric: dispose of surplus domestic production.",
   "ref": {
    "url": "chapters/chapter-1-lesson.html#ethno-surplus",
@@ -496,10 +496,10 @@ const CH1_POOL = [
   "ar": {
    "q": "بأي توجه الأسواق الخارجية بتنشاف بالأساس فرصة لتصريف فائض الإنتاج المحلي؟",
    "o": {
+    "Regiocentric orientation": "التوجه الإقليمي",
     "Polycentric orientation": "التوجه متعدد المراكز",
     "Geocentric orientation": "التوجه العالمي",
-    "Ethnocentric orientation": "التوجه المتمركز حول البلد الأم",
-    "Regiocentric orientation": "التوجه الإقليمي"
+    "Ethnocentric orientation": "التوجه المتمركز حول البلد الأم"
    }
   }
  },
@@ -522,12 +522,12 @@ const CH1_POOL = [
   "type": "mcq",
   "question": "Which orientation is associated with national arrogance or feelings of national superiority?",
   "options": [
-   "Geocentric orientation",
    "Regiocentric orientation",
    "Polycentric orientation",
-   "Ethnocentric orientation"
+   "Ethnocentric orientation",
+   "Geocentric orientation"
   ],
-  "answerIndex": 3,
+  "answerIndex": 2,
   "explanation": "✅ Ethnocentric.",
   "ref": {
    "url": "chapters/chapter-1-lesson.html#ethno",
@@ -536,10 +536,10 @@ const CH1_POOL = [
   "ar": {
    "q": "أي توجه مرتبط بالغرور القومي أو الشعور بالتفوق القومي؟",
    "o": {
-    "Geocentric orientation": "التوجه العالمي",
     "Regiocentric orientation": "التوجه الإقليمي",
     "Polycentric orientation": "التوجه متعدد المراكز",
-    "Ethnocentric orientation": "التوجه المتمركز حول البلد الأم"
+    "Ethnocentric orientation": "التوجه المتمركز حول البلد الأم",
+    "Geocentric orientation": "التوجه العالمي"
    }
   }
  },
@@ -562,12 +562,12 @@ const CH1_POOL = [
   "type": "mcq",
   "question": "Which orientation is the opposite of ethnocentrism and holds that each country in which you do business is unique?",
   "options": [
-   "Ethnocentric orientation",
    "Polycentric orientation",
    "Regiocentric orientation",
-   "Geocentric orientation"
+   "Geocentric orientation",
+   "Ethnocentric orientation"
   ],
-  "answerIndex": 1,
+  "answerIndex": 0,
   "explanation": "✅ Polycentric.",
   "ref": {
    "url": "chapters/chapter-1-lesson.html#poly",
@@ -576,10 +576,10 @@ const CH1_POOL = [
   "ar": {
    "q": "أي توجه هو عكس التمركز حول البلد الأم، وبيعتبر إنو كل بلد بتشتغل فيه فريد؟",
    "o": {
-    "Ethnocentric orientation": "التوجه المتمركز حول البلد الأم",
     "Polycentric orientation": "التوجه متعدد المراكز",
     "Regiocentric orientation": "التوجه الإقليمي",
-    "Geocentric orientation": "التوجه العالمي"
+    "Geocentric orientation": "التوجه العالمي",
+    "Ethnocentric orientation": "التوجه المتمركز حول البلد الأم"
    }
   }
  },
@@ -588,12 +588,12 @@ const CH1_POOL = [
   "type": "mcq",
   "question": "Which orientation allows each subsidiary to develop its own unique marketing strategies in order to succeed?",
   "options": [
-   "Regiocentric orientation",
-   "Polycentric orientation",
    "Ethnocentric orientation",
-   "Geocentric orientation"
+   "Geocentric orientation",
+   "Regiocentric orientation",
+   "Polycentric orientation"
   ],
-  "answerIndex": 1,
+  "answerIndex": 3,
   "explanation": "✅ Polycentric.",
   "ref": {
    "url": "chapters/chapter-1-lesson.html#poly",
@@ -602,10 +602,10 @@ const CH1_POOL = [
   "ar": {
    "q": "أي توجه بيسمح لكل فرع يطوّر استراتيجياتو التسويقية الخاصة حتى ينجح؟",
    "o": {
-    "Regiocentric orientation": "التوجه الإقليمي",
-    "Polycentric orientation": "التوجه متعدد المراكز",
     "Ethnocentric orientation": "التوجه المتمركز حول البلد الأم",
-    "Geocentric orientation": "التوجه العالمي"
+    "Geocentric orientation": "التوجه العالمي",
+    "Regiocentric orientation": "التوجه الإقليمي",
+    "Polycentric orientation": "التوجه متعدد المراكز"
    }
   }
  },
@@ -614,12 +614,12 @@ const CH1_POOL = [
   "type": "mcq",
   "question": "The term 'multinational company' is often used to describe the structure of a company with a(n):",
   "options": [
-   "Ethnocentric orientation",
    "Geocentric orientation",
    "Polycentric orientation",
-   "Regiocentric orientation"
+   "Regiocentric orientation",
+   "Ethnocentric orientation"
   ],
-  "answerIndex": 2,
+  "answerIndex": 1,
   "explanation": "✅ Polycentric. (وما تخلط: Ethnocentric بالخارج = international، وGeocentric = global/transnational.)",
   "ref": {
    "url": "chapters/chapter-1-lesson.html#poly-mnc",
@@ -628,10 +628,10 @@ const CH1_POOL = [
   "ar": {
    "q": "مصطلح «شركة متعددة الجنسيات» غالباً بيوصف هيكل شركة عندها:",
    "o": {
-    "Ethnocentric orientation": "التوجه المتمركز حول البلد الأم",
     "Geocentric orientation": "التوجه العالمي",
     "Polycentric orientation": "التوجه متعدد المراكز",
-    "Regiocentric orientation": "التوجه الإقليمي"
+    "Regiocentric orientation": "التوجه الإقليمي",
+    "Ethnocentric orientation": "التوجه المتمركز حول البلد الأم"
    }
   }
  },
@@ -640,12 +640,12 @@ const CH1_POOL = [
   "type": "mcq",
   "question": "Which orientation leads to a localized or adaptation view that assumes products MUST be adapted to succeed?",
   "options": [
+   "Regiocentric orientation",
    "Ethnocentric orientation",
    "Polycentric orientation",
-   "Geocentric orientation",
-   "Regiocentric orientation"
+   "Geocentric orientation"
   ],
-  "answerIndex": 1,
+  "answerIndex": 2,
   "explanation": "✅ Polycentric. (📖 سؤال الكتاب 3، ص 27؛ الجواب ص 16)",
   "ref": {
    "url": "chapters/chapter-1-lesson.html#poly",
@@ -654,10 +654,10 @@ const CH1_POOL = [
   "ar": {
    "q": "أي توجه بيقود لنظرة محلية (تكييف) بتفترض إنو المنتجات لازم تتكيّف لتنجح؟",
    "o": {
+    "Regiocentric orientation": "التوجه الإقليمي",
     "Ethnocentric orientation": "التوجه المتمركز حول البلد الأم",
     "Polycentric orientation": "التوجه متعدد المراكز",
-    "Geocentric orientation": "التوجه العالمي",
-    "Regiocentric orientation": "التوجه الإقليمي"
+    "Geocentric orientation": "التوجه العالمي"
    }
   },
   "book": 3
@@ -693,12 +693,12 @@ const CH1_POOL = [
   "type": "mcq",
   "question": "When the region becomes the relevant geographic unit and management aims at a regionally integrated strategy, the company has a(n):",
   "options": [
-   "Polycentric orientation",
    "Regiocentric orientation",
    "Geocentric orientation",
-   "Ethnocentric orientation"
+   "Ethnocentric orientation",
+   "Polycentric orientation"
   ],
-  "answerIndex": 1,
+  "answerIndex": 0,
   "explanation": "✅ Regiocentric.",
   "ref": {
    "url": "chapters/chapter-1-lesson.html#regio",
@@ -707,10 +707,10 @@ const CH1_POOL = [
   "ar": {
    "q": "لما الإقليم يصير الوحدة الجغرافية المعتمدة، وهدف الإدارة استراتيجية إقليمية متكاملة، الشركة عندها:",
    "o": {
-    "Polycentric orientation": "التوجه متعدد المراكز",
     "Regiocentric orientation": "التوجه الإقليمي",
     "Geocentric orientation": "التوجه العالمي",
-    "Ethnocentric orientation": "التوجه المتمركز حول البلد الأم"
+    "Ethnocentric orientation": "التوجه المتمركز حول البلد الأم",
+    "Polycentric orientation": "التوجه متعدد المراكز"
    }
   }
  },
@@ -797,12 +797,12 @@ const CH1_POOL = [
   "type": "mcq",
   "question": "A company whose management has ______ a geocentric orientation is sometimes known as a global or transnational company.",
   "options": [
-   "adopted",
    "adapted",
    "rejected",
-   "ignored"
+   "ignored",
+   "adopted"
   ],
-  "answerIndex": 0,
+  "answerIndex": 3,
   "explanation": "✅ adopted (تبنّت). هون الكلمة adopted مو adaptation.",
   "ref": {
    "url": "chapters/chapter-1-lesson.html#geo-adopted",
@@ -811,10 +811,10 @@ const CH1_POOL = [
   "ar": {
    "q": "الشركة اللي إدارتها ______ التوجه العالمي بتنعرف أحياناً كشركة عالمية أو عابرة للحدود.",
    "o": {
-    "adopted": "تبنّت",
     "adapted": "كيّفت",
     "rejected": "رفضت",
-    "ignored": "تجاهلت"
+    "ignored": "تجاهلت",
+    "adopted": "تبنّت"
    }
   }
  },
@@ -823,12 +823,12 @@ const CH1_POOL = [
   "type": "mcq",
   "question": "Serving world markets from a single country, or sourcing globally to focus on select country markets, describes the:",
   "options": [
-   "Ethnocentric orientation",
    "Polycentric orientation",
    "Regiocentric orientation",
-   "Geocentric orientation"
+   "Geocentric orientation",
+   "Ethnocentric orientation"
   ],
-  "answerIndex": 3,
+  "answerIndex": 2,
   "explanation": "✅ Geocentric.",
   "ref": {
    "url": "chapters/chapter-1-lesson.html#geo-serve",
@@ -837,10 +837,10 @@ const CH1_POOL = [
   "ar": {
    "q": "خدمة أسواق العالم من بلد واحد، أو التزوّد عالمياً للتركيز على أسواق مختارة، بيوصف:",
    "o": {
-    "Ethnocentric orientation": "التوجه المتمركز حول البلد الأم",
     "Polycentric orientation": "التوجه متعدد المراكز",
     "Regiocentric orientation": "التوجه الإقليمي",
-    "Geocentric orientation": "التوجه العالمي"
+    "Geocentric orientation": "التوجه العالمي",
+    "Ethnocentric orientation": "التوجه المتمركز حول البلد الأم"
    }
   }
  },
@@ -1011,12 +1011,12 @@ const CH1_POOL = [
   "type": "mcq",
   "question": "______ means some type of advantage that a company enjoys by virtue of the fact that it has experience in more than one country.",
   "options": [
+   "Relative advantage",
    "Competitive advantage",
    "Economies of scale",
-   "Leverage",
-   "Relative advantage"
+   "Leverage"
   ],
-  "answerIndex": 2,
+  "answerIndex": 3,
   "explanation": "✅ Leverage. (📖 سؤال الكتاب 4، ص 27؛ الجواب ص 19)",
   "ref": {
    "url": "chapters/chapter-1-lesson.html#d-leverage",
@@ -1025,10 +1025,10 @@ const CH1_POOL = [
   "ar": {
    "q": "______ تعني نوع من الميزة بتتمتع فيها الشركة لأنو عندها خبرة بأكتر من بلد.",
    "o": {
+    "Relative advantage": "الميزة النسبية",
     "Competitive advantage": "الميزة التنافسية",
     "Economies of scale": "وفورات الحجم",
-    "Leverage": "الرافعة",
-    "Relative advantage": "الميزة النسبية"
+    "Leverage": "الرافعة"
    }
   },
   "book": 4
@@ -1064,12 +1064,12 @@ const CH1_POOL = [
   "type": "mcq",
   "question": "According to the book, the global company's greatest advantage is its:",
   "options": [
+   "experience transfers",
    "global strategy",
    "scale economies",
-   "resource utilization",
-   "experience transfers"
+   "resource utilization"
   ],
-  "answerIndex": 0,
+  "answerIndex": 1,
   "explanation": "✅ global strategy، المبنية على نظام معلومات بيمسح بيئة الأعمال العالمية.",
   "ref": {
    "url": "chapters/chapter-1-lesson.html#lev-strategy",
@@ -1078,10 +1078,10 @@ const CH1_POOL = [
   "ar": {
    "q": "حسب الكتاب، أكبر ميزة للشركة العالمية هي:",
    "o": {
+    "experience transfers": "نقل الخبرات",
     "global strategy": "استراتيجيتها العالمية",
     "scale economies": "وفورات الحجم",
-    "resource utilization": "استغلال الموارد",
-    "experience transfers": "نقل الخبرات"
+    "resource utilization": "استغلال الموارد"
    }
   }
  },
@@ -1156,12 +1156,12 @@ const CH1_POOL = [
   "type": "mcq",
   "question": "______ is also a recipe for market disaster if headquarters attempts to dictate when it should listen.",
   "options": [
+   "Leverage",
    "Myopia",
    "National controls",
-   "Opposition to globalization",
-   "Leverage"
+   "Opposition to globalization"
   ],
-  "answerIndex": 0,
+  "answerIndex": 1,
   "explanation": "✅ Myopia (management myopia).",
   "ref": {
    "url": "chapters/chapter-1-lesson.html#r-myopia",
@@ -1170,10 +1170,10 @@ const CH1_POOL = [
   "ar": {
    "q": "______ كمان وصفة لكارثة بالسوق إذا المقر حاول يفرض قراراتو بالوقت اللي لازم يسمع فيه.",
    "o": {
+    "Leverage": "الرافعة",
     "Myopia": "قصر النظر",
     "National controls": "الرقابة الوطنية",
-    "Opposition to globalization": "معارضة العولمة",
-    "Leverage": "الرافعة"
+    "Opposition to globalization": "معارضة العولمة"
    }
   }
  },
@@ -1182,12 +1182,12 @@ const CH1_POOL = [
   "type": "mcq",
   "question": "Parker Pen's top-down strategy, which ignored its local representatives, led to costly failures and a buyout by managers of its former ______ subsidiary.",
   "options": [
-   "UK",
    "Canadian",
    "Mexican",
-   "German"
+   "German",
+   "UK"
   ],
-  "answerIndex": 0,
+  "answerIndex": 3,
   "explanation": "✅ UK. وبعدين اشترتها Gillette.",
   "ref": {
    "url": "chapters/chapter-1-lesson.html#r-parker",
@@ -1196,10 +1196,10 @@ const CH1_POOL = [
   "ar": {
    "q": "استراتيجية Parker Pen من فوق لتحت، اللي تجاهلت ممثليها المحليين، أدّت لخسائر وشراء الشركة من مدراء فرعها السابق بـ______.",
    "o": {
-    "UK": "المملكة المتحدة",
     "Canadian": "كندا",
     "Mexican": "المكسيك",
-    "German": "ألمانيا"
+    "German": "ألمانيا",
+    "UK": "المملكة المتحدة"
    }
   }
  },
@@ -1316,12 +1316,12 @@ const CH1_POOL = [
   "type": "mcq",
   "question": "Without ______, European firms would not have sufficient economies of scale to be competitive with US firms.",
   "options": [
-   "local markets",
    "government support",
    "foreign markets",
-   "technical items"
+   "technical items",
+   "local markets"
   ],
-  "answerIndex": 2,
+  "answerIndex": 1,
   "explanation": "✅ foreign markets.",
   "ref": {
    "url": "chapters/chapter-1-lesson.html#b-survive",
@@ -1330,10 +1330,10 @@ const CH1_POOL = [
   "ar": {
    "q": "بدون ______، الشركات الأوروبية ما بيكون عندها وفورات حجم كافية لتنافس الشركات الأمريكية.",
    "o": {
-    "local markets": "الأسواق المحلية",
     "government support": "الدعم الحكومي",
     "foreign markets": "الأسواق الخارجية",
-    "technical items": "البنود التقنية"
+    "technical items": "البنود التقنية",
+    "local markets": "الأسواق المحلية"
    }
   }
  },
@@ -1356,12 +1356,12 @@ const CH1_POOL = [
   "type": "mcq",
   "question": "About 75 percent of this company's operating income and two-thirds of its operating revenue are generated outside North America:",
   "options": [
+   "McDonald's",
    "KFC",
    "Burger King",
-   "Coca-Cola",
-   "McDonald's"
+   "Coca-Cola"
   ],
-  "answerIndex": 2,
+  "answerIndex": 3,
   "explanation": "✅ Coca-Cola.",
   "ref": {
    "url": "chapters/chapter-1-lesson.html#b-sales",
@@ -1370,10 +1370,10 @@ const CH1_POOL = [
   "ar": {
    "q": "حوالي 75% من الدخل التشغيلي لهالشركة وثلثين إيراداتها التشغيلية من برّا أمريكا الشمالية:",
    "o": {
+    "McDonald's": "ماكدونالدز",
     "KFC": "KFC",
     "Burger King": "برغر كينغ",
-    "Coca-Cola": "كوكا كولا",
-    "McDonald's": "ماكدونالدز"
+    "Coca-Cola": "كوكا كولا"
    }
   }
  },
@@ -1382,12 +1382,12 @@ const CH1_POOL = [
   "type": "mcq",
   "question": "One way of ______ a company's risk is to consider foreign markets as a solution for variable demands.",
   "options": [
+   "increasing",
    "taking",
    "diversifying",
-   "avoiding",
-   "increasing"
+   "avoiding"
   ],
-  "answerIndex": 1,
+  "answerIndex": 2,
   "explanation": "✅ diversifying (Diversification).",
   "ref": {
    "url": "chapters/chapter-1-lesson.html#b-diversification",
@@ -1396,10 +1396,10 @@ const CH1_POOL = [
   "ar": {
    "q": "وحدة من طرق ______ مخاطر الشركة هي اعتبار الأسواق الخارجية حل لتقلّب الطلب.",
    "o": {
+    "increasing": "زيادة",
     "taking": "أخذ",
     "diversifying": "تنويع",
-    "avoiding": "تجنّب",
-    "increasing": "زيادة"
+    "avoiding": "تجنّب"
    }
   }
  },
@@ -1464,12 +1464,12 @@ const CH1_POOL = [
   "type": "mcq",
   "question": "The popularity of American-style hamburgers, fries and soft drinks growing around the world supports Levitt's view of the:",
   "options": [
+   "global market",
    "international market",
    "global village",
-   "international village",
-   "global market"
+   "international village"
   ],
-  "answerIndex": 1,
+  "answerIndex": 2,
   "explanation": "✅ global village. (📖 سؤال الكتاب 1، ص 27؛ الجواب ص 25 بحالة McDonald's)",
   "ref": {
    "url": "chapters/chapter-1-lesson.html#case-mcd",
@@ -1478,10 +1478,10 @@ const CH1_POOL = [
   "ar": {
    "q": "انتشار الهمبرغر والبطاطا والمشروبات الغازية الأمريكية حول العالم بيدعم نظرة ليفيت عن:",
    "o": {
+    "global market": "السوق العالمي",
     "international market": "السوق الدولي",
     "global village": "القرية العالمية",
-    "international village": "القرية الدولية",
-    "global market": "السوق العالمي"
+    "international village": "القرية الدولية"
    }
   },
   "book": 1

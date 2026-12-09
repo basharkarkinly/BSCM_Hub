@@ -1447,5 +1447,164 @@ const GLOSSARY = [
   "ref": "chapters/chapter-6-lesson.html#sourcing",
   "def": "Shifting production jobs or work assignments to another company to cut costs.",
   "ch": 6
+ },
+ {
+  "id": "internal-factors",
+  "en": "Internal factors",
+  "ar": "العوامل الداخلية",
+  "defAr": "حجم الشركة، خبرتها الدولية، ومنتجها.",
+  "ref": "chapters/chapter-7-lesson.html#internal",
+  "def": "Firm-specific criteria: firm size, international experience, product/service.",
+  "ch": 7
+ },
+ {
+  "id": "external-factors",
+  "en": "External factors",
+  "ar": "العوامل الخارجية",
+  "defAr": "المسافة الثقافية، خطر البلد، حجم السوق ونموه، شدة المنافسة.",
+  "ref": "chapters/chapter-7-lesson.html#external",
+  "def": "Environment-specific criteria: sociocultural distance, country risk/demand uncertainty, market size and growth, intensity of competition.",
+  "ch": 7
+ },
+ {
+  "id": "experience7",
+  "en": "International experience",
+  "ar": "الخبرة الدولية",
+  "defAr": "بتخفّض الكلفة وعدم التأكد وبتزيد احتمال الالتزام بموارد.",
+  "ref": "chapters/chapter-7-lesson.html#internal",
+  "def": "The extent to which a firm has been involved in operating internationally; reduces the cost and uncertainty of serving a market and increases the probability of committing resources.",
+  "ch": 7
+ },
+ {
+  "id": "risk-averse",
+  "en": "Risk-averse",
+  "ar": "متجنّب المخاطرة",
+  "defAr": "بيفضّل التصدير أو الترخيص.",
+  "ref": "chapters/chapter-7-lesson.html#desired",
+  "def": "Risk-averse decision-makers prefer export modes or licensing because they entail low resource commitment.",
+  "ch": 7
+ },
+ {
+  "id": "contract-mfg",
+  "en": "Contract manufacturing",
+  "ar": "التصنيع التعاقدي",
+  "aka": [
+   "Manufacturing contracts"
+  ],
+  "defAr": "شركة محلية بتصنّع، وإنت بتتحكم بالباقي، بلا التزام نهائي.",
+  "ref": "chapters/chapter-7-lesson.html#contract-mfg",
+  "def": "Enables the firm to have foreign sourcing (production) without making a final commitment; production handed to a local firm while the firm controls R&D, marketing, distribution, sales and servicing.",
+  "ch": 7
+ },
+ {
+  "id": "mgmt-contract",
+  "en": "Management contracting",
+  "ar": "عقود الإدارة",
+  "defAr": "بيع خبرة الإدارة لشركة أجنبية.",
+  "ref": "chapters/chapter-7-lesson.html#mgmt-contract",
+  "def": "A knowledge-based service of management (know-how): a foreign firm acquires operational management services from a domestic firm.",
+  "ch": 7
+ },
+ {
+  "id": "licensing",
+  "en": "Licensing",
+  "ar": "الترخيص",
+  "defAr": "بتعطي أصل محمي (اسم، براءة) مقابل رسوم أو royalties.",
+  "ref": "chapters/chapter-7-lesson.html#licensing",
+  "def": "A contractual arrangement whereby the licensor makes a legally protected asset available to the licensee in exchange for royalties, license fees, or other compensation.",
+  "ch": 7
+ },
+ {
+  "id": "royalties",
+  "en": "Royalties",
+  "ar": "الإتاوات",
+  "defAr": "مبلغ مقابل استعمال الأصل المرخّص.",
+  "ref": "chapters/chapter-7-lesson.html#licensing",
+  "def": "Compensation paid by the licensee for using the licensor's legally protected asset.",
+  "ch": 7
+ },
+ {
+  "id": "franchising",
+  "en": "Franchising",
+  "ar": "الامتياز التجاري",
+  "defAr": "بيع نموذج عمل لمستثمرين صغار عندن مصاري بلا خبرة.",
+  "ref": "chapters/chapter-7-lesson.html#franchising",
+  "def": "A marketing-oriented method of selling a business service, often to small independent investors who have working capital but little or no prior business experience.",
+  "ch": 7
+ },
+ {
+  "id": "product-franchise",
+  "en": "Product and trade name franchising",
+  "ar": "امتياز المنتج والاسم التجاري",
+  "defAr": "الوكيل بيستعمل الاسم والمنتج (متل معبئي الكولا).",
+  "ref": "chapters/chapter-7-lesson.html#franchising",
+  "def": "Very similar to trademark licensing: suppliers contract with dealers who use the trade name, trademark and product line (e.g., Coca-Cola and Pepsi bottlers).",
+  "ch": 7
+ },
+ {
+  "id": "business-format",
+  "en": "Business format 'package' franchising",
+  "ar": "امتياز نموذج العمل (الحزمة)",
+  "defAr": "حزمة كاملة: علامة، تصميم، خبرة، أسرار، موقع…",
+  "ref": "chapters/chapter-7-lesson.html#franchising",
+  "def": "The package contains most elements needed to establish and run the business profitably in a prescribed manner, regulated and controlled by the franchisor.",
+  "ch": 7
+ },
+ {
+  "id": "fdi",
+  "en": "Foreign direct investment (FDI)",
+  "ar": "الاستثمار الأجنبي المباشر",
+  "aka": [
+   "FDI"
+  ],
+  "defAr": "استثمار مباشر بأصول برّا (تأسيس جديد، استحواذ، اندماج).",
+  "ref": "chapters/chapter-7-lesson.html#fdi",
+  "def": "Investment in or acquisition of plants, equipment or other assets abroad; includes green-field investment, acquisitions and mergers.",
+  "ch": 7
+ },
+ {
+  "id": "wos",
+  "en": "Wholly owned subsidiary",
+  "ar": "شركة تابعة مملوكة بالكامل",
+  "defAr": "ملكية 100%، أوسع شكل للدخول.",
+  "ref": "chapters/chapter-7-lesson.html#fdi",
+  "def": "100% ownership; the most extensive form of market entry in global markets.",
+  "ch": 7
+ },
+ {
+  "id": "greenfield",
+  "en": "Green-field investment",
+  "ar": "استثمار التأسيس الجديد",
+  "defAr": "تبني شي جديد من الصفر.",
+  "ref": "chapters/chapter-7-lesson.html#fdi",
+  "def": "Establishing an entirely new start-up abroad.",
+  "ch": 7
+ },
+ {
+  "id": "acquisition",
+  "en": "Acquisition",
+  "ar": "الاستحواذ",
+  "defAr": "شراء شركة موجودة برّا.",
+  "ref": "chapters/chapter-7-lesson.html#fdi",
+  "def": "When MNCs buy existing companies in another country.",
+  "ch": 7
+ },
+ {
+  "id": "joint-venture",
+  "en": "Joint venture",
+  "ar": "المشروع المشترك",
+  "defAr": "شركاء بيملكوا سوا كيان جديد ببلد واحد.",
+  "ref": "chapters/chapter-7-lesson.html#jv",
+  "def": "An entry strategy for a single target country in which the partners share ownership of a newly created business entity.",
+  "ch": 7
+ },
+ {
+  "id": "strategic-alliance",
+  "en": "Strategic alliances",
+  "ar": "التحالفات الاستراتيجية",
+  "defAr": "تحالف منظمتين أو أكتر لأهداف استراتيجية مشتركة.",
+  "ref": "chapters/chapter-7-lesson.html#alliances",
+  "def": "A broader form of partnership: a coalition of two or more organizations to achieve strategically significant goals that are mutually beneficial.",
+  "ch": 7
  }
 ];

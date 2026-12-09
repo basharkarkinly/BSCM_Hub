@@ -611,3 +611,50 @@ function renderPaymentMeter(id){
   };
   ask();
 }
+
+/* ---------- الفصل 7: سلّم الدخول (التزام الموارد ← التحكم والخطر والمرونة) + اختار لهاديا ---------- */
+function renderEntryLadder(id){
+  const root = document.getElementById(id); if(!root) return;
+  const L = [
+    {k:"Indirect exporting", c:1, ctl:"قليل أو معدوم", flex:"عالية", note:"وسيط ببلدك، والتزام موارد قليل كتير."},
+    {k:"Direct exporting", c:2, ctl:"أكتر من غير المباشر", flex:"عالية", note:"بتبيع مباشرة، وfeedback أكتر من السوق."},
+    {k:"Licensing / Contract manufacturing", c:3, ctl:"قليل (لازم تراقب الجودة)", flex:"متوسطة", note:"طريقة وسطية (intermediate)، والمتجنّب للمخاطرة بيحبها."},
+    {k:"Franchising", c:3, ctl:"مو كامل على الفروع", flex:"متوسطة", note:"توسع بأقل استثمار، وخطر سياسي محدود."},
+    {k:"Joint venture", c:4, ctl:"محدود، وممكن خلافات", flex:"قليلة", note:"بيقسم الخطر والكلفة مع شريك."},
+    {k:"Wholly owned subsidiary (FDI)", c:5, ctl:"الأعلى", flex:"الأقل (الأغلى والأصعب تتغير)", note:"أوسع شكل للدخول، وأكبر التزام وتعرّض للمخاطر."},
+  ];
+  const S = [
+    {s:"المدير متجنّب للمخاطرة وبدو التزام موارد قليل كتير.", ok:[0,1,2]},
+    {s:"خطر البلد عالي جداً والطلب مش مضمون.", ok:[0,1]},
+    {s:"السوق كبير وعم يكبر و«هاديا» بدها أكبر تحكم ممكن ومستعدة تصرف.", ok:[5]},
+    {s:"المسافة الثقافية كبيرة، وبدها تقسم الخطر مع شريك محلي بيعرف السوق.", ok:[4]},
+    {s:"بدها تتوسع بسرعة بكافيهات بأقل استثمار من عندها.", ok:[3]},
+  ];
+  root.innerHTML = `<div class="ld"><h3 style="margin:16px 0 6px">🪜 سلّم الدخول: كل ما طلعت درجة، زاد التزام الموارد</h3>
+    <p class="g-hint">اكبس عالدرجة لتشوف التحكم والمرونة، وبعدين جرّب «اختار لهاديا».</p>
+    <div class="ld-steps">${L.map((l, i) => `<button type="button" class="ld-step" data-i="${i}" style="--lv:${l.c}"><span class="lv">${"▮".repeat(l.c)}</span><b dir="ltr">${l.k}</b></button>`).join("")}</div>
+    <div class="ld-info"></div><div class="ld-game"></div></div>`;
+  const info = root.querySelector(".ld-info");
+  const showStep = i => {
+    root.querySelectorAll(".ld-step").forEach((b, j) => b.classList.toggle("on", i === j));
+    const l = L[i];
+    info.innerHTML = `<div class="g-box"><b dir="ltr">${l.k}</b><p>🔒 <b>التحكم:</b> ${l.ctl} · 🔁 <b>المرونة:</b> ${l.flex}</p><p>${l.note}</p></div>`;
+  };
+  root.querySelectorAll(".ld-step").forEach(b => b.onclick = () => showStep(+b.dataset.i));
+  showStep(0);
+  const g = root.querySelector(".ld-game");
+  let k = 0, sc = 0;
+  const ask = () => {
+    if(k >= S.length){ g.innerHTML = `<div class="g-done"><div class="big">${sc} / ${S.length}</div><button class="btn btn-teal" type="button">🔄 من جديد</button></div>`; g.querySelector("button").onclick = () => { k = 0; sc = 0; ask(); }; return; }
+    g.innerHTML = `<div class="g-box"><b>☕ اختار لهاديا (${k + 1}/${S.length}):</b><p>${S[k].s}</p><p class="g-hint">اكبس عالدرجة المناسبة بالسلّم فوق.</p><div class="g-fb"></div></div>`;
+    root.querySelectorAll(".ld-step").forEach(b => b.onclick = () => {
+      const i = +b.dataset.i; showStep(i);
+      const ok = S[k].ok.includes(i); if(ok) sc++;
+      const fb = g.querySelector(".g-fb"); fb.className = "g-fb show " + (ok ? "ok" : "no");
+      fb.innerHTML = `${ok ? "✔️ مناسبة" : "✖️ مو الأنسب"}. الأنسب حسب الكتاب: <b dir="ltr">${S[k].ok.map(j => L[j].k).join(" / ")}</b><br><button type="button" class="btn btn-primary g-next">التالي ⬅</button>`;
+      fb.querySelector(".g-next").onclick = () => { k++; root.querySelectorAll(".ld-step").forEach(x => x.onclick = () => showStep(+x.dataset.i)); ask(); };
+      root.querySelectorAll(".ld-step").forEach(x => x.onclick = () => showStep(+x.dataset.i));
+    });
+  };
+  ask();
+}

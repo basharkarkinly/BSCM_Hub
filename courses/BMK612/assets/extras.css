@@ -255,3 +255,9 @@ ul.mini li{ margin-bottom:4px; }
 .pm-bar span{ display:flex; align-items:center; justify-content:center; white-space:nowrap; overflow:hidden; transition:width .3s; }
 .pm-bar .ex{ background:#D7263D; } .pm-bar .im{ background:#1F4E79; } .pm-bar .bk{ background:#14B8A6; }
 .pm-quiz{ margin-top:12px; }
+/* ---------- الفصل 7: سلّم الدخول ---------- */
+.ld-steps{ display:flex; flex-direction:column-reverse; gap:6px; margin:10px 0; }
+.ld-step{ display:flex; align-items:center; gap:10px; font-family:inherit; text-align:right; padding:10px 14px; border-radius:12px; border:2px solid var(--border); background:#fff; cursor:pointer; margin-inline-start:calc((var(--lv) - 1) * 6%); }
+.ld-step .lv{ color:#14B8A6; letter-spacing:2px; font-size:.8rem; min-width:62px; direction:ltr; }
+.ld-step.on{ border-color:#1F4E79; background:#EEF6FF; }
+@media (max-width:640px){ .ld-step{ margin-inline-start:calc((var(--lv) - 1) * 3%); } }

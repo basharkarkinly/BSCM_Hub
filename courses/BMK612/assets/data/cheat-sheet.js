@@ -545,5 +545,86 @@ const CHEAT_SHEETS = [
    "Draft: الخطر على <b>المصدّر</b>.",
    "«culture risk» مو من عوامل التوريد."
   ]
+ },
+ {
+  "ch": 7,
+  "title": "استراتيجيات دخول الأسواق الخارجية",
+  "rows": [
+   {
+    "k": "firm size · experience · product",
+    "a": "Internal factors"
+   },
+   {
+    "k": "sociocultural distance · country risk · market size · competition",
+    "a": "External factors"
+   },
+   {
+    "k": "reduces cost and uncertainty → increases probability of commitment",
+    "a": "International experience"
+   },
+   {
+    "k": "soft drinks & beer · shipment costs prohibitive",
+    "a": "Licensing / local bottling"
+   },
+   {
+    "k": "risk-averse prefer…",
+    "a": "Export modes or licensing"
+   },
+   {
+    "k": "most control / most flexibility",
+    "a": "Wholly owned subsidiary / Export modes"
+   },
+   {
+    "k": "foreign sourcing without final commitment · Benetton, IKEA",
+    "a": "Contract manufacturing"
+   },
+   {
+    "k": "knowledge-based service of management (know-how)",
+    "a": "Management contracting"
+   },
+   {
+    "k": "legally protected asset · royalties",
+    "a": "Licensing"
+   },
+   {
+    "k": "marketing-oriented method of selling a business service",
+    "a": "Franchising"
+   },
+   {
+    "k": "Coca-Cola & Pepsi bottlers",
+    "a": "Product and trade name franchising"
+   },
+   {
+    "k": "package: designs, patents, know-how, location",
+    "a": "Business format franchising"
+   },
+   {
+    "k": "100% ownership · most extensive",
+    "a": "Wholly owned subsidiary (FDI)"
+   },
+   {
+    "k": "FDI disadvantage",
+    "a": "Capital cost · political risk · financial risk"
+   },
+   {
+    "k": "single target country · shared ownership of a new entity",
+    "a": "Joint venture"
+   },
+   {
+    "k": "broader partnership · coalition",
+    "a": "Strategic alliances"
+   },
+   {
+    "k": "Chrysler–Mitsubishi / Matsushita–IBM / Boeing 777",
+    "a": "Distribution / Manufacturing / R&D alliances"
+   }
+  ],
+  "traps": [
+   "Experience بتخفّض <b>cost</b> وبتزيد <b>probability</b> الالتزام.",
+   "Country risk = عامل <b>خارجي</b>.",
+   "«image developed in the market» = <b>عيب</b> بالترخيص.",
+   "«exposure to political risks» = <b>عيب</b> بالـFDI.",
+   "الطرق الهرمية <b>الأقل</b> مرونة."
+  ]
  }
 ];

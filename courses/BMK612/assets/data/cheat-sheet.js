@@ -324,5 +324,109 @@ const CHEAT_SHEETS = [
    "Quota بتقلّل <b>الحجم</b>، وTariffs بترفع <b>السعر</b>.",
    "العقوبات غالباً <b>unsuccessful</b>."
   ]
+ },
+ {
+  "ch": 4,
+  "title": "نظام المعلومات وبحوث السوق",
+  "rows": [
+   {
+    "k": "people, systems and processes · regular, continuous and orderly flow",
+    "a": "International marketing information system"
+   },
+   {
+    "k": "scan the ___ environment",
+    "a": "international (مو local)"
+   },
+   {
+    "k": "links consumer… to the marketer through information",
+    "a": "Marketing research (AMA)"
+   },
+   {
+    "k": "simultaneously or sequentially… more than one country",
+    "a": "International marketing research"
+   },
+   {
+    "k": "six-pointed stars",
+    "a": "Cultural differences"
+   },
+   {
+    "k": "physical features",
+    "a": "Racial differences"
+   },
+   {
+    "k": "cricket in England / ice hockey",
+    "a": "Historical differences"
+   },
+   {
+    "k": "England & Germany national samples · Spain >100,000",
+    "a": "Actual & potential target groups"
+   },
+   {
+    "k": "first-hand · original research · tailor-made",
+    "a": "Primary data"
+   },
+   {
+    "k": "exploratory · unstructured · small samples",
+    "a": "Qualitative research"
+   },
+   {
+    "k": "large number · structured · yes/no",
+    "a": "Quantitative research"
+   },
+   {
+    "k": "already serving customer needs",
+    "a": "Existing markets"
+   },
+   {
+    "k": "undiscovered segment · prime mover",
+    "a": "Latent market"
+   },
+   {
+    "k": "if a trend continues",
+    "a": "Incipient market"
+   },
+   {
+    "k": "most important method · attitudes, habits, market size",
+    "a": "Survey"
+   },
+   {
+    "k": "translated back by a different translator · comprehension & validity",
+    "a": "Back translation"
+   },
+   {
+    "k": "tracked over time",
+    "a": "Consumer panel"
+   },
+   {
+    "k": "moderator · 6–10 people · qualitative",
+    "a": "Focus group"
+   },
+   {
+    "k": "what people do, not why",
+    "a": "Observation"
+   },
+   {
+    "k": "same value → equivalent scores",
+    "a": "Scalar equivalence"
+   },
+   {
+    "k": "equal chance / easy to reach / each category",
+    "a": "Probability / Convenience / Quota sample"
+   },
+   {
+    "k": "manageable units",
+    "a": "Factor analysis"
+   },
+   {
+    "k": "within-group similarities · suits international research",
+    "a": "Cluster analysis"
+   }
+  ],
+  "traps": [
+   "IMIS بيمسح البيئة <b>international</b> مو local.",
+   "Racial = <b>physical</b> features.",
+   "Focus group = <b>qualitative</b>.",
+   "Observation = <b>what</b> مو why."
+  ]
  }
 ];

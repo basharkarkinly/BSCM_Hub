@@ -136,6 +136,10 @@
     ".sidebar-link.scs-lk{cursor:pointer}.sidebar-link.scs-lk .scs-free{font-size:.72rem;padding:0 7px}",
     ".scs-strip{display:block;width:100%;flex:0 0 100%;box-sizing:border-box;background:#E7F7EF;border:1px solid #BDE8D2;color:#14583D;border-radius:14px;padding:12px 16px;margin:16px 0 4px;font-size:.95rem;line-height:1.8;font-family:inherit}",
     ".scs-strip a{color:#0E6B4A;font-weight:800}",
+    ".scs-gold{box-sizing:border-box;background:#FFF8EC;border:1px solid #FFD79A;border-inline-start:5px solid #FF9F1C;color:#3A2A08;border-radius:14px;padding:12px 16px;margin:0 0 16px;font-size:.93rem;line-height:1.9;font-family:inherit;text-align:start}",
+    ".scs-gold b{color:#8A5300}",
+    ".hero .scs-gold{background:rgba(255,255,255,.1);border-color:rgba(255,255,255,.22);border-inline-start-color:#FF9F1C;color:inherit;margin:16px 0 0;max-width:640px}",
+    ".hero .scs-gold b{color:#FFC163}",
     ".scs-gx{position:absolute;top:10px;left:10px;width:34px;height:34px;border-radius:50%;border:1px solid #E3E7F0;background:#F5F7FB;font-size:1.1rem;cursor:pointer;color:inherit}"
   ].join("\n");
   var st = document.createElement("style"); st.textContent = css; document.head.appendChild(st);
@@ -255,6 +259,17 @@
 
   /* صفحات المقررات: مقدمة الدرس (سطرين) ووصف المقرر (3 أسطر) بينطووا، وزر «اقرأ المزيد» بيفتحهن */
   function isCoursePage() { return /\/courses\/[^\/]+\//.test(location.pathname); }
+  /* 🥈 القاعدة الذهبية التانية — بكل المواد (إلا اختبار تحديد المستوى):
+     بالصفحة الرئيسية للمادة تحت أزرار الهيرو، وفوق كل تدريب وامتحان وفحص نهائي */
+  var GOLD2 = "🥈 <b>القاعدة الذهبية: كل مرة أسئلة جديدة</b><br>كل ما رجعت فتت عالتدريب أو الامتحان، بتطلعلك أسئلة جديدة غير يلي شفتها. فعيد قد ما بدك، لحتى تقدر تجاوب ع أي نوع من الأسئلة.";
+  function goldenRule() {
+    if (/\/courses\/ENG_PT\//.test(location.pathname)) return;
+    function box() { var d = document.createElement("div"); d.className = "scs-gold"; d.setAttribute("role", "note"); d.innerHTML = GOLD2; return d; }
+    var q = document.getElementById("quiz-container");
+    if (q && q.parentNode && !q.parentNode.querySelector(".scs-gold")) q.parentNode.insertBefore(box(), q);
+    var cta = document.querySelector(".hero .cta-row");
+    if (cta && document.querySelector(".chapters-grid") && !cta.parentNode.querySelector(".scs-gold")) cta.parentNode.insertBefore(box(), cta.nextSibling);
+  }
   function setupMore() {
     var root = document.documentElement;
     if (root.classList.contains("scs-course")) return;
@@ -658,7 +673,7 @@
   function init(opts) {
     opts = opts || {};
     onDom(function () {
-      if (isCoursePage()) { setupMore(); refHighlight(); }
+      if (isCoursePage()) { setupMore(); refHighlight(); goldenRule(); }
       var open = opts.guest || isTrialPage();
       if (open && window.SCAuth) {
         var s0 = SCAuth.getSession();

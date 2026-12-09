@@ -7,13 +7,26 @@
   try { HUB = new URL("../", document.currentScript.src).href; } catch (e) { HUB = ""; }
   function hubUrl(page) { return (HUB || "") + page; }
 
+  // مهلة قصوى للسيرفر: إذا النت بطيء أو Apps Script علّق، ما منخلّي الصفحة مخفية (شاشة سودا/بيضا) للأبد.
+  // بعد المهلة بنعتبرها "offline" والصفحة بتفتح مع رسالة ضعف الاتصال.
+  var API_TIMEOUT_MS = 10000;
+
   function api(action, payload) {
-    return fetch(SC_CONFIG.API_URL, {
+    var ctrl = (typeof AbortController !== "undefined") ? new AbortController() : null;
+    var timer;
+    var timeout = new Promise(function (_, reject) {
+      timer = setTimeout(function () { if (ctrl) ctrl.abort(); reject(new Error("TIMEOUT")); }, API_TIMEOUT_MS);
+    });
+    var req = fetch(SC_CONFIG.API_URL, {
       method: "POST",
       // text/plain يتجنب طلب preflight اللي ما بيدعمو Apps Script
       headers: { "Content-Type": "text/plain;charset=utf-8" },
-      body: JSON.stringify(Object.assign({ action: action }, payload || {}))
+      body: JSON.stringify(Object.assign({ action: action }, payload || {})),
+      signal: ctrl ? ctrl.signal : undefined
     }).then(function (r) { return r.json(); });
+    return Promise.race([req, timeout]).then(
+      function (v) { clearTimeout(timer); return v; },
+      function (e) { clearTimeout(timer); throw e; });
   }
 
   function getSession() {

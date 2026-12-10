@@ -1140,6 +1140,304 @@ const GLOSSARY = [
   "ch": 4
  },
  {
+  "id": "segmentation",
+  "en": "International market segmentation",
+  "ar": "تجزئة السوق الدولي",
+  "defAr": "تحديد شرائح (دول أو مجموعات زبائن) متشابهة بتتجاوب بنفس الطريقة مع المزيج التسويقي.",
+  "ref": "chapters/chapter-5-lesson.html#definition",
+  "def": "The process of identifying specific segments—whether country or individual consumer groups—of potential customers with homogeneous attributes who are likely to exhibit similar responses to a marketing mix.",
+  "ch": 5
+ },
+ {
+  "id": "pluralization",
+  "en": "Pluralization of consumption",
+  "ar": "تعدّدية الاستهلاك",
+  "aka": [
+   "segment simultaneity"
+  ],
+  "defAr": "نفس الشرائح الجديدة بتطلع ببلدان كتير بنفس الوقت (بيتزا وسوشي بكل مكان).",
+  "ref": "chapters/chapter-5-lesson.html#definition",
+  "def": "Levitt's thesis: consumers in different countries increasingly seek variety, and the same new segments emerge in multiple national markets (e.g., pizza and sushi worldwide).",
+  "ch": 5
+ },
+ {
+  "id": "country-screening",
+  "en": "Country screening",
+  "ar": "غربلة الدول",
+  "defAr": "فلترة الدول حسب التشابه الثقافي والجاذبية والقرب والبنية التحتية.",
+  "ref": "chapters/chapter-5-lesson.html#reasons",
+  "def": "Using criteria such as cultural similarity, market attractiveness (per capita GNP), geographic proximity and economic infrastructure to screen countries.",
+  "ch": 5
+ },
+ {
+  "id": "bcg",
+  "en": "BCG growth-share matrix",
+  "ar": "مصفوفة BCG للنمو والحصة",
+  "defAr": "تقسيم الدول حسب إمكانية النمو والوضع التنافسي لتوزيع الموارد.",
+  "ref": "chapters/chapter-5-lesson.html#reasons",
+  "def": "A segmentation-for-resource-allocation approach: countries are grouped by (1) growth potential of the business in the country and (2) the company's competitive position (e.g., market share).",
+  "ch": 5
+ },
+ {
+  "id": "identifiable",
+  "en": "Identifiable",
+  "ar": "قابلة للتحديد",
+  "defAr": "سهل نعرّفها ونقيسها.",
+  "ref": "chapters/chapter-5-lesson.html#effective",
+  "def": "Segments should be easy to define and to measure; easy for objective traits (gender, age), harder for values or lifestyle.",
+  "ch": 5
+ },
+ {
+  "id": "sizable",
+  "en": "Sizable",
+  "ar": "كبيرة كفاية",
+  "defAr": "كبيرة لدرجة تستاهل.",
+  "ref": "chapters/chapter-5-lesson.html#effective",
+  "def": "Segments should be large enough to be worth going after; flexible manufacturing relaxes this criterion.",
+  "ch": 5
+ },
+ {
+  "id": "accessible",
+  "en": "Accessible",
+  "ar": "ممكن الوصول إلها",
+  "defAr": "سهل نوصلها بالترويج والتوزيع.",
+  "ref": "chapters/chapter-5-lesson.html#effective",
+  "def": "Segments should be easy to reach through promotional and distributional efforts.",
+  "ch": 5
+ },
+ {
+  "id": "actionable",
+  "en": "Actionable",
+  "ar": "قابلة للتنفيذ",
+  "defAr": "المزيج المطلوب متوافق مع أهداف الشركة وكفاءاتها.",
+  "ref": "chapters/chapter-5-lesson.html#effective",
+  "def": "The marketing mix needed to address the segment is consistent with the goals and core competencies of the company.",
+  "ch": 5
+ },
+ {
+  "id": "geo-seg",
+  "en": "Geographic segmentation",
+  "ar": "التجزئة الجغرافية",
+  "defAr": "تقسيم العالم لمناطق؛ ميزتها القرب، وعيبها إنو القرب ما بيعني تشابه.",
+  "ref": "chapters/chapter-5-lesson.html#geo",
+  "def": "Dividing the world into geographic subsets; advantage = proximity; limitation = being in the same region does not mean markets are similar (Japan vs Vietnam).",
+  "ch": 5
+ },
+ {
+  "id": "demo-seg",
+  "en": "Demographic segmentation",
+  "ar": "التجزئة الديموغرافية",
+  "defAr": "حسب خصائص قابلة للقياس: دخل، عدد سكان، عمر، جنس، تعليم، مهنة.",
+  "ref": "chapters/chapter-5-lesson.html#demo",
+  "def": "Based on measurable characteristics of populations: income, population size, age distribution, gender, education and occupation.",
+  "ch": 5
+ },
+ {
+  "id": "triad",
+  "en": "Triad",
+  "ar": "الثالوث (الاتحاد الأوروبي، أمريكا الشمالية، اليابان)",
+  "defAr": "بيولّد تلتين الدخل العالمي وفيه 12% بس من سكان العالم.",
+  "ref": "chapters/chapter-5-lesson.html#income",
+  "def": "Generates about two-thirds of world GNI while holding only 12% of the world's population.",
+  "ch": 5
+ },
+ {
+  "id": "ppp",
+  "en": "Purchasing power parity (PPP)",
+  "ar": "تعادل القوة الشرائية",
+  "defAr": "مقارنة الدخل حسب القوة الشرائية الحقيقية.",
+  "ref": "chapters/chapter-5-lesson.html#income",
+  "def": "GNI and other income measures converted to dollars should be calculated according to purchasing power parities or direct price comparisons.",
+  "ch": 5
+ },
+ {
+  "id": "global-teens",
+  "en": "Global teens",
+  "ar": "المراهقين العالميين",
+  "defAr": "عمر 12–19، استهلاكن متشابه بكل العالم.",
+  "ref": "chapters/chapter-5-lesson.html#age",
+  "def": "Young people between 12 and 19 whose shared interest in fashion, music and a youthful lifestyle makes their consumption consistent across borders.",
+  "ch": 5
+ },
+ {
+  "id": "global-elite",
+  "en": "Global elite",
+  "ar": "النخبة العالمية",
+  "defAr": "أغنياء ومسافرين بيشتروا منتجات فخمة وحصرية.",
+  "ref": "chapters/chapter-5-lesson.html#age",
+  "def": "Affluent consumers who are well traveled and have the money to spend on prestigious products with an image of exclusivity.",
+  "ch": 5
+ },
+ {
+  "id": "psycho-seg",
+  "en": "Psychographic segmentation",
+  "ar": "التجزئة النفسية (حسب نمط الحياة)",
+  "defAr": "حسب نمط الحياة والقيم والآراء.",
+  "ref": "chapters/chapter-5-lesson.html#psycho",
+  "def": "Grouping consumers according to lifestyle: attitudes, opinions and core values; how they live, spend money and allocate time.",
+  "ch": 5
+ },
+ {
+  "id": "behav-seg",
+  "en": "Behavioral segmentation",
+  "ar": "التجزئة السلوكية",
+  "defAr": "حسب الشراء والاستخدام وكميتو وتكرارو.",
+  "ref": "chapters/chapter-5-lesson.html#behav",
+  "def": "Focuses on whether people buy and use a product, how often and how much; usage rates and user status.",
+  "ch": 5
+ },
+ {
+  "id": "usage-rate",
+  "en": "Usage rate",
+  "ar": "معدل الاستخدام",
+  "defAr": "كثيف، متوسط، خفيف، أو ما بيستعمل.",
+  "ref": "chapters/chapter-5-lesson.html#behav",
+  "def": "Heavy, medium, light or non-user.",
+  "ch": 5
+ },
+ {
+  "id": "user-status",
+  "en": "User status",
+  "ar": "حالة المستخدم",
+  "defAr": "محتمل، ما بيستعمل، قديم، منتظم، أول مرة، أو زبون منافس.",
+  "ref": "chapters/chapter-5-lesson.html#behav",
+  "def": "Potential users, non-users, ex-users, regulars, first-timers and users of competitors' products.",
+  "ch": 5
+ },
+ {
+  "id": "pareto",
+  "en": "80/20 rule (Pareto's Law)",
+  "ar": "قاعدة 80/20 (قانون باريتو)",
+  "aka": [
+   "law of disproportionality"
+  ],
+  "defAr": "80% من الإيرادات من 20% من المنتجات أو الزبائن.",
+  "ref": "chapters/chapter-5-lesson.html#behav",
+  "def": "80% of a company's revenues or profits are accounted for by 20% of its products or customers.",
+  "ch": 5
+ },
+ {
+  "id": "benefit-seg",
+  "en": "Benefit segmentation",
+  "ar": "التجزئة حسب المنفعة",
+  "defAr": "حسب المنفعة اللي بدو ياها الزبون، بغض النظر عن الجغرافيا.",
+  "ref": "chapters/chapter-5-lesson.html#benefit",
+  "def": "Based on understanding the problem a product solves, the benefit it offers or the issue it addresses, regardless of geography (toothpaste example).",
+  "ch": 5
+ },
+ {
+  "id": "target-market",
+  "en": "Target market",
+  "ar": "السوق المستهدف",
+  "defAr": "مجموعة مشترين باحتياجات مشتركة قررت الشركة تخدمها.",
+  "ref": "chapters/chapter-5-lesson.html#target",
+  "def": "A set of buyers who share common needs or characteristics that the company decides to serve.",
+  "ch": 5
+ },
+ {
+  "id": "undiff",
+  "en": "Standardized (undifferentiated) international marketing",
+  "ar": "التسويق الدولي الموحّد (غير المتمايز)",
+  "defAr": "سوق جماهيري عالمي بمزيج موحّد.",
+  "ref": "chapters/chapter-5-lesson.html#undiff",
+  "def": "Based on the premise that a mass market exists around the world, served with a standardized marketing mix; minimal adaptation and intensive distribution.",
+  "ch": 5
+ },
+ {
+  "id": "diff",
+  "en": "Differentiated international marketing",
+  "ar": "التسويق الدولي المتمايز",
+  "defAr": "شريحتين أو أكتر، ولكل وحدة مزيج.",
+  "ref": "chapters/chapter-5-lesson.html#diff",
+  "def": "Targeting two or more distinct market segments with multiple marketing mix offerings (GM, Nike).",
+  "ch": 5
+ },
+ {
+  "id": "concentrated",
+  "en": "Concentrated international marketing",
+  "ar": "التسويق الدولي المركّز",
+  "defAr": "حصة كبيرة من شريحة وحدة أو كم شريحة، لما الموارد محدودة.",
+  "ref": "chapters/chapter-5-lesson.html#concentrated",
+  "def": "Going after a large share of one or a few segments or niches; appealing when resources are limited (Winterhalter).",
+  "ch": 5
+ },
+ {
+  "id": "niche",
+  "en": "Niche",
+  "ar": "سوق متخصص (نيش)",
+  "defAr": "شريحة وحدة من السوق العالمي.",
+  "ref": "chapters/chapter-5-lesson.html#concentrated",
+  "def": "A single segment of the global market.",
+  "ch": 5
+ },
+ {
+  "id": "brand-position",
+  "en": "Brand position",
+  "ar": "تموضع العلامة",
+  "aka": [
+   "positioning",
+   "brand positioning"
+  ],
+  "defAr": "المكان اللي بياخدو المنتج بعقل الزبون مقارنة بالمنافسين.",
+  "ref": "chapters/chapter-5-lesson.html#positioning",
+  "def": "The way the brand is defined by consumers on important attributes—the place the product occupies in consumers' minds relative to competing products.",
+  "ch": 5
+ },
+ {
+  "id": "transformation-ad",
+  "en": "Transformation advertising",
+  "ar": "إعلان التحويل",
+  "defAr": "إعلان بيغيّر تجربة الشراء والاستخدام ليبرّر سعر أعلى.",
+  "ref": "chapters/chapter-5-lesson.html#pos-quality",
+  "def": "Advertising that seeks to change the experience of buying and using a product—the benefit—to justify a higher price.",
+  "ch": 5
+ },
+ {
+  "id": "gccp",
+  "en": "Global consumer culture positioning (GCCP)",
+  "ar": "التموضع حسب الثقافة الاستهلاكية العالمية",
+  "defAr": "العلامة رمز لثقافة أو شريحة عالمية.",
+  "ref": "chapters/chapter-5-lesson.html#gccp",
+  "def": "Identifies a brand as a symbol of a particular global culture or segment; suits high-tech and high-touch products.",
+  "ch": 5
+ },
+ {
+  "id": "high-tech",
+  "en": "High-tech products",
+  "ar": "منتجات عالية التقنية",
+  "defAr": "معقدة تقنياً وصعبة تنشرح.",
+  "ref": "chapters/chapter-5-lesson.html#gccp",
+  "def": "Sophisticated, technologically complex and/or difficult to explain or understand.",
+  "ch": 5
+ },
+ {
+  "id": "high-touch",
+  "en": "High-touch products",
+  "ar": "منتجات عالية اللمسة العاطفية",
+  "defAr": "الدافع لشرائها عاطفي مو عقلاني.",
+  "ref": "chapters/chapter-5-lesson.html#gccp",
+  "def": "Generally energized by emotional motives rather than rational ones.",
+  "ch": 5
+ },
+ {
+  "id": "fccp",
+  "en": "Foreign consumer culture positioning (FCCP)",
+  "ar": "التموضع حسب ثقافة استهلاكية أجنبية",
+  "defAr": "ربط العلامة ببلد أو ثقافة أجنبية.",
+  "ref": "chapters/chapter-5-lesson.html#fccp",
+  "def": "Associates the brand's users, use occasions or production origins with a foreign country or culture (the American-ness of Levi's, Marlboro, Harley-Davidson).",
+  "ch": 5
+ },
+ {
+  "id": "lccp",
+  "en": "Local consumer culture positioning (LCCP)",
+  "ar": "التموضع حسب الثقافة الاستهلاكية المحلية",
+  "defAr": "ربط العلامة بالثقافة المحلية وأهل البلد.",
+  "ref": "chapters/chapter-5-lesson.html#lccp",
+  "def": "Associates the brand with local cultural meanings and norms, portrays it as consumed by local people or locally produced for local consumers.",
+  "ch": 5
+ },
+ {
   "id": "export-selling",
   "en": "Export selling",
   "ar": "البيع التصديري",
@@ -1814,5 +2112,883 @@ const GLOSSARY = [
   "ref": "chapters/chapter-8-lesson.html#coo",
   "def": "Perceptions about particular countries extend to products from those countries; they become part of a brand's image and contribute to brand equity.",
   "ch": 8
+ },
+ {
+  "id": "coo9",
+  "en": "Country of origin (pricing)",
+  "ar": "بلد المنشأ (بالتسعير)",
+  "defAr": "بيأثر على أعلى سعر مستعد الزبون يدفعو.",
+  "ref": "chapters/chapter-9-lesson.html#firm",
+  "def": "A major factor consumers take into account when deciding the maximum price they are willing to pay for a branded product (VW 'Das Auto').",
+  "ch": 9
+ },
+ {
+  "id": "currency-fluct",
+  "en": "Currency fluctuations",
+  "ar": "تقلبات العملة",
+  "defAr": "العملة الضعيفة بتفيد المصدّر، والقوية بتضرّو.",
+  "ref": "chapters/chapter-9-lesson.html#currency",
+  "def": "A weak home currency is favorable for exporters (cut prices or keep margins); a strong home currency reduces overseas revenues when translated home.",
+  "ch": 9
+ },
+ {
+  "id": "market-holding",
+  "en": "Market holding strategy",
+  "ar": "استراتيجية الحفاظ على السوق",
+  "defAr": "تخفيض السعر لما العملة تقلب ضدك لتحافظ على حصتك.",
+  "ref": "chapters/chapter-9-lesson.html#currency",
+  "def": "Using flexible cost-plus to reduce prices in response to unfavorable currency swings, adopted by companies that do not want to lose market share.",
+  "ch": 9
+ },
+ {
+  "id": "price-transparency",
+  "en": "Price transparency",
+  "ar": "شفافية الأسعار",
+  "defAr": "سهولة مقارنة الأسعار لأنها بعملة وحدة (اليورو).",
+  "ref": "chapters/chapter-9-lesson.html#currency",
+  "def": "Buyers can comparison shop easily because goods are priced in a single currency (euros) instead of multiple currencies.",
+  "ch": 9
+ },
+ {
+  "id": "inflation",
+  "en": "Inflation",
+  "ar": "التضخم",
+  "defAr": "ارتفاع مستمر بالأسعار، والمطلوب تحافظ على هامش الربح.",
+  "ref": "chapters/chapter-9-lesson.html#inflation",
+  "def": "A persistent upward change in price levels, which can be caused by an increase in the money supply; pricing requires maintaining profit margins.",
+  "ch": 9
+ },
+ {
+  "id": "cash-deposit",
+  "en": "Cash deposit requirements",
+  "ar": "شرط الإيداع النقدي",
+  "defAr": "إيداع مصاري بلا فايدة لتستورد، فالشركة بتحب تخفّض القيمة المعلنة.",
+  "ref": "chapters/chapter-9-lesson.html#gov",
+  "def": "Government requirement to deposit funds in noninterest-bearing accounts to import; creates an incentive to minimize the stated value of imports.",
+  "ch": 9
+ },
+ {
+  "id": "price-escalation",
+  "en": "Price escalation",
+  "ar": "تصاعد السعر",
+  "defAr": "فرق كبير بالسعر بين البلدين بسبب تكاليف نقل البضاعة.",
+  "ref": "chapters/chapter-9-lesson.html#escalation",
+  "def": "A disproportionate difference in price between the exporting and importing country due to added costs of moving goods: shipping, insurance, packing, tariffs, longer channels, taxes, administrative costs and exchange rates.",
+  "ch": 9
+ },
+ {
+  "id": "ethno-pricing",
+  "en": "Ethnocentric pricing policy",
+  "ar": "سياسة التسعير المتمركزة عرقياً (التنميط)",
+  "aka": [
+   "standardization pricing"
+  ],
+  "defAr": "نفس السعر من المعمل بكل العالم، قليلة الخطر بس بلا تكييف.",
+  "ref": "chapters/chapter-9-lesson.html#ethno",
+  "def": "The price is the same all over the world (ex-factory); buyers pay transport and duties. Low risk (buyer takes exchange risk) but no adaptation to local conditions.",
+  "ch": 9
+ },
+ {
+  "id": "poly-pricing",
+  "en": "Polycentric pricing policy",
+  "ar": "سياسة التسعير متعددة المراكز (التكييف)",
+  "defAr": "كل فرع بيحط سعرو، وعيبها قلة تحكم المركز.",
+  "ref": "chapters/chapter-9-lesson.html#poly",
+  "def": "Local subsidiaries set whatever price suits local conditions with no coordination; weakness: lack of headquarters control (IKEA).",
+  "ch": 9
+ },
+ {
+  "id": "geo-pricing",
+  "en": "Geocentric pricing policy",
+  "ar": "سياسة التسعير العالمية (الابتكار)",
+  "aka": [
+   "invention pricing"
+  ],
+  "defAr": "وسط: لا سعر واحد ولا حرية كاملة، والسعر المحلي ضمن استراتيجية عامة.",
+  "ref": "chapters/chapter-9-lesson.html#geo9",
+  "def": "An intermediate position: neither a single worldwide price nor complete local freedom; local pricing integrated into a company-wide long-term strategy.",
+  "ch": 9
+ },
+ {
+  "id": "skimming",
+  "en": "Skimming pricing",
+  "ar": "تسعير الكشط (القشط)",
+  "defAr": "سعر عالي لشريحة مو حساسة للسعر.",
+  "ref": "chapters/chapter-9-lesson.html#skim",
+  "def": "Reaching a price-insensitive segment willing to pay a premium; used with limited supply or when the firm is the only seller of a new product.",
+  "ch": 9
+ },
+ {
+  "id": "penetration",
+  "en": "Penetration pricing",
+  "ar": "تسعير الاختراق",
+  "defAr": "سعر قليل عن قصد لتاخد حصة سوقية.",
+  "ref": "chapters/chapter-9-lesson.html#pen",
+  "def": "Deliberately low prices to stimulate market growth and capture share; requires mass markets, price-sensitive customers and economies of scale (Japanese firms).",
+  "ch": 9
+ },
+ {
+  "id": "cost-plus",
+  "en": "Cost-plus pricing",
+  "ar": "التسعير بالتكلفة زائد هامش",
+  "defAr": "أشيع طريقة، خصوصاً ببداية التدويل.",
+  "ref": "chapters/chapter-9-lesson.html#costplus",
+  "def": "The most commonly used international pricing strategy, especially when firms begin to globalize; relatively transparent.",
+  "ch": 9
+ },
+ {
+  "id": "rigid-cp",
+  "en": "Rigid cost-plus pricing",
+  "ar": "التكلفة زائد الجامدة",
+  "defAr": "بسيطة بس بتتجاهل الطلب والمنافسة.",
+  "ref": "chapters/chapter-9-lesson.html#costplus",
+  "def": "Sets prices without regard to additional exporting cost and market conditions; simple but ignores demand and competition.",
+  "ch": 9
+ },
+ {
+  "id": "flexible-cp",
+  "en": "Flexible cost-plus pricing",
+  "ar": "التكلفة زائد المرنة",
+  "defAr": "بتخلّي السعر منافس بالسوق، للمصدّرين الخبرة.",
+  "ref": "chapters/chapter-9-lesson.html#costplus",
+  "def": "Ensures prices are competitive in the particular market environment; used by experienced exporters.",
+  "ch": 9
+ },
+ {
+  "id": "countertrade",
+  "en": "Countertrade",
+  "ar": "التجارة المتكافئة (المقايضة الحديثة)",
+  "defAr": "الدفع (جزئياً أو كلياً) ببضائع وخدمات.",
+  "ref": "chapters/chapter-9-lesson.html#countertrade",
+  "def": "A less conventional trading arrangement where payments, partially or in full, are made in goods and services.",
+  "ch": 9
+ },
+ {
+  "id": "barter",
+  "en": "Simple barter",
+  "ar": "المقايضة البسيطة",
+  "defAr": "تبادل مباشر لمرة وحدة لبضائع متساوية القيمة بلا مصاري.",
+  "ref": "chapters/chapter-9-lesson.html#ct-types",
+  "def": "A one-time direct and simultaneous exchange of products of equal value, removing money as a medium of exchange (PepsiCo in Russia).",
+  "ch": 9
+ },
+ {
+  "id": "counter-purchase",
+  "en": "Counter purchase",
+  "ar": "الشراء المقابل",
+  "aka": [
+   "parallel trading",
+   "parallel barter"
+  ],
+  "defAr": "كل شحنة بالتبادل بتندفع كاش.",
+  "ref": "chapters/chapter-9-lesson.html#ct-types",
+  "def": "Each delivery in the exchange is paid for in cash (GE and Sweden's JAS fighters).",
+  "ch": 9
+ },
+ {
+  "id": "offset",
+  "en": "Offset",
+  "ar": "الأوفست (التعويض)",
+  "defAr": "المورّد بيصنّع محلياً أو بيشتري مكونات محلية مقابل البيع.",
+  "ref": "chapters/chapter-9-lesson.html#ct-types",
+  "def": "The importing government seeks to recover hard currency spent on expensive purchases; the supplier must manufacture/assemble locally and/or buy local components.",
+  "ch": 9
+ },
+ {
+  "id": "buyback",
+  "en": "Compensation trade (buyback)",
+  "ar": "التجارة التعويضية (إعادة الشراء)",
+  "defAr": "بتبني المعمل وبتنقبض من إنتاجو لحد 20 سنة.",
+  "ref": "chapters/chapter-9-lesson.html#ct-types",
+  "def": "The supplier builds a plant for a hard-currency down payment, and takes payment in the plant's output (up to 20 years).",
+  "ch": 9
+ },
+ {
+  "id": "switch-trading",
+  "en": "Switch trading",
+  "ar": "التجارة التحويلية",
+  "aka": [
+   "triangular trade",
+   "swap"
+  ],
+  "defAr": "طرف تالت بيدخل لما حدا ما بدو كل البضاعة.",
+  "ref": "chapters/chapter-9-lesson.html#ct-types",
+  "def": "A third party steps into a barter/countertrade deal when one party won't accept all the goods; provides a secondary market.",
+  "ch": 9
+ },
+ {
+  "id": "clearing",
+  "en": "Clearing agreement",
+  "ar": "اتفاقية المقاصة",
+  "defAr": "مقايضة بين حكومتين بحسابات بالبنوك المركزية بلا عملة.",
+  "ref": "chapters/chapter-9-lesson.html#ct-types",
+  "def": "Clearing account barter between two governments with no currency transaction; accounts in each central bank, in nonconvertible clearing account units.",
+  "ch": 9
+ },
+ {
+  "id": "incoterms",
+  "en": "Incoterms",
+  "ar": "مصطلحات التجارة الدولية (إنكوترمز)",
+  "defAr": "قواعد بتحدد المهام والتكاليف والمخاطر بالنقل والتسليم.",
+  "ref": "chapters/chapter-9-lesson.html#incoterms",
+  "def": "Pre-defined commercial rules defining the tasks, costs and risks of transportation and delivery under sales contracts; reduce uncertainty.",
+  "ch": 9
+ },
+ {
+  "id": "exw",
+  "en": "Ex-works (EXW)",
+  "ar": "تسليم أرض المعمل",
+  "defAr": "الشاري بيستلم من عند البايع وبيتحمّل كل شي.",
+  "ref": "chapters/chapter-9-lesson.html#incoterms",
+  "def": "The sole E-term: the buyer takes delivery at the seller's premises and bears all risks and expenses from that point.",
+  "ch": 9
+ },
+ {
+  "id": "ddp",
+  "en": "Delivered duty paid (DDP)",
+  "ar": "التسليم مع دفع الرسوم",
+  "defAr": "البايع بيوصّل للبلد المستورد ودافع كل شي حتى الجمرك.",
+  "ref": "chapters/chapter-9-lesson.html#incoterms",
+  "def": "The seller delivers to the named place in the import country with all costs, including duties, paid.",
+  "ch": 9
+ },
+ {
+  "id": "fob",
+  "en": "FOB (free on board)",
+  "ar": "التسليم على ظهر السفينة",
+  "defAr": "مسؤولية البايع لحد ما البضاعة تتعدى حافة السفينة.",
+  "ref": "chapters/chapter-9-lesson.html#incoterms",
+  "def": "The seller's responsibility does not end until the goods have cleared the ship's rail.",
+  "ch": 9
+ },
+ {
+  "id": "cif",
+  "en": "CIF (cost, insurance, freight)",
+  "ar": "الكلفة والتأمين والشحن",
+  "defAr": "الخطر بينتقل بحافة السفينة، والبايع بيدفع الشحن والتأمين.",
+  "ref": "chapters/chapter-9-lesson.html#incoterms",
+  "def": "Risk passes to the buyer once the goods pass the ship's rail; the seller pays transportation and insurance.",
+  "ch": 9
+ },
+ {
+  "id": "transfer-pricing",
+  "en": "Transfer pricing",
+  "ar": "التسعير التحويلي",
+  "aka": [
+   "intercompany pricing"
+  ],
+  "defAr": "أسعار البضاعة بين فروع نفس الشركة ببلدان مختلفة.",
+  "ref": "chapters/chapter-9-lesson.html#transfer",
+  "def": "Prices of goods transferred from a company's units in one country to its units elsewhere.",
+  "ch": 9
+ },
+ {
+  "id": "arms-length",
+  "en": "Transfer at arm's length",
+  "ar": "التحويل بسعر السوق",
+  "aka": [
+   "market-based pricing"
+  ],
+  "defAr": "الفرع بيدفع متل أي زبون غريب.",
+  "ref": "chapters/chapter-9-lesson.html#transfer",
+  "def": "The international division is charged the same as any buyer outside the firm.",
+  "ch": 9
+ },
+ {
+  "id": "tactical-dumping",
+  "en": "Tactical dumping",
+  "ar": "الإغراق التكتيكي",
+  "defAr": "نفس المنتج بأسعار مختلفة بأسواق مختلفة.",
+  "ref": "chapters/chapter-9-lesson.html#dumping9",
+  "def": "A firm sells the same product at different prices in different markets.",
+  "ch": 9
+ },
+ {
+  "id": "predatory-dumping",
+  "en": "Predatory dumping",
+  "ar": "الإغراق الافتراسي",
+  "defAr": "هدفو يقضي عالمنافسين ويحتكر السوق.",
+  "ref": "chapters/chapter-9-lesson.html#dumping9",
+  "def": "Aims at eliminating competition to monopolize the market; most likely to cause destructive injury to the country where dumping occurs.",
+  "ch": 9
+ },
+ {
+  "id": "parallel-import",
+  "en": "Parallel importing",
+  "ar": "الاستيراد الموازي",
+  "defAr": "بيصير لما الأسعار مختلفة بين البلدان.",
+  "ref": "chapters/chapter-9-lesson.html#grey9",
+  "def": "Occurs when companies employ a polycentric pricing policy with different prices in different country markets.",
+  "ch": 9
+ },
+ {
+  "id": "distribution-structure",
+  "en": "Distribution structure",
+  "ar": "هيكل التوزيع",
+  "defAr": "الطريق اللي بتمرق فيه البضاعة من المنتج للمستخدم بكل بلد.",
+  "ref": "chapters/chapter-10-lesson.html#importance",
+  "def": "Each country market has a distribution structure through which goods pass from producer to user, with middlemen reflecting competition, market characteristics, tradition and economic development.",
+  "ch": 10
+ },
+ {
+  "id": "place-utility",
+  "en": "Place utility",
+  "ar": "المنفعة المكانية",
+  "defAr": "المنتج موجود بمكان مريح للزبون.",
+  "ref": "chapters/chapter-10-lesson.html#utilities",
+  "def": "The availability of a product or service in a location that is convenient to a potential customer.",
+  "ch": 10
+ },
+ {
+  "id": "time-utility",
+  "en": "Time utility",
+  "ar": "المنفعة الزمنية",
+  "defAr": "المنتج موجود وقت ما بدو ياه الزبون.",
+  "ref": "chapters/chapter-10-lesson.html#utilities",
+  "def": "The availability of a product or service when desired by a customer.",
+  "ch": 10
+ },
+ {
+  "id": "form-utility",
+  "en": "Form utility",
+  "ar": "المنفعة الشكلية",
+  "defAr": "المنتج جاهز وبحالة منيحة للاستعمال.",
+  "ref": "chapters/chapter-10-lesson.html#utilities",
+  "def": "The availability of the product processed, prepared, in proper condition and/or ready to use.",
+  "ch": 10
+ },
+ {
+  "id": "information-utility",
+  "en": "Information utility",
+  "ar": "المنفعة المعلوماتية",
+  "defAr": "أجوبة ومعلومات عن ميزات المنتج.",
+  "ref": "chapters/chapter-10-lesson.html#utilities",
+  "def": "The availability of answers to questions and general communication about useful product features and benefits.",
+  "ch": 10
+ },
+ {
+  "id": "p2p",
+  "en": "Peer-to-peer (p-to-p) marketing",
+  "ar": "التسويق من فرد لفرد",
+  "defAr": "أفراد بيبيعوا لأفراد أونلاين (eBay).",
+  "ref": "chapters/chapter-10-lesson.html#customer",
+  "def": "Online commerce pioneered by eBay, whereby individual consumers market products to other individuals.",
+  "ch": 10
+ },
+ {
+  "id": "door-to-door",
+  "en": "Door-to-door selling",
+  "ar": "البيع من باب لباب",
+  "defAr": "بيع مباشر عالبيوت؛ نص سيارات اليابان بتنباع هيك.",
+  "ref": "chapters/chapter-10-lesson.html#customer",
+  "def": "Low-cost, mass-market nondurable products sold door-to-door via a direct sales force; mature in the US, half of cars in Japan are sold this way.",
+  "ch": 10
+ },
+ {
+  "id": "intensive-cov",
+  "en": "Intensive coverage",
+  "ar": "التغطية المكثفة",
+  "defAr": "أكبر عدد وأنواع وسطاء.",
+  "ref": "chapters/chapter-10-lesson.html#coverage",
+  "def": "Distributing through the largest number of different types of intermediary and the largest number of individual intermediaries of each type.",
+  "ch": 10
+ },
+ {
+  "id": "selective-cov",
+  "en": "Selective coverage",
+  "ar": "التغطية الانتقائية",
+  "defAr": "عدد مختار من الوسطاء بكل منطقة.",
+  "ref": "chapters/chapter-10-lesson.html#coverage",
+  "def": "Choosing a number of intermediaries for each area to be penetrated.",
+  "ch": 10
+ },
+ {
+  "id": "exclusive-cov",
+  "en": "Exclusive coverage",
+  "ar": "التغطية الحصرية",
+  "defAr": "وسيط واحد بالسوق.",
+  "ref": "chapters/chapter-10-lesson.html#coverage",
+  "def": "Choosing only one intermediary in a market.",
+  "ch": 10
+ },
+ {
+  "id": "foreign-distributor",
+  "en": "Foreign distributor",
+  "ar": "الموزع الأجنبي",
+  "defAr": "شركة أجنبية إلها حق حصري بالتوزيع، بتشتري بخصم وبتبيع.",
+  "ref": "chapters/chapter-10-lesson.html#direct-int",
+  "def": "A foreign firm with exclusive rights to distribute for a manufacturer in a foreign country or area; buys at a discount and resells; usually considered an importer or foreign wholesaler.",
+  "ch": 10
+ },
+ {
+  "id": "state-trading",
+  "en": "State-controlled trading company",
+  "ar": "شركة تجارة حكومية",
+  "defAr": "شركات حكومية محتكرة للبيع والشرا.",
+  "ref": "chapters/chapter-10-lesson.html#direct-int",
+  "def": "Companies with a complete monopoly in buying and selling goods, common in Eastern Europe; needed for utility and telecom equipment.",
+  "ch": 10
+ },
+ {
+  "id": "export-broker",
+  "en": "Export broker",
+  "ar": "سمسار التصدير",
+  "defAr": "بيدوّر على شارين وبيفاوض، بس ما بيقدر يسكّر بلا موافقة، وما بيملك البضاعة.",
+  "ref": "chapters/chapter-10-lesson.html#indirect-int",
+  "def": "Seeks potential buyers and negotiates the best terms for the seller but cannot conclude without the principal's approval; receives a fee/commission; does not take title.",
+  "ch": 10
+ },
+ {
+  "id": "export-agent",
+  "en": "Manufacturer's export agent",
+  "ar": "وكيل التصدير للمصنّع",
+  "aka": [
+   "sales representative"
+  ],
+  "defAr": "مستقل بعمولة، وعلاقتو مستمرة ودائمة أكتر من السمسار.",
+  "ref": "chapters/chapter-10-lesson.html#indirect-int",
+  "def": "An independent businessperson using his own identity, paying his own expenses, working for commission; unlike the broker, the relationship is continuous and more permanent.",
+  "ch": 10
+ },
+ {
+  "id": "emc10",
+  "en": "Export Management Company (EMC)",
+  "ar": "شركة إدارة التصدير",
+  "defAr": "بتدير كل برنامج التصدير للمصنّع بعقد.",
+  "ref": "chapters/chapter-10-lesson.html#indirect-int",
+  "def": "Manages under contract the entire export programme of a manufacturer; compensated by commission, salary, or retainer plus commission.",
+  "ch": 10
+ },
+ {
+  "id": "buying-agent",
+  "en": "Purchasing/buying agent",
+  "ar": "وكيل الشراء",
+  "defAr": "بيمثّل الشاري الأجنبي ببلد المصدّر.",
+  "ref": "chapters/chapter-10-lesson.html#indirect-int",
+  "def": "Represents the foreign buyer, residing in the exporter's country, seeking the best possible price; paid a fee or commission by the client.",
+  "ch": 10
+ },
+ {
+  "id": "country-buying",
+  "en": "Country-controlled buying agent",
+  "ar": "وكيل شراء حكومي",
+  "defAr": "وكيل شراء بس تابع لحكومة أجنبية.",
+  "ref": "chapters/chapter-10-lesson.html#indirect-int",
+  "def": "Performs the same function as a purchasing agent but is a foreign government's agency or quasi-governmental firm.",
+  "ch": 10
+ },
+ {
+  "id": "trading-companies",
+  "en": "Trading companies",
+  "ar": "الشركات التجارية",
+  "aka": [
+   "sogo shosha"
+  ],
+  "defAr": "وسطاء كبار بيربطوا شارين وبايعين ما بيعرفوا بعض.",
+  "ref": "chapters/chapter-10-lesson.html#indirect-int",
+  "def": "Intermediaries connecting buyers and sellers who don't know each other; the dominant form in many countries (half of Taiwan's exports; Japan's sogo shosha: Mitsubishi, Mitsui, C. Itoh).",
+  "ch": 10
+ },
+ {
+  "id": "export-distributor",
+  "en": "Export distributor",
+  "ar": "موزع التصدير",
+  "defAr": "حق حصري، بيدفع ثمن البضاعة وبيتحمّل كل المخاطر المالية.",
+  "ref": "chapters/chapter-10-lesson.html#indirect-int",
+  "def": "Granted an exclusive right to represent the manufacturer and sell abroad; pays for goods domestically and handles all financial risks.",
+  "ch": 10
+ },
+ {
+  "id": "multichannel",
+  "en": "Multi-channel retailing",
+  "ar": "البيع بالتجزئة متعدد القنوات",
+  "defAr": "الزبون بيستعمل كذا قناة بتجربة الشراء.",
+  "ref": "chapters/chapter-10-lesson.html#online",
+  "def": "The use of a variety of channels in a customer's shopping experience, including research before purchase: stores, online, mobile, apps, telephone.",
+  "ch": 10
+ },
+ {
+  "id": "physical-distribution",
+  "en": "Physical distribution",
+  "ar": "التوزيع المادي",
+  "defAr": "نقل البضاعة الجاهزة من المصنّع للزبون.",
+  "ref": "chapters/chapter-10-lesson.html#physical",
+  "def": "Activities involved in moving finished goods from manufacturers to customers.",
+  "ch": 10
+ },
+ {
+  "id": "logistics10",
+  "en": "Logistics",
+  "ar": "اللوجستيات",
+  "defAr": "إدارة تدفق البضاعة بكفاءة بكل سلسلة الإمداد.",
+  "ref": "chapters/chapter-10-lesson.html#physical",
+  "def": "The management process that integrates the activities of all companies, upstream and downstream, to ensure an efficient flow of goods through the supply chain.",
+  "ch": 10
+ },
+ {
+  "id": "order-processing",
+  "en": "Order processing",
+  "ar": "معالجة الطلبات",
+  "defAr": "إدخال الطلب، تجهيزو، وتسليمو.",
+  "ref": "chapters/chapter-10-lesson.html#order",
+  "def": "Order entry, order handling (locating, assembling and moving products into distribution) and order delivery.",
+  "ch": 10
+ },
+ {
+  "id": "distribution-center",
+  "en": "Distribution center",
+  "ar": "مركز التوزيع",
+  "defAr": "بيستلم من الموردين وبيجهّز طلبات المحلات.",
+  "ref": "chapters/chapter-10-lesson.html#warehousing",
+  "def": "A facility designed to efficiently receive goods from suppliers and fill orders for individual stores or customers.",
+  "ch": 10
+ },
+ {
+  "id": "communication",
+  "en": "Communication",
+  "ar": "الاتصال",
+  "defAr": "تدفق المعلومات بين الشركة والسوق والجمهور.",
+  "ref": "chapters/chapter-11-lesson.html#process",
+  "def": "A process that mediates the flow of information between the company, its target market and the general public through words, written text, symbols or characters.",
+  "ch": 11
+ },
+ {
+  "id": "noise",
+  "en": "Noise",
+  "ar": "التشويش",
+  "defAr": "ادعاءات المنافسين اللي بتشوّش عالرسالة.",
+  "ref": "chapters/chapter-11-lesson.html#attributes",
+  "def": "Rival manufacturers making similar and often contradictory claims, so the audience cannot hear clearly what the sender is saying.",
+  "ch": 11
+ },
+ {
+  "id": "advertising",
+  "en": "Advertising",
+  "ar": "الإعلان",
+  "defAr": "اتصال جماهيري غير شخصي بوسائل الإعلام، مدفوع من مرسل معروف.",
+  "ref": "chapters/chapter-11-lesson.html#advertising",
+  "def": "Non-personal mass communication using mass media (TV, radio, newspapers, magazines, billboards), the content of which is determined and paid for by a clearly identified sender.",
+  "ch": 11
+ },
+ {
+  "id": "pct-sales",
+  "en": "Percentage of sales method",
+  "ar": "طريقة النسبة من المبيعات",
+  "aka": [
+   "affordable approach"
+  ],
+  "defAr": "نسبة ثابتة من المبيعات للإعلان.",
+  "ref": "chapters/chapter-11-lesson.html#budget",
+  "def": "The most popular budgeting method: a fixed percentage of sales allocated to advertising; fair and easy to justify, but uses historical performance and can't launch new products.",
+  "ch": 11
+ },
+ {
+  "id": "comp-parity",
+  "en": "Competitive parity approach",
+  "ar": "طريقة مجاراة المنافسين",
+  "defAr": "تصرف متل المنافسين.",
+  "ref": "chapters/chapter-11-lesson.html#budget",
+  "def": "Estimating and duplicating the amounts spent on advertising by major rivals; ignores that the firm's situation differs between markets.",
+  "ch": 11
+ },
+ {
+  "id": "objective-task",
+  "en": "Objective and task approach",
+  "ar": "طريقة الهدف والمهمة",
+  "defAr": "بتحدد الأهداف وبعدين المهام والكلفة.",
+  "ref": "chapters/chapter-11-lesson.html#budget",
+  "def": "Begins by determining advertising objectives and then the tasks needed to attain them; requires good knowledge of the local market.",
+  "ch": 11
+ },
+ {
+  "id": "print-media",
+  "en": "Print media",
+  "ar": "الوسائل المطبوعة",
+  "defAr": "جرايد ومجلات.",
+  "ref": "chapters/chapter-11-lesson.html#media",
+  "def": "From local daily and weekly newspapers to magazines and business publications with national, regional or international audiences.",
+  "ch": 11
+ },
+ {
+  "id": "electronic-media",
+  "en": "Electronic media",
+  "ar": "الوسائل الإلكترونية",
+  "defAr": "تلفزيون وراديو وإنترنت.",
+  "ref": "chapters/chapter-11-lesson.html#media",
+  "def": "Broadcast television, cable television, radio and the Internet.",
+  "ch": 11
+ },
+ {
+  "id": "public-relations",
+  "en": "Public relations (PR)",
+  "ar": "العلاقات العامة",
+  "aka": [
+   "publicity"
+  ],
+  "defAr": "برامج لكسب فهم الجمهور وقبولو.",
+  "ref": "chapters/chapter-11-lesson.html#pr",
+  "def": "The marketing communications function that carries out programs designed to earn public understanding and acceptance.",
+  "ch": 11
+ },
+ {
+  "id": "sponsorship",
+  "en": "Sponsorship",
+  "ar": "الرعاية",
+  "defAr": "رعاية أحداث كبيرة لتكبير اسم الشركة وصورتها.",
+  "ref": "chapters/chapter-11-lesson.html#sponsorship",
+  "def": "Sponsoring major events (Olympics, World Cup) offers a platform to raise the company's profile and build its brand image worldwide.",
+  "ch": 11
+ },
+ {
+  "id": "cause-related",
+  "en": "Cause-related marketing",
+  "ar": "التسويق المرتبط بقضية",
+  "defAr": "الشركة بتتبرّع لقضية كل ما الزبون عمل شي.",
+  "ref": "chapters/chapter-11-lesson.html#sponsorship",
+  "def": "A form of corporate philanthropy where the company contributes to a cause every time the customer undertakes some action, with benefits accruing to the sponsor.",
+  "ch": 11
+ },
+ {
+  "id": "ambush",
+  "en": "Ambush marketing",
+  "ar": "التسويق الكمين",
+  "defAr": "الربط بحدث بلا ما تدفع للمنظّم.",
+  "ref": "chapters/chapter-11-lesson.html#sponsor-risks",
+  "def": "A company seeks to associate with an event without any payments to the event organizer (Bavaria beer at the 2010 World Cup).",
+  "ch": 11
+ },
+ {
+  "id": "celebrity",
+  "en": "Celebrity endorsement",
+  "ar": "تأييد المشاهير",
+  "defAr": "المشاهير موثوقين ومقنعين ومحبوبين.",
+  "ref": "chapters/chapter-11-lesson.html#celebrity",
+  "def": "Celebrities are effective because consumers believe they are motivated by genuine affection for the product; viewed as trustworthy, believable, persuasive and likeable.",
+  "ch": 11
+ },
+ {
+  "id": "product-placement",
+  "en": "Product placement",
+  "ar": "وضع المنتج (الإعلان الضمني)",
+  "defAr": "المنتج بيظهر جوّا فيلم أو برنامج بلا إعلان.",
+  "ref": "chapters/chapter-11-lesson.html#placement",
+  "def": "A form of advertisement where branded products are placed in a context usually without ads, such as films, TV storylines or news programs; a type of pull marketing.",
+  "ch": 11
+ },
+ {
+  "id": "pull-marketing",
+  "en": "Pull marketing",
+  "ar": "تسويق السحب",
+  "defAr": "بيزيد معرفة الزبون وطلبو عالمنتج.",
+  "ref": "chapters/chapter-11-lesson.html#placement",
+  "def": "Marketing designed to increase consumer awareness and strengthen demand, e.g. product placement for the brand manufacturer.",
+  "ch": 11
+ },
+ {
+  "id": "sales-promotion",
+  "en": "Sales promotion",
+  "ar": "ترويج المبيعات",
+  "defAr": "نشاطات قصيرة الأمد بتحرّك الشراء وبتحسّن تعاون الوسطاء.",
+  "ref": "chapters/chapter-12-lesson.html#sp",
+  "def": "Marketing activities that stimulate consumer purchases and improve retailer or middlemen effectiveness and cooperation; short-term efforts.",
+  "ch": 12
+ },
+ {
+  "id": "price-promo",
+  "en": "Price promotion",
+  "ar": "الترويج السعري",
+  "defAr": "تخفيض سعر، كوبون، أو استرداد بالبريد.",
+  "ref": "chapters/chapter-12-lesson.html#sp-nature",
+  "def": "Tangible value in the form of a price reduction, coupon or mail-in refund.",
+  "ch": 12
+ },
+ {
+  "id": "nonprice-promo",
+  "en": "Non-price promotion",
+  "ar": "الترويج غير السعري",
+  "defAr": "عينات، هدايا، واحد ببلاش، سحوبات، ومسابقات.",
+  "ref": "chapters/chapter-12-lesson.html#sp-nature",
+  "def": "Free samples, premiums, 'buy one, get one free' offers, sweepstakes and contests.",
+  "ch": 12
+ },
+ {
+  "id": "sampling",
+  "en": "Sampling",
+  "ar": "العينات المجانية",
+  "defAr": "فرصة تجرّب المنتج ببلاش.",
+  "ref": "chapters/chapter-12-lesson.html#sampling",
+  "def": "Provides potential customers with the opportunity to try a product or service at no cost; more likely to result in actual trial.",
+  "ch": 12
+ },
+ {
+  "id": "coupon",
+  "en": "Coupon",
+  "ar": "الكوبون (القسيمة)",
+  "defAr": "ورقة مطبوعة بتعطي حاملها خصم أو ميزة.",
+  "ref": "chapters/chapter-12-lesson.html#couponing",
+  "def": "A printed certificate that entitles the bearer to a price reduction or some other special consideration for purchasing a particular product or service.",
+  "ch": 12
+ },
+ {
+  "id": "fsi",
+  "en": "Free-standing insert (FSI)",
+  "ar": "الملحق المستقل",
+  "defAr": "ملحق مطبوع مع الجرايد فيه تقريباً 90% من الكوبونات.",
+  "ref": "chapters/chapter-12-lesson.html#couponing",
+  "def": "A printed ride-along vehicle carrying nearly 90 percent of all coupons; Sunday papers carry most FSIs.",
+  "ch": 12
+ },
+ {
+  "id": "cross-coupon",
+  "en": "Cross coupons",
+  "ar": "الكوبونات المتقاطعة",
+  "defAr": "كوبون مع منتج بينصرف على منتج تاني.",
+  "ref": "chapters/chapter-12-lesson.html#couponing",
+  "def": "Distributed with one product but redeemable for a different product (a toothpaste coupon with a toothbrush).",
+  "ch": 12
+ },
+ {
+  "id": "social-couponing",
+  "en": "Social couponing",
+  "ar": "الكوبونات الاجتماعية",
+  "defAr": "كوبونات أونلاين متل Groupon.",
+  "ref": "chapters/chapter-12-lesson.html#couponing",
+  "def": "One of the hottest online sales promotion trends (Groupon: 40+ million users in 48 countries by end of 2012).",
+  "ch": 12
+ },
+ {
+  "id": "personal-selling",
+  "en": "Personal selling",
+  "ar": "البيع الشخصي",
+  "defAr": "تواصل باتجاهين بين الشاري والبايع ليقنعو بالشراء.",
+  "ref": "chapters/chapter-12-lesson.html#ps",
+  "def": "A two-way flow of communication between a potential buyer and a salesperson designed to identify needs, match them to products, and convince the buyer to purchase.",
+  "ch": 12
+ },
+ {
+  "id": "expatriate",
+  "en": "Expatriate salesperson",
+  "ar": "رجل البيع المغترب",
+  "defAr": "من بلد الشركة وعم يشتغل برّا.",
+  "ref": "chapters/chapter-12-lesson.html#salesforce",
+  "def": "From the company's home country working abroad (a German working for a German company in the US); high product knowledge and HQ control, but very expensive.",
+  "ch": 12
+ },
+ {
+  "id": "host-national",
+  "en": "Host-country national",
+  "ar": "مواطن البلد المضيف",
+  "defAr": "ابن البلد عم يشتغل لشركة أجنبية ببلدو.",
+  "ref": "chapters/chapter-12-lesson.html#salesforce",
+  "def": "Personnel based in their home country working for a foreign company; extensive market and cultural knowledge, quick start, but needs product training.",
+  "ch": 12
+ },
+ {
+  "id": "third-country",
+  "en": "Third-country national",
+  "ar": "مواطن بلد تالت",
+  "defAr": "من بلد، شركتو من بلد تاني، وشغلو ببلد تالت.",
+  "ref": "chapters/chapter-12-lesson.html#salesforce",
+  "def": "Born in one country, employed by a firm based in another and working in a third; cultural sensitivity, economical, regional coverage.",
+  "ch": 12
+ },
+ {
+  "id": "cultural-empathy",
+  "en": "Cultural empathy",
+  "ar": "التعاطف الثقافي",
+  "defAr": "فهم الثقافة والتعاطف معها.",
+  "ref": "chapters/chapter-12-lesson.html#personnel",
+  "def": "Part of the basic orientation of international personnel; anyone confused about the environment is unlikely to be effective.",
+  "ch": 12
+ },
+ {
+  "id": "consultative-model",
+  "en": "Strategic/consultative selling model",
+  "ar": "نموذج البيع الاستراتيجي/الاستشاري",
+  "defAr": "5 خطوات، كل وحدة إلها 3 توجيهات.",
+  "ref": "chapters/chapter-12-lesson.html#model",
+  "def": "Five independent steps, each with three prescriptions: personal selling philosophy, relationship strategy, product strategy, customer strategy, presentation plan.",
+  "ch": 12
+ },
+ {
+  "id": "relationship-marketing",
+  "en": "Relationship marketing",
+  "ar": "تسويق العلاقات",
+  "defAr": "بناء شراكات طويلة مع الزبائن.",
+  "ref": "chapters/chapter-12-lesson.html#model",
+  "def": "An approach that stresses the importance of developing long-term partnerships with customers.",
+  "ch": 12
+ },
+ {
+  "id": "qualified-lead",
+  "en": "Qualified lead",
+  "ar": "العميل المحتمل المؤهّل",
+  "defAr": "حدا احتمال يشتري عالي.",
+  "ref": "chapters/chapter-12-lesson.html#model",
+  "def": "Someone whose probability of wanting to buy the product is high.",
+  "ch": 12
+ },
+ {
+  "id": "direct-marketing",
+  "en": "Direct marketing",
+  "ar": "التسويق المباشر",
+  "defAr": "أي تواصل هدفو ردّ: طلب، استفسار، أو زيارة.",
+  "ref": "chapters/chapter-12-lesson.html#dm",
+  "def": "Any communication with a consumer or business recipient designed to generate a response: an order, a request for further information, and/or a visit to a store (Direct Marketing Association).",
+  "ch": 12
+ },
+ {
+  "id": "one-to-one",
+  "en": "One-to-one marketing",
+  "ar": "التسويق الفردي (واحد لواحد)",
+  "defAr": "كل زبون بيتعامل حسب تاريخو مع الشركة.",
+  "ref": "chapters/chapter-12-lesson.html#dm",
+  "def": "Treating different customers differently based on previous purchase history or interactions (Peppers and Rogers): identify, differentiate, interact, customize.",
+  "ch": 12
+ },
+ {
+  "id": "direct-mail",
+  "en": "Direct mail",
+  "ar": "البريد المباشر",
+  "defAr": "عرض شخصي بالبريد.",
+  "ref": "chapters/chapter-12-lesson.html#mail",
+  "def": "Uses the postal service as a vehicle for delivering a personally addressed offer to a prospect targeted by the marketer.",
+  "ch": 12
+ },
+ {
+  "id": "catalog",
+  "en": "Catalog",
+  "ar": "الكتالوج",
+  "defAr": "منشور متل المجلة فيه صور ومعلومات المنتجات.",
+  "ref": "chapters/chapter-12-lesson.html#catalogs",
+  "def": "A magazine-style publication that features photographs, illustrations, and extensive information about a company's products.",
+  "ch": 12
+ },
+ {
+  "id": "infomercial",
+  "en": "Infomercial",
+  "ar": "الإعلان التجاري الطويل (الإعلامي)",
+  "defAr": "برنامج تلفزيوني مدفوع بيعرض المنتج وبتتصل لتشتري.",
+  "ref": "chapters/chapter-12-lesson.html#infomercials",
+  "def": "Paid television programming in which a product is demonstrated, explained and offered for sale to viewers who call a toll-free number.",
+  "ch": 12
+ },
+ {
+  "id": "teleshopping",
+  "en": "Teleshopping",
+  "ar": "التسوق التلفزيوني",
+  "defAr": "قنوات تسوق عالتلفزيون 24 ساعة.",
+  "ref": "chapters/chapter-12-lesson.html#infomercials",
+  "def": "Home-shopping channels (QVC, HSN) with round-the-clock programming dedicated to product demonstration and selling.",
+  "ch": 12
+ },
+ {
+  "id": "social-media",
+  "en": "Social media",
+  "ar": "وسائل التواصل الاجتماعي",
+  "defAr": "تقنيات إنترنت للمحادثات والكلام المتناقل أونلاين.",
+  "ref": "chapters/chapter-12-lesson.html#social",
+  "def": "Internet-based technologies that facilitate online conversations and encompass a wide range of online word-of-mouth forums.",
+  "ch": 12
  }
 ];

@@ -272,3 +272,18 @@ ul.mini li{ margin-bottom:4px; }
 .pg-c.ok{ border-color:var(--success); background:var(--success-bg); } .pg-c.no{ border-color:var(--danger); background:var(--danger-bg); }
 .pg-task{ margin-top:10px; }
 @media (max-width:640px){ .pg-grid{ grid-template-columns:60px 1fr 1fr; } .pg-c{ min-height:90px; padding:8px; } .pg-c span{ display:none; } }
+
+/* ---------- picker (ch5/10/12) ---------- */
+.pk-opts{ display:flex; flex-wrap:wrap; gap:8px; margin:10px 0; }
+.pk-o{ flex:1 1 160px; display:flex; align-items:center; gap:8px; font-family:inherit; padding:10px 12px; border-radius:12px; border:2px solid var(--border); background:#fff; cursor:pointer; text-align:left; }
+.pk-o .ic{ font-size:1.2rem; }
+.pk-o.on{ border-color:#1F4E79; background:#EEF6FF; }
+.pk-game{ margin-top:10px; }
+/* ---------- price escalation (ch9) ---------- */
+.pe-fix{ display:flex; flex-wrap:wrap; gap:8px; margin:10px 0; }
+.pe-b{ font-family:inherit; font-size:.84rem; padding:8px 12px; border-radius:999px; border:2px solid var(--border); background:#fff; cursor:pointer; }
+.pe-b.on{ background:#14B8A6; border-color:#14B8A6; color:#fff; }
+.pe-t td:nth-child(2), .pe-t td:nth-child(3){ white-space:nowrap; text-align:left; }
+.pe-t tr.off td{ color:var(--muted); text-decoration:line-through; }
+.pe-t tr.off td:nth-child(2){ text-decoration:none; }
+.pe-res{ margin:10px 0; padding:12px 14px; border-radius:12px; background:#FFF4E0; font-size:1.05rem; }

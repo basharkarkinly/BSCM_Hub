@@ -702,3 +702,75 @@ function renderProductGrid(id){
   });
   ask();
 }
+
+/* ---------- عام (الفصول 5، 10، 12): بطاقات خيارات + «اختار لهاديا» ---------- */
+function renderPicker(id, cfg){
+  const root = document.getElementById(id); if(!root || !cfg) return;
+  const O = cfg.options, C = cfg.cases;
+  root.innerHTML = `<div class="pk"><h3 style="margin:16px 0 6px">${cfg.title}</h3><p class="g-hint">${cfg.hint || ""}</p>
+    <div class="pk-opts">${O.map((o, i) => `<button type="button" class="pk-o" data-i="${i}"><span class="ic">${o.icon || "▫️"}</span><b dir="ltr">${o.k}</b></button>`).join("")}</div>
+    <div class="pk-info"></div><div class="pk-game"></div></div>`;
+  const info = root.querySelector(".pk-info"), btns = root.querySelectorAll(".pk-o");
+  const show = i => { btns.forEach((b, j) => b.classList.toggle("on", i === j)); info.innerHTML = `<div class="g-box"><b dir="ltr">${O[i].k}</b><p style="margin:6px 0 0">${O[i].d}</p></div>`; };
+  const browse = () => btns.forEach(b => b.onclick = () => show(+b.dataset.i));
+  browse(); show(0);
+  const g = root.querySelector(".pk-game");
+  let k = 0, sc = 0;
+  const ask = () => {
+    browse();
+    if(k >= C.length){ g.innerHTML = `<div class="g-done"><div class="big">${sc} / ${C.length}</div><button class="btn btn-teal" type="button">🔄 من جديد</button></div>`; g.querySelector("button").onclick = () => { k = 0; sc = 0; ask(); }; return; }
+    g.innerHTML = `<div class="g-box"><b>☕ اختار لهاديا (${k + 1}/${C.length}):</b><p>${C[k].s}</p><p class="g-hint">اكبس عالخيار المناسب فوق.</p><div class="g-fb"></div></div>`;
+    btns.forEach(b => b.onclick = () => {
+      const i = +b.dataset.i; show(i);
+      const ok = i === C[k].a; if(ok) sc++;
+      const fb = g.querySelector(".g-fb"); fb.className = "g-fb show " + (ok ? "ok" : "no");
+      fb.innerHTML = `${ok ? "✔️ صح" : "✖️ لا"}: <b dir="ltr">${O[C[k].a].k}</b><br>${C[k].why || ""}<br><button type="button" class="btn btn-primary g-next">التالي ⬅</button>`;
+      fb.querySelector(".g-next").onclick = () => { k++; ask(); };
+      browse();
+    });
+  };
+  ask();
+}
+
+/* ---------- الفصل 9: حاسبة تصاعد السعر (Price escalation) + طرق المواجهة ---------- */
+function renderPriceEscalation(id){
+  const root = document.getElementById(id); if(!root) return;
+  const base = 10;   // سعر الكيس من المحمصة بدمشق ($)
+  const steps = [
+    {k:"Shipping + insurance + packing", ar:"شحن وتأمين وتغليف", type:"add", v:2},
+    {k:"Tariff (25% on landed value)", ar:"رسوم جمركية 25%", type:"pct", v:25},
+    {k:"Importer margin (20%)", ar:"هامش المستورد 20%", type:"pct", v:20, mid:true},
+    {k:"Wholesaler margin (20%)", ar:"هامش تاجر الجملة 20%", type:"pct", v:20, mid:true},
+    {k:"Retailer margin (40%)", ar:"هامش بائع المفرق 40%", type:"pct", v:40, mid:true},
+  ];
+  const fixes = [
+    {k:"Rationalizing the distribution process", ar:"نقلّل حلقات التوزيع: منشيل تاجر الجملة", f:s => { s.skip = 3; }},
+    {k:"Lowering the export price from the factory", ar:"منخفّض سعر المحمصة من 10$ لـ8$، فبيقلّ أثر المضاعفة بكل الهوامش", f:s => { s.base = 8; }},
+    {k:"Establishing local production", ar:"منحمّص محلياً بالسوق: مافي شحن دولي ولا جمرك عالمنتج النهائي", f:s => { s.local = true; }},
+    {k:"Pressurizing channel members", ar:"منضغط عالوسطاء ليقبلوا هامش أقل (كل هامش بينزل للنص)", f:s => { s.half = true; }},
+  ];
+  root.innerHTML = `<div class="pe"><h3 style="margin:16px 0 6px">📈 حاسبة تصاعد السعر: كيس «هاديا» من دمشق لرف ببرلين</h3>
+    <p class="g-hint">شوف كيف كل تكلفة وهامش بيكبّروا السعر، وبعدين جرّب طرق المواجهة الأربعة من الكتاب (اكبس أكتر من وحدة).</p>
+    <div class="pe-fix">${fixes.map((f, i) => `<button type="button" class="pe-b" data-i="${i}" dir="ltr">${f.k}</button>`).join("")}</div>
+    <div class="pe-out"></div><p class="g-pg">الأرقام للتوضيح بس، مو من الكتاب. المطلوب تفهم إنو الهوامش بتتضاعف فوق بعض (multiplier effect).</p></div>`;
+  const on = new Set();
+  const calc = () => {
+    const s = {base, skip:-1, local:false, half:false};
+    on.forEach(i => fixes[i].f(s));
+    let p = s.base, rows = [`<tr><td>سعر المحمصة <small dir="ltr">ex-factory</small></td><td></td><td><bdi dir="ltr">$${p.toFixed(2)}</bdi></td></tr>`];
+    steps.forEach((st, i) => {
+      let note = "";
+      if(s.local && i < 2){ rows.push(`<tr class="off"><td>${st.ar}</td><td>🏭 إنتاج محلي</td><td dir="ltr">—</td></tr>`); return; }
+      if(i === s.skip){ rows.push(`<tr class="off"><td>${st.ar}</td><td>✂️ انشالت الحلقة</td><td dir="ltr">—</td></tr>`); return; }
+      let v = st.v; if(s.half && st.mid){ v = v / 2; note = "هامش أقل"; }
+      const add = st.type === "add" ? v : p * v / 100; p += add;
+      rows.push(`<tr><td>${st.ar}${note ? ` <small>(${note})</small>` : ""}</td><td><bdi dir="ltr">+$${add.toFixed(2)}</bdi></td><td><bdi dir="ltr">$${p.toFixed(2)}</bdi></td></tr>`);
+    });
+    const x = p / base;
+    root.querySelector(".pe-out").innerHTML = `<table class="cmp pe-t">${rows.join("")}</table>
+      <div class="pe-res">السعر عالرف: <b dir="ltr">$${p.toFixed(2)}</b> · يعني <b>${x.toFixed(1)}×</b> سعر المحمصة الأصلي</div>
+      ${on.size ? `<div class="g-fb show ok">${[...on].map(i => "✔️ " + fixes[i].ar).join("<br>")}</div>` : ""}`;
+  };
+  root.querySelectorAll(".pe-b").forEach(b => b.onclick = () => { const i = +b.dataset.i; on.has(i) ? on.delete(i) : on.add(i); b.classList.toggle("on", on.has(i)); calc(); });
+  calc();
+}

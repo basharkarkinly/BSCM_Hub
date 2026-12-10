@@ -384,7 +384,8 @@ table.cmp tr:nth-child(even) td{ background:#FAFBFD; }
 .feedback.show{ display:flex; }
 .feedback.ok{ background:var(--success-bg); color:#08865F; }
 .feedback.no{ background:var(--danger-bg); color:#C22458; }
-.feedback .fb-body{ display:block; }
+.feedback .fb-body{ display:block; flex:1; min-width:0; }  /* لحتى سطر الحساب الطويل ما يعرّض الكرت ويزيح الصفحة عالموبايل */
+.feedback .m.calc{ white-space:normal; }  /* بالشرح: السطر الطويل بينكسر عند المسافات بدل ما ينخبّى آخره */
 .feedback .review-link{
   display:inline-block; margin-top:8px; font-weight:800; font-size:.85rem;
   text-decoration:none; padding:6px 12px; border-radius:999px;

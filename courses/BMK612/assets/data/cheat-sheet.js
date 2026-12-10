@@ -429,6 +429,147 @@ const CHEAT_SHEETS = [
   ]
  },
  {
+  "ch": 5,
+  "title": "التجزئة والاستهداف والتموضع",
+  "rows": [
+   {
+    "k": "identifying segments · homogeneous attributes · similar responses",
+    "a": "International market segmentation"
+   },
+   {
+    "k": "Levitt · variety · pizza & sushi",
+    "a": "Pluralization of consumption / segment simultaneity"
+   },
+   {
+    "k": "cultural similarity, per capita GNP, proximity, infrastructure",
+    "a": "Country screening"
+   },
+   {
+    "k": "sequence of countries · penetration patterns",
+    "a": "Entry decisions"
+   },
+   {
+    "k": "Cathay Pacific 1994",
+    "a": "Positioning strategy"
+   },
+   {
+    "k": "growth potential + competitive position",
+    "a": "BCG matrix (resource allocation)"
+   },
+   {
+    "k": "easy to define & measure",
+    "a": "Identifiable"
+   },
+   {
+    "k": "large enough · flexible manufacturing",
+    "a": "Sizable"
+   },
+   {
+    "k": "easy to reach · roads, internet",
+    "a": "Accessible"
+   },
+   {
+    "k": "respond differently",
+    "a": "Responsive"
+   },
+   {
+    "k": "consistent with goals & core competencies",
+    "a": "Actionable"
+   },
+   {
+    "k": "proximity · Japan vs Vietnam",
+    "a": "Geographic"
+   },
+   {
+    "k": "income, age, gender, education, occupation",
+    "a": "Demographic"
+   },
+   {
+    "k": "2/3 GNI · 12% population",
+    "a": "Triad"
+   },
+   {
+    "k": "12–19 · fashion, music",
+    "a": "Global teens"
+   },
+   {
+    "k": "well traveled · prestigious · exclusivity",
+    "a": "Global elite"
+   },
+   {
+    "k": "Secret (P&G)",
+    "a": "Gender segmentation"
+   },
+   {
+    "k": "attitudes, opinions, values · Kroger · Hakuhodo",
+    "a": "Psychographic"
+   },
+   {
+    "k": "29% · largest",
+    "a": "The Invisibles"
+   },
+   {
+    "k": "4% · smallest · risk takers",
+    "a": "First to Crave"
+   },
+   {
+    "k": "heavy/medium/light · ex-users, first-timers",
+    "a": "Behavioral (usage rate / user status)"
+   },
+   {
+    "k": "80/20 · disproportionality",
+    "a": "Pareto's Law"
+   },
+   {
+    "k": "problem solved · toothpaste",
+    "a": "Benefit segmentation"
+   },
+   {
+    "k": "mass market · standardized mix · intensive distribution",
+    "a": "Standardized (undifferentiated)"
+   },
+   {
+    "k": "two or more segments · GM, Nike · more ambitious",
+    "a": "Differentiated"
+   },
+   {
+    "k": "limited resources · niche · Winterhalter",
+    "a": "Concentrated"
+   },
+   {
+    "k": "place in consumers' minds",
+    "a": "Brand position"
+   },
+   {
+    "k": "justify a higher price",
+    "a": "Transformation advertising"
+   },
+   {
+    "k": "Max Factor · makeup artists",
+    "a": "Use or user"
+   },
+   {
+    "k": "global culture symbol · high-tech/high-touch",
+    "a": "GCCP"
+   },
+   {
+    "k": "Levi's, Marlboro, Harley · American-ness",
+    "a": "FCCP"
+   },
+   {
+    "k": "local meanings · locally produced",
+    "a": "LCCP"
+   }
+  ],
+  "traps": [
+   "القرب الجغرافي <b>ما بيعني</b> تشابه (اليابان وفيتنام).",
+   "الثالوث: تلتين الدخل بس <b>12%</b> من السكان.",
+   "Differentiated <b>أطمح</b> من Concentrated.",
+   "High-<b>touch</b> = عاطفي، High-<b>tech</b> = معقد.",
+   "إنو العلامة مستوردة = <b>FCCP</b>."
+  ]
+ },
+ {
   "ch": 6,
   "title": "الاستيراد والتصدير والتوريد",
   "rows": [
@@ -737,6 +878,606 @@ const CHEAT_SHEETS = [
    "Co-branding = منتجات <b>بتكمّل</b> بعض.",
    "Weak loyalty <b>مو</b> من فوايد brand equity.",
    "Private label أكتر شي بالـ<b>UK</b>."
+  ]
+ },
+ {
+  "ch": 9,
+  "title": "التسعير بالأسواق الدولية",
+  "rows": [
+   {
+    "k": "ROI, market share, profit goal · Japanese long-term",
+    "a": "Company goals"
+   },
+   {
+    "k": "VW Das Auto · higher price",
+    "a": "Country of origin"
+   },
+   {
+    "k": "subsidiary · high control",
+    "a": "Entry mode"
+   },
+   {
+    "k": "LG · shortening product life cycles",
+    "a": "Product factors"
+   },
+   {
+    "k": "weak home currency = favorable",
+    "a": "Currency fluctuations"
+   },
+   {
+    "k": "flexible cost-plus · don't lose share",
+    "a": "Market holding strategy"
+   },
+   {
+    "k": "single currency (euros) · compare",
+    "a": "Price transparency"
+   },
+   {
+    "k": "maintain margins · shorten credit · stable currency",
+    "a": "Inflation"
+   },
+   {
+    "k": "noninterest-bearing accounts",
+    "a": "Cash deposit requirements"
+   },
+   {
+    "k": "disproportionate difference · added costs",
+    "a": "Price escalation"
+   },
+   {
+    "k": "same ex-factory price · low risk · low differentiation",
+    "a": "Ethnocentric = standardization"
+   },
+   {
+    "k": "local freedom · IKEA · no HQ control",
+    "a": "Polycentric = adaptation"
+   },
+   {
+    "k": "intermediate · company-wide strategy",
+    "a": "Geocentric = invention"
+   },
+   {
+    "k": "petrol, tea, bread · price-sensitive",
+    "a": "Frequency of purchase"
+   },
+   {
+    "k": "insurance vs grocery",
+    "a": "Degree of comparability"
+   },
+   {
+    "k": "price insensitive · limited supply · only seller",
+    "a": "Skimming"
+   },
+   {
+    "k": "low price · mass market · Japanese",
+    "a": "Penetration"
+   },
+   {
+    "k": "most common · beginners · transparent",
+    "a": "Cost-plus"
+   },
+   {
+    "k": "experienced exporters · competitive",
+    "a": "Flexible cost-plus"
+   },
+   {
+    "k": "payment in goods · developing countries' loans",
+    "a": "Countertrade"
+   },
+   {
+    "k": "one-time · equal value · PepsiCo Russia",
+    "a": "Barter"
+   },
+   {
+    "k": "paid in cash · parallel trading · GE Sweden",
+    "a": "Counter purchase"
+   },
+   {
+    "k": "manufacture locally · hard currency · military aircraft",
+    "a": "Offset"
+   },
+   {
+    "k": "plant's output · 20 years",
+    "a": "Buyback"
+   },
+   {
+    "k": "third party · triangular · secondary market",
+    "a": "Switch trading"
+   },
+   {
+    "k": "two governments · central banks · clearing units",
+    "a": "Clearing agreement"
+   },
+   {
+    "k": "buyer takes delivery at seller's premises",
+    "a": "EXW"
+   },
+   {
+    "k": "all costs including duties",
+    "a": "DDP"
+   },
+   {
+    "k": "cleared the ship's rail (seller's obligation)",
+    "a": "FOB"
+   },
+   {
+    "k": "risk at ship's rail · seller pays freight + insurance",
+    "a": "CIF"
+   },
+   {
+    "k": "intercompany pricing",
+    "a": "Transfer pricing"
+   },
+   {
+    "k": "same as outside buyer · market-based",
+    "a": "Arm's length"
+   },
+   {
+    "k": "same product, different prices",
+    "a": "Tactical dumping"
+   },
+   {
+    "k": "monopolize · most destructive",
+    "a": "Predatory dumping"
+   },
+   {
+    "k": "unauthorized persons · trademarked",
+    "a": "Grey market goods"
+   }
+  ],
+  "traps": [
+   "عملة البلد الأم <b>الضعيفة</b> = لصالح المصدّر.",
+   "التضخم: <b>قصّر</b> مدة الدين.",
+   "Ethnocentric = <b>standardization</b>، Polycentric = <b>adaptation</b>، Geocentric = <b>invention</b>.",
+   "اليابانيين = <b>Penetration</b>.",
+   "أشيع طريقة = <b>Cost-plus</b>، والمرنة للخبرة.",
+   "Overpricing لفروع البلدان عالية <b>الضريبة</b>."
+  ]
+ },
+ {
+  "ch": 10,
+  "title": "القنوات والتوزيع المادي",
+  "rows": [
+   {
+    "k": "goods pass from producer to user",
+    "a": "Distribution structure"
+   },
+   {
+    "k": "negotiations · most important",
+    "a": "Buying & selling negotiations"
+   },
+   {
+    "k": "convenient location / when desired / ready to use / answers",
+    "a": "Place / Time / Form / Information utility"
+   },
+   {
+    "k": "keystone in channel design",
+    "a": "Customer characteristics"
+   },
+   {
+    "k": "more, dispersed, smaller quantities",
+    "a": "Consumer channels longer"
+   },
+   {
+    "k": "individuals to individuals",
+    "a": "Peer-to-peer (eBay)"
+   },
+   {
+    "k": "half the cars in Japan",
+    "a": "Door-to-door"
+   },
+   {
+    "k": "low priced, high-turnover",
+    "a": "Intensive distribution"
+   },
+   {
+    "k": "prestigious · shorten & narrow",
+    "a": "Limited (exclusive) distribution"
+   },
+   {
+    "k": "Sweden & Finland alcohol · Saudi sponsor 5%",
+    "a": "Legal regulations"
+   },
+   {
+    "k": "Japan multi-tiered · non-tariff barrier",
+    "a": "Local business practices"
+   },
+   {
+    "k": "control vs resource commitment",
+    "a": "Control/cost"
+   },
+   {
+    "k": "largest number & types / a number per area / only one",
+    "a": "Intensive / Selective / Exclusive"
+   },
+   {
+    "k": "exclusive rights · buys at discount · importer",
+    "a": "Foreign distributor"
+   },
+   {
+    "k": "monopoly · Eastern Europe",
+    "a": "State-controlled trading company"
+   },
+   {
+    "k": "costly industrial products",
+    "a": "End user"
+   },
+   {
+    "k": "can't conclude · no title · fee",
+    "a": "Export broker"
+   },
+   {
+    "k": "own identity · own expenses · continuous",
+    "a": "Manufacturer's export agent"
+   },
+   {
+    "k": "entire export programme · retainer",
+    "a": "EMC"
+   },
+   {
+    "k": "shares fixed costs",
+    "a": "Cooperative exporter"
+   },
+   {
+    "k": "represents foreign buyer",
+    "a": "Purchasing/buying agent"
+   },
+   {
+    "k": "foreign government's agency",
+    "a": "Country-controlled buying agent"
+   },
+   {
+    "k": "own name · all risks",
+    "a": "Export merchant"
+   },
+   {
+    "k": "sogo shosha · half of Taiwan's exports",
+    "a": "Trading companies"
+   },
+   {
+    "k": "bricks → clicks · 10–15%",
+    "a": "Online retail"
+   },
+   {
+    "k": "variety of channels · research before purchase",
+    "a": "Multi-channel retailing"
+   },
+   {
+    "k": "select them · build markets · long-term partners",
+    "a": "Dealing with distributors"
+   },
+   {
+    "k": "1–2 years · territories · 10–20% · communication",
+    "a": "Distributor agreement"
+   },
+   {
+    "k": "upstream & downstream · supply chain",
+    "a": "Logistics"
+   },
+   {
+    "k": "entry / handling / delivery",
+    "a": "Order processing"
+   },
+   {
+    "k": "receive from suppliers, fill store orders",
+    "a": "Distribution center"
+   },
+   {
+    "k": "large quantities, long distances",
+    "a": "Rail"
+   },
+   {
+    "k": "highest accessibility",
+    "a": "Truck"
+   },
+   {
+    "k": "200 freighters sink · reliability low",
+    "a": "Water"
+   },
+   {
+    "k": "fastest · perishables · most expensive",
+    "a": "Air"
+   },
+   {
+    "k": "low cost, high reliability, low capability",
+    "a": "Internet"
+   }
+  ],
+  "traps": [
+   "القنوات الاستهلاكية <b>أطول</b> من الصناعية.",
+   "الوسطاء = <b>خسارة</b> جزء من التحكم.",
+   "Broker <b>ما بيملك</b> البضاعة وما بيسكّر لحالو.",
+   "Purchasing agent بيمثّل <b>الشاري</b>.",
+   "عقد الموزع <b>قصير</b> (1–2 سنة).",
+   "موثوقية النقل المائي <b>low</b>."
+  ]
+ },
+ {
+  "ch": 11,
+  "title": "الإعلان والعلاقات العامة",
+  "rows": [
+   {
+    "k": "flow of information · words, symbols",
+    "a": "Communication"
+   },
+   {
+    "k": "rivals' contradictory claims",
+    "a": "Noise"
+   },
+   {
+    "k": "Vauxhall Nova = no go · Parker pens",
+    "a": "Language differences"
+   },
+   {
+    "k": "radios > TV · low literacy",
+    "a": "Economic differences"
+   },
+   {
+    "k": "white = grief in Asia · India detergent",
+    "a": "Sociocultural differences"
+   },
+   {
+    "k": "tobacco & alcohol",
+    "a": "Legal and regulatory"
+   },
+   {
+    "k": "advertising, PR, sales promotion",
+    "a": "One-way tools"
+   },
+   {
+    "k": "direct marketing, personal selling",
+    "a": "Two-way tools"
+   },
+   {
+    "k": "non-personal mass communication · paid · identified sender",
+    "a": "Advertising"
+   },
+   {
+    "k": "existing customers · new customers",
+    "a": "Advertising objectives"
+   },
+   {
+    "k": "fixed % · most popular · fair · historical",
+    "a": "Percentage of sales"
+   },
+   {
+    "k": "duplicate rivals' spending",
+    "a": "Competitive parity"
+   },
+   {
+    "k": "objectives → tasks · local knowledge",
+    "a": "Objective and task"
+   },
+   {
+    "k": "cost savings, control, global appeal",
+    "a": "Standardized advertising"
+   },
+   {
+    "k": "iPhone / Chivas / Gillette, GE",
+    "a": "Industrial-tech / visual / voice-over"
+   },
+   {
+    "k": "Denmark, Norway, Sweden · under 12",
+    "a": "Media restrictions"
+   },
+   {
+    "k": "corporate image · standardized product",
+    "a": "Single multinational agency"
+   },
+   {
+    "k": "niche · specialist sectors",
+    "a": "Local agency"
+   },
+   {
+    "k": "distance & communication gap · harder",
+    "a": "Advertising evaluation"
+   },
+   {
+    "k": "public understanding and acceptance",
+    "a": "Public relations"
+   },
+   {
+    "k": "news releases, newsletters, media kits, press conferences",
+    "a": "PR tools"
+   },
+   {
+    "k": "Olympics · P&G London 2012",
+    "a": "Sponsorship"
+   },
+   {
+    "k": "contribute to a cause per action",
+    "a": "Cause-related marketing"
+   },
+   {
+    "k": "clutter · scandal · payback (China 15%) · ambush",
+    "a": "Sponsorship risks"
+   },
+   {
+    "k": "no payment to organizer · Bavaria 2010",
+    "a": "Ambush marketing"
+   },
+   {
+    "k": "trustworthy, believable, persuasive, likeable",
+    "a": "Celebrity endorsement"
+   },
+   {
+    "k": "films, TV, without ads · American Idol",
+    "a": "Product placement"
+   },
+   {
+    "k": "awareness, demand",
+    "a": "Pull marketing"
+   },
+   {
+    "k": "home-country PR · same persuasion",
+    "a": "Ethnocentric PR"
+   },
+   {
+    "k": "local leeway · PR disaster",
+    "a": "Polycentric PR"
+   }
+  ],
+  "traps": [
+   "الإعلان <b>non-personal</b> و<b>one-way</b>.",
+   "الدول النامية: <b>راديو</b> أكتر من تلفزيون.",
+   "قياس فعالية الإعلان برّا <b>أصعب</b>.",
+   "النسبة من المبيعات <b>ما بتنفع</b> لمنتج أو سوق جديد.",
+   "وضع المنتج = <b>pull</b> marketing.",
+   "الصين 2008: <b>15%</b> عرفوا راعيين."
+  ]
+ },
+ {
+  "ch": 12,
+  "title": "ترويج المبيعات والبيع الشخصي والتسويق المباشر",
+  "rows": [
+   {
+    "k": "stimulate purchases · middlemen cooperation · short-term",
+    "a": "Sales promotion"
+   },
+   {
+    "k": "price reduction, coupon, mail-in refund",
+    "a": "Price promotion"
+   },
+   {
+    "k": "samples, premiums, BOGOF, sweepstakes, contests",
+    "a": "Non-price promotion"
+   },
+   {
+    "k": "media limitations · rural areas · new product",
+    "a": "Why sales promotion grows"
+   },
+   {
+    "k": "every promotion approved by government",
+    "a": "Northern Europe"
+   },
+   {
+    "k": "gift ≤ 4%",
+    "a": "France"
+   },
+   {
+    "k": "Lucky Strike girls",
+    "a": "Russia (tobacco samples)"
+   },
+   {
+    "k": "no alcoholic beer samples · Philip Morris stopped",
+    "a": "USA"
+   },
+   {
+    "k": "restricts door-to-door samples",
+    "a": "Germany"
+   },
+   {
+    "k": "growing: samples/coupons · mature: trade allowances/loyalty",
+    "a": "Market maturity"
+   },
+   {
+    "k": "try at no cost · most likely actual trial",
+    "a": "Sampling"
+   },
+   {
+    "k": "printed certificate · price reduction",
+    "a": "Coupon"
+   },
+   {
+    "k": "90% · Sunday papers",
+    "a": "FSI"
+   },
+   {
+    "k": "redeemed at checkout / inside the package",
+    "a": "On-pack / In-pack"
+   },
+   {
+    "k": "toothpaste with toothbrush",
+    "a": "Cross coupons"
+   },
+   {
+    "k": "Groupon · 40 million · 48 countries",
+    "a": "Social couponing"
+   },
+   {
+    "k": "two-way · identify, match, convince",
+    "a": "Personal selling"
+   },
+   {
+    "k": "German for German company in US · expensive",
+    "a": "Expatriate"
+   },
+   {
+    "k": "German for US company in Germany · quick start",
+    "a": "Host-country national"
+   },
+   {
+    "k": "assigned to France · economical · identity problems",
+    "a": "Third-country national"
+   },
+   {
+    "k": "prime requisite · work independently",
+    "a": "Maturity"
+   },
+   {
+    "k": "two-thirds of nights in hotels",
+    "a": "Energetic and enjoy travel"
+   },
+   {
+    "k": "5 steps × 3 prescriptions · USA",
+    "a": "Consultative selling model"
+   },
+   {
+    "k": "problem solver or partner",
+    "a": "Personal selling philosophy"
+   },
+   {
+    "k": "long-term partnerships",
+    "a": "Relationship marketing"
+   },
+   {
+    "k": "high probability of buying",
+    "a": "Qualified lead"
+   },
+   {
+    "k": "approach → servicing the sale",
+    "a": "Presentation plan"
+   },
+   {
+    "k": "generate a response: order, info, visit",
+    "a": "Direct marketing"
+   },
+   {
+    "k": "identify, differentiate, interact, customize",
+    "a": "One-to-one marketing"
+   },
+   {
+    "k": "no such thing as a European",
+    "a": "Rainer Hengst"
+   },
+   {
+    "k": "postal service · personally addressed · banks",
+    "a": "Direct mail"
+   },
+   {
+    "k": "magazine-style · EU no VAT",
+    "a": "Catalog"
+   },
+   {
+    "k": "paid TV · toll-free number",
+    "a": "Infomercial"
+   },
+   {
+    "k": "QVC, HSN · round-the-clock",
+    "a": "Teleshopping"
+   },
+   {
+    "k": "online conversations · word-of-mouth",
+    "a": "Social media"
+   }
+  ],
+  "traps": [
+   "ترويج المبيعات <b>قصير</b> الأمد.",
+   "BOGOF = <b>non-price</b>.",
+   "العينات والكوبونات للأسواق <b>النامية</b>.",
+   "مشاكل الهوية = <b>third-country</b>.",
+   "نموذج البيع: <b>5</b> خطوات × <b>3</b>.",
+   "القوائم البريدية أوروبا واليابان <b>أقل</b> من أمريكا."
   ]
  }
 ];

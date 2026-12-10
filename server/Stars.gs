@@ -216,7 +216,7 @@ function starRules_() {
   return out;
 }
 
-function clearStarsCaches_() { cache_().removeAll(['star_rules', 'banned_words', 'courses_ids', 'pub_stats2', 'levels', 'badges_def', 'lvl_map']); }
+function clearStarsCaches_() { cache_().removeAll(['star_rules', 'banned_words', 'courses_ids', 'pub_stats3', 'levels', 'badges_def', 'lvl_map']); }
 
 /* ============ منح وسحب النجوم ============ */
 
@@ -479,11 +479,12 @@ const PUBLIC_TTL_ = 600;   // 10 دقايق: الأرقام بتتحدّث كل 
 
 /**
  * req: { action:'getPublicStats' } — ما بيحتاج تسجيل دخول.
- * بيرجّع بس: عدد الطلاب المفعّلين، وأول 5 (الاسم الأول + عدد النجوم + كم حدا سجّل عن طريق دعوتو).
- * الترتيب: أكتر نجوم، وإذا تساووا: اللي سجّل أول. اللي اختار يخفي اسمو (users.hide_top) ما بيطلع.
+ * بيرجّع بس: عدد الطلاب المفعّلين، وأول 5 بالنجوم (الاسم الأول + النجوم)،
+ * وأول 5 بالدعوات (الاسم الأول + كم صديق سجّل عن طريق دعوتو — بس يلي دعوا، حتى لو أقل من 5).
+ * الترتيب: الأكتر، وإذا تساووا: اللي سجّل أول. اللي اختار يخفي اسمو (users.hide_top) ما بيطلع بولا جدول.
  */
 function getPublicStats_() {
-  const c = cache_().get('pub_stats2');
+  const c = cache_().get('pub_stats3');
   if (c) { try { return JSON.parse(c); } catch (e) {} }
   const users = table_('users');
   const active = users.rows.map(function (r) { return rowObj_(users, r); })
@@ -491,14 +492,21 @@ function getPublicStats_() {
   // كم صديق سجّل عن طريق كل واحد (من عمود referred_by للطلاب المفعّلين)
   const invited = {};
   active.forEach(function (o) { const r = String(o.referred_by || '').trim(); if (r) invited[r] = (invited[r] || 0) + 1; });
-  const top = active
-    .filter(function (o) { return (Number(o.stars) || 0) > 0 && !isTrue_(o.hide_top); })
-    .map(function (o) { const d = toDate_(o.created_at); return { o: o, s: Number(o.stars) || 0, t: d ? d.getTime() : Infinity }; })
+  const shown = active
+    .filter(function (o) { return !isTrue_(o.hide_top); })
+    .map(function (o) { const d = toDate_(o.created_at); return { o: o, s: Number(o.stars) || 0, n: invited[String(o.user_id)] || 0, t: d ? d.getTime() : Infinity }; });
+  const top = shown
+    .filter(function (x) { return x.s > 0; })
     .sort(function (x, y) { return (y.s - x.s) || (x.t - y.t); })
     .slice(0, 5)
-    .map(function (x) { return { name: firstName_(x.o.name), stars: x.s, invited: invited[String(x.o.user_id)] || 0, level: levelTag_(levelOf_(x.s)) }; });
-  const out = { ok: true, members: active.length, top: top, at: new Date().toISOString() };
-  cache_().put('pub_stats2', JSON.stringify(out), PUBLIC_TTL_);
+    .map(function (x) { return { name: firstName_(x.o.name), stars: x.s, level: levelTag_(levelOf_(x.s)) }; });
+  const inviters = shown
+    .filter(function (x) { return x.n > 0; })
+    .sort(function (x, y) { return (y.n - x.n) || (x.t - y.t); })
+    .slice(0, 5)
+    .map(function (x) { return { name: firstName_(x.o.name), invited: x.n }; });
+  const out = { ok: true, members: active.length, top: top, inviters: inviters, at: new Date().toISOString() };
+  cache_().put('pub_stats3', JSON.stringify(out), PUBLIC_TTL_);
   return out;
 }
 
@@ -511,7 +519,7 @@ function setHideTop_(req) {
   if (i < 0) return { ok: false, error: 'NO_SESSION' };
   const hide = req.hide === true || req.hide === 'true';
   updateRow_(users, i, { hide_top: hide ? 'TRUE' : '' });
-  cache_().remove('pub_stats2');
+  cache_().remove('pub_stats3');
   return { ok: true, hide_top: hide };
 }
 

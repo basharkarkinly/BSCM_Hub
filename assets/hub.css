@@ -506,3 +506,30 @@ a.course-card:hover{ transform:translateY(-3px); box-shadow:var(--shadow); borde
 .rv-tags span{ font-size:.72rem; font-weight:700; color:var(--teal-dark); background:#EFFBF8; border:1px solid #BFEDE6; border-radius:999px; padding:1px 8px; }
 @media (max-width:520px){ .rv-card{ flex-basis:82%; } }
 .rv-tags span.fix{ color:#7A4B00; background:#FFF6E5; border-color:#FFD79A; }
+
+/* ---- الصفحة الرئيسية (كانون الأول 2026): الأوائل بالنجوم (يمين) · السلوغان والترحيب (بالنص) · الأوائل بالدعوات (يسار) ---- */
+.hero-4{ display:flex; flex-direction:column; gap:22px; }
+.hero-4 .hero-mid{ text-align:center; }
+.hero-4 .hero-mid .slogan{ margin-top:0; }
+.hero-4 .hero-mid .lead{ margin-inline:auto; max-width:560px; }
+.hero-4 .hero-mid .sg-3{ display:flex; justify-content:center; align-items:center; gap:8px; flex-wrap:wrap; }
+.hero-4 .hero-text{ margin-top:18px; }
+.hero-4 .cm-side[hidden], .hero-4 .cm-mid[hidden]{ display:none; }
+.hero-4 .cm-mid{ display:flex; justify-content:center; margin-top:16px; }
+.hero-4 .cm-mid .cm-members{ flex-direction:row; gap:12px; padding:10px 22px; border-radius:999px; }
+.hero-4 .cm-mid .cm-num{ font-size:2rem; }
+.hero-4 .cm-mid .cm-lbl{ margin-top:0; }
+.hero-4 .cm-side .cm-top{ height:100%; }
+.cm-inviters .cm-stars{ color:#0F766E; }
+.cm-hero .cm-inviters .cm-stars{ color:#7FE0C8; }
+@media (min-width:1100px){
+  .hero-4{ display:grid; grid-template-columns:minmax(270px,.85fr) minmax(0,1.5fr) minmax(270px,.85fr); gap:34px; align-items:center; }
+}
+@media (max-width:1099px){
+  .hero-4 .hero-mid{ order:-1; }
+  .hero-4 .cm-side{ max-width:560px; width:100%; margin-inline:auto; }
+}
+/* صفحة الدخول: تلات مربعات (العدد · النجوم · الدعوات) */
+.community{ grid-template-columns:minmax(200px,.8fr) 1fr 1fr; }
+@media (max-width:900px){ .community{ grid-template-columns:1fr; } }
+@media (max-width:1099px){ .hero-4 .hero-mid{ display:flex; flex-direction:column; } .hero-4 .hero-mid .hero-text{ order:-1; margin-top:0; margin-bottom:6px; } }

@@ -239,10 +239,15 @@ function renderQuiz(containerId, pool, opts){
           <div class="result-stamp" style="background:linear-gradient(135deg,#FF9F1C,#F4C04E);">⏸️</div>
           <h2>عندك ${what} ما خلّصتو</h2>
           <p>جاوبت على <b>${done}</b> من <b>${qs.length}</b> سؤال${timeTxt}. بدك تكمّل من وين وقفت؟</p>
-          <p style="font-size:.9rem;">إذا بلّشت من جديد بتطلعلك أسئلة جديدة غير اللي شفتها.</p>
-          <div class="cta-row" style="justify-content:center; display:flex; gap:14px; flex-wrap:wrap;">
-            <button class="btn btn-primary" data-qz="go">▶️ كمّل من وين وقفت</button>
-            <button class="btn btn-ghost" data-qz="new">🔄 ابدأ من جديد</button>
+                    <div class="qz-choices" style="display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:14px; margin-top:16px;">
+            <button class="btn btn-primary" data-qz="go" style="display:flex; flex-direction:column; align-items:center; gap:4px; padding:16px 18px; font-size:1.08rem; border-radius:16px;">
+              <span>▶️ كمّل من وين وقفت</span>
+              <small style="font-size:.8rem; font-weight:600; opacity:.85;">نفس الأسئلة، وأجوبتك محفوظة</small>
+            </button>
+            <button class="btn" data-qz="new" style="display:flex; flex-direction:column; align-items:center; gap:4px; padding:16px 18px; font-size:1.08rem; border-radius:16px; background:#fff; color:#C2410C; border:2px solid #F97316;">
+              <span>🔄 عيد ${mode === "final" ? "الفحص النهائي" : "الامتحان"} من الأول</span>
+              <small style="font-size:.8rem; font-weight:600; opacity:.85;">بأسئلة جديدة، وبتنمسح أجوبتك القديمة</small>
+            </button>
           </div>
         </div>`;
       container.querySelector('[data-qz="go"]').addEventListener("click", () => {

@@ -20,7 +20,7 @@
 <link rel="icon" type="image/png" sizes="192x192" href="assets/img/favicon.png">
 <link rel="apple-touch-icon" href="assets/img/favicon.png">
 <link rel="stylesheet" href="assets/style.css?v=20261201b">
-<link rel="stylesheet" href="assets/hub.css?v=20261208a">
+<link rel="stylesheet" href="assets/hub.css?v=20261211a">
 <script>
   // روابط قديمة لصفحة الدخول (كانت index.html): ?next= و ?deleted=1 → login.html
   // (رابط الدعوة ?ref= بيضل هون: الزائر بيجرّب المواد أول، والكود بينحفظ للتسجيل)
@@ -39,7 +39,9 @@
 </div>
 
 <section class="hero">
-  <div class="wrap-wide hero-split hero-3">
+  <div class="wrap-wide hero-4">
+    <section id="cm-stars" class="cm-side cm-hero members-only" hidden aria-label="الأوائل بالنجوم"></section>
+    <div class="hero-mid">
     <div class="slogan" id="slogan" role="group" aria-label="خبرتك بتفيد حدا، وخبرة حدا بتفيدك. إيد وحدة ما بتزقف.">
       <p class="sg-line sg-1">خبرتك بتفيد <span class="sg-word">حدا</span>،</p>
       <p class="sg-line sg-2">وخبرة <span class="sg-word">حدا</span> بتفيدك.</p>
@@ -51,9 +53,9 @@
     <p class="lead"> رح بتلاقي مجموعة من المقررات حاولنا انو نلخصها ونبسطها (ومنأكد انو للمراجعة والمساعدة وما في غنى عن المقرر الاساسي)، اشتغلناها لتكون بشكل تفاعلي: افهم الدرس، تدرّب بدون ضغط، وامتحن حالك فصل فصل.</p>
     <p class="free-badge">🎓 كل المقررات <b>مجانية</b>، والتسجيل <b>مجاني</b></p>
     </div>
-
-
-    <section id="community" class="community cm-hero members-only" hidden aria-label="مجتمعنا"></section>
+      <div id="cm-members" class="cm-hero cm-mid members-only" hidden></div>
+    </div>
+    <section id="cm-inv" class="cm-side cm-hero members-only" hidden aria-label="الأوائل بالدعوات"></section>
   </div>
 </section>
 
@@ -103,7 +105,7 @@
 <script src="assets/config.js?v=20261201b"></script>
 <script src="assets/auth.js?v=20261209b"></script>
 <script src="assets/shell.js?v=20261208a"></script>
-<script src="assets/community.js?v=20261208a" defer></script>
+<script src="assets/community.js?v=20261211a" defer></script>
 <script src="assets/slogan.js?v=20261201b" defer></script>
 <script>
   SCShell.init({

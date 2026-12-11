@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>الفصل العاشر · الجزء 10-2 من 2 — NPV وIRR ومؤشر الربحية | BFB401</title>
+<!-- og -->
+<meta name="description" content="شرح مبسّط، تدريب وامتحانات تفاعلية لمقرر BFB401 — مجاناً على Support Channel.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Support Channel">
+<meta property="og:title" content="الفصل العاشر · الجزء 10-2 من 2 — NPV وIRR ومؤشر الربحية | BFB401">
+<meta property="og:description" content="شرح مبسّط، تدريب وامتحانات تفاعلية لمقرر BFB401 — مجاناً على Support Channel.">
+<meta property="og:url" content="https://basharkarkinly.github.io/BSCM_Hub/courses/BFB401/chapters/chapter-10-part-2.html">
+<meta property="og:image" content="https://basharkarkinly.github.io/BSCM_Hub/assets/img/og-cover.jpg?v=2">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="ar_AR">
+<meta name="twitter:card" content="summary_large_image">
+<!-- /og -->
+<link rel="icon" type="image/png" sizes="192x192" href="../../../assets/img/favicon.png">
+<link rel="apple-touch-icon" href="../../../assets/img/favicon.png">
+<style>.guard{visibility:hidden}</style>
+<link rel="stylesheet" href="../assets/style.css?v=20261211f">
+<link rel="stylesheet" href="../assets/extras.css?v=20261211f">
+</head>
+<body class="guard">
+<div class="topbar">
+  <div class="brand"><a href="../../../index.html" title="الصفحة الرئيسية" style="display:flex;"><img src="../assets/img/support-channel-logo.png" alt="Support Channel" class="brand-logo"></a><a href="../index.html" style="text-decoration:none;">BFB401 — مبادئ الإدارة المالية</a></div>
+  <nav><a href="chapter-10-lesson.html">فهرس الفصل</a><a href="../index.html">خارطة المقرر</a></nav>
+</div>
+<div class="lesson-header">
+  <div class="wrap">
+    <div class="eyebrow">الفصل العاشر · الجزء 10-2 من 2</div>
+    <h1>NPV وIRR ومؤشر الربحية</h1>
+    <p>هلق منرجّع التدفقات لليوم قبل ما نحكم.</p>
+  </div>
+</div>
+
+<div class="wrap content">
+<div class="part-crumbs">أجزاء الفصل: <a href="chapter-10-part-1.html">10-1</a> · <b>10-2</b></div>
+<div class="block" id="npv">
+<h2><span class="idx">1</span> صافي القيمة الحالية NPV</h2>
+<div class="rule-box">📐 NPV = القيمة الحالية للتدفقات الداخلة − القيمة الحالية للتدفقات الخارجة (التكلفة)</div><div class="simple"><span class="simple-tag">💬 الفكرة ببساطة</span>منقبل المشروع إذا <b>NPV موجب</b>، ومنرفضو إذا <b>سالب</b>، وبين مشاريع منختار <b>الأكبر</b>. ومعدل الخصم = <b>تكلفة رأس المال</b> أو العائد المطلوب.</div><details class="accordion sol-v2" id="ex-npv">
+<summary><span class="sum-body">
+<span class="sum-tag">✍️ مثال 4 · تدفقات مختلفة</span>
+<span class="sum-q">خط التحميص الكبير كلفتو <b>20,000,000</b> وتدفقاتو: 8,000,000 · 9,000,000 · 6,000,000 · 5,000,000، والعائد المطلوب <b>12%</b>. <b>هل بيقبلو؟</b> (منقرّب المعاملات لأربع خانات متل المقرر)</span>
+<span class="sol-hint">اضغط لتشوف الحل خطوة خطوة ⬇</span></span></summary>
+<div class="sol">
+<div class="sol-step"><div class="sol-why"><span class="sol-n">①</span>القيمة الحالية لكل سنة</div><div class="tbl-wrap"><table class="memo"><tr class="h"><td>السنة</td><td>التدفق</td><td>المعامل 1 ÷ 1.12^t</td><td>القيمة الحالية</td></tr><tr><td class="n">1</td><td class="n">8,000,000</td><td class="n">0.8929</td><td class="n">7,143,200</td></tr><tr><td class="n">2</td><td class="n">9,000,000</td><td class="n">0.7972</td><td class="n">7,174,800</td></tr><tr><td class="n">3</td><td class="n">6,000,000</td><td class="n">0.7118</td><td class="n">4,270,800</td></tr><tr><td class="n">4</td><td class="n">5,000,000</td><td class="n">0.6355</td><td class="n">3,177,500</td></tr><tr class="t"><td>المجموع</td><td class="n">28,000,000</td><td></td><td class="n">21,766,300</td></tr></table></div></div>
+<div class="sol-arrow">⬇</div>
+<div class="sol-step"><div class="sol-why"><span class="sol-n">②</span>NPV</div><div class="m calc">21,766,300 − 20,000,000 = 1,766,300</div></div>
+<div class="sol-ans"><span class="sol-lbl">✅ الجواب</span><div class="calc-t">NPV = 1,766,300 موجب ← بيقبل</div></div>
+</div></details>
+<details class="accordion sol-v2" id="ex-npv2">
+<summary><span class="sum-body">
+<span class="sum-tag">✍️ مثال 5 · تدفقات متساوية</span>
+<span class="sum-q">لو الخط بيجيب <b>7,000,000</b> كل سنة لـ <b>4</b> سنين بنفس الكلفة والمعدل؟</span>
+<span class="sol-hint">اضغط لتشوف الحل خطوة خطوة ⬇</span></span></summary>
+<div class="sol">
+<div class="sol-step"><div class="sol-why"><span class="sol-n">①</span>معامل الدفعات المتساوية</div><div class="m calc">(1 − 1.12^−4) ÷ 0.12 = 3.0373</div></div>
+<div class="sol-arrow">⬇</div>
+<div class="sol-step"><div class="sol-why"><span class="sol-n">②</span>القيمة الحالية</div><div class="m calc">7,000,000 × 3.0373 = 21,261,100</div></div>
+<div class="sol-arrow">⬇</div>
+<div class="sol-step"><div class="sol-why"><span class="sol-n">③</span>NPV</div><div class="m calc">21,261,100 − 20,000,000 = 1,261,100</div></div>
+<div class="sol-ans"><span class="sol-lbl">✅ الجواب</span><div class="calc-t">NPV = 1,261,100 ← بيقبل</div></div>
+</div></details>
+<div class="quick-grid"><div class="quick-card" id="npv-pro"><b>👍 ميزتو</b>بيركّز عالقيمة الزمنية للنقود.</div><div class="quick-card" id="npv-con"><b>👎 عيبو</b><strong>صعوبة تحديد معدل الخصم المناسب</strong>، وبيعطي رقم مطلق مو مربوط بحجم الاستثمار.</div></div><div id="sf-npv"></div>
+</div>
+<div class="block" id="irr">
+<h2><span class="idx">2</span> معدل العائد الداخلي IRR</h2>
+<div class="simple"><span class="simple-tag">💬 الفكرة ببساطة</span>IRR هو <b>معدل الخصم يلي بيخلّي NPV = صفر</b> (القيمة الحالية للداخل = الخارج). كل ما ارتفع أحسن، ومنقبل المشروع إذا IRR <b>≥</b> العائد المطلوب.</div><div class="simple"><span class="simple-tag">💬 الفكرة ببساطة</span>للتدفقات <b>المتساوية</b>، تلات خطوات (والمختلفة بالتجريب، والمقرر تجاهلها):</div><ol class="steps"><li><b>معامل الاسترداد</b> = التكلفة ÷ التدفق السنوي.</li><li>منلاقي بجدول معاملات الدفعات المتساوية (نفس عدد السنين) <b>أقرب معاملين</b> فوقو وتحتو ومعدّلاتهن.</li><li>منعوّض بالقانون (استكمال).</li></ol><div class="rule-box">📐 IRR = المعدل الأدنى + 1% × (معامل الحد الأدنى − معامل الاسترداد) ÷ (معامل الحد الأدنى − معامل الحد الأعلى)</div><details class="accordion sol-v2" id="ex-irr">
+<summary><span class="sum-body">
+<span class="sum-tag">✍️ مثال 6 · IRR</span>
+<span class="sum-q">ماكينة تعبئة كلفتها <b>4,500,000</b> بتوفّر <b>1,000,000</b> بالسنة لـ <b>8</b> سنين. والعائد المطلوب <b>12%</b>. <b>احسب</b> IRR وقرّر.</span>
+<span class="sol-hint">اضغط لتشوف الحل خطوة خطوة ⬇</span></span></summary>
+<div class="sol">
+<div class="sol-step"><div class="sol-why"><span class="sol-n">①</span>معامل الاسترداد</div><div class="m calc">4,500,000 ÷ 1,000,000 = 4.50</div></div>
+<div class="sol-arrow">⬇</div>
+<div class="sol-step"><div class="sol-why"><span class="sol-n">②</span>من الجدول (8 سنين)</div><div class="m calc">⁨عند⁩ 14%: 4.6389</div><div class="m calc">⁨عند⁩ 15%: 4.4873</div><div class="sol-note">4.5 بين المعاملين، فالمعدل الأدنى 14% والأعلى 15%.</div></div>
+<div class="sol-arrow">⬇</div>
+<div class="sol-step"><div class="sol-why"><span class="sol-n">③</span>الاستكمال</div><div class="m calc">(4.6389 − 4.50) ÷ (4.6389 − 4.4873) = 0.9162</div><div class="m calc">14% + 0.9162% = 14.92%</div></div>
+<div class="sol-ans"><span class="sol-lbl">✅ الجواب</span><div class="calc-t">IRR ≈ 14.92% ≥ 12% ← بيقبل</div></div>
+</div></details>
+<div class="callout"><span class="tag">⚠️ انتبه</span><p>NPV وIRR بياخدوا الزمن بالحسبان، بس <b>ممكن ما يوصلوا لنفس النتيجة</b>: الأفضل بـ NPV ممكن ما يكون الأفضل بـ IRR.</p></div>
+</div>
+<div class="block" id="pi">
+<h2><span class="idx">3</span> مؤشر الربحية PI</h2>
+<div class="rule-box">📐 PI = القيمة الحالية للتدفقات الداخلة ÷ التكلفة المبدئية</div><div class="simple"><span class="simple-tag">💬 الفكرة ببساطة</span>منقبل إذا <b>PI أكبر من 1</b>، ومنختار <b>الأعلى</b>. ميزتو إنو بيتلافى عيب NPV: NPV رقم مطلق ما بيربط العائد بحجم الاستثمار.</div><details class="accordion sol-v2" id="ex-pi">
+<summary><span class="sum-body">
+<span class="sum-tag">✍️ مثال 7 · مشروعين بنفس الكلفة</span>
+<span class="sum-q">مشروعين كلفة كل واحد <b>10,000,000</b>، والعائد المطلوب <b>10%</b>. تدفقات الأول: 4,000,000 · 3,000,000 · 3,000,000 · 2,000,000 · 1,000,000، والتاني: 1,000,000 · 2,000,000 · 3,000,000 · 4,000,000 · 5,000,000. <b>احسب</b> PI.</span>
+<span class="sol-hint">اضغط لتشوف الحل خطوة خطوة ⬇</span></span></summary>
+<div class="sol">
+<div class="sol-step"><div class="sol-why"><span class="sol-n">①</span>القيم الحالية</div><div class="tbl-wrap"><table class="memo"><tr class="h"><td>السنة</td><td>المعامل</td><td>الأول</td><td>التاني</td></tr><tr><td class="n">1</td><td class="n">0.9091</td><td class="n">3,636,400</td><td class="n">909,100</td></tr><tr><td class="n">2</td><td class="n">0.8264</td><td class="n">2,479,200</td><td class="n">1,652,800</td></tr><tr><td class="n">3</td><td class="n">0.7513</td><td class="n">2,253,900</td><td class="n">2,253,900</td></tr><tr><td class="n">4</td><td class="n">0.6830</td><td class="n">1,366,000</td><td class="n">2,732,000</td></tr><tr><td class="n">5</td><td class="n">0.6209</td><td class="n">620,900</td><td class="n">3,104,500</td></tr><tr class="t"><td>المجموع</td><td></td><td class="n">10,356,400</td><td class="n">10,652,300</td></tr></table></div></div>
+<div class="sol-arrow">⬇</div>
+<div class="sol-step"><div class="sol-why"><span class="sol-n">②</span>PI</div><div class="calc-lbl">الأول</div><div class="m calc">10,356,400 ÷ 10,000,000 = 1.0356</div><div class="calc-lbl">التاني</div><div class="m calc">10,652,300 ÷ 10,000,000 = 1.0652</div></div>
+<div class="sol-ans"><span class="sol-lbl">✅ الجواب</span><div class="calc-t">التاني أفضل (1.07 &gt; 1.04)</div><div class="sol-ans-txt">الأول بيجيب مصاري أبكر، بس التاني مجموع تدفقاتو أكبر لدرجة إنو قيمتو الحالية طلعت أعلى، فـ PI تبعو أعلى.</div></div>
+</div></details>
+<div class="idea-ex"><span class="idea-tag">☕ عند أبو سليم البزوراتي</span><b>ليش PI بيكمّل NPV؟</b><div>مشروع كلفتو 30 مليون وقيمتو الحالية 31.5 (NPV = 1.5 مليون، PI = 1.05)، ومشروع كلفتو 5 مليون وقيمتو الحالية 5.8 (NPV = 0.8 مليون، PI = 1.16). NPV بيفضّل الأول، بس <b>نسبياً</b> التاني أربح لكل ليرة.</div></div>
+</div>
+<div class="block" id="adj">
+<h2><span class="idx">4</span> فترة الاسترداد المعدلة</h2>
+<div class="simple"><span class="simple-tag">💬 الفكرة ببساطة</span>نفس فترة الاسترداد العادية، بس <b>على القيم الحالية</b> للتدفقات، فبتاخد القيمة الزمنية بالحسبان.</div><details class="accordion sol-v2" id="ex-adj">
+<summary><span class="sum-body">
+<span class="sum-tag">✍️ مثال 8 · فترة الاسترداد المعدلة</span>
+<span class="sum-q">بنفس مشروع المثال 4 (الكلفة 20,000,000 والقيم الحالية فوق). <b>احسب</b> فترة الاسترداد المعدلة وقارنها بالعادية.</span>
+<span class="sol-hint">اضغط لتشوف الحل خطوة خطوة ⬇</span></span></summary>
+<div class="sol">
+<div class="sol-step"><div class="sol-why"><span class="sol-n">①</span>مجموع القيم الحالية لأول 3 سنين</div><div class="m calc">7,143,200 + 7,174,800 + 4,270,800 = 18,588,800</div><div class="sol-note">ناقصنا 1,411,200.</div></div>
+<div class="sol-arrow">⬇</div>
+<div class="sol-step"><div class="sol-why"><span class="sol-n">②</span>جزء السنة 4</div><div class="m calc">1,411,200 ÷ 3,177,500 × 12 = 5.33</div><div class="m calc">0.33 × 30 = 10</div></div>
+<div class="sol-arrow">⬇</div>
+<div class="sol-step"><div class="sol-why"><span class="sol-n">③</span>الفترة العادية للمقارنة</div><div class="m calc">8,000,000 + 9,000,000 = 17,000,000 ← ⁨ناقص⁩ 3,000,000 ⁨من⁩ 6,000,000 = 2.50 ⁨سنة⁩</div></div>
+<div class="sol-ans"><span class="sol-lbl">✅ الجواب</span><div class="calc-t">المعدلة ≈ 3 سنين و5 أشهر و10 يوم · العادية 2.50 سنة</div><div class="sol-ans-txt">المعدلة دايماً أطول لأنو القيم الحالية أصغر من التدفقات.</div></div>
+</div></details>
+<div class="tbl-wrap"><table class="memo"><tr class="h"><td>الطريقة</td><td>بتاخد الزمن؟</td><td>منقبل / منختار</td></tr><tr><td>ARR</td><td>❌</td><td>أعلى معدل، أو ≥ المعدل المحدد</td></tr><tr><td>فترة الاسترداد</td><td>❌</td><td>أقصر فترة</td></tr><tr><td>NPV</td><td>✅</td><td>موجب، والأكبر</td></tr><tr><td>IRR</td><td>✅</td><td>≥ العائد المطلوب، والأعلى</td></tr><tr><td>PI</td><td>✅</td><td>أكبر من 1، والأعلى</td></tr><tr><td>فترة الاسترداد المعدلة</td><td>✅</td><td>أقصر فترة</td></tr></table></div>
+</div>
+
+<div id="case-study-mount"></div>
+
+<div class="block" id="flash"><h2><span class="idx">🗂️</span> بطاقات فلاش — اضغط على البطاقة لتقلبها</h2><div id="activity-flash"></div></div>
+
+<div class="next-actions">
+  <a href="chapter-10-part-2-drill.html" class="btn btn-teal">🧠 تدريب على هالجزء</a>
+  <a href="chapter-10-exam.html" class="btn btn-primary">📝 امتحان الفصل (يفتح الفصل الحادي عشر)</a>
+  <a href="chapter-10-lesson.html" class="btn btn-ghost">فهرس الفصل</a>
+</div>
+</div>
+
+<footer class="site-footer">
+  <img src="../assets/img/support-channel-logo.png" alt="Support Channel" class="footer-logo">
+  <div class="footer-brand">Support Channel</div>
+  <div class="footer-links">
+    <a href="https://t.me/karkinlysupportchannel" target="_blank" rel="noopener">📢 قناة التلغرام</a>
+    <a href="https://t.me/karkinlySupportGroup" target="_blank" rel="noopener">💬 غروب النقاش</a>
+    <a href="https://t.me/SVU_BSCM_BOT" target="_blank" rel="noopener">🎥 بوت المحاضرات المسجلة</a>
+  </div>
+  <div class="prepared-by">Prepared by: Bashar Karkinly</div>
+  <div class="copyright">كلن ع تلغرام 🔵 · جميع الحقوق محفوظة لقناة Support Channel</div>
+</footer>
+
+<script src="../../../assets/config.js"></script>
+<script src="../../../assets/auth.js"></script>
+<script src="../../../assets/shell.js"></script>
+<script>SCShell.init();</script>
+<script>window.SITE_PREFIX = "../";</script>
+<script src="../assets/app.js?v=20261211d"></script>
+<script src="../assets/data/course-manifest.js?v=20261211d"></script>
+<script src="../assets/extras.js?v=20261211f"></script>
+<script src="../assets/data/ch10-flashcards.js?v=20261211d"></script>
+<script>
+
+renderStepFill("sf-npv", {
+  title:"فكرة سؤال دورة: NPV ومؤشر الربحية",
+  scenario:`مشروع كلفتو 10,000,000 ل.س وتدفقاتو 5,000,000 · 4,000,000 · 3,000,000، ومعدل العائد 10%. استعمل المعاملات 0.9091 · 0.8264 · 0.7513.`,
+  steps:[
+    {label:"القيمة الحالية للسنة 1", form:"التدفق × المعامل", answer:4545500, tol:1, calc:"5,000,000 × 0.9091 = 4,545,500"},
+    {label:"القيمة الحالية للسنة 2", form:"التدفق × المعامل", answer:3305600, tol:1, calc:"4,000,000 × 0.8264 = 3,305,600"},
+    {label:"القيمة الحالية للسنة 3", form:"التدفق × المعامل", answer:2253900, tol:1, calc:"3,000,000 × 0.7513 = 2,253,900"},
+    {label:"NPV", form:"مجموع القيم الحالية − الكلفة", answer:105000, tol:1, calc:"10,105,000 − 10,000,000 = 105,000"},
+    {label:"مؤشر الربحية PI", form:"مجموع القيم الحالية ÷ الكلفة", answer:1.0105, tol:0.001, calc:"10,105,000 ÷ 10,000,000 = 1.0105"}
+  ],
+  finish:"NPV سالب وPI أقل من 1 ← نفس القرار: رفض."
+});
+renderCaseStudy("case-study-mount", {"title":"مين أحسن: الأكبر ولا الأربح نسبياً؟", "scenario":"مشروع (أ): كلفة 30,000,000 وNPV = 1,500,000. مشروع (ب): كلفة 5,000,000 وNPV = 800,000.", "question":"إذا بدنا نعرف أيّهن أربح لكل ليرة مستثمرة، شو منستعمل؟", "options":["مؤشر الربحية، لأنو بيربط القيمة الحالية بتكلفة الاستثمار بعكس NPV المطلق","NPV لحالو","فترة الاسترداد","معدل العائد المحاسبي"], "answerIndex":0, "explanation":"PI بيتلافى عيب NPV يلي بيعطي <b>قيمة مطلقة</b> مو مربوطة بتكلفة الاستثمار. هون PI (أ) = 1.05 وPI (ب) = 1.16."});
+
+renderFlashcards("activity-flash", CH10_FLASHCARDS.filter(c => c.part === 2));
+</script>
+</body>
+</html>

@@ -21,7 +21,8 @@ const COURSE_CHAPTERS = [
 const COURSE_EXTRA_LINKS = [
   {title:"📝 الفحص النهائي الشامل (50 سؤال)", href:"pages/final-exam.html"},
   {title:"📘 أسئلة المقرر (آخر الفصول)", href:"pages/book-questions.html"},
-  {title:"🧮 المرجع السريع والقوانين", href:"pages/quick-reference.html"}
+  {title:"🧮 المرجع السريع والقوانين", href:"pages/quick-reference.html"},
+  {title:"🕵️ إذا شفت هيك… معناتا هيك", href:"pages/cues.html"}
 ];
 
 /* يحسب حالة الفتح لكل فصل بالترتيب (فتح متسلسل: كل فصل بينفتح بعد ما يخلص الطالب امتحان الفصل اللي قبلو) */

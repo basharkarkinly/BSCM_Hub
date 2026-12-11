@@ -446,3 +446,25 @@ span.ltr{ direction:ltr; unicode-bidi:isolate; display:inline-block; }
 
 /* quick reference: chapter rows */
 .qr-tbl tr.qr-ch td{ background:#EEF6F3; color:var(--ink); }
+
+/* 🕵️ إذا شفت هيك… معناتا هيك */
+.cue-top{ display:flex; gap:12px; align-items:center; justify-content:space-between; flex-wrap:wrap; }
+.cue-top > div{ flex:1; min-width:240px; }
+.cue-nav{ display:flex; flex-wrap:wrap; gap:6px; margin:0 0 16px; }
+.cue-nav a{ display:inline-block; padding:6px 12px; min-width:40px; text-align:center; border-radius:999px; border:1px solid var(--border); background:#fff; color:var(--ink); font-weight:800; text-decoration:none; }
+.cue-nav a:hover{ background:#EEF6F3; border-color:var(--teal); }
+.cue-card bdi{ white-space:nowrap; }
+[id^=cues-ch]{ scroll-margin-top:80px; }
+.cue-grid{ display:grid; grid-template-columns:repeat(auto-fill, minmax(260px, 1fr)); gap:12px; }
+.cue-card{ background:#fff; border:1px solid var(--border); border-radius:16px; padding:14px 16px; box-shadow:0 2px 8px rgba(15,23,42,.05); display:flex; flex-direction:column; gap:10px; }
+.cue-see{ font-weight:800; font-size:1.05rem; color:var(--ink); line-height:1.7; }
+.cue-see span, .cue-mean span{ display:block; font-size:.78rem; font-weight:700; color:var(--muted); margin-bottom:2px; }
+.cue-mean{ background:#EEF6F3; border-radius:12px; padding:8px 12px; line-height:1.8; }
+.cue-wink{ font-size:.9rem; color:#9A3412; background:#FFF4E2; border-radius:12px; padding:6px 12px; line-height:1.7; }
+.cue-ref{ font-size:.85rem; font-weight:700; text-decoration:none; align-self:flex-start; }
+.cue-tap{ display:none; font-size:.85rem; color:var(--muted); text-align:center; border:1px dashed var(--border); border-radius:12px; padding:8px; }
+.cue-ans{ display:flex; flex-direction:column; gap:8px; }
+.cue-quiz .cue-card{ cursor:pointer; }
+.cue-quiz .cue-card:not(.open) .cue-ans{ display:none; }
+.cue-quiz .cue-card:not(.open) .cue-tap{ display:block; }
+.cue-assign{ font-size:.8rem; color:#9A3412; font-weight:700; }

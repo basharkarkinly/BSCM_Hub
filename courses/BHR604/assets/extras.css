@@ -1,5 +1,5 @@
 /* ============================================================
-   BHR604 — مكوّنات تفاعلية إضافية (فرز، حالة عملية، ترتيب، أمثلة محلولة، مختبر التكاليف، خريطة التعادل)
+   BHR604 — مكوّنات تفاعلية إضافية (فرز، حالة عملية، ترتيب الخطوات)
    منفصلة عن style.css المشترك حتى ما نلمس المحرك الأساسي.
    ============================================================ */
 
@@ -225,57 +225,6 @@
 .og-done li.og-next::before{ background:#9AA6BA; }
 .og-chip{ cursor:pointer; }
 
-/* ---------- 🧮 سلسلة مجمل الربح ---------- */
-.cc-grid{ display:grid; grid-template-columns:repeat(auto-fill,minmax(200px,1fr)); gap:8px; margin:8px 0 12px; }
-.cc-grid label{ display:flex; flex-direction:column; gap:3px; font-size:.8rem; font-weight:700; color:#1D3557; }
-.cc-grid input, .cc-grid select{ font:inherit; font-size:.95rem; padding:7px 10px; border:1.5px solid #E3E7F0; border-radius:10px; direction:ltr; text-align:right; }
-.cc-grid input:focus{ outline:none; border-color:#FF9F1C; }
-.cc-out{ background:#F5F7FB; border-radius:12px; padding:8px 12px; }
-.cc-row{ display:flex; justify-content:space-between; gap:10px; padding:6px 2px; border-bottom:1px dashed #E3E7F0; font-size:.88rem; }
-.cc-row:last-child{ border-bottom:none; }
-.cc-row b{ direction:ltr; font-variant-numeric:tabular-nums; }
-.cc-row.k b{ color:#1D3557; } .cc-row.hi{ background:#FFF4E2; border-radius:8px; padding:6px 8px; } .cc-row.hi b{ color:#8A5300; }
-/* ---------- الأمثلة المحلولة v2: سؤال واضح + خطوة = شرح فوق ومعادلة تحت ---------- */
-details.sol-v2 summary{ align-items:flex-start; gap:10px; }
-details.sol-v2 summary::after{ margin-top:4px; }
-.sum-body{ display:flex; flex-direction:column; gap:6px; flex:1; min-width:0; }
-.sum-tag{ font-size:.8rem; font-weight:700; color:var(--muted); }
-.sum-q{ font-weight:600; line-height:1.9; }
-.sum-q b{ font-weight:800; }
-.sum-m{ direction:ltr; text-align:center; font-weight:400; background:#fff; border:1px solid var(--border); border-radius:10px; padding:6px 10px; overflow-x:auto; }
-.sum-body .sol-hint{ font-size:.8rem; }
-details.sol-v2 > .sol{ margin:12px 14px 14px; gap:4px; }
-.sol-why{ font-weight:700; font-size:.93rem; line-height:1.8; color:var(--ink); }
-.sol-n{ display:inline-block; min-width:1.6em; height:1.6em; line-height:1.6em; text-align:center; border-radius:50%; background:var(--teal); color:#fff; font-size:.8rem; margin-left:6px; }
-details.sol-v2 .sol-step .m{ margin-top:4px; padding:4px 0; overflow-x:auto; overflow-y:hidden; }
-.sol-part{ font-weight:800; color:var(--teal-dark); margin:10px 2px 2px; padding-right:8px; border-right:3px solid var(--teal); }
-.sol-ans{ background:#ECFDF5; border:2px solid var(--success); border-radius:12px; padding:8px 12px; margin-top:8px; }
-.sol-ans .sol-lbl{ color:#047857; font-size:.9rem; }
-.sol-ans .m{ direction:ltr; text-align:center; margin-top:4px; overflow-x:auto; }
-.sol-ans-txt{ text-align:center; font-weight:700; margin-top:4px; line-height:1.8; }
-
-/* ---------- خطوط الحساب بالأمثلة المحلولة + حساب T ---------- */
-.m.calc{ direction:ltr; unicode-bidi:isolate; text-align:center; font-weight:700; font-size:1rem; padding:6px 4px; overflow-x:auto; white-space:nowrap; }
-details.sol-v2 .sol-step .gp-entry-wrap{ margin-top:6px; }
-.gp-entry caption{ caption-side:top; text-align:right; font-size:.78rem; color:var(--muted); padding:2px 4px; }
-.tacc{ max-width:420px; margin:8px auto; font-size:.86rem; }
-.tacc-h{ text-align:center; font-weight:800; border-bottom:2px solid #334155; padding-bottom:4px; }
-.tacc-b{ display:grid; grid-template-columns:1fr 1fr; }
-.tacc-s{ width:100%; border-collapse:collapse; }
-.tacc-b .tacc-s:first-child{ border-left:2px solid #334155; }
-.tacc-s td{ padding:4px 6px; }
-.tacc-s td.n{ direction:ltr; text-align:left; font-weight:700; white-space:nowrap; }
-.tacc-s tfoot td{ border-top:1px solid #94A3B8; }
-.tacc-f{ display:flex; justify-content:space-between; font-size:.72rem; color:var(--muted); padding:0 6px; }
-.rule-box{ background:#FFF7E6; border:1px solid #FFD79A; border-radius:12px; padding:10px 14px; margin:10px 0; line-height:1.9; }
-.cmpx{ display:flex; align-items:stretch; justify-content:center; gap:8px; margin-top:6px; }
-.cmpx > div{ background:#fff; border:1px solid var(--border); border-radius:10px; padding:6px 12px; text-align:center; min-width:96px; }
-.cmpx > div span{ display:block; font-size:.74rem; color:var(--muted); font-weight:700; }
-.cmpx > div.vs{ border:none; background:none; min-width:0; padding:6px 0; align-self:center; font-size:1.1rem; }
-.cmpx b.ltr, b.ltr{ direction:ltr; unicode-bidi:isolate; display:inline-block; font-size:1rem; }
-.cmpx-v{ text-align:center; font-size:.82rem; font-weight:800; color:#0E7C86; margin-top:4px; }
-.calc-t{ text-align:center; font-weight:800; padding:6px 4px; line-height:1.9; }
-
 /* ---- chapter split into parts (ch3) ---- */
 .part-grid{ display:grid; grid-template-columns:repeat(auto-fill,minmax(230px,1fr)); gap:14px; margin-top:12px; }
 .part-card{ display:flex; flex-direction:column; gap:6px; padding:16px; border:1px solid var(--border); border-radius:var(--radius); background:var(--card); box-shadow:var(--shadow-sm); text-decoration:none; color:var(--text); transition:transform .15s, box-shadow .15s; }
@@ -287,13 +236,6 @@ details.sol-v2 .sol-step .gp-entry-wrap{ margin-top:6px; }
 .part-crumbs{ background:var(--paper); border:1px dashed var(--border); border-radius:12px; padding:8px 14px; margin:0 0 14px; font-size:.92rem; }
 .part-crumbs a, .part-crumbs b{ direction:ltr; display:inline-block; padding:0 4px; }
 .part-crumbs b{ color:var(--teal-dark); }
-/* bank reconciliation memo */
-table.memo{ width:100%; border-collapse:collapse; margin:10px 0; font-size:.95rem; }
-table.memo td, table.memo th{ border:1px solid var(--border); padding:6px 10px; }
-table.memo td.n{ direction:ltr; text-align:left; font-variant-numeric:tabular-nums; white-space:nowrap; }
-table.memo tr.h td{ background:var(--paper); font-weight:800; }
-table.memo tr.t td{ font-weight:800; background:#EAF7F4; }
-
 /* ================= BHR604 additions ================= */
 .block ol.steps{ padding-right:22px; line-height:1.95; }
 .block ol.steps li{ margin:4px 0; }
@@ -304,14 +246,6 @@ table.memo tr.t td{ font-weight:800; background:#EAF7F4; }
 table.memo tr.hl td{ background:#FFF4E2; font-weight:800; }
 table.memo td.n{ direction:ltr; text-align:left; }
 .sol-step .tbl-wrap{ margin-top:6px; }
-/* شرح الأسئلة الحسابية خطوة خطوة */
-.qx{ display:flex; flex-direction:column; gap:6px; margin-top:8px; }
-.qx-s{ background:#fff; border:1px solid var(--border); border-radius:10px; padding:6px 10px; }
-.qx-w{ font-weight:700; font-size:.9rem; line-height:1.8; }
-.qx-f{ display:inline-block; background:#EAF7F4; color:#0B5F58; border-radius:8px; padding:2px 8px; margin-top:4px; font-size:.82rem; font-weight:700; }
-.qx .m.calc{ font-size:.95rem; padding:4px 2px; }
-.qx-note{ font-size:.86rem; color:var(--muted); line-height:1.8; }
-.qx-trap{ background:#FFF1F2; border:1px solid #FECDD3; border-radius:10px; padding:6px 10px; font-size:.86rem; line-height:1.8; }
 /* مخطط نظام المعلومات */
 .flow4{ display:flex; align-items:stretch; gap:6px; flex-wrap:wrap; margin:10px 0; }
 .flow4 > div{ flex:1; min-width:130px; background:#F5F7FB; border:1px solid var(--border); border-radius:12px; padding:8px 10px; text-align:center; }
@@ -321,10 +255,6 @@ table.memo td.n{ direction:ltr; text-align:left; }
 @media (max-width:640px){ .flow4{ flex-direction:column; } .flow4 > i{ transform:rotate(-90deg); } }
 .feedback .fb-body{ flex:1; min-width:0; }
 .qx{ width:100%; }
-/* 📈 خريطة التعادل */
-.be-svg{ width:100%; max-width:560px; display:block; margin:8px auto 0; direction:ltr; }
-.be-legend{ display:flex; gap:14px; justify-content:center; flex-wrap:wrap; font-size:.8rem; color:var(--muted); margin:2px 0 8px; }
-.be-legend i{ display:inline-block; width:14px; height:4px; border-radius:2px; vertical-align:middle; margin-left:4px; }
 /* ================= BHR604: شرح خطوة خطوة ================= */
 .simple{ background:#F0F7FF; border:1px solid #CFE3FA; border-radius:12px; padding:10px 14px; margin:10px 0; line-height:1.95; }
 .simple-tag{ display:inline-block; font-weight:800; color:#1F4E79; font-size:.85rem; margin-left:6px; }
@@ -332,139 +262,5 @@ table.memo td.n{ direction:ltr; text-align:left; }
 .idea-ex .idea-tag{ display:inline-block; font-size:.78rem; font-weight:800; color:#fff; background:#8B5A2B; border-radius:99px; padding:1px 10px; margin-bottom:4px; }
 .idea-ex > b{ display:block; color:#5B3A1A; }
 .sol-note{ font-size:.86rem; color:var(--muted); line-height:1.8; margin-top:2px; }
-/* ميزانية يمين/يسار */
-.bs{ margin:10px 0; }
-.bs-title{ text-align:center; font-weight:800; margin-bottom:6px; }
-.bs-grid{ display:grid; grid-template-columns:1fr 1fr; gap:0; border:2px solid var(--ink); border-radius:10px; overflow:hidden; background:#fff; }
-.bs-side + .bs-side{ border-right:2px solid var(--ink); }
-.bs-h{ background:var(--ink); color:#fff; text-align:center; font-weight:800; padding:5px; font-size:.9rem; }
-.bs-row{ display:flex; justify-content:space-between; gap:8px; padding:4px 10px; border-bottom:1px solid var(--border); font-size:.9rem; }
-.bs-row.sub{ padding-right:24px; color:var(--muted); font-size:.85rem; }
-.bs-row.tot{ background:#F5F7FB; font-weight:800; border-bottom:0; }
-.bs-row b{ font-weight:700; }
-@media (max-width:520px){ .bs-row{ font-size:.8rem; padding:4px 6px; } .bs-row.sub{ padding-right:12px; } }
-/* مين بيدفع الدين */
-.lc-grid{ display:grid; grid-template-columns:1fr 1fr; gap:10px; }
-.lc-box{ border-radius:12px; padding:10px; text-align:center; border:1px solid var(--border); }
-.lc-box span{ display:block; font-size:.85rem; color:var(--muted); }
-.lc-box b{ font-size:1.15rem; }
-.lc-box.lost{ background:#F5F7FB; } .lc-box.pay{ background:#FFF1F2; }
-/* 🧾 الميزانية يلي بتتحرّك */
-.bl{ background:var(--card); border:1px solid var(--border); border-radius:var(--radius); padding:14px; box-shadow:var(--shadow-sm); }
-.bl-hint{ background:#FFF9EE; border-right:4px solid var(--amber); border-radius:10px; padding:8px 12px; font-size:.9rem; margin-bottom:10px; }
-.bl-cols{ display:grid; grid-template-columns:1fr 1fr; gap:12px; }
-.bl-side{ border:1px solid var(--border); border-radius:12px; padding:8px 10px; }
-.bl-side h5{ margin:0 0 6px; text-align:center; background:var(--ink); color:#fff; border-radius:8px; padding:3px; }
-.bl-row{ display:grid; grid-template-columns:1fr; gap:2px; margin:6px 0; font-size:.85rem; }
-.bl-row input{ direction:ltr; width:100%; accent-color:var(--teal); }
-.bl-row b{ text-align:center; }
-.bl-row.eq{ background:#EAF7F4; border-radius:8px; padding:4px 6px; font-weight:700; }
-.bp-wrap{ position:relative; display:flex; gap:24px; justify-content:center; margin:14px auto 4px; max-width:360px; }
-.bp-col{ width:130px; display:flex; flex-direction:column; border:2px solid var(--ink); border-radius:6px; overflow:hidden; }
-.bp{ display:flex; align-items:center; justify-content:center; font-size:.75rem; font-weight:700; color:#fff; transition:height .2s; overflow:hidden; text-align:center; }
-.bp.fa{ background:#6B7A99; } .bp.ca{ background:#2BA59A; } .bp.eq{ background:#1F4E79; } .bp.ltd{ background:#4C82B8; } .bp.cl{ background:#E08A2C; }
-.bp-line{ position:absolute; left:-6px; right:-6px; border-top:2px dashed #C0392B; }
-.bp-line span{ position:absolute; left:0; top:-18px; font-size:.7rem; color:#C0392B; font-weight:700; background:#fff; padding:0 4px; }
-.bp-cap{ text-align:center; font-size:.88rem; margin:6px 0 10px; line-height:1.8; }
-.bl-warn{ text-align:center; color:#9B1C3B; font-weight:700; margin:12px; }
-.bl-res{ display:grid; grid-template-columns:repeat(auto-fill,minmax(150px,1fr)); gap:8px; }
-.bl-card{ border:1px solid var(--border); border-radius:10px; padding:6px 8px; text-align:center; background:#fff; }
-.bl-card span{ display:block; font-weight:800; font-size:.82rem; }
-.bl-card b{ font-size:1.05rem; } .bl-card.neg b{ color:#B42318; } .bl-card.pos b{ color:#047857; }
-.bl-card i{ display:block; font-style:normal; font-size:.72rem; color:var(--muted); line-height:1.5; }
-@media (max-width:640px){ .bl-cols{ grid-template-columns:1fr; } }
-/* ✍️ كمّل الخطوة */
-.sf{ background:var(--card); border:1px solid var(--border); border-radius:var(--radius); padding:14px; box-shadow:var(--shadow-sm); margin:12px 0; }
-.sf-head{ display:flex; gap:8px; align-items:center; flex-wrap:wrap; margin-bottom:6px; }
-.sf-tag{ background:#1F4E79; color:#fff; border-radius:99px; padding:2px 10px; font-size:.8rem; font-weight:800; }
-.sf-q{ background:#F5F7FB; border-radius:10px; padding:8px 12px; line-height:1.95; margin-bottom:8px; }
-.sf-step{ border:1px solid var(--border); border-radius:10px; padding:8px 10px; margin:6px 0; background:#fff; }
-.sf-step.lock{ color:var(--muted); background:#FAFAFB; }
-.sf-step.ok{ border-color:#9ED9CF; background:#F3FBF9; }
-.sf-label{ font-weight:700; line-height:1.8; }
-.sf-in{ display:flex; gap:6px; flex-wrap:wrap; margin-top:6px; }
-.sf-in input{ direction:ltr; font-family:inherit; font-size:1rem; padding:6px 10px; border:2px solid var(--border); border-radius:10px; width:170px; }
-.sf-in .btn{ padding:6px 12px; font-size:.85rem; }
-.sf-msg{ margin-top:4px; font-size:.88rem; line-height:1.8; } .sf-msg.no{ color:#B42318; }
-.sf-after{ font-size:.86rem; color:var(--muted); line-height:1.8; }
-/* من BAC504: مقياس المسؤولية */
-.x-meter{ background:var(--card); border:1px solid var(--border); border-radius:var(--radius); padding:18px; box-shadow:var(--shadow-sm); }
-.x-meter-story{ background:#FFF9EE; border-right:4px solid var(--amber); border-radius:10px; padding:10px 14px; font-size:.93rem; margin-bottom:14px; }
-.x-seg{ display:flex; flex-wrap:wrap; gap:8px; margin-bottom:14px; }
-.x-seg button{ font-family:inherit; font-weight:600; font-size:.83rem; padding:8px 12px; border-radius:99px; border:2px solid var(--border); background:#fff; cursor:pointer; color:var(--ink); }
-.x-seg button.on{ border-color:var(--teal); background:var(--teal); color:#fff; }
-.x-slider-row{ display:flex; align-items:center; gap:12px; flex-wrap:wrap; margin-bottom:6px; font-size:.9rem; }
-.x-slider-row input[type=range]{ flex:1; min-width:160px; accent-color:var(--amber-dark); }
-.x-slider-row .val{ font-weight:800; color:var(--ink); min-width:110px; text-align:left; direction:ltr; }
-.x-bars{ margin-top:16px; }
-.x-bar-line{ display:flex; height:38px; border-radius:10px; overflow:hidden; background:#EEF1F7; }
-.x-bar-line .seg{ display:flex; align-items:center; justify-content:center; font-size:.75rem; font-weight:700; color:#fff; white-space:nowrap; overflow:hidden; transition:width .3s ease; }
-.x-bar-line .seg.share{ background:var(--lock); }
-.x-bar-line .seg.risk{ background:var(--danger); }
-.x-legend{ display:flex; gap:16px; flex-wrap:wrap; margin-top:8px; font-size:.8rem; color:var(--muted); }
-.x-legend i{ display:inline-block; width:11px; height:11px; border-radius:3px; margin-left:6px; vertical-align:middle; }
-.x-verdict{ margin-top:14px; border-radius:12px; padding:12px 14px; font-size:.93rem; }
-.x-verdict.safe{ background:var(--success-bg); color:#08694A; }
-.x-verdict.danger{ background:var(--danger-bg); color:#9B1C3B; }
-.x-verdict b{ font-weight:800; }
-span.ltr{ direction:ltr; unicode-bidi:isolate; display:inline-block; }
-.next-actions .btn-ghost:not([href$="index.html"]), .sf .btn-ghost{ background:#fff; color:var(--ink); border:1px solid var(--border); }
-.next-actions .btn-ghost:not([href$="index.html"]):hover, .sf .btn-ghost:hover{ background:#F5F7FB; }
-/* chapters that support the assignment (ch2, ch12) */
-.syllabus-note{ background:#FFF3E0; border:2px solid #F59E0B; color:#7C2D12; border-radius:14px; padding:14px 18px; font-weight:800; font-size:1.02rem; line-height:1.9; margin:0 auto 18px; }
-.syllabus-note small{ display:block; font-weight:600; font-size:.9rem; color:#9A3412; margin-top:4px; }
-.syllabus-note u{ text-decoration-color:#F59E0B; text-decoration-thickness:3px; }
-/* Arabic label above an LTR calc line */
-.calc-lbl{ text-align:center; font-size:.85rem; font-weight:700; color:var(--muted,#64748B); margin-top:6px; }
-.calc-lbl + .m.calc{ padding-top:0; }
-/* cash cycle ruler */
-.cy{ background:#fff; border:1px solid var(--border,#E2E8F0); border-radius:16px; padding:16px; margin:16px 0; }
-.cy-head{ display:flex; gap:8px; align-items:center; flex-wrap:wrap; margin-bottom:6px; }
-.cy-hint{ color:#475569; font-size:.92rem; margin:4px 0 10px; }
-.cy-row{ margin:8px 0; } .cy-row label{ display:block; font-weight:700; font-size:.93rem; }
-.cy-row input{ width:100%; accent-color:#0E7C86; }
-.cy-bars{ margin:14px 0 6px; display:grid; gap:6px; }
-.cy-line{ display:flex; height:26px; background:#F1F5F9; border-radius:8px; overflow:hidden; }
-.cy-seg{ display:block; height:100%; transition:width .25s; }
-.cy-seg.inv,.cy-leg i.inv{ background:#F59E0B; } .cy-seg.col,.cy-leg i.col{ background:#3B82F6; }
-.cy-seg.pay,.cy-leg i.pay{ background:#94A3B8; } .cy-seg.cc,.cy-leg i.cc{ background:#E4572E; }
-.cy-leg{ display:flex; flex-wrap:wrap; gap:10px; font-size:.82rem; color:#475569; margin-bottom:8px; }
-.cy-leg i{ display:inline-block; width:12px; height:12px; border-radius:3px; margin-inline-end:4px; vertical-align:middle; }
-.cy-verdict{ margin-top:8px; font-weight:700; background:#F8FAFC; border-radius:10px; padding:8px 12px; }
-.eoq-svg{ width:100%; height:190px; background:#F8FAFC; border-radius:10px; margin:8px 0; }
-@media (max-width:520px){ .cy .cc-row{ flex-direction:column; align-items:stretch; gap:2px; } .cy .cc-row b.ltr{ text-align:left; } }
-.tl-modes{ display:flex; flex-wrap:wrap; gap:8px; margin:6px 0 10px; }
-.tl-modes button{ border:1px solid #CBD5E1; background:#fff; border-radius:999px; padding:6px 12px; font:inherit; font-size:.88rem; cursor:pointer; }
-.tl-modes button.on{ background:#0E7C86; color:#fff; border-color:#0E7C86; }
-.tl-line{ display:flex; gap:0; margin:14px 0 8px; position:relative; }
-.tl-line::before{ content:""; position:absolute; left:4%; right:4%; top:11px; height:3px; background:#CBD5E1; }
-.tl-pt{ flex:1; display:flex; flex-direction:column; align-items:center; position:relative; z-index:1; }
-.tl-y{ width:24px; height:24px; border-radius:50%; background:#334155; color:#fff; display:flex; align-items:center; justify-content:center; font-size:.78rem; font-weight:700; }
-.tl-pt.tgt .tl-y{ background:#E4572E; box-shadow:0 0 0 4px #FDE2D9; }
-.tl-a{ margin-top:6px; font-size:.78rem; font-weight:700; color:#334155; text-align:center; }
-@media (max-width:520px){ .tl-a{ font-size:.66rem; } }
-
 /* quick reference: chapter rows */
 .qr-tbl tr.qr-ch td{ background:#EEF6F3; color:var(--ink); }
-
-/* 🕵️ إذا شفت هيك… معناتا هيك */
-.cue-top{ display:flex; gap:12px; align-items:center; justify-content:space-between; flex-wrap:wrap; }
-.cue-top > div{ flex:1; min-width:240px; }
-.cue-nav{ display:flex; flex-wrap:wrap; gap:6px; margin:0 0 16px; }
-.cue-nav a{ display:inline-block; padding:6px 12px; min-width:40px; text-align:center; border-radius:999px; border:1px solid var(--border); background:#fff; color:var(--ink); font-weight:800; text-decoration:none; }
-.cue-nav a:hover{ background:#EEF6F3; border-color:var(--teal); }
-.cue-card bdi{ white-space:nowrap; }
-[id^=cues-ch]{ scroll-margin-top:80px; }
-.cue-grid{ display:grid; grid-template-columns:repeat(auto-fill, minmax(260px, 1fr)); gap:12px; }
-.cue-card{ background:#fff; border:1px solid var(--border); border-radius:16px; padding:14px 16px; box-shadow:0 2px 8px rgba(15,23,42,.05); display:flex; flex-direction:column; gap:10px; }
-.cue-see{ font-weight:800; font-size:1.05rem; color:var(--ink); line-height:1.7; }
-.cue-see span, .cue-mean span{ display:block; font-size:.78rem; font-weight:700; color:var(--muted); margin-bottom:2px; }
-.cue-mean{ background:#EEF6F3; border-radius:12px; padding:8px 12px; line-height:1.8; }
-.cue-wink{ font-size:.9rem; color:#9A3412; background:#FFF4E2; border-radius:12px; padding:6px 12px; line-height:1.7; }
-.cue-ref{ font-size:.85rem; font-weight:700; text-decoration:none; align-self:flex-start; }
-.cue-tap{ display:none; font-size:.85rem; color:var(--muted); text-align:center; border:1px dashed var(--border); border-radius:12px; padding:8px; }
-.cue-ans{ display:flex; flex-direction:column; gap:8px; }
-.cue-quiz .cue-card{ cursor:pointer; }
-.cue-quiz .cue-card:not(.open) .cue-ans{ display:none; }
-.cue-quiz .cue-card:not(.open) .cue-tap{ display:block; }
-.cue-assign{ font-size:.8rem; color:#9A3412; font-weight:700; }

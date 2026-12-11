@@ -379,3 +379,49 @@ function renderStepFill(containerId, cfg){
   }
   draw();
 }
+
+/* ===== مسطرة الدورة النقدية: تخزين + تحصيل − سداد ===== */
+function renderCashCycle(containerId, cfg){
+  const root = document.getElementById(containerId);
+  const Y = cfg.year || 360, MAX = cfg.max || 180;
+  const sl = (k, lbl, v) => `<div class="cy-row"><label>${lbl}: <b data-o="${k}">${v}</b> يوم</label><input type="range" min="0" max="${MAX}" step="5" value="${v}" data-k="${k}"></div>`;
+  root.innerHTML = `
+  <div class="cy">
+    <div class="cy-head"><span class="sf-tag">🔄 مسطرة الدورة النقدية</span><b>${cfg.title || ""}</b></div>
+    <p class="cy-hint">${cfg.hint || "حرّك الأيام وشوف كيف بتتغيّر الدورة النقدية ومعدل دورانها."}</p>
+    ${sl("inv","متوسط فترة التخزين",cfg.inv)}${sl("col","متوسط فترة التحصيل",cfg.col)}${sl("pay","متوسط فترة السداد للمورّدين",cfg.pay)}
+    <div class="cy-bars" dir="ltr">
+      <div class="cy-line"><span class="cy-seg inv"></span><span class="cy-seg col"></span></div>
+      <div class="cy-line"><span class="cy-seg pay"></span><span class="cy-seg cc"></span></div>
+    </div>
+    <div class="cy-leg"><span><i class="inv"></i>تخزين</span><span><i class="col"></i>تحصيل</span><span><i class="pay"></i>سداد (المورّد عم يموّلك)</span><span><i class="cc"></i>الدورة النقدية (مصاريك العالقة)</span></div>
+    <div class="cc-out" data-k="out"></div>
+    <div class="cy-verdict" data-k="v"></div>
+  </div>`;
+  const g = k => +root.querySelector(`[data-k="${k}"]`).value;
+  const base = {inv: cfg.inv, col: cfg.col, pay: cfg.pay};
+  function draw(){
+    const inv = g("inv"), col = g("col"), pay = g("pay");
+    ["inv","col","pay"].forEach(k => root.querySelector(`[data-o="${k}"]`).textContent = g(k));
+    const oc = inv + col, cc = oc - pay, scale = Math.max(oc, pay, 1);
+    const w = x => (Math.max(0, x) / scale * 100) + "%";
+    root.querySelector(".cy-seg.inv").style.width = w(inv);
+    root.querySelector(".cy-seg.col").style.width = w(col);
+    root.querySelector(".cy-seg.pay").style.width = w(Math.min(pay, oc));
+    root.querySelector(".cy-seg.cc").style.width = w(cc);
+    const t = cc > 0 ? (Math.round(Y / cc * 100) / 100) : null;
+    const bc = base.inv + base.col - base.pay, bt = Y / bc;
+    root.querySelector('[data-k="out"]').innerHTML = [
+      ["الدورة التشغيلية = تخزين + تحصيل (يوم)", `${inv} + ${col} = ${oc}`],
+      ["الدورة النقدية = التشغيلية − السداد (يوم)", `${oc} − ${pay} = ${cc}`],
+      ["معدل دوران النقدية = " + Y + " ÷ الدورة النقدية (مرة)", t === null ? "—" : `${Y} ÷ ${cc} = ${t}`]
+    ].map((r,i) => `<div class="cc-row${i===2?" hi":""}"><span>${r[0]}</span><b class="ltr">${r[1]}</b></div>`).join("");
+    const v = root.querySelector('[data-k="v"]');
+    if (cc <= 0) v.innerHTML = "😮 المورّدين عم يموّلوا كل دورتك! (حالة نادرة، وانتبه لسمعتك معهم.)";
+    else if (cc < bc) v.innerHTML = `✅ الدورة قصرت من ${bc} لـ ${cc} يوم، والنقدية صارت تدور ${t} مرة بدل ${Math.round(bt*100)/100}.`;
+    else if (cc > bc) v.innerHTML = `⚠️ الدورة طالت لـ ${cc} يوم: المصاري عالقة أكتر والدوران نزل لـ ${t}.`;
+    else v.innerHTML = "هي نقطة البداية. جرّب الاستراتيجيات التلاتة: طوّل السداد، أو قصّر التخزين، أو قصّر التحصيل.";
+  }
+  root.querySelectorAll("input").forEach(i => i.addEventListener("input", draw));
+  draw();
+}

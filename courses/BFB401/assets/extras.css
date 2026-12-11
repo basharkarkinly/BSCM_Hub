@@ -430,3 +430,17 @@ span.ltr{ direction:ltr; unicode-bidi:isolate; display:inline-block; }
 /* Arabic label above an LTR calc line */
 .calc-lbl{ text-align:center; font-size:.85rem; font-weight:700; color:var(--muted,#64748B); margin-top:6px; }
 .calc-lbl + .m.calc{ padding-top:0; }
+/* cash cycle ruler */
+.cy{ background:#fff; border:1px solid var(--border,#E2E8F0); border-radius:16px; padding:16px; margin:16px 0; }
+.cy-head{ display:flex; gap:8px; align-items:center; flex-wrap:wrap; margin-bottom:6px; }
+.cy-hint{ color:#475569; font-size:.92rem; margin:4px 0 10px; }
+.cy-row{ margin:8px 0; } .cy-row label{ display:block; font-weight:700; font-size:.93rem; }
+.cy-row input{ width:100%; accent-color:#0E7C86; }
+.cy-bars{ margin:14px 0 6px; display:grid; gap:6px; }
+.cy-line{ display:flex; height:26px; background:#F1F5F9; border-radius:8px; overflow:hidden; }
+.cy-seg{ display:block; height:100%; transition:width .25s; }
+.cy-seg.inv,.cy-leg i.inv{ background:#F59E0B; } .cy-seg.col,.cy-leg i.col{ background:#3B82F6; }
+.cy-seg.pay,.cy-leg i.pay{ background:#94A3B8; } .cy-seg.cc,.cy-leg i.cc{ background:#E4572E; }
+.cy-leg{ display:flex; flex-wrap:wrap; gap:10px; font-size:.82rem; color:#475569; margin-bottom:8px; }
+.cy-leg i{ display:inline-block; width:12px; height:12px; border-radius:3px; margin-inline-end:4px; vertical-align:middle; }
+.cy-verdict{ margin-top:8px; font-weight:700; background:#F8FAFC; border-radius:10px; padding:8px 12px; }

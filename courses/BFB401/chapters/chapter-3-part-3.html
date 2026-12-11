@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>الفصل الثالث · الجزء 3-3 من 3 — الانحدار الخطي البسيط وتحليل التعادل | BFB401</title>
+<!-- og -->
+<meta name="description" content="شرح مبسّط، تدريب وامتحانات تفاعلية لمقرر BFB401 — مجاناً على Support Channel.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Support Channel">
+<meta property="og:title" content="الفصل الثالث · الجزء 3-3 من 3 — الانحدار الخطي البسيط وتحليل التعادل | BFB401">
+<meta property="og:description" content="شرح مبسّط، تدريب وامتحانات تفاعلية لمقرر BFB401 — مجاناً على Support Channel.">
+<meta property="og:url" content="https://basharkarkinly.github.io/BSCM_Hub/courses/BFB401/chapters/chapter-3-part-3.html">
+<meta property="og:image" content="https://basharkarkinly.github.io/BSCM_Hub/assets/img/og-cover.jpg?v=2">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="ar_AR">
+<meta name="twitter:card" content="summary_large_image">
+<!-- /og -->
+<link rel="icon" type="image/png" sizes="192x192" href="../../../assets/img/favicon.png">
+<link rel="apple-touch-icon" href="../../../assets/img/favicon.png">
+<style>.guard{visibility:hidden}</style>
+<link rel="stylesheet" href="../assets/style.css?v=20261211d">
+<link rel="stylesheet" href="../assets/extras.css?v=20261211d">
+</head>
+<body class="guard">
+<div class="topbar">
+  <div class="brand"><a href="../../../index.html" title="الصفحة الرئيسية" style="display:flex;"><img src="../assets/img/support-channel-logo.png" alt="Support Channel" class="brand-logo"></a><a href="../index.html" style="text-decoration:none;">BFB401 — مبادئ الإدارة المالية</a></div>
+  <nav><a href="chapter-3-lesson.html">فهرس الفصل</a><a href="../index.html">خارطة المقرر</a></nav>
+</div>
+<div class="lesson-header">
+  <div class="wrap">
+    <div class="eyebrow">الفصل الثالث · الجزء 3-3 من 3</div>
+    <h1>الانحدار الخطي البسيط وتحليل التعادل</h1>
+    <p>طريقتين كمان: الانحدار للتنبؤ ببنود الميزانية من بيانات السنين الماضية، والتعادل لنعرف قديش لازم نبيع لنغطي تكاليفنا.</p>
+  </div>
+</div>
+
+<div class="wrap content">
+<div class="part-crumbs">أجزاء الفصل: <a href="chapter-3-part-1.html">3-1</a> · <a href="chapter-3-part-2.html">3-2</a> · <b>3-3</b></div>
+<div class="block" id="reg">
+<h2><span class="idx">1</span> طريقة الانحدار الخطي البسيط</h2>
+<div class="simple"><span class="simple-tag">💬 الفكرة ببساطة</span>بدل ما نفترض نسبة ثابتة، منستعمل <b>بيانات تاريخية</b> لعدة سنين لنلاقي <b>العلاقة الخطية</b> بين المبيعات وبند معيّن من الميزانية.</div><div class="m calc">Y = α + βX + ε</div><div class="tbl-wrap"><table class="memo"><tr class="h"><td>الرمز</td><td>معناه</td></tr><tr><td>Y</td><td>المتغير <b>التابع</b>: بند الميزانية المرتبط بالمبيعات (نقد، مستحقات، دائنين...)</td></tr><tr><td>X</td><td>المتغير <b>المستقل</b>: المبيعات</td></tr><tr><td>α</td><td>التقاطع</td></tr><tr><td>β</td><td>الميل</td></tr><tr><td>ε</td><td>الخطأ العشوائي (منفترضو صفر)</td></tr></table></div><div class="rule-box">📐 β = (ΣXY − ΣX·ΣY ÷ n) ÷ (ΣX² − (ΣX)² ÷ n)<br>📐 α = ΣY ÷ n − β × (ΣX ÷ n)<br>📐 n = عدد سنين الدراسة</div><details class="accordion sol-v2" id="ex-reg">
+<summary><span class="sum-body">
+<span class="sum-tag">✍️ مثال 4 · التنبؤ بالدائنين</span>
+<span class="sum-q">مبيعات المحمصة ودائنيها (بالملايين) لخمس سنين بالجدول. <b>احسب</b> قيمة الدائنين إذا المبيعات وصلت <b>400</b> مليون.</span>
+<span class="sol-hint">اضغط لتشوف الحل خطوة خطوة ⬇</span></span></summary>
+<div class="sol">
+<div class="sol-step"><div class="sol-why"><span class="sol-n">①</span>منجهّز الجدول (XY و X² والمجاميع)</div><div class="tbl-wrap"><table class="memo"><tr class="h"><td>السنة</td><td>المبيعات X</td><td>الدائنون Y</td><td>XY</td><td>X²</td></tr><tr><td class="n">2022</td><td class="n">100</td><td class="n">14</td><td class="n">1,400</td><td class="n">10,000</td></tr><tr><td class="n">2023</td><td class="n">150</td><td class="n">17</td><td class="n">2,550</td><td class="n">22,500</td></tr><tr><td class="n">2024</td><td class="n">200</td><td class="n">20</td><td class="n">4,000</td><td class="n">40,000</td></tr><tr><td class="n">2025</td><td class="n">250</td><td class="n">23</td><td class="n">5,750</td><td class="n">62,500</td></tr><tr><td class="n">2026</td><td class="n">300</td><td class="n">26</td><td class="n">7,800</td><td class="n">90,000</td></tr><tr class="t"><td>المجموع Σ</td><td class="n">1,000</td><td class="n">100</td><td class="n">21,500</td><td class="n">225,000</td></tr></table></div></div>
+<div class="sol-arrow">⬇</div>
+<div class="sol-step"><div class="sol-why"><span class="sol-n">②</span>الميل β</div><div class="calc-lbl">البسط</div><div class="m calc">21,500 − (1,000 × 100 ÷ 5) = 1,500</div><div class="calc-lbl">المقام</div><div class="m calc">225,000 − (1,000² ÷ 5) = 25,000</div><div class="m calc">β = 1,500 ÷ 25,000 = 0.06</div><div class="sol-note">يعني كل 100 ليرة زيادة بالمبيعات بتزيد الدائنين 6 ليرات.</div></div>
+<div class="sol-arrow">⬇</div>
+<div class="sol-step"><div class="sol-why"><span class="sol-n">③</span>التقاطع α</div><div class="m calc">(100 ÷ 5) − 0.06 × (1,000 ÷ 5) = 8</div><div class="sol-note">يعني لو المبيعات صفر، الدائنين 8 مليون.</div></div>
+<div class="sol-arrow">⬇</div>
+<div class="sol-step"><div class="sol-why"><span class="sol-n">④</span>منعوّض</div><div class="m calc">Y = 8 + 0.06 × 400 = 32</div></div>
+<div class="sol-ans"><span class="sol-lbl">✅ الجواب</span><div class="calc-t">الدائنون ≈ <b class="ltr">32</b> مليون ل.س</div></div>
+</div></details>
+<div class="callout"><span class="tag">💡 طريقة أسرع للميل</span><p>بما إنو الميل = <b>تغيّر البند ÷ تغيّر المبيعات</b>، وإذا العلاقة خطية تماماً متل هون: <b class="ltr">(26 − 14) ÷ (300 − 100) = 0.06</b>.</p></div><div class="example"><b>⚠️ فخ امتحان:</b> بالانحدار <b>المبيعات هي المتغير المستقل X</b>، وبند الميزانية هو التابع Y. والطريقة بتعتمد على بيانات <b>تاريخية</b>.</div>
+</div>
+<div class="block" id="be">
+<h2><span class="idx">2</span> تحليل التعادل</h2>
+<div class="simple"><span class="simple-tag">💬 الفكرة ببساطة</span><b>نقطة التعادل</b> هي مستوى المبيعات يلي عندو <b>الإيرادات الكلية = التكاليف الكلية</b>، يعني نقطة <b>اللاربح واللاخسارة</b>. وتحليل التعادل بيدرس العلاقة بين التكاليف الثابتة والمتغيرة والأرباح، فبيسمح نحدد <b>مستوى المبيعات لربح معيّن</b>.</div><div class="rule-box">📐 كمية التعادل = TFC ÷ (P − AVC)<br>📐 قيمة التعادل = كمية التعادل × P<br>📐 الكمية للربح المستهدف = (TFC + TP) ÷ (P − AVC)<br>📐 هامش الأمان = المبيعات الفعلية − مبيعات التعادل</div><div class="tbl-wrap"><table class="memo"><tr class="h"><td>الرمز</td><td>معناه</td></tr><tr><td>TFC</td><td>إجمالي التكاليف الثابتة</td></tr><tr><td>P</td><td>سعر بيع الوحدة</td></tr><tr><td>AVC</td><td>التكلفة المتغيرة للوحدة</td></tr><tr><td>TP</td><td>الربح المستهدف</td></tr></table></div><div class="example"><b>⚠️ فخ امتحان:</b> <b>كمية</b> التعادل (وحدات) غير <b>قيمة</b> التعادل (ليرات = الكمية × السعر). وكتير أسئلة بتعطيك <b>إجمالي</b> المبيعات والتكاليف المتغيرة، فلازم تطلع <b>عدد الوحدات</b> و<b>AVC</b> أول.</div><details class="accordion sol-v2" id="ex-be">
+<summary><span class="sum-body">
+<span class="sum-tag">✍️ مثال 5 · تعادل أكياس البن</span>
+<span class="sum-q">مبيعات أكياس «بن أبو سليم» 12,000,000 ل.س بسعر 50 ل.س للكيس (بالآلاف). التكاليف الثابتة 2,000,000 والمتغيرة الإجمالية 7,200,000، والطاقة القصوى 300,000 كيس. <b>احسب:</b> كمية وقيمة التعادل، الربح عند 80,000 وعند 150,000 كيس، الكمية لربح 500,000، وهامش الأمان.</span>
+<span class="sol-hint">اضغط لتشوف الحل خطوة خطوة ⬇</span></span></summary>
+<div class="sol">
+<div class="sol-step"><div class="sol-why"><span class="sol-n">①</span>عدد الأكياس المباعة</div><div class="m calc">12,000,000 ÷ 50 = 240,000</div></div>
+<div class="sol-arrow">⬇</div>
+<div class="sol-step"><div class="sol-why"><span class="sol-n">②</span>التكلفة المتغيرة للكيس AVC</div><div class="m calc">7,200,000 ÷ 240,000 = 30</div></div>
+<div class="sol-arrow">⬇</div>
+<div class="sol-step"><div class="sol-why"><span class="sol-n">③</span>كمية وقيمة التعادل</div><div class="m calc">2,000,000 ÷ (50 − 30) = 100,000</div><div class="m calc">100,000 × 50 = 5,000,000</div></div>
+<div class="sol-arrow">⬇</div>
+<div class="sol-step"><div class="sol-why"><span class="sol-n">④</span>الربح عند 80,000 كيس</div><div class="m calc">80,000 × (50 − 30) − 2,000,000 = −400,000</div><div class="sol-note">سالب = خسارة، لأنها تحت نقطة التعادل.</div></div>
+<div class="sol-arrow">⬇</div>
+<div class="sol-step"><div class="sol-why"><span class="sol-n">⑤</span>الربح عند 150,000 كيس</div><div class="m calc">150,000 × (50 − 30) − 2,000,000 = 1,000,000</div></div>
+<div class="sol-arrow">⬇</div>
+<div class="sol-step"><div class="sol-why"><span class="sol-n">⑥</span>الكمية لربح 500,000</div><div class="m calc">(2,000,000 + 500,000) ÷ 20 = 125,000</div><div class="calc-lbl">وقيمتها</div><div class="m calc">125,000 × 50 = 6,250,000</div></div>
+<div class="sol-arrow">⬇</div>
+<div class="sol-step"><div class="sol-why"><span class="sol-n">⑦</span>هامش الأمان</div><div class="m calc">240,000 − 100,000 = 140,000</div></div>
+<div class="sol-ans"><span class="sol-lbl">✅ الجواب</span><div class="calc-t">تعادل 100,000 كيس (5,000,000 ل.س) · هامش أمان 140,000 كيس</div></div>
+</div></details>
+<div id="be-lab"></div>
+</div>
+
+<div id="case-study-mount"></div>
+
+<div class="block" id="flash"><h2><span class="idx">🗂️</span> بطاقات فلاش — اضغط على البطاقة لتقلبها</h2><div id="activity-flash"></div></div>
+
+<div class="next-actions">
+  <a href="chapter-3-part-3-drill.html" class="btn btn-teal">🧠 تدريب على هالجزء</a>
+  <a href="chapter-3-exam.html" class="btn btn-primary">📝 امتحان الفصل (يفتح الفصل الرابع)</a>
+  <a href="chapter-3-lesson.html" class="btn btn-ghost">فهرس الفصل</a>
+</div>
+</div>
+
+<footer class="site-footer">
+  <img src="../assets/img/support-channel-logo.png" alt="Support Channel" class="footer-logo">
+  <div class="footer-brand">Support Channel</div>
+  <div class="footer-links">
+    <a href="https://t.me/karkinlysupportchannel" target="_blank" rel="noopener">📢 قناة التلغرام</a>
+    <a href="https://t.me/karkinlySupportGroup" target="_blank" rel="noopener">💬 غروب النقاش</a>
+    <a href="https://t.me/SVU_BSCM_BOT" target="_blank" rel="noopener">🎥 بوت المحاضرات المسجلة</a>
+  </div>
+  <div class="prepared-by">Prepared by: Bashar Karkinly</div>
+  <div class="copyright">كلن ع تلغرام 🔵 · جميع الحقوق محفوظة لقناة Support Channel</div>
+</footer>
+
+<script src="../../../assets/config.js"></script>
+<script src="../../../assets/auth.js"></script>
+<script src="../../../assets/shell.js"></script>
+<script>SCShell.init();</script>
+<script>window.SITE_PREFIX = "../";</script>
+<script src="../assets/app.js?v=20261211d"></script>
+<script src="../assets/data/course-manifest.js?v=20261211d"></script>
+<script src="../assets/extras.js?v=20261211d"></script>
+<script src="../assets/data/ch3-flashcards.js?v=20261211d"></script>
+<script>
+
+renderBreakEven("be-lab", { title:"مختبر تعادل أكياس البن", price:50, vc:30, fixed:2000000, qty:240000 });
+renderCaseStudy("case-study-mount", {"title":"خصم على الأكياس", "scenario":"أبو سليم بدو ينزّل سعر الكيس من 50 لـ 40 ليبيع أكتر. التكلفة المتغيرة للكيس 30 والثابتة 2,000,000.", "question":"شو بيصير بنقطة التعادل؟", "options":["بترتفع لـ 200,000 كيس لأنو هامش الكيس صغر","بتنزل لأنو المبيعات رح تزيد","ما بتتغير لأنو التكاليف الثابتة نفسها","بتصير صفر"], "answerIndex":0, "explanation":"هامش الكيس صار 40 − 30 = 10 بدل 20، فكمية التعادل = 2,000,000 ÷ 10 = 200,000. لازم يبيع أكتر بكتير ليغطي نفس التكاليف الثابتة."});
+
+renderFlashcards("activity-flash", CH3_FLASHCARDS.filter(c => c.part === 3));
+</script>
+</body>
+</html>

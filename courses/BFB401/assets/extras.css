@@ -427,3 +427,6 @@ span.ltr{ direction:ltr; unicode-bidi:isolate; display:inline-block; }
 .syllabus-note{ background:#FFF3E0; border:2px solid #F59E0B; color:#7C2D12; border-radius:14px; padding:14px 18px; font-weight:800; font-size:1.02rem; line-height:1.9; margin:0 auto 18px; }
 .syllabus-note small{ display:block; font-weight:600; font-size:.9rem; color:#9A3412; margin-top:4px; }
 .syllabus-note u{ text-decoration-color:#F59E0B; text-decoration-thickness:3px; }
+/* Arabic label above an LTR calc line */
+.calc-lbl{ text-align:center; font-size:.85rem; font-weight:700; color:var(--muted,#64748B); margin-top:6px; }
+.calc-lbl + .m.calc{ padding-top:0; }

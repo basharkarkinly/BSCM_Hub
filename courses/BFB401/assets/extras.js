@@ -147,48 +147,6 @@ function renderOrderGame(containerId, cfg){
 }
 
 /* ============================================================
-   🧪 مختبر سلوك التكاليف — حرّك حجم النشاط وشوف شو بيتغير
-   cfg = { title, unit, unitVar, fixed, min, max, step, start, cap? }
-   ============================================================ */
-function renderCostLab(containerId, cfg){
-  const root = document.getElementById(containerId);
-  const f = n => (Math.round(n*100)/100).toLocaleString("en-US");
-  root.innerHTML = `
-    <div class="eqs">
-      <div class="eqs-head"><span class="gp-tag">🧪 جرّب</span><h4>${cfg.title}</h4></div>
-      <p class="eqs-hint">حرّك المؤشر وغيّر عدد ${cfg.unit}، وراقب شو بيتغير وشو بيضل ثابت.</p>
-      <div class="clab-row"><span>حجم النشاط:</span><input type="range" min="${cfg.min}" max="${cfg.max}" step="${cfg.step}" value="${cfg.start}"><span class="clab-q"></span></div>
-      <div class="clab-grid">
-        <div class="clab-card vr"><h5>🟢 التكاليف المتغيرة</h5>
-          <div class="cc-row"><span>نصيب الوحدة</span><b data-k="uv"></b></div>
-          <div class="cc-row"><span>الإجمالي</span><b data-k="tv"></b></div><div class="clab-bar"><i data-b="tv"></i></div></div>
-        <div class="clab-card fx"><h5>🟠 التكاليف الثابتة</h5>
-          <div class="cc-row"><span>نصيب الوحدة</span><b data-k="uf"></b></div>
-          <div class="cc-row"><span>الإجمالي</span><b data-k="tf"></b></div><div class="clab-bar"><i data-b="uf"></i></div></div>
-      </div>
-      <div class="clab-total"></div>
-      <div class="eqs-msg" data-k="msg"></div>
-    </div>`;
-  const r = root.querySelector("input"), q = root.querySelector(".clab-q");
-  const set = (k, v) => root.querySelector(`[data-k="${k}"]`).innerHTML = v;
-  const maxUf = cfg.fixed / Math.max(cfg.step, cfg.min || cfg.step);
-  function upd(){
-    const x = +r.value; q.textContent = f(x);
-    const tv = cfg.unitVar * x, uf = x ? cfg.fixed / x : null;
-    set("uv", f(cfg.unitVar)); set("tv", f(tv)); set("tf", f(cfg.fixed));
-    set("uf", x ? f(uf) : "غير معرّف");
-    root.querySelector('[data-b="tv"]').style.width = (tv / (cfg.unitVar*cfg.max) * 100) + "%";
-    root.querySelector('[data-b="uf"]').style.width = x ? Math.min(100, uf / maxUf * 100) + "%" : "100%";
-    root.querySelector(".clab-total").innerHTML = `مجموع التكاليف = <b class="ltr">${f(tv + cfg.fixed)}</b>` + (x ? ` · تكلفة الوحدة الكلية = <b class="ltr">${f((tv + cfg.fixed)/x)}</b>` : "");
-    const m = root.querySelector('[data-k="msg"]');
-    m.className = "eqs-msg ok";
-    m.innerHTML = x === 0 ? "⛔ توقف النشاط: <b>المتغيرة انعدمت</b>، و<b>الثابتة ضلت متل ما هي</b>."
-      : "📌 لاحظ: المتغيرة <b>ثابتة للوحدة ومتغيرة طرداً بالإجمالي</b>، والثابتة <b>ثابتة بالإجمالي ومتغيرة عكساً للوحدة</b>.";
-  }
-  r.addEventListener("input", upd); upd();
-}
-
-/* ============================================================
    📈 خريطة التعادل التفاعلية — غيّر السعر والمتغيرة والثابتة وشوف نقطة التعادل
    cfg = { title, price, vc, fixed, qty, max }
    ============================================================ */

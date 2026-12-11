@@ -473,3 +473,44 @@ function renderEOQ(containerId, cfg){
   }
   inp.addEventListener("input", draw); draw();
 }
+
+/* ===== ⏳ خط الزمن: قيمة حالية / مستقبلية لتدفقات ===== */
+function renderTimeline(containerId, cfg){
+  const root = document.getElementById(containerId);
+  const flows = cfg.flows, n = flows.length;
+  const fmt = x => (Math.round(x * 100) / 100).toLocaleString("en-US", {minimumFractionDigits: 2, maximumFractionDigits: 2});
+  root.innerHTML = `
+  <div class="cy tl">
+    <div class="cy-head"><span class="sf-tag">⏳ خط الزمن</span><b>${cfg.title || ""}</b></div>
+    <p class="cy-hint">${cfg.hint || "اختار شو بدك تحسب، وحرّك معدل العائد وشوف كل مبلغ كيف بيتغيّر لما «نسافر» فيه بالزمن."}</p>
+    <div class="tl-modes"><button type="button" data-m="pv">⬅️ رجّعها لليوم (قيمة حالية)</button><button type="button" data-m="fv">➡️ ودّيها لآخر المدة (قيمة مستقبلية)</button></div>
+    <div class="cy-row"><label>معدل العائد r: <b data-o="r"></b>%</label><input type="range" min="0" max="30" step="1" value="${Math.round(cfg.r * 100)}" data-k="r" dir="ltr"></div>
+    <div class="tl-line" dir="ltr"></div>
+    <div class="cc-out" data-k="out"></div>
+    <div class="cy-verdict" data-k="v"></div>
+  </div>`;
+  let mode = cfg.mode || "pv";
+  const inp = root.querySelector('[data-k="r"]');
+  root.querySelectorAll(".tl-modes button").forEach(b => b.addEventListener("click", () => { mode = b.dataset.m; draw(); }));
+  function draw(){
+    const r = +inp.value / 100;
+    root.querySelector('[data-o="r"]').textContent = +inp.value;
+    root.querySelectorAll(".tl-modes button").forEach(b => b.classList.toggle("on", b.dataset.m === mode));
+    let cells = `<div class="tl-pt${mode === "pv" ? " tgt" : ""}"><span class="tl-y">0</span><span class="tl-a">${mode === "pv" ? "اليوم 🎯" : "—"}</span></div>`;
+    const rows = []; let tot = 0;
+    flows.forEach((a, i) => {
+      const t = i + 1, k = mode === "pv" ? -t : (n - t), fac = Math.pow(1 + r, k), v = a * fac; tot += v;
+      cells += `<div class="tl-pt${mode === "fv" && t === n ? " tgt" : ""}"><span class="tl-y">${t}</span><span class="tl-a">${a.toLocaleString("en-US")}</span></div>`;
+      const pw = mode === "pv" ? `÷ (1 + ${r})^${t}` : (k ? `× (1 + ${r})^${k}` : "× 1");
+      rows.push([`السنة ${t}`, `${a.toLocaleString("en-US")} ${pw} = ${fmt(v)}`]);
+    });
+    root.querySelector(".tl-line").innerHTML = cells;
+    rows.push([mode === "pv" ? "مجموع القيم الحالية" : "مجموع القيم المستقبلية", fmt(tot)]);
+    root.querySelector('[data-k="out"]').innerHTML = rows.map((x,i) => `<div class="cc-row${i===rows.length-1?" hi":""}"><span>${x[0]}</span><b class="ltr">${x[1]}</b></div>`).join("");
+    const sum = flows.reduce((s,a) => s + a, 0);
+    root.querySelector('[data-k="v"]').innerHTML = mode === "pv"
+      ? `المبالغ مجموعها ${sum.toLocaleString("en-US")}، بس قيمتها اليوم ${fmt(tot)}. كل ما كبّرت r أو بعد المبلغ بالزمن، قيمتو الحالية بتصغر.`
+      : `إذا استثمرنا كل مبلغ لآخر السنة ${n}، بيصير المجموع ${fmt(tot)}. أول مبلغ بيستثمر أطول فترة فبيكبر أكتر.`;
+  }
+  inp.addEventListener("input", draw); draw();
+}

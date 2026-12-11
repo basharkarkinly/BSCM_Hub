@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>الفصل 7 — إدارة المخزون | BFB401</title>
+<!-- og -->
+<meta name="description" content="شرح مبسّط، تدريب وامتحانات تفاعلية لمقرر BFB401 — مجاناً على Support Channel.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Support Channel">
+<meta property="og:title" content="الفصل 7 — إدارة المخزون | BFB401">
+<meta property="og:description" content="شرح مبسّط، تدريب وامتحانات تفاعلية لمقرر BFB401 — مجاناً على Support Channel.">
+<meta property="og:url" content="https://basharkarkinly.github.io/BSCM_Hub/courses/BFB401/chapters/chapter-7-lesson.html">
+<meta property="og:image" content="https://basharkarkinly.github.io/BSCM_Hub/assets/img/og-cover.jpg?v=2">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="ar_AR">
+<meta name="twitter:card" content="summary_large_image">
+<!-- /og -->
+<link rel="icon" type="image/png" sizes="192x192" href="../../../assets/img/favicon.png">
+<link rel="apple-touch-icon" href="../../../assets/img/favicon.png">
+<style>.guard{visibility:hidden}</style>
+<link rel="stylesheet" href="../assets/style.css?v=20261211e">
+<link rel="stylesheet" href="../assets/extras.css?v=20261211e">
+</head>
+<body class="guard">
+<div class="topbar">
+  <div class="brand"><a href="../../../index.html" title="الصفحة الرئيسية" style="display:flex;"><img src="../assets/img/support-channel-logo.png" alt="Support Channel" class="brand-logo"></a><a href="../index.html" style="text-decoration:none;">BFB401 — مبادئ الإدارة المالية</a></div>
+  <nav><a href="../index.html">خارطة المقرر</a></nav>
+</div>
+<div class="lesson-header">
+  <div class="wrap">
+    <div class="eyebrow">الفصل السابع</div>
+    <h1>إدارة المخزون</h1>
+    <p>مستودع أبو سليم مليان أكياس بن أخضر وهال ومكسرات. إذا خزّن كتير المصاري بتعلق والتكاليف بتزيد، وإذا خزّن قليل ممكن يخلص البن والزباين يروحوا. بهالفصل منعرف قديش منطلب بكل مرة، وأيمتى منطلب.</p>
+  </div>
+</div>
+
+<div class="wrap content">
+<div class="chapter-intro-box">
+<h4>🔑 كلمات مفتاحية</h4>
+<div><span class="keyword-chip">المخزون</span><span class="keyword-chip">دوافع الاحتفاظ بالمخزون</span><span class="keyword-chip">معدل دوران المخزون</span><span class="keyword-chip">التحليل المقارن</span><span class="keyword-chip">تكلفة إصدار أوامر الشراء</span><span class="keyword-chip">تكلفة الاحتفاظ بالمخزون</span><span class="keyword-chip">الحجم الاقتصادي للطلبية EOQ</span><span class="keyword-chip">نظام ABC</span><span class="keyword-chip">خصم كمي</span><span class="keyword-chip">نقطة إعادة الطلب</span><span class="keyword-chip">مخزون الأمان</span></div>
+<h4 style="margin-top:14px;">🎯 بعد هالفصل لازم تقدر:</h4>
+<ul><li>تعرّف المخزون ومكوّناتو التلاتة وأهمية إدارتو</li><li>تعدّد دوافع الاحتفاظ بالمخزون والعوامل المؤثرة بحجمو</li><li>تراقب المخزون بمعدل الدوران وبالتحليل المقارن</li><li>تحسب تكلفة الاحتفاظ وتكلفة الأوامر والتكلفة الكلية والحجم الأمثل للطلبية EOQ</li><li>تقرر إذا الخصم الكمي بصالح المنشأة، وتحسب نقطة إعادة الطلب مع مخزون الأمان وبدونو</li><li>تقيّم إدارة المخزون وتعرف انتقادات معدل الدوران</li></ul>
+</div>
+<div class="block" id="formulas">
+<h2><span class="idx">📐</span> قوانين الفصل بنظرة وحدة</h2>
+<table class="cmp">
+<tr><th>القانون</th><th>العلاقة</th></tr>
+<tr><td>معدل دوران المخزون</td><td>تكلفة البضاعة المباعة ÷ متوسط المخزون (أو المبيعات ÷ متوسط المخزون)</td></tr>
+<tr><td>متوسط المخزون بنموذج EOQ</td><td>Q ÷ 2</td></tr>
+<tr><td>تكلفة الاحتفاظ TH</td><td>(Q ÷ 2) × H</td></tr>
+<tr><td>تكلفة الأوامر TO</td><td>(D ÷ Q) × O</td></tr>
+<tr><td>التكلفة الكلية TI</td><td>TH + TO</td></tr>
+<tr><td>الحجم الأمثل للطلبية</td><td>EOQ = √(2 × D × O ÷ H)</td></tr>
+<tr><td>نقطة إعادة الطلب</td><td>RP = PT × (D ÷ NT)</td></tr>
+<tr><td>مع مخزون الأمان</td><td>RP = PT × (D ÷ NT) + SS</td></tr>
+</table>
+</div>
+<div class="block" id="parts"><h2><span class="idx">🧭</span> أجزاء الفصل — ادرسها بالترتيب</h2>
+<p>قسمنا الفصل لـ <b>2 أجزاء</b> متل عناوين الكتاب. كل جزء فيه شرح خطوة خطوة وأمثلة محلولة وأداة تفاعلية، وبآخره <b>تدريب صغير عليه بس</b>. وبس تخلّص الأجزاء، اعمل <b>امتحان الفصل</b>.</p>
+<div class="part-grid"><a class="part-card" href="chapter-7-part-1.html"><span class="part-n">7-1</span><span class="part-t">المخزون ورقابته</span><span class="part-s">شو هو المخزون ومكوّناتو، دوافع الاحتفاظ فيه، العوامل المؤثرة بحجمو، معدل الدوران والتحليل المقارن، ونظام ABC.</span><span class="part-go">افتح الجزء ←</span></a><a class="part-card" href="chapter-7-part-2.html"><span class="part-n">7-2</span><span class="part-t">EOQ ونقطة إعادة الطلب</span><span class="part-s">تكلفة الأوامر وتكلفة الاحتفاظ، الحجم الأمثل للطلبية مع مختبر EOQ، الخصم الكمي، نقطة إعادة الطلب ومخزون الأمان، وتقييم إدارة المخزون.</span><span class="part-go">افتح الجزء ←</span></a></div>
+</div>
+
+<div class="next-actions">
+  <a href="chapter-7-part-1.html" class="btn btn-primary">ابدأ بالجزء الأول ←</a>
+  <a href="chapter-7-practice.html" class="btn btn-teal">🧠 تدريب حر على كل الفصل</a>
+  <a href="chapter-7-exam.html" class="btn btn-ghost">📝 امتحان الفصل (يفتح الفصل الثامن)</a>
+</div>
+</div>
+
+<div class="wrap" style="margin-bottom:28px"><div id="comments"></div></div>
+
+<footer class="site-footer">
+  <img src="../assets/img/support-channel-logo.png" alt="Support Channel" class="footer-logo">
+  <div class="footer-brand">Support Channel</div>
+  <div class="footer-links">
+    <a href="https://t.me/karkinlysupportchannel" target="_blank" rel="noopener">📢 قناة التلغرام</a>
+    <a href="https://t.me/karkinlySupportGroup" target="_blank" rel="noopener">💬 غروب النقاش</a>
+    <a href="https://t.me/SVU_BSCM_BOT" target="_blank" rel="noopener">🎥 بوت المحاضرات المسجلة</a>
+  </div>
+  <div class="prepared-by">Prepared by: Bashar Karkinly</div>
+  <div class="copyright">كلن ع تلغرام 🔵 · جميع الحقوق محفوظة لقناة Support Channel</div>
+</footer>
+
+<script src="../../../assets/config.js"></script>
+<script src="../../../assets/auth.js"></script>
+<script src="../../../assets/shell.js"></script>
+<script>SCShell.init();</script>
+<script src="../../../assets/comments.js"></script>
+<script>SCComments.mount(document.getElementById("comments"),{course_id:"BFB401",chapter_id:"7",lazy:true});</script>
+<script>window.SITE_PREFIX = "../";</script>
+<script src="../assets/app.js?v=20261211d"></script>
+<script src="../assets/data/course-manifest.js?v=20261211d"></script>
+</body>
+</html>

@@ -425,3 +425,51 @@ function renderCashCycle(containerId, cfg){
   root.querySelectorAll("input").forEach(i => i.addEventListener("input", draw));
   draw();
 }
+
+/* ===== مختبر EOQ: حرّك حجم الطلبية وشوف التكاليف ===== */
+function renderEOQ(containerId, cfg){
+  const root = document.getElementById(containerId);
+  const D = cfg.D, O = cfg.O, H = cfg.H;
+  const eoq = Math.sqrt(2 * D * O / H);
+  const qmin = cfg.qmin || Math.max(10, Math.round(eoq / 5)), qmax = cfg.qmax || Math.round(eoq * 3), step = cfg.step || 5;
+  const fmt = x => (Math.round(x * 100) / 100).toLocaleString("en-US");
+  root.innerHTML = `
+  <div class="cy eoq">
+    <div class="cy-head"><span class="sf-tag">📉 مختبر EOQ</span><b>${cfg.title || ""}</b></div>
+    <p class="cy-hint">${cfg.hint || "حرّك حجم الطلبية: كل ما كبّرتها بتزيد تكلفة الاحتفاظ وبتقل تكلفة الأوامر. دوّر عأدنى نقطة بالمنحنى الأسود."}</p>
+    <div class="cy-row"><label>حجم الطلبية Q: <b data-o="q"></b> وحدة</label><input type="range" min="${qmin}" max="${qmax}" step="${step}" value="${cfg.q0 || qmin * 2}" data-k="q" dir="ltr"></div>
+    <svg class="eoq-svg" viewBox="0 0 320 170" dir="ltr" preserveAspectRatio="none"></svg>
+    <div class="cy-leg"><span><i style="background:#F59E0B"></i>تكلفة الاحتفاظ TH</span><span><i style="background:#3B82F6"></i>تكلفة الأوامر TO</span><span><i style="background:#0F172A"></i>التكلفة الكلية TI</span></div>
+    <div class="cc-out" data-k="out"></div>
+    <div class="cy-verdict" data-k="v"></div>
+  </div>`;
+  const svg = root.querySelector("svg");
+  const TH = q => q / 2 * H, TO = q => D / q * O, TI = q => TH(q) + TO(q);
+  const ymax = Math.max(TI(qmin), TI(qmax)) * 1.05;
+  const X = q => 10 + (q - qmin) / (qmax - qmin) * 300, Yp = v => 160 - Math.min(v, ymax) / ymax * 150;
+  const path = fn => { let d = ""; for (let i = 0; i <= 80; i++){ const q = qmin + (qmax - qmin) * i / 80; d += (i ? "L" : "M") + X(q).toFixed(1) + " " + Yp(fn(q)).toFixed(1); } return d; };
+  svg.innerHTML = `<line x1="10" y1="160" x2="310" y2="160" stroke="#CBD5E1"/>
+    <path d="${path(TH)}" fill="none" stroke="#F59E0B" stroke-width="2"/>
+    <path d="${path(TO)}" fill="none" stroke="#3B82F6" stroke-width="2"/>
+    <path d="${path(TI)}" fill="none" stroke="#0F172A" stroke-width="2.5"/>
+    <line x1="${X(eoq)}" y1="10" x2="${X(eoq)}" y2="160" stroke="#16A34A" stroke-dasharray="4 3"/>
+    <line data-k="cur" y1="10" y2="160" stroke="#E4572E" stroke-width="2"/>
+    <circle data-k="dot" r="4.5" fill="#E4572E"/>`;
+  const inp = root.querySelector('[data-k="q"]');
+  function draw(){
+    const q = +inp.value;
+    root.querySelector('[data-o="q"]').textContent = q.toLocaleString("en-US");
+    const c = svg.querySelector('[data-k="cur"]'); c.setAttribute("x1", X(q)); c.setAttribute("x2", X(q));
+    const d = svg.querySelector('[data-k="dot"]'); d.setAttribute("cx", X(q)); d.setAttribute("cy", Yp(TI(q)));
+    root.querySelector('[data-k="out"]').innerHTML = [
+      ["تكلفة الاحتفاظ TH", `(${fmt(q)} ÷ 2) × ${fmt(H)} = ${fmt(TH(q))}`],
+      ["تكلفة الأوامر TO", `(${fmt(D)} ÷ ${fmt(q)}) × ${fmt(O)} = ${fmt(TO(q))}`],
+      ["التكلفة الكلية TI", `${fmt(TH(q))} + ${fmt(TO(q))} = ${fmt(TI(q))}`]
+    ].map((r,i) => `<div class="cc-row${i===2?" hi":""}"><span>${r[0]}</span><b class="ltr">${r[1]}</b></div>`).join("");
+    const v = root.querySelector('[data-k="v"]'), gap = Math.abs(q - eoq);
+    if (gap <= step) v.innerHTML = `🎯 وصلت! عند Q ≈ ${fmt(eoq)} التكلفتين تقريباً متساويتين والكلية بأدنى قيمة (${fmt(TI(eoq))}).`;
+    else if (q < eoq) v.innerHTML = "⬅️ طلبيات صغيرة كتير: عم تدفع تكلفة أوامر عالية. كبّر الطلبية.";
+    else v.innerHTML = "➡️ طلبيات كبيرة كتير: المخزن مليان وتكلفة الاحتفاظ عالية. صغّر الطلبية.";
+  }
+  inp.addEventListener("input", draw); draw();
+}

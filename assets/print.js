@@ -178,8 +178,10 @@
         h += '</ol>';
       }
       if (!keyAtEnd) {
-        h += '<div class="pv-ans"><b>الجواب: ' + correctText(q) + '</b>' + pageTag(q) + '</div>';
-        if (q.explanation) h += '<div class="pv-why">💡 ليش: ' + q.explanation + '</div>';
+        // الاختيار من متعدد: الجواب معلّم ✔ بالخيارات، فما منعيدو (ورق أقل)
+        if (q.type === "tf") h += '<div class="pv-ans"><b>الجواب: ' + correctText(q) + '</b>' + pageTag(q) + '</div>';
+        if (q.explanation) h += '<div class="pv-why">💡 ليش: ' + (q.type === "tf" ? "" : pageTag(q) + " ") + q.explanation + '</div>';
+        else if (q.type !== "tf") h += '<div class="pv-why">' + pageTag(q) + '</div>';
       }
       h += '</li>';
     });

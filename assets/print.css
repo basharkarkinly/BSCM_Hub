@@ -109,16 +109,78 @@ body.pv-body{ background:#e9ecef; }
 .pv-dot{ width:2%; font-size:.7rem; text-align:center; }
 
 /* ---------- الطباعة ---------- */
-@page{ size:A4; margin:10mm 11mm 10mm; }
+@page{ size:A4; margin:7mm 8mm 7mm; }
 @media print{
   html, body, body.pv-body{ background:#fff !important; margin:0; padding:0; }
+  html{ font-size:10.5px !important; }   /* تنسيقات المقرر بالـrem → كلها بتصغر سوا */
   body > *:not(.pv-sheet){ display:none !important; }
   .pv-sheet{ max-width:none; margin:0; box-shadow:none; }
   .pv-sheet > thead td, .pv-sheet > tfoot td, .pv-sheet > tbody > tr > td{ padding:0; }
-  #pv-doc{ font-size:12.5px; line-height:1.75; }
-  .pv-cover{ break-after:page; padding-top:70px; }
-  .pv-chapter{ break-before:page; }
+  .pv-head{ padding:0 0 3px; margin-bottom:5px; border-bottom-width:1px; }
+  .pv-head img{ height:18px; }
+  .pv-site{ font-size:.8rem; }
+  .pv-course{ font-size:.68rem; }
+  .pv-foot{ padding:3px 0 0; margin-top:5px; font-size:.6rem; }
+
+  /* خط أصغر وفراغات أقل = ورق أقل */
+  #pv-doc{ font-size:10.5px; line-height:1.5; }
+  #pv-doc *{ line-height:1.5 !important; }
+  #pv-doc td, #pv-doc th, #pv-doc .m, #pv-doc .calc, #pv-doc .sum-q, #pv-doc .sol-step, #pv-doc .simple, #pv-doc .idea-ex, #pv-doc .example, #pv-doc li, #pv-doc p{ font-size:10.5px !important; }
+  #pv-doc p, #pv-doc ul, #pv-doc ol{ margin-top:2px; margin-bottom:4px; }
+  #pv-doc li{ margin:0 0 1px; }
+  #pv-doc .block{ margin:0 0 6px; }
+  #pv-doc .block h2{ font-size:1.12rem; margin:8px 0 4px; padding-bottom:2px; }
+  #pv-doc h3{ font-size:1rem; margin:6px 0 3px; }
+  #pv-doc .idx{ min-width:18px; height:18px; font-size:.75rem; }
+  #pv-doc .simple, #pv-doc .idea-ex, #pv-doc .example, #pv-doc .callout, #pv-doc .chapter-intro-box,
+  #pv-doc .quick-card, #pv-doc .sol, #pv-doc .accordion, #pv-doc .syllabus-note, #pv-doc .memo-box,
+  #pv-doc .pv-details{ padding:3px 7px; margin:4px 0; border-radius:5px; }
+  #pv-doc .pv-details > .sol, #pv-doc .sol{ gap:2px !important; margin:3px 0 0 !important; }
+  #pv-doc .sol-step{ padding:2px 6px !important; margin:2px 0 !important; border:0 !important; }
+  #pv-doc .m, #pv-doc .m.calc, #pv-doc .calc{ padding:1px 6px !important; margin:2px 0 !important; border-radius:4px; }
+  #pv-doc .sol-arrow{ display:none !important; }
+  /* خطوة الحل: العنوان والحساب بنفس السطر إذا في محل */
+  #pv-doc .sol-step{ display:flex !important; flex-wrap:wrap; align-items:center; gap:1px 10px; }
+  #pv-doc .sol-step > *{ margin:0 !important; }
+  #pv-doc .sol-step .m, #pv-doc .sol-step .calc{ display:inline-block !important; width:auto !important; min-width:0 !important; }
+  /* شرح الأسئلة (qx) */
+  #pv-doc .qx{ display:block; gap:0 !important; margin:1px 0 !important; padding:0 !important; }
+  #pv-doc .qx-s{ display:flex !important; flex-wrap:wrap; align-items:center; gap:0 8px; padding:1px 4px !important; margin:1px 0 !important; border:0 !important; border-inline-start:2px solid #999 !important; border-radius:0 !important; }
+  #pv-doc .qx-s > *{ margin:0 !important; }
+  #pv-doc .qx-s .m, #pv-doc .qx-s .calc{ display:inline-block !important; width:auto !important; }
+  #pv-doc .qx-trap, #pv-doc .qx-note{ padding:1px 5px !important; margin:2px 0 !important; border-radius:4px !important; }
+  #pv-doc [class*="bs"] td, #pv-doc [class*="bs"] div, #pv-doc .tbl-wrap td{ padding-top:1px !important; padding-bottom:1px !important; }
+  #pv-doc .quick-grid{ gap:4px; grid-template-columns:repeat(auto-fit,minmax(150px,1fr)); }
+  #pv-doc table td, #pv-doc table th{ padding:1px 5px; }
+  #pv-doc .simple-tag, #pv-doc .idea-tag, #pv-doc .sum-tag, #pv-doc .sf-tag, #pv-doc .tag{ font-size:.75rem; padding:0 6px; margin-bottom:1px; }
+  #pv-doc .keyword-chip{ font-size:.72rem; padding:0 5px; margin:1px; }
+  #pv-doc .timeline li{ margin:1px 0; padding-inline-start:8px; }
+
+  .pv-cover{ break-after:page; padding-top:60px; }
+  .pv-chapter{ break-before:page; padding-top:0; }
   .pv-cover + .pv-chapter{ break-before:auto; }
+  .pv-ch-head{ padding:4px 10px; margin:0 0 6px; border-width:1.5px; }
+  .pv-ch-head h1{ font-size:1.3rem; }
+  .pv-intro{ font-size:.92rem; margin-bottom:5px; }
+  .pv-part{ font-size:1.1rem !important; margin:10px 0 5px !important; padding:3px 8px; }
+
+  /* الأسئلة بعمودين */
+  .pv-qs{ margin-top:10px; }
+  .pv-qs-title{ font-size:1.1rem; padding:3px 0; margin-bottom:3px; }
+  .pv-qs-note{ font-size:.82rem; margin-bottom:4px; }
+  .pv-qlist, .pv-klist{ columns:2; column-gap:14px; column-rule:1px solid #ccc; padding-inline-start:18px; }
+  .pv-q{ margin:0 0 4px; padding-bottom:4px; }
+  #pv-doc .pv-q, #pv-doc .pv-qt, #pv-doc .pv-opts li, #pv-doc .pv-ans, #pv-doc .pv-klist li{ font-size:10.5px !important; }
+  #pv-doc .pv-why, #pv-doc .pv-why *{ font-size:10px !important; }
+  .pv-opts{ gap:0 10px; margin:1px 0; }
+  .pv-opts li{ padding:0 3px; }
+  .pv-ans{ margin-top:1px; font-size:.9rem; }
+  .pv-page{ font-size:.72rem; padding:0 5px; margin-inline-start:6px; }
+  .pv-why{ font-size:.85rem; margin-top:1px; }
+  .pv-key{ margin-top:8px; padding:4px 8px; }
+  .pv-mround{ margin:6px 0 10px; }
+  .pv-mtable{ border-spacing:0 3px; }
+
   #pv-doc .simple, #pv-doc .idea-ex, #pv-doc .example, #pv-doc .quick-card, #pv-doc tr, #pv-doc .sol-step, #pv-doc .timeline li{ break-inside:avoid; }
   #pv-doc h2, #pv-doc h3, #pv-doc .pv-ch-head{ break-after:avoid; }
 }

@@ -136,7 +136,7 @@ const CH2_POOL = [
   "answerIndex": 3,
   "explanation": "الجواب: <b>جميع ما سبق</b> — ومعهم: اكتساب صفة التاجر، تضامن المدينين، الإفلاس، المهلة القضائية، الاختصاص القضائي، الإعذار، وتنفيذ الرهن التجاري. (الشعار <b>مو</b> منها)",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#diff",
+   "url": "chapters/chapter-2-lesson.html#diff", "page": 32,
    "label": "شو بيميّز العمل التجاري عن المدني"
   }
  },
@@ -147,7 +147,7 @@ const CH2_POOL = [
   "answer": false,
   "explanation": "خطأ — الشعار من عناصر المتجر. ما يميز العمل التجاري: حرية الإثبات، اكتساب صفة التاجر، تضامن المدينين، الفائدة القانونية، الإفلاس، المهلة القضائية، الاختصاص القضائي، الإعذار، تقليص مدة التقادم، تنفيذ الرهن التجاري.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#diff",
+   "url": "chapters/chapter-2-lesson.html#diff", "page": 32,
    "label": "شو بيميّز العمل التجاري عن المدني"
   }
  },
@@ -707,7 +707,7 @@ const CH2_POOL = [
   "answer": false,
   "explanation": "خطأ — اسمها <b>مشروع وكالة الأشغال</b>. (سؤال من أسئلة الفصل بالمقرر)",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#projects",
+   "url": "chapters/chapter-2-lesson.html#projects", "page": 70,
    "label": "المشاريع التجارية"
   }
  },
@@ -758,7 +758,7 @@ const CH2_POOL = [
   "answerIndex": 0,
   "explanation": "الجواب: <b>مدني للكاتب</b> — نتاج فكره مو مسبوق بشراء.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#projects",
+   "url": "chapters/chapter-2-lesson.html#projects", "page": 70,
    "label": "المشاريع التجارية"
   }
  },
@@ -968,6 +968,34 @@ const CH2_POOL = [
   "ref": {
    "url": "chapters/chapter-2-lesson.html#mixed", "page": 76,
    "label": "الأعمال المختلطة"
+  }
+ },
+ {
+  "origin": "gen",
+  "type": "mcq",
+  "question": "تاجر أقمشة اشترى مكيّف لمحلو. شراء المكيّف بيعتبر:",
+  "options": [
+   "عمل تجاري بالتبعية",
+   "عمل تجاري بحكم ماهيته الذاتية",
+   "عمل مدني بحت",
+   "عمل مختلط"
+  ],
+  "answerIndex": 0,
+  "explanation": "المكيّف شي مدني بطبيعتو، بس صار تجاري لأنو تاجر اشتراه لحاجات تجارتو ← تجاري بالتبعية.",
+  "ref": {
+   "url": "chapters/chapter-2-lesson.html#kinds", "page": 40,
+   "label": "أقسام الأعمال التجارية"
+  }
+ },
+ {
+  "origin": "gen",
+  "type": "tf",
+  "question": "النقل البري لمرة واحدة بيعتبر عمل تجاري متل النقل البحري.",
+  "answer": false,
+  "explanation": "النقل البحري تجاري ولو لمرة وحدة، أما النقل البري والجوي ما بيكون تجاري إلا إذا كان مشروع.",
+  "ref": {
+   "url": "chapters/chapter-2-lesson.html#sea", "page": 55,
+   "label": "التجارة البحرية"
   }
  }
 ];

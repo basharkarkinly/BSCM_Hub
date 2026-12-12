@@ -330,5 +330,33 @@ const CH8_POOL = [
    "url": "chapters/chapter-8-lesson.html#special", "page": 245,
    "label": "الأسباب الخاصة بشركات الأشخاص"
   }
+ },
+ {
+  "origin": "gen",
+  "type": "mcq",
+  "question": "شركتين اتفقوا يأسسوا شركة جديدة وينقضوا التنين. هاد اندماج:",
+  "options": [
+   "بطريق المزج",
+   "بطريق الضم",
+   "تحوّل شكل",
+   "تمديد"
+  ],
+  "answerIndex": 0,
+  "explanation": "بالمزج الشركتين بيأسسوا شركة جديدة وبيزولوا. بالضم المندمجة بتزول والدامجة بتضل.",
+  "ref": {
+   "url": "chapters/chapter-8-lesson.html#merger", "page": 241,
+   "label": "الاندماج"
+  }
+ },
+ {
+  "origin": "gen",
+  "type": "tf",
+  "question": "إذا الشركاء مدّدوا مدة الشركة بعد ما خلصت، بتضل نفس الشركة.",
+  "answer": false,
+  "explanation": "التمديد قبل الانتهاء ← نفس الشركة. بعد الانتهاء ← شركة جديدة بإجراءات تأسيس جديدة.",
+  "ref": {
+   "url": "chapters/chapter-8-lesson.html#general", "page": 235,
+   "label": "انقضاء المدة"
+  }
  }
 ];

@@ -13,7 +13,7 @@ const CH10_POOL = [
   "answerIndex": 3,
   "explanation": "كلها من شروط الصياغة الجيدة.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#step6-7",
+   "url": "chapters/chapter-10-lesson.html#step6-7", "page": 230,
    "label": "الكلمات والترتيب"
   }
  },
@@ -45,7 +45,7 @@ const CH10_POOL = [
   "answerIndex": 3,
   "explanation": "بكلماته.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#step5",
+   "url": "chapters/chapter-10-lesson.html#step5", "page": 227,
    "label": "الخطوة الخامسة: شكل السؤال"
   }
  },
@@ -55,7 +55,7 @@ const CH10_POOL = [
   "answer": false,
   "explanation": "خطأ: هذه المغلقة.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#step5",
+   "url": "chapters/chapter-10-lesson.html#step5", "page": 227,
    "label": "الخطوة الخامسة: شكل السؤال"
   }
  },
@@ -75,7 +75,7 @@ const CH10_POOL = [
   "answer": true,
   "explanation": "صحيح.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#step5",
+   "url": "chapters/chapter-10-lesson.html#step5", "page": 227,
    "label": "الخطوة الخامسة: شكل السؤال"
   }
  },
@@ -136,7 +136,7 @@ const CH10_POOL = [
   "answerIndex": 2,
   "explanation": "المستجوب لا يرى الاستبيان.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#step1-2",
+   "url": "chapters/chapter-10-lesson.html#step1-2", "page": 219,
    "label": "الخطوتان الأولى والثانية"
   }
  },
@@ -147,7 +147,7 @@ const CH10_POOL = [
   "answer": true,
   "explanation": "صحيح.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#step1-2",
+   "url": "chapters/chapter-10-lesson.html#step1-2", "page": 219,
    "label": "الخطوتان الأولى والثانية"
   }
  },
@@ -164,7 +164,7 @@ const CH10_POOL = [
   "answerIndex": 3,
   "explanation": "تحيز الترتيب.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#step1-2",
+   "url": "chapters/chapter-10-lesson.html#step1-2", "page": 219,
    "label": "الخطوتان الأولى والثانية"
   }
  },
@@ -220,7 +220,7 @@ const CH10_POOL = [
   "answerIndex": 2,
   "explanation": "تحدد معرفة المستجوب.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#step4",
+   "url": "chapters/chapter-10-lesson.html#step4", "page": 222,
    "label": "الخطوة الرابعة"
   }
  },
@@ -237,7 +237,7 @@ const CH10_POOL = [
   "answerIndex": 3,
   "explanation": "بالنهاية وبصيغة الغائب.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#step4",
+   "url": "chapters/chapter-10-lesson.html#step4", "page": 222,
    "label": "الخطوة الرابعة"
   }
  },
@@ -248,7 +248,7 @@ const CH10_POOL = [
   "answer": true,
   "explanation": "صحيح.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#step4",
+   "url": "chapters/chapter-10-lesson.html#step4", "page": 222,
    "label": "الخطوة الرابعة"
   }
  },
@@ -259,7 +259,7 @@ const CH10_POOL = [
   "answer": true,
   "explanation": "صحيح.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#step4",
+   "url": "chapters/chapter-10-lesson.html#step4", "page": 222,
    "label": "الخطوة الرابعة"
   }
  },
@@ -276,7 +276,7 @@ const CH10_POOL = [
   "answerIndex": 1,
   "explanation": "عيوبها: الترميز المكلف.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#step5",
+   "url": "chapters/chapter-10-lesson.html#step5", "page": 227,
    "label": "الخطوة الخامسة: شكل السؤال"
   }
  },
@@ -293,7 +293,7 @@ const CH10_POOL = [
   "answerIndex": 3,
   "explanation": "مع تحيز الباحث بالتفسير.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#step5",
+   "url": "chapters/chapter-10-lesson.html#step5", "page": 227,
    "label": "الخطوة الخامسة: شكل السؤال"
   }
  },
@@ -310,7 +310,7 @@ const CH10_POOL = [
   "answerIndex": 0,
   "explanation": "لوضع كل الخيارات الممكنة.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#step5",
+   "url": "chapters/chapter-10-lesson.html#step5", "page": 227,
    "label": "الخطوة الخامسة: شكل السؤال"
   }
  },
@@ -327,7 +327,7 @@ const CH10_POOL = [
   "answerIndex": 2,
   "explanation": "بتغيير ترتيب الخيارات.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#step5",
+   "url": "chapters/chapter-10-lesson.html#step5", "page": 227,
    "label": "الخطوة الخامسة: شكل السؤال"
   }
  },
@@ -338,7 +338,7 @@ const CH10_POOL = [
   "answer": true,
   "explanation": "صحيح.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#step5",
+   "url": "chapters/chapter-10-lesson.html#step5", "page": 227,
    "label": "الخطوة الخامسة: شكل السؤال"
   }
  },
@@ -355,7 +355,7 @@ const CH10_POOL = [
   "answerIndex": 0,
   "explanation": "قل-نعم.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#step6-7",
+   "url": "chapters/chapter-10-lesson.html#step6-7", "page": 230,
    "label": "الكلمات والترتيب"
   }
  },
@@ -372,7 +372,7 @@ const CH10_POOL = [
   "answerIndex": 1,
   "explanation": "نوع من الأسئلة المتحيزة.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#step6-7",
+   "url": "chapters/chapter-10-lesson.html#step6-7", "page": 230,
    "label": "الكلمات والترتيب"
   }
  },
@@ -394,7 +394,7 @@ const CH10_POOL = [
   "answer": true,
   "explanation": "صحيح.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#step6-7",
+   "url": "chapters/chapter-10-lesson.html#step6-7", "page": 230,
    "label": "الكلمات والترتيب"
   }
  },
@@ -450,7 +450,7 @@ const CH10_POOL = [
   "answerIndex": 0,
   "explanation": "إضافة لفحص الانسجام والعشوائية.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#online-software",
+   "url": "chapters/chapter-10-lesson.html#online-software", "page": 234,
    "label": "الاستبيان الإلكتروني"
   }
  },
@@ -467,7 +467,7 @@ const CH10_POOL = [
   "answerIndex": 0,
   "explanation": "أسئلة التنقية بتحدد معرفة المستجوب قبل السؤال (التغلب على عدم القدرة).",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#step4",
+   "url": "chapters/chapter-10-lesson.html#step4", "page": 222,
    "label": "التغلب على عدم القدرة"
   }
  }

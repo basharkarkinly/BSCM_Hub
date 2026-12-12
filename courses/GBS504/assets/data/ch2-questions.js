@@ -1585,7 +1585,7 @@ const CH2_POOL = [
   ],
   "answerIndex": 0,
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#c2-financial", "page": 47,
+   "url": "chapters/chapter-2-lesson.html#c2-financial",
    "label": "الدوال المالية"
   }
  },
@@ -1638,6 +1638,322 @@ const CH2_POOL = [
   "ref": {
    "url": "chapters/chapter-2-lesson.html#c2-cell-file",
    "label": "الخلية وملف العمل"
+  }
+ },
+ {
+  "origin": "gen",
+  "type": "mcq",
+  "question": "استثمار بيعطي عائد ثابت 8,000 كل سنة لمدة 4 سنين، ومعدل الخصم 6%، والعائد بنهاية كل سنة. أي صيغة بتحسب قيمته الحالية؟",
+  "options": [
+   "=PV(6%;4;8000; ;0)",
+   "=PV(4;6%;8000; ;0)",
+   "=FV(6%;4;8000; ;0)",
+   "=NPV(6%;4;8000)"
+  ],
+  "answerIndex": 0,
+  "explanation": "الترتيب PV(rate;nper;pmt;fv;type): المعدل 6% أولاً، بعدين عدد الدفعات 4، بعدين الدفعة 8000، وfv فاضية، وtype = 0 لأنو العائد بنهاية السنة. النتيجة ≈ -27,720.84.",
+  "ref": {
+   "url": "chapters/chapter-2-lesson.html#ex-pv", "page": 52,
+   "label": "مثال PV"
+  }
+ },
+ {
+  "origin": "gen",
+  "type": "mcq",
+  "question": "قرض لمدة 3 سنين بفائدة سنوية 9% وبيندفع كل شهر. شو منحط بوسيطي rate وnper؟",
+  "options": [
+   "rate = 9% و nper = 3",
+   "rate = 9%/12 و nper = 36",
+   "rate = 9%/12 و nper = 3",
+   "rate = 9% و nper = 36"
+  ],
+  "answerIndex": 1,
+  "explanation": "لازم rate وnper يكونوا بنفس الوحدة (الشهر): المعدل الشهري = 9% ÷ 12، وعدد الدفعات = 12 × 3 = 36.",
+  "ref": {
+   "url": "chapters/chapter-2-lesson.html#c2-rate-nper", "page": 48,
+   "label": "نفس الوحدة لـ rate وnper"
+  }
+ },
+ {
+  "origin": "gen",
+  "type": "mcq",
+  "question": "استثمار تكلفته 100,000 بتندفع اليوم، وعوائده 40,000 ثم 50,000 ثم 30,000 بنهاية السنين التلاتة، ومعدل الخصم 10% بالخلية A1 (التكلفة بـ A2 والعوائد بـ A3:A5). أي صيغة صحيحة؟",
+  "options": [
+   "=NPV(A1;A2;A3;A4;A5)",
+   "=NPV(A1;A3;A4;A5)-A2",
+   "=NPV(A1;A3;A4;A5)+A2",
+   "=PV(A1;3;A3)-A2"
+  ],
+  "answerIndex": 1,
+  "explanation": "NPV بتعتبر أول قيمة بنهاية السنة الأولى، فالتكلفة يلي بتندفع اليوم ما بتنحط جوّا الدالة: منطرحها برّا. النتيجة ≈ 225.39.",
+  "ref": {
+   "url": "chapters/chapter-2-lesson.html#ex-npv", "page": 50,
+   "label": "مثال NPV"
+  }
+ },
+ {
+  "origin": "gen",
+  "type": "mcq",
+  "question": "بنفس الاستثمار (تكلفة 100,000 اليوم، عوائد 40,000 و50,000 و30,000، معدل 10%) طلع NPV ≈ 225.39. شو القرار؟",
+  "options": [
+   "مربح، لأنو NPV أكبر من الصفر",
+   "مو مربح، لأنو NPV أصغر من التكلفة",
+   "مربح، لأنو مجموع العوائد 120,000",
+   "مو مربح، لأنو NPV أصغر من 1,000"
+  ],
+  "answerIndex": 0,
+  "explanation": "القاعدة: الاستثمار مربح إذا NPV أكبر من الصفر، مهما كان صغير. ومجموع العوائد بدون خصم (120,000) ما بيعطي القرار لأنو ما بياخد قيمة الزمن بعين الاعتبار.",
+  "ref": {
+   "url": "chapters/chapter-2-lesson.html#c2-npv-profit", "page": 51,
+   "label": "متى الاستثمار مربح"
+  }
+ },
+ {
+  "origin": "gen",
+  "type": "tf",
+  "question": "إذا طلع صافي القيمة الحالية NPV لاستثمار -17,629.76 فالاستثمار بيحقق خسارة ومو مربح.",
+  "answer": true,
+  "explanation": "صح: الإشارة السالبة معناها إنو القيمة الحالية للعوائد أقل من التكلفة، فالاستثمار خاسر.",
+  "ref": {
+   "url": "chapters/chapter-2-lesson.html#ex-npv", "page": 50,
+   "label": "مثال NPV"
+  }
+ },
+ {
+  "origin": "gen",
+  "type": "tf",
+  "question": "بدالة NPV، التكلفة الأولية يلي بتندفع اليوم (بداية السنة الأولى) بتنحط أول قيمة value1 جوّا الدالة.",
+  "answer": false,
+  "explanation": "خطأ: value1 بتعتبرها NPV بنهاية الفترة الأولى، فلو حطيت التكلفة جوّا بتنخصم سنة بلا داعي. التكلفة المدفوعة اليوم بتنطرح برّا: =NPV(…)-A3.",
+  "ref": {
+   "url": "chapters/chapter-2-lesson.html#ex-npv", "page": 50,
+   "label": "مثال NPV"
+  }
+ },
+ {
+  "origin": "gen",
+  "type": "mcq",
+  "question": "بأداة الاستهداف Goal Seek لما بدنا نعرف أعلى تكلفة بتخلّي الاستثمار مربح، شو منحط بخانة «تعيين الخلية»؟",
+  "options": [
+   "الخلية يلي فيها صيغة NPV",
+   "خلية التكلفة",
+   "خلية معدل الخصم",
+   "خلية فاضية"
+  ],
+  "answerIndex": 0,
+  "explanation": "«تعيين الخلية» لازم تكون الخلية يلي فيها الصيغة (NPV)، و«إلى القيمة» القيمة المستهدفة (مثلاً 1)، و«بتغيير الخلية» هي خلية التكلفة.",
+  "ref": {
+   "url": "chapters/chapter-2-lesson.html#c2-goal-seek", "page": 51,
+   "label": "Goal Seek مع NPV"
+  }
+ },
+ {
+  "origin": "gen",
+  "type": "mcq",
+  "question": "بتدفع 1,500 ببداية كل سنة لصندوق توفير لمدة 20 سنة بفائدة 5%. شو قيمة الوسيط type بدالة FV؟",
+  "options": [
+   "0",
+   "1",
+   "20",
+   "5%"
+  ],
+  "answerIndex": 1,
+  "explanation": "type = 1 لما الدفع ببداية الفترة، و0 (الافتراضي) لما يكون بنهايتها. النتيجة هون ≈ 52,078.88.",
+  "ref": {
+   "url": "chapters/chapter-2-lesson.html#ex-fv", "page": 53,
+   "label": "مثال FV"
+  }
+ },
+ {
+  "origin": "gen",
+  "type": "mcq",
+  "question": "عامل بيدفع 2,000 كل سنة لصندوق، وكمان دفع 7,500 لمرة وحدة بالبداية. بأي وسيط بدالة FV منحط الـ7,500؟",
+  "options": [
+   "pmt",
+   "pv",
+   "nper",
+   "type"
+  ],
+  "answerIndex": 1,
+  "explanation": "pv بتستخدم لدفعة واحدة ببداية الفترة أو لدفعة أولية مختلفة عن الدفعات الدورية، وpmt للدفعة الدورية المتساوية.",
+  "ref": {
+   "url": "chapters/chapter-2-lesson.html#ex-fv", "page": 53,
+   "label": "مثال FV"
+  }
+ },
+ {
+  "origin": "gen",
+  "type": "tf",
+  "question": "بدوال PV وFV منكتب المبلغ يلي بندفعو (متل الاشتراك السنوي بالصندوق) بقيمة سالبة.",
+  "answer": true,
+  "explanation": "صح: الدفعات الصادرة (المدفوعة) سالبة، والإيرادات الداخلة موجبة.",
+  "ref": {
+   "url": "chapters/chapter-2-lesson.html#c2-pv-sign", "page": 49,
+   "label": "إشارة الدفعات"
+  }
+ },
+ {
+  "origin": "gen",
+  "type": "mcq",
+  "question": "أي دالة بترجّع الفائدة التراكمية المدفوعة لقرض بين فترتين start_period وend_period؟",
+  "options": [
+   "CUMPRINC",
+   "CUMIPMT",
+   "PPMT",
+   "ACCRINT"
+  ],
+  "answerIndex": 1,
+  "explanation": "CUMIPMT = الفائدة التراكمية بين فترتين. أما CUMPRINC فبترجّع رأس المال التراكمي، وPPMT دفعة رأس المال لفترة وحدة.",
+  "ref": {
+   "url": "chapters/chapter-2-lesson.html#c2-cumipmt", "page": 58,
+   "label": "CUMIPMT"
+  }
+ },
+ {
+  "origin": "gen",
+  "type": "mcq",
+  "question": "أي دالة بترجّع رأس المال التراكمي المدفوع لقرض بين فترتين؟",
+  "options": [
+   "CUMIPMT",
+   "EFFECT",
+   "CUMPRINC",
+   "DB"
+  ],
+  "answerIndex": 2,
+  "explanation": "CUMPRINC بتحسب الجزء يلي سدّ أصل القرض (رأس المال) بين فترتين، بنفس وسطاء CUMIPMT.",
+  "ref": {
+   "url": "chapters/chapter-2-lesson.html#c2-cumprinc", "page": 58,
+   "label": "CUMPRINC"
+  }
+ },
+ {
+  "origin": "gen",
+  "type": "mcq",
+  "question": "دالة PPMT بترجّع:",
+  "options": [
+   "الدفعة لرأس المال لفترة معيّنة استناداً لدفعات دورية ثابتة ومعدل فائدة ثابت",
+   "الفائدة المستحقة لورقة مالية",
+   "معدل الفائدة الفعلي السنوي",
+   "اهتلاك أصل بالرصيد المتناقص الثابت"
+  ],
+  "answerIndex": 0,
+  "explanation": "PPMT = الجزء من القسط يلي بيروح لأصل القرض بفترة وحدة (per).",
+  "ref": {
+   "url": "chapters/chapter-2-lesson.html#c2-ppmt", "page": 61,
+   "label": "PPMT"
+  }
+ },
+ {
+  "origin": "gen",
+  "type": "mcq",
+  "question": "دالة EFFECT بترجّع:",
+  "options": [
+   "القيمة المستقبلية لاستثمار",
+   "معدل الفائدة السنوي الساري المفعول (الفعلي) بالنظر للمعدل الاسمي وعدد الفترات المركّبة",
+   "عدد أيام القسيمة",
+   "صافي القيمة الحالية"
+  ],
+  "answerIndex": 1,
+  "explanation": "EFFECT(nominal_rate;npery): من المعدل الاسمي وعدد مرات التركيب بالسنة للمعدل الفعلي. مثال الكتاب: 5.25% مركّب 4 مرات ← 5.35%.",
+  "ref": {
+   "url": "chapters/chapter-2-lesson.html#c2-effect", "page": 60,
+   "label": "EFFECT"
+  }
+ },
+ {
+  "origin": "gen",
+  "type": "tf",
+  "question": "لما الفائدة بتتركّب أكتر من مرة بالسنة، معدل الفائدة الفعلي (EFFECT) بيكون أكبر من المعدل الاسمي.",
+  "answer": true,
+  "explanation": "صح: لأنو الفائدة بتنحسب على الفائدة. بمثال الكتاب 5.25% اسمي ← 5.35% فعلي.",
+  "ref": {
+   "url": "chapters/chapter-2-lesson.html#c2-effect", "page": 60,
+   "label": "EFFECT"
+  }
+ },
+ {
+  "origin": "gen",
+  "type": "mcq",
+  "question": "دالة DB بتحسب اهتلاك أصل لفترة معيّنة باستخدام أسلوب:",
+  "options": [
+   "القسط الثابت",
+   "الرصيد المتناقص الثابت",
+   "مجموع أرقام السنين",
+   "وحدات الإنتاج"
+  ],
+  "answerIndex": 1,
+  "explanation": "DB(cost;salvage;life;period;[month]) بتستخدم أسلوب الرصيد المتناقص الثابت.",
+  "ref": {
+   "url": "chapters/chapter-2-lesson.html#c2-db", "page": 59,
+   "label": "DB"
+  }
+ },
+ {
+  "origin": "gen",
+  "type": "mcq",
+  "question": "بدالة DB، إذا حذفنا الوسيط month شو بيفترض Excel؟",
+  "options": [
+   "0",
+   "1",
+   "12",
+   "6"
+  ],
+  "answerIndex": 2,
+  "explanation": "month = عدد أشهر السنة الأولى، وإذا انحذف بيفترض إنو 12.",
+  "ref": {
+   "url": "chapters/chapter-2-lesson.html#c2-db", "page": 60,
+   "label": "DB"
+  }
+ },
+ {
+  "origin": "gen",
+  "type": "mcq",
+  "question": "أي دالة بترجّع الفائدة المستحقة لورقة مالية بيتم سداد فائدة دورية عنها؟",
+  "options": [
+   "ACCRINT",
+   "COUPDAYBS",
+   "CUMIPMT",
+   "NPV"
+  ],
+  "answerIndex": 0,
+  "explanation": "ACCRINT = الفائدة المستحقة لورقة مالية. أما COUPDAYBS فبترجّع عدد الأيام من بداية فترة القسيمة للتسوية.",
+  "ref": {
+   "url": "chapters/chapter-2-lesson.html#c2-accrint", "page": 56,
+   "label": "ACCRINT"
+  }
+ },
+ {
+  "origin": "gen",
+  "type": "mcq",
+  "question": "دالة COUPDAYBS بترجّع:",
+  "options": [
+   "عدد الأيام من بداية فترة القسيمة حتى تاريخ التسوية",
+   "عدد الأيام من التسوية حتى الاستحقاق",
+   "تاريخ أول فائدة",
+   "قيمة القسيمة"
+  ],
+  "answerIndex": 0,
+  "explanation": "COUPDAYBS(settlement;maturity;frequency;[basis]) ← الأيام من بداية فترة القسيمة لتاريخ التسوية. بمثال الكتاب طلعت 71 يوم.",
+  "ref": {
+   "url": "chapters/chapter-2-lesson.html#c2-coupdaybs", "page": 56,
+   "label": "COUPDAYBS"
+  }
+ },
+ {
+  "origin": "gen",
+  "type": "mcq",
+  "question": "بدوال ACCRINT وCOUPDAYBS، شو معنى frequency = 2؟",
+  "options": [
+   "مدفوعات سنوية",
+   "مدفوعات نصف سنوية",
+   "مدفوعات ربع سنوية",
+   "مدفوعات شهرية"
+  ],
+  "answerIndex": 1,
+  "explanation": "frequency: 1 سنوية، 2 نصف سنوية، 4 ربع سنوية.",
+  "ref": {
+   "url": "chapters/chapter-2-lesson.html#c2-accrint", "page": 56,
+   "label": "ACCRINT"
   }
  }
 ];

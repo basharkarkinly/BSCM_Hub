@@ -906,8 +906,25 @@ const CH4_POOL = [
   ],
   "answerIndex": 0,
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#classified",
+   "url": "chapters/chapter-4-lesson.html#classified", "page": 282,
    "label": "الميزانية المبوّبة"
+  }
+ },
+ {
+  "origin": "gen",
+  "type": "mcq",
+  "question": "رأس المال أول المدة 700,000، صافي الربح 750,000، المسحوبات 300,000. رأس المال بعد الإقفال:",
+  "options": [
+   "1,150,000",
+   "1,450,000",
+   "1,750,000",
+   "450,000"
+  ],
+  "answerIndex": 0,
+  "explanation": "700,000 + 750,000 − 300,000 = 1,150,000. الحسابات المؤقتة بتنقفل برأس المال.",
+  "ref": {
+   "url": "chapters/chapter-4-lesson.html#closing", "page": 244,
+   "label": "إقفال الدفاتر"
   }
  }
 ];

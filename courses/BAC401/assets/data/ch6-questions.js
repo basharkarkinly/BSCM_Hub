@@ -743,5 +743,33 @@ const CH6_POOL = [
    "url": "chapters/chapter-6-lesson.html#dealing", "page": 378,
    "label": "طرق التصرف بورقة القبض"
   }
+ },
+ {
+  "origin": "gen",
+  "type": "mcq",
+  "question": "تاجر عطى مورّدو كمبيالة عندو (مسحوبة على زبون) ليسدّ دين إلو. هالتصرف اسمو:",
+  "options": [
+   "التظهير",
+   "الخصم",
+   "التجديد",
+   "التحصيل"
+  ],
+  "answerIndex": 0,
+  "explanation": "التظهير: تحويل ملكية الورقة لدائن عندنا سداداً لدين، بالكتابة على ضهرها.",
+  "ref": {
+   "url": "chapters/chapter-6-lesson.html#dealing", "page": 422,
+   "label": "التعامل بورقة القبض"
+  }
+ },
+ {
+  "origin": "gen",
+  "type": "tf",
+  "question": "بالكمبيالة المدين هو يلي بيكتبها وبيوقّعها كساحب.",
+  "answer": false,
+  "explanation": "بالكمبيالة الساحب هو الدائن (البائع)، والمدين هو المسحوب عليه وبيوقّع بالقبول. أما بالسند الأذني المدين هو يلي بيكتب.",
+  "ref": {
+   "url": "chapters/chapter-6-lesson.html#parties", "page": 379,
+   "label": "أطراف الأوراق"
+  }
  }
 ];

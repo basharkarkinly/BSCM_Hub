@@ -13,7 +13,7 @@ const CH2_POOL = [
   "answerIndex": 0,
   "explanation": "<b>تحقق الإيراد</b>: منعترف بالإيراد بالفترة اللي <b>انقدّمت فيها الخدمة</b>، حتى لو ما قبضنا. (ب) مبدأ المقابلة، (ج) فرض الدورية.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#example",
+   "url": "chapters/chapter-2-lesson.html#example", "page": 119,
    "label": "مثال الريادة للدعاية والإعلان"
   }
  },
@@ -30,7 +30,7 @@ const CH2_POOL = [
   "answerIndex": 2,
   "explanation": "فرض الدورية = تقسيم عمر المشروع لفترات محددة (عادةً 12 شهر) لنقدر نقارن.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#example",
+   "url": "chapters/chapter-2-lesson.html#example", "page": 119,
    "label": "مثال الريادة للدعاية والإعلان"
   }
  },
@@ -612,7 +612,7 @@ const CH2_POOL = [
   "answer": true,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#rules",
+   "url": "chapters/chapter-2-lesson.html#rules", "page": 96,
    "label": "قواعد المدين والدائن"
   }
  },
@@ -822,7 +822,7 @@ const CH2_POOL = [
   "answerIndex": 0,
   "explanation": "أصل زاد (مدين) والتزام زاد (دائن).",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#journal",
+   "url": "chapters/chapter-2-lesson.html#journal", "page": 102,
    "label": "دفتر اليومية"
   }
  },
@@ -1006,6 +1006,23 @@ const CH2_POOL = [
   "ref": {
    "url": "chapters/chapter-2-lesson.html#journal", "page": 105,
    "label": "دفتر اليومية"
+  }
+ },
+ {
+  "origin": "gen",
+  "type": "mcq",
+  "question": "صاحب محل قبض 80,000 أجرة تصليح. القيد الصحيح:",
+  "options": [
+   "من ح/ النقدية إلى ح/ إيراد الصيانة",
+   "من ح/ إيراد الصيانة إلى ح/ النقدية",
+   "من ح/ النقدية إلى ح/ رأس المال",
+   "من ح/ المدينين إلى ح/ النقدية"
+  ],
+  "answerIndex": 0,
+  "explanation": "النقدية أصل زاد ← مدين، والإيراد بيزيد بالدائن.",
+  "ref": {
+   "url": "chapters/chapter-2-lesson.html#rules", "page": 96,
+   "label": "قواعد المدين والدائن"
   }
  }
 ];

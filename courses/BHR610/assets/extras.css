@@ -74,3 +74,5 @@
 .chapter-intro-box h4{ margin:0 0 10px; font-size:.95rem; color:var(--teal-dark); }
 .chapter-intro-box ul{ margin:0; padding-inline-start:20px; }
 .chapter-intro-box li{ margin-bottom:5px; font-size:.92rem; }
+.idea-ex{ background:#FFF8EE; border:1px solid #F3D9B1; border-right:5px solid #8B5A2B; border-radius:12px; padding:10px 14px; margin:10px 0; line-height:1.95; }
+b.ltr, .ltr{ direction:ltr; unicode-bidi:isolate; display:inline-block; }

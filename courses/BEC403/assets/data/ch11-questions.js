@@ -37,5 +37,39 @@ const CH11_POOL = [
  {"origin": "gen", "type": "tf", "question": "النمو الاقتصادي مصطلح كيفي، والتنمية الاقتصادية مصطلح كمي.", "answer": false, "explanation": "العكس: النمو <b>كمي</b> والتنمية <b>كيفية</b>.", "ref": {"url": "chapters/chapter-11-lesson.html#growth", "page": 339, "label": "النمو والتنمية"}},
  {"origin": "gen", "type": "tf", "question": "التنمية الاقتصادية أشمل من النمو الاقتصادي.", "answer": true, "explanation": "النمو جزء منها.", "ref": {"url": "chapters/chapter-11-lesson.html#growth", "page": 339, "label": "النمو والتنمية"}},
  {"origin": "gen", "type": "mcq", "question": "التنمية التي تلبي حاجات الجيل الحالي مع مراعاة حق الأجيال القادمة:", "options": ["النمو المخطط", "التنمية المستدامة", "النمو العابر", "التنمية البشرية"], "answerIndex": 1, "explanation": "حسب المقرر.", "ref": {"url": "chapters/chapter-11-lesson.html#growth", "page": 341, "label": "النمو والتنمية"}},
- {"origin": "gen", "type": "mcq", "question": "قوة العمل 2.5 مليون والعاطلون 200 ألف. معدل البطالة:", "options": ["8.7%", "3.33%", "8%", "غير ذلك"], "answerIndex": 2, "explanation": "<div class=\"qx\"><div class=\"qx-s\"><div class=\"qx-w\"><span class=\"sol-n\">①</span>العاطلين ÷ قوة العمل</div><div class=\"m calc\">⁨<span class=\"mx\" dir=\"ltr\">0.2 ÷ 2.5 × 100 = 8</span>⁩</div></div><div class=\"qx-trap\">❌ <b>الغلطة الشائعة:</b> تقسم على السكان أو على المشتغلين <span class=\"mx\" dir=\"ltr\">(8.7%)</span>.</div></div>", "ref": {"url": "chapters/chapter-11-lesson.html#unemp", "page": 331, "label": "البطالة"}}
+ {"origin": "gen", "type": "mcq", "question": "قوة العمل 2.5 مليون والعاطلون 200 ألف. معدل البطالة:", "options": ["8.7%", "3.33%", "8%", "غير ذلك"], "answerIndex": 2, "explanation": "<div class=\"qx\"><div class=\"qx-s\"><div class=\"qx-w\"><span class=\"sol-n\">①</span>العاطلين ÷ قوة العمل</div><div class=\"m calc\">⁨<span class=\"mx\" dir=\"ltr\">0.2 ÷ 2.5 × 100 = 8</span>⁩</div></div><div class=\"qx-trap\">❌ <b>الغلطة الشائعة:</b> تقسم على السكان أو على المشتغلين <span class=\"mx\" dir=\"ltr\">(8.7%)</span>.</div></div>", "ref": {"url": "chapters/chapter-11-lesson.html#unemp", "page": 331, "label": "البطالة"}},
+ {
+  "origin": "gen",
+  "type": "mcq",
+  "question": "الرقم القياسي لأسعار المستهلك انتقل من 120 لـ132. معدل التضخم:",
+  "options": [
+   "10%",
+   "12%",
+   "9.1%",
+   "32%"
+  ],
+  "answerIndex": 0,
+  "explanation": "(132 − 120) ÷ 120 × 100 = 10%.",
+  "ref": {
+   "url": "chapters/chapter-11-lesson.html#inf-measure", "page": 321,
+   "label": "قياس التضخم"
+  }
+ },
+ {
+  "origin": "gen",
+  "type": "mcq",
+  "question": "الحكومة حطت سقف لأسعار السلع الأساسية، والناس معها نقود بس في طوابير ونقص بالرفوف. نوع التضخم:",
+  "options": [
+   "المكبوت",
+   "الطليق",
+   "الكامن",
+   "الجامح"
+  ],
+  "answerIndex": 0,
+  "explanation": "التضخم المكبوت: الحكومة بتتدخل بجهاز الأسعار (متل الحد الأعلى للأسعار).",
+  "ref": {
+   "url": "chapters/chapter-11-lesson.html#inf-types", "page": 319,
+   "label": "أنواع التضخم"
+  }
+ }
 ];

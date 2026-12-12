@@ -338,3 +338,7 @@ table.memo td.n{ direction:ltr; text-align:left; }
 .be-svg{ width:100%; max-width:560px; display:block; margin:8px auto 0; direction:ltr; }
 .be-legend{ display:flex; gap:14px; justify-content:center; flex-wrap:wrap; font-size:.8rem; color:var(--muted); margin:2px 0 8px; }
 .be-legend i{ display:inline-block; width:14px; height:4px; border-radius:2px; vertical-align:middle; margin-left:4px; }
+
+/* أمثلة الأفكار (مثال مباشر لكل فكرة) */
+.idea-ex{background:#FFF8EE;border:1px solid #F3D9B1;border-right:5px solid #8B5A2B;border-radius:12px;padding:10px 14px;margin:10px 0;line-height:1.95;}
+.idea-ex .m.calc{direction:ltr;unicode-bidi:isolate;display:inline-block;background:#fff;border-radius:8px;padding:2px 10px;margin:4px 0;white-space:nowrap;font-weight:700;}

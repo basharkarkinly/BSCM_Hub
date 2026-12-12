@@ -478,5 +478,22 @@ const CH6_POOL = [
   {book:1, "origin": "bank", "type": "tf", "question": "في حال عدم وجود رصيد لحساب اكتتابات محصّلة بالزيادة يتوجب على المساهمين سداد كامل قيمة الأقساط اللاحقة.", "answer": true, "explanation": "صح.", "ref": {"url": "chapters/chapter-6-lesson.html#subscription", "page": 195, "label": "الاكتتاب"}},
   {book:2, "origin": "bank", "type": "tf", "question": "لا يمكن استخدام رصيد حساب اكتتابات محصّلة بالزيادة لسداد الأقساط اللاحقة.", "answer": false, "explanation": "خطأ: فيك تستخدمه لسداد الأقساط اللاحقة.", "ref": {"url": "chapters/chapter-6-lesson.html#subscription", "page": 195, "label": "الاكتتاب"}},
   {book:3, "origin": "bank", "type": "tf", "question": "يتم إقفال جميع الحسابات التي يتم فتحها عند تأسيس الشركة المساهمة بما فيها حساب البنك.", "answer": false, "explanation": "خطأ: حساب البنك ما بينقفل، بيضل رصيده بالميزانية.", "ref": {"url": "chapters/chapter-6-lesson.html#issuance", "page": 196, "label": "إصدار الأسهم"}},
-  {book:4, "origin": "bank", "type": "tf", "question": "يمكن للشركة المساهمة متابعة التأسيس في حال تم الاكتتاب بأقل من الأسهم المُصدرة.", "answer": true, "explanation": "صح حسب المقرر.", "ref": {"url": "chapters/chapter-6-lesson.html#subscription", "page": 200, "label": "الاكتتاب"}}
+  {book:4, "origin": "bank", "type": "tf", "question": "يمكن للشركة المساهمة متابعة التأسيس في حال تم الاكتتاب بأقل من الأسهم المُصدرة.", "answer": true, "explanation": "صح حسب المقرر.", "ref": {"url": "chapters/chapter-6-lesson.html#subscription", "page": 200, "label": "الاكتتاب"}},
+ {
+  "origin": "gen",
+  "type": "mcq",
+  "question": "سهم مكتوب عليه اسم صاحبو، ومدفوع كاش، وإلو أولوية بالأرباح. وصفو:",
+  "options": [
+   "إسمي، نقدي، ممتاز",
+   "لحاملو، نقدي، عادي",
+   "إسمي، عيني، عادي",
+   "لحاملو، عيني، ممتاز"
+  ],
+  "answerIndex": 0,
+  "explanation": "نفس السهم بيتوصف من 3 زوايا: الملكية (إسمي)، السداد (نقدي)، الحقوق (ممتاز).",
+  "ref": {
+   "url": "chapters/chapter-6-lesson.html#shares", "page": 189,
+   "label": "أنواع الأسهم"
+  }
+ }
 ];

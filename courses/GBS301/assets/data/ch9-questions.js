@@ -698,5 +698,39 @@ const CH9_POOL = [
    "url": "chapters/chapter-9-lesson.html#exam-types",
    "label": "أنواع الامتحانات"
   }
+ },
+ {
+  "origin": "gen",
+  "type": "mcq",
+  "question": "اختبار تحديد مستوى الإنكليزي أول الفصل ليكتشف نقاط قوة وضعف الطالب نوعو:",
+  "options": [
+   "تشخيصي",
+   "تجميعي",
+   "تقويمي",
+   "تكيّفي"
+  ],
+  "answerIndex": 0,
+  "explanation": "التشخيصي هدفو اكتشاف معارف المتعلم ونقاط ضعفو وقوتو.",
+  "ref": {
+   "url": "chapters/chapter-9-lesson.html#exam-types", "page": 185,
+   "label": "أنواع الامتحانات"
+  }
+ },
+ {
+  "origin": "gen",
+  "type": "mcq",
+  "question": "طالب بكالوريا مو من الجامعة دخل عالمنصة يجرب امتحان تجريبي. هو:",
+  "options": [
+   "متعلم خارجي",
+   "متعلم داخلي",
+   "مدرّس",
+   "مدير نظام"
+  ],
+  "answerIndex": 0,
+  "explanation": "الخارجي ما بينتمي للمؤسسة بس مسموحلو يقيّم حالو بامتحانات تجريبية.",
+  "ref": {
+   "url": "chapters/chapter-9-lesson.html#users-groups", "page": 177,
+   "label": "المستخدمين والمجموعات"
+  }
  }
 ];

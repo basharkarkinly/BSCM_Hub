@@ -741,5 +741,39 @@ const CH7_POOL = [
    "url": "chapters/chapter-7-lesson.html#consist", "page": 128,
    "label": "توافق الجملة والحل بالتحويلات الأولية"
   }
+ },
+ {
+  "origin": "gen",
+  "type": "mcq",
+  "question": "رتبة المصفوفة \\(\\begin{bmatrix}1&2\\\\2&4\\end{bmatrix}\\):",
+  "options": [
+   "1",
+   "2",
+   "0",
+   "4"
+  ],
+  "answerIndex": 0,
+  "explanation": "المعين \\(1\\cdot4-2\\cdot2=0\\)، فالرتبة أقل من 2، وفي عنصر غير معدوم فالرتبة 1.",
+  "ref": {
+   "url": "chapters/chapter-7-lesson.html#rank", "page": 120,
+   "label": "رتبة المصفوفة"
+  }
+ },
+ {
+  "origin": "gen",
+  "type": "mcq",
+  "question": "جملة فيها \\(r(A)=r(A|B)=1\\) وعدد المجاهيل 2. الجملة:",
+  "options": [
+   "متوافقة بحلول لا نهائية",
+   "متوافقة بحل وحيد",
+   "مستحيلة الحل",
+   "ما منقدر نحكم"
+  ],
+  "answerIndex": 0,
+  "explanation": "\\(r(A)=r(A|B)=r\\lt n\\) ← متوافقة، حلول لا نهائية بـ\\(n-r=1\\) مجهول اختياري.",
+  "ref": {
+   "url": "chapters/chapter-7-lesson.html#consist", "page": 128,
+   "label": "توافق الجملة"
+  }
  }
 ];

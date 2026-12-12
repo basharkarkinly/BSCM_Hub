@@ -1955,5 +1955,237 @@ const CH2_POOL = [
    "url": "chapters/chapter-2-lesson.html#c2-accrint", "page": 56,
    "label": "ACCRINT"
   }
+ },
+ {
+  "origin": "gen",
+  "type": "mcq",
+  "question": "بالخلايا A1:A4 عندنا: 5، 15، «علي»، TRUE. شو ناتج =COUNT(A1:A4)؟",
+  "options": [
+   "2",
+   "3",
+   "4",
+   "1"
+  ],
+  "answerIndex": 0,
+  "explanation": "COUNT بتعدّ الخلايا يلي فيها أرقام بس: 5 و15 ← 2. أما COUNTA فكانت رح تعطي 4.",
+  "ref": {
+   "url": "chapters/chapter-2-lesson.html#c2-stat-functions",
+   "label": "الدوال الإحصائية"
+  }
+ },
+ {
+  "origin": "gen",
+  "type": "mcq",
+  "question": "بنفس الخلايا (5، 15، «علي»، TRUE)، شو ناتج =AVERAGEA(A1:A4)؟",
+  "options": [
+   "10",
+   "5.25",
+   "7",
+   "21"
+  ],
+  "answerIndex": 1,
+  "explanation": "AVERAGEA بتحسب النص 0 وTRUE = 1: (5+15+0+1)/4 = 21/4 = 5.25. أما AVERAGE فكانت 10.",
+  "ref": {
+   "url": "chapters/chapter-2-lesson.html#c2-stat-functions",
+   "label": "الدوال الإحصائية"
+  }
+ },
+ {
+  "origin": "gen",
+  "type": "mcq",
+  "question": "شو ناتج الصيغة =4+6/2^1 بـ Excel؟",
+  "options": [
+   "5",
+   "7",
+   "10",
+   "8"
+  ],
+  "answerIndex": 1,
+  "explanation": "الرفع أول: 2^1 = 2، بعدين القسمة: 6/2 = 3، وآخر شي الجمع: 4+3 = 7.",
+  "ref": {
+   "url": "chapters/chapter-2-lesson.html#c2-order-ops", "page": 80,
+   "label": "ترتيب العمليات"
+  }
+ },
+ {
+  "origin": "gen",
+  "type": "mcq",
+  "question": "بنطاق معايير التصفية المتقدمة، كتبنا «محمد» تحت الاسم و«>10» تحت سنوات الدراسة بنفس السطر. المعنى:",
+  "options": [
+   "محمد و سنوات دراسته أكثر من 10",
+   "محمد أو سنوات دراسته أكثر من 10",
+   "كل الموظفين",
+   "محمد فقط بغض النظر عن الدراسة"
+  ],
+  "answerIndex": 0,
+  "explanation": "المعايير بنفس السطر مرتبطة بـ AND، وبأسطر مختلفة مرتبطة بـ OR.",
+  "ref": {
+   "url": "chapters/chapter-2-lesson.html#c2-adv-filter", "page": 77,
+   "label": "التصفية المتقدمة"
+  }
+ },
+ {
+  "origin": "gen",
+  "type": "tf",
+  "question": "بنطاق معايير التصفية المتقدمة، إذا كتبنا «محمد» و«سمية» تحت عمود الاسم بسطرين مختلفين، بتظهر سجلات محمد أو سمية.",
+  "answer": true,
+  "explanation": "صح: الأسطر المختلفة = OR.",
+  "ref": {
+   "url": "chapters/chapter-2-lesson.html#c2-adv-filter", "page": 77,
+   "label": "التصفية المتقدمة"
+  }
+ },
+ {
+  "origin": "gen",
+  "type": "mcq",
+  "question": "قبل ما نضيف إجمالي فرعي للرواتب حسب مجال الوظيفة، شو أول خطوة؟",
+  "options": [
+   "فرز البيانات حسب مجال الوظيفة",
+   "تصفية البيانات",
+   "إنشاء جدول محوري",
+   "تجميد الصف العلوي"
+  ],
+  "answerIndex": 0,
+  "explanation": "لازم نفرز حسب عمود التصنيف أول، لحتى تتجمع كل مجموعة مع بعض ويحسب Excel مجموع كل وحدة.",
+  "ref": {
+   "url": "chapters/chapter-2-lesson.html#c2-subtotal-ex", "page": 84,
+   "label": "المجاميع الفرعية"
+  }
+ },
+ {
+  "origin": "gen",
+  "type": "mcq",
+  "question": "بدالة SUBTOTAL، أي رقم دالة بيحسب المجموع ويتجاهل الأسطر المخفية؟",
+  "options": [
+   "9",
+   "109",
+   "1",
+   "101"
+  ],
+  "answerIndex": 1,
+  "explanation": "9 = SUM مع المخفي، و109 = SUM بيتجاهل المخفي (الرقم + 100). و101 = AVERAGE بيتجاهل المخفي.",
+  "ref": {
+   "url": "chapters/chapter-2-lesson.html#c2-subtotal-ex", "page": 84,
+   "label": "المجاميع الفرعية"
+  }
+ },
+ {
+  "origin": "gen",
+  "type": "mcq",
+  "question": "بجدول محوري لمبيعات شركة، حطينا «المنطقة» بعوامل التصفية، و«تصنيف العميل» بالصفوف، و«الصناعة» بالأعمدة. وين منحط «المبيعات»؟",
+  "options": [
+   "القيم",
+   "الصفوف",
+   "الأعمدة",
+   "عوامل التصفية"
+  ],
+  "answerIndex": 0,
+  "explanation": "الحقل الكمي (المبيعات) بينحط بمنطقة القيم ليطلع «مجموع من المبيعات» بكل تقاطع.",
+  "ref": {
+   "url": "chapters/chapter-2-lesson.html#c2-pivot", "page": 87,
+   "label": "الجداول المحورية"
+  }
+ },
+ {
+  "origin": "gen",
+  "type": "mcq",
+  "question": "خط اتجاه خطي أعطى R² = 0.85 وخط كثير حدود أعطى R² = 0.98 لنفس البيانات. شو منستنتج؟",
+  "options": [
+   "كثير الحدود أنسب لأنو R² أقرب للواحد",
+   "الخطي أنسب لأنو أبسط",
+   "ما منعتمد على ولا واحد",
+   "الاتنين متساويين"
+  ],
+  "answerIndex": 0,
+  "explanation": "كل ما اقترب معامل التحديد من 1 زادت اعتمادية خط الاتجاه.",
+  "ref": {
+   "url": "chapters/chapter-2-lesson.html#c2-trend",
+   "label": "خط الاتجاه"
+  }
+ },
+ {
+  "origin": "gen",
+  "type": "mcq",
+  "question": "بنموذج Solver لتعظيم ربح شركة، كميات الإنتاج من كل منتج هي:",
+  "options": [
+   "الخلايا القابلة للتغيير (متغيرات القرار)",
+   "خلية الهدف",
+   "القيود",
+   "تقرير الحساسية"
+  ],
+  "answerIndex": 0,
+  "explanation": "Solver بيغيّر كميات الإنتاج (متغيرات القرار) ليوصل لأعلى قيمة لخلية الهدف (الربح الكلي) مع احترام القيود.",
+  "ref": {
+   "url": "chapters/chapter-2-lesson.html#c2-solver", "page": 101,
+   "label": "Solver"
+  }
+ },
+ {
+  "origin": "gen",
+  "type": "mcq",
+  "question": "بتقرير الإجابة بـ Solver، القيد يلي استُهلك فيه كل المخزون المتاح حالتو:",
+  "options": [
+   "مقيّد Binding والفائض صفر",
+   "غير مقيّد والفائض صفر",
+   "مقيّد والفائض موجب",
+   "غير مقيّد والفائض سالب"
+  ],
+  "answerIndex": 0,
+  "explanation": "Slack = المتاح − المستخدم. إذا انستهلك كل المتاح فالفائض صفر والقيد مقيّد للحل.",
+  "ref": {
+   "url": "chapters/chapter-2-lesson.html#c2-solver", "page": 101,
+   "label": "Solver"
+  }
+ },
+ {
+  "origin": "gen",
+  "type": "mcq",
+  "question": "بمعيار الواقعية (هورويز) وα = 0.6، بديل عائدو 1,000,000 بالطلب الجيد و−200,000 بالسيئ. شو متوسطو المرجح؟",
+  "options": [
+   "520,000",
+   "400,000",
+   "680,000",
+   "800,000"
+  ],
+  "answerIndex": 0,
+  "explanation": "0.6 × 1,000,000 + 0.4 × (−200,000) = 600,000 − 80,000 = 520,000.",
+  "ref": {
+   "url": "chapters/chapter-2-lesson.html#ex-hurwicz", "page": 109,
+   "label": "معيار الواقعية"
+  }
+ },
+ {
+  "origin": "gen",
+  "type": "mcq",
+  "question": "Excel بيعتبر حسب الكتاب:",
+  "options": [
+   "نظام دعم قرار عام الاستخدام وبواجهة عربية",
+   "أداة إدارة مشروع مباشرة متل MS Project",
+   "نظام تشغيل",
+   "لغة استعلام"
+  ],
+  "answerIndex": 0,
+  "explanation": "بسبب استخدامه بالحل الأمثل والإحصاء وإدارة المشروع وقواعد البيانات والتمويل، بيعتبر نظام دعم قرار عام الاستخدام.",
+  "ref": {
+   "url": "chapters/chapter-2-lesson.html#c2-importance",
+   "label": "أهمية Excel"
+  }
+ },
+ {
+  "origin": "gen",
+  "type": "mcq",
+  "question": "أول برنامج جداول بيانات إلكترونية (1978) هو:",
+  "options": [
+   "VisiCalc",
+   "Lotus 1-2-3",
+   "Excel",
+   "Quattro Pro"
+  ],
+  "answerIndex": 0,
+  "explanation": "VisiCalc اخترعو Dan Bricklin وBob Frankston سنة 1978 وظهر مع Apple II.",
+  "ref": {
+   "url": "chapters/chapter-2-lesson.html#c2-history",
+   "label": "لمحة تاريخية"
+  }
  }
 ];

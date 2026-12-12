@@ -528,5 +528,22 @@ const CH11_POOL = [
    "url": "chapters/chapter-11-lesson.html#select", "page": 287,
    "label": "اختيار البنية الصحيحة"
   }
+ },
+ {
+  "origin": "gen",
+  "type": "mcq",
+  "question": "موظف بفريق مشروع عندو رئيسين: رئيس قسمو ومدير المشروع. البنية التنظيمية:",
+  "options": [
+   "المصفوفية",
+   "الوظيفية",
+   "بالمشاريع",
+   "الشبكية"
+  ],
+  "answerIndex": 0,
+  "explanation": "بالمصفوفية في تقارير مزدوجة: رئيس القسم ومدير المشروع، والفريق من عدة أقسام.",
+  "ref": {
+   "url": "chapters/chapter-11-lesson.html#compare", "page": 287,
+   "label": "المقارنة بين البنى"
+  }
  }
 ];

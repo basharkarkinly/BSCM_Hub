@@ -656,5 +656,33 @@ const CH5_POOL = [
    "url": "chapters/chapter-5-lesson.html#patrimony", "page": 153,
    "label": "الذمة المالية المستقلة ونتائجها"
   }
+ },
+ {
+  "origin": "gen",
+  "type": "mcq",
+  "question": "شريك قدّم محلّو للشركة بالتمليك. حصتو حصة:",
+  "options": [
+   "عينية بتخضع لأحكام البيع",
+   "عينية بتخضع لأحكام الإيجار",
+   "نقدية",
+   "عمل فني"
+  ],
+  "answerIndex": 0,
+  "explanation": "الحصة العينية للتمليك بتخضع لأحكام البيع، وللانتفاع بتخضع لأحكام الإيجار.",
+  "ref": {
+   "url": "chapters/chapter-5-lesson.html#special", "page": 124,
+   "label": "الأركان الخاصة"
+  }
+ },
+ {
+  "origin": "gen",
+  "type": "tf",
+  "question": "مدين للشركة بيقدر يعمل مقاصة مع دين إلو على شريك متضامن فيها.",
+  "answer": false,
+  "explanation": "ذمة الشركة مستقلة عن ذمم الشركاء، فالمقاصة مستحيلة ولو الشريك متضامن.",
+  "ref": {
+   "url": "chapters/chapter-5-lesson.html#patrimony", "page": 152,
+   "label": "الذمة المالية المستقلة"
+  }
  }
 ];

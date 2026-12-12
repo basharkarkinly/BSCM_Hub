@@ -195,3 +195,7 @@ details.sol-v2 .sol-step .m{ margin-top:4px; padding:4px 0; overflow-x:auto; ove
 
 /* علاقة بالكلمات (متل «الأول + 1 = الثالث + السادس»): سطر عربي معزول، والإشارات بمكانها بين الكلمات */
 .wq{ unicode-bidi:isolate; direction:rtl; display:inline-block; word-spacing:.15em; background:#F5F7FB; border-radius:8px; padding:1px 8px; }
+
+/* أمثلة الأفكار (مثال مباشر لكل فكرة) */
+.idea-ex{background:#FFF8EE;border:1px solid #F3D9B1;border-right:5px solid #8B5A2B;border-radius:12px;padding:10px 14px;margin:10px 0;line-height:1.95;}
+.idea-ex mjx-container[display="true"]{margin:6px 0 !important;}

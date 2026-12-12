@@ -658,5 +658,22 @@ const CH12_POOL = [
    "url": "chapters/chapter-12-lesson.html#promotion", "page": 258,
    "label": "تنشيط المبيعات"
   }
+ },
+ {
+  "origin": "gen",
+  "type": "mcq",
+  "question": "شركة أعطت تجار الجملة حسومات ليدفعوا المنتج للدكاكين، والدكاكين للمستهلك. هاي استراتيجية:",
+  "options": [
+   "الدفع Push",
+   "السحب Pull",
+   "التسويق المباشر",
+   "العلاقات العامة"
+  ],
+  "answerIndex": 0,
+  "explanation": "بالدفع كل عضو بالقناة بيوجّه الترويج للوسيط يلي بعدو. بالسحب الترويج بيروح للمستهلك ليطلب المنتج بنفسو.",
+  "ref": {
+   "url": "chapters/chapter-12-lesson.html#design", "page": 261,
+   "label": "تصميم المزيج"
+  }
  }
 ];

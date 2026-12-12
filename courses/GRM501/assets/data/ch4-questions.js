@@ -559,5 +559,22 @@ const CH4_POOL = [
    "url": "chapters/chapter-4-lesson.html#design-types", "page": 73,
    "label": "أنواع تصميم البحث"
   }
+ },
+ {
+  "origin": "gen",
+  "type": "mcq",
+  "question": "مطعم غيّر الطباخ بس (نفس المنيو والأسعار) وقاس عدد الطلبات ليتأكد إنو الطعمة سبب نقص الزبائن. التصميم:",
+  "options": [
+   "سببي",
+   "وصفي",
+   "استكشافي",
+   "مقطعي"
+  ],
+  "answerIndex": 0,
+  "explanation": "البحث السببي بيتحكم بالمتغير المسبب وبيقيس أثرو على التابع مع ضبط الباقي.",
+  "ref": {
+   "url": "chapters/chapter-4-lesson.html#causal", "page": 80,
+   "label": "البحوث السببية"
+  }
  }
 ];

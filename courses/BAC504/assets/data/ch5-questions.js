@@ -452,5 +452,22 @@ const CH5_POOL = [
   {book:5, "origin": "bank", "type": "tf", "question": "إذا كانت نتيجة التصفية خسارة تتعدى حقوق أحد الشركاء وكان معسراً، يتوجب عليه سداد الرصيد المدين لحصته من أمواله الخاصة.", "answer": false, "explanation": "خطأ: هاد حكم الشريك الموسر. المعسر ما بيقدر يدفع، فرصيده المدين بيتوزع على الباقين.", "ref": {"url": "chapters/chapter-5-lesson.html#liquidation", "page": 172, "label": "حساب التصفية"}},
   {book:6, "origin": "bank", "type": "tf", "question": "إذا كانت نتيجة التصفية خسارة تتعدى حقوق أحد الشركاء وكان موسراً، يتوجب عليه سداد الرصيد المدين لحصته من أمواله الخاصة حتى يتمكن المصفي من سداد باقي حقوق الشركاء.", "answer": true, "explanation": "صح.", "ref": {"url": "chapters/chapter-5-lesson.html#liquidation", "page": 172, "label": "حساب التصفية"}},
   {book:7, "origin": "bank", "type": "tf", "question": "إذا كانت نتيجة التصفية خسارة تتعدى حقوق أحد الشركاء وكان معسراً، يتم توزيع الرصيد المدين لحصته على الشركاء الباقين بنسبة توزيع الأرباح والخسائر.", "answer": true, "explanation": "صح.", "ref": {"url": "chapters/chapter-5-lesson.html#liquidation", "page": 172, "label": "حساب التصفية"}},
-  {book:8, "origin": "bank", "type": "tf", "question": "تعتبر نتيجة التصفية ربحاً إذا كانت النقدية المتبقية بعد تحصيل الديون وبيع الأصول وسداد الالتزامات أكبر من حقوق الشركاء.", "answer": true, "explanation": "صح.", "ref": {"url": "chapters/chapter-5-lesson.html#liquidation", "page": 165, "label": "حساب التصفية"}}
+  {book:8, "origin": "bank", "type": "tf", "question": "تعتبر نتيجة التصفية ربحاً إذا كانت النقدية المتبقية بعد تحصيل الديون وبيع الأصول وسداد الالتزامات أكبر من حقوق الشركاء.", "answer": true, "explanation": "صح.", "ref": {"url": "chapters/chapter-5-lesson.html#liquidation", "page": 165, "label": "حساب التصفية"}},
+ {
+  "origin": "gen",
+  "type": "mcq",
+  "question": "عند التصفية، أي التزام بينسدّ آخر شي؟",
+  "options": [
+   "قروض الشركاء يلي مو من حصصهم برأس المال",
+   "المبالغ المستحقة للعاملين",
+   "المستحق للخزينة العامة",
+   "ديون الشركة للغير"
+  ],
+  "answerIndex": 0,
+  "explanation": "الترتيب: نفقات التصفية، الخزينة، العاملين، ديون الغير، وآخر شي قروض الشركاء لأنو الشريك مالك.",
+  "ref": {
+   "url": "chapters/chapter-5-lesson.html#priority", "page": 148,
+   "label": "أولوية السداد"
+  }
+ }
 ];

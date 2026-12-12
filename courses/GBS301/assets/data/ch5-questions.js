@@ -549,5 +549,39 @@ const CH5_POOL = [
    "url": "chapters/chapter-5-lesson.html#tips", "page": 88,
    "label": "نصائح تنظيم المراسلات"
   }
+ },
+ {
+  "origin": "gen",
+  "type": "mcq",
+  "question": "ريم كتبت عنوان إيميل الدكتور بأحرف كبيرة بدل الصغيرة. شو بيصير؟",
+  "options": [
+   "الرسالة بتوصل عادي",
+   "ما بتوصل",
+   "بتوصل بس بلا مرفقات",
+   "بتروح عالـSpam أكيد"
+  ],
+  "answerIndex": 0,
+  "explanation": "عناوين الإيميل مو حساسة لحالة الأحرف، أما كلمة السر فحساسة.",
+  "ref": {
+   "url": "chapters/chapter-5-lesson.html#address", "page": 82,
+   "label": "عنوان البريد الإلكتروني"
+  }
+ },
+ {
+  "origin": "gen",
+  "type": "mcq",
+  "question": "دكتور بدو يبعت رسالة لـ 200 طالب بلا ما يعرفوا عناوين بعض. وين بيحط عناوينن؟",
+  "options": [
+   "BCC",
+   "CC",
+   "To",
+   "Reply All"
+  ],
+  "answerIndex": 0,
+  "explanation": "BCC بالرسائل يلي ما بدها رد جماعي لتحمي العناوين.",
+  "ref": {
+   "url": "chapters/chapter-5-lesson.html#tips", "page": 88,
+   "label": "تنظيم المراسلات"
+  }
  }
 ];

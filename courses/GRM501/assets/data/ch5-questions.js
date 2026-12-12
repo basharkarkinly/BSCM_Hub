@@ -562,5 +562,22 @@ const CH5_POOL = [
    "url": "chapters/chapter-5-lesson.html#qual-compare", "page": 112,
    "label": "مقارنة الأساليب النوعية"
   }
+ },
+ {
+  "origin": "gen",
+  "type": "mcq",
+  "question": "«لما بقلّك اسم المطعم، شو أول كلمة بتخطر ببالك؟» أسلوب:",
+  "options": [
+   "الارتباطات الذهنية",
+   "الإكمال",
+   "الإنشائي",
+   "المقابلة المعمقة"
+  ],
+  "answerIndex": 0,
+  "explanation": "بالارتباطات الذهنية بيُعرض مؤثر أو كلمة ويُسأل عن أول شي بيخطر.",
+  "ref": {
+   "url": "chapters/chapter-5-lesson.html#projective", "page": 112,
+   "label": "الأساليب الإسقاطية"
+  }
  }
 ];

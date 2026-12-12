@@ -569,5 +569,39 @@ const CH4_POOL = [
    "url": "chapters/chapter-4-lesson.html#powerpoint", "page": 76,
    "label": "برنامج PowerPoint"
   }
+ },
+ {
+  "origin": "gen",
+  "type": "mcq",
+  "question": "عرض مدتو 10 دقايق. حسب النصائح، كم نقطة أساسية منقسم المحتوى؟",
+  "options": [
+   "تلات أو أربع نقاط",
+   "نقطة وحدة",
+   "عشر نقاط",
+   "حسب عدد الشرائح"
+  ],
+  "answerIndex": 0,
+  "explanation": "تقسيم المحتوى لتلات أو أربع نقاط أساسية.",
+  "ref": {
+   "url": "chapters/chapter-4-lesson.html#tips", "page": 73,
+   "label": "نصائح لعرض ناجح"
+  }
+ },
+ {
+  "origin": "gen",
+  "type": "mcq",
+  "question": "طالبة حطّت صور ضخمة فصار ملف العرض 300 MB وعلّق بالعرض. هالغلطة اسمها:",
+  "options": [
+   "حجم الملف الزائد",
+   "الشكل قبل المحتوى",
+   "إفراط بالحركة",
+   "معلومات كتير"
+  ],
+  "answerIndex": 0,
+  "explanation": "حجم الملف الزائد بيطوّل وقت الفتح وممكن يخرّب العرض.",
+  "ref": {
+   "url": "chapters/chapter-4-lesson.html#mistakes", "page": 74,
+   "label": "أخطاء تصميم العروض"
+  }
  }
 ];

@@ -31,5 +31,22 @@ const CH5_POOL = [
   {book:6, "origin": "bank", "type": "mcq", "question": "بالرجوع للسؤال السابق (المتاحة للبيع 800,000 وبضاعة آخر المدة 100,000)، تبلغ تكلفة البضاعة المباعة:", "options": ["600,000", "800,000", "700,000", "غير ذلك"], "answerIndex": 2, "explanation": "800,000 − 100,000 = 700,000.", "ref": {"url": "chapters/chapter-5-lesson.html#c5-multi", "page": 171, "label": "قائمة الدخل متعددة المراحل"}},
   {book:7, "origin": "bank", "type": "mcq", "question": "بالرجوع للسؤال السابق (صافي المبيعات 1,000,000 وتكلفة المبيعات 700,000)، يبلغ مجمل الربح:", "options": ["300,000", "800,000", "700,000", "غير ذلك"], "answerIndex": 0, "explanation": "1,000,000 − 700,000 = 300,000.", "ref": {"url": "chapters/chapter-5-lesson.html#c5-multi", "page": 171, "label": "قائمة الدخل متعددة المراحل"}},
   {book:8, "origin": "bank", "type": "mcq", "question": "بالرجوع للسؤال السابق (مدينون 200,000 ومخصص د.م.فيها 10,000)، يبلغ رصيد الديون الجيدة:", "options": ["200,000", "190,000", "210,000", "غير ذلك"], "answerIndex": 1, "explanation": "200,000 − 10,000 = 190,000.", "ref": {"url": "chapters/chapter-5-lesson.html#c5-position", "page": 148, "label": "قائمة المركز المالي"}},
-  {book:9, "origin": "bank", "type": "mcq", "question": "بالرجوع للسؤال السابق (ديون جيدة 190,000 ومخصص حسم ممنوح 5,000)، يبلغ رصيد الديون الممتازة:", "options": ["185,000", "190,000", "210,000", "غير ذلك"], "answerIndex": 0, "explanation": "190,000 − 5,000 = 185,000.", "ref": {"url": "chapters/chapter-5-lesson.html#c5-position", "page": 93, "label": "قائمة المركز المالي"}}
+  {book:9, "origin": "bank", "type": "mcq", "question": "بالرجوع للسؤال السابق (ديون جيدة 190,000 ومخصص حسم ممنوح 5,000)، يبلغ رصيد الديون الممتازة:", "options": ["185,000", "190,000", "210,000", "غير ذلك"], "answerIndex": 0, "explanation": "190,000 − 5,000 = 185,000.", "ref": {"url": "chapters/chapter-5-lesson.html#c5-position", "page": 93, "label": "قائمة المركز المالي"}},
+ {
+  "origin": "gen",
+  "type": "mcq",
+  "question": "بإقفال حساب المبيعات بنهاية الفترة، القيد:",
+  "options": [
+   "من ح/ المبيعات إلى ح/ ملخص الدخل",
+   "من ح/ ملخص الدخل إلى ح/ المبيعات",
+   "من ح/ المبيعات إلى ح/ رأس المال",
+   "من ح/ النقدية إلى ح/ المبيعات"
+  ],
+  "answerIndex": 0,
+  "explanation": "الإيرادات طبيعتها دائنة، فبإقفالها منجعلها مدينة وملخص الدخل دائن.",
+  "ref": {
+   "url": "chapters/chapter-5-lesson.html#c5-closing", "page": 177,
+   "label": "الحسابات الختامية"
+  }
+ }
 ];

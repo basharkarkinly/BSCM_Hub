@@ -495,5 +495,73 @@ const CH4_POOL = [
    "url": "chapters/chapter-4-lesson.html#emotional-contagion", "page": 153,
    "label": "عدوى العواطف"
   }
+ },
+ {
+  "origin": "gen",
+  "type": "mcq",
+  "question": "موظف اقترح فكرة، فرد زميلو «جرّبناها من قبل». هالعبارة من:",
+  "options": [
+   "عوامل قتل الأفكار",
+   "عوامل تشجيع الأفكار",
+   "سلوك المنسّق",
+   "الدعابة"
+  ],
+  "answerIndex": 0,
+  "explanation": "«لقد جرّبناها من قبل» أول عوامل قتل الأفكار بالكتاب.",
+  "ref": {
+   "url": "chapters/chapter-4-lesson.html#creativity", "page": 146,
+   "label": "عوامل قتل الأفكار"
+  }
+ },
+ {
+  "origin": "gen",
+  "type": "mcq",
+  "question": "قائد دخل متضايق وما حكى شي، بس الفريق كلو صار متوتر. هالظاهرة اسمها:",
+  "options": [
+   "عدوى العواطف",
+   "فقدان الحيلة",
+   "التنافر المقصود",
+   "التمثيلات الاجتماعية"
+  ],
+  "answerIndex": 0,
+  "explanation": "الناس بتستمد أمزجتها من القمة، وتأثير القائد بيتعدى كلامو حتى لما بيصمت.",
+  "ref": {
+   "url": "chapters/chapter-4-lesson.html#emotional-intelligence", "page": 159,
+   "label": "عدوى العواطف"
+  }
+ },
+ {
+  "origin": "gen",
+  "type": "mcq",
+  "question": "موظفة بتقول «الشكاوى كتيرة بسبب السائقين، شو بإيدي؟» وبطّلت تحاول. هاد مثال على:",
+  "options": [
+   "نظرية فقدان الحيلة",
+   "التنافر",
+   "الالتزام",
+   "التطابق"
+  ],
+  "answerIndex": 0,
+  "explanation": "فقدان الحيلة: يلي بيعتقد إنو ما بيقدر يتحكم بالهدف بيرجع فشلو لأسباب خارجة عن سيطرتو.",
+  "ref": {
+   "url": "chapters/chapter-4-lesson.html#emotional-intelligence", "page": 159,
+   "label": "نظرية فقدان الحيلة"
+  }
+ },
+ {
+  "origin": "gen",
+  "type": "mcq",
+  "question": "موظف بيشرح لزميلتو بمصطلحات تقنية معقدة بدل ما يوضّح. هالشخصية المعرقلة:",
+  "options": [
+   "المتفلسف",
+   "السيد معترض",
+   "سارق الأضواء",
+   "سيد البريد الإلكتروني"
+  ],
+  "answerIndex": 0,
+  "explanation": "المتفلسف بيضحّي بوضوح الكلام ويستعمل مصطلحات التخصص.",
+  "ref": {
+   "url": "chapters/chapter-4-lesson.html#obstructive", "page": 165,
+   "label": "الشخصيات المعرقلة"
+  }
  }
 ];

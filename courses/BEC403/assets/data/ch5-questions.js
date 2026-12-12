@@ -74,5 +74,22 @@ const CH5_POOL = [
  {"origin": "bank", "type": "mcq", "question": "<span class=\"mx\" dir=\"ltr\">I = 150 − 5i</span>، <span class=\"mx\" dir=\"ltr\">C = 50 + 0.75Y</span> ثم ارتفعت c إلى 0.80. مقدار انزياح IS عند <span class=\"mx\" dir=\"ltr\">10%</span>:", "options": ["200", "175", "150", "غير ذلك"], "answerIndex": 2, "explanation": "<div class=\"qx\"><div class=\"qx-s\"><div class=\"qx-w\"><span class=\"sol-n\">①</span>قبل: <span class=\"mx\" dir=\"ltr\">Y = 4 × (200 − 5i)</span> عند <span class=\"mx\" dir=\"ltr\">10%</span></div><div class=\"m calc\">⁨<span class=\"mx\" dir=\"ltr\">800 − 200 = 600</span>⁩</div></div><div class=\"qx-s\"><div class=\"qx-w\"><span class=\"sol-n\">②</span>بعد: <span class=\"mx\" dir=\"ltr\">Y = 5 × (200 − 5i)</span> عند <span class=\"mx\" dir=\"ltr\">10%</span></div><div class=\"m calc\">⁨<span class=\"mx\" dir=\"ltr\">1000 − 250 = 750</span>⁩</div></div><div class=\"qx-s\"><div class=\"qx-w\"><span class=\"sol-n\">③</span>الفرق</div><div class=\"m calc\">⁨<span class=\"mx\" dir=\"ltr\">750 − 600 = 150</span>⁩</div></div><div class=\"qx-trap\">❌ <b>الغلطة الشائعة:</b> تاخد قيمة <span class=\"mx\" dir=\"ltr\">5% (175)</span>.</div></div>", "ref": {"url": "chapters/chapter-5-lesson.html#is-slope", "page": 109, "label": "ميل IS"}},
  {"origin": "gen", "type": "mcq", "question": "<span class=\"mx\" dir=\"ltr\">L = 0.25Y − 10i</span> و <span class=\"mx\" dir=\"ltr\">M̄ = 200</span>. إذا ارتفع العرض إلى 240 فإن LM الجديد:", "options": ["Y = 960 + 40i", "Y = 800 + 40i", "Y = 960 + 10i", "غير ذلك"], "answerIndex": 0, "explanation": "<div class=\"qx\"><div class=\"qx-s\"><div class=\"qx-w\"><span class=\"sol-n\">①</span><span class=\"mx\" dir=\"ltr\">Y = M̄/k + (h/k)i</span></div><div class=\"m calc\">⁨<span class=\"mx\" dir=\"ltr\">240 ÷ 0.25 = 960</span> ⁩و ⁨<span class=\"mx\" dir=\"ltr\">10 ÷ 0.25 = 40</span>⁩</div></div></div>", "ref": {"url": "chapters/chapter-5-lesson.html#lm-shift", "page": 115, "label": "انزياح LM"}},
  {"origin": "bank", "type": "mcq", "question": "<span class=\"mx\" dir=\"ltr\">L = 0.20Y − 4i</span> و <span class=\"mx\" dir=\"ltr\">M̄ = 200</span>، وزاد العرض <span class=\"mx\" dir=\"ltr\">5%</span>. مقدار انزياح LM:", "options": ["50", "10", "5", "غير ذلك"], "answerIndex": 0, "explanation": "<div class=\"qx\"><div class=\"qx-s\"><div class=\"qx-w\"><span class=\"sol-n\">①</span><span class=\"mx\" dir=\"ltr\">ΔM̄</span></div><div class=\"m calc\">⁨<span class=\"mx\" dir=\"ltr\">200 × 0.05 = 10</span>⁩</div></div><div class=\"qx-s\"><div class=\"qx-w\"><span class=\"sol-n\">②</span><span class=\"mx\" dir=\"ltr\">ΔM̄ ÷ k</span></div><div class=\"m calc\">⁨<span class=\"mx\" dir=\"ltr\">10 ÷ 0.20 = 50</span>⁩</div></div><div class=\"qx-trap\">❌ <b>الغلطة الشائعة:</b> تنقل غلطة الحل المطبوعة (5).</div></div>", "ref": {"url": "chapters/chapter-5-lesson.html#lm-shift", "page": 150, "label": "انزياح LM"}, "variant": true},
- {"origin": "gen", "type": "mcq", "question": "<span class=\"mx\" dir=\"ltr\">kₑ = 2.5</span> و <span class=\"mx\" dir=\"ltr\">b = 10</span>. ميل IS:", "options": ["25", "0.40", "0.25", "غير ذلك"], "answerIndex": 3, "explanation": "<div class=\"qx\"><div class=\"qx-s\"><div class=\"qx-w\"><span class=\"sol-n\">①</span><span class=\"mx\" dir=\"ltr\">1 ÷ (kₑ·b)</span></div><div class=\"m calc\">⁨<span class=\"mx\" dir=\"ltr\">1 ÷ (2.5 × 10) = 0.04</span>⁩</div></div></div>", "ref": {"url": "chapters/chapter-5-lesson.html#is-slope", "page": 109, "label": "ميل IS"}}
+ {"origin": "gen", "type": "mcq", "question": "<span class=\"mx\" dir=\"ltr\">kₑ = 2.5</span> و <span class=\"mx\" dir=\"ltr\">b = 10</span>. ميل IS:", "options": ["25", "0.40", "0.25", "غير ذلك"], "answerIndex": 3, "explanation": "<div class=\"qx\"><div class=\"qx-s\"><div class=\"qx-w\"><span class=\"sol-n\">①</span><span class=\"mx\" dir=\"ltr\">1 ÷ (kₑ·b)</span></div><div class=\"m calc\">⁨<span class=\"mx\" dir=\"ltr\">1 ÷ (2.5 × 10) = 0.04</span>⁩</div></div></div>", "ref": {"url": "chapters/chapter-5-lesson.html#is-slope", "page": 109, "label": "ميل IS"}},
+ {
+  "origin": "gen",
+  "type": "mcq",
+  "question": "الميل الحدي للاستهلاك 0.75 بلا ضرائب، والاستثمار المستقل زاد 100. مقدار انزياح IS:",
+  "options": [
+   "400 يمين",
+   "100 يمين",
+   "75 يمين",
+   "400 يسار"
+  ],
+  "answerIndex": 0,
+  "explanation": "kₑ = 1 ÷ (1 − 0.75) = 4، وΔY = 4 × 100 = 400، والزيادة بالإنفاق بتزيح IS لليمين.",
+  "ref": {
+   "url": "chapters/chapter-5-lesson.html#is-shift", "page": 102,
+   "label": "انزياح IS"
+  }
+ }
 ];

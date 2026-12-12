@@ -31,5 +31,22 @@ const CH4_POOL = [
  {"origin": "gen", "type": "mcq", "question": "من الوسائل التي تساعد على الوصول للتكلفة المستهدفة دون المساس بالجودة:", "options": ["هندسة القيمة", "الإنتاج في الوقت المحدد", "مدخل تكلفة النشاط", "جميع ما سبق"], "answerIndex": 3, "explanation": "التلاتة بالمقرر.", "ref": {"url": "chapters/chapter-4-lesson.html#target-cost", "page": 77, "label": "التكلفة المستهدفة"}},
  {"origin": "gen", "type": "tf", "question": "يسمى التسعير على أساس مدخل التكلفة المتغيرة أحياناً بالتسعير على أساس هامش المساهمة.", "answer": true, "explanation": "Contribution Margin Pricing.", "ref": {"url": "chapters/chapter-4-lesson.html#variable-cost", "page": 68, "label": "مدخل التكلفة المتغيرة"}},
  {"origin": "gen", "type": "tf", "question": "في مدخل معدل العائد المستهدف نصل إلى نفس السعر سواء استخدمنا التكلفة الصناعية أم المتغيرة.", "answer": true, "explanation": "لأنو بالحالتين الفائض بيغطي الباقي + الربح المستهدف.", "ref": {"url": "chapters/chapter-4-lesson.html#target-return", "page": 73, "label": "معدل العائد المستهدف"}},
- {"origin": "gen", "type": "mcq", "question": "الخطوة الأولى في تحديد التكلفة المستهدفة:", "options": ["تقدير التكلفة القابلة للتحقق", "تحديد سعر البيع المستهدف", "إعادة تصميم المنتج", "حساب الانحرافات"], "answerIndex": 1, "explanation": "السعر المستهدف (التنافسي) أولاً.", "ref": {"url": "chapters/chapter-4-lesson.html#target-steps", "page": 75, "label": "خطوات التكلفة المستهدفة"}}
+ {"origin": "gen", "type": "mcq", "question": "الخطوة الأولى في تحديد التكلفة المستهدفة:", "options": ["تقدير التكلفة القابلة للتحقق", "تحديد سعر البيع المستهدف", "إعادة تصميم المنتج", "حساب الانحرافات"], "answerIndex": 1, "explanation": "السعر المستهدف (التنافسي) أولاً.", "ref": {"url": "chapters/chapter-4-lesson.html#target-steps", "page": 75, "label": "خطوات التكلفة المستهدفة"}},
+ {
+  "origin": "gen",
+  "type": "mcq",
+  "question": "التكلفة الصناعية للوحدة 40,000 ونسبة الفائض 25% (مدخل التكلفة الكلية). سعر البيع:",
+  "options": [
+   "50,000",
+   "40,000",
+   "10,000",
+   "45,000"
+  ],
+  "answerIndex": 0,
+  "explanation": "السعر = تكلفة الوحدة × (1 + نسبة الفائض) = 40,000 × 1.25 = 50,000.",
+  "ref": {
+   "url": "chapters/chapter-4-lesson.html#markup", "page": 65,
+   "label": "التكلفة زائد فائض"
+  }
+ }
 ];

@@ -1499,5 +1499,22 @@ const CH1_POOL = [
   "ar": {
    "q": "بالحالة 1-1، مدير Fiat كان بدو يحوّلها لشركة عابرة للحدود بتخدم أسواق عالمية وبتستعمل سلاسل توريد عالمية."
   }
+ },
+ {
+  "origin": "gen",
+  "type": "mcq",
+  "question": "خبرة التغليف يلي تعلّمتها شركة بسوق الخليج استعملتها لما دخلت أوروبا. هالقوة الدافعة اسمها:",
+  "options": [
+   "Leverage",
+   "Market needs",
+   "Quality",
+   "Transportation"
+  ],
+  "answerIndex": 0,
+  "explanation": "Leverage = ميزة الخبرة بأكتر من بلد: الشركة بتنقل خبرتها من سوق لسوق.",
+  "ref": {
+   "url": "chapters/chapter-1-lesson.html#drivers", "page": 17,
+   "label": "القوى الدافعة"
+  }
  }
 ];

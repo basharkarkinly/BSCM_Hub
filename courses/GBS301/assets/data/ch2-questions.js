@@ -937,5 +937,39 @@ const CH2_POOL = [
    "url": "chapters/chapter-2-lesson.html#tips", "page": 43,
    "label": "نصائح أثناء البحث"
   }
+ },
+ {
+  "origin": "gen",
+  "type": "mcq",
+  "question": "موقع عنوانو ينتهي بـ .museum هو:",
+  "options": [
+   "موقع متحف",
+   "موقع تجاري",
+   "موقع حكومي",
+   "موقع شخصي"
+  ],
+  "answerIndex": 0,
+  "explanation": "النطاق .museum بس للمتاحف.",
+  "ref": {
+   "url": "chapters/chapter-2-lesson.html#domains", "page": 39,
+   "label": "نطاقات المستوى الأعلى"
+  }
+ },
+ {
+  "origin": "gen",
+  "type": "mcq",
+  "question": "مقالة بلا اسم كاتب ولا تاريخ تحديث ولا إيميل تواصل. شو الخطوة يلي فشلت فيها بتقييم الصفحة؟",
+  "options": [
+   "المعلومات الحيوية",
+   "قراءة العنوان",
+   "الثبات",
+   "الفهرسة"
+  ],
+  "answerIndex": 0,
+  "explanation": "الصفحة المحترمة فيها آخر تحديث ورابط إيميل واسم صاحبها = المعلومات الحيوية.",
+  "ref": {
+   "url": "chapters/chapter-2-lesson.html#evaluate", "page": 41,
+   "label": "تقييم صفحة الويب"
+  }
  }
 ];

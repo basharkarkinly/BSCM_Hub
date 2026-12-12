@@ -205,3 +205,6 @@
 /* quick-reference: small drawing per situational factor */
 td.fx-pic{ width:170px; min-width:150px; vertical-align:middle; background:#fff !important; }
 td.fx-pic svg{ display:block; width:160px; height:auto; margin:auto; }
+/* أمثلة الأفكار (مثال مباشر لكل فكرة) */
+.idea-ex{background:#FFF8EE;border:1px solid #F3D9B1;border-right:5px solid #8B5A2B;border-radius:12px;padding:10px 14px;margin:10px 0;line-height:1.95;}
+b.ltr,.ltr{direction:ltr;unicode-bidi:isolate;display:inline-block;}

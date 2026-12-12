@@ -636,5 +636,39 @@ const CH7_POOL = [
    "url": "chapters/chapter-7-lesson.html#closed", "page": 137,
    "label": "أنواع الأسئلة المغلقة"
   }
+ },
+ {
+  "origin": "gen",
+  "type": "mcq",
+  "question": "سؤال «شو بتقترح لتحسين المكتبة؟» بلا خيارات هو سؤال:",
+  "options": [
+   "مفتوح",
+   "مغلق",
+   "مزدوج",
+   "مصوّر"
+  ],
+  "answerIndex": 0,
+  "explanation": "السؤال المفتوح بيترك للمجيب يكتب جوابو.",
+  "ref": {
+   "url": "chapters/chapter-7-lesson.html#types", "page": 115,
+   "label": "أنواع الاستبيان"
+  }
+ },
+ {
+  "origin": "gen",
+  "type": "mcq",
+  "question": "سؤال «هل تستخدم المكتبة والمنصة يومياً؟» غلط لأنو:",
+  "options": [
+   "مزدوج: سؤالين بسؤال",
+   "طويل",
+   "حساس",
+   "موجّه"
+  ],
+  "answerIndex": 0,
+  "explanation": "لا للمزدوج: سؤالين بسؤال واحد.",
+  "ref": {
+   "url": "chapters/chapter-7-lesson.html#rules", "page": 115,
+   "label": "قواعد تصميم الاستبيان"
+  }
  }
 ];

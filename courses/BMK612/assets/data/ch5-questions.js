@@ -1531,5 +1531,22 @@ const CH5_POOL = [
   "ar": {
    "q": "الاستهداف هو تقييم الشرائح والتركيز على بلد أو منطقة أو مجموعة عندها إمكانية كبيرة للتجاوب."
   }
+ },
+ {
+  "origin": "gen",
+  "type": "mcq",
+  "question": "شركة مواردها محدودة قررت تخدم بس المغتربين العرب وتاخد حصة كبيرة منن. استراتيجيتها:",
+  "options": [
+   "Concentrated",
+   "Standardized",
+   "Differentiated",
+   "Mass marketing"
+  ],
+  "answerIndex": 0,
+  "explanation": "المركّزة جذابة لما الموارد محدودة: حصة كبيرة من شريحة وحدة.",
+  "ref": {
+   "url": "chapters/chapter-5-lesson.html#target", "page": 99,
+   "label": "الاستهداف"
+  }
  }
 ];

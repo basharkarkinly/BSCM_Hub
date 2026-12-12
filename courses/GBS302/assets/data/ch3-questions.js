@@ -787,5 +787,22 @@ const CH3_POOL = [
    "url": "chapters/chapter-3-lesson.html#power", "page": 49,
    "label": "خيارات الطاقة"
   }
+ },
+ {
+  "origin": "gen",
+  "type": "mcq",
+  "question": "بدك تحدد 10 ملفات ورا بعض بالترتيب. بتنقر الأول وبعدين:",
+  "options": [
+   "Shift وتنقر العاشر",
+   "Ctrl وتنقر العاشر",
+   "Alt وتنقر العاشر",
+   "Tab وتنقر العاشر"
+  ],
+  "answerIndex": 0,
+  "explanation": "للمتجاورة Shift، وللمتباعدة Ctrl.",
+  "ref": {
+   "url": "chapters/chapter-3-lesson.html#icons", "page": 51,
+   "label": "العمل مع الأيقونات"
+  }
  }
 ];

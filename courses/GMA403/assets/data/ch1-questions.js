@@ -249,5 +249,22 @@ const CH1_POOL = [
   {book:21, "origin": "bank", "type": "mcq", "question": "حلول المتراجحة \\(4x<20\\) في \\(\\mathbb R\\) هي:", "options": ["ليس لها حلول في \\(\\mathbb R\\)", "\\(x>5\\)", "\\(x<5\\)", "جميع الأجوبة السابقة خاطئة"], "answerIndex": 2, "explanation": "منقسم على 4 (موجب) فما بيتغير الاتجاه: \\(x<5\\).", "ref": {"url": "chapters/chapter-1-lesson.html#numbers", "label": "الأعداد والعمليات"}},
   {book:22, "origin": "bank", "type": "mcq", "question": "المتراجحة \\(x^2+1>0\\) هي:", "options": ["غير محققة في \\(\\mathbb R\\)", "محققة وغير محققة حسب قيم \\(x\\)", "دوماً محققة في \\(\\mathbb R\\)", "جميع الأجوبة السابقة خاطئة"], "answerIndex": 2, "explanation": "\\(x^2\\ge0\\) فـ \\(x^2+1\\ge1>0\\) دايماً.", "ref": {"url": "chapters/chapter-1-lesson.html#numbers", "page": 11, "label": "الأعداد والعمليات"}},
   {book:25, "origin": "bank", "type": "mcq", "question": "حاصل الجداء \\(2^3\\times3^2\\) هو:", "options": ["72", "36", "لا يمكن حسابه", "جميع الأجوبة خاطئة"], "answerIndex": 0, "explanation": "\\(8\\times9=72\\).", "ref": {"url": "chapters/chapter-1-lesson.html#powers", "page": 14, "label": "القوى والجذور"}},
-  {book:26, "origin": "bank", "type": "mcq", "question": "الحد الأعلى للتابع \\(F(x)=2\\sin x+4\\) هو:", "options": ["2", "6", "غير معرّف", "جميع الأجوبة السابقة خاطئة"], "answerIndex": 1, "explanation": "أكبر قيمة لـ \\(\\sin x\\) هي 1، فالحد الأعلى \\(2+4=6\\).", "ref": {"url": "chapters/chapter-1-lesson.html#deriv", "page": 21, "label": "التوابع والمشتقات"}}
+  {book:26, "origin": "bank", "type": "mcq", "question": "الحد الأعلى للتابع \\(F(x)=2\\sin x+4\\) هو:", "options": ["2", "6", "غير معرّف", "جميع الأجوبة السابقة خاطئة"], "answerIndex": 1, "explanation": "أكبر قيمة لـ \\(\\sin x\\) هي 1، فالحد الأعلى \\(2+4=6\\).", "ref": {"url": "chapters/chapter-1-lesson.html#deriv", "page": 21, "label": "التوابع والمشتقات"}},
+ {
+  "origin": "gen",
+  "type": "mcq",
+  "question": "التابع \\(f(x)=x^2-6x+5\\) عندو عند \\(x=3\\):",
+  "options": [
+   "نهاية صغرى",
+   "نهاية عظمى",
+   "نقطة انعطاف",
+   "ما عندو نقطة حرجة"
+  ],
+  "answerIndex": 0,
+  "explanation": "\\(f'(x)=2x-6=0\\Rightarrow x=3\\)، و\\(f''(x)=2\\gt0\\) تقعر للأعلى ← نهاية صغرى.",
+  "ref": {
+   "url": "chapters/chapter-1-lesson.html#deriv", "page": 21,
+   "label": "تذكير بالمشتق"
+  }
+ }
 ];

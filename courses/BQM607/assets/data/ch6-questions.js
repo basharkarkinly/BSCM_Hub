@@ -957,5 +957,39 @@ const CH6_POOL = [
    "url": "chapters/chapter-6-lesson.html#time-cost", "page": 167,
    "label": "منحني الزمن-التكلفة"
   }
+ },
+ {
+  "origin": "gen",
+  "type": "mcq",
+  "question": "شبكة: A (5 أيام) ثم B (7) وC (4) بالتوازي، وبعد التنين D (2). مدة المشروع:",
+  "options": [
+   "14 يوم",
+   "11 يوم",
+   "18 يوم",
+   "12 يوم"
+  ],
+  "answerIndex": 0,
+  "explanation": "المسار A-B-D = 5 + 7 + 2 = 14 هو الأطول، فهو المسار الحرج ومدة المشروع.",
+  "ref": {
+   "url": "chapters/chapter-6-lesson.html#critical-path", "page": 170,
+   "label": "المسار الحرج"
+  }
+ },
+ {
+  "origin": "gen",
+  "type": "mcq",
+  "question": "بنفس الشبكة (A=5، B=7، C=4، D=2)، فترة عوم النشاط C:",
+  "options": [
+   "3 أيام",
+   "0",
+   "4 أيام",
+   "2 يوم"
+  ],
+  "answerIndex": 0,
+  "explanation": "ES لـC = 5 وLS = 12 − 4 = 8، فالعوم = 8 − 5 = 3.",
+  "ref": {
+   "url": "chapters/chapter-6-lesson.html#forward", "page": 159,
+   "label": "الذهاب للأمام والعودة من الخلف"
+  }
  }
 ];

@@ -20,7 +20,7 @@
 <link rel="apple-touch-icon" href="../../../assets/img/favicon.png">
 <style>.guard{visibility:hidden}</style>
 <link rel="stylesheet" href="../assets/style.css?v=20261212p">
-<link rel="stylesheet" href="../assets/extras.css?v=20261212a">
+<link rel="stylesheet" href="../assets/extras.css?v=20261212b">
 </head>
 <body class="guard">
 
@@ -48,7 +48,21 @@
       <li id="c5-multi-tables">ملف Access الواحد يمكن أن يحتوي على <b>أكثر من جدول</b>.</li>
     </ul>
   <div class="callout" id="c5-extra-props"><span class="tag">📌 من أسئلة الدورات السابقة</span><p id="c5-field-properties"><b>خصائص الحقل:</b> <b>Format</b> يحدد شكل ظهور البيانات في الحقل · <b>Caption</b> اسم بديل يظهر للحقل دون تغيير اسمه · <b>Validation Rule</b> شرط على البيانات المسموح إدخالها · <b>Validation Text</b> رسالة التنبيه عند مخالفة الشرط.</p></div>
-  </div>
+  
+<h3 id="c5-types">أنواع البيانات بـ Access (الجدول 5-1 بالكتاب)</h3>
+<div class="tbl-wrap"><table class="cmp"><tr><th>النوع</th><th>الاستخدام</th><th>الحجم</th><th>مثال بجدول العملاء</th></tr>
+<tr><td>نص مختصر</td><td>أبجدية رقمية (أسماء، عناوين)</td><td>حتى 255 حرف</td><td>اسم العميل</td></tr>
+<tr><td>نص طويل (مذكرة)</td><td>جمل وفقرات</td><td>حتى 1 GB (العرض أول 64000 حرف)</td><td>ملاحظات عن العميل</td></tr>
+<tr><td>رقم / رقم كبير</td><td>بيانات رقمية</td><td>1–16 بايت / 8 بايت</td><td>مستوى الائتمان</td></tr>
+<tr><td>تاريخ/وقت</td><td>تواريخ وأوقات</td><td>8 بايت</td><td>تاريخ أول تعامل</td></tr>
+<tr><td>عملة</td><td>بيانات نقدية بدقة 4 منازل عشرية</td><td>8 بايت</td><td>الرصيد</td></tr>
+<tr><td>ترقيم تلقائي</td><td>قيمة فريدة لكل سجل جديد</td><td>4 بايت</td><td>رقم العميل</td></tr>
+<tr><td>نعم/لا</td><td>منطقية: 0 للخطأ و−1 للصواب</td><td>1 بايت</td><td>«عميل مميز؟»</td></tr>
+<tr><td>كائن OLE / مرفق</td><td>صور، رسومات، ملفات</td><td>حتى ~2 GB</td><td>صورة الهوية</td></tr>
+<tr><td>ارتباط تشعبي</td><td>عنوان مستند أو موقع</td><td>حتى 8192</td><td>موقع العميل</td></tr></table></div>
+<div class="idea-ex"><b>✍️ خصائص الحقل بمثال:</b> حقل «الرصيد» نوعو عملة: <b>Format</b> = عملة (بيبيّن 1,500.00 ل.س)، <b>Caption</b> = «رصيد العميل» (اسم بيظهر بدل Balance)، <b>Validation Rule</b> = <b class="ltr">&gt;=0</b>، <b>Validation Text</b> = «الرصيد ما بيكون سالب». إذا حدا كتب −50 بتطلع الرسالة. وإذا ما حددنا مفتاح رئيسي، Access بيعمل حقل «المعرّف» ترقيم تلقائي.<br>
+<b>الاستيراد:</b> منقدر نجيب جدول من Excel أو XML أو Access تاني؛ بينعمل <b>نسخة</b>، فالتعديل بالمصدر ما بيأثر عالنسخة وبالعكس.</div>
+</div>
 
   <div class="block" id="c5-relationships">
     <h2><span class="idx">2</span> العلاقات والتكامل المرجعي</h2>
@@ -60,7 +74,12 @@
       <tr id="c5-cascade-delete"><td>تتالي حذف السجلات المرتبطة</td><td>حذف سجل من جانب المفتاح الرئيسي يحذف تلقائياً كل السجلات المرتبطة به</td></tr>
     </table></div>
   <div class="callout" id="c5-extra-ri"><span class="tag">📌 من أسئلة الدورات السابقة</span><p id="c5-ri-note">لا يُفرض التكامل المرجعي مباشرة مع <b>الاستعلامات</b>؛ بل يُفرض بين الجداول عند إنشاء العلاقة.</p></div>
-  </div>
+  
+<div class="idea-ex"><b>✍️ مثال مباشر:</b> العملاء (CustNr مفتاح رئيسي) ↔ الفواتير (CustNr مفتاح أجنبي) علاقة 1:N، وفرضنا التكامل المرجعي:
+<ul><li>بدك تدخل فاتورة لعميل رقم 9 مو موجود ← <b>Access بيرفض</b> (ما في سجلات معزولة).</li>
+<li>بدك تحذف العميل 1 وعندو فواتير ← <b>بيرفض</b>، إلا إذا فعّلت <b>تتالي حذف السجلات المرتبطة</b> فبينحذف العميل وكل فواتيرو.</li>
+<li>غيّرت رقم العميل 1 لـ 100 مع <b>تتالي تحديث الحقول المرتبطة</b> ← كل فواتيرو بتصير CustNr = 100 لحالها.</li></ul></div>
+</div>
 
   <div class="block" id="c5-queries">
     <h2><span class="idx">3</span> الاستعلامات (Queries)</h2>
@@ -86,7 +105,35 @@
     </ul>
 </div>
   <div class="callout" id="c5-extra-sql"><span class="tag">📌 من أسئلة الدورات السابقة</span><p id="c5-aggregate"><b>الدوال التجميعية Max/Min:</b> تُستخدم مع الأرقام والتواريخ والنصوص (ترتيباً أبجدياً).</p><p id="c5-sql-names"><b>SQL</b> = <span class="mono">Structured Query Language</span> (لغة الاستعلام البنيوية). ومن الأنظمة التي تعتمدها: SQL Server وOracle وMySQL.</p><p id="c5-delete-sql"><b>أمر الحذف في SQL:</b> <span class="mono">DELETE</span>.</p><p id="c5-update-sql"><b>مثال تحديث:</b> <span class="mono">UPDATE Products SET price = price * 50%</span> تخفّض السعر إلى 50% من قيمته (الضرب بـ50% وليس الطرح) · وحذف جدول كامل: <span class="mono">DROP TABLE</span> · وإنشاؤه: <span class="mono">CREATE TABLE</span>.</p></div>
-  </div>
+  
+<p>منطبّق كل عبارة على هالجدولين (أمثلة الكتاب بأرقام صغيرة):</p>
+<div class="xl-wrap"><table class="xl"><caption>جدول Customer بقاعدة SalesDataBase (مثال مبسّط)</caption><tr class="xl-cols"><th></th><th>CustNr 🔑</th><th>Name</th><th>City</th><th>TelNr</th></tr><tr><th>1</th><td>1</td><td>Cedar</td><td>Damascus</td><td>2223344</td></tr><tr><th>2</th><td>2</td><td>Rami</td><td>Homs</td><td>4445566</td></tr><tr><th>3</th><td>3</td><td>Carla</td><td>Damascus</td><td>7778899</td></tr><tr><th>4</th><td>4</td><td>Nour</td><td>Aleppo</td><td>1112233</td></tr></table></div><div class="xl-wrap"><table class="xl"><caption>جدول Line (أسطر الفواتير)</caption><tr class="xl-cols"><th></th><th>InvNr</th><th>ProductNr</th><th>Quantity</th></tr><tr><th>1</th><td>10</td><td>P1</td><td>30</td></tr><tr><th>2</th><td>10</td><td>P2</td><td>5</td></tr><tr><th>3</th><td>11</td><td>P1</td><td>40</td></tr><tr><th>4</th><td>12</td><td>P3</td><td>20</td></tr><tr><th>5</th><td>12</td><td>P2</td><td>10</td></tr></table></div><div class="sqlx"><div class="fn-syntax" style="white-space:pre;text-align:left">SELECT Name, TelNr
+FROM Customer;</div><div class="sqlx-r">⬅ النتيجة: الاسم والهاتف للأربعة</div></div><div class="sqlx"><div class="fn-syntax" style="white-space:pre;text-align:left">SELECT Name
+FROM Customer
+WHERE City = "Damascus"
+ORDER BY Name;</div><div class="sqlx-r">⬅ النتيجة: Carla، Cedar (عملاء دمشق مرتّبين أبجدياً)</div></div><div class="sqlx"><div class="fn-syntax" style="white-space:pre;text-align:left">SELECT DISTINCT City
+FROM Customer;</div><div class="sqlx-r">⬅ النتيجة: Damascus، Homs، Aleppo (دمشق مرة وحدة)</div></div><div class="sqlx"><div class="fn-syntax" style="white-space:pre;text-align:left">SELECT ProductNr, SUM(Quantity)
+FROM Line
+GROUP BY ProductNr;</div><div class="sqlx-r">⬅ النتيجة: P1 = 70، P2 = 15، P3 = 20</div></div><div class="sqlx"><div class="fn-syntax" style="white-space:pre;text-align:left">SELECT ProductNr, SUM(Quantity)
+FROM Line
+GROUP BY ProductNr
+HAVING SUM(Quantity) &gt; 50;</div><div class="sqlx-r">⬅ النتيجة: P1 = 70 بس (الشرط بعد التجميع)</div></div><div class="sqlx"><div class="fn-syntax" style="white-space:pre;text-align:left">SELECT *
+FROM Customer
+WHERE Name LIKE "C*";</div><div class="sqlx-r">⬅ النتيجة: Cedar وCarla (بيبلشوا بـ C)</div></div><div class="sqlx"><div class="fn-syntax" style="white-space:pre;text-align:left">SELECT *
+FROM Customer
+WHERE City IN ("Damascus", "Homs");</div><div class="sqlx-r">⬅ النتيجة: Cedar، Rami، Carla</div></div><div class="sqlx"><div class="fn-syntax" style="white-space:pre;text-align:left">SELECT *
+FROM Payment
+WHERE Paydate
+  BETWEEN #1/1/2020#
+  AND #29/2/2020#;</div><div class="sqlx-r">⬅ النتيجة: الدفعات يلي تاريخها ضمن كانون التاني وشباط 2020</div></div><div class="sqlx"><div class="fn-syntax" style="white-space:pre;text-align:left">SELECT MAX(Quantity)
+FROM Line;</div><div class="sqlx-r">⬅ النتيجة: 40</div></div>
+<div class="example"><span class="tag">⚠️ انتبه</span><p>بمثال HAVING بالكتاب، النص بيقول «أكثر من 50 وحدة» بس الاستعلام مكتوب بإشارة أصغر:</p>
+<div class="fn-syntax" style="text-align:left">HAVING SUM(Quantity) &lt; 50</div>
+<p>والصح لـ«أكثر من 50» هو:</p>
+<div class="fn-syntax" style="text-align:left">HAVING SUM(Quantity) &gt; 50</div>
+<p>والفرق بين WHERE وHAVING: WHERE بتفلتر <b>الأسطر قبل</b> التجميع، وHAVING بتفلتر <b>المجموعات بعد</b> GROUP BY.</p></div>
+<div class="idea-ex"><b>✍️ أنواع الاستعلامات بمثال:</b> <b>تحديد:</b> «جيبلي عملاء دمشق» (ما بيغيّر شي). <b>إجرائي:</b> <b class="ltr">UPDATE Products SET Price = Price * 50%</b> (بينزّل كل الأسعار للنص فعلياً) أو DELETE. <b>معلمات:</b> بيطلع مربع «اكتب اسم المدينة:» وكل مرة بتكتب مدينة غير بدون ما تعدّل الاستعلام. <b>توحيد Union:</b> قائمة وحدة فيها أسماء العملاء وأسماء الموردين.<br><b>استعلام فرعي:</b> SELECT جوّا SELECT، الداخلي بينفّذ أول (متل «المنتج الأكتر مبيعاً»).</div>
+</div>
 
   <div class="block" id="c5-joins">
     <h2><span class="idx">4</span> طرق الوصل بين الجداول (JOIN)</h2>
@@ -97,7 +144,12 @@
       <tr id="c5-right-join"><td class="mono">RIGHT JOIN</td><td>كل سجلات الجدول الثاني + المطابقة فقط من الجدول الأول</td></tr>
     </table></div>
     <div class="callout"><span class="tag">📌 ملاحظة</span><p id="c5-junction">عند عدم وجود حقل مشترك بين جدولين نريد ربطهما، نضيف <b>جدولاً وسيطاً</b> يعمل كمعبر بينهما (غالباً في علاقات M:N).</p></div>
-  </div>
+  
+<div class="idea-ex"><b>✍️ مثال محلول:</b> Customer فيه 1 Cedar و2 Rami و3 Carla، وجدول الفواتير فيه فواتير للعملاء 1 و1 و3 و7 (العميل 7 مو موجود بالعملاء).
+<ul><li><b>INNER JOIN:</b> Cedar (فاتورتين) وCarla (فاتورة) بس ← المتطابقين.</li>
+<li><b>LEFT JOIN</b> (Customer أول): Cedar وCedar وCarla <b>وRami مع NULL</b> (ما عندو فواتير).</li>
+<li><b>RIGHT JOIN</b> (الفواتير تاني): الفواتير الأربعة، وفاتورة العميل 7 اسمها <b>NULL</b>.</li></ul></div>
+</div>
 
   <div class="block" id="c5-forms-reports">
     <h2><span class="idx">5</span> النماذج (Forms) والتقارير (Reports)</h2>
@@ -124,7 +176,11 @@
       <tr id="c5-footers"><td>تذييل المجموعة / الصفحة / التقرير</td><td>ملخصات ومجاميع في نهاية كل مستوى</td></tr>
     </table></div>
 </div>
-  </div>
+  
+<div class="idea-ex"><b>✍️ أمثلة مباشرة:</b> <b>نموذج مرتبط</b> «إدخال عميل» مصدرو جدول Customer. <b>غير مرتبط</b>: شاشة رئيسية فيها أزرار «العملاء» «الفواتير» «التقارير» بس. <b>منقسم</b>: فوق بطاقة العميل وتحت ورقة بيانات كل العملاء. <b>فرعي</b>: نموذج العميل وجوّاتو جدول صغير بفواتيرو (1:N).<br>
+<b>عناصر التحكم:</b> مربع نص «الاسم» منضم لحقل Name · تسمية «بطاقة عميل» غير منضمة · مربع «الإجمالي» مصدرو <b class="ltr">=[Quantity]*[Price]</b> محسوب.<br>
+<b>تقرير مبيعات حسب المدينة:</b> رأس التقرير «تقرير المبيعات 2026» + الشعار (مرة وحدة) · رأس الصفحة عناوين الأعمدة (كل صفحة) · رأس المجموعة «دمشق» · التفصيل سطر لكل فاتورة · تذييل المجموعة «مجموع دمشق» · تذييل التقرير «المجموع الكلي».</div>
+</div>
 
   <div class="block" id="act-lab-join">
     <h2><span class="idx">🧪</span> مختبر JOIN: شوف النتيجة بنفسك</h2>

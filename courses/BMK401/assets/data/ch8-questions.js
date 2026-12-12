@@ -515,5 +515,39 @@ const CH8_POOL = [
    "url": "chapters/chapter-8-lesson.html#brand-strategies", "page": 180,
    "label": "استراتيجيات العلامة التجارية"
   }
+ },
+ {
+  "origin": "gen",
+  "type": "mcq",
+  "question": "شركة عندها 3 خطوط (عصائر، ألبان، مياه)، وخط العصائر فيه 5 نكهات. عرض مزيج المنتجات:",
+  "options": [
+   "3",
+   "5",
+   "8",
+   "15"
+  ],
+  "answerIndex": 0,
+  "explanation": "عرض المزيج = عدد خطوط المنتجات = 3. أما 5 فهو عمق خط العصائر.",
+  "ref": {
+   "url": "chapters/chapter-8-lesson.html#mix", "page": 171,
+   "label": "مزيج المنتجات"
+  }
+ },
+ {
+  "origin": "gen",
+  "type": "mcq",
+  "question": "الصندوق الكبير يلي بيجمع 20 كرتونة لينقلوه بالشاحنة للسوبرماركت هو تغليف:",
+  "options": [
+   "المستوى الثالث",
+   "المستوى الأول",
+   "المستوى الثاني",
+   "المستوى الإفرادي"
+  ],
+  "answerIndex": 0,
+  "explanation": "المستوى الثالث تغليف النقل من المصنّع لنقاط البيع، والمستهلك عادةً ما بيشوفه.",
+  "ref": {
+   "url": "chapters/chapter-8-lesson.html#packaging", "page": 174,
+   "label": "التغليف"
+  }
  }
 ];

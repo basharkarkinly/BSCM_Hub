@@ -934,5 +934,16 @@ const CH2_POOL = [
    "url": "chapters/chapter-2-lesson.html#shifts", "page": 56,
    "label": "انتقال التوازن وفجوات العرض والطلب"
   }
+ },
+ {
+  "origin": "gen",
+  "type": "tf",
+  "question": "طالبة بتشتهي وجبة بـ20,000 و.ن ومعها 5,000 بس، رغبتها بتنحسب من الطلب عالوجبة.",
+  "answer": false,
+  "explanation": "الطلب رغبة مدعومة بالقدرة على الشراء. بلا قدرة على الدفع هي مجرد رغبة.",
+  "ref": {
+   "url": "chapters/chapter-2-lesson.html#demand", "page": 40,
+   "label": "الطلب"
+  }
  }
 ];

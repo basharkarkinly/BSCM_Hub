@@ -40,5 +40,22 @@ const CH7_POOL = [
  {"origin": "gen", "type": "mcq", "question": "الموازنات طويلة الأجل يكون الهدف منها:", "options": ["رقابياً بالمقام الأول", "تخطيطياً بالمقام الأول وليس رقابياً", "نقدياً فقط", "تقييم أداء العاملين"], "answerIndex": 1, "explanation": "تخطيطي، للتنسيق بين أهداف وإمكانيات المستقبل.", "ref": {"url": "chapters/chapter-7-lesson.html#types", "page": 153, "label": "أنواع الموازنات"}},
  {"origin": "gen", "type": "mcq", "question": "تعد لعدة مستويات من النشاط:", "options": ["الموازنة الثابتة", "الموازنة المرنة", "الموازنة العينية", "الموازنة النقدية"], "answerIndex": 1, "explanation": "المرنة.", "ref": {"url": "chapters/chapter-7-lesson.html#types", "page": 154, "label": "أنواع الموازنات"}},
  {"origin": "gen", "type": "tf", "question": "تعتبر موازنة المبيعات الخطوة الأولى في إعداد الموازنات، ومن أصعب التقديرات وأدقها.", "answer": true, "explanation": "لأنو كل اللي بعدها بينبني عليها.", "ref": {"url": "chapters/chapter-7-lesson.html#sales", "page": 154, "label": "موازنة المبيعات"}},
- {"origin": "gen", "type": "tf", "question": "عند حساب المدفوعات النقدية للمصاريف البيعية والإدارية يضاف قسط الاهتلاك.", "answer": false, "explanation": "<b>بينطرح</b>، لأنو غير نقدي.", "ref": {"url": "chapters/chapter-7-lesson.html#sga", "page": 166, "label": "المصاريف البيعية والإدارية"}}
+ {"origin": "gen", "type": "tf", "question": "عند حساب المدفوعات النقدية للمصاريف البيعية والإدارية يضاف قسط الاهتلاك.", "answer": false, "explanation": "<b>بينطرح</b>، لأنو غير نقدي.", "ref": {"url": "chapters/chapter-7-lesson.html#sga", "page": 166, "label": "المصاريف البيعية والإدارية"}},
+ {
+  "origin": "gen",
+  "type": "mcq",
+  "question": "موازنة كل ما خلص شهر منها بينضاف شهر جديد لآخرها. نوعها:",
+  "options": [
+   "مستمرة",
+   "قصيرة الأجل ثابتة",
+   "طويلة الأجل",
+   "مرنة"
+  ],
+  "answerIndex": 0,
+  "explanation": "الموازنة المستمرة: كل ما خلص شهر منضيف شهر لآخرها، فبتضل مغطية نفس الفترة لقدّام.",
+  "ref": {
+   "url": "chapters/chapter-7-lesson.html#types", "page": 154,
+   "label": "أنواع الموازنات"
+  }
+ }
 ];

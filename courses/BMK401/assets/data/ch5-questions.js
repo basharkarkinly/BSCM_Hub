@@ -904,5 +904,22 @@ const CH5_POOL = [
    "url": "chapters/chapter-5-lesson.html#psych", "page": 90,
    "label": "العوامل النفسية"
   }
+ },
+ {
+  "origin": "gen",
+  "type": "mcq",
+  "question": "أم بتاخد نفس علبة العصير كل يوم بلا تفكير ولا مقارنة. نوع قرار الشراء:",
+  "options": [
+   "نمطي (روتيني)",
+   "محدود",
+   "معقّد",
+   "عالي الاهتمام"
+  ],
+  "answerIndex": 0,
+  "explanation": "الشراء النمطي: تكلفة قليلة، تكرار كبير، اهتمام قليل، خبرة كبيرة وجمع معلومات بسيط.",
+  "ref": {
+   "url": "chapters/chapter-5-lesson.html#types", "page": 99,
+   "label": "أنواع قرار الشراء"
+  }
  }
 ];

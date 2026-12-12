@@ -1061,5 +1061,158 @@ const CH5_POOL = [
    "url": "chapters/chapter-5-lesson.html#c5-queries", "page": 209,
    "label": "الاستعلامات"
   }
+ },
+ {
+  "origin": "gen",
+  "type": "mcq",
+  "question": "جدول Line فيه: P1 بكميات 30 و40، P2 بكميات 5 و10، P3 بكمية 20. شو بيرجّع SELECT ProductNr, SUM(Quantity) FROM Line GROUP BY ProductNr HAVING SUM(Quantity) > 50؟",
+  "options": [
+   "P1 = 70 بس",
+   "P1 وP3",
+   "كل المنتجات",
+   "ولا منتج"
+  ],
+  "answerIndex": 0,
+  "explanation": "بعد التجميع: P1 = 70، P2 = 15، P3 = 20. وHAVING بتبقي المجموعات يلي مجموعها > 50: P1 بس.",
+  "ref": {
+   "url": "chapters/chapter-5-lesson.html#c5-queries", "page": 193,
+   "label": "GROUP BY وHAVING"
+  }
+ },
+ {
+  "origin": "gen",
+  "type": "mcq",
+  "question": "الفرق بين WHERE وHAVING:",
+  "options": [
+   "WHERE بتفلتر الأسطر قبل التجميع، وHAVING بتفلتر المجموعات بعد GROUP BY",
+   "الاتنين نفس الشي",
+   "HAVING قبل GROUP BY وWHERE بعدها",
+   "WHERE للنصوص وHAVING للأرقام"
+  ],
+  "answerIndex": 0,
+  "explanation": "HAVING بتحدد السجلات المجمّعة يلي بتنعرض بعد ما GROUP BY يدمجها.",
+  "ref": {
+   "url": "chapters/chapter-5-lesson.html#c5-queries", "page": 193,
+   "label": "GROUP BY وHAVING"
+  }
+ },
+ {
+  "origin": "gen",
+  "type": "mcq",
+  "question": "لعرض العملاء يلي أسماؤهم بتبلش بحرف C منكتب:",
+  "options": [
+   "WHERE Name LIKE \"C*\"",
+   "WHERE Name = \"C\"",
+   "WHERE Name IN (\"C\")",
+   "WHERE Name BETWEEN \"C\" AND \"*\""
+  ],
+  "answerIndex": 0,
+  "explanation": "LIKE بتقارن سلسلة محارف بعامل بحث، و* بتحل محل أي عدد أحرف (مثال الكتاب).",
+  "ref": {
+   "url": "chapters/chapter-5-lesson.html#c5-queries", "page": 193,
+   "label": "LIKE"
+  }
+ },
+ {
+  "origin": "gen",
+  "type": "mcq",
+  "question": "لعرض العملاء المقيمين بدمشق أو حمص بأقصر صيغة:",
+  "options": [
+   "WHERE City IN (\"Damascus\", \"Homs\")",
+   "WHERE City LIKE \"Damascus\"",
+   "WHERE City BETWEEN \"Damascus\" AND \"Homs\"",
+   "GROUP BY City"
+  ],
+  "answerIndex": 0,
+  "explanation": "IN بتشيّك إذا القيمة بتساوي وحدة من قيم القائمة (مثال الكتاب).",
+  "ref": {
+   "url": "chapters/chapter-5-lesson.html#c5-queries", "page": 193,
+   "label": "IN"
+  }
+ },
+ {
+  "origin": "gen",
+  "type": "mcq",
+  "question": "Customer فيه 3 عملاء، وعميل منهم ما عندو ولا فاتورة. أي وصل بيبيّن هالعميل مع NULL بأعمدة الفاتورة؟",
+  "options": [
+   "LEFT JOIN (Customer هو الأول)",
+   "INNER JOIN",
+   "ما في وصل بيبيّنو",
+   "UNION"
+  ],
+  "answerIndex": 0,
+  "explanation": "LEFT JOIN بيجيب كل سجلات الجدول الأول + المطابقة من التاني، فالعميل بلا فواتير بيطلع مع NULL.",
+  "ref": {
+   "url": "chapters/chapter-5-lesson.html#c5-joins", "page": 195,
+   "label": "طرق الوصل"
+  }
+ },
+ {
+  "origin": "gen",
+  "type": "mcq",
+  "question": "فرضنا التكامل المرجعي بين العملاء والفواتير بدون تتالي. شو بيصير إذا حاولنا نحذف عميل عندو فواتير؟",
+  "options": [
+   "Access بيرفض الحذف",
+   "بينحذف العميل وفواتيرو",
+   "بينحذف العميل وبتضل الفواتير معزولة",
+   "بيتغيّر رقم العميل لصفر"
+  ],
+  "answerIndex": 0,
+  "explanation": "التكامل المرجعي بيمنع السجلات المعزولة؛ الحذف بيمشي بس إذا فعّلنا تتالي حذف السجلات المرتبطة.",
+  "ref": {
+   "url": "chapters/chapter-5-lesson.html#c5-relationships", "page": 178,
+   "label": "التكامل المرجعي"
+  }
+ },
+ {
+  "origin": "gen",
+  "type": "mcq",
+  "question": "أنسب نوع بيانات لحقل «الرصيد» بـ Access:",
+  "options": [
+   "عملة",
+   "نص مختصر",
+   "نعم/لا",
+   "ارتباط تشعبي"
+  ],
+  "answerIndex": 0,
+  "explanation": "نوع عملة للبيانات النقدية بدقة 4 منازل عشرية (8 بايت).",
+  "ref": {
+   "url": "chapters/chapter-5-lesson.html#c5-types", "page": 174,
+   "label": "أنواع البيانات"
+  }
+ },
+ {
+  "origin": "gen",
+  "type": "mcq",
+  "question": "بحقل نوعو نعم/لا، Access بيخزّن الصواب كـ:",
+  "options": [
+   "−1",
+   "1",
+   "255",
+   "TRUE نصية"
+  ],
+  "answerIndex": 0,
+  "explanation": "حسب جدول الكتاب: 0 للخطأ و−1 للصواب.",
+  "ref": {
+   "url": "chapters/chapter-5-lesson.html#c5-types", "page": 174,
+   "label": "أنواع البيانات"
+  }
+ },
+ {
+  "origin": "gen",
+  "type": "mcq",
+  "question": "بتقرير مبيعات مجمّع حسب المدينة، «مجموع مبيعات دمشق» بيظهر بـ:",
+  "options": [
+   "تذييل المجموعة",
+   "رأس التقرير",
+   "رأس الصفحة",
+   "التفصيل"
+  ],
+  "answerIndex": 0,
+  "explanation": "التذييلات (مجموعة/صفحة/تقرير) فيها الملخصات والمجاميع بنهاية كل مستوى.",
+  "ref": {
+   "url": "chapters/chapter-5-lesson.html#c5-forms-reports", "page": 210,
+   "label": "مقاطع التقرير"
+  }
  }
 ];

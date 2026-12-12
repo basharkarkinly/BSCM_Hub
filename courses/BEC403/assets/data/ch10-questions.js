@@ -46,5 +46,22 @@ const CH10_POOL = [
  {"origin": "gen", "type": "tf", "question": "من مشاكل السياسة النقدية في الدول النامية ارتفاع نسبة العملة المتداولة إلى عرض النقود.", "answer": true, "explanation": "بتضعف الممارسات الائتمانية.", "ref": {"url": "chapters/chapter-10-lesson.html#balance", "page": 305, "label": "التوازن ومشاكل الدول النامية"}},
  {"origin": "gen", "type": "tf", "question": "يتوقف نجاح السياسة النقدية على مدى استقلالية البنك المركزي.", "answer": true, "explanation": "حسب المقرر.", "ref": {"url": "chapters/chapter-10-lesson.html#balance", "page": 304, "label": "التوازن ومشاكل الدول النامية"}},
  {"origin": "gen", "type": "mcq", "question": "<span class=\"mx\" dir=\"ltr\">M = 200</span>، <span class=\"mx\" dir=\"ltr\">V = 5</span>، <span class=\"mx\" dir=\"ltr\">T = 500</span>. المستوى العام للأسعار حسب فيشر:", "options": ["1,000", "2", "0.50", "غير ذلك"], "answerIndex": 1, "explanation": "<div class=\"qx\"><div class=\"qx-s\"><div class=\"qx-w\"><span class=\"sol-n\">①</span><span class=\"mx\" dir=\"ltr\">P = MV ÷ T</span></div><div class=\"m calc\">⁨<span class=\"mx\" dir=\"ltr\">200 × 5 ÷ 500 = 2</span>⁩</div></div></div>", "ref": {"url": "chapters/chapter-10-lesson.html#classical", "page": 276, "label": "النظرية الكلاسيكية"}},
- {"origin": "gen", "type": "mcq", "question": "في معادلة كامبريدج <span class=\"mx\" dir=\"ltr\">k = 0.25</span>. سرعة دوران النقود:", "options": ["0.25", "4", "2.50", "غير ذلك"], "answerIndex": 1, "explanation": "<div class=\"qx\"><div class=\"qx-s\"><div class=\"qx-w\"><span class=\"sol-n\">①</span><span class=\"mx\" dir=\"ltr\">1 ÷ k</span></div><div class=\"m calc\">⁨<span class=\"mx\" dir=\"ltr\">1 ÷ 0.25 = 4</span>⁩</div></div></div>", "ref": {"url": "chapters/chapter-10-lesson.html#classical", "page": 278, "label": "النظرية الكلاسيكية"}}
+ {"origin": "gen", "type": "mcq", "question": "في معادلة كامبريدج <span class=\"mx\" dir=\"ltr\">k = 0.25</span>. سرعة دوران النقود:", "options": ["0.25", "4", "2.50", "غير ذلك"], "answerIndex": 1, "explanation": "<div class=\"qx\"><div class=\"qx-s\"><div class=\"qx-w\"><span class=\"sol-n\">①</span><span class=\"mx\" dir=\"ltr\">1 ÷ k</span></div><div class=\"m calc\">⁨<span class=\"mx\" dir=\"ltr\">1 ÷ 0.25 = 4</span>⁩</div></div></div>", "ref": {"url": "chapters/chapter-10-lesson.html#classical", "page": 278, "label": "النظرية الكلاسيكية"}},
+ {
+  "origin": "gen",
+  "type": "mcq",
+  "question": "المركزي رفع نسبة الاحتياطي الإلزامي على كل البنوك. هالأداة:",
+  "options": [
+   "كمية",
+   "كيفية",
+   "مباشرة على قطاع معيّن",
+   "مالية"
+  ],
+  "answerIndex": 0,
+  "explanation": "الأدوات الكمية بتأثر على حجم الائتمان بغض النظر عن استخدامو. الكيفية بتميّز حسب نوع الاستخدام.",
+  "ref": {
+   "url": "chapters/chapter-10-lesson.html#tools", "page": 298,
+   "label": "أدوات السياسة النقدية"
+  }
+ }
 ];

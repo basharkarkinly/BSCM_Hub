@@ -723,5 +723,22 @@ const CH8_POOL = [
    "url": "chapters/chapter-8-lesson.html#sheets", "page": 179,
    "label": "أوراق العمل"
   }
+ },
+ {
+  "origin": "gen",
+  "type": "mcq",
+  "question": "جدول طويل وبدك صف العناوين يضل ظاهر وإنت نازل:",
+  "options": [
+   "Freeze Top Row",
+   "Insert Sheet Rows",
+   "Wrap Text",
+   "Merge & Center"
+  ],
+  "answerIndex": 0,
+  "explanation": "التجميد بيثبّت الصف العلوي أثناء التمرير.",
+  "ref": {
+   "url": "chapters/chapter-8-lesson.html#rowscols", "page": 186,
+   "label": "الأعمدة والصفوف والتجميد"
+  }
  }
 ];

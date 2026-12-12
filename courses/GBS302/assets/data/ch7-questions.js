@@ -799,5 +799,22 @@ const CH7_POOL = [
    "url": "chapters/chapter-7-lesson.html#slides", "page": 158,
    "label": "التعامل مع الشرائح"
   }
+ },
+ {
+  "origin": "gen",
+  "type": "mcq",
+  "question": "بنص العرض بدك ترجع تكمّل من الشريحة الحالية بعد ما طلعت:",
+  "options": [
+   "Shift + F5",
+   "F5",
+   "Esc",
+   "Ctrl + M"
+  ],
+  "answerIndex": 0,
+  "explanation": "F5 من البداية، وShift + F5 من الشريحة الحالية.",
+  "ref": {
+   "url": "chapters/chapter-7-lesson.html#show", "page": 160,
+   "label": "تقديم العرض"
+  }
  }
 ];

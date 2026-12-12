@@ -525,5 +525,39 @@ const CH8_POOL = [
    "url": "chapters/chapter-8-lesson.html#experimental-designs", "page": 176,
    "label": "التصاميم التجريبية"
   }
+ },
+ {
+  "origin": "gen",
+  "type": "mcq",
+  "question": "بتجربة تخفيض سعر، صادف عيد بنفس الأسبوع فزاد الزبائن. هالمتغير الخارجي اسمو:",
+  "options": [
+   "التاريخ",
+   "النضج",
+   "الأدوات",
+   "آثار الاختبار"
+  ],
+  "answerIndex": 0,
+  "explanation": "التاريخ: أحداث خارجية بنفس وقت الاختبار بتأثر على التابع.",
+  "ref": {
+   "url": "chapters/chapter-8-lesson.html#extraneous", "page": 166,
+   "label": "المتغيرات الخارجية"
+  }
+ },
+ {
+  "origin": "gen",
+  "type": "mcq",
+  "question": "تجربة بتغيير المنيو فعلياً بفرعين لشهر. مقارنة بالمخبرية، صلاحيتها الخارجية:",
+  "options": [
+   "مرتفعة",
+   "متدنية",
+   "معدومة",
+   "نفسها تماماً"
+  ],
+  "answerIndex": 0,
+  "explanation": "الميدانية بيئتها واقعية فصلاحيتها الخارجية مرتفعة والداخلية متدنية.",
+  "ref": {
+   "url": "chapters/chapter-8-lesson.html#lab-field", "page": 178,
+   "label": "التجارب المخبرية والميدانية"
+  }
  }
 ];

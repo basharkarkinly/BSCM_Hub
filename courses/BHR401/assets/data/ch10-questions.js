@@ -157,5 +157,22 @@ const CH10_POOL = [
    "url": "chapters/chapter-10-lesson.html#promotion", "page": 191,
    "label": "الترقية: تعريفها ومتطلباتها وعناصرها"
   }
+ },
+ {
+  "origin": "gen",
+  "type": "mcq",
+  "question": "موظفة قالت «بدي صير رئيسة قسم الإسعاف». هدف مسارها الوظيفي:",
+  "options": [
+   "العملي المحدد",
+   "المجرّد",
+   "الوسيط",
+   "المعنوي"
+  ],
+  "answerIndex": 0,
+  "explanation": "الهدف العملي بيحدد موقع وظيفي معيّن. المجرّد رغبة بالارتقاء بلا تحديد موقع.",
+  "ref": {
+   "url": "chapters/chapter-10-lesson.html#objectives", "page": 189,
+   "label": "أهداف المسار الوظيفي"
+  }
  }
 ];

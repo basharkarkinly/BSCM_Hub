@@ -476,5 +476,22 @@ const CH7_POOL = [
    "url": "chapters/chapter-7-lesson.html#methods", "page": 148,
    "label": "أساليب تنفيذ الملاحظة"
   }
+ },
+ {
+  "origin": "gen",
+  "type": "mcq",
+  "question": "الباحث معو استمارة محددة: وقت الطلب ووقت وصول الصحن، لأنو المشكلة واضحة «بطء الخدمة». نوع الملاحظة:",
+  "options": [
+   "منتظمة",
+   "غير منتظمة",
+   "اصطناعية",
+   "بالمشاركة"
+  ],
+  "answerIndex": 0,
+  "explanation": "المنتظمة: الباحث بيحدد بوضوح السلوك المراقَب وطريقة قياسو، وبتناسب المشكلة المحددة.",
+  "ref": {
+   "url": "chapters/chapter-7-lesson.html#structure-types", "page": 143,
+   "label": "الملاحظة المنتظمة"
+  }
  }
 ];

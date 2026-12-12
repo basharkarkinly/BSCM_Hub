@@ -486,5 +486,16 @@ const CH9_POOL = [
    "label": "أبعاد التصميم"
   },
   "book": 9
+ },
+ {
+  "origin": "gen",
+  "type": "tf",
+  "question": "فريق مشروع فيه أعضاء من الإنتاج والتسويق وتابع لمديرين بنفس الوقت هو مثال على الهيكل الوظيفي.",
+  "answer": false,
+  "explanation": "هاد الهيكل المصفوفي: بيجمع الوظيفي مع المشروع، وفيه سلطة مزدوجة.",
+  "ref": {
+   "url": "chapters/chapter-9-lesson.html#traditional", "page": 187,
+   "label": "الهياكل التقليدية"
+  }
  }
 ];

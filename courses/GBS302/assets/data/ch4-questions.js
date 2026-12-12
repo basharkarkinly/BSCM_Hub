@@ -610,5 +610,39 @@ const CH4_POOL = [
    "url": "chapters/chapter-4-lesson.html#search", "page": 90,
    "label": "البحث وضغط الملفات"
   }
+ },
+ {
+  "origin": "gen",
+  "type": "mcq",
+  "question": "بدك نسخة من ملف عالفلاشة ويضل الأصلي مكانو. العملية:",
+  "options": [
+   "Copy ثم Paste",
+   "Cut ثم Paste",
+   "Shift + Delete",
+   "Rename"
+  ],
+  "answerIndex": 0,
+  "explanation": "النسخ بيعمل نسخة مكررة مستقلة، والقص بيغيّر مكان العنصر نفسه.",
+  "ref": {
+   "url": "chapters/chapter-4-lesson.html#copymove", "page": 79,
+   "label": "نسخ ونقل العناصر"
+  }
+ },
+ {
+  "origin": "gen",
+  "type": "mcq",
+  "question": "ملف انحذف بـ Shift + Delete. وين بتلاقيه؟",
+  "options": [
+   "ما بتلاقيه: انحذف نهائياً بلا سلة المحذوفات",
+   "بسلة المحذوفات",
+   "بمجلد Documents",
+   "بالحافظة Clipboard"
+  ],
+  "answerIndex": 0,
+  "explanation": "Shift + Delete = حذف نهائي بلا سلة المحذوفات.",
+  "ref": {
+   "url": "chapters/chapter-4-lesson.html#delete", "page": 84,
+   "label": "الحذف والاستعادة"
+  }
  }
 ];

@@ -431,5 +431,39 @@ const CH6_POOL = [
  },
   /* ===== أسئلة الكتاب (آخر الفصل) ===== */
   {book:4, "origin": "bank", "type": "tf", "question": "لا بد من استخدام الألقاب قبل الاسم عند إرسال بريد إلكتروني.", "answer": true, "explanation": "صح حسب المقرر.", "ref": {"url": "chapters/chapter-6-lesson.html#dos-donts", "page": 179, "label": "ما يجب وما لا يجب بالبريد"}},
-  {book:12, "origin": "bank", "type": "mcq", "question": "____ هو عرض مختصر لمجموعة من المعلومات والبيانات التي تتعلق بقضية معينة، بالإضافة إلى كتابة معلومات وحقائق جديدة ومقترحات وتوصيات تخدم القضية التي تم طرحها.", "options": ["المذكرة", "التقرير", "التعميم", "جميع الأجوبة خاطئة"], "answerIndex": 1, "explanation": "هاد تعريف التقرير.", "ref": {"url": "chapters/chapter-6-lesson.html#documents", "page": 197, "label": "الوثائق والتقارير"}}
+  {book:12, "origin": "bank", "type": "mcq", "question": "____ هو عرض مختصر لمجموعة من المعلومات والبيانات التي تتعلق بقضية معينة، بالإضافة إلى كتابة معلومات وحقائق جديدة ومقترحات وتوصيات تخدم القضية التي تم طرحها.", "options": ["المذكرة", "التقرير", "التعميم", "جميع الأجوبة خاطئة"], "answerIndex": 1, "explanation": "هاد تعريف التقرير.", "ref": {"url": "chapters/chapter-6-lesson.html#documents", "page": 197, "label": "الوثائق والتقارير"}},
+ {
+  "origin": "gen",
+  "type": "mcq",
+  "question": "المورد رجّعلك قيمة 5 كراتين معطوبة رجّعتهن. الوثيقة يلي بيبعتها:",
+  "options": [
+   "Credit Note",
+   "Debit Note",
+   "Dispatch Note",
+   "Invoice"
+  ],
+  "answerIndex": 0,
+  "explanation": "Credit Note إشعار للزبون بكميات يسمح بها مثل مرتجع البضاعة.",
+  "ref": {
+   "url": "chapters/chapter-6-lesson.html#documents", "page": 188,
+   "label": "الوثائق التجارية"
+  }
+ },
+ {
+  "origin": "gen",
+  "type": "mcq",
+  "question": "رسالة من المدير العام لكل الموظفين عن تغيير الدوام، رسمية وموقّعة:",
+  "options": [
+   "تعميم",
+   "مذكرة",
+   "محضر",
+   "فاكس"
+  ],
+  "answerIndex": 0,
+  "explanation": "التعميم تواصل كتابي رسمي من جهة أعلى لباقي الموظفين، والتوقيع مطلوب.",
+  "ref": {
+   "url": "chapters/chapter-6-lesson.html#other-types", "page": 185,
+   "label": "مذكرات وتعاميم"
+  }
+ }
 ];

@@ -496,5 +496,39 @@ const CH10_POOL = [
    "url": "chapters/chapter-10-lesson.html#gamification", "page": 191,
    "label": "التعلم عن طريق الألعاب"
   }
+ },
+ {
+  "origin": "gen",
+  "type": "mcq",
+  "question": "طيار بيعيد هبوط بعاصفة 20 مرة بمحاكي VR. هالمثال بيوضّح ميزتين:",
+  "options": [
+   "تلافي الأخطار والتكرار",
+   "الغثيان والإرهاق",
+   "محدودية الحواس والغلاء",
+   "العزلة والإدمان"
+  ],
+  "answerIndex": 0,
+  "explanation": "من مزايا VR: تلافي الأخطار (قيادة الطائرة) وفرصة التكرار والمحاولة والخطأ.",
+  "ref": {
+   "url": "chapters/chapter-10-lesson.html#importance", "page": 201,
+   "label": "أهمية الواقع الافتراضي"
+  }
+ },
+ {
+  "origin": "gen",
+  "type": "mcq",
+  "question": "بمنصة تعليمية، علامة «إتقان» بتنعطى لما تخلّص 90%. هالعنصر من عناصر الألعاب اسمو:",
+  "options": [
+   "الشارات Badges",
+   "المتصدرين",
+   "القصة",
+   "أشرطة التقدم"
+  ],
+  "answerIndex": 0,
+  "explanation": "الشارات علامة تقدير لإنجاز مهام معيّنة.",
+  "ref": {
+   "url": "chapters/chapter-10-lesson.html#game-parts", "page": 204,
+   "label": "مكوّنات الألعاب التعليمية"
+  }
  }
 ];

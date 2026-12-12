@@ -1301,5 +1301,22 @@ const CH12_POOL = [
   "ar": {
    "q": "من 2009، مواقع الشركات والعلامات الرسمية عم تكسب جمهور بسبب تسويق السوشيال ميديا."
   }
+ },
+ {
+  "origin": "gen",
+  "type": "mcq",
+  "question": "«اشتري 2 وخود فنجان مجاناً» نوعو:",
+  "options": [
+   "Non-price promotion",
+   "Price promotion",
+   "Advertising",
+   "Personal selling"
+  ],
+  "answerIndex": 0,
+  "explanation": "الهدايا (premiums) وbuy one get one من الترويج غير السعري.",
+  "ref": {
+   "url": "chapters/chapter-12-lesson.html#sp", "page": 221,
+   "label": "ترويج المبيعات"
+  }
  }
 ];

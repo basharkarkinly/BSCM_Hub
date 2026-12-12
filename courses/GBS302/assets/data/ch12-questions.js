@@ -976,5 +976,22 @@ const CH12_POOL = [
    "url": "chapters/chapter-12-lesson.html#intro", "page": 271,
    "label": "مفهوم البريد الإلكتروني"
   }
+ },
+ {
+  "origin": "gen",
+  "type": "mcq",
+  "question": "رد على إيميل كان فيه 3 أشخاص بـ Cc وواحد بـ Bcc، بـ Reply All. مين بيوصلو الرد؟",
+  "options": [
+   "المرسل والـCc بس",
+   "المرسل بس",
+   "الكل مع الـBcc",
+   "الـBcc بس"
+  ],
+  "answerIndex": 0,
+  "explanation": "Reply All للمرسل وCc، مو Bcc.",
+  "ref": {
+   "url": "chapters/chapter-12-lesson.html#inbox", "page": 284,
+   "label": "إدارة البريد الوارد"
+  }
  }
 ];

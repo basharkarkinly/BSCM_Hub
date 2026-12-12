@@ -157,5 +157,16 @@ const CH11_POOL = [
    "url": "chapters/chapter-11-lesson.html#comp", "page": 201,
    "label": "التعويضات والمزايا"
   }
+ },
+ {
+  "origin": "gen",
+  "type": "tf",
+  "question": "تقييم الوظائف هدفو تقييم أداء الأفراد يلي شاغلينها.",
+  "answer": false,
+  "explanation": "تقييم الوظائف بيحدد القيمة النسبية للوظيفة نفسها لوضع هيكل الأجور، ومو لتقييم أداء الأفراد.",
+  "ref": {
+   "url": "chapters/chapter-11-lesson.html#eval", "page": 202,
+   "label": "تقييم الوظائف"
+  }
  }
 ];

@@ -616,5 +616,22 @@ const CH1_POOL = [
    "url": "chapters/chapter-1-lesson.html#kelloggs-toyota", "page": 11,
    "label": "مثالا Kellogg's وToyota"
   }
+ },
+ {
+  "origin": "gen",
+  "type": "mcq",
+  "question": "صاحب مطعم كلّف باحث يعرف ليش زبائن مطعمو هو نقصوا. نوع البحث حسب الجهة المنفذة:",
+  "options": [
+   "تطبيقي",
+   "علمي",
+   "استكشافي",
+   "سببي"
+  ],
+  "answerIndex": 0,
+  "explanation": "البحث التطبيقي بيحسّن الفهم لمشكلة إدارية محددة ونتائجو مهمة لمدراء المنظمة.",
+  "ref": {
+   "url": "chapters/chapter-1-lesson.html#by-executor", "page": 10,
+   "label": "تصنيف البحوث"
+  }
  }
 ];

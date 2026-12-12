@@ -414,5 +414,16 @@ const CH11_POOL = [
    "url": "chapters/chapter-11-lesson.html#materials", "page": 269,
    "label": "إدارة المواد: الشراء"
   }
+ },
+ {
+  "origin": "gen",
+  "type": "tf",
+  "question": "مفهوم «الحصول على الاحتياجات Procurement» أضيق من «الشراء Purchasing».",
+  "answer": false,
+  "explanation": "بالعكس: الحصول على الاحتياجات أوسع، بيشمل الشراء + النقل + توفير وسائل النقل + الخزن والاستقبال.",
+  "ref": {
+   "url": "chapters/chapter-11-lesson.html#materials", "page": 269,
+   "label": "إدارة المواد"
+  }
  }
 ];

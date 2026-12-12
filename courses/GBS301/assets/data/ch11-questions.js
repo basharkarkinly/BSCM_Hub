@@ -610,5 +610,39 @@ const CH11_POOL = [
    "url": "chapters/chapter-11-lesson.html#trends", "page": 222,
    "label": "أبرز توجهات الواقع المعزز"
   }
+ },
+ {
+  "origin": "gen",
+  "type": "mcq",
+  "question": "وجّهت الكاميرا عالطاولة وطلع هيكل عظمي 3D فوق الطاولة الحقيقية. هاد:",
+  "options": [
+   "واقع معزز AR",
+   "واقع افتراضي VR",
+   "عالم افتراضي كامل",
+   "CAVE"
+  ],
+  "answerIndex": 0,
+  "explanation": "AR بيجمع الافتراضي والحقيقي وبتضل شايف العالم الحقيقي.",
+  "ref": {
+   "url": "chapters/chapter-11-lesson.html#compare", "page": 213,
+   "label": "مقارنة VR وAR"
+  }
+ },
+ {
+  "origin": "gen",
+  "type": "mcq",
+  "question": "تطبيق بيعلّم العمليات الجراحية بالواقع المعزز:",
+  "options": [
+   "Touch Surgery",
+   "Star Walk",
+   "ARki",
+   "GeoGebra AR"
+  ],
+  "answerIndex": 0,
+  "explanation": "Touch Surgery للطب: تعلّم العمليات الجراحية.",
+  "ref": {
+   "url": "chapters/chapter-11-lesson.html#apps", "page": 219,
+   "label": "تطبيقات AR بالتعلم"
+  }
  }
 ];

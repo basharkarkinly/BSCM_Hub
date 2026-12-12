@@ -1451,5 +1451,39 @@ const CH6_POOL = [
   "ar": {
    "q": "Dell رجّعت شي وظائف مراكز اتصال لأمريكا من الهند بعد شكاوي زبائن مهمين."
   }
+ },
+ {
+  "origin": "gen",
+  "type": "mcq",
+  "question": "مستورد جديد ما بتعرفو والصفقة كبيرة. أأمن طريقة دفع للمصدّر:",
+  "options": [
+   "Letter of credit (L/C)",
+   "Sight draft",
+   "Open account",
+   "Consignment"
+  ],
+  "answerIndex": 0,
+  "explanation": "بالـL/C البنك بيحط جدارتو الائتمانية مكان المستورد، وبيدفع لما المستندات تطابق.",
+  "ref": {
+   "url": "chapters/chapter-6-lesson.html#payment", "page": 116,
+   "label": "طرق الدفع"
+  }
+ },
+ {
+  "origin": "gen",
+  "type": "mcq",
+  "question": "وسيط بيشتري البضاعة وبيبيعها لحسابو، والمنتج بيخسر التحكم بالمبيعات برّا:",
+  "options": [
+   "Export merchant",
+   "Broker",
+   "ECH",
+   "EMC"
+  ],
+  "answerIndex": 0,
+  "explanation": "Export merchant بيشتري وبيبيع لحسابو، وأكبر عيب خسارة التحكم بالمبيعات.",
+  "ref": {
+   "url": "chapters/chapter-6-lesson.html#modes", "page": 113,
+   "label": "طرق التصدير"
+  }
  }
 ];

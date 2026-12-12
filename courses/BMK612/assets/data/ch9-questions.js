@@ -1597,5 +1597,56 @@ const CH9_POOL = [
     "All of the above": "جميع ما سبق"
    }
   }
+ },
+ {
+  "origin": "gen",
+  "type": "mcq",
+  "question": "سعر المعمل 10$ + شحن 1$ + تأمين 0.2$، وجمرك 20% على المجموع. قديش الكلفة بعد الجمرك؟",
+  "options": [
+   "13.44$",
+   "12.00$",
+   "11.20$",
+   "13.20$"
+  ],
+  "answerIndex": 0,
+  "explanation": "11.2 × 20% = 2.24، و 11.2 + 2.24 = 13.44$.",
+  "ref": {
+   "url": "chapters/chapter-9-lesson.html#escalation", "page": 168,
+   "label": "تصاعد السعر"
+  }
+ },
+ {
+  "origin": "gen",
+  "type": "mcq",
+  "question": "شركة نزّلت سعر التصدير من المعمل، فقلّ السعر النهائي برّا بأكتر من قيمة التخفيض. ليش؟",
+  "options": [
+   "لأنو التخفيض بيقلّل أثر المضاعفة لكل الهوامش",
+   "لأنو الجمرك بيلغى",
+   "لأنو القناة صارت أطول",
+   "لأنو سعر الصرف تغيّر"
+  ],
+  "answerIndex": 0,
+  "explanation": "Lowering the export price بيقلل أثر المضاعفة (multiplier effect) لكل الهوامش.",
+  "ref": {
+   "url": "chapters/chapter-9-lesson.html#escalation", "page": 168,
+   "label": "تصاعد السعر"
+  }
+ },
+ {
+  "origin": "gen",
+  "type": "mcq",
+  "question": "شركة بتبيع برّا تحت متوسط الكلفة بس لتغطي تكاليفها الثابتة لأنو عندها فائض إنتاج:",
+  "options": [
+   "Over-capacity dumping",
+   "Predatory dumping",
+   "Tactical dumping",
+   "Government-supported dumping"
+  ],
+  "answerIndex": 0,
+  "explanation": "Over-capacity dumping: بيع بأقل من متوسط الكلفة لتغطي الثابتة على الأقل.",
+  "ref": {
+   "url": "chapters/chapter-9-lesson.html#disturbances", "page": 178,
+   "label": "اضطرابات السوق"
+  }
  }
 ];

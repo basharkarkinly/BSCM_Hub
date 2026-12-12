@@ -865,5 +865,22 @@ const CH9_POOL = [
    "url": "chapters/chapter-9-lesson.html#higher", "page": 177,
    "label": "المشتقات المتتالية والجزئية"
   }
+ },
+ {
+  "origin": "gen",
+  "type": "mcq",
+  "question": "مشتق \\(f(x)=4x^3+5x-7\\):",
+  "options": [
+   "\\(12x^2+5\\)",
+   "\\(12x^2+5-7\\)",
+   "\\(4x^2+5\\)",
+   "\\(12x^3+5\\)"
+  ],
+  "answerIndex": 0,
+  "explanation": "\\(x^n\\) مشتقو \\(nx^{n-1}\\): \\(4\\cdot3x^2=12x^2\\)، و\\(5x\\) مشتقو 5، والثابت مشتقو 0.",
+  "ref": {
+   "url": "chapters/chapter-9-lesson.html#basic", "page": 176,
+   "label": "المشتقات الأساسية"
+  }
  }
 ];

@@ -497,5 +497,39 @@ const CH5_POOL = [
   }
  },
   /* ===== أسئلة الكتاب (آخر الفصل) ===== */
-  {book:10, "origin": "bank", "type": "mcq", "question": "اختر الإجابة الخاطئة — أهم عوامل فشل العرض التقديمي هي:", "options": ["إدراكك وإلمامك لموضوع العرض", "التصلب في المكان", "عدم وجود الاتصال البصري", "رتابة الصوت"], "answerIndex": 0, "explanation": "الإلمام بالموضوع عامل نجاح مو فشل.", "ref": {"url": "chapters/chapter-5-lesson.html#delivery", "page": 158, "label": "تقديم العرض"}}
+  {book:10, "origin": "bank", "type": "mcq", "question": "اختر الإجابة الخاطئة — أهم عوامل فشل العرض التقديمي هي:", "options": ["إدراكك وإلمامك لموضوع العرض", "التصلب في المكان", "عدم وجود الاتصال البصري", "رتابة الصوت"], "answerIndex": 0, "explanation": "الإلمام بالموضوع عامل نجاح مو فشل.", "ref": {"url": "chapters/chapter-5-lesson.html#delivery", "page": 158, "label": "تقديم العرض"}},
+ {
+  "origin": "gen",
+  "type": "mcq",
+  "question": "عرض مدتو 10 دقايق. أقصى عدد وسائل إيضاح حسب القاعدة:",
+  "options": [
+   "5",
+   "10",
+   "2",
+   "20"
+  ],
+  "answerIndex": 0,
+  "explanation": "وسيلة واحدة لكل دقيقتين من العرض.",
+  "ref": {
+   "url": "chapters/chapter-5-lesson.html#visual-aids", "page": 153,
+   "label": "وسائل الإيضاح"
+  }
+ },
+ {
+  "origin": "gen",
+  "type": "mcq",
+  "question": "مقدّمة وقفت بمكانها، قرأت بصوت واحد، وما طلّعت بالجمهور. هالتلاتة اسمها:",
+  "options": [
+   "الثالوث الخطر",
+   "قاعدة 6×6",
+   "الارتجال الناجح",
+   "ماضي – حاضر – مستقبل"
+  ],
+  "answerIndex": 0,
+  "explanation": "الثالوث الخطر: التصلب بالمكان، رتابة الصوت، وعدم الاتصال البصري.",
+  "ref": {
+   "url": "chapters/chapter-5-lesson.html#delivery", "page": 158,
+   "label": "تقديم العرض"
+  }
+ }
 ];

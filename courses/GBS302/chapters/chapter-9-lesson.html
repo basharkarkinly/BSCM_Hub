@@ -20,7 +20,7 @@
 <link rel="apple-touch-icon" href="../../../assets/img/favicon.png">
 <style>.guard{visibility:hidden}</style>
 <link rel="stylesheet" href="../assets/style.css?v=20261212p">
-<link rel="stylesheet" href="../assets/extras.css">
+<link rel="stylesheet" href="../assets/extras.css?v=20261212b">
 </head>
 <body class="guard">
 
@@ -90,7 +90,8 @@
           <tr><td><b>#NULL!</b></td><td>خطأ مرجع الخلايا — عند كتابة تعبير ما بينحسب</td></tr>
           <tr><td><b>#REF!</b></td><td>مرجع على خلايا <b>محذوفة أو منقولة</b></td></tr>
         </table>
-      </div>
+      <div class="idea-ex"><b>✍️ كل خطأ بموقف:</b> <span class="ltr">=A2/B2</span> و B2 فاضية ← <span class="ltr">#DIV/0!</span> · كتبت <span class="ltr">=SUMM(A1:A5)</span> ← <span class="ltr">#NAME?</span> · <span class="ltr">=A1+B1</span> و B1 فيها «خمسة» ← <span class="ltr">#VALUE!</span> · حذفت العمود يلي الصيغة بتأشر عليه ← <span class="ltr">#REF!</span>.</div>
+</div>
 
       <div class="block" id="refs">
         <h2><span class="idx">3</span> المرجع النسبي والمطلق</h2>
@@ -113,7 +114,8 @@
           <tr><td>ROUNDUP / ROUNDDOWN</td><td>تقريب <b>للأعلى</b> دائماً / <b>للأدنى</b> دائماً</td></tr>
           <tr><td>EVEN(number) / ODD(number)</td><td>تقريب لأقرب عدد <b>زوجي</b> أعلى / <b>فردي</b> أعلى</td></tr>
         </table>
-      </div>
+      <div class="idea-ex"><b>✍️ مثال محلول:</b> رواتب 3 موظفين بقسم المبيعات: 400,000 و 550,000 و 600,000، وموظف بالإدارة 700,000.<div class="m calc">=SUMIF(B2:B5,"مبيعات",C2:C5) = 1,550,000</div><div class="m calc">=ROUND(2.456,2) = 2.46</div><div class="m calc">=ROUNDDOWN(2.456,2) = 2.45</div><div class="m calc">=EVEN(3.2) = 4</div><div class="m calc">=ODD(3.2) = 5</div></div>
+</div>
 
       <div class="block" id="stats">
         <h2><span class="idx">5</span> الدوال الإحصائية ودوال العد</h2>
@@ -128,7 +130,8 @@
           <tr><td><b>LARGE(array, k)</b> / SMALL(array, k)</td><td>أكبر / أصغر قيمة بترتيب معين (تاني أكبر قيمة ← k = 2)</td></tr>
           <tr><td>MEDIAN</td><td>القيمة الوسيطة</td></tr>
         </table>
-      </div>
+      <div class="idea-ex"><b>✍️ مثال محلول:</b> علامات 5 متدربين بـ <span class="ltr">A1:A5</span>: 70، 85، فاضية، «غائب»، 90.<div class="m calc">=COUNT(A1:A5) = 3</div><div class="sol-note">الأرقام بس</div><div class="m calc">=COUNTA(A1:A5) = 4</div><div class="sol-note">كل شي مو فاضي (مع «غائب»)</div><div class="m calc">=COUNTBLANK(A1:A5) = 1</div><div class="m calc">=AVERAGE(A1:A5) = 81.67</div><div class="m calc">=LARGE(A1:A5,2) = 85</div></div>
+</div>
 
       <div class="block" id="finance">
         <h2><span class="idx">6</span> الدوال المالية</h2>
@@ -178,7 +181,8 @@
         <div id="activity-match9"></div>
       </div>
 
-      <div id="case-study-mount"></div>
+      <div id="case-study-mount"><div class="idea-ex"><b>✍️ مثال محلول:</b> جدول بـ <span class="ltr">A2:C50</span>: رقم الموظف، الاسم، الراتب. بدها راتب الموظف 1027 بالضبط:<div class="m calc">=VLOOKUP(1027,A2:C50,3,FALSE)</div><div class="sol-note">بيدوّر بالعمود الأول، وبيرجّع من العمود التالت، وFALSE = مطابق تماماً</div>وللمكافأة: <span class="ltr">=IF(C2&gt;500000,"لا","نعم")</span> ← إذا الراتب أكبر من 500,000 ما في مكافأة.</div>
+</div>
 
       <div class="block" id="flash">
         <h2><span class="idx">🗂️</span> بطاقات فلاش — اضغط على البطاقة لتقلبها</h2>

@@ -758,7 +758,7 @@ const CH9_POOL = [
   "answer": false,
   "explanation": "خطأ — HLOOKUP <b>أفقي</b> (بالسطر الأول). العمودي <b>VLOOKUP</b> (بالعمود الأول).",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#lookup",
+   "url": "chapters/chapter-9-lesson.html#lookup", "page": 202,
    "label": "دوال البحث والدوال المنطقية ودوال المعلومات"
   }
  },
@@ -825,7 +825,7 @@ const CH9_POOL = [
   "answerIndex": 0,
   "explanation": "IF(logical_test, value_if_true, value_if_false).",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#lookup",
+   "url": "chapters/chapter-9-lesson.html#lookup", "page": 202,
    "label": "دوال البحث والدوال المنطقية ودوال المعلومات"
   }
  },
@@ -844,6 +844,74 @@ const CH9_POOL = [
   "ref": {
    "url": "chapters/chapter-9-lesson.html#lookup", "page": 205,
    "label": "دوال البحث والدوال المنطقية ودوال المعلومات"
+  }
+ },
+ {
+  "origin": "gen",
+  "type": "mcq",
+  "question": "الخلايا A1:A5 فيها: 70، 85، فاضية، «غائب»، 90. قديش =COUNT(A1:A5)؟",
+  "options": [
+   "3",
+   "4",
+   "5",
+   "1"
+  ],
+  "answerIndex": 0,
+  "explanation": "COUNT بتعد الخلايا يلي فيها أرقام بس: 70 و85 و90.",
+  "ref": {
+   "url": "chapters/chapter-9-lesson.html#stats", "page": 204,
+   "label": "دوال العد"
+  }
+ },
+ {
+  "origin": "gen",
+  "type": "mcq",
+  "question": "نفس الخلايا (70، 85، فاضية، «غائب»، 90). قديش =COUNTA(A1:A5)؟",
+  "options": [
+   "4",
+   "3",
+   "5",
+   "2"
+  ],
+  "answerIndex": 0,
+  "explanation": "COUNTA بتعد كل الخلايا غير الفارغة، ومنها النص «غائب».",
+  "ref": {
+   "url": "chapters/chapter-9-lesson.html#stats", "page": 204,
+   "label": "دوال العد"
+  }
+ },
+ {
+  "origin": "gen",
+  "type": "mcq",
+  "question": "=A1+B1 والخلية B1 فيها كلمة «خمسة». الخطأ:",
+  "options": [
+   "#VALUE!",
+   "#NAME?",
+   "#DIV/0!",
+   "#REF!"
+  ],
+  "answerIndex": 0,
+  "explanation": "#VALUE! = تمرير قيمة غير مناسبة (أحرف بدل أرقام بعملية جمع).",
+  "ref": {
+   "url": "chapters/chapter-9-lesson.html#errors", "page": 199,
+   "label": "رسائل الخطأ"
+  }
+ },
+ {
+  "origin": "gen",
+  "type": "mcq",
+  "question": "قديش =ROUND(2.456,2)؟",
+  "options": [
+   "2.46",
+   "2.45",
+   "2.5",
+   "2.4"
+  ],
+  "answerIndex": 0,
+  "explanation": "التقريب لخانتين: الخانة بعدها 6 ≥ 5 فبيطلع لفوق.",
+  "ref": {
+   "url": "chapters/chapter-9-lesson.html#math", "page": 201,
+   "label": "التقريب"
   }
  }
 ];

@@ -734,5 +734,22 @@ const CH5_POOL = [
    "url": "chapters/chapter-5-lesson.html#interface", "page": 98,
    "label": "بيئة عمل Word"
   }
+ },
+ {
+  "origin": "gen",
+  "type": "mcq",
+  "question": "بدك تستبدل كلمة بكل مستند Word دفعة وحدة:",
+  "options": [
+   "Ctrl + H ثم Replace All",
+   "Ctrl + F ثم Find Next",
+   "Ctrl + Z",
+   "Ctrl + R"
+  ],
+  "answerIndex": 0,
+  "explanation": "Ctrl + H بيفتح الاستبدال، وReplace All بيبدّل الكل.",
+  "ref": {
+   "url": "chapters/chapter-5-lesson.html#edit", "page": 108,
+   "label": "البحث والاستبدال"
+  }
  }
 ];

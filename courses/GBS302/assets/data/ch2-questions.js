@@ -618,5 +618,22 @@ const CH2_POOL = [
    "url": "chapters/chapter-2-lesson.html#tech", "page": 38,
    "label": "تقنيات الاتصال بالإنترنت"
   }
+ },
+ {
+  "origin": "gen",
+  "type": "mcq",
+  "question": "موظفة بتحكي عالتلفون الأرضي وبنفس الوقت بتتصفح، والتنزيل أسرع من الرفع. التقنية:",
+  "options": [
+   "ADSL",
+   "Dial Up",
+   "ISDN",
+   "3G"
+  ],
+  "answerIndex": 0,
+  "explanation": "ADSL: المقسّم بيخليك تحكي وتتصفح بآن واحد، والتنزيل أسرع من التحميل.",
+  "ref": {
+   "url": "chapters/chapter-2-lesson.html#tech", "page": 38,
+   "label": "تقنيات الاتصال"
+  }
  }
 ];

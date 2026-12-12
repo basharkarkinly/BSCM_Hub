@@ -652,5 +652,22 @@ const CH11_POOL = [
    "url": "chapters/chapter-11-lesson.html#cellfmt", "page": 251,
    "label": "تنسيق الخلايا"
   }
+ },
+ {
+  "origin": "gen",
+  "type": "mcq",
+  "question": "جدول 5 صفحات وبدك صف العناوين ينطبع بأول كل صفحة:",
+  "options": [
+   "Print Titles ← Rows to repeat at top",
+   "Print Selection",
+   "Landscape",
+   "Freeze Panes"
+  ],
+  "answerIndex": 0,
+  "explanation": "عناوين الأعمدة بكل صفحة من Print Titles.",
+  "ref": {
+   "url": "chapters/chapter-11-lesson.html#print", "page": 265,
+   "label": "الطباعة"
+  }
  }
 ];

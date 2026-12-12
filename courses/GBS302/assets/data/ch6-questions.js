@@ -895,5 +895,22 @@ const CH6_POOL = [
    "url": "chapters/chapter-6-lesson.html#tables", "page": 129,
    "label": "الجداول"
   }
+ },
+ {
+  "origin": "gen",
+  "type": "mcq",
+  "question": "بدك سطر جديد جوّا نفس الفقرة بلا ما تبلّش فقرة جديدة:",
+  "options": [
+   "Shift + Enter",
+   "Enter",
+   "Ctrl + Enter",
+   "Alt + Enter"
+  ],
+  "answerIndex": 0,
+  "explanation": "Shift + Enter = فاصل سطري Line Break.",
+  "ref": {
+   "url": "chapters/chapter-6-lesson.html#para", "page": 119,
+   "label": "تنسيق الفقرات"
+  }
  }
 ];

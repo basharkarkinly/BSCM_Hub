@@ -1129,5 +1129,22 @@ const CH1_POOL = [
    "url": "chapters/chapter-1-lesson.html#io", "page": 14,
    "label": "أجهزة الإدخال والإخراج"
   }
+ },
+ {
+  "origin": "gen",
+  "type": "mcq",
+  "question": "جهاز بالاستقبال بتلمسو لتختار وبتشوف النتيجة عليه. نوعو:",
+  "options": [
+   "إدخال وإخراج معاً",
+   "إدخال بس",
+   "إخراج بس",
+   "وحدة تخزين"
+  ],
+  "answerIndex": 0,
+  "explanation": "الشاشة الحساسة للمس (متل المودم) إدخال وإخراج معاً.",
+  "ref": {
+   "url": "chapters/chapter-1-lesson.html#io", "page": 13,
+   "label": "وحدات الإدخال والإخراج"
+  }
  }
 ];

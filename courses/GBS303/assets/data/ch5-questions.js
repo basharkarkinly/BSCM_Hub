@@ -74,7 +74,7 @@ const CH5_POOL = [
   "answer": true,
   "explanation": "صحيح.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#qa",
+   "url": "chapters/chapter-5-lesson.html#qa", "page": 154,
    "label": "الأسئلة والإجابة"
   }
  },
@@ -85,7 +85,7 @@ const CH5_POOL = [
   "answer": false,
   "explanation": "خطأ: قل بصدق «لا أعرف» أو اترك الجمهور يفكر بالإجابة.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#qa",
+   "url": "chapters/chapter-5-lesson.html#qa", "page": 154,
    "label": "الأسئلة والإجابة"
   }
  },
@@ -96,7 +96,7 @@ const CH5_POOL = [
   "answer": false,
   "explanation": "خطأ: السرعة الكبيرة من مشاكل الصوت أثناء التقديم.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#delivery",
+   "url": "chapters/chapter-5-lesson.html#delivery", "page": 158,
    "label": "تقديم العرض"
   }
  },
@@ -118,7 +118,7 @@ const CH5_POOL = [
   "answer": false,
   "explanation": "خطأ: الأسئلة المفتوحة قد تسبب إزعاجاً بسبب تداخل الإجابات، وطلب رفع الأيدي يتجنب ذلك.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#planning",
+   "url": "chapters/chapter-5-lesson.html#planning", "page": 151,
    "label": "تخطيط العرض"
   }
  },
@@ -169,7 +169,7 @@ const CH5_POOL = [
   "answerIndex": 1,
   "explanation": "الطرائق: رواية الطرف، رواية الفكاهات، واستخدام الأسئلة.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#planning",
+   "url": "chapters/chapter-5-lesson.html#planning", "page": 151,
    "label": "تخطيط العرض"
   }
  },
@@ -308,7 +308,7 @@ const CH5_POOL = [
   "answer": false,
   "explanation": "خطأ: 25% لصاحب السؤال و75% لباقي الجمهور.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#qa",
+   "url": "chapters/chapter-5-lesson.html#qa", "page": 154,
    "label": "الأسئلة والإجابة"
   }
  },
@@ -453,7 +453,7 @@ const CH5_POOL = [
   "explanation": "صحيح، فذلك يعطيك وقتاً أكثر للتفكير.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#delivery",
+   "url": "chapters/chapter-5-lesson.html#delivery", "page": 158,
    "label": "تفاصيل التقديم"
   }
  },
@@ -497,5 +497,39 @@ const CH5_POOL = [
   }
  },
   /* ===== أسئلة الكتاب (آخر الفصل) ===== */
-  {book:10, "origin": "bank", "type": "mcq", "question": "اختر الإجابة الخاطئة — أهم عوامل فشل العرض التقديمي هي:", "options": ["إدراكك وإلمامك لموضوع العرض", "التصلب في المكان", "عدم وجود الاتصال البصري", "رتابة الصوت"], "answerIndex": 0, "explanation": "الإلمام بالموضوع عامل نجاح مو فشل.", "ref": {"url": "chapters/chapter-5-lesson.html#delivery", "page": 158, "label": "تقديم العرض"}}
+  {book:10, "origin": "bank", "type": "mcq", "question": "اختر الإجابة الخاطئة — أهم عوامل فشل العرض التقديمي هي:", "options": ["إدراكك وإلمامك لموضوع العرض", "التصلب في المكان", "عدم وجود الاتصال البصري", "رتابة الصوت"], "answerIndex": 0, "explanation": "الإلمام بالموضوع عامل نجاح مو فشل.", "ref": {"url": "chapters/chapter-5-lesson.html#delivery", "page": 158, "label": "تقديم العرض"}},
+ {
+  "origin": "gen",
+  "type": "mcq",
+  "question": "عرض مدتو 10 دقايق. أقصى عدد وسائل إيضاح حسب القاعدة:",
+  "options": [
+   "5",
+   "10",
+   "2",
+   "20"
+  ],
+  "answerIndex": 0,
+  "explanation": "وسيلة واحدة لكل دقيقتين من العرض.",
+  "ref": {
+   "url": "chapters/chapter-5-lesson.html#visual-aids", "page": 153,
+   "label": "وسائل الإيضاح"
+  }
+ },
+ {
+  "origin": "gen",
+  "type": "mcq",
+  "question": "مقدّمة وقفت بمكانها، قرأت بصوت واحد، وما طلّعت بالجمهور. هالتلاتة اسمها:",
+  "options": [
+   "الثالوث الخطر",
+   "قاعدة 6×6",
+   "الارتجال الناجح",
+   "ماضي – حاضر – مستقبل"
+  ],
+  "answerIndex": 0,
+  "explanation": "الثالوث الخطر: التصلب بالمكان، رتابة الصوت، وعدم الاتصال البصري.",
+  "ref": {
+   "url": "chapters/chapter-5-lesson.html#delivery", "page": 158,
+   "label": "تقديم العرض"
+  }
+ }
 ];

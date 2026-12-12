@@ -514,5 +514,22 @@ const CH3_POOL = [
   }
  },
   /* ===== أسئلة الكتاب (آخر الفصل) ===== */
-  {book:4, "origin": "bank", "type": "tf", "question": "يعد الاهتمام بثقافة الشركة من أهم المهارات التي تبحث عنها الشركات؛ ويجب أن يكتسبها الطلاب خلال أعوام الدراسة في الجامعة.", "answer": false, "explanation": "خطأ حسب المقرر.", "ref": {"url": "chapters/chapter-3-lesson.html#know-company", "page": 74, "label": "التعرف على ثقافة الشركة"}}
+  {book:4, "origin": "bank", "type": "tf", "question": "يعد الاهتمام بثقافة الشركة من أهم المهارات التي تبحث عنها الشركات؛ ويجب أن يكتسبها الطلاب خلال أعوام الدراسة في الجامعة.", "answer": false, "explanation": "خطأ حسب المقرر.", "ref": {"url": "chapters/chapter-3-lesson.html#know-company", "page": 74, "label": "التعرف على ثقافة الشركة"}},
+ {
+  "origin": "gen",
+  "type": "mcq",
+  "question": "موظفة بأول أسبوع اكتشفت إنو الشغل مختلف عن توقعاتها وعم تتعلم القواعد. بأي مرحلة تأقلم؟",
+  "options": [
+   "المواجهة",
+   "ما قبل الوصول",
+   "التحول",
+   "التقاعد"
+  ],
+  "answerIndex": 0,
+  "explanation": "بمرحلة المواجهة بيقارن الموظف توقعاتو بالواقع وبيتعلّم القواعد.",
+  "ref": {
+   "url": "chapters/chapter-3-lesson.html#integration", "page": 86,
+   "label": "التأقلم والدمج التنظيمي"
+  }
+ }
 ];

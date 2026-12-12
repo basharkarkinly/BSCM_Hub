@@ -20,7 +20,7 @@
 <link rel="apple-touch-icon" href="../../../assets/img/favicon.png">
 <style>.guard{visibility:hidden}</style>
 <link rel="stylesheet" href="../assets/style.css?v=20261211b">
-<link rel="stylesheet" href="../assets/extras.css">
+<link rel="stylesheet" href="../assets/extras.css?v=20261212a">
 </head>
 <body class="guard">
 
@@ -125,21 +125,53 @@
   </div>
 
   <div class="block" id="c2-financial">
-    <h2><span class="idx">8</span> الدوال المالية</h2>
+    <h2><span class="idx">8</span> الدوال المالية — كل دالة مع مثال محلول</h2>
+<div class="simple"><span class="simple-tag">💬 الفكرة ببساطة</span>Excel فيه دوال جاهزة بتحسبلك قيمة المصاري عبر الزمن: قديش بتسوى دفعات جاية <b>اليوم</b> (PV)، قديش بيصير مبلغ <b>بعد سنين</b> (FV)، وهل الاستثمار <b>مربح</b> ولّا لأ (NPV). ما بدك تحفظ رياضيات: بتحط الأرقام بخلايا، وبتكتب الدالة، وExcel بيحسب. المهم تعرف <b>أي دالة</b> لأي سؤال، و<b>شو تحط بكل وسيط</b>.</div>
+<p>شكل أي دالة: <b>= اسم الدالة ( وسيط أول ; وسيط ثاني ; … )</b> — الوسطاء بين قوسين وبيفصل بيناتهن فاصلة منقوطة، متل <b class="ltr">=PV(B5;B4;B3)</b>.</p>
+<h3 id="c2-fin-args">الوسطاء المشتركة (رح تشوفها بكل الدوال)</h3>
 <div class="tbl-wrap"><table class="cmp">
-      <tr><th>الدالة</th><th>الاستخدام</th><th>الصيغة</th></tr>
-      <tr id="c2-pv"><td class="mono">PV</td><td>القيمة الحالية — جدوى استثمار طويل الأجل، القيمة الحالية للتدفقات النقدية</td><td class="mono">PV(rate;nper;pmt;fv;type)</td></tr>
-      <tr id="c2-fv"><td class="mono">FV</td><td>القيمة المستقبلية لاستثمار معين، دفعات دورية ثابتة</td><td class="mono">FV(rate;nper;pmt;pv;type)</td></tr>
-      <tr id="c2-npv"><td class="mono">NPV</td><td>صافي القيمة الحالية — ربحية استثمار بمعدل خصم + دفعات مستقبلية</td><td class="mono">NPV(rate;value1;value2;...)</td></tr>
-    </table></div>
-    <ul>
-      <li id="c2-fin-args"><b>rate:</b> معدل الفائدة/الخصم لكل فترة زمنية.</li>
-      <li><b>nper:</b> عدد الدفعات/العوائد الدورية.</li>
-      <li><b>pmt:</b> قيمة الدفعة الدورية.</li>
-      <li><b>type:</b> 0 = الاستحقاق بنهاية الفترة (الافتراضي)، 1 = بداية الفترة.</li>
-    </ul>
-    <div class="callout"><span class="tag">📌 ملاحظة</span><p id="c2-npv-profit"><b>الاستثمار مربح</b> إذا كانت صافي القيمة الحالية (NPV) له <b>أكبر من الصفر</b>. يمكن استخدام أداة <b>Goal Seek</b> مع NPV لتحديد تكلفة الاستثمار أو معدل الخصم الذي يجعله مربحاً.</p></div>
-  <div class="callout" id="c2-extra-pv"><span class="tag">📌 من أسئلة الدورات السابقة</span><p id="c2-pv-sign"><b>إشارة الدفعات:</b> في دوال PV وFV وNPV تُكتب الدفعات الصادرة (المدفوعة) بقيمة <b>سالبة</b> والإيرادات (الداخلة) بقيمة <b>موجبة</b>.</p></div>
+<tr><th>الوسيط</th><th>معناه بكلمات الكتاب</th><th>مثال</th></tr>
+<tr><td class="mono">rate</td><td>المعدل: معدل الفائدة أو معدل الخصم، <b>كل فترة زمنية</b>.</td><td class="mono">5%</td></tr>
+<tr><td class="mono">nper</td><td>عدد الدفعات أو العوائد الدورية للاستثمار.</td><td class="mono">5</td></tr>
+<tr><td class="mono">pmt</td><td>قيمة العائد أو الدفعة الدورية (الدفعات المتساوية).</td><td class="mono">10000</td></tr>
+<tr><td class="mono">pv / fv</td><td>القيمة الحالية / القيمة المستقبلية (إذا انحذفت fv بتنعتبر صفر).</td><td class="mono">-7500</td></tr>
+<tr><td class="mono">type</td><td>شكل الاستحقاق: <b>0</b> = نهاية الفترة (الافتراضي إذا ما كتبناه)، <b>1</b> = بداية الفترة.</td><td class="mono">0</td></tr>
+</table></div>
+<div class="idea-ex" id="c2-rate-nper"><b>✍️ مثال مباشر — نفس الوحدة لـ rate وnper:</b> قرض <b>4 سنين</b> بفائدة سنوية <b>12%</b> وبتدفع <b>كل شهر</b>. الفترة هون شهر، فلازم الاتنين يصيروا شهريين:
+<div class="m calc">rate = 12% / 12 = 1%</div><div class="m calc">nper = 12 × 4 = 48</div>
+وإذا كتبت rate = 12% وnper = 48 بيطلع الجواب غلط، لأنك حطيت فائدة سنة على كل شهر.</div>
+<div class="callout" id="c2-extra-pv"><span class="tag">📌 من أسئلة الدورات السابقة</span><p id="c2-pv-sign"><b>إشارة الدفعات:</b> في دوال PV وFV وNPV تُكتب الدفعات الصادرة (المدفوعة) بقيمة <b>سالبة</b> والإيرادات (الداخلة) بقيمة <b>موجبة</b>.</p></div>
+<div class="idea-ex"><b>✍️ مثال مباشر — الإشارة:</b> حطّيت وديعة <b>100,000</b> بالبنك. بالنسبة إلك هي مصاري طالعة من جيبتك ← بتنكتب <b class="ltr">-100000</b>. وبالنسبة للبنك هي مصاري داخلة ← <b class="ltr">100000</b>. ولهيك نتيجة PV بمثالنا الجاي بتطلع سالبة: يعني هاد المبلغ يلي لازم <b>تدفعو</b> اليوم.</div>
+
+<h3 class="fn-h" id="c2-pv"><span class="fn-num">1</span><span class="mono">PV</span> — القيمة الحالية</h3><p>من أهم دوال تقييم الاستثمارات. بتستخدم لتحديد مدى <b>جدوى استثمار طويل الأجل</b>، وبتحسب <b>القيمة الحالية للتدفقات النقدية</b> من بديل استثماري معيّن. القيمة الحالية هي المبلغ الإجمالي يلي بتساويه سلسلة دفعات السداد المستقبلية <b>اليوم</b>، والاستثمار جيد لما تكون القيمة الحالية <b>أكبر من تكلفة الاستثمار</b>.</p><div class="fn-syntax">=PV(rate;nper;pmt;fv;type)</div>
+<div class="simple"><span class="simple-tag">💬 ليش؟</span>10,000 بتقبضها بعد 5 سنين أقل قيمة من 10,000 بإيدك هلّق (لأنك لو معك ياها هلّق بتشغّلها وبتربح). فـ PV بترجّع كل الدفعات الجاية لـ«قيمتها اليوم» وبتجمعها.</div>
+<div class="xl-wrap"><table class="xl"><caption>مثال الكتاب: ورقة العمل (الشكل 3-1) — القيم بالعمود B</caption><tr class="xl-cols"><th></th><th>A</th><th>B</th></tr><tr class="xl-h"><th>1</th><td><b>وصف الاستثمار</b></td><td class="xl-a"></td></tr><tr><th>2</th><td>مبلغ الاستثمار</td><td class="xl-a">40000</td></tr><tr><th>3</th><td>العائد السنوي</td><td class="xl-a">10000</td></tr><tr><th>4</th><td>عدد الدفعات السنوية</td><td class="xl-a">5</td></tr><tr><th>5</th><td>معدل الخصم</td><td class="xl-a">5%</td></tr><tr class="xl-h"><th>6</th><td><b>وصف الناتج</b></td><td class="xl-a"><b>صيغة الدالة</b></td></tr><tr class="xl-res"><th>7</th><td>القيمة الحالية ← الخلية B7 فيها <span class="mono ltr">=PV(B5;B4;B3; ;0)</span></td><td class="xl-a"><span class="neg">-43,294.77</span></td></tr></table></div>
+<details class="accordion sol-v2" id="ex-pv"><summary><span class="sum-body"><span class="sum-tag">✍️ مثال PV · من الكتاب</span><span class="sum-q">استثمار تكلفته <b>40,000</b> ل.س، وبيعطي عائد <b>10,000</b> كل سنة لمدة <b>5</b> سنين، ومعدل الخصم <b>5%</b>. <b>احسب</b> القيمة الحالية بـ Excel، وقرّر: هل الاستثمار جيد؟</span><span class="sol-hint">اضغط لتشوف الحل خطوة خطوة ⬇</span></span></summary><div class="sol"><div class="sol-step"><div class="sol-why"><span class="sol-n">①</span>المطلوب: قيمة الدفعات الجاية «اليوم» ← دالة PV</div></div><div class="sol-step"><div class="sol-why"><span class="sol-n">②</span>منعبّي الوسطاء من الخلايا: المعدل بـ B5، عدد الدفعات بـ B4، الدفعة بـ B3. ما في قيمة مستقبلية فمنتركها فاضية، والعائد آخر كل سنة ← type = 0</div><div class="sol-f">📐 <span class="ltr">=PV(rate;nper;pmt;fv;type)</span></div><div class="m calc">=PV(B5;B4;B3; ;0)</div></div><div class="sol-step"><div class="sol-why"><span class="sol-n">③</span>Excel بيحسب (منكتبها يدوي بس لنفهم شو صار):</div><div class="sol-f">📐 <span class="ltr">PV = pmt × [1 − (1+rate)<sup>−nper</sup>] ÷ rate</span></div><div class="m calc">10000 × [1 − 1.05<sup>−5</sup>] ÷ 0.05</div><div class="m calc">= 43,294.77</div><div class="sol-note">الإشارة سالبة بـ Excel لأنها مصاري <b>طالعة</b> من جيبة المستثمر.</div></div><div class="sol-step"><div class="sol-why"><span class="sol-n">④</span>منقارن مع تكلفة الاستثمار:</div><div class="m calc">43,294.77 &gt; 40,000</div></div><div class="sol-ans"><span class="sol-lbl">✅ الجواب</span><div class="calc-t">القيمة الحالية = <b class="ltr">-43,294.77</b> ← الاستثمار <b>جيد</b></div><div class="sol-ans-txt">المستثمر مستعد يدفع اليوم لحد 43,294.77 ليقبض 10,000 كل سنة لـ5 سنين (يعني 50,000 بالمجموع). وبما إنو التكلفة 40,000 بس (أقل من القيمة الحالية) فالاستثمار مجدي.</div></div></div></details>
+<div class="example"><span class="tag">⚠️ انتبه</span><p>بنص الكتاب مكتوب «عائد مقداره 100000» بس ورقة العمل والنتيجة مبنيين على <b>10,000</b> (وبيقول بعدها «5 سنين أي 50000»). يعني الرقم الصح للمثال هو 10,000.</p></div>
+<h3 class="fn-h" id="c2-npv"><span class="fn-num">2</span><span class="mono">NPV</span> — صافي القيمة الحالية</h3><p>بتستخدم لحساب <b>ربحية استثمار معيّن</b> باستخدام معدل الخصم أو التخفيض (rate) وسلسلة مكوّنة من الدفعات المستقبلية (قيم سالبة) ومن الإيرادات (قيم موجبة).</p><div class="fn-syntax">=NPV(rate;value1;value2;...)</div>
+<ul><li><span class="mono">rate</span>: معدل الخصم أو التخفيض بفترة زمنية وحدة.</li><li><span class="mono">value1;value2;…</span>: الدفعات والإيرادات بكل فترة (لحد 255 وسيط)، على فترات متساوية وبتصير <b>بنهاية كل فترة</b>. والترتيب مهم لأنو بيعكس ترتيب السيولة، فلازم تدخلها بالتسلسل الصحيح.</li></ul>
+<div class="callout"><span class="tag">📌 القاعدة</span><p id="c2-npv-profit"><b>الاستثمار مربح</b> إذا كانت صافي القيمة الحالية (NPV) له <b>أكبر من الصفر</b>. يمكن استخدام أداة <b>Goal Seek</b> مع NPV لتحديد تكلفة الاستثمار أو معدل الخصم الذي يجعله مربحاً.</p></div>
+<div class="simple"><span class="simple-tag">💬 الفرق بين PV وNPV</span><b>PV</b>: دفعات <b>متساوية</b> (نفس المبلغ كل سنة). <b>NPV</b>: تدفقات <b>مختلفة</b> كل سنة (ممكن خسارة سنة وربح سنة)، وبيطلعلك <b>صافي</b> الربح بعد ما تطرح التكلفة. وانتبه: NPV بتعتبر أول قيمة بآخر <b>السنة الأولى</b>، فالتكلفة يلي بتندفع <b>اليوم</b> ما بتنحط جوّا الدالة، بتنطرح برّا.</div>
+<div class="xl-wrap"><table class="xl"><caption>مثال الكتاب: ورقة العمل (الشكل 3-2)</caption><tr class="xl-cols"><th></th><th>A</th><th>B</th></tr><tr class="xl-h"><th>1</th><td class="xl-a"><b>البيانات</b></td><td><b>الوصف</b></td></tr><tr><th>2</th><td class="xl-a">8%</td><td>معدل الخصم السنوي</td></tr><tr><th>3</th><td class="xl-a">300000</td><td>التكلفة الأولية للاستثمار</td></tr><tr><th>4</th><td class="xl-a">-75000</td><td>خسارة السنة الأولى</td></tr><tr><th>5</th><td class="xl-a">100000</td><td>العائد من السنة الثانية</td></tr><tr><th>6</th><td class="xl-a">150000</td><td>العائد من السنة الثالثة</td></tr><tr><th>7</th><td class="xl-a">200000</td><td>العائد من السنة الرابعة</td></tr><tr class="xl-res"><th>9</th><td class="xl-a"><span class="neg">-17,629.76</span></td><td><span class="mono">=NPV(A2;A4;A5;A6;A7)-A3</span> ← التكلفة مدفوعة اليوم</td></tr><tr class="xl-res"><th>10</th><td class="xl-a">4,592.47</td><td><span class="mono">=NPV(A2;(-A3+A4);A5;A6;A7)</span> ← التكلفة بنهاية السنة الأولى</td></tr></table></div>
+<details class="accordion sol-v2" id="ex-npv"><summary><span class="sum-body"><span class="sum-tag">✍️ مثال NPV · من الكتاب</span><span class="sum-q">استثمار تكلفته الأولية <b>300,000</b>. منتوقع <b>نخسر 75,000</b> بالسنة الأولى، ونربح <b>100,000</b> بالتانية و<b>150,000</b> بالتالتة و<b>200,000</b> بالرابعة. معدل الخصم <b>8%</b>. <b>هل الاستثمار مربح؟</b> وكم بيصير NPV إذا دفعنا التكلفة <b>بنهاية السنة الأولى</b> بدل بدايتها؟</span><span class="sol-hint">اضغط لتشوف الحل خطوة خطوة ⬇</span></span></summary><div class="sol"><div class="sol-part">أ) التكلفة مدفوعة اليوم (بداية السنة الأولى)</div><div class="sol-step"><div class="sol-why"><span class="sol-n">①</span>التدفقات مو متساوية (خسارة وبعدين أرباح مختلفة) ← دالة NPV مو PV</div></div><div class="sol-step"><div class="sol-why"><span class="sol-n">②</span>منحط جوّا الدالة السنين الأربعة بالترتيب، والخسارة بإشارة سالبة (<b class="ltr">A4 = -75000</b>)</div><div class="sol-f">📐 <span class="ltr">=NPV(rate;value1;value2;…)</span></div><div class="m calc">=NPV(A2;A4;A5;A6;A7)</div></div><div class="sol-step"><div class="sol-why"><span class="sol-n">③</span>Excel بيخصم كل سنة لقيمتها اليوم وبيجمعهن (منفرجيها يدوي):</div><div class="sol-f">📐 كل قيمة ÷ <span class="ltr">(1.08)<sup>n</sup></span> (n = رقم السنة)</div><div class="m calc">-75,000 ÷ 1.08 = -69,444.44</div><div class="m calc">100,000 ÷ 1.08<sup>2</sup> = 85,733.88</div><div class="m calc">150,000 ÷ 1.08<sup>3</sup> = 119,074.84</div><div class="m calc">200,000 ÷ 1.08<sup>4</sup> = 147,005.97</div><div class="m calc">المجموع ≈ 282,370.24</div></div><div class="sol-step"><div class="sol-why"><span class="sol-n">④</span>التكلفة اندفعت اليوم، فما بتنخصم ← منطرحها برّا الدالة</div><div class="sol-f">📐 <span class="ltr">=NPV(…) − A3</span></div><div class="m calc">282,370.24 − 300,000 = -17,629.76</div></div><div class="sol-part">ب) التكلفة مدفوعة بنهاية السنة الأولى</div><div class="sol-step"><div class="sol-why"><span class="sol-n">⑤</span>هلّق التكلفة صارت مع تدفق السنة الأولى، فمنجمعهن ومنحطهن أول قيمة جوّا الدالة</div><div class="sol-f">📐 <span class="ltr">value1 = −A3 + A4</span></div><div class="m calc">-300,000 + (-75,000) = -375,000</div></div><div class="sol-step"><div class="sol-why"><span class="sol-n">⑥</span>منحسب من جديد:</div><div class="m calc">=NPV(A2;(-A3+A4);A5;A6;A7)</div><div class="m calc">= 4,592.47</div><div class="sol-note">صار موجب لأنو التكلفة انخصمت سنة كاملة، فقيمتها اليوم صارت أقل.</div></div><div class="sol-ans"><span class="sol-lbl">✅ الجواب</span><div class="calc-t">الحالة أ: NPV = <b class="ltr">-17,629.76</b> ← <b>مو مربح</b><br>الحالة ب: NPV = <b class="ltr">4,592.47</b> ← <b>مربح</b></div><div class="sol-ans-txt">الإشارة السالبة بالحالة الأولى معناها إنو الاستثمار بيحقق خسارة 17,629.76. ولما تأخّر دفع التكلفة سنة، صافي القيمة صار أكبر من الصفر، فصار مربح.</div></div></div></details>
+<h4 class="fn-sub" id="c2-goal-seek">استخدام أداة الاستهداف Goal Seek مع NPV</h4>
+<p>بدنا نعرف: <b>لأي تكلفة</b> بيصير الاستثمار مربح؟ منخلّي Excel يجرّب بدالنا. من قائمة <b>بيانات</b> ← <b>تحليل ماذا-لو</b> ← <b>استهداف</b>، وبنافذة الاستهداف منعبّي:</p>
+<div class="tbl-wrap"><table class="cmp"><tr><th>الخانة</th><th>شو منكتب</th><th>ليش</th></tr><tr><td>تعيين الخلية</td><td class="mono">A9</td><td>الخلية يلي فيها صيغة NPV (لازم تكون صيغة)</td></tr><tr><td>إلى القيمة</td><td class="mono">1</td><td>القيمة المستهدفة: بدنا NPV أكبر من الصفر</td></tr><tr><td>بتغيير الخلية</td><td class="mono">$A$3</td><td>الخلية يلي بدنا نغيّرها (التكلفة)</td></tr></table></div>
+<div class="idea-ex"><b>✍️ النتيجة بمثالنا:</b> Excel بيغيّر A3 من <b class="ltr">300,000</b> لـ <b class="ltr">282,369</b> فبيصير NPV = 1. يعني <b>لو كانت التكلفة 282,369 أو أقل كان الاستثمار مربح</b>. وبنفس الطريقة منلاقي معدل الخصم يلي بيخلّيه مربح، بس منغيّر <b>A2</b> بدل A3.</div>
+<div class="lab" id="lab-npv-wrap"><h4>🧪 مختبر NPV: غيّر الأرقام وشوف القرار</h4><p class="lab-hint">غيّر المعدل أو التكلفة أو أرباح السنين، واختار إيمتى بتندفع التكلفة. رح تشوف الصيغة متل ما بتنكتب بـ Excel، وقيمة كل سنة اليوم، والقرار. وجرّب زر «استهداف» ليلاقي أعلى تكلفة بتخلّي الاستثمار مربح.</p><div id="lab-npv"></div></div>
+<h3 class="fn-h" id="c2-fv"><span class="fn-num">3</span><span class="mono">FV</span> — القيمة المستقبلية</h3><p>بتحسب <b>القيمة المستقبلية لاستثمار ما</b>، بيستند إلى <b>دفعات دورية ثابتة ومعدل فائدة ثابت</b>، وهي بعكس دالة القيمة الحالية.</p><div class="fn-syntax">=FV(rate;nper;pmt;pv;type)</div>
+<ul><li><span class="mono">pmt</span>: قيمة الدفعة الدورية (حال الدفعات المتساوية)، لحساب القيمة المستقبلية لسلسلة الدفعات المتساوية.</li><li><span class="mono">pv</span>: القيمة الحالية، لحساب القيمة المستقبلية لدفعة واحدة كبيرة ببداية الفترة، أو لدفعة أولية مختلفة عن الدفعات الدورية.</li></ul>
+<div class="xl-wrap"><table class="xl"><caption>مثال الكتاب: ورقة العمل (الشكل 3-4)</caption><tr class="xl-cols"><th></th><th>A</th><th>B</th></tr><tr class="xl-h"><th>1</th><td class="xl-a"><b>البيانات</b></td><td><b>الوصف</b></td></tr><tr><th>2</th><td class="xl-a">6%</td><td>معدل الفائدة السنوية</td></tr><tr><th>3</th><td class="xl-a">35</td><td>عدد مرات الدفع</td></tr><tr><th>4</th><td class="xl-a">-2,000</td><td>مقدار الدفعة</td></tr><tr><th>5</th><td class="xl-a"><i>(فاضية)</i> / -7,500</td><td>القيمة الحالية (الدفعة الأولى)</td></tr><tr><th>6</th><td class="xl-a">1</td><td>الدفع مستحق عند بداية الفترة</td></tr><tr class="xl-res"><th>8</th><td class="xl-a">236,242 / 293,887</td><td>القيمة المستقبلية ← <span class="mono">=FV(A2;A3;A4; ;A6)</span></td></tr></table></div>
+<details class="accordion sol-v2" id="ex-fv"><summary><span class="sum-body"><span class="sum-tag">✍️ مثال FV · من الكتاب</span><span class="sum-q">عامل بدو يشترك بصندوق تعويض نهاية الخدمة: بيدفع <b>2,000</b> ل.س <b>مع بداية كل سنة</b>. قديش بيصير تعويضه بعد <b>35</b> سنة إذا الفائدة <b>6%</b> سنوياً؟ وكم بيصير إذا دفع كمان <b>7,500</b> دفعة أولى لمرة وحدة؟</span><span class="sol-hint">اضغط لتشوف الحل خطوة خطوة ⬇</span></span></summary><div class="sol"><div class="sol-part">أ) بدون دفعة أولى</div><div class="sol-step"><div class="sol-why"><span class="sol-n">①</span>المطلوب قيمة المبلغ <b>بعد</b> 35 سنة ← دالة FV</div></div><div class="sol-step"><div class="sol-why"><span class="sol-n">②</span>الدفعة طالعة من جيبة العامل ← بإشارة سالبة (<b class="ltr">A4 = -2000</b>). وما في دفعة أولى ← منترك pv فاضي. والدفع <b>ببداية</b> كل سنة ← type = 1</div><div class="sol-f">📐 <span class="ltr">=FV(rate;nper;pmt;pv;type)</span></div><div class="m calc">=FV(A2;A3;A4; ;A6)</div></div><div class="sol-step"><div class="sol-why"><span class="sol-n">③</span>Excel بيحسب:</div><div class="m calc">= 236,242</div><div class="sol-note">لاحظ: العامل دفع 2,000 × 35 = 70,000 بس، والباقي كلو فوائد تراكمت.</div></div><div class="sol-part">ب) مع دفعة أولى 7,500</div><div class="sol-step"><div class="sol-why"><span class="sol-n">④</span>الدفعة الأولى المختلفة عن الدورية بتنحط بالوسيط <b>pv</b> (بإشارة سالبة كمان)</div><div class="m calc">=FV(6%;35;-2000;-7500;1)</div><div class="m calc">= 293,887</div></div><div class="sol-ans"><span class="sol-lbl">✅ الجواب</span><div class="calc-t">بدون دفعة أولى: <b class="ltr">236,242</b> ل.س<br>مع دفعة أولى: <b class="ltr">293,887</b> ل.س</div><div class="sol-ans-txt">type = 1 لأنو الدفع مع بداية كل سنة. والدفعة الأولى بتروح على pv لأنها مبلغ لمرة وحدة مو دفعة دورية.</div></div></div></details>
+<h3 class="fn-h" id="c2-fin-more">باقي الدوال المالية بالكتاب (4 ← 10)</h3><p>هدول أقل تكراراً بالامتحان، بس الكتاب بيذكرهن مع مثال لكل وحدة. المهم تعرف <b>شو بترجّع</b> كل دالة، ووسطاءها الأساسية.</p>
+<details class="accordion fn-more" id="c2-accrint"><summary><span><span class="fn-num">4</span><span class="mono">ACCRINT</span> — الفائدة المستحقة</span></summary><div class="accordion-body"><p>بترجّع <b>الفائدة المستحقة لورقة مالية</b> بيتم سداد فائدة دورية عنها.</p><div class="fn-syntax">=ACCRINT(issue;first_interest;settlement;rate;par;frequency;[basis];[calc_method])</div><p class="fn-args"><b>issue</b> تاريخ الإصدار · <b>first_interest</b> تاريخ أول فائدة · <b>settlement</b> تاريخ التسوية (بعد الإصدار، لما تنعطى الورقة للمشتري) · <b>rate</b> السعر السنوي لفائدة القسيمة · <b>par</b> سعر التداول (إذا انحذف = 1000) · <b>frequency</b> عدد مدفوعات القسيمة بالسنة: 1 سنوية، 2 نصف سنوية، 4 ربع سنوية · <b>calc_method</b>: TRUE (الافتراضي) من الإصدار للتسوية، FALSE من first_interest للتسوية.</p><div class="idea-ex"><b>✍️ مثال الكتاب:</b> سند خزانة: إصدار 1/3/2008، أول فائدة 31/8/2008، تسوية 1/5/2008، فائدة 10%، قيمة اسمية 1000، نصف سنوي، أساس 30/360 ← <b class="ltr">=ACCRINT(A2;A3;A4;A5;A6;A7;A8) = 16.67</b>. ولو تاريخ الإصدار 5/3/2008 مع FALSE ← 15.56.</div></div></details>
+<details class="accordion fn-more" id="c2-coupdaybs"><summary><span><span class="fn-num">5</span><span class="mono">COUPDAYBS</span> — أيام القسيمة</span></summary><div class="accordion-body"><p>بترجّع <b>عدد الأيام من بداية فترة القسيمة حتى تاريخ التسوية</b> الخاص بها.</p><div class="fn-syntax">=COUPDAYBS(settlement;maturity;frequency;[basis])</div><p class="fn-args"><b>settlement</b> تاريخ التسوية · <b>maturity</b> تاريخ الاستحقاق (انتهاء صلاحية الورقة) · <b>frequency</b> متل ACCRINT · <b>basis</b> أساس عد الأيام.</p><div class="idea-ex"><b>✍️ مثال الكتاب:</b> تسوية 25/01/2011، استحقاق 15/11/2011، قسيمة نصف سنوية، أساس فعلي/فعلي ← <b class="ltr">=COUPDAYBS(A2;A3;A4;A5) = 71</b> يوم.</div></div></details>
+<details class="accordion fn-more" id="c2-cumipmt"><summary><span><span class="fn-num">6</span><span class="mono">CUMIPMT</span> — الفائدة التراكمية</span></summary><div class="accordion-body"><p>بترجّع <b>الفائدة التراكمية المدفوعة لقرض</b> بين فترتين start_period وend_period.</p><div class="fn-syntax">=CUMIPMT(rate;nper;pv;start_period;end_period;type)</div><p class="fn-args"><b>pv</b> القيمة الحالية (مبلغ القرض) · <b>start_period</b> أول فترة بالحساب (الترقيم بيبلش من 1) · <b>end_period</b> آخر فترة.</p><div class="idea-ex"><b>✍️ مثال الكتاب:</b> قرض 125,000 لـ30 سنة بفائدة 9% سنوياً ودفع شهري ← فائدة السنة التانية (الأشهر 13 لـ 24): <b class="ltr">=CUMIPMT(A2/12;A3*12;A4;13;24;0) = -11,135.23</b>، وفائدة الشهر الأول بس: <b class="ltr">=CUMIPMT(A2/12;A3*12;A4;1;1;0) = -937.50</b>.</div></div></details>
+<details class="accordion fn-more" id="c2-cumprinc"><summary><span><span class="fn-num">7</span><span class="mono">CUMPRINC</span> — رأس المال التراكمي</span></summary><div class="accordion-body"><p>بترجّع <b>رأس المال التراكمي المدفوع لقرض</b> بين فترتين start_period وend_period.</p><div class="fn-syntax">=CUMPRINC(rate;nper;pv;start_period;end_period;type)</div><p class="fn-args">نفس وسطاء CUMIPMT بالضبط، بس هون منحسب الجزء يلي بيسدّ <b>أصل القرض</b> مو الفائدة.</p><div class="idea-ex"><b>✍️ مثال الكتاب:</b> نفس القرض (125,000، 30 سنة، 9%) ← رأس المال المدفوع بالسنة التانية: <b class="ltr">=CUMPRINC(A2/12;A3*12;A4;13;24;0) = -934.11</b>، وبالشهر الأول: <b class="ltr">-68.28</b>. لاحظ: بأول القرض أغلب القسط فائدة (937.50) وجزء صغير أصل (68.28).</div></div></details>
+<details class="accordion fn-more" id="c2-db"><summary><span><span class="fn-num">8</span><span class="mono">DB</span> — الاهتلاك المتناقص</span></summary><div class="accordion-body"><p>بترجّع <b>اهتلاك أصل لفترة معيّنة</b> باستخدام أسلوب <b>الرصيد المتناقص الثابت</b>.</p><div class="fn-syntax">=DB(cost;salvage;life;period;[month])</div><p class="fn-args"><b>cost</b> التكلفة الأولية · <b>salvage</b> القيمة عند نهاية الاهتلاك (القيمة الباقية) · <b>life</b> عدد فترات الاهتلاك · <b>period</b> الفترة المطلوبة (نفس وحدة life) · <b>month</b> عدد أشهر السنة الأولى (إذا انحذف = 12).</p><div class="idea-ex"><b>✍️ مثال الكتاب:</b> آلة بمليون، قيمتها الباقية 100,000، عمرها 6 سنين، والسنة الأولى 7 أشهر بس ← السنة 1: <b class="ltr">=DB(A2;A3;A4;1;7) = 186,083.33</b>، السنة 2: <b class="ltr">259,639.42</b>، السنة 3: <b class="ltr">176,814.44</b>. (بجدول الكتاب السنة التانية مكتوبة 25963,42 وهي غلطة طباعة، الصح 259,639.42.)</div></div></details>
+<details class="accordion fn-more" id="c2-effect"><summary><span><span class="fn-num">9</span><span class="mono">EFFECT</span> — معدل الفائدة الفعلي</span></summary><div class="accordion-body"><p>بترجّع <b>معدل الفائدة السنوي الساري المفعول</b> (الفعلي)، بالنظر لمعدل الفائدة السنوي الاسمي وعدد الفترات المركّبة بالسنة.</p><div class="fn-syntax">=EFFECT(nominal_rate;npery)</div><p class="fn-args"><b>nominal_rate</b> معدل الفائدة الاسمي · <b>npery</b> عدد الفترات المركّبة كل سنة.</p><div class="idea-ex"><b>✍️ مثال الكتاب:</b> فائدة اسمية 5.25% بتتركّب 4 مرات بالسنة ← <b class="ltr">=EFFECT(A2;A3) = 0.0535427</b> يعني الفعلي ≈ <b class="ltr">5.35%</b> (أكبر من الاسمي لأنو الفائدة بتنحسب على الفائدة).</div></div></details>
+<details class="accordion fn-more" id="c2-ppmt"><summary><span><span class="fn-num">10</span><span class="mono">PPMT</span> — دفعة رأس المال</span></summary><div class="accordion-body"><p>بترجّع <b>الدفعة لرأس المال</b> لفترة استثمار معيّنة استناداً لدفعات دورية ثابتة ومعدل فائدة ثابت.</p><div class="fn-syntax">=PPMT(rate;per;nper;pv;[fv];[type])</div><p class="fn-args"><b>per</b> الفترة المطلوبة (بين 1 وnper) · <b>pv</b> القيمة الحالية (المبلغ الإجمالي يلي بتساويه الدفعات الجاية الآن) · <b>fv</b> اختياري (إذا انحذف = 0).</p><div class="idea-ex"><b>✍️ مثال الكتاب:</b> قرض لسنتين بفائدة 10% ودفع شهري ← الجزء من قسط الشهر الأول يلي بيروح لأصل القرض: <b class="ltr">=PPMT(A2/12;1;A3*12;A4) = (75.62)</b>. (النتيجة 75.62 بتطابق قرض <b>2,000</b>؛ بجدول الكتاب مكتوب 200000، ومع 200,000 بتطلع 7,562.32.)</div></div></details>
+<div class="lab" id="lab-pick-wrap"><h4>🎯 أي دالة بتستعمل؟</h4><p class="lab-hint">اقرا الموقف واختار الدالة. كل جواب بيقلّك ليش.</p><div id="lab-pick"></div></div>
   </div>
 
   <div class="block" id="c2-advanced">
@@ -214,7 +246,7 @@
 <script>window.SITE_PREFIX = "../";</script>
 <script src="../assets/app.js?v=20261211a"></script>
 <script src="../assets/data/course-manifest.js"></script>
-<script src="../assets/extras.js"></script>
+<script src="../assets/extras.js?v=20261212a"></script>
 <script>
 
 (function(){
@@ -304,6 +336,77 @@ renderFlashcards("activity-flash", [
  {front:"R² لخط الاتجاه", back:"كلما اقترب من 1 زاد الاعتماد على خط الاتجاه."}
 ]);
 
+</script>
+<script>
+/* مختبر NPV + لعبة «أي دالة؟» — GBS504 الفصل 2 */
+(function(){
+ const root=document.getElementById("lab-npv"); if(!root) return;
+ const f=n=>Number(n).toLocaleString("en-US",{minimumFractionDigits:2,maximumFractionDigits:2}); const g=n=>Number(n).toLocaleString("en-US");
+ const st={rate:8,cost:300000,v:[-75000,100000,150000,200000],when:0};
+ function npv(rate,vals){ return vals.reduce((s,x,i)=>s+x/Math.pow(1+rate/100,i+1),0); }
+ function result(){
+   const vals=st.v.slice(); if(st.when===1) vals[0]=vals[0]-st.cost;
+   const inside=npv(st.rate,vals); return st.when===1?inside:inside-st.cost;
+ }
+ function draw(msg){
+   const vals=st.v.slice(); if(st.when===1) vals[0]-=st.cost;
+   const r=result(), ok=r>0;
+   const formula=st.when===0?"=NPV(A2;A4;A5;A6;A7)-A3":"=NPV(A2;(-A3+A4);A5;A6;A7)";
+   let rows=vals.map((x,i)=>{const d=x/Math.pow(1+st.rate/100,i+1);return `<tr><td>السنة ${i+1}</td><td class="npv-n">${g(x)} ÷ ${(+(1+st.rate/100).toFixed(4))}<sup>${i+1}</sup></td><td class="npv-n">${f(d)}</td></tr>`}).join("");
+   if(st.when===0) rows=`<tr><td>اليوم (التكلفة)</td><td>ما بتنخصم</td><td class="npv-n">${f(-st.cost)}</td></tr>`+rows;
+   root.innerHTML=`
+   <div class="npv-in">
+    <label>معدل الخصم %<input type="number" step="0.5" data-k="rate" value="${st.rate}"></label>
+    <label>التكلفة الأولية<input type="number" step="1000" data-k="cost" value="${st.cost}"></label>
+    ${st.v.map((x,i)=>`<label>السنة ${i+1}<input type="number" step="1000" data-i="${i}" value="${x}"></label>`).join("")}
+   </div>
+   <div class="lab-row"><button class="lab-btn ${st.when===0?"on":""}" data-w="0">التكلفة بتندفع اليوم</button><button class="lab-btn ${st.when===1?"on":""}" data-w="1">التكلفة بنهاية السنة الأولى</button><button class="lab-btn go" data-gs="1">🎯 استهداف: أعلى تكلفة مربحة</button></div>
+   <div class="lab-out">
+    <div class="lab-ltr" style="text-align:center;font-weight:700">${formula}</div>
+    <div class="tbl-wrap"><table class="cmp npv-t"><tr><th>الفترة</th><th>الحساب</th><th>قيمتها اليوم</th></tr>${rows}</table></div>
+    <div class="npv-verdict ${ok?"ok":"bad"}"><b class="ltr">NPV = ${f(r)}</b> ← ${ok?"✅ أكبر من الصفر: الاستثمار <b>مربح</b>":"❌ مو أكبر من الصفر: الاستثمار <b>مو مربح</b>"}</div>
+    ${msg?`<div class="lab-msg ok">${msg}</div>`:""}
+   </div>`;
+   root.querySelectorAll("input").forEach(inp=>inp.addEventListener("change",()=>{
+     const v=parseFloat(inp.value)||0; if(inp.dataset.k) st[inp.dataset.k]=v; else st.v[+inp.dataset.i]=v; draw();
+   }));
+   root.querySelectorAll("[data-w]").forEach(b=>b.addEventListener("click",()=>{st.when=+b.dataset.w;draw();}));
+   root.querySelector("[data-gs]").addEventListener("click",()=>{
+     /* متل Goal Seek: منلاقي التكلفة يلي بتخلّي NPV = 1 */
+     const vals=st.v.slice(); const k=st.when===0?1:1/(1+st.rate/100);
+     const c=(npv(st.rate,vals)-1)/k; st.cost=Math.floor(c);
+     draw(`Excel غيّر التكلفة (A3) لـ <b class="ltr">${f(st.cost)}</b> فصار NPV ≈ 1. يعني أي تكلفة بهالحدود أو أقل بتخلّي الاستثمار مربح.`);
+   });
+ }
+ draw();
+})();
+(function(){
+ const root=document.getElementById("lab-pick"); if(!root) return;
+ const opts=["PV","NPV","FV","PPMT","CUMIPMT","EFFECT","DB"];
+ const items=[
+  {q:"بدك تعرف قديش بتسوى اليوم دفعات متساوية 20,000 كل سنة لـ6 سنين بمعدل خصم 7%.",a:"PV",why:"دفعات متساوية وبدك قيمتها «اليوم» ← PV."},
+  {q:"مشروع بيخسر بأول سنة وبعدين أرباحو بتختلف كل سنة، وبدك تعرف إذا مربح.",a:"NPV",why:"تدفقات مختلفة + سؤال «مربح؟» ← NPV (مربح إذا أكبر من الصفر)."},
+  {q:"بتحط 5,000 ببداية كل سنة بحساب توفير بفائدة 4%، وبدك تعرف قديش بيصير معك بعد 20 سنة.",a:"FV",why:"دفعات ثابتة وبدك قيمتها «بعد» سنين ← FV، وtype = 1 لأنو الدفع ببداية السنة."},
+  {q:"بقسط الشهر الأول من قرضك، قديش منو بيروح لأصل القرض (رأس المال)؟",a:"PPMT",why:"الدفعة لرأس المال لفترة وحدة ← PPMT."},
+  {q:"قديش مجموع الفوائد يلي دفعتها على قرضك بالسنة التالتة (الأشهر 25 لـ 36)؟",a:"CUMIPMT",why:"فائدة تراكمية بين فترتين ← CUMIPMT."},
+  {q:"البنك بيقلّك الفائدة 6% اسمياً بتتركّب كل شهر، وبدك المعدل السنوي الفعلي.",a:"EFFECT",why:"من الاسمي وعدد مرات التركيب للفعلي ← EFFECT."},
+  {q:"بدك اهتلاك سيارة الشركة بالسنة التانية بطريقة الرصيد المتناقص الثابت.",a:"DB",why:"اهتلاك أصل بالرصيد المتناقص الثابت ← DB."}
+ ];
+ let i=0,score=0;
+ function draw(){
+   if(i>=items.length){root.innerHTML=`<div class="lab-out"><b>خلصت! ${score} من ${items.length} صح.</b></div><div class="lab-row"><button class="lab-btn go">🔄 عيد</button></div>`;root.querySelector("button").onclick=()=>{i=0;score=0;draw();};return;}
+   const it=items[i];
+   root.innerHTML=`<div class="lab-out"><small>${i+1} / ${items.length}</small><p style="margin:6px 0">${it.q}</p></div><div class="lab-row">${opts.map(o=>`<button class="lab-btn lab-ltr" data-o="${o}">${o}</button>`).join("")}</div><div class="pick-fb"></div>`;
+   root.querySelectorAll("[data-o]").forEach(b=>b.onclick=()=>{
+     const ok=b.dataset.o===it.a; if(ok) score++;
+     root.querySelectorAll("[data-o]").forEach(x=>{x.disabled=true; if(x.dataset.o===it.a) x.classList.add("on");});
+     if(!ok) b.classList.add("wrong");
+     root.querySelector(".pick-fb").innerHTML=`<div class="lab-msg ${ok?"ok":""}">${ok?"✅ صح":"❌ لأ، الجواب "+it.a}. ${it.why}</div><div class="lab-row"><button class="lab-btn go">التالي ⬅</button></div>`;
+     root.querySelector(".pick-fb .go").onclick=()=>{i++;draw();};
+   });
+ }
+ draw();
+})();
 </script>
 </body>
 </html>

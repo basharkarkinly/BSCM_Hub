@@ -35,5 +35,22 @@ const CH6_POOL = [
  {"origin": "gen", "type": "mcq", "question": "أهم مرحلة في عملية اتخاذ القرار:", "options": ["تحديد مشكلة القرار", "تجميع البيانات", "انتقاء البديل", "تقديم نموذج القرار"], "answerIndex": 0, "explanation": "تحديد المشكلة بدقة بيوضّح الهدف والبدائل.", "ref": {"url": "chapters/chapter-6-lesson.html#decision", "page": 128, "label": "خطوات اتخاذ القرار"}},
  {"origin": "gen", "type": "mcq", "question": "المسؤول بشكل رئيسي عن انتقاء وتجميع البيانات اللازمة للقرار:", "options": ["المدير العام", "المحاسب الإداري", "مدير الإنتاج", "المدقق الخارجي"], "answerIndex": 1, "explanation": "المحاسب الإداري.", "ref": {"url": "chapters/chapter-6-lesson.html#decision", "page": 129, "label": "خطوات اتخاذ القرار"}},
  {"origin": "gen", "type": "mcq", "question": "رواتب الإداريين التي لا تختلف بين قبول الطلبية الخاصة ورفضها تعتبر معلومات:", "options": ["ملائمة", "غير ملائمة", "تفاضلية", "تنبؤية"], "answerIndex": 1, "explanation": "ما بتختلف بين البدائل ← غير ملائمة.", "ref": {"url": "chapters/chapter-6-lesson.html#relevant", "page": 130, "label": "المعلومات الملائمة"}},
- {"origin": "gen", "type": "tf", "question": "في قرارات الطلبيات الخاصة يجب الاعتماد على نظرية التكاليف المتغيرة بدلاً من التكاليف الكلية.", "answer": true, "explanation": "لأنو الكلية بتخلّينا نرفض طلبيات مربحة.", "ref": {"url": "chapters/chapter-6-lesson.html#special", "page": 131, "label": "الطلبيات الخاصة"}}
+ {"origin": "gen", "type": "tf", "question": "في قرارات الطلبيات الخاصة يجب الاعتماد على نظرية التكاليف المتغيرة بدلاً من التكاليف الكلية.", "answer": true, "explanation": "لأنو الكلية بتخلّينا نرفض طلبيات مربحة.", "ref": {"url": "chapters/chapter-6-lesson.html#special", "page": 131, "label": "الطلبيات الخاصة"}},
+ {
+  "origin": "gen",
+  "type": "mcq",
+  "question": "لتقرير قبول طلبية خاصة، أي معلومة غير ملائمة؟",
+  "options": [
+   "ثمن ماكينة اشتريناها السنة الماضية",
+   "كلفة المواد الخام للطلبية",
+   "الإيراد الإضافي من الطلبية",
+   "أجور العمل الإضافي للطلبية"
+  ],
+  "answerIndex": 0,
+  "explanation": "المعلومة الملائمة مستقبلية وبتختلف بين البدائل. ثمن الماكينة تكلفة ماضية ما بتتغير بالقبول أو الرفض.",
+  "ref": {
+   "url": "chapters/chapter-6-lesson.html#relevant", "page": 138,
+   "label": "المعلومات الملائمة"
+  }
+ }
 ];

@@ -22,7 +22,7 @@ const CH5_POOL = [
  {"origin": "gen", "type": "mcq", "question": "عند إقفال حسابات الإيرادات في نهاية الفترة:", "options": ["تُجعل دائنة وح/ ملخص الدخل مديناً", "تُجعل مدينة وح/ ملخص الدخل دائناً", "تُرحّل للميزانية", "لا تُقفل"], "answerIndex": 1, "explanation": "الإيرادات طبيعتها دائنة، فبتنقفل بجعلها مدينة.", "ref": {"url": "chapters/chapter-5-lesson.html#c5-closing", "page": 174, "label": "الحسابات الختامية وقيود الإقفال"}},
  {"origin": "gen", "type": "mcq", "question": "رأس المال أول الفترة 900,000، صافي الربح 238,000، إضافات 50,000، مسحوبات 60,000. حقوق المالكين آخر الفترة:", "options": ["1,128,000", "1,188,000", "1,078,000", "1,248,000"], "answerIndex": 0, "explanation": "900,000 + 238,000 + 50,000 − 60,000 = <b>1,128,000</b>.", "ref": {"url": "chapters/chapter-5-lesson.html#c5-equity", "page": 180, "label": "قائمة التغير في حقوق المالكين"}},
  {"origin": "gen", "type": "tf", "question": "تُعدّ قائمة التغير في حقوق المالكين قبل قائمة الدخل.", "answer": false, "explanation": "بتنعدّ <b>بعد</b> قائمة الدخل (لأنو صافي الربح بيدخل فيها) وقبل الميزانية.", "ref": {"url": "chapters/chapter-5-lesson.html#c5-equity", "page": 180, "label": "قائمة التغير في حقوق المالكين"}},
- {"origin": "gen", "type": "mcq", "question": "للاعتراف بالأصل لا بد من تحقق الشرطين:", "options": ["الملكية والسيولة", "احتمال الحصول على منفعة مستقبلية وقيمة قابلة للقياس بموثوقية", "الشراء النقدي والفاتورة", "العمر الإنتاجي والنفاية"], "answerIndex": 1, "explanation": "حسب المقرر.", "ref": {"url": "chapters/chapter-5-lesson.html#c5-position", "label": "قائمة المركز المالي"}},
+ {"origin": "gen", "type": "mcq", "question": "للاعتراف بالأصل لا بد من تحقق الشرطين:", "options": ["الملكية والسيولة", "احتمال الحصول على منفعة مستقبلية وقيمة قابلة للقياس بموثوقية", "الشراء النقدي والفاتورة", "العمر الإنتاجي والنفاية"], "answerIndex": 1, "explanation": "حسب المقرر.", "ref": {"url": "chapters/chapter-5-lesson.html#c5-position", "page": 148, "label": "قائمة المركز المالي"}},
  {"origin": "gen", "type": "tf", "question": "يشترط لاعتبار المورد أصلاً أن يكون مملوكاً للمنشأة.", "answer": false, "explanation": "ما لازم يكون مملوك: المهم <b>السيطرة</b>، متل عقود الإيجار التمويلي.", "ref": {"url": "chapters/chapter-5-lesson.html#c5-position", "page": 182, "label": "قائمة المركز المالي"}},
  {"origin": "gen", "type": "mcq", "question": "تظهر الإيرادات المقبوضة مقدماً في الميزانية ضمن:", "options": ["الأصول المتداولة", "الالتزامات المتداولة", "حقوق الملكية", "الأصول غير المتداولة"], "answerIndex": 1, "explanation": "التزام متداول.", "ref": {"url": "chapters/chapter-5-lesson.html#c5-position", "page": 181, "label": "قائمة المركز المالي"}},
  {"origin": "gen", "type": "mcq", "question": "القروض طويلة الأجل من:", "options": ["الالتزامات المتداولة", "الالتزامات غير المتداولة", "الأصول غير المتداولة", "حقوق الملكية"], "answerIndex": 1, "explanation": "بتستحق بعد أكتر من 12 شهر.", "ref": {"url": "chapters/chapter-5-lesson.html#c5-position", "page": 182, "label": "قائمة المركز المالي"}},
@@ -31,5 +31,22 @@ const CH5_POOL = [
   {book:6, "origin": "bank", "type": "mcq", "question": "بالرجوع للسؤال السابق (المتاحة للبيع 800,000 وبضاعة آخر المدة 100,000)، تبلغ تكلفة البضاعة المباعة:", "options": ["600,000", "800,000", "700,000", "غير ذلك"], "answerIndex": 2, "explanation": "800,000 − 100,000 = 700,000.", "ref": {"url": "chapters/chapter-5-lesson.html#c5-multi", "page": 171, "label": "قائمة الدخل متعددة المراحل"}},
   {book:7, "origin": "bank", "type": "mcq", "question": "بالرجوع للسؤال السابق (صافي المبيعات 1,000,000 وتكلفة المبيعات 700,000)، يبلغ مجمل الربح:", "options": ["300,000", "800,000", "700,000", "غير ذلك"], "answerIndex": 0, "explanation": "1,000,000 − 700,000 = 300,000.", "ref": {"url": "chapters/chapter-5-lesson.html#c5-multi", "page": 171, "label": "قائمة الدخل متعددة المراحل"}},
   {book:8, "origin": "bank", "type": "mcq", "question": "بالرجوع للسؤال السابق (مدينون 200,000 ومخصص د.م.فيها 10,000)، يبلغ رصيد الديون الجيدة:", "options": ["200,000", "190,000", "210,000", "غير ذلك"], "answerIndex": 1, "explanation": "200,000 − 10,000 = 190,000.", "ref": {"url": "chapters/chapter-5-lesson.html#c5-position", "page": 148, "label": "قائمة المركز المالي"}},
-  {book:9, "origin": "bank", "type": "mcq", "question": "بالرجوع للسؤال السابق (ديون جيدة 190,000 ومخصص حسم ممنوح 5,000)، يبلغ رصيد الديون الممتازة:", "options": ["185,000", "190,000", "210,000", "غير ذلك"], "answerIndex": 0, "explanation": "190,000 − 5,000 = 185,000.", "ref": {"url": "chapters/chapter-5-lesson.html#c5-position", "page": 93, "label": "قائمة المركز المالي"}}
+  {book:9, "origin": "bank", "type": "mcq", "question": "بالرجوع للسؤال السابق (ديون جيدة 190,000 ومخصص حسم ممنوح 5,000)، يبلغ رصيد الديون الممتازة:", "options": ["185,000", "190,000", "210,000", "غير ذلك"], "answerIndex": 0, "explanation": "190,000 − 5,000 = 185,000.", "ref": {"url": "chapters/chapter-5-lesson.html#c5-position", "page": 93, "label": "قائمة المركز المالي"}},
+ {
+  "origin": "gen",
+  "type": "mcq",
+  "question": "بإقفال حساب المبيعات بنهاية الفترة، القيد:",
+  "options": [
+   "من ح/ المبيعات إلى ح/ ملخص الدخل",
+   "من ح/ ملخص الدخل إلى ح/ المبيعات",
+   "من ح/ المبيعات إلى ح/ رأس المال",
+   "من ح/ النقدية إلى ح/ المبيعات"
+  ],
+  "answerIndex": 0,
+  "explanation": "الإيرادات طبيعتها دائنة، فبإقفالها منجعلها مدينة وملخص الدخل دائن.",
+  "ref": {
+   "url": "chapters/chapter-5-lesson.html#c5-closing", "page": 177,
+   "label": "الحسابات الختامية"
+  }
+ }
 ];

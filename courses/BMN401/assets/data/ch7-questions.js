@@ -52,7 +52,7 @@ const CH7_POOL = [
   "explanation": "صحيح.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#org-types-formal-informal",
+   "url": "chapters/chapter-7-lesson.html#org-types-formal-informal", "page": 133,
    "label": "رسمي مقابل غير رسمي"
   }
  },
@@ -63,7 +63,7 @@ const CH7_POOL = [
   "explanation": "صحيح.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#org-types-formal-informal",
+   "url": "chapters/chapter-7-lesson.html#org-types-formal-informal", "page": 133,
    "label": "رسمي مقابل غير رسمي"
   }
  },
@@ -459,6 +459,23 @@ const CH7_POOL = [
   "ref": {
    "url": "chapters/chapter-7-lesson.html#organizing-elements-importance", "page": 133,
    "label": "الهيكل التنظيمي"
+  }
+ },
+ {
+  "origin": "gen",
+  "type": "mcq",
+  "question": "عامل قديم ما إلو أي منصب، بس كل العمال بيسمعوا كلمتو لأنهن بيثقوا فيه. سلطتو من التنظيم:",
+  "options": [
+   "غير الرسمي: سلطة مكتسبة",
+   "الرسمي: سلطة مفوّضة",
+   "الرسمي: سلطة تنفيذية",
+   "غير الرسمي: سلطة مفوّضة"
+  ],
+  "answerIndex": 0,
+  "explanation": "التنظيم غير الرسمي بينشأ بعفوية، والسلطة فيه بتنكسب ما بتتفوّض. الرسمي سلطتو مفوّضة.",
+  "ref": {
+   "url": "chapters/chapter-7-lesson.html#org-types-formal-informal", "page": 133,
+   "label": "رسمي وغير رسمي"
   }
  }
 ];

@@ -510,5 +510,39 @@ const CH8_POOL = [
    "url": "chapters/chapter-8-lesson.html#leader-vs-manager", "page": 167,
    "label": "القائد والمدير"
   }
+ },
+ {
+  "origin": "gen",
+  "type": "mcq",
+  "question": "مدير قال لعمالو: «رتّبوا الورديات بيناتكن، أنا بأمّنلكن يلي بتحتاجوه». نمط القيادة:",
+  "options": [
+   "الحرة الطليقة",
+   "الديمقراطية",
+   "المشاركة",
+   "الأوتوقراطية"
+  ],
+  "answerIndex": 0,
+  "explanation": "بالقيادة الحرة الطليقة المرؤوسين عندهن حرية كاملة، ودور القائد بيقتصر على تأمين مستلزمات العمل.",
+  "ref": {
+   "url": "chapters/chapter-8-lesson.html#leadership-definition-styles", "page": 165,
+   "label": "أنماط القيادة"
+  }
+ },
+ {
+  "origin": "gen",
+  "type": "mcq",
+  "question": "عامل سأل مديرو بعد ما قرأ قرار الدوام الجديد: «ومين بيوصّلنا؟». هالسؤال بيمثّل عنصر:",
+  "options": [
+   "التغذية الراجعة",
+   "الرسالة",
+   "الوسيلة",
+   "المرسل"
+  ],
+  "answerIndex": 0,
+  "explanation": "التغذية الراجعة رد المستقبل على الرسالة، وبتخلّي المرسل يعرف إذا الرسالة وصلت وشو ناقص.",
+  "ref": {
+   "url": "chapters/chapter-8-lesson.html#communication", "page": 175,
+   "label": "الاتصال"
+  }
  }
 ];

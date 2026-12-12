@@ -41,7 +41,7 @@ const CH9_POOL = [
   "explanation": "الرقابة تكشف الأخطاء وتمنع تراكمها، لا تزيدها.",
   "answer": false,
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#control-definition-goals",
+   "url": "chapters/chapter-9-lesson.html#control-definition-goals", "page": 192,
    "label": "تعريف الرقابة وأهدافها"
   }
  },
@@ -107,7 +107,7 @@ const CH9_POOL = [
   "explanation": "صحيح.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#control-types-tools",
+   "url": "chapters/chapter-9-lesson.html#control-types-tools", "page": 198,
    "label": "أنواع وأدوات الرقابة"
   }
  },

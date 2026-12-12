@@ -54,6 +54,11 @@ body.pv-body{ background:#e9ecef; }
 #pv-doc a{ text-decoration:none; }
 #pv-doc .timeline{ padding-inline-start:0; }
 #pv-doc .timeline li{ list-style:none; border-inline-start:2px solid #777; padding-inline-start:12px; margin:4px 0; }
+#pv-doc .timeline::before, #pv-doc .timeline li::before{ display:none !important; }
+#pv-doc .timeline .marker{ position:static !important; transform:none !important; width:auto !important; height:auto !important; }
+#pv-doc .timeline li{ padding:0 8px 2px !important; margin:2px 0 !important; min-height:0 !important; }
+#pv-doc .timeline li h4{ display:inline; margin:0 !important; font-size:1em; }
+#pv-doc .timeline li p{ margin:0 !important; }
 #pv-doc .marker{ display:inline-block; min-width:20px; border:1px solid #111; border-radius:50%; text-align:center; font-size:.75rem; margin-inline-end:6px; }
 #pv-doc .flow4{ display:flex; flex-wrap:wrap; align-items:center; gap:6px; }
 #pv-doc .flow4 > div{ border:1px solid #888; border-radius:8px; padding:4px 10px; }
@@ -77,6 +82,13 @@ body.pv-body{ background:#e9ecef; }
 .pv-ch-head h1{ font-size:1.5rem; margin:2px 0 0; }
 .pv-intro{ font-size:.95rem; margin:0 0 10px; }
 .pv-part{ font-size:1.25rem !important; margin:22px 0 10px !important; padding:6px 12px; border:1.5px solid #333 !important; border-radius:8px; break-after:avoid; }
+
+/* «إذا شفت هيك… معناتا هيك» */
+#pv-doc .cue-grid{ display:grid; grid-template-columns:1fr 1fr; gap:4px 12px; }
+#pv-doc .cue-card{ border:1px solid #999 !important; border-radius:6px; padding:3px 7px; gap:2px; display:block; break-inside:avoid; }
+#pv-doc .cue-ans{ display:block !important; }
+#pv-doc .cue-see span, #pv-doc .cue-mean span{ font-weight:800; margin-inline-end:4px; }
+#pv-doc .cue-wink{ font-size:.9em; }
 
 /* الأسئلة */
 .pv-qs{ margin-top:18px; }
@@ -157,8 +169,9 @@ body.pv-body{ background:#e9ecef; }
   #pv-doc .timeline li{ margin:1px 0; padding-inline-start:8px; }
 
   .pv-cover{ break-after:page; padding-top:60px; }
-  .pv-chapter{ break-before:page; padding-top:0; }
-  .pv-cover + .pv-chapter{ break-before:auto; }
+  /* الفصول ورا بعض بلا صفحة فاضية: أي فراغ بينستغل */
+  .pv-chapter{ break-before:auto; padding-top:0; margin-top:10px; }
+  .pv-cover + .pv-chapter{ margin-top:0; }
   .pv-ch-head{ padding:4px 10px; margin:0 0 6px; border-width:1.5px; }
   .pv-ch-head h1{ font-size:1.3rem; }
   .pv-intro{ font-size:.92rem; margin-bottom:5px; }
@@ -183,4 +196,15 @@ body.pv-body{ background:#e9ecef; }
 
   #pv-doc .simple, #pv-doc .idea-ex, #pv-doc .example, #pv-doc .quick-card, #pv-doc tr, #pv-doc .sol-step, #pv-doc .timeline li{ break-inside:avoid; }
   #pv-doc h2, #pv-doc h3, #pv-doc .pv-ch-head{ break-after:avoid; }
+
+  /* تجربة: الشرح بعمودين */
+  body.pv-cols2 .pv-chapter:not(.pv-match){ columns:2; column-gap:14px; column-rule:1px solid #ccc; }
+  body.pv-cols2 .pv-chapter .pv-ch-head{ column-span:all; }
+  body.pv-cols2 #pv-doc .pv-chapter *{ max-width:100% !important; min-width:0 !important; box-sizing:border-box !important; }
+  body.pv-cols2 #pv-doc .pv-chapter table{ width:100% !important; table-layout:fixed; }
+  body.pv-cols2 #pv-doc .pv-chapter td, body.pv-cols2 #pv-doc .pv-chapter th{ word-break:break-word; overflow-wrap:anywhere; }
+  body.pv-cols2 #pv-doc .pv-chapter .m, body.pv-cols2 #pv-doc .pv-chapter .calc{ white-space:normal !important; overflow:visible !important; }
+  body.pv-cols2 #pv-doc .flow4{ flex-wrap:wrap; }
+  body.pv-cols2 #pv-doc .quick-grid{ grid-template-columns:1fr 1fr; }
+  body.pv-cols2 #pv-doc .cue-grid{ grid-template-columns:1fr; }
 }

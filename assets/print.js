@@ -16,6 +16,9 @@
   var qs = new URLSearchParams(location.search);
   var CODE = (qs.get("c") || "").replace(/[^A-Za-z0-9_\-]/g, "");
   var ONLY = parseInt(qs.get("ch"), 10) || 0;
+  var FULL = qs.get("full") === "1";
+  var SEG_BLOCK = qs.get("seg") === "block";            // تجربة: مثال واحد لكل block بدل لكل عنوان فرعي
+  var QMAX = parseInt(qs.get("qmax"), 10) || 0;         // تجربة: سقف أسئلة لكل فصل (الدورات أول)   // الافتراضي: ملخص (مثال محلول واحد لكل فكرة). full=1 ← الشرح كامل
   var BASE = new URL("courses/" + CODE + "/", location.href).href;
   var CSS_V = "20261212a";
   var $ = function (id) { return document.getElementById(id); };
@@ -38,7 +41,7 @@
   }
 
   /* ---------- تنظيف الشرح للورق ---------- */
-  var DROP = "script,style,button,input,select,textarea,iframe,canvas,noscript,.lab,.part-grid,.quiz-container,#comments,.next-actions,.sol-hint";
+  var DROP = "script,style,button,input,select,textarea,iframe,canvas,noscript,.lab,.part-grid,.quiz-container,#comments,.next-actions,.sol-hint,.cue-tap,.cue-ref";
   function fixUrls(root, pageUrl) {
     root.querySelectorAll("[src]").forEach(function (e) { e.setAttribute("src", new URL(e.getAttribute("src"), pageUrl).href); });
     root.querySelectorAll("a[href]").forEach(function (a) {
@@ -81,6 +84,33 @@
     return (t.textContent || "").replace(/\s+/g, "").length < 25 && !t.querySelector("img,svg,table");
   }
 
+  /* ---------- الملخص: مثال واحد لكل فكرة ---------- */
+  function isTrap(e) { var t = (e.textContent || "").trim(); return /^⚠|فخ امتحان|فخ:/.test(t.slice(0, 30)); }
+  function isWorked(e) { return e.classList.contains("pv-details") && !!e.querySelector(".sol,.sol-step,.qx-s,.calc,table"); }
+  var EX_SEL = ".idea-ex,.story,.pv-details,.example,.worked,.ex-box";
+  function summarize(block) {
+    // التفصيل المرجعي الاختياري (📚) بينشال بالملخص
+    block.querySelectorAll(".pv-details").forEach(function (d) {
+      var sm = d.querySelector(".pv-summary"); if (sm && /^📚/.test(sm.textContent.trim())) d.remove();
+    });
+    var seg = 0, groups = {};
+    var all = block.querySelectorAll("*");
+    for (var i = 0; i < all.length; i++) {
+      var e = all[i];
+      if (e.tagName === "H3") { if (!SEG_BLOCK) seg++; continue; }
+      if (!e.matches(EX_SEL) || isTrap(e)) continue;
+      if (e.parentElement && e.parentElement.closest(EX_SEL)) continue;   // جوّا مثال تاني
+      (groups[seg] = groups[seg] || []).push(e);
+    }
+    Object.keys(groups).forEach(function (k) {
+      var g = groups[k], keep = null;
+      for (var j = 0; j < g.length; j++) if (isWorked(g[j])) { keep = g[j]; break; }
+      if (!keep) keep = g[0];
+      g.forEach(function (e) { if (e !== keep) e.remove(); });
+    });
+    return block;
+  }
+
   /* ---------- الفصل ---------- */
   function partLinks(doc, n) {
     var re = new RegExp("^chapter-" + n + "-part-(\\d+)\\.html$"), seen = {}, out = [];
@@ -90,11 +120,12 @@
     });
     return out.sort(function (a, b) { return +re.exec(a)[1] - +re.exec(b)[1]; });
   }
-  function takeBlocks(doc, pageUrl, into) {
+  function takeBlocks(doc, pageUrl, into, keepAll) {
     var n = 0;
-    doc.querySelectorAll(".chapter-intro-box, .block").forEach(function (b) {
+    doc.querySelectorAll(FULL || keepAll ? ".chapter-intro-box, .block" : ".block").forEach(function (b) {
       if (b.parentElement && b.parentElement.closest(".block")) return;
       var c = clean(document.importNode(b, true), pageUrl);
+      if (!FULL && !keepAll && c.classList.contains("block")) summarize(c);
       if (c.classList.contains("block") && blockIsEmpty(c)) return;
       into.appendChild(c); n++;
     });
@@ -109,7 +140,7 @@
       var eb = doc.querySelector(".lesson-header .eyebrow"), intro = doc.querySelector(".lesson-header p");
       sec.innerHTML = '<header class="pv-ch-head"><div class="pv-ch-n">' + (eb ? eb.innerHTML : "الفصل " + ch.num) +
         '</div><h1>' + ch.title + '</h1></header>';
-      if (intro) { var p = clean(document.importNode(intro, true), lessonUrl); p.className = "pv-intro"; sec.appendChild(p); }
+      if (intro && FULL) { var p = clean(document.importNode(intro, true), lessonUrl); p.className = "pv-intro"; sec.appendChild(p); }
       takeBlocks(doc, lessonUrl, sec);
       var parts = partLinks(doc, ch.num);
       return Promise.all(parts.map(function (h) { return getDoc(lessonDir + h).catch(function () { return null; }); })).then(function (docs) {
@@ -154,7 +185,15 @@
   /* ---------- الأسئلة ---------- */
   function loadQuestions(ch) {
     var v = ch.key.toUpperCase() + "_POOL";
-    return getText(BASE + "assets/data/" + ch.key + "-questions.js").then(function (t) { return runData(t, [v])[v] || []; })
+    return getText(BASE + "assets/data/" + ch.key + "-questions.js").then(function (t) {
+      var l = runData(t, [v])[v] || [];
+      if (QMAX && l.length > QMAX) {
+        var bank = l.filter(function (q) { return q.origin === "bank"; }), rest = l.filter(function (q) { return q.origin !== "bank"; });
+        var pick = bank.concat(rest).slice(0, QMAX);
+        l = l.filter(function (q) { return pick.indexOf(q) >= 0; });   // منحافظ عالترتيب الأصلي
+      }
+      return l;
+    })
       .catch(function () { return []; });
   }
   function correctText(q) {
@@ -196,6 +235,22 @@
     box.innerHTML = h;
     box.querySelectorAll("a[href]").forEach(function (a) { a.removeAttribute("href"); });
     return box;
+  }
+
+  /* ---------- صفحات المراجعة (القوانين، «إذا شفت هيك»…) إذا موجودة بالمقرر ---------- */
+  var EXTRA_PAGES = ["quick-reference.html", "cues.html", "cheat-sheet.html"];
+  function loadExtras() {
+    return Promise.all(EXTRA_PAGES.map(function (f) {
+      var url = BASE + "pages/" + f;
+      return fetch(url, { cache: "no-cache" }).then(function (r) { return r.ok ? r.text() : null; }).then(function (t) {
+        if (!t) return null;
+        var doc = new DOMParser().parseFromString(t, "text/html");
+        var sec = document.createElement("section"); sec.className = "pv-chapter pv-extra";
+        var h1 = doc.querySelector(".lesson-header h1") || doc.querySelector("h1");
+        sec.innerHTML = '<header class="pv-ch-head"><div class="pv-ch-n">مراجعة عامة</div><h1>' + (h1 ? h1.innerHTML : f) + '</h1></header>';
+        return takeBlocks(doc, url, sec, true) ? sec : null;
+      }).catch(function () { return null; });
+    })).then(function (l) { return l.filter(Boolean); });
   }
 
   /* ---------- صِل بخط ---------- */
@@ -253,16 +308,15 @@
     var c = document.createElement("section"); c.className = "pv-cover";
     var h = '<img src="assets/img/support-channel-logo.png" alt="Support Channel" class="pv-cover-logo">' +
       '<div class="pv-cover-site">Support Channel</div>' +
-      '<div class="pv-cover-slogan">خبرتك بتفيد حدا، وخبرة حدا بتفيدك. إيد وحدة ما بتزقف</div>' +
       '<h1>' + title + '</h1>' +
-      '<div class="pv-cover-sub">' + (ONLY ? "نسخة للطباعة · فصل واحد" : "نسخة للطباعة · المقرر كامل") + '</div>';
+      '<div class="pv-cover-sub">' + (FULL ? "الشرح كامل" : "ملخص") + " للطباعة · " + (ONLY ? "فصل واحد" : "المقرر كامل") + '</div>';
     if (!ONLY) {
       h += '<ol class="pv-toc">';
       chs.forEach(function (ch) { h += '<li><span>الفصل ' + ch.num + '</span> ' + ch.title + '</li>'; });
       h += '</ol>';
     }
     h += '<p class="pv-cover-note">🔔 هالنسخة للمراجعة، وما بتغني عن الدراسة من الكتاب (المقرر الأساسي).<br>' +
-      'النسخة التفاعلية مع الامتحانات والألعاب: basharkarkinly.github.io/BSCM_Hub</p>';
+      'لما تخلص الملخص، روح تدرّب بالأسئلة والتمارين مباشرة على المنصة: <b>basharkarkinly.github.io/BSCM_Hub</b></p>';
     c.innerHTML = h;
     return c;
   }
@@ -301,31 +355,35 @@
       var jobs = chs.map(function (ch) {
         return Promise.all([loadChapter(ch), loadQuestions(ch)]).then(function (r) { return { ch: ch, sec: r[0], qs: r[1] }; });
       });
-      return Promise.all([Promise.all(jobs), ONLY ? Promise.resolve([]) : loadMatching()]).then(function (r) {
-        return loadMath().then(function () { return { title: title, chs: chs, parts: r[0], rounds: r[1] }; });
+      return Promise.all([Promise.all(jobs), ONLY ? Promise.resolve([]) : loadMatching(), ONLY ? Promise.resolve([]) : loadExtras()]).then(function (r) {
+        return loadMath().then(function () { return { title: title, chs: chs, parts: r[0], rounds: r[1], extras: r[2] }; });
       });
     }).then(function (data) {
       var doc = $("pv-doc");
       doc.appendChild(cover(data.chs, data.title));
       function renderAll() {
-        doc.querySelectorAll(".pv-chapter, .pv-qs").forEach(function (e) { e.remove(); });
+        doc.querySelectorAll(".pv-chapter, .pv-qs, .pv-match").forEach(function (e) { e.remove(); });
         var showQ = $("pv-q").checked, atEnd = $("pv-key").checked;
         data.parts.forEach(function (p) {
           doc.appendChild(p.sec);
           if (showQ && p.qs.length) doc.appendChild(renderQuestions(p.ch, p.qs, atEnd));
         });
+        data.extras.forEach(function (x) { doc.appendChild(x); });
         if (data.rounds.length) doc.appendChild(renderMatching(data.rounds));
         renderMath(doc);
       }
       renderAll();
       $("pv-q").onchange = function () { $("pv-key").disabled = !this.checked; renderAll(); };
       $("pv-key").onchange = renderAll;
+      $("pv-full").checked = FULL;
+      $("pv-full").onchange = function () { var u = new URL(location.href); if (this.checked) u.searchParams.set("full", "1"); else u.searchParams.delete("full"); location.href = u.href; };
       $("pv-sheet").hidden = false;
       status("");
       var imgs = [].slice.call(doc.querySelectorAll("img")).filter(function (i) { return !i.complete; });
       return Promise.all(imgs.map(function (i) { return new Promise(function (ok) { i.onload = i.onerror = ok; }); }));
     }).then(function () {
       var b = $("pv-print"); b.disabled = false; b.onclick = function () { window.print(); };
+      if (!FULL && qs.get("cols") !== "1") document.body.classList.add("pv-cols2");   // الملخص: الشرح بعمودين
       document.body.classList.add("pv-ready");
       if (qs.get("auto") === "1") setTimeout(function () { window.print(); }, 300);
     }).catch(function (e) {

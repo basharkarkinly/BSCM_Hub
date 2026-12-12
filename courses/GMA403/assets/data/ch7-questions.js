@@ -65,7 +65,7 @@ const CH7_POOL = [
   "answer": false,
   "explanation": "<b>✅ الجواب الصحيح: خطأ</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step m\">\\((\\sin x)'=\\cos x\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(\\int\\cos x\\,dx=\\sin x+c\\)</div></div>",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#antideriv",
+   "url": "chapters/chapter-7-lesson.html#antideriv", "page": 210,
    "label": "التابع الأصلي وقواعد التكامل"
   }
  },
@@ -85,7 +85,7 @@ const CH7_POOL = [
   "answer": false,
   "explanation": "<b>✅ الجواب الصحيح: خطأ</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step\">تكامل الأرباح الحدية</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step\">الأرباح الكلية</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step\">الإيرادات الكلية من تكامل \\(MR\\)</div></div>",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#totals",
+   "url": "chapters/chapter-7-lesson.html#totals", "page": 216,
    "label": "من التابع الحدي إلى التابع الكلي"
   }
  },
@@ -178,7 +178,7 @@ const CH7_POOL = [
   "answerIndex": 2,
   "explanation": "<b>✅ الجواب الصحيح: \\(\\frac a2Q^2+bQ\\)</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step m\">\\(\\int(aQ+b)dQ=\\frac a2Q^2+bQ+c\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step\">الثابتة = 0</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(c=0\\)</div></div>",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#totals",
+   "url": "chapters/chapter-7-lesson.html#totals", "page": 216,
    "label": "من التابع الحدي إلى التابع الكلي"
   }
  },

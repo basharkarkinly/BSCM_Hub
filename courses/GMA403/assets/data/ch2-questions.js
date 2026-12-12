@@ -17,7 +17,7 @@ const CH2_POOL = [
   "answer": false,
   "explanation": "<b>✅ الجواب الصحيح: خطأ</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step\">ممكن يكونو غير خطيين</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step\">مثال: \\(Q(P)=\\frac{5000}{P^2}\\)</div></div>",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#market",
+   "url": "chapters/chapter-2-lesson.html#market", "page": 62,
    "label": "العرض والطلب وسعر التوازن"
   }
  },
@@ -272,7 +272,7 @@ const CH2_POOL = [
   "answerIndex": 1,
   "explanation": "<b>✅ الجواب الصحيح: \\(q\\gt10\\) فقط</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step m\">\\(q^2-10q\\gt0\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(q(q-10)\\gt0\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step\">الجذرين 0 و 10 ، و \\(a=1\\gt0\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step\">موجب برّا الجذرين</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step\">\\(q\\gt10\\) (الكمية موجبة)</div></div>",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#cost",
+   "url": "chapters/chapter-2-lesson.html#cost", "page": 50,
    "label": "الإيرادات والتكاليف والربح"
   }
  },
@@ -309,9 +309,9 @@ const CH2_POOL = [
   {book:21, "origin": "bank", "type": "mcq", "question": "إشارة كثير الحدود \\(F(x)=ax^2+bx+c\\) (حيث \\(a\\neq0\\)) إذا كان المميز سالباً هي:", "options": ["موافقة لإشارة \\(b\\)", "موافقة لإشارة \\(a\\)", "موافقة لإشارة \\(c\\)", "جميع الأجوبة السابقة خاطئة"], "answerIndex": 1, "explanation": "المميز السالب: الإشارة دايماً من إشارة \\(a\\).", "ref": {"url": "chapters/chapter-2-lesson.html#quadratic", "page": 45, "label": "التوابع من الدرجة الثانية"}},
   {book:23, "origin": "bank", "type": "mcq", "question": "يمكن رسم مستقيم تابع من الدرجة الأولى وذلك بمعرفة:", "options": ["نقطتين منه", "ميل المستقيم ونقطة منه", "معادلة المستقيم", "جميع الأجوبة السابقة صحيحة"], "answerIndex": 3, "explanation": "أي وحدة منهن بتحدد المستقيم. (بالكتاب الخيار ب «ميل المستقيم» بس، والميل لحاله ما بيكفي إلا مع نقطة.)", "ref": {"url": "chapters/chapter-2-lesson.html#linear", "page": 80, "label": "التوابع من الدرجة الأولى"}},
   {book:24, "origin": "bank", "type": "mcq", "question": "الحل المشترك لجملة المعادلتين \\(y=x^2+2x\\) و \\(y=5x+4\\) هو:", "options": ["\\(x_1=0\\)، \\(x_2=2\\)", "\\(x_1=-1\\)، \\(x_2=4\\)", "لا حل مشترك لهما", "جميع الأجوبة السابقة خاطئة"], "answerIndex": 1, "explanation": "\\(x^2+2x=5x+4\\Rightarrow x^2-3x-4=0\\Rightarrow(x-4)(x+1)=0\\).", "ref": {"url": "chapters/chapter-2-lesson.html#systems", "page": 40, "label": "جمل المعادلات"}},
-  {book:25, "origin": "bank", "type": "mcq", "question": "يمكن التعبير عن الصيغة \\(a^2-2ab+b^2\\) بشكل مختلف كما يلي:", "options": ["\\((a+b)^2\\)", "\\((a-b)^2\\)", "\\((a+b)(a-b)\\)", "جميع الأجوبة السابقة خاطئة"], "answerIndex": 1, "explanation": "متطابقة مربع الفرق.", "ref": {"url": "chapters/chapter-2-lesson.html#quadratic", "label": "التوابع من الدرجة الثانية"}},
+  {book:25, "origin": "bank", "type": "mcq", "question": "يمكن التعبير عن الصيغة \\(a^2-2ab+b^2\\) بشكل مختلف كما يلي:", "options": ["\\((a+b)^2\\)", "\\((a-b)^2\\)", "\\((a+b)(a-b)\\)", "جميع الأجوبة السابقة خاطئة"], "answerIndex": 1, "explanation": "متطابقة مربع الفرق.", "ref": {"url": "chapters/chapter-2-lesson.html#quadratic", "page": 45, "label": "التوابع من الدرجة الثانية"}},
   {book:26, "origin": "bank", "type": "mcq", "question": "ليكن \\(D(x)=20-x\\) تابع سعر الطلب من أجل \\(x\\) قطعة من سلعة ما، فيمكن التعبير عن تابع الإيرادات الكلية \\(R(x)\\) كما يلي:", "options": ["\\(R(x)=D(x)\\)", "\\(R(x)=-x^2+20x\\)", "\\(R(x)=x^2+x\\)", "جميع الأجوبة السابقة خاطئة"], "answerIndex": 1, "explanation": "\\(R=x\\cdot D(x)=20x-x^2\\).", "ref": {"url": "chapters/chapter-2-lesson.html#cost", "page": 68, "label": "التكاليف والإيرادات والأرباح"}},
-  {book:27, "origin": "bank", "type": "mcq", "question": "لدينا تابع الربح من مبيعات سلعة ما \\(P(q)=q^2-10q\\)، فإنه يمكن تحقيق ربح عندما:", "options": ["\\(q\\le10\\) فقط", "\\(q>10\\) فقط", "لا يمكن تحقيق أرباح أبداً", "جميع الأجوبة السابقة خاطئة"], "answerIndex": 1, "explanation": "\\(q(q-10)>0\\) مع \\(q\\ge0\\) بيعطي \\(q>10\\).", "ref": {"url": "chapters/chapter-2-lesson.html#cost", "label": "التكاليف والإيرادات والأرباح"}},
+  {book:27, "origin": "bank", "type": "mcq", "question": "لدينا تابع الربح من مبيعات سلعة ما \\(P(q)=q^2-10q\\)، فإنه يمكن تحقيق ربح عندما:", "options": ["\\(q\\le10\\) فقط", "\\(q>10\\) فقط", "لا يمكن تحقيق أرباح أبداً", "جميع الأجوبة السابقة خاطئة"], "answerIndex": 1, "explanation": "\\(q(q-10)>0\\) مع \\(q\\ge0\\) بيعطي \\(q>10\\).", "ref": {"url": "chapters/chapter-2-lesson.html#cost", "page": 50, "label": "التكاليف والإيرادات والأرباح"}},
   {book:28, "origin": "bank", "type": "mcq", "question": "لدينا تابعا السعر \\(S(q)=200-5q\\) و \\(D(q)=q^2+50\\)، فإن حالة التوازن تقع عند:", "options": ["\\(q=10\\) و \\(S=D=150\\)", "لا يوجد نقطة توازن أصلاً", "\\(q=0\\) و \\(S=D=200\\)", "جميع الأجوبة السابقة خاطئة"], "answerIndex": 0, "explanation": "\\(200-5q=q^2+50\\Rightarrow q^2+5q-150=0\\Rightarrow q=10\\)، والسعر \\(150\\).", "ref": {"url": "chapters/chapter-2-lesson.html#market", "page": 80, "label": "توازن السوق"}},
   {book:29, "origin": "bank", "type": "mcq", "question": "لدينا تابع الدخل القومي لقطاعين فقط \\(Y=C+S\\)، وتابع الاستهلاك \\(C=aY+b\\)، فإن تابع الادخار \\(S\\) يكون:", "options": ["\\(S=-aY+C\\)", "\\(S=(1-a)Y-b\\)", "لا يمكن حسابه أصلاً", "جميع الأجوبة السابقة خاطئة"], "answerIndex": 1, "explanation": "\\(S=Y-C=Y-aY-b=(1-a)Y-b\\).", "ref": {"url": "chapters/chapter-2-lesson.html#income", "page": 80, "label": "نموذج الدخل القومي"}}
 ];

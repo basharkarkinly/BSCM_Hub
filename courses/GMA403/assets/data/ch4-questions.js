@@ -181,7 +181,7 @@ const CH4_POOL = [
   "answerIndex": 0,
   "explanation": "<b>✅ الجواب الصحيح: \\(S=\\frac{N(N+1)}2\\)</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step\">حسابية \\(U_1=1\\) ، \\(U_N=N\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(S=\\frac N2[1+N]\\)</div></div>",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#arith",
+   "url": "chapters/chapter-4-lesson.html#arith", "page": 108,
    "label": "المتتالية الحسابية"
   }
  },

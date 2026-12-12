@@ -125,7 +125,7 @@ const CH5_POOL = [
   "answer": false,
   "explanation": "<b>✅ الجواب الصحيح: خطأ</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step m\">\\(\\frac1{10}=10^{-1}\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(n=-1\\)</div></div>",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#logs",
+   "url": "chapters/chapter-5-lesson.html#logs", "page": 138,
    "label": "اللوغاريتم وخواصه"
   }
  },
@@ -135,7 +135,7 @@ const CH5_POOL = [
   "answer": false,
   "explanation": "<b>✅ الجواب الصحيح: خطأ</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step\">اللوغاريتم (عشري أو طبيعي) معرّف بس للأعداد الموجبة</div></div>",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#logs",
+   "url": "chapters/chapter-5-lesson.html#logs", "page": 138,
    "label": "اللوغاريتم وخواصه"
   }
  },
@@ -272,7 +272,7 @@ const CH5_POOL = [
   {"origin": "bank", "type": "tf", "question": "الصيغة \\(\\log x+\\log y-\\log z\\) تكافئ الصيغة \\(\\log\\frac{x\\,y}{z}\\).", "answer": true, "explanation": "صح.", "ref": {"url": "chapters/chapter-5-lesson.html#logs", "page": 139, "label": "اللوغاريتمات"}},
   {book:13, "origin": "bank", "type": "tf", "question": "قيمة \\(n\\) التي تحقق الصيغة \\(10^n=\\frac1{10}\\) تساوي 1.", "answer": false, "explanation": "خطأ: \\(n=-1\\).", "ref": {"url": "chapters/chapter-5-lesson.html#logs", "page": 130, "label": "اللوغاريتمات"}},
   {book:14, "origin": "bank", "type": "tf", "question": "الصيغة \\(5^x=2\\cdot3^x\\) تكافئ الصيغة \\(x\\,[\\ln5-\\ln3]=\\ln2\\).", "answer": true, "explanation": "صح: \\(x\\ln5=\\ln2+x\\ln3\\).", "ref": {"url": "chapters/chapter-5-lesson.html#logs", "page": 139, "label": "اللوغاريتمات"}},
-  {book:17, "origin": "bank", "type": "mcq", "question": "يمكن إعادة كتابة الصيغة \\(y=a\\,e^{bx}\\) بالشكل اللوغاريتمي كما يلي:", "options": ["\\(y=\\ln(a\\,b\\,x)\\)", "\\(y=\\ln\\frac{a\\,x}{b}\\)", "\\(\\ln y=\\ln a+b\\,x\\)", "جميع الأجوبة السابقة خاطئة"], "answerIndex": 2, "explanation": "منآخد \\(\\ln\\) للطرفين: \\(\\ln y=\\ln a+bx\\). (بالكتاب مكتوبة بالمتغير \\(x\\) بالطرفين.)", "ref": {"url": "chapters/chapter-5-lesson.html#logs", "label": "اللوغاريتمات"}},
+  {book:17, "origin": "bank", "type": "mcq", "question": "يمكن إعادة كتابة الصيغة \\(y=a\\,e^{bx}\\) بالشكل اللوغاريتمي كما يلي:", "options": ["\\(y=\\ln(a\\,b\\,x)\\)", "\\(y=\\ln\\frac{a\\,x}{b}\\)", "\\(\\ln y=\\ln a+b\\,x\\)", "جميع الأجوبة السابقة خاطئة"], "answerIndex": 2, "explanation": "منآخد \\(\\ln\\) للطرفين: \\(\\ln y=\\ln a+bx\\). (بالكتاب مكتوبة بالمتغير \\(x\\) بالطرفين.)", "ref": {"url": "chapters/chapter-5-lesson.html#logs", "page": 138, "label": "اللوغاريتمات"}},
   {book:20, "origin": "bank", "type": "mcq", "question": "ناتج الصيغة \\(M=\\frac{4^7}{4^5}\\) يساوي:", "options": ["\\(M=2\\)", "\\(M=12\\)", "\\(M=16\\)", "جميع الأجوبة السابقة خاطئة"], "answerIndex": 2, "explanation": "\\(4^{7-5}=4^2=16\\).", "ref": {"url": "chapters/chapter-5-lesson.html#powers", "page": 114, "label": "القوى والأسس"}},
   {book:21, "origin": "bank", "type": "mcq", "question": "ناتج الصيغة \\(M=\\left(\\frac{-4}{5}\\right)^2\\) يساوي:", "options": ["\\(\\frac{16}{25}\\)", "1", "25", "جميع الأجوبة السابقة خاطئة"], "answerIndex": 0, "explanation": "المربع بيلغي الإشارة: \\(\\frac{16}{25}\\).", "ref": {"url": "chapters/chapter-5-lesson.html#powers", "page": 144, "label": "القوى والأسس"}}
 ];

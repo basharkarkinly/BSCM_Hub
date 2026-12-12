@@ -71,7 +71,7 @@ const CH8_POOL = [
   "answerIndex": 0,
   "explanation": "<b>✅ الجواب الصحيح: 600</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step m\">\\(0.27(135)+0.39(75)+0.18(135)=90\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(P_2=\\frac{90}{0.15}=600\\)</div></div><b>❌ انتبه:</b> 90 قبل القسمة على المحدد — المعطاة مساعدة مو مقلوب فلازم نقسم.",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#coef",
+   "url": "chapters/chapter-8-lesson.html#coef", "page": 258,
    "label": "المعامل الفني وحجم الإنتاج"
   }
  },

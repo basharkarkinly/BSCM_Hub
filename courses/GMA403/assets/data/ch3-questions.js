@@ -25,7 +25,7 @@ const CH3_POOL = [
   "answerIndex": 0,
   "explanation": "<b>✅ الجواب الصحيح: حل مشترك للمتراجحتين</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step m\">\\(6^2-9=27\\ge0\\) ✔️</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(6-3=3\\gt0\\) ✔️</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step\">حققت الاثنتين</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step\">حل مشترك</div></div><b>❌ انتبه:</b> بنسخة الدورات وبالمقرر مكتوبة \\((x-3\\lt0)\\) والمفتاح «حل مشترك» — هيك ما بتتحقق التانية (3 مو أصغر من 0)، فالأغلب غلطة طباعة. إذا إجاك السؤال بالامتحان، الجواب المعتمد «حل مشترك».",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#onevar",
+   "url": "chapters/chapter-3-lesson.html#onevar", "page": 87,
    "label": "حل متراجحة بمتغير وحيد"
   }
  },

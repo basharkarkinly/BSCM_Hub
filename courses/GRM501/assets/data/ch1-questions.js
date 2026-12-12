@@ -379,7 +379,7 @@ const CH1_POOL = [
   "answer": false,
   "explanation": "خطأ: لازم يكون في هدف واضح من وراء البحث، يعني اكتشاف شي محدد.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#what-is-research",
+   "url": "chapters/chapter-1-lesson.html#what-is-research", "page": 9,
    "label": "شو هو البحث الإداري؟"
   }
  },
@@ -602,7 +602,7 @@ const CH1_POOL = [
   "answer": false,
   "explanation": "خطأ: نتائجها أولية وهي نقطة انطلاق وليست قراراً جاهزاً.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#six-steps",
+   "url": "chapters/chapter-1-lesson.html#six-steps", "page": 14,
    "label": "خطوات البحث الإداري الست"
   }
  },
@@ -615,6 +615,23 @@ const CH1_POOL = [
   "ref": {
    "url": "chapters/chapter-1-lesson.html#kelloggs-toyota", "page": 11,
    "label": "مثالا Kellogg's وToyota"
+  }
+ },
+ {
+  "origin": "gen",
+  "type": "mcq",
+  "question": "صاحب مطعم كلّف باحث يعرف ليش زبائن مطعمو هو نقصوا. نوع البحث حسب الجهة المنفذة:",
+  "options": [
+   "تطبيقي",
+   "علمي",
+   "استكشافي",
+   "سببي"
+  ],
+  "answerIndex": 0,
+  "explanation": "البحث التطبيقي بيحسّن الفهم لمشكلة إدارية محددة ونتائجو مهمة لمدراء المنظمة.",
+  "ref": {
+   "url": "chapters/chapter-1-lesson.html#by-executor", "page": 10,
+   "label": "تصنيف البحوث"
   }
  }
 ];

@@ -85,7 +85,7 @@ const CH10_POOL = [
   "answer": false,
   "explanation": "خطأ: المفضل القصير (4–5 ورقات).",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#step8-10",
+   "url": "chapters/chapter-10-lesson.html#step8-10", "page": 212,
    "label": "الخطوات 8–10"
   }
  },
@@ -181,7 +181,7 @@ const CH10_POOL = [
   "answerIndex": 1,
   "explanation": "يجمع سؤالين.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#step3",
+   "url": "chapters/chapter-10-lesson.html#step3", "page": 245,
    "label": "الخطوة الثالثة"
   }
  },
@@ -203,7 +203,7 @@ const CH10_POOL = [
   "answer": true,
   "explanation": "صحيح.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#step3",
+   "url": "chapters/chapter-10-lesson.html#step3", "page": 245,
    "label": "الخطوة الثالثة"
   }
  },
@@ -416,7 +416,7 @@ const CH10_POOL = [
   "answer": false,
   "explanation": "خطأ: لا أثر لها، لكن تفيد بالأسئلة الشرطية.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#step8-10",
+   "url": "chapters/chapter-10-lesson.html#step8-10", "page": 212,
    "label": "الخطوات 8–10"
   }
  },
@@ -433,7 +433,7 @@ const CH10_POOL = [
   "answerIndex": 1,
   "explanation": "عينة اختبار أكبر.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#step8-10",
+   "url": "chapters/chapter-10-lesson.html#step8-10", "page": 212,
    "label": "الخطوات 8–10"
   }
  },
@@ -452,6 +452,23 @@ const CH10_POOL = [
   "ref": {
    "url": "chapters/chapter-10-lesson.html#online-software",
    "label": "الاستبيان الإلكتروني"
+  }
+ },
+ {
+  "origin": "gen",
+  "type": "mcq",
+  "question": "قبل سؤال «قارن الطعمة قبل وبعد تشرين» سألوا «أكلت عنا قبل تشرين؟». هاد سؤال:",
+  "options": [
+   "تنقية",
+   "موجّه",
+   "مزدوج",
+   "إسقاطي"
+  ],
+  "answerIndex": 0,
+  "explanation": "أسئلة التنقية بتحدد معرفة المستجوب قبل السؤال (التغلب على عدم القدرة).",
+  "ref": {
+   "url": "chapters/chapter-10-lesson.html#step4",
+   "label": "التغلب على عدم القدرة"
   }
  }
 ];

@@ -523,5 +523,22 @@ const CH9_POOL = [
    "url": "chapters/chapter-9-lesson.html#noncomparative", "page": 209,
    "label": "المقاييس غير المقارنة"
   }
+ },
+ {
+  "origin": "gen",
+  "type": "mcq",
+  "question": "«أيهما أطيب: المنتج أ أو ب؟» نوع المقياس وطبيعة بياناتو:",
+  "options": [
+   "مقارنة مزدوجة، بيانات ترتيبية",
+   "ليكرت، بيانات فترية",
+   "متصل، بيانات نسبية",
+   "تمايز معاني، بيانات اسمية"
+  ],
+  "answerIndex": 0,
+  "explanation": "المقاييس المقارنة لها خصائص المقاييس الترتيبية فقط، والمقارنة المزدوجة شيئين بآن واحد.",
+  "ref": {
+   "url": "chapters/chapter-9-lesson.html#comparative", "page": 194,
+   "label": "المقاييس المقارنة"
+  }
  }
 ];

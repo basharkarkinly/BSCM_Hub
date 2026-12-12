@@ -31,7 +31,7 @@ const CH5_POOL = [
   ],
   "answerIndex": 1,
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#in-depth",
+   "url": "chapters/chapter-5-lesson.html#in-depth", "page": 101,
    "label": "المقابلات المعمقة"
   }
  },
@@ -300,7 +300,7 @@ const CH5_POOL = [
   "answer": false,
   "explanation": "خطأ: نتائجها مدخل لبحث كمي لاحق ولا ترفع كتوصيات.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#focus-characteristics",
+   "url": "chapters/chapter-5-lesson.html#focus-characteristics", "page": 101,
    "label": "خصائص مجموعات التركيز"
   }
  },
@@ -345,7 +345,7 @@ const CH5_POOL = [
   "answer": true,
   "explanation": "صحيح.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#focus-characteristics",
+   "url": "chapters/chapter-5-lesson.html#focus-characteristics", "page": 101,
    "label": "خصائص مجموعات التركيز"
   }
  },
@@ -561,6 +561,23 @@ const CH5_POOL = [
   "ref": {
    "url": "chapters/chapter-5-lesson.html#qual-compare", "page": 112,
    "label": "مقارنة الأساليب النوعية"
+  }
+ },
+ {
+  "origin": "gen",
+  "type": "mcq",
+  "question": "«لما بقلّك اسم المطعم، شو أول كلمة بتخطر ببالك؟» أسلوب:",
+  "options": [
+   "الارتباطات الذهنية",
+   "الإكمال",
+   "الإنشائي",
+   "المقابلة المعمقة"
+  ],
+  "answerIndex": 0,
+  "explanation": "بالارتباطات الذهنية بيُعرض مؤثر أو كلمة ويُسأل عن أول شي بيخطر.",
+  "ref": {
+   "url": "chapters/chapter-5-lesson.html#projective", "page": 112,
+   "label": "الأساليب الإسقاطية"
   }
  }
 ];

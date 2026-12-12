@@ -454,5 +454,39 @@ const CH11_POOL = [
    "url": "chapters/chapter-11-lesson.html#population-sample", "page": 245,
    "label": "المجتمع والعينة"
   }
+ },
+ {
+  "origin": "gen",
+  "type": "mcq",
+  "question": "مجتمع 12,000 زبون وبدك عينة منتظمة 300. كل كم مفردة بتسحب وحدة؟",
+  "options": [
+   "40",
+   "30",
+   "300",
+   "12"
+  ],
+  "answerIndex": 0,
+  "explanation": "12,000 ÷ 300 = 40.",
+  "ref": {
+   "url": "chapters/chapter-11-lesson.html#sample-kinds", "page": 248,
+   "label": "العينة العشوائية"
+  }
+ },
+ {
+  "origin": "gen",
+  "type": "mcq",
+  "question": "سألوا أول 50 زبون فاتوا المطعم اليوم. نوع العينة:",
+  "options": [
+   "ميسّرة",
+   "طبقية",
+   "حصصية",
+   "عشوائية بسيطة"
+  ],
+  "answerIndex": 0,
+  "explanation": "الميسّرة: مفردات سهلة الاتصال تصادف وجودها بمكان الباحث.",
+  "ref": {
+   "url": "chapters/chapter-11-lesson.html#nonrandom-samples", "page": 254,
+   "label": "العينات غير العشوائية"
+  }
  }
 ];

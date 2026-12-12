@@ -58,7 +58,7 @@ const CH2_POOL = [
   "answerIndex": 0,
   "explanation": "الفعلي = 100,000 × 12 = 1,200,000، والمدفوع 1,500,000، فالفرق 300,000 مدفوع مقدماً عن السنة الجاية.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#method",
+   "url": "chapters/chapter-2-lesson.html#method", "page": 18,
    "label": "الخطوات الخمسة"
   }
  }

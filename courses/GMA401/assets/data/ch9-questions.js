@@ -102,7 +102,7 @@ const CH9_POOL = [
   "answerIndex": 0,
   "explanation": "<b>✅ الجواب الصحيح: \\(n\\,x^{n-1}\\)</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step\">قاعدة القوى بالمقرر</div></div>",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#basic",
+   "url": "chapters/chapter-9-lesson.html#basic", "page": 176,
    "label": "مشتق الثابت والقوى والمجموع"
   }
  },
@@ -138,7 +138,7 @@ const CH9_POOL = [
   "answerIndex": 0,
   "explanation": "<b>✅ الجواب الصحيح: \\(4x+6+12x^2\\)</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step\"><span class=\"sol-lbl\">نفك</span><div class=\"m\">\\(5x^2-3x^2+6x+4x^3=2x^2+6x+4x^3\\)</div></div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(y'=4x+6+12x^2\\)</div></div>",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#basic",
+   "url": "chapters/chapter-9-lesson.html#basic", "page": 176,
    "label": "مشتق الثابت والقوى والمجموع"
   }
  },
@@ -455,7 +455,7 @@ const CH9_POOL = [
   "answerIndex": 0,
   "explanation": "<b>✅ الجواب الصحيح: \\(f'(x)\\,a^{f(x)}\\ln a\\)</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step\"><span class=\"sol-lbl\">خد \\(\\ln\\) للطرفين</span><div class=\"m\">\\(\\ln y=f(x)\\ln a\\)</div></div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(\\frac{y'}{y}=f'(x)\\ln a\\)</div></div><b>❌ انتبه:</b> \\(a^x\\) مو قوة متل \\(x^n\\)، فما منطبق \\(n\\,x^{n-1}\\).",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#logexp",
+   "url": "chapters/chapter-9-lesson.html#logexp", "page": 172,
    "label": "مشتق التابع اللوغاريتمي والأسي"
   }
  },
@@ -581,7 +581,7 @@ const CH9_POOL = [
   "answerIndex": 3,
   "explanation": "<b>✅ الجواب الصحيح: \\(2\\)</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step m\">\\(\\log_4 f^2=2\\log_4 f\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(y'=2\\cdot\\frac{10x+4}{(5x^2+4x+3)\\ln4}\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(k=2\\)</div></div><b>❌ انتبه:</b> (نموذج F19) لا تنسى الأس 2.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#logexp",
+   "url": "chapters/chapter-9-lesson.html#logexp", "page": 172,
    "label": "مشتق التابع اللوغاريتمي والأسي"
   }
  },
@@ -599,7 +599,7 @@ const CH9_POOL = [
   "answerIndex": 2,
   "explanation": "<b>✅ الجواب الصحيح: \\(\\log{\\left(5 \\right)}\\)</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step m\">\\(a^{f(x)}\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(f'(x)\\,a^{f(x)}\\ln a\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(f=\\ln x\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(f'=\\frac1x\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(y'=\\frac{\\ln5}{x}5^{\\ln x}\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(k=\\ln5\\)</div></div>",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#logexp",
+   "url": "chapters/chapter-9-lesson.html#logexp", "page": 172,
    "label": "مشتق التابع اللوغاريتمي والأسي"
   }
  },
@@ -617,7 +617,7 @@ const CH9_POOL = [
   "answerIndex": 4,
   "explanation": "<b>✅ الجواب الصحيح: غير ذلك — القيمة الصحيحة \\(5\\)</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step m\">\\(\\frac{f'}{f}=\\frac{5}{5x-3}\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(k=5\\)</div></div><div class=\"sol-step\" style=\"margin-top:6px\">القيمة الصحيحة مو بين الخيارات الأربعة ← «غير ذلك»</div>",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#logexp",
+   "url": "chapters/chapter-9-lesson.html#logexp", "page": 172,
    "label": "مشتق التابع اللوغاريتمي والأسي"
   }
  },
@@ -635,7 +635,7 @@ const CH9_POOL = [
   "answerIndex": 1,
   "explanation": "<b>✅ الجواب الصحيح: \\(\\frac{1}{\\log{\\left(4 \\right)}}\\)</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step m\">\\(y'=\\frac{14x+2}{(7x^2+2x-5)\\ln4}\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(k=\\frac{1}{\\ln4}\\)</div></div>",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#logexp",
+   "url": "chapters/chapter-9-lesson.html#logexp", "page": 172,
    "label": "مشتق التابع اللوغاريتمي والأسي"
   }
  },
@@ -653,7 +653,7 @@ const CH9_POOL = [
   "answerIndex": 0,
   "explanation": "<b>✅ الجواب الصحيح: \\(\\log{\\left(3 \\right)}\\)</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step m\">\\(f'(x)\\,a^{f(x)}\\ln a\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(k=\\ln3\\)</div></div>",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#logexp",
+   "url": "chapters/chapter-9-lesson.html#logexp", "page": 172,
    "label": "مشتق التابع اللوغاريتمي والأسي"
   }
  },
@@ -671,7 +671,7 @@ const CH9_POOL = [
   "answerIndex": 0,
   "explanation": "<b>✅ الجواب الصحيح: \\(1\\)</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step m\">\\((e^{f})'=f'e^{f}\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(k=1\\)</div></div>",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#logexp",
+   "url": "chapters/chapter-9-lesson.html#logexp", "page": 172,
    "label": "مشتق التابع اللوغاريتمي والأسي"
   }
  },
@@ -689,7 +689,7 @@ const CH9_POOL = [
   "answerIndex": 1,
   "explanation": "<b>✅ الجواب الصحيح: \\(5\\)</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step m\">\\(\\ln f^5=5\\ln f\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(y'=\\frac{5(2x-3)}{x^2-3x}\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(k=5\\)</div></div>",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#logexp",
+   "url": "chapters/chapter-9-lesson.html#logexp", "page": 172,
    "label": "مشتق التابع اللوغاريتمي والأسي"
   }
  },
@@ -707,7 +707,7 @@ const CH9_POOL = [
   "answerIndex": 0,
   "explanation": "<b>✅ الجواب الصحيح: \\(\\frac{1}{2\\sqrt x}\\)</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step m\">\\(x^{1/2}\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(\\frac12x^{-1/2}\\)</div></div>",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#root",
+   "url": "chapters/chapter-9-lesson.html#root", "page": 166,
    "label": "مشتق التابع الأصم"
   }
  },
@@ -743,7 +743,7 @@ const CH9_POOL = [
   "answerIndex": 0,
   "explanation": "<b>✅ الجواب الصحيح: \\(\\frac{1}{\\sqrt{2x+3}}\\)</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step m\">\\(\\frac{2}{2\\sqrt{2x+3}}=\\frac{1}{\\sqrt{2x+3}}\\)</div></div>",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#root",
+   "url": "chapters/chapter-9-lesson.html#root", "page": 166,
    "label": "مشتق التابع الأصم"
   }
  },
@@ -761,7 +761,7 @@ const CH9_POOL = [
   "answerIndex": 0,
   "explanation": "<b>✅ الجواب الصحيح: \\(5\\sqrt[3]{(3x-2)^2}\\)</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step m\">\\((3x-2)^{5/3}\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(\\frac53(3x-2)^{2/3}\\cdot3\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(=5(3x-2)^{2/3}\\)</div></div>",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#root",
+   "url": "chapters/chapter-9-lesson.html#root", "page": 166,
    "label": "مشتق التابع الأصم"
   }
  },
@@ -779,7 +779,7 @@ const CH9_POOL = [
   "answerIndex": 0,
   "explanation": "<b>✅ الجواب الصحيح: \\(\\frac52\\sqrt{e^{5x+1}}\\)</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step m\">\\(\\frac{5e^{5x+1}}{2\\sqrt{e^{5x+1}}}\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(=\\frac52\\sqrt{e^{5x+1}}\\)</div></div>",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#root",
+   "url": "chapters/chapter-9-lesson.html#root", "page": 166,
    "label": "مشتق التابع الأصم"
   }
  },
@@ -864,6 +864,23 @@ const CH9_POOL = [
   "ref": {
    "url": "chapters/chapter-9-lesson.html#higher", "page": 177,
    "label": "المشتقات المتتالية والجزئية"
+  }
+ },
+ {
+  "origin": "gen",
+  "type": "mcq",
+  "question": "مشتق \\(f(x)=4x^3+5x-7\\):",
+  "options": [
+   "\\(12x^2+5\\)",
+   "\\(12x^2+5-7\\)",
+   "\\(4x^2+5\\)",
+   "\\(12x^3+5\\)"
+  ],
+  "answerIndex": 0,
+  "explanation": "\\(x^n\\) مشتقو \\(nx^{n-1}\\): \\(4\\cdot3x^2=12x^2\\)، و\\(5x\\) مشتقو 5، والثابت مشتقو 0.",
+  "ref": {
+   "url": "chapters/chapter-9-lesson.html#basic", "page": 176,
+   "label": "المشتقات الأساسية"
   }
  }
 ];

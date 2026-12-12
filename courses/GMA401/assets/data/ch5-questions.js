@@ -489,7 +489,7 @@ const CH5_POOL = [
   "answerIndex": 0,
   "explanation": "<b>✅ الجواب الصحيح: 2</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step m\">\\((-1)(1)+0(2)+(-2)(0)+1(3)\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(=-1+0+0+3=2\\)</div></div>",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#mult",
+   "url": "chapters/chapter-5-lesson.html#mult", "page": 94,
    "label": "ضرب مصفوفة بمصفوفة"
   }
  },

@@ -200,7 +200,7 @@ const CH2_POOL = [
   "answerIndex": 0,
   "explanation": "<b>✅ الجواب الصحيح: \\(1,\\ 4\\)</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step m\">\\(\\Delta=25-16=9\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(\\sqrt\\Delta=3\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(x=\\frac{5\\pm3}{2}\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(x_1=4,\\ x_2=1\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step\">تحقق: مجموعهم 5 \\(=-\\frac ba\\) وجداؤهم 4 \\(=\\frac ca\\)</div></div>",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#deg2",
+   "url": "chapters/chapter-2-lesson.html#deg2", "page": 30,
    "label": "المعادلة من الدرجة الثانية"
   }
  },
@@ -290,7 +290,7 @@ const CH2_POOL = [
   "answerIndex": 0,
   "explanation": "<b>✅ الجواب الصحيح: دوماً موجبة</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step m\">\\(\\Delta=0-32\\lt0\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step\">ما إله جذور</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step\"><span class=\"sol-lbl\">إشارته دايماً من إشارة</span><div class=\"m\">\\(a=1\\gt0\\)</div></div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step\">موجب</div></div>",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#deg2",
+   "url": "chapters/chapter-2-lesson.html#deg2", "page": 30,
    "label": "المعادلة من الدرجة الثانية"
   }
  },
@@ -337,7 +337,7 @@ const CH2_POOL = [
   "answerIndex": 1,
   "explanation": "<b>✅ الجواب الصحيح: \\((a-b)^2\\)</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step m\">\\((a\\pm b)^2=a^2\\pm2ab+b^2\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step\"><span class=\"sol-lbl\">بالإشارة السالبة</span><div class=\"m\">\\((a-b)^2\\)</div></div></div>",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#deg2",
+   "url": "chapters/chapter-2-lesson.html#deg2", "page": 30,
    "label": "المعادلة من الدرجة الثانية"
   }
  },
@@ -355,7 +355,7 @@ const CH2_POOL = [
   "answerIndex": 4,
   "explanation": "<b>✅ الجواب الصحيح: غير ذلك — \\((x-2)(x+1)\\)</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step\"><span class=\"sol-lbl\">جذوره</span><div class=\"m\">\\(\\Delta=1+8=9\\)</div></div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(x=\\frac{1\\pm3}{2}\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step\">\\(2\\) و \\(-1\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(x^2-x-2=(x-2)(x+1)\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step\">مو بين الخيارات</div></div><b>❌ انتبه:</b> بعض الملخصات معلّمة \\((x-6)(x+5)\\)، بس هي بتساوي \\(x^2-x-30\\). تحقق دايماً بفك الأقواس.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#deg2",
+   "url": "chapters/chapter-2-lesson.html#deg2", "page": 30,
    "label": "المعادلة من الدرجة الثانية"
   }
  },

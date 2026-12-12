@@ -26,7 +26,7 @@ const CH6_POOL = [
   "answerIndex": 0,
   "explanation": "<b>✅ الجواب الصحيح: 10</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step m\">\\(\\begin{vmatrix}a_1&b_1\\\\a_2&b_2\\end{vmatrix}=a_1b_2-b_1a_2\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(1\\times4-2\\times(-3)=4+6=10\\)</div></div><b>❌ انتبه:</b> انتبه للإشارة: \\(-2\\times(-3)=+6\\).",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#det2",
+   "url": "chapters/chapter-6-lesson.html#det2", "page": 105,
    "label": "المعين من المرتبة الثانية"
   }
  },
@@ -62,7 +62,7 @@ const CH6_POOL = [
   "answerIndex": 4,
   "explanation": "<b>✅ الجواب الصحيح: غير ذلك — القيمة الصحيحة -5</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step m\">\\((-2)(4)-(3)(-1)\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(=-8+3=-5\\)</div></div><div class=\"sol-step\" style=\"margin-top:6px\">القيمة الصحيحة مو بين الخيارات الأربعة ← «غير ذلك»</div>",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#det2",
+   "url": "chapters/chapter-6-lesson.html#det2", "page": 105,
    "label": "المعين من المرتبة الثانية"
   }
  },
@@ -496,7 +496,7 @@ const CH6_POOL = [
   "answerIndex": 0,
   "explanation": "<b>✅ الجواب الصحيح: 27</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step\"><span class=\"sol-lbl\">الأقطار النازلة</span><div class=\"m\">\\(0-1+18=17\\)</div></div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step\"><span class=\"sol-lbl\">الأقطار الصاعدة</span><div class=\"m\">\\(0-4-6=-10\\)</div></div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(\\Delta=17-(-10)=27\\)</div></div>",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#sarrus",
+   "url": "chapters/chapter-6-lesson.html#sarrus", "page": 109,
    "label": "طريقة الأقطار المتوازية (ساروس)"
   }
  },
@@ -514,7 +514,7 @@ const CH6_POOL = [
   "answerIndex": 0,
   "explanation": "<b>✅ الجواب الصحيح: -10</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step\"><span class=\"sol-lbl\">النازلة</span><div class=\"m\">\\(4+0-6=-2\\)</div></div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step\"><span class=\"sol-lbl\">الصاعدة</span><div class=\"m\">\\(8+0+0=8\\)</div></div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(\\Delta=-2-8=-10\\)</div></div>",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#sarrus",
+   "url": "chapters/chapter-6-lesson.html#sarrus", "page": 109,
    "label": "طريقة الأقطار المتوازية (ساروس)"
   }
  },
@@ -532,7 +532,7 @@ const CH6_POOL = [
   "answerIndex": 4,
   "explanation": "<b>✅ الجواب الصحيح: غير ذلك — القيمة الصحيحة 17</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step\"><span class=\"sol-lbl\">النازلة</span><div class=\"m\">\\(0+0+0=0\\)</div></div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step\"><span class=\"sol-lbl\">الصاعدة</span><div class=\"m\">\\(4-21+0=-17\\)</div></div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(\\Delta=0-(-17)=17\\)</div></div><div class=\"sol-step\" style=\"margin-top:6px\">القيمة الصحيحة مو بين الخيارات الأربعة ← «غير ذلك»</div>",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#sarrus",
+   "url": "chapters/chapter-6-lesson.html#sarrus", "page": 109,
    "label": "طريقة الأقطار المتوازية (ساروس)"
   }
  },

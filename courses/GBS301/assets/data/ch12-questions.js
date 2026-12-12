@@ -358,7 +358,7 @@ const CH12_POOL = [
   "answerIndex": 0,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#svu-quality",
+   "url": "chapters/chapter-12-lesson.html#svu-quality", "page": 230,
    "label": "مرتكزات الجودة بالجامعة الافتراضية"
   }
  },
@@ -397,7 +397,7 @@ const CH12_POOL = [
   "answer": false,
   "explanation": "<b>ما بيأثّر</b> طالما التسجيل متاح.",
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#set",
+   "url": "chapters/chapter-12-lesson.html#set", "page": 225,
    "label": "شروط الجودة واستبيان SET"
   }
  },
@@ -530,6 +530,40 @@ const CH12_POOL = [
   "ref": {
    "url": "chapters/chapter-12-lesson.html#student-role", "page": 238,
    "label": "دور الطالب"
+  }
+ },
+ {
+  "origin": "gen",
+  "type": "mcq",
+  "question": "طالبة علامتها بالوظيفة 95% وبالامتحان 35%. حسب شروط الجامعة:",
+  "options": [
+   "راسبة لأنو الامتحان تحت 40%",
+   "ناجحة لأنو المعدل عالي",
+   "ناجحة إذا المعدل فوق 60%",
+   "بتعيد الوظيفة بس"
+  ],
+  "answerIndex": 0,
+  "explanation": "لازم 40% كحد أدنى من علامة الوظيفة والامتحان، ومعدل ≥ 60%.",
+  "ref": {
+   "url": "chapters/chapter-12-lesson.html#set", "page": 225,
+   "label": "شروط الجودة الأكاديمية"
+  }
+ },
+ {
+  "origin": "gen",
+  "type": "mcq",
+  "question": "فريق الجودة عطى دكتور 63 من 70. قديش بتصير من 5؟",
+  "options": [
+   "4.5",
+   "6.3",
+   "3.5",
+   "4.2"
+  ],
+  "answerIndex": 0,
+  "explanation": "63 ÷ 70 × 5 = 4.5 (تقييم الإدارة مجموعو من 70 وبيتحوّل لـ5).",
+  "ref": {
+   "url": "chapters/chapter-12-lesson.html#teaching-eval", "page": 236,
+   "label": "تقييم العملية التدريسية"
   }
  }
 ];

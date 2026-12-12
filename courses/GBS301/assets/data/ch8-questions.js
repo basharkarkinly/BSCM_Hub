@@ -709,5 +709,39 @@ const CH8_POOL = [
    "url": "chapters/chapter-8-lesson.html#future", "page": 168,
    "label": "مستقبل أنظمة إدارة التعلم"
   }
+ },
+ {
+  "origin": "gen",
+  "type": "mcq",
+  "question": "درس واحد مستقل انستعمل بمقررين، ولما انعدّل مرة تحدّث بالاتنين. هالوحدة اسمها:",
+  "options": [
+   "غرض تعليمي RLO",
+   "حزمة AICC",
+   "LMS",
+   "مقرر مغلق"
+  ],
+  "answerIndex": 0,
+  "explanation": "بالـLCMS المقررات بتتقسم لوحدات مستقلة اسمها الأغراض التعليمية RLO قابلة لإعادة الاستخدام.",
+  "ref": {
+   "url": "chapters/chapter-8-lesson.html#lcms", "page": 163,
+   "label": "LCMS وRLO"
+  }
+ },
+ {
+  "origin": "gen",
+  "type": "mcq",
+  "question": "جامعة نزّلت نظام مجاني وعدّلت كودو وضافت إضافة. نوع النظام:",
+  "options": [
+   "مفتوح المصدر",
+   "تجاري",
+   "LCMS",
+   "AMS"
+  ],
+  "answerIndex": 0,
+  "explanation": "مفتوح المصدر: الشيفرة متاحة مجاناً والمستخدمين بيحسّنوها ويضيفوا plugins (متل Moodle).",
+  "ref": {
+   "url": "chapters/chapter-8-lesson.html#types", "page": 158,
+   "label": "أنماط LMS"
+  }
  }
 ];

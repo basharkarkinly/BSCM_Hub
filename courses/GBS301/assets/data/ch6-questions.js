@@ -594,5 +594,39 @@ const CH6_POOL = [
    "url": "chapters/chapter-6-lesson.html#svu-apps", "page": 105,
    "label": "شبكة الجامعة وبرامج التواصل"
   }
+ },
+ {
+  "origin": "gen",
+  "type": "mcq",
+  "question": "طالب نشر ملخص الدكتور عالغروب بلا إذنو. هالمشكلة، وهي الأهم حسب الكتاب:",
+  "options": [
+   "ضياع حقوق النشر",
+   "إدمان الإنترنت",
+   "مقاومة التكنولوجيا",
+   "قلة الرقابة"
+  ],
+  "answerIndex": 0,
+  "explanation": "ضياع حقوق النشر (نشر محتوى بلا إذن صاحب الحقوق) أهم مشكلة.",
+  "ref": {
+   "url": "chapters/chapter-6-lesson.html#obstacles", "page": 96,
+   "label": "معوقات الشبكات بالتعليم"
+  }
+ },
+ {
+  "origin": "gen",
+  "type": "mcq",
+  "question": "دكتور عمل هاشتاغ باسم الوحدة ليجمع أسئلة الطلاب. هاد استخدام تويتر لـ:",
+  "options": [
+   "المناقشة والمراجعة",
+   "منصة إعلانات",
+   "الأسئلة المفاجئة",
+   "مصادر المعلومات"
+  ],
+  "answerIndex": 0,
+  "explanation": "المدرّس بيعمل Hashtag باسم الوحدة للمناقشة والمراجعة.",
+  "ref": {
+   "url": "chapters/chapter-6-lesson.html#twitter", "page": 102,
+   "label": "Twitter بالتعليم"
+  }
  }
 ];

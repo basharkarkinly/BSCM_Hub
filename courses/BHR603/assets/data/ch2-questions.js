@@ -6,7 +6,7 @@ const CH2_POOL = [
   "answer": false,
   "explanation": "خطأ. اهتم الفلاسفة اليونان بالطبيعة البشرية وبصلة الفرد بمجتمعه.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#ancient",
+   "url": "chapters/chapter-2-lesson.html#ancient", "page": 22,
    "label": "العصور القديمة"
   }
  },
@@ -23,7 +23,7 @@ const CH2_POOL = [
   "answerIndex": 0,
   "explanation": "أفلاطون. أما أرسطو فالروح عنده مجموعة وظائف حيوية للجسد.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#plato-soul",
+   "url": "chapters/chapter-2-lesson.html#plato-soul", "page": 22,
    "label": "أفلاطون"
   }
  },
@@ -34,7 +34,7 @@ const CH2_POOL = [
   "answer": false,
   "explanation": "خطأ. هاي فكرة أفلاطون. أرسطو: الروح مجموعة من الوظائف الحيوية التي يقوم بها الجسد.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#aristotle-soul",
+   "url": "chapters/chapter-2-lesson.html#aristotle-soul", "page": 22,
    "label": "أرسطو"
   }
  },
@@ -45,7 +45,7 @@ const CH2_POOL = [
   "answer": true,
   "explanation": "صح (سؤال دورة).",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#aristotle-soul",
+   "url": "chapters/chapter-2-lesson.html#aristotle-soul", "page": 22,
    "label": "أرسطو"
   }
  },
@@ -56,7 +56,7 @@ const CH2_POOL = [
   "answer": false,
   "explanation": "خطأ (فخ بالدورات). هاد كلام أرسطو.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#aristotle-soul",
+   "url": "chapters/chapter-2-lesson.html#aristotle-soul", "page": 22,
    "label": "أرسطو"
   }
  },
@@ -73,7 +73,7 @@ const CH2_POOL = [
   "answerIndex": 0,
   "explanation": "سؤال دورة. الروح والجسد، والروح وظائف الجسد.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#aristotle-soul",
+   "url": "chapters/chapter-2-lesson.html#aristotle-soul", "page": 22,
    "label": "أرسطو"
   }
  },
@@ -84,7 +84,7 @@ const CH2_POOL = [
   "answer": false,
   "explanation": "خطأ (سؤال دورة). هي مجموعة الوظائف الحيوية التي يقوم بها الجسد.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#aristotle-soul",
+   "url": "chapters/chapter-2-lesson.html#aristotle-soul", "page": 22,
    "label": "أرسطو"
   }
  },
@@ -101,7 +101,7 @@ const CH2_POOL = [
   "answerIndex": 0,
   "explanation": "سؤال دورة. أفلاطون: لا مادية ومستقلة عن الجسد (والسائل في الأعصاب فكرة ديكارت).",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#plato-soul",
+   "url": "chapters/chapter-2-lesson.html#plato-soul", "page": 22,
    "label": "أفلاطون"
   }
  },
@@ -118,7 +118,7 @@ const CH2_POOL = [
   "answerIndex": 0,
   "explanation": "العقل والروح واللذة = طبيعة الإنسان عند أفلاطون. الانتباه والملاحظة والتجريد = جزئيات العقل عند لوك.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#aristotle-soul",
+   "url": "chapters/chapter-2-lesson.html#aristotle-soul", "page": 22,
    "label": "أرسطو"
   }
  },
@@ -135,7 +135,7 @@ const CH2_POOL = [
   "answerIndex": 0,
   "explanation": "أفلاطون، ولذلك قسّم المجتمع لثلاث طبقات.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#ancient",
+   "url": "chapters/chapter-2-lesson.html#ancient", "page": 22,
    "label": "طبقات أفلاطون"
   }
  },
@@ -146,7 +146,7 @@ const CH2_POOL = [
   "answer": false,
   "explanation": "خطأ. الراقية بتهتم بالمعرفة والفضيلة، وأدنى الطبقات بتأمين الحاجات الجسدية.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#plato-classes",
+   "url": "chapters/chapter-2-lesson.html#plato-classes", "page": 22,
    "label": "طبقات أفلاطون"
   }
  },
@@ -163,7 +163,7 @@ const CH2_POOL = [
   "answerIndex": 0,
   "explanation": "الثالثة: قوة الروح والشجاعة.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#plato-classes",
+   "url": "chapters/chapter-2-lesson.html#plato-classes", "page": 22,
    "label": "طبقات أفلاطون"
   }
  },
@@ -180,7 +180,7 @@ const CH2_POOL = [
   "answerIndex": 0,
   "explanation": "المعرفة والفضيلة للراقية، والحاجات الجسدية لأدنى الطبقات.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#plato-classes",
+   "url": "chapters/chapter-2-lesson.html#plato-classes", "page": 22,
    "label": "طبقات أفلاطون"
   }
  },
@@ -191,7 +191,7 @@ const CH2_POOL = [
   "answer": true,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#plato-classes",
+   "url": "chapters/chapter-2-lesson.html#plato-classes", "page": 22,
    "label": "طبقات أفلاطون"
   }
  },
@@ -208,7 +208,7 @@ const CH2_POOL = [
   "answerIndex": 0,
   "explanation": "أرسطو.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#ancient",
+   "url": "chapters/chapter-2-lesson.html#ancient", "page": 22,
    "label": "العصور القديمة"
   }
  },
@@ -219,7 +219,7 @@ const CH2_POOL = [
   "answer": true,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#old-philosophy",
+   "url": "chapters/chapter-2-lesson.html#old-philosophy", "page": 23,
    "label": "الفلسفة القديمة"
   }
  },
@@ -230,7 +230,7 @@ const CH2_POOL = [
   "answer": true,
   "explanation": "صح (سؤال دورة).",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#old-philosophy",
+   "url": "chapters/chapter-2-lesson.html#old-philosophy", "page": 23,
    "label": "الفلسفة القديمة"
   }
  },
@@ -247,7 +247,7 @@ const CH2_POOL = [
   "answerIndex": 0,
   "explanation": "ببداية القرن السابع عشر (فقرة القرن 17 و18).",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#c17",
+   "url": "chapters/chapter-2-lesson.html#c17", "page": 23,
    "label": "القرن 17 و18"
   }
  },
@@ -264,7 +264,7 @@ const CH2_POOL = [
   "answerIndex": 0,
   "explanation": "ديكارت.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#descartes",
+   "url": "chapters/chapter-2-lesson.html#descartes", "page": 23,
    "label": "ديكارت"
   }
  },
@@ -281,7 +281,7 @@ const CH2_POOL = [
   "answerIndex": 0,
   "explanation": "ديكارت.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#descartes",
+   "url": "chapters/chapter-2-lesson.html#descartes", "page": 23,
    "label": "ديكارت"
   }
  },
@@ -292,7 +292,7 @@ const CH2_POOL = [
   "answer": true,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#descartes",
+   "url": "chapters/chapter-2-lesson.html#descartes", "page": 23,
    "label": "ديكارت"
   }
  },
@@ -309,7 +309,7 @@ const CH2_POOL = [
   "answerIndex": 0,
   "explanation": "لوك الإنكليزي.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#locke",
+   "url": "chapters/chapter-2-lesson.html#locke", "page": 23,
    "label": "لوك"
   }
  },
@@ -326,7 +326,7 @@ const CH2_POOL = [
   "answerIndex": 0,
   "explanation": "لوك.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#locke",
+   "url": "chapters/chapter-2-lesson.html#locke", "page": 23,
    "label": "لوك"
   }
  },
@@ -337,7 +337,7 @@ const CH2_POOL = [
   "answer": false,
   "explanation": "خطأ (من الدورات). ما في هيك بالمقرر. المعرفة عند لوك تنتج من تجريد الخبرات الحسية، ونظرية الملكات بتشوفها صورة متماسكة.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#locke",
+   "url": "chapters/chapter-2-lesson.html#locke", "page": 23,
    "label": "لوك"
   }
  },
@@ -354,7 +354,7 @@ const CH2_POOL = [
   "answerIndex": 0,
   "explanation": "سؤال دورة (قانون الملكات الألماني).",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#faculties",
+   "url": "chapters/chapter-2-lesson.html#faculties", "page": 23,
    "label": "نظرية الملكات"
   }
  },
@@ -371,7 +371,7 @@ const CH2_POOL = [
   "answerIndex": 0,
   "explanation": "بنفس فترة ديكارت ولوك (القرن 17 و18).",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#c17",
+   "url": "chapters/chapter-2-lesson.html#c17", "page": 23,
    "label": "نظرية الملكات"
   }
  },
@@ -382,7 +382,7 @@ const CH2_POOL = [
   "answer": true,
   "explanation": "صح. وبترى العقل مؤلف من قوى وملكات (تفكير، وجدان، إرادة).",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#faculties",
+   "url": "chapters/chapter-2-lesson.html#faculties", "page": 23,
    "label": "نظرية الملكات"
   }
  },
@@ -399,7 +399,7 @@ const CH2_POOL = [
   "answerIndex": 0,
   "explanation": "سؤال من أسئلة المقرر. وندت، أنشأ معمله 1879 بليبزغ.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#wundt",
+   "url": "chapters/chapter-2-lesson.html#wundt", "page": 24,
    "label": "وندت"
   },
   "book": 9
@@ -411,7 +411,7 @@ const CH2_POOL = [
   "answer": false,
   "explanation": "خطأ. ما اقتصر على السلوك الخارجي، بل درس كمان بالتأمل الباطني العمليات الشعورية.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#wundt",
+   "url": "chapters/chapter-2-lesson.html#wundt", "page": 24,
    "label": "وندت"
   }
  },
@@ -428,7 +428,7 @@ const CH2_POOL = [
   "answerIndex": 0,
   "explanation": "ليبزغ بألمانيا.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#wundt",
+   "url": "chapters/chapter-2-lesson.html#wundt", "page": 24,
    "label": "وندت"
   }
  },
@@ -439,7 +439,7 @@ const CH2_POOL = [
   "answer": false,
   "explanation": "خطأ. هاد وندت. داروين صاحب نظرية النشوء والارتقاء.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#wundt",
+   "url": "chapters/chapter-2-lesson.html#wundt", "page": 24,
    "label": "وندت"
   }
  },
@@ -450,7 +450,7 @@ const CH2_POOL = [
   "answer": false,
   "explanation": "خطأ (سؤال من أسئلة المقرر). الفضل لوندت مؤسس علم النفس التجريبي.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#wundt",
+   "url": "chapters/chapter-2-lesson.html#wundt", "page": 24,
    "label": "وندت"
   },
   "book": 3
@@ -468,7 +468,7 @@ const CH2_POOL = [
   "answerIndex": 0,
   "explanation": "القرن التاسع عشر.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#physiology",
+   "url": "chapters/chapter-2-lesson.html#physiology", "page": 23,
    "label": "اكتشافات القرن 19"
   }
  },
@@ -485,7 +485,7 @@ const CH2_POOL = [
   "answerIndex": 0,
   "explanation": "القرن 19 (داروين 1809–1892).",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#c19",
+   "url": "chapters/chapter-2-lesson.html#c19", "page": 24,
    "label": "داروين"
   }
  },
@@ -502,7 +502,7 @@ const CH2_POOL = [
   "answerIndex": 0,
   "explanation": "سؤال دورة.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#darwin",
+   "url": "chapters/chapter-2-lesson.html#darwin", "page": 24,
    "label": "داروين"
   }
  },
@@ -513,7 +513,7 @@ const CH2_POOL = [
   "answer": false,
   "explanation": "خطأ. وُجد نتيجة تغيرات ارتقائية.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#darwin",
+   "url": "chapters/chapter-2-lesson.html#darwin", "page": 24,
    "label": "داروين"
   }
  },
@@ -530,7 +530,7 @@ const CH2_POOL = [
   "answerIndex": 0,
   "explanation": "نظرية الارتقاء.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#darwin-effect",
+   "url": "chapters/chapter-2-lesson.html#darwin-effect", "page": 24,
    "label": "أثر نظرية الارتقاء"
   }
  },
@@ -541,7 +541,7 @@ const CH2_POOL = [
   "answer": false,
   "explanation": "خطأ. حسب المقرر ظل مرتبطاً بالفلسفة حتى القرن التاسع عشر، واستقل بالقرن العشرين لما اعتمد على التجريب.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#tied-19",
+   "url": "chapters/chapter-2-lesson.html#tied-19", "page": 24,
    "label": "حتى القرن 19"
   }
  },
@@ -552,7 +552,7 @@ const CH2_POOL = [
   "answer": false,
   "explanation": "خطأ (سؤال دورة، والتصحيح: بالقرن العشرين). ظل مرتبطاً بالفلسفة حتى القرن 19.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#c20",
+   "url": "chapters/chapter-2-lesson.html#c20", "page": 25,
    "label": "الاستقلال عن الفلسفة"
   }
  },
@@ -563,7 +563,7 @@ const CH2_POOL = [
   "answer": false,
   "explanation": "خطأ. بالعكس: بافلوف على الكلاب، وبتشترف على الإنسان.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#pavlov",
+   "url": "chapters/chapter-2-lesson.html#pavlov", "page": 25,
    "label": "بافلوف وبتشترف"
   }
  },
@@ -574,7 +574,7 @@ const CH2_POOL = [
   "answer": true,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#independence",
+   "url": "chapters/chapter-2-lesson.html#independence", "page": 25,
    "label": "الاستقلال عن الفلسفة"
   }
  },
@@ -591,7 +591,7 @@ const CH2_POOL = [
   "answerIndex": 0,
   "explanation": "سيجان عام 1837.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#seguin",
+   "url": "chapters/chapter-2-lesson.html#seguin", "page": 25,
    "label": "سيجان"
   }
  },
@@ -602,7 +602,7 @@ const CH2_POOL = [
   "answer": true,
   "explanation": "صح، بعد ما ساعدت الحركة التجريبية بظهور القياس النفسي.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#measurement",
+   "url": "chapters/chapter-2-lesson.html#measurement", "page": 25,
    "label": "القياس النفسي"
   }
  },
@@ -613,7 +613,7 @@ const CH2_POOL = [
   "answer": true,
   "explanation": "صح. قاس حدة البصر والسمع وزمن رد الفعل.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#measurement",
+   "url": "chapters/chapter-2-lesson.html#measurement", "page": 25,
    "label": "القياس النفسي"
   }
  },
@@ -630,7 +630,7 @@ const CH2_POOL = [
   "answerIndex": 0,
   "explanation": "جالتن.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#measurement",
+   "url": "chapters/chapter-2-lesson.html#measurement", "page": 25,
    "label": "القياس النفسي"
   }
  },
@@ -647,7 +647,7 @@ const CH2_POOL = [
   "answerIndex": 0,
   "explanation": "شاركوه 1878، وأثّر بفرويد.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#charcot",
+   "url": "chapters/chapter-2-lesson.html#charcot", "page": 25,
    "label": "شاركوه"
   }
  },
@@ -664,7 +664,7 @@ const CH2_POOL = [
   "answerIndex": 0,
   "explanation": "سؤال دورة.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#evo-summary",
+   "url": "chapters/chapter-2-lesson.html#evo-summary", "page": 26,
    "label": "خلاصة التطور"
   }
  },
@@ -675,7 +675,7 @@ const CH2_POOL = [
   "answer": true,
   "explanation": "صح (سؤال دورة).",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#evo-summary",
+   "url": "chapters/chapter-2-lesson.html#evo-summary", "page": 26,
    "label": "خلاصة التطور"
   }
  },
@@ -692,7 +692,7 @@ const CH2_POOL = [
   "answerIndex": 0,
   "explanation": "المقرر بيكتب «كالنظرية التطورية (ديكارت)». انتبه: نظرية النشوء والارتقاء لداروين.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#evo-summary",
+   "url": "chapters/chapter-2-lesson.html#evo-summary", "page": 26,
    "label": "خلاصة التطور"
   }
  },
@@ -709,7 +709,7 @@ const CH2_POOL = [
   "answerIndex": 0,
   "explanation": "من الروح، للعقل، للشعور، للتجريب، للاشعور مع فرويد.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#evo-summary",
+   "url": "chapters/chapter-2-lesson.html#evo-summary", "page": 26,
    "label": "خلاصة التطور"
   }
  },
@@ -720,7 +720,7 @@ const CH2_POOL = [
   "answer": true,
   "explanation": "صح، هاد تعريف المقرر (سؤال دورة).",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#behavior",
+   "url": "chapters/chapter-2-lesson.html#behavior", "page": 26,
    "label": "تعريف السلوك"
   }
  },
@@ -737,7 +737,7 @@ const CH2_POOL = [
   "answerIndex": 0,
   "explanation": "تعريف البيئة.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#environment",
+   "url": "chapters/chapter-2-lesson.html#environment", "page": 26,
    "label": "تعريف البيئة"
   }
  },
@@ -754,7 +754,7 @@ const CH2_POOL = [
   "answerIndex": 0,
   "explanation": "تعريف المثير.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#stimulus",
+   "url": "chapters/chapter-2-lesson.html#stimulus", "page": 26,
    "label": "تعريف المثير"
   }
  },
@@ -771,7 +771,7 @@ const CH2_POOL = [
   "answerIndex": 0,
   "explanation": "داخلية فيزيولوجية. والأفكار والتصورات داخلية نفسية.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#stimulus",
+   "url": "chapters/chapter-2-lesson.html#stimulus", "page": 26,
    "label": "تعريف المثير"
   }
  },
@@ -788,7 +788,7 @@ const CH2_POOL = [
   "answerIndex": 0,
   "explanation": "هاي القائمة يلي ذكرها المقرر، وأبرزها الصناعي والإداري.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#psych-subfields",
+   "url": "chapters/chapter-2-lesson.html#psych-subfields", "page": 26,
    "label": "تفرع علم النفس"
   }
  },
@@ -805,7 +805,7 @@ const CH2_POOL = [
   "answerIndex": 0,
   "explanation": "يوسف مراد.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#def-murad",
+   "url": "chapters/chapter-2-lesson.html#def-murad", "page": 27,
    "label": "تعريف مراد"
   }
  },
@@ -822,7 +822,7 @@ const CH2_POOL = [
   "answerIndex": 0,
   "explanation": "وودورث.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#def-woodworth",
+   "url": "chapters/chapter-2-lesson.html#def-woodworth", "page": 27,
    "label": "تعريف وودورث"
   }
  },
@@ -833,7 +833,7 @@ const CH2_POOL = [
   "answer": false,
   "explanation": "خطأ. ما بتختلف زاويته، لكنه بيتميز بتحديد مكانة علم النفس بين العلوم.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#def-woodworth",
+   "url": "chapters/chapter-2-lesson.html#def-woodworth", "page": 27,
    "label": "تعريف وودورث"
   }
  },
@@ -844,7 +844,7 @@ const CH2_POOL = [
   "answer": false,
   "explanation": "خطأ. هاد تقسيم هيلجارد.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#def-hilgard",
+   "url": "chapters/chapter-2-lesson.html#def-hilgard", "page": 27,
    "label": "تعريف هيلجارد"
   }
  },
@@ -855,7 +855,7 @@ const CH2_POOL = [
   "answer": true,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#def-hilgard",
+   "url": "chapters/chapter-2-lesson.html#def-hilgard", "page": 27,
    "label": "تعريف هيلجارد"
   }
  },
@@ -866,7 +866,7 @@ const CH2_POOL = [
   "answer": false,
   "explanation": "خطأ. هاد تعريف هيلجارد.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#def-hilgard",
+   "url": "chapters/chapter-2-lesson.html#def-hilgard", "page": 27,
    "label": "تعريف هيلجارد"
   }
  },
@@ -877,7 +877,7 @@ const CH2_POOL = [
   "answer": true,
   "explanation": "صح (سؤال من أسئلة المقرر). متل تعريف هيلجارد.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#def-hilgard",
+   "url": "chapters/chapter-2-lesson.html#def-hilgard", "page": 27,
    "label": "تعريف هيلجارد"
   },
   "book": 1
@@ -895,7 +895,7 @@ const CH2_POOL = [
   "answerIndex": 0,
   "explanation": "جاريت.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#def-garrett",
+   "url": "chapters/chapter-2-lesson.html#def-garrett", "page": 28,
    "label": "تعريف جاريت"
   }
  },
@@ -906,7 +906,7 @@ const CH2_POOL = [
   "answer": false,
   "explanation": "خطأ. في اختلاف جذري: ستاجنر حدده بالإنسان وهيلجارد بالكائن الحي.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#def-stagner",
+   "url": "chapters/chapter-2-lesson.html#def-stagner", "page": 28,
    "label": "تعريف ستاجنر"
   }
  },
@@ -923,7 +923,7 @@ const CH2_POOL = [
   "answerIndex": 0,
   "explanation": "ستاجنر = الإنسان ككل، هيلجارد = الكائن الحي.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#def-stagner",
+   "url": "chapters/chapter-2-lesson.html#def-stagner", "page": 28,
    "label": "تعريف ستاجنر"
   }
  },
@@ -934,7 +934,7 @@ const CH2_POOL = [
   "answer": false,
   "explanation": "خطأ. المناهج متداخلة ومتعاونة، وتكاملها بيخدم علم النفس.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#methods-note",
+   "url": "chapters/chapter-2-lesson.html#methods-note", "page": 29,
    "label": "ملاحظات المناهج"
   }
  },
@@ -945,7 +945,7 @@ const CH2_POOL = [
   "answer": false,
   "explanation": "خطأ (سؤال من أسئلة المقرر). متداخلة ومتعاونة.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#methods-note",
+   "url": "chapters/chapter-2-lesson.html#methods-note", "page": 29,
    "label": "ملاحظات المناهج"
   },
   "book": 4
@@ -957,7 +957,7 @@ const CH2_POOL = [
   "answer": true,
   "explanation": "صح (سؤال من أسئلة المقرر).",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#m-exp",
+   "url": "chapters/chapter-2-lesson.html#m-exp", "page": 30,
    "label": "المنهج التجريبي"
   },
   "book": 2
@@ -975,7 +975,7 @@ const CH2_POOL = [
   "answerIndex": 0,
   "explanation": "سؤال من أسئلة المقرر (جوابه: كلا الإجابتين: التأمل الباطني والملاحظة).",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#m-intro",
+   "url": "chapters/chapter-2-lesson.html#m-intro", "page": 29,
    "label": "منهج الاستبطان"
   },
   "book": 10
@@ -987,7 +987,7 @@ const CH2_POOL = [
   "answer": true,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#m-intro",
+   "url": "chapters/chapter-2-lesson.html#m-intro", "page": 29,
    "label": "منهج الاستبطان"
   }
  },
@@ -1004,7 +1004,7 @@ const CH2_POOL = [
   "answerIndex": 0,
   "explanation": "سؤال دورة. الربط بين الماضي والحاضر = التوليدي. وصعوبة الضبط والأعباء المادية = عيوب التجريبي.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#m-exp",
+   "url": "chapters/chapter-2-lesson.html#m-exp", "page": 30,
    "label": "المنهج التجريبي"
   }
  },
@@ -1021,7 +1021,7 @@ const CH2_POOL = [
   "answerIndex": 3,
   "explanation": "سؤال من أسئلة المقرر.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#m-exp",
+   "url": "chapters/chapter-2-lesson.html#m-exp", "page": 30,
    "label": "المنهج التجريبي"
   },
   "book": 11
@@ -1039,7 +1039,7 @@ const CH2_POOL = [
   "answerIndex": 0,
   "explanation": "سؤال دورة.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#m-case",
+   "url": "chapters/chapter-2-lesson.html#m-case", "page": 30,
    "label": "منهج دراسة الحالة"
   }
  },
@@ -1056,7 +1056,7 @@ const CH2_POOL = [
   "answerIndex": 0,
   "explanation": "منهج، مو ميدان.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#m-case",
+   "url": "chapters/chapter-2-lesson.html#m-case", "page": 30,
    "label": "منهج دراسة الحالة"
   }
  },
@@ -1073,7 +1073,7 @@ const CH2_POOL = [
   "answerIndex": 0,
   "explanation": "التوليدي.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#m-gen",
+   "url": "chapters/chapter-2-lesson.html#m-gen", "page": 30,
    "label": "المنهج التوليدي"
   }
  },
@@ -1084,7 +1084,7 @@ const CH2_POOL = [
   "answer": true,
   "explanation": "صح (سؤال دورة).",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#m-data",
+   "url": "chapters/chapter-2-lesson.html#m-data", "page": 31,
    "label": "منهج البيانات"
   }
  },
@@ -1101,7 +1101,7 @@ const CH2_POOL = [
   "answerIndex": 0,
   "explanation": "سؤال دورة.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#m-tests",
+   "url": "chapters/chapter-2-lesson.html#m-tests", "page": 31,
    "label": "منهج الروائز"
   }
  },
@@ -1118,7 +1118,7 @@ const CH2_POOL = [
   "answerIndex": 3,
   "explanation": "الشروط: صادقة، ثابتة، قابلة للتطبيق، ومعرفة شروط استعمالها ووسائل الإحصاء.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#m-tests",
+   "url": "chapters/chapter-2-lesson.html#m-tests", "page": 31,
    "label": "منهج الروائز"
   }
  },
@@ -1135,7 +1135,7 @@ const CH2_POOL = [
   "answerIndex": 0,
   "explanation": "الفارق ميدان من ميادين علم النفس، مو منهج.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#methods-table",
+   "url": "chapters/chapter-2-lesson.html#methods-table", "page": 35,
    "label": "جدول المناهج"
   }
  },
@@ -1146,7 +1146,7 @@ const CH2_POOL = [
   "answer": false,
   "explanation": "خطأ. ما بيعتمد على طريقة وحدة (فحص جسماني، سيرة، مقابلة، اختبار قدرات…).",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#m-clin",
+   "url": "chapters/chapter-2-lesson.html#m-clin", "page": 32,
    "label": "المنهج الإكلينيكي"
   }
  },
@@ -1157,7 +1157,7 @@ const CH2_POOL = [
   "answer": false,
   "explanation": "خطأ (سؤال من أسئلة المقرر). علم النفس الصناعي بيستخدم عدداً كبيراً من المناهج.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#ind-scope",
+   "url": "chapters/chapter-2-lesson.html#ind-scope", "page": 45,
    "label": "مجال علم النفس الصناعي"
   },
   "book": 8
@@ -1175,7 +1175,7 @@ const CH2_POOL = [
   "answerIndex": 0,
   "explanation": "الاجتماعي.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#f-social",
+   "url": "chapters/chapter-2-lesson.html#f-social", "page": 34,
    "label": "علم النفس الاجتماعي"
   }
  },
@@ -1192,7 +1192,7 @@ const CH2_POOL = [
   "answerIndex": 0,
   "explanation": "الاجتماعي.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#f-social",
+   "url": "chapters/chapter-2-lesson.html#f-social", "page": 35,
    "label": "علم النفس الاجتماعي"
   }
  },
@@ -1209,7 +1209,7 @@ const CH2_POOL = [
   "answerIndex": 0,
   "explanation": "التربوي.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#f-edu",
+   "url": "chapters/chapter-2-lesson.html#f-edu", "page": 33,
    "label": "علم النفس التربوي"
   }
  },
@@ -1226,7 +1226,7 @@ const CH2_POOL = [
   "answerIndex": 0,
   "explanation": "التربوي.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#f-edu",
+   "url": "chapters/chapter-2-lesson.html#f-edu", "page": 33,
    "label": "علم النفس التربوي"
   }
  },
@@ -1243,7 +1243,7 @@ const CH2_POOL = [
   "answerIndex": 0,
   "explanation": "الإكلينيكي.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#f-clin",
+   "url": "chapters/chapter-2-lesson.html#f-clin", "page": 35,
    "label": "علم النفس الإكلينيكي"
   }
  },
@@ -1260,7 +1260,7 @@ const CH2_POOL = [
   "answerIndex": 0,
   "explanation": "الإكلينيكي (سؤال دورة عن علم النفس الإكلينيكي).",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#f-clin",
+   "url": "chapters/chapter-2-lesson.html#f-clin", "page": 35,
    "label": "علم النفس الإكلينيكي"
   }
  },
@@ -1271,7 +1271,7 @@ const CH2_POOL = [
   "answer": true,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#f-diff",
+   "url": "chapters/chapter-2-lesson.html#f-diff", "page": 35,
    "label": "علم النفس الفارق"
   }
  },
@@ -1282,7 +1282,7 @@ const CH2_POOL = [
   "answer": false,
   "explanation": "خطأ. الاستجواب كان الخطوة التالية للسِّيَر، والثالثة كانت القياس.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#child-steps",
+   "url": "chapters/chapter-2-lesson.html#child-steps", "page": 34,
    "label": "خطوات دراسة الطفل"
   }
  },
@@ -1299,7 +1299,7 @@ const CH2_POOL = [
   "answerIndex": 0,
   "explanation": "الترتيب حسب المقرر.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#child-steps",
+   "url": "chapters/chapter-2-lesson.html#child-steps", "page": 34,
    "label": "خطوات دراسة الطفل"
   }
  },
@@ -1310,7 +1310,7 @@ const CH2_POOL = [
   "answer": true,
   "explanation": "صح (سؤال من أسئلة المقرر). نفس عوامل تطور العلوم.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#fields",
+   "url": "chapters/chapter-2-lesson.html#fields", "page": 26,
    "label": "ميادين علم النفس"
   },
   "book": 6
@@ -1322,7 +1322,7 @@ const CH2_POOL = [
   "answer": false,
   "explanation": "خطأ (سؤال من أسئلة المقرر). هاي من موضوعات علم النفس الإكلينيكي.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#f-clin",
+   "url": "chapters/chapter-2-lesson.html#f-clin", "page": 35,
    "label": "علم النفس الإكلينيكي"
   },
   "book": 5
@@ -1334,7 +1334,7 @@ const CH2_POOL = [
   "answer": false,
   "explanation": "خطأ (سؤال من أسئلة المقرر). الثورة الصناعية مرتبطة بظهور علم النفس الصناعي.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#ind-rev",
+   "url": "chapters/chapter-2-lesson.html#ind-rev", "page": 36,
    "label": "الثورة الصناعية"
   },
   "book": 7
@@ -1346,7 +1346,7 @@ const CH2_POOL = [
   "answer": true,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#entered-industry",
+   "url": "chapters/chapter-2-lesson.html#entered-industry", "page": 36,
    "label": "دخول علم النفس للصناعة"
   }
  },
@@ -1363,7 +1363,7 @@ const CH2_POOL = [
   "answerIndex": 0,
   "explanation": "تايلور. أما البداية الحقيقية لعلم النفس الصناعي فلمونستربرج.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#taylor",
+   "url": "chapters/chapter-2-lesson.html#taylor", "page": 36,
    "label": "تايلور"
   }
  },
@@ -1380,7 +1380,7 @@ const CH2_POOL = [
   "answerIndex": 0,
   "explanation": "مونستربرج (كتاب 1913). انتبه: إذا الخيارات تايلور/فرويد/وندت بس، فالمقصود غالباً تايلور كبداية الدراسة العلمية المنظمة.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#munsterberg",
+   "url": "chapters/chapter-2-lesson.html#munsterberg", "page": 38,
    "label": "مونستربرج"
   }
  },
@@ -1397,7 +1397,7 @@ const CH2_POOL = [
   "answerIndex": 0,
   "explanation": "سؤال دورة. من هالخيارات: تايلور، لأنو الدراسة العلمية المنظمة لسلوك العمل بدأت على يده، والفكر التايلوري رائد في تأسيس علم النفس الإداري. (وإذا انذكر مونستربرج بالخيارات فهو «البداية الحقيقية لعلم النفس الصناعي».)",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#adm-taylor",
+   "url": "chapters/chapter-2-lesson.html#adm-taylor", "page": 48,
    "label": "تايلور والإدارة"
   }
  },
@@ -1408,7 +1408,7 @@ const CH2_POOL = [
   "answer": false,
   "explanation": "خطأ. كان مهندساً أمريكياً، ما كان أخصائياً نفسياً محترفاً.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#taylor",
+   "url": "chapters/chapter-2-lesson.html#taylor", "page": 36,
    "label": "تايلور"
   }
  },
@@ -1419,7 +1419,7 @@ const CH2_POOL = [
   "answer": true,
   "explanation": "صح. والأجر ارتفع بحوالي 63% فقط.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#taylor-effect",
+   "url": "chapters/chapter-2-lesson.html#taylor-effect", "page": 37,
    "label": "نتائج تايلور"
   }
  },
@@ -1436,7 +1436,7 @@ const CH2_POOL = [
   "answerIndex": 0,
   "explanation": "لأنها هددت برفع البطالة.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#taylor-effect",
+   "url": "chapters/chapter-2-lesson.html#taylor-effect", "page": 38,
    "label": "نتائج تايلور"
   }
  },
@@ -1447,7 +1447,7 @@ const CH2_POOL = [
   "answer": true,
   "explanation": "صح (فكرة سؤال دورة: الأجور عند تايلور تعزز نفسية الموظفين). من أسسه الثلاثة.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#taylor-bases",
+   "url": "chapters/chapter-2-lesson.html#taylor-bases", "page": 38,
    "label": "أسس تايلور"
   }
  },
@@ -1464,7 +1464,7 @@ const CH2_POOL = [
   "answerIndex": 3,
   "explanation": "التلاتة هنّ أسس تايلور.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#taylor-bases",
+   "url": "chapters/chapter-2-lesson.html#taylor-bases", "page": 38,
    "label": "أسس تايلور"
   }
  },
@@ -1481,7 +1481,7 @@ const CH2_POOL = [
   "answerIndex": 0,
   "explanation": "مونستربرج. أما Industrial Psychology فلفيتلس 1932.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#munsterberg",
+   "url": "chapters/chapter-2-lesson.html#munsterberg", "page": 38,
    "label": "مونستربرج"
   }
  },
@@ -1492,7 +1492,7 @@ const CH2_POOL = [
   "answer": false,
   "explanation": "خطأ (سؤال دورة). أول مرجع علمي منظم بعلم النفس الصناعي أصدره موريس فيتلس عام 1932.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#viteles",
+   "url": "chapters/chapter-2-lesson.html#viteles", "page": 39,
    "label": "فيتلس 1932"
   }
  },
@@ -1509,7 +1509,7 @@ const CH2_POOL = [
   "answerIndex": 0,
   "explanation": "فيتلس.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#viteles",
+   "url": "chapters/chapter-2-lesson.html#viteles", "page": 39,
    "label": "فيتلس 1932"
   }
  },
@@ -1526,7 +1526,7 @@ const CH2_POOL = [
   "answerIndex": 0,
   "explanation": "سؤال دورة (اسم الباحثين يلي لفتوا الانتباه). مايو (الهاوثورن) وليفين (الأجواء الإدارية).",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#thirties",
+   "url": "chapters/chapter-2-lesson.html#thirties", "page": 38,
    "label": "الثلاثينيات"
   }
  },
@@ -1543,7 +1543,7 @@ const CH2_POOL = [
   "answerIndex": 0,
   "explanation": "سؤال دورة.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#egypt",
+   "url": "chapters/chapter-2-lesson.html#egypt", "page": 39,
    "label": "مصر"
   }
  },
@@ -1560,7 +1560,7 @@ const CH2_POOL = [
   "answerIndex": 0,
   "explanation": "1952. و1954 مصلحة الكفاية الإنتاجية.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#diwan",
+   "url": "chapters/chapter-2-lesson.html#diwan", "page": 40,
    "label": "ديوان الموظفين"
   }
  },
@@ -1571,7 +1571,7 @@ const CH2_POOL = [
   "answer": true,
   "explanation": "صح (سؤال عن ديوان الموظفين).",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#diwan",
+   "url": "chapters/chapter-2-lesson.html#diwan", "page": 40,
    "label": "ديوان الموظفين"
   }
  },
@@ -1588,7 +1588,7 @@ const CH2_POOL = [
   "answerIndex": 0,
   "explanation": "تلات أنواع، وعملية إذا احتاج الأمر.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#diwan",
+   "url": "chapters/chapter-2-lesson.html#diwan", "page": 40,
    "label": "ديوان الموظفين"
   }
  },
@@ -1605,7 +1605,7 @@ const CH2_POOL = [
   "answerIndex": 0,
   "explanation": "الجهاز المركزي للتنظيم والإدارة.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#diwan",
+   "url": "chapters/chapter-2-lesson.html#diwan", "page": 40,
    "label": "ديوان الموظفين"
   }
  },
@@ -1616,7 +1616,7 @@ const CH2_POOL = [
   "answer": true,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#kifaya",
+   "url": "chapters/chapter-2-lesson.html#kifaya", "page": 40,
    "label": "مصلحة الكفاية"
   }
  },
@@ -1633,7 +1633,7 @@ const CH2_POOL = [
   "answerIndex": 0,
   "explanation": "مصر.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#egypt",
+   "url": "chapters/chapter-2-lesson.html#egypt", "page": 41,
    "label": "مصر"
   }
  },
@@ -1650,7 +1650,7 @@ const CH2_POOL = [
   "answerIndex": 0,
   "explanation": "فريزر، بعبارة شديدة الإيجاز.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#fraser-def",
+   "url": "chapters/chapter-2-lesson.html#fraser-def", "page": 41,
    "label": "تعريف فريزر"
   }
  },
@@ -1667,7 +1667,7 @@ const CH2_POOL = [
   "answerIndex": 0,
   "explanation": "سؤال دورة. فريزر (في مطلع الفصل الأول من كتابه علم النفس الصناعي).",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#fraser-def",
+   "url": "chapters/chapter-2-lesson.html#fraser-def", "page": 41,
    "label": "تعريف فريزر"
   }
  },
@@ -1684,7 +1684,7 @@ const CH2_POOL = [
   "answerIndex": 0,
   "explanation": "دريفر.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#drever",
+   "url": "chapters/chapter-2-lesson.html#drever", "page": 41,
    "label": "تعريف دريفر"
   }
  },
@@ -1701,7 +1701,7 @@ const CH2_POOL = [
   "answerIndex": 0,
   "explanation": "جيلمر بكتابه علم النفس الصناعي والتنظيمي.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#gilmer",
+   "url": "chapters/chapter-2-lesson.html#gilmer", "page": 42,
    "label": "تعريف جيلمر"
   }
  },
@@ -1718,7 +1718,7 @@ const CH2_POOL = [
   "answerIndex": 3,
   "explanation": "الأهداف التلاتة.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#ind-goals",
+   "url": "chapters/chapter-2-lesson.html#ind-goals", "page": 42,
    "label": "أهداف علم النفس الصناعي"
   }
  },
@@ -1735,7 +1735,7 @@ const CH2_POOL = [
   "answerIndex": 3,
   "explanation": "الخمس نقاط كلها عند فريزر.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#fraser-goals",
+   "url": "chapters/chapter-2-lesson.html#fraser-goals", "page": 42,
    "label": "فريزر"
   }
  },
@@ -1752,7 +1752,7 @@ const CH2_POOL = [
   "answerIndex": 0,
   "explanation": "شولتز.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#schultz",
+   "url": "chapters/chapter-2-lesson.html#schultz", "page": 43,
    "label": "شولتز"
   }
  },
@@ -1769,7 +1769,7 @@ const CH2_POOL = [
   "answerIndex": 0,
   "explanation": "بالرأسمالية الربح بيسبق زيادة الإنتاج وراحة العامل. أما بالاشتراكية والنامية فالنهوض بالإنتاج.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#critique",
+   "url": "chapters/chapter-2-lesson.html#critique", "page": 43,
    "label": "وجهات النظر"
   }
  },
@@ -1780,7 +1780,7 @@ const CH2_POOL = [
   "answer": true,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#vocational",
+   "url": "chapters/chapter-2-lesson.html#vocational", "page": 45,
    "label": "التلاؤم بين الفرد والعمل"
   }
  },
@@ -1797,7 +1797,7 @@ const CH2_POOL = [
   "answerIndex": 0,
   "explanation": "الفهم والتنبؤ والضبط.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#ind-science",
+   "url": "chapters/chapter-2-lesson.html#ind-science", "page": 46,
    "label": "كميدان علمي"
   }
  },
@@ -1814,7 +1814,7 @@ const CH2_POOL = [
   "answerIndex": 0,
   "explanation": "Context, Process, Content.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#compare",
+   "url": "chapters/chapter-2-lesson.html#compare", "page": 46,
    "label": "أبعاد المقارنة"
   }
  },
@@ -1831,7 +1831,7 @@ const CH2_POOL = [
   "answerIndex": 0,
   "explanation": "الصناعي بعالم العمل، والإداري بعالم الإدارة والموارد البشرية.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#compare",
+   "url": "chapters/chapter-2-lesson.html#compare", "page": 50,
    "label": "أبعاد المقارنة"
   }
  },
@@ -1848,7 +1848,7 @@ const CH2_POOL = [
   "answerIndex": 0,
   "explanation": "الأربعة أماكن حسب المقرر.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#places",
+   "url": "chapters/chapter-2-lesson.html#places", "page": 47,
    "label": "أماكن العمل"
   }
  },
@@ -1859,7 +1859,7 @@ const CH2_POOL = [
   "answer": false,
   "explanation": "خطأ (سؤال دورة). ما بينحصر بالصناعة.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#places",
+   "url": "chapters/chapter-2-lesson.html#places", "page": 47,
    "label": "أماكن العمل"
   }
  },
@@ -1894,7 +1894,7 @@ const CH2_POOL = [
   "answerIndex": 0,
   "explanation": "الجامعات 31% ثم الصناعة 27%.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#places",
+   "url": "chapters/chapter-2-lesson.html#places", "page": 47,
    "label": "أماكن العمل"
   }
  },
@@ -1905,7 +1905,7 @@ const CH2_POOL = [
   "answer": true,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#adm-taylor",
+   "url": "chapters/chapter-2-lesson.html#adm-taylor", "page": 48,
    "label": "تايلور والإدارة"
   }
  },
@@ -1922,7 +1922,7 @@ const CH2_POOL = [
   "answerIndex": 0,
   "explanation": "سؤال دورة (الكتاب يلي أشار للعملية الإدارية): ثروة الأمم.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#adam-smith",
+   "url": "chapters/chapter-2-lesson.html#adam-smith", "page": 49,
    "label": "آدم سميث"
   }
  },
@@ -1933,7 +1933,7 @@ const CH2_POOL = [
   "answer": false,
   "explanation": "خطأ. الثروة بتنجم عن العمل، مو عن التجارة والصادرات.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#adam-smith",
+   "url": "chapters/chapter-2-lesson.html#adam-smith", "page": 49,
    "label": "آدم سميث"
   }
  },
@@ -1944,7 +1944,7 @@ const CH2_POOL = [
   "answer": true,
   "explanation": "صح. والسلوك الإنتاجي كمان سلوك فردي، لهيك علم النفس الإداري من أبرز ميادين علم النفس.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#adm-conclusion",
+   "url": "chapters/chapter-2-lesson.html#adm-conclusion", "page": 51,
    "label": "الخلاصة"
   }
  },
@@ -1955,7 +1955,7 @@ const CH2_POOL = [
   "answer": true,
   "explanation": "صح، استجابةً لمشكلات الثورة الصناعية بإنكلترا.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#adm-history",
+   "url": "chapters/chapter-2-lesson.html#adm-history", "page": 49,
    "label": "تاريخ الإدارة"
   }
  }

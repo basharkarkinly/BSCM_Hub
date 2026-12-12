@@ -12,7 +12,7 @@ const CH1_POOL = [
   "answerIndex": 0,
   "explanation": "حسب المقرر: التطور المعرفي يتزامن مع التطور الزمني، ومع التطور الموضوعي للتاريخ البشري.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#dynamic",
+   "url": "chapters/chapter-1-lesson.html#dynamic", "page": 8,
    "label": "العلوم مو ثابتة"
   }
  },
@@ -23,7 +23,7 @@ const CH1_POOL = [
   "answer": false,
   "explanation": "خطأ. العلوم بعيدة كل البعد عن حالة الجمود والثبات، فهي في حالة ديناميكية مستمرة تتغير بتغير الزمن.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#dynamic",
+   "url": "chapters/chapter-1-lesson.html#dynamic", "page": 8,
    "label": "العلوم مو ثابتة"
   }
  },
@@ -40,7 +40,7 @@ const CH1_POOL = [
   "answerIndex": 0,
   "explanation": "العلوم في حالة ديناميكية مستمرة، وتطورها عملية مستمرة.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#dynamic",
+   "url": "chapters/chapter-1-lesson.html#dynamic", "page": 8,
    "label": "العلوم مو ثابتة"
   }
  },
@@ -51,7 +51,7 @@ const CH1_POOL = [
   "answer": true,
   "explanation": "صح. تطور الوعي البشري المعرفي الفكري أول عامل من عوامل تطور المعرفة العلمية.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#f-awareness",
+   "url": "chapters/chapter-1-lesson.html#f-awareness", "page": 8,
    "label": "عامل تطور الوعي"
   },
   "book": 1
@@ -63,7 +63,7 @@ const CH1_POOL = [
   "answer": true,
   "explanation": "صح (سؤال دورة). هو أول العوامل الخمسة.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#f-awareness",
+   "url": "chapters/chapter-1-lesson.html#f-awareness", "page": 8,
    "label": "عامل تطور الوعي"
   }
  },
@@ -74,7 +74,7 @@ const CH1_POOL = [
   "answer": true,
   "explanation": "صح. الحاجة إلى التخصص هي العامل (ج) من العوامل الخمسة.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#f-special",
+   "url": "chapters/chapter-1-lesson.html#f-special", "page": 8,
    "label": "عامل الحاجة للتخصص"
   }
  },
@@ -85,7 +85,7 @@ const CH1_POOL = [
   "answer": true,
   "explanation": "صح. اتساع ميادين المعرفة العلمية هو العامل (ب).",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#f-breadth",
+   "url": "chapters/chapter-1-lesson.html#f-breadth", "page": 8,
    "label": "عامل اتساع الميادين"
   }
  },
@@ -96,7 +96,7 @@ const CH1_POOL = [
   "answer": false,
   "explanation": "خطأ. بالعكس: عدم قدرة الفيلسوف على استيعاب التطور المعرفي كان من عوامل انقسام العلوم.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#f-philosopher",
+   "url": "chapters/chapter-1-lesson.html#f-philosopher", "page": 8,
    "label": "عامل عجز الفيلسوف"
   },
   "book": 3
@@ -114,7 +114,7 @@ const CH1_POOL = [
   "answerIndex": 0,
   "explanation": "سؤال دورة. تطور الوعي من العوامل يلي أدت لانقسام نظرية المعرفة لمحورين: إنسانية وتطبيقية.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#axes",
+   "url": "chapters/chapter-1-lesson.html#axes", "page": 8,
    "label": "انقسام نظرية المعرفة لمحورين"
   }
  },
@@ -131,7 +131,7 @@ const CH1_POOL = [
   "answerIndex": 3,
   "explanation": "سؤال من أسئلة المقرر. التلاتة من العوامل الخمسة يلي أدت للانقسام.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#factors",
+   "url": "chapters/chapter-1-lesson.html#factors", "page": 8,
    "label": "العوامل الخمسة"
   },
   "book": 9
@@ -149,7 +149,7 @@ const CH1_POOL = [
   "answerIndex": 2,
   "explanation": "سؤال من أسئلة المقرر. تعدد الموضوعات العلمية من عوامل الانقسام، والباقي مو مذكور.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#f-subjects",
+   "url": "chapters/chapter-1-lesson.html#f-subjects", "page": 8,
    "label": "عامل تعدد الموضوعات"
   },
   "book": 10
@@ -167,7 +167,7 @@ const CH1_POOL = [
   "answerIndex": 2,
   "explanation": "العامل الصح هو «عدم قدرة» الفيلسوف على استيعاب التطور المعرفي، مو قدرته.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#factors",
+   "url": "chapters/chapter-1-lesson.html#factors", "page": 8,
    "label": "العوامل الخمسة"
   }
  },
@@ -184,7 +184,7 @@ const CH1_POOL = [
   "answerIndex": 0,
   "explanation": "المحور الأول العلوم الإنسانية، والتاني العلوم التطبيقية.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#axes",
+   "url": "chapters/chapter-1-lesson.html#axes", "page": 8,
    "label": "انقسام نظرية المعرفة لمحورين"
   }
  },
@@ -195,7 +195,7 @@ const CH1_POOL = [
   "answer": false,
   "explanation": "خطأ (سؤال من أسئلة المقرر). الانقسام كان: العلوم الإنسانية – العلوم التطبيقية.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#axes",
+   "url": "chapters/chapter-1-lesson.html#axes", "page": 8,
    "label": "انقسام نظرية المعرفة لمحورين"
   },
   "book": 2
@@ -213,7 +213,7 @@ const CH1_POOL = [
   "answerIndex": 0,
   "explanation": "بلّشنا بالفلسفة أم العلوم، بعدين العلوم الإنسانية، ومنها العلوم الاجتماعية، ومنها علم النفس.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#chain",
+   "url": "chapters/chapter-1-lesson.html#chain", "page": 1,
    "label": "سلسلة التطور"
   }
  },
@@ -224,7 +224,7 @@ const CH1_POOL = [
   "answer": true,
   "explanation": "صح. علم النفس خضع للتطور بفعل ذات الأسباب يلي أدت لانقسام العلوم.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#psy-fields",
+   "url": "chapters/chapter-1-lesson.html#psy-fields", "page": 10,
    "label": "ميادين علم النفس"
   }
  },
@@ -235,7 +235,7 @@ const CH1_POOL = [
   "answer": true,
   "explanation": "صح. الميادين برزت سابقاً كممارسات دون تحديد علمي دقيق، وأبرزها علم النفس يلي ظل مرتبطاً بالتأويلات الفلسفية لفترة طويلة.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#practices",
+   "url": "chapters/chapter-1-lesson.html#practices", "page": 8,
    "label": "الميادين كممارسات"
   }
  },
@@ -246,7 +246,7 @@ const CH1_POOL = [
   "answer": true,
   "explanation": "صح. التساؤلات التلاتة: وين بيقع؟ هل ينطبق عليه القانون؟ شو علاقته بالعلوم الأخرى؟",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#three-q",
+   "url": "chapters/chapter-1-lesson.html#three-q", "page": 9,
    "label": "التساؤلات الثلاثة"
   }
  },
@@ -257,7 +257,7 @@ const CH1_POOL = [
   "answer": false,
   "explanation": "خطأ. هاي الميادين النظرية هي محور العلوم الإنسانية. التطبيقية عملية: فيزياء، كيمياء، رياضيات.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#humanities",
+   "url": "chapters/chapter-1-lesson.html#humanities", "page": 9,
    "label": "محور العلوم الإنسانية"
   }
  },
@@ -268,7 +268,7 @@ const CH1_POOL = [
   "answer": true,
   "explanation": "صح. المحور الثاني (التطبيقية) بيشمل ميادين معرفية عملية تطبيقية.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#applied",
+   "url": "chapters/chapter-1-lesson.html#applied", "page": 9,
    "label": "محور العلوم التطبيقية"
   }
  },
@@ -285,7 +285,7 @@ const CH1_POOL = [
   "answerIndex": 0,
   "explanation": "حسب المقرر: العلوم التطبيقية علوم بعيدة من حيث المضمون عن التخصصات العلمية النظرية.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#applied",
+   "url": "chapters/chapter-1-lesson.html#applied", "page": 9,
    "label": "محور العلوم التطبيقية"
   }
  },
@@ -302,7 +302,7 @@ const CH1_POOL = [
   "answerIndex": 0,
   "explanation": "سؤال دورة. هنّ من العلوم الاجتماعية، يلي هي فرع من العلوم الإنسانية.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#humanities",
+   "url": "chapters/chapter-1-lesson.html#humanities", "page": 9,
    "label": "محور العلوم الإنسانية"
   }
  },
@@ -319,7 +319,7 @@ const CH1_POOL = [
   "answerIndex": 0,
   "explanation": "سؤال من أسئلة المقرر. الاقتصاد وعلم النفس من العلوم الاجتماعية (إنسانية)، أما الفيزياء والكيمياء والرياضيات فتطبيقية.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#social-split",
+   "url": "chapters/chapter-1-lesson.html#social-split", "page": 10,
    "label": "انقسام العلوم الاجتماعية"
   },
   "book": 11
@@ -331,7 +331,7 @@ const CH1_POOL = [
   "answer": true,
   "explanation": "صح. العلوم الاجتماعية انقسمت لعلوم مستقلة: الإعلام، الاقتصاد، علم النفس، علم الاجتماع، الأنثروبولوجيا…",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#social-split",
+   "url": "chapters/chapter-1-lesson.html#social-split", "page": 10,
    "label": "انقسام العلوم الاجتماعية"
   }
  },
@@ -348,7 +348,7 @@ const CH1_POOL = [
   "answerIndex": 3,
   "explanation": "المقرر بيعدّد: العام، الاجتماعي، التحليلي، الجنائي، الصناعي، الإداري… إلخ.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#psy-fields",
+   "url": "chapters/chapter-1-lesson.html#psy-fields", "page": 10,
    "label": "ميادين علم النفس"
   }
  },
@@ -359,7 +359,7 @@ const CH1_POOL = [
   "answer": false,
   "explanation": "خطأ. هو مستقل من جهة (له هويته وحدوده وتعريفاته…)، وغير مستقل من جهة أخرى (جزء متطور من نظرية المعرفة).",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#independent",
+   "url": "chapters/chapter-1-lesson.html#independent", "page": 11,
    "label": "مستقل وغير مستقل"
   }
  },
@@ -376,7 +376,7 @@ const CH1_POOL = [
   "answerIndex": 0,
   "explanation": "باقي الخيارات هي أسباب استقلاليته. غير مستقل لأنه جزء متطور من نظرية المعرفة.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#independent",
+   "url": "chapters/chapter-1-lesson.html#independent", "page": 11,
    "label": "مستقل وغير مستقل"
   }
  },
@@ -393,7 +393,7 @@ const CH1_POOL = [
   "answerIndex": 0,
   "explanation": "هاي مقومات استقلاليته حسب المقرر. «جزء متطور من نظرية المعرفة» هو سبب كونه غير مستقل.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#independent",
+   "url": "chapters/chapter-1-lesson.html#independent", "page": 10,
    "label": "مستقل وغير مستقل"
   }
  },
@@ -404,7 +404,7 @@ const CH1_POOL = [
   "answer": false,
   "explanation": "خطأ. العلوم جميعها ترتبط ببعضها بشكل مباشر أو غير مباشر.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#linked",
+   "url": "chapters/chapter-1-lesson.html#linked", "page": 11,
    "label": "ارتباط العلوم"
   }
  },
@@ -415,7 +415,7 @@ const CH1_POOL = [
   "answer": true,
   "explanation": "صح. بس الحاجة والضرورة العلمية اقتضت إنو العلوم تستقل عن بعضها.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#linked",
+   "url": "chapters/chapter-1-lesson.html#linked", "page": 11,
    "label": "ارتباط العلوم"
   }
  },
@@ -426,7 +426,7 @@ const CH1_POOL = [
   "answer": true,
   "explanation": "صح (سؤال من أسئلة المقرر).",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#where",
+   "url": "chapters/chapter-1-lesson.html#where", "page": 14,
    "label": "وين بيقع؟"
   },
   "book": 4
@@ -438,7 +438,7 @@ const CH1_POOL = [
   "answer": false,
   "explanation": "خطأ (سؤال من أسئلة المقرر). هو ميدان من ميادين علم النفس.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#io-fields",
+   "url": "chapters/chapter-1-lesson.html#io-fields", "page": 14,
    "label": "ميدانين من ميادين علم النفس"
   },
   "book": 5
@@ -456,7 +456,7 @@ const CH1_POOL = [
   "answerIndex": 0,
   "explanation": "سؤال من أسئلة المقرر (جوابه: الإنسانية + الاجتماعية). لأنه من علم النفس، يلي من العلوم الاجتماعية، يلي فرع من العلوم الإنسانية.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#where",
+   "url": "chapters/chapter-1-lesson.html#where", "page": 14,
    "label": "وين بيقع؟"
   },
   "book": 12
@@ -468,7 +468,7 @@ const CH1_POOL = [
   "answer": false,
   "explanation": "خطأ. يُعدّ من العلوم الإنسانية والاجتماعية معاً.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#where",
+   "url": "chapters/chapter-1-lesson.html#where", "page": 14,
    "label": "وين بيقع؟"
   }
  },
@@ -485,7 +485,7 @@ const CH1_POOL = [
   "answerIndex": 0,
   "explanation": "القيادة والحوافز (والتدريب) من موضوعات علم النفس الإداري.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#io-fields",
+   "url": "chapters/chapter-1-lesson.html#io-fields", "page": 14,
    "label": "ميدانين من ميادين علم النفس"
   }
  },
@@ -502,7 +502,7 @@ const CH1_POOL = [
   "answerIndex": 0,
   "explanation": "هاد تعريف المقرر حرفياً تقريباً.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#law-def",
+   "url": "chapters/chapter-1-lesson.html#law-def", "page": 12,
    "label": "تعريف القانون"
   }
  },
@@ -513,7 +513,7 @@ const CH1_POOL = [
   "answer": true,
   "explanation": "صح (سؤال دورة).",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#r-only",
+   "url": "chapters/chapter-1-lesson.html#r-only", "page": 12,
    "label": "نتيجة القانون: وحيد"
   }
  },
@@ -524,7 +524,7 @@ const CH1_POOL = [
   "answer": false,
   "explanation": "خطأ. في استقلاليته هو «عام»، و«خاص» كجزء من علم النفس.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#r-general",
+   "url": "chapters/chapter-1-lesson.html#r-general", "page": 12,
    "label": "نتيجة القانون: عام"
   }
  },
@@ -535,7 +535,7 @@ const CH1_POOL = [
   "answer": true,
   "explanation": "صح (سؤال دورة).",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#r-special",
+   "url": "chapters/chapter-1-lesson.html#r-special", "page": 12,
    "label": "نتيجة القانون: خاص"
   }
  },
@@ -546,7 +546,7 @@ const CH1_POOL = [
   "answer": false,
   "explanation": "خطأ (سؤال دورة، والملف كان متردد فيه). حسب المقرر: «عام» في استقلاليته، و«خاص» في كونه جزءاً من علم النفس.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#r-special",
+   "url": "chapters/chapter-1-lesson.html#r-special", "page": 12,
    "label": "نتيجة القانون: خاص"
   }
  },
@@ -557,7 +557,7 @@ const CH1_POOL = [
   "answer": true,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#r-general",
+   "url": "chapters/chapter-1-lesson.html#r-general", "page": 12,
    "label": "نتيجة القانون: عام"
   }
  },
@@ -574,7 +574,7 @@ const CH1_POOL = [
   "answerIndex": 0,
   "explanation": "وحيد = جزء من العلوم الاجتماعية. أما جزء من علم النفس فهو «خاص».",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#r-only",
+   "url": "chapters/chapter-1-lesson.html#r-only", "page": 12,
    "label": "نتيجة القانون: وحيد"
   }
  },
@@ -591,7 +591,7 @@ const CH1_POOL = [
   "answerIndex": 0,
   "explanation": "خيار «السلوك الإداري…» هو لجدول علم النفس الإداري.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#law-ind",
+   "url": "chapters/chapter-1-lesson.html#law-ind", "page": 14,
    "label": "جدول القانون (الصناعي)"
   }
  },
@@ -608,7 +608,7 @@ const CH1_POOL = [
   "answerIndex": 0,
   "explanation": "السطر الأخير: علم النفس الإداري ← السلوك الإداري ← العلاقة بين القيادات الإدارية والمرؤوسين.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#law-adm",
+   "url": "chapters/chapter-1-lesson.html#law-adm", "page": 13,
    "label": "جدول القانون (الإداري)"
   }
  },
@@ -625,7 +625,7 @@ const CH1_POOL = [
   "answerIndex": 3,
   "explanation": "التلاتة من مؤشرات الاعتراف السبعة (أقسام، متخصصون، مقررات، كتب، مؤتمرات، مراكز أبحاث، دوريات).",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#recognition",
+   "url": "chapters/chapter-1-lesson.html#recognition", "page": 13,
    "label": "مؤشرات الاعتراف الأكاديمي"
   }
  },
@@ -636,7 +636,7 @@ const CH1_POOL = [
   "answer": true,
   "explanation": "صح. والمقرر بيقول إنو هالمؤشر بيتكامل مع تطبيق قانون الخاص والعام والوحيد عليه.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#recognition",
+   "url": "chapters/chapter-1-lesson.html#recognition", "page": 14,
    "label": "مؤشرات الاعتراف الأكاديمي"
   }
  },
@@ -653,7 +653,7 @@ const CH1_POOL = [
   "answerIndex": 0,
   "explanation": "مباشر، لأنهما ميدانين منه ونفس موضوع الدراسة الرئيس (السلوك الإنساني).",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#rel-psy",
+   "url": "chapters/chapter-1-lesson.html#rel-psy", "page": 15,
    "label": "العلاقة مع علم النفس"
   }
  },
@@ -664,7 +664,7 @@ const CH1_POOL = [
   "answer": true,
   "explanation": "صح (سؤال من أسئلة المقرر).",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#rel-psy",
+   "url": "chapters/chapter-1-lesson.html#rel-psy", "page": 15,
    "label": "العلاقة مع علم النفس"
   },
   "book": 6
@@ -682,7 +682,7 @@ const CH1_POOL = [
   "answerIndex": 0,
   "explanation": "بيرتبط ارتباطاً مباشراً بالعلم الأم (علم النفس) وبميادينه العلمية الأخرى.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#rel-summary",
+   "url": "chapters/chapter-1-lesson.html#rel-summary", "page": 14,
    "label": "ملخص العلاقات"
   }
  },
@@ -699,7 +699,7 @@ const CH1_POOL = [
   "answerIndex": 0,
   "explanation": "بالعلوم الأخرى كالاقتصاد وعلم الاجتماع الارتباط غير مباشر.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#rel-summary",
+   "url": "chapters/chapter-1-lesson.html#rel-summary", "page": 15,
    "label": "ملخص العلاقات"
   }
  },
@@ -710,7 +710,7 @@ const CH1_POOL = [
   "answer": false,
   "explanation": "خطأ (سؤال من أسئلة المقرر). العلاقة غير مباشرة بحكم انفصال كل منهما لجهة الموضوعات والمؤسسين والمناهج.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#rel-soc",
+   "url": "chapters/chapter-1-lesson.html#rel-soc", "page": 15,
    "label": "العلاقة مع علم الاجتماع"
   },
   "book": 7
@@ -722,7 +722,7 @@ const CH1_POOL = [
   "answer": true,
   "explanation": "صح (سؤال من أسئلة المقرر).",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#rel-eco",
+   "url": "chapters/chapter-1-lesson.html#rel-eco", "page": 16,
    "label": "العلاقة مع الاقتصاد"
   },
   "book": 8
@@ -734,7 +734,7 @@ const CH1_POOL = [
   "answer": false,
   "explanation": "خطأ. الإدارة والتسويق والموارد البشرية ميادين لعلم الاقتصاد، والعلاقة معها غير مباشرة.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#rel-eco",
+   "url": "chapters/chapter-1-lesson.html#rel-eco", "page": 16,
    "label": "العلاقة مع الاقتصاد"
   }
  },
@@ -745,7 +745,7 @@ const CH1_POOL = [
   "answer": false,
   "explanation": "خطأ. الارتباط المباشر بينهم بيسهم في اعتماد كل منهما على الآخر في المنهجية والطرائق والأدوات البحثية.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#rel-psy",
+   "url": "chapters/chapter-1-lesson.html#rel-psy", "page": 15,
    "label": "العلاقة مع علم النفس"
   }
  },
@@ -762,7 +762,7 @@ const CH1_POOL = [
   "answerIndex": 0,
   "explanation": "علم الاجتماع بيدرس الإطار العام للعلاقات القائمة على السلوك، كسلوك تنظيمي، يعني نسقاً.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#rel-soc",
+   "url": "chapters/chapter-1-lesson.html#rel-soc", "page": 15,
    "label": "العلاقة مع علم الاجتماع"
   }
  },
@@ -779,7 +779,7 @@ const CH1_POOL = [
   "answerIndex": 0,
   "explanation": "هاي الجزئية يلي ذكرها المقرر، والرابط المشترك هو سلوك الفرد في التنظيم الصناعي المهني والمنظومة الإدارية.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#rel-origin",
+   "url": "chapters/chapter-1-lesson.html#rel-origin", "page": 14,
    "label": "ليش ظهروا؟"
   }
  },
@@ -790,7 +790,7 @@ const CH1_POOL = [
   "answer": false,
   "explanation": "خطأ. ما بيعني خروجهما من التراكم العلمي، فهنّ استقلّوا من خلاله، وهنّ داعمين للعلوم الأخرى.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#rel-origin",
+   "url": "chapters/chapter-1-lesson.html#rel-origin", "page": 14,
    "label": "ليش ظهروا؟"
   }
  },
@@ -801,7 +801,7 @@ const CH1_POOL = [
   "answer": true,
   "explanation": "صح. لحتى إجا علم النفس الصناعي والإداري كإسناد تطبيقي عملي للجانب النظري للإدارة.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#rel-eco-machine",
+   "url": "chapters/chapter-1-lesson.html#rel-eco-machine", "page": 16,
    "label": "الإدارة والآلة"
   }
  },
@@ -818,7 +818,7 @@ const CH1_POOL = [
   "answerIndex": 0,
   "explanation": "إسناد تطبيقي عملي لجهة اتخاذ القرارات وتقسيم العمل والكفاية الإنتاجية.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#rel-eco-machine",
+   "url": "chapters/chapter-1-lesson.html#rel-eco-machine", "page": 16,
    "label": "الإدارة والآلة"
   }
  }

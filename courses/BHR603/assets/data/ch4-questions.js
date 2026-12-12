@@ -6,7 +6,7 @@ const CH4_POOL = [
   "answer": true,
   "explanation": "صح، تعريف المقرر.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#tr-def",
+   "url": "chapters/chapter-4-lesson.html#tr-def", "page": 91,
    "label": "تعريف التدريب"
   }
  },
@@ -17,7 +17,7 @@ const CH4_POOL = [
   "answer": false,
   "explanation": "خطأ. ما بتظهر وتنمو وتزدهر إلا بالتدريب.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#tr-def",
+   "url": "chapters/chapter-4-lesson.html#tr-def", "page": 91,
    "label": "تعريف التدريب"
   }
  },
@@ -34,7 +34,7 @@ const CH4_POOL = [
   "answerIndex": 0,
   "explanation": "اكتشاف ما لدى الفرد من خصائص (الاختيار) وتهيئته للعمل (التدريب).",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#tr-why",
+   "url": "chapters/chapter-4-lesson.html#tr-why", "page": 91,
    "label": "ليش التدريب"
   }
  },
@@ -51,7 +51,7 @@ const CH4_POOL = [
   "answerIndex": 0,
   "explanation": "سؤال من أسئلة المقرر (جوابه: كلا الإجابتين صحيحتين).",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#tr-evidence",
+   "url": "chapters/chapter-4-lesson.html#tr-evidence", "page": 93,
    "label": "الدليل على أثر التدريب"
   },
   "book": 7
@@ -63,7 +63,7 @@ const CH4_POOL = [
   "answer": true,
   "explanation": "صح (جومرسال ومايرز 1966).",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#gomersall",
+   "url": "chapters/chapter-4-lesson.html#gomersall", "page": 93,
    "label": "جومرسال ومايرز"
   }
  },
@@ -74,7 +74,7 @@ const CH4_POOL = [
   "answer": false,
   "explanation": "خطأ حسب مفتاح أسئلة المقرر.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#tr-book",
+   "url": "chapters/chapter-4-lesson.html#tr-book", "page": 93,
    "label": "من مفتاح أسئلة المقرر"
   },
   "book": 1
@@ -86,7 +86,7 @@ const CH4_POOL = [
   "answer": false,
   "explanation": "خطأ. بالعكس: التدريب مهارات خاصة بالعمل نفسية-حركية، والتعليم قدرات ومعارف أعم.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#tr-vs-edu",
+   "url": "chapters/chapter-4-lesson.html#tr-vs-edu", "page": 92,
    "label": "التدريب والتعليم"
   }
  },
@@ -103,7 +103,7 @@ const CH4_POOL = [
   "answerIndex": 3,
   "explanation": "كلها من المبادئ التمانية.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#principles",
+   "url": "chapters/chapter-4-lesson.html#principles", "page": 93,
    "label": "المبادئ السيكولوجية"
   }
  },
@@ -114,7 +114,7 @@ const CH4_POOL = [
   "answer": true,
   "explanation": "صح، المبدأ التالت.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#p-reward",
+   "url": "chapters/chapter-4-lesson.html#p-reward", "page": 95,
    "label": "الثواب والعقاب"
   }
  },
@@ -131,7 +131,7 @@ const CH4_POOL = [
   "answerIndex": 0,
   "explanation": "أفضل، لأنو المركز بيسبب تعب وملل وكف رجعي.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#p-distributed",
+   "url": "chapters/chapter-4-lesson.html#p-distributed", "page": 96,
    "label": "الموزع والمركز"
   }
  },
@@ -142,7 +142,7 @@ const CH4_POOL = [
   "answer": false,
   "explanation": "خطأ. كل تدريب بيتضمن تعلماً وتعليماً.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#principles",
+   "url": "chapters/chapter-4-lesson.html#principles", "page": 93,
    "label": "المبادئ السيكولوجية"
   }
  },
@@ -153,7 +153,7 @@ const CH4_POOL = [
   "answer": true,
   "explanation": "صح، مبدأ لا تعلم بدون دافع.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#p-motive",
+   "url": "chapters/chapter-4-lesson.html#p-motive", "page": 93,
    "label": "مبدأ الدافع"
   }
  },
@@ -164,7 +164,7 @@ const CH4_POOL = [
   "answer": true,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#p-motive",
+   "url": "chapters/chapter-4-lesson.html#p-motive", "page": 94,
    "label": "مبدأ الدافع"
   }
  },
@@ -175,7 +175,7 @@ const CH4_POOL = [
   "answer": true,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#p-motive",
+   "url": "chapters/chapter-4-lesson.html#p-motive", "page": 94,
    "label": "مبدأ الدافع"
   }
  },
@@ -186,7 +186,7 @@ const CH4_POOL = [
   "answer": true,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#principles",
+   "url": "chapters/chapter-4-lesson.html#principles", "page": 93,
    "label": "المبادئ السيكولوجية"
   }
  },
@@ -197,7 +197,7 @@ const CH4_POOL = [
   "answer": false,
   "explanation": "خطأ. الفعال: ليش أخطأ وكيف يتفادى خطأه بالمستقبل.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#p-feedback",
+   "url": "chapters/chapter-4-lesson.html#p-feedback", "page": 94,
    "label": "التغذية الراجعة"
   }
  },
@@ -208,7 +208,7 @@ const CH4_POOL = [
   "answer": true,
   "explanation": "صح. بس العقاب يلي بيمس احترام الفرد لنفسه أثره سلبي.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#p-reward",
+   "url": "chapters/chapter-4-lesson.html#p-reward", "page": 95,
    "label": "الثواب والعقاب"
   }
  },
@@ -219,7 +219,7 @@ const CH4_POOL = [
   "answer": false,
   "explanation": "خطأ. بيترك أثراً سلبياً.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#p-reward",
+   "url": "chapters/chapter-4-lesson.html#p-reward", "page": 95,
    "label": "الثواب والعقاب"
   }
  },
@@ -230,7 +230,7 @@ const CH4_POOL = [
   "answer": false,
   "explanation": "خطأ. أفضل بكثير، بس الإسراف بالإرشاد بيعطّل.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#p-guidance",
+   "url": "chapters/chapter-4-lesson.html#p-guidance", "page": 95,
    "label": "الإرشاد"
   }
  },
@@ -241,7 +241,7 @@ const CH4_POOL = [
   "answer": false,
   "explanation": "خطأ. يلي لقي هيك هو بيبي Beeby.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#p-whole",
+   "url": "chapters/chapter-4-lesson.html#p-whole", "page": 96,
    "label": "الكلية والجزئية"
   }
  },
@@ -258,7 +258,7 @@ const CH4_POOL = [
   "answerIndex": 0,
   "explanation": "التعلم بالعمل.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#p-doing",
+   "url": "chapters/chapter-4-lesson.html#p-doing", "page": 95,
    "label": "التعلم بالعمل"
   }
  },
@@ -275,7 +275,7 @@ const CH4_POOL = [
   "answerIndex": 0,
   "explanation": "تعريف انتقال أثر التدريب.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#transfer",
+   "url": "chapters/chapter-4-lesson.html#transfer", "page": 99,
    "label": "انتقال أثر التدريب"
   }
  },
@@ -286,7 +286,7 @@ const CH4_POOL = [
   "answer": true,
   "explanation": "صح، وممكن يكون أثره سلبي.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#transfer",
+   "url": "chapters/chapter-4-lesson.html#transfer", "page": 99,
    "label": "انتقال أثر التدريب"
   }
  },
@@ -303,7 +303,7 @@ const CH4_POOL = [
   "answerIndex": 0,
   "explanation": "تداخل العادة = انتقال سلبي.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#transfer",
+   "url": "chapters/chapter-4-lesson.html#transfer", "page": 99,
    "label": "انتقال أثر التدريب"
   }
  },
@@ -320,7 +320,7 @@ const CH4_POOL = [
   "answerIndex": 3,
   "explanation": "بعضها نفسي وبعضها نفسي-اجتماعي وبعضها اجتماعي.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#correct-mech",
+   "url": "chapters/chapter-4-lesson.html#correct-mech", "page": 100,
    "label": "آليات تصحيح الفعل"
   }
  },
@@ -337,7 +337,7 @@ const CH4_POOL = [
   "answerIndex": 0,
   "explanation": "المردود.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#correct-mech",
+   "url": "chapters/chapter-4-lesson.html#correct-mech", "page": 100,
    "label": "آليات تصحيح الفعل"
   }
  },
@@ -354,7 +354,7 @@ const CH4_POOL = [
   "answerIndex": 0,
   "explanation": "التقويم.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#correct-mech",
+   "url": "chapters/chapter-4-lesson.html#correct-mech", "page": 100,
    "label": "آليات تصحيح الفعل"
   }
  },
@@ -365,7 +365,7 @@ const CH4_POOL = [
   "answer": true,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#correct-mech",
+   "url": "chapters/chapter-4-lesson.html#correct-mech", "page": 100,
    "label": "آليات تصحيح الفعل"
   }
  },
@@ -382,7 +382,7 @@ const CH4_POOL = [
   "answerIndex": 0,
   "explanation": "ثورنديك. أما جاد فانتقال أثر المبدأ (التعميم).",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#transfer-conds",
+   "url": "chapters/chapter-4-lesson.html#transfer-conds", "page": 100,
    "label": "شروط الانتقال"
   }
  },
@@ -399,7 +399,7 @@ const CH4_POOL = [
   "answerIndex": 0,
   "explanation": "سؤال دورة.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#ty-offjob",
+   "url": "chapters/chapter-4-lesson.html#ty-offjob", "page": 102,
    "label": "خارج نطاق العمل"
   }
  },
@@ -416,7 +416,7 @@ const CH4_POOL = [
   "answerIndex": 0,
   "explanation": "مؤسسات خارجية.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#ty-outside",
+   "url": "chapters/chapter-4-lesson.html#ty-outside", "page": 102,
    "label": "التدريب الخارجي"
   }
  },
@@ -427,7 +427,7 @@ const CH4_POOL = [
   "answer": false,
   "explanation": "خطأ. بالعكس: خارج نطاق العمل للترقية لمستوى أعلى، والخارجي لرفع الكفاية الإنتاجية للمشرفين والإداريين والفنيين.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#tr-types",
+   "url": "chapters/chapter-4-lesson.html#tr-types", "page": 102,
    "label": "أنواع التدريب"
   }
  },
@@ -444,7 +444,7 @@ const CH4_POOL = [
   "answerIndex": 0,
   "explanation": "برامج التدريب الخارجي.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#ty-outside",
+   "url": "chapters/chapter-4-lesson.html#ty-outside", "page": 102,
    "label": "التدريب الخارجي"
   }
  },
@@ -461,7 +461,7 @@ const CH4_POOL = [
   "answerIndex": 0,
   "explanation": "التدريب على نماذج السلوك.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#ty-model",
+   "url": "chapters/chapter-4-lesson.html#ty-model", "page": 103,
    "label": "نماذج السلوك"
   }
  },
@@ -478,7 +478,7 @@ const CH4_POOL = [
   "answerIndex": 0,
   "explanation": "باندورا 1977.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#ty-model",
+   "url": "chapters/chapter-4-lesson.html#ty-model", "page": 103,
    "label": "نماذج السلوك"
   }
  },
@@ -489,7 +489,7 @@ const CH4_POOL = [
   "answer": true,
   "explanation": "صح، والتدريب التعريفي استثمار بالالتزام التنظيمي.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#ty-induction",
+   "url": "chapters/chapter-4-lesson.html#ty-induction", "page": 102,
    "label": "البرنامج التعريفي"
   }
  },
@@ -506,7 +506,7 @@ const CH4_POOL = [
   "answerIndex": 0,
   "explanation": "الانتباه من عمليات باندورا. الوسائل: تحليل العمل والعامل، الأحداث الهامة، التشخيص التحليلي، ما الذي سيتعلمه، محددات الأداء.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#tr-needs",
+   "url": "chapters/chapter-4-lesson.html#tr-needs", "page": 103,
    "label": "الاحتياجات التدريبية"
   }
  },
@@ -517,7 +517,7 @@ const CH4_POOL = [
   "answer": true,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#needs-def",
+   "url": "chapters/chapter-4-lesson.html#needs-def", "page": 103,
    "label": "تعريف الاحتياجات"
   }
  },
@@ -528,7 +528,7 @@ const CH4_POOL = [
   "answer": true,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#crit-incid",
+   "url": "chapters/chapter-4-lesson.html#crit-incid", "page": 105,
    "label": "الأحداث الهامة"
   }
  },
@@ -545,7 +545,7 @@ const CH4_POOL = [
   "answerIndex": 0,
   "explanation": "كيللي 1967.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#kelly",
+   "url": "chapters/chapter-4-lesson.html#kelly", "page": 106,
    "label": "كيللي"
   }
  },
@@ -562,7 +562,7 @@ const CH4_POOL = [
   "answerIndex": 0,
   "explanation": "فيتلس، واستُخدم بالأسطول الأمريكي.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#needs-def",
+   "url": "chapters/chapter-4-lesson.html#needs-def", "page": 103,
    "label": "تعريف الاحتياجات"
   }
  },
@@ -579,7 +579,7 @@ const CH4_POOL = [
   "answerIndex": 3,
   "explanation": "التلات فئات الرئيسية.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#tr-means",
+   "url": "chapters/chapter-4-lesson.html#tr-means", "page": 107,
    "label": "وسائل التدريب"
   }
  },
@@ -596,7 +596,7 @@ const CH4_POOL = [
   "answerIndex": 0,
   "explanation": "الوسائل الظاهرة.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#tr-means",
+   "url": "chapters/chapter-4-lesson.html#tr-means", "page": 107,
    "label": "وسائل التدريب"
   }
  },
@@ -613,7 +613,7 @@ const CH4_POOL = [
   "answerIndex": 0,
   "explanation": "الوسيلتين.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#tr-eval",
+   "url": "chapters/chapter-4-lesson.html#tr-eval", "page": 108,
    "label": "تقييم التدريب"
   }
  },
@@ -630,7 +630,7 @@ const CH4_POOL = [
   "answerIndex": 0,
   "explanation": "مارتين 1957.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#criteria",
+   "url": "chapters/chapter-4-lesson.html#criteria", "page": 110,
    "label": "المحكات"
   }
  },
@@ -647,7 +647,7 @@ const CH4_POOL = [
   "answerIndex": 0,
   "explanation": "سؤال دورة. التعلم ورد الفعل داخلية، والسلوك والنتائج خارجية.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#criteria",
+   "url": "chapters/chapter-4-lesson.html#criteria", "page": 110,
    "label": "المحكات"
   }
  },
@@ -664,7 +664,7 @@ const CH4_POOL = [
   "answerIndex": 0,
   "explanation": "سؤال دورة.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#criteria",
+   "url": "chapters/chapter-4-lesson.html#criteria", "page": 110,
    "label": "المحكات"
   }
  },
@@ -675,7 +675,7 @@ const CH4_POOL = [
   "answer": true,
   "explanation": "صح (سؤال دورة).",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#criteria",
+   "url": "chapters/chapter-4-lesson.html#criteria", "page": 110,
    "label": "المحكات"
   }
  },
@@ -692,7 +692,7 @@ const CH4_POOL = [
   "answerIndex": 0,
   "explanation": "كيركباتريك: النتائج خارجية.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#criteria",
+   "url": "chapters/chapter-4-lesson.html#criteria", "page": 110,
    "label": "المحكات"
   }
  },
@@ -709,7 +709,7 @@ const CH4_POOL = [
   "answerIndex": 0,
   "explanation": "خارجية.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#criteria",
+   "url": "chapters/chapter-4-lesson.html#criteria", "page": 110,
    "label": "المحكات"
   }
  },
@@ -726,7 +726,7 @@ const CH4_POOL = [
   "answerIndex": 0,
   "explanation": "خارجية.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#criteria",
+   "url": "chapters/chapter-4-lesson.html#criteria", "page": 110,
    "label": "المحكات"
   }
  },
@@ -743,7 +743,7 @@ const CH4_POOL = [
   "answerIndex": 0,
   "explanation": "داخلية.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#criteria",
+   "url": "chapters/chapter-4-lesson.html#criteria", "page": 110,
    "label": "المحكات"
   }
  },
@@ -760,7 +760,7 @@ const CH4_POOL = [
   "answerIndex": 0,
   "explanation": "سؤال من أسئلة المقرر (جوابه: كلا الإجابتين صحيحتين).",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#tr-away",
+   "url": "chapters/chapter-4-lesson.html#tr-away", "page": 111,
    "label": "آثار العزوف عن التدريب"
   },
   "book": 8
@@ -772,7 +772,7 @@ const CH4_POOL = [
   "answer": true,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#tr-away",
+   "url": "chapters/chapter-4-lesson.html#tr-away", "page": 111,
    "label": "آثار العزوف عن التدريب"
   }
  },
@@ -789,7 +789,7 @@ const CH4_POOL = [
   "answerIndex": 0,
   "explanation": "IBM 12%، BULL 8%، كهرباء فرنسا 7%.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#tr-invest",
+   "url": "chapters/chapter-4-lesson.html#tr-invest", "page": 111,
    "label": "التدريب كاستثمار"
   }
  },
@@ -806,7 +806,7 @@ const CH4_POOL = [
   "answerIndex": 0,
   "explanation": "سبنسر وملز.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#lead-intro",
+   "url": "chapters/chapter-4-lesson.html#lead-intro", "page": 112,
    "label": "مقدمة القيادة"
   }
  },
@@ -817,7 +817,7 @@ const CH4_POOL = [
   "answer": false,
   "explanation": "خطأ. القيادة عملية، والقائد مركز أو الشخص الذي يشغله.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#lead-def",
+   "url": "chapters/chapter-4-lesson.html#lead-def", "page": 112,
    "label": "تعريف القيادة"
   }
  },
@@ -834,7 +834,7 @@ const CH4_POOL = [
   "answerIndex": 0,
   "explanation": "ستوجدل 1950.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#d-stogdill",
+   "url": "chapters/chapter-4-lesson.html#d-stogdill", "page": 112,
    "label": "تعريف ستوجدل"
   }
  },
@@ -851,7 +851,7 @@ const CH4_POOL = [
   "answerIndex": 0,
   "explanation": "تاننبوم وماسارك.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#d-tannen",
+   "url": "chapters/chapter-4-lesson.html#d-tannen", "page": 112,
    "label": "تعريف تاننبوم"
   }
  },
@@ -868,7 +868,7 @@ const CH4_POOL = [
   "answerIndex": 0,
   "explanation": "فيدلر 1967.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#d-fiedler",
+   "url": "chapters/chapter-4-lesson.html#d-fiedler", "page": 112,
    "label": "تعريف فيدلر"
   }
  },
@@ -885,7 +885,7 @@ const CH4_POOL = [
   "answerIndex": 0,
   "explanation": "هولاندر وجوليان 1969.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#d-hollander",
+   "url": "chapters/chapter-4-lesson.html#d-hollander", "page": 112,
    "label": "تعريف هولاندر"
   }
  },
@@ -902,7 +902,7 @@ const CH4_POOL = [
   "answerIndex": 0,
   "explanation": "كارتر 1953.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#leader-def",
+   "url": "chapters/chapter-4-lesson.html#leader-def", "page": 113,
    "label": "تعريف القائد"
   }
  },
@@ -919,7 +919,7 @@ const CH4_POOL = [
   "answerIndex": 0,
   "explanation": "السيكولوجية.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#psy-leader",
+   "url": "chapters/chapter-4-lesson.html#psy-leader", "page": 113,
    "label": "القائد سيكولوجياً"
   }
  },
@@ -936,7 +936,7 @@ const CH4_POOL = [
   "answerIndex": 0,
   "explanation": "كاتل 1951.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#leader-def",
+   "url": "chapters/chapter-4-lesson.html#leader-def", "page": 113,
    "label": "تعريف القائد"
   }
  },
@@ -947,7 +947,7 @@ const CH4_POOL = [
   "answer": true,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#stogdill-part",
+   "url": "chapters/chapter-4-lesson.html#stogdill-part", "page": 114,
    "label": "الوصول للقيادة"
   }
  },
@@ -958,7 +958,7 @@ const CH4_POOL = [
   "answer": false,
   "explanation": "خطأ. هاد ما وجده كارتر ونيكسون 1941.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#carter-nixon",
+   "url": "chapters/chapter-4-lesson.html#carter-nixon", "page": 114,
    "label": "كارتر ونيكسون"
   }
  },
@@ -969,7 +969,7 @@ const CH4_POOL = [
   "answer": true,
   "explanation": "صح (كارتر ونيكسون).",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#carter-nixon",
+   "url": "chapters/chapter-4-lesson.html#carter-nixon", "page": 114,
    "label": "كارتر ونيكسون"
   }
  },
@@ -986,7 +986,7 @@ const CH4_POOL = [
   "answerIndex": 3,
   "explanation": "سؤال من أسئلة المقرر.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#lead-access",
+   "url": "chapters/chapter-4-lesson.html#lead-access", "page": 114,
    "label": "الوصول للقيادة"
   },
   "book": 9
@@ -998,7 +998,7 @@ const CH4_POOL = [
   "answer": true,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#lead-access",
+   "url": "chapters/chapter-4-lesson.html#lead-access", "page": 114,
    "label": "الوصول للقيادة"
   }
  },
@@ -1015,7 +1015,7 @@ const CH4_POOL = [
   "answerIndex": 3,
   "explanation": "كلها من وجهات النظر (ومعها نقد دراسات القيادة).",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#lead-views",
+   "url": "chapters/chapter-4-lesson.html#lead-views", "page": 115,
    "label": "وجهات النظر"
   }
  },
@@ -1032,7 +1032,7 @@ const CH4_POOL = [
   "answerIndex": 0,
   "explanation": "الرجل العظيم.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#v-great",
+   "url": "chapters/chapter-4-lesson.html#v-great", "page": 115,
    "label": "الرجل العظيم"
   }
  },
@@ -1049,7 +1049,7 @@ const CH4_POOL = [
   "answerIndex": 0,
   "explanation": "ردل 1942.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#v-psycho",
+   "url": "chapters/chapter-4-lesson.html#v-psycho", "page": 115,
    "label": "التحليل النفسي"
   }
  },
@@ -1066,7 +1066,7 @@ const CH4_POOL = [
   "answerIndex": 0,
   "explanation": "فرويد.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#v-psycho",
+   "url": "chapters/chapter-4-lesson.html#v-psycho", "page": 115,
    "label": "التحليل النفسي"
   }
  },
@@ -1083,7 +1083,7 @@ const CH4_POOL = [
   "answerIndex": 0,
   "explanation": "فرويد.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#v-psycho",
+   "url": "chapters/chapter-4-lesson.html#v-psycho", "page": 115,
    "label": "التحليل النفسي"
   }
  },
@@ -1094,7 +1094,7 @@ const CH4_POOL = [
   "answer": true,
   "explanation": "صح (سؤال دورة).",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#v-psycho",
+   "url": "chapters/chapter-4-lesson.html#v-psycho", "page": 116,
    "label": "التحليل النفسي"
   }
  },
@@ -1111,7 +1111,7 @@ const CH4_POOL = [
   "answerIndex": 0,
   "explanation": "السمات (سؤال دورة عن القيادة من وجهة نظر السمات).",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#v-traits",
+   "url": "chapters/chapter-4-lesson.html#v-traits", "page": 116,
    "label": "السمات"
   }
  },
@@ -1122,7 +1122,7 @@ const CH4_POOL = [
   "answer": false,
   "explanation": "خطأ (سؤال من أسئلة المقرر). بالعكس: القادة عندهم خصائص بتميزهم عن غير القادة.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#v-traits",
+   "url": "chapters/chapter-4-lesson.html#v-traits", "page": 117,
    "label": "السمات"
   },
   "book": 2
@@ -1140,7 +1140,7 @@ const CH4_POOL = [
   "answerIndex": 0,
   "explanation": "تيد 1935.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#v-traits",
+   "url": "chapters/chapter-4-lesson.html#v-traits", "page": 116,
    "label": "السمات"
   }
  },
@@ -1157,7 +1157,7 @@ const CH4_POOL = [
   "answerIndex": 0,
   "explanation": "أيوا (ليفين).",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#iowa",
+   "url": "chapters/chapter-4-lesson.html#iowa", "page": 118,
    "label": "دراسة أيوا"
   }
  },
@@ -1174,7 +1174,7 @@ const CH4_POOL = [
   "answerIndex": 0,
   "explanation": "الفوضوي (زوبعة)، والديمقراطي الأعلى.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#iowa",
+   "url": "chapters/chapter-4-lesson.html#iowa", "page": 118,
    "label": "دراسة أيوا"
   }
  },
@@ -1185,7 +1185,7 @@ const CH4_POOL = [
   "answer": true,
   "explanation": "صح (سؤال من أسئلة المقرر).",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#grid",
+   "url": "chapters/chapter-4-lesson.html#grid", "page": 118,
    "label": "الشبكة الإدارية"
   },
   "book": 3
@@ -1203,7 +1203,7 @@ const CH4_POOL = [
   "answerIndex": 0,
   "explanation": "بليك وموتون.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#grid",
+   "url": "chapters/chapter-4-lesson.html#grid", "page": 118,
    "label": "الشبكة الإدارية"
   }
  },
@@ -1220,7 +1220,7 @@ const CH4_POOL = [
   "answerIndex": 0,
   "explanation": "هاوس 1971 (وطوّرها مع ميتال)، ضمن الموقفية.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#v-situation",
+   "url": "chapters/chapter-4-lesson.html#v-situation", "page": 119,
    "label": "الموقفية"
   }
  },
@@ -1231,7 +1231,7 @@ const CH4_POOL = [
   "answer": false,
   "explanation": "خطأ. القيادة بالدرجة الأولى صفة للجماعة.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#v-function",
+   "url": "chapters/chapter-4-lesson.html#v-function", "page": 120,
    "label": "الوظيفية"
   }
  },
@@ -1248,7 +1248,7 @@ const CH4_POOL = [
   "answerIndex": 0,
   "explanation": "ما بتميز بين القيادة والرئاسة، وبتتجاهل التأثير الإنساني.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#v-critique",
+   "url": "chapters/chapter-4-lesson.html#v-critique", "page": 121,
    "label": "نقد الدراسات"
   }
  },
@@ -1265,7 +1265,7 @@ const CH4_POOL = [
   "answerIndex": 3,
   "explanation": "التلاتة.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#lead-types",
+   "url": "chapters/chapter-4-lesson.html#lead-types", "page": 121,
    "label": "أنواع القيادة"
   }
  },
@@ -1276,7 +1276,7 @@ const CH4_POOL = [
   "answer": false,
   "explanation": "خطأ. هاي الرسمية. غير الرسمية بتنشأ من التفاف الجماعة حول شخص يحبونه.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#informal",
+   "url": "chapters/chapter-4-lesson.html#informal", "page": 122,
    "label": "غير الرسمية"
   }
  },
@@ -1287,7 +1287,7 @@ const CH4_POOL = [
   "answer": false,
   "explanation": "خطأ. هاي غير الرسمية.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#formal",
+   "url": "chapters/chapter-4-lesson.html#formal", "page": 122,
    "label": "الرسمية"
   }
  },
@@ -1304,7 +1304,7 @@ const CH4_POOL = [
   "answerIndex": 0,
   "explanation": "الرئاسة قوة رسمية.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#presidency",
+   "url": "chapters/chapter-4-lesson.html#presidency", "page": 122,
    "label": "القيادة والرئاسة"
   }
  },
@@ -1315,7 +1315,7 @@ const CH4_POOL = [
   "answer": true,
   "explanation": "صح (سؤال دورة)، بمواقف معينة حسب فيدلر.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#fiedler-model",
+   "url": "chapters/chapter-4-lesson.html#fiedler-model", "page": 123,
    "label": "فيدلر"
   }
  },
@@ -1326,7 +1326,7 @@ const CH4_POOL = [
   "answer": true,
   "explanation": "صح، والدراسات: كفاءة أداء وخفض روح معنوية.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#central",
+   "url": "chapters/chapter-4-lesson.html#central", "page": 122,
    "label": "المركزية"
   }
  },
@@ -1337,7 +1337,7 @@ const CH4_POOL = [
   "answer": true,
   "explanation": "صح (اختبار الشخصية الإسقاطي الجمعي).",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#lead-select",
+   "url": "chapters/chapter-4-lesson.html#lead-select", "page": 125,
    "label": "اختيار القادة"
   }
  },
@@ -1354,7 +1354,7 @@ const CH4_POOL = [
   "answerIndex": 0,
   "explanation": "التدريب والاختيار.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#lead-change",
+   "url": "chapters/chapter-4-lesson.html#lead-change", "page": 124,
    "label": "تغيير الأساليب"
   }
  },
@@ -1371,7 +1371,7 @@ const CH4_POOL = [
   "answerIndex": 3,
   "explanation": "ومعها برنامج تبسيط وتنظيم العمل.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#supervisors",
+   "url": "chapters/chapter-4-lesson.html#supervisors", "page": 125,
    "label": "تدريب المشرفين"
   }
  },
@@ -1382,7 +1382,7 @@ const CH4_POOL = [
   "answer": true,
   "explanation": "صح، لأنو الأجر ثمن العمل.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#wage-def",
+   "url": "chapters/chapter-4-lesson.html#wage-def", "page": 127,
    "label": "مفهوم الأجر"
   }
  },
@@ -1393,7 +1393,7 @@ const CH4_POOL = [
   "answer": true,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#wage-def",
+   "url": "chapters/chapter-4-lesson.html#wage-def", "page": 127,
    "label": "مفهوم الأجر"
   }
  },
@@ -1404,7 +1404,7 @@ const CH4_POOL = [
   "answer": false,
   "explanation": "خطأ. غالباً بتنشأ الإضرابات بسبب الأجور.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#strikes",
+   "url": "chapters/chapter-4-lesson.html#strikes", "page": 127,
    "label": "الإضرابات"
   }
  },
@@ -1421,7 +1421,7 @@ const CH4_POOL = [
   "answerIndex": 0,
   "explanation": "تتأثر.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#strikes",
+   "url": "chapters/chapter-4-lesson.html#strikes", "page": 128,
    "label": "الإضرابات"
   }
  },
@@ -1432,7 +1432,7 @@ const CH4_POOL = [
   "answer": true,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#subsistence",
+   "url": "chapters/chapter-4-lesson.html#subsistence", "page": 128,
    "label": "حد الكفاف"
   }
  },
@@ -1449,7 +1449,7 @@ const CH4_POOL = [
   "answerIndex": 0,
   "explanation": "آدم سميث.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#subsistence",
+   "url": "chapters/chapter-4-lesson.html#subsistence", "page": 128,
    "label": "حد الكفاف"
   }
  },
@@ -1466,7 +1466,7 @@ const CH4_POOL = [
   "answerIndex": 0,
   "explanation": "ريكاردو.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#wage-phil",
+   "url": "chapters/chapter-4-lesson.html#wage-phil", "page": 128,
    "label": "فلسفة الأجور"
   }
  },
@@ -1483,7 +1483,7 @@ const CH4_POOL = [
   "answerIndex": 0,
   "explanation": "ظالمة وجائرة.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#wage-phil",
+   "url": "chapters/chapter-4-lesson.html#wage-phil", "page": 128,
    "label": "فلسفة الأجور"
   }
  },
@@ -1500,7 +1500,7 @@ const CH4_POOL = [
   "answerIndex": 0,
   "explanation": "بؤس العمال.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#wage-phil",
+   "url": "chapters/chapter-4-lesson.html#wage-phil", "page": 128,
    "label": "فلسفة الأجور"
   }
  },
@@ -1517,7 +1517,7 @@ const CH4_POOL = [
   "answerIndex": 0,
   "explanation": "الطمأنينة ومعرفة الدخل مقدماً.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#wage-balance",
+   "url": "chapters/chapter-4-lesson.html#wage-balance", "page": 129,
    "label": "الأجر بوحدة الزمن"
   }
  },
@@ -1534,7 +1534,7 @@ const CH4_POOL = [
   "answerIndex": 0,
   "explanation": "الأجر المضمون.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#w-piece",
+   "url": "chapters/chapter-4-lesson.html#w-piece", "page": 131,
    "label": "الوقت النمطي"
   }
  },
@@ -1551,7 +1551,7 @@ const CH4_POOL = [
   "answerIndex": 0,
   "explanation": "ازداد الرواج.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#w-bonus",
+   "url": "chapters/chapter-4-lesson.html#w-bonus", "page": 132,
    "label": "القوة الشرائية"
   }
  },
@@ -1562,7 +1562,7 @@ const CH4_POOL = [
   "answer": true,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#w-bonus",
+   "url": "chapters/chapter-4-lesson.html#w-bonus", "page": 132,
    "label": "القوة الشرائية"
   }
  },
@@ -1579,7 +1579,7 @@ const CH4_POOL = [
   "answerIndex": 0,
   "explanation": "لا إنسانية تعسفية.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#w-bonus",
+   "url": "chapters/chapter-4-lesson.html#w-bonus", "page": 131,
    "label": "الأجر مع علاوة"
   }
  },
@@ -1590,7 +1590,7 @@ const CH4_POOL = [
   "answer": true,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#w-systems",
+   "url": "chapters/chapter-4-lesson.html#w-systems", "page": 132,
    "label": "طرق تحديد الإنتاجية"
   }
  },
@@ -1607,7 +1607,7 @@ const CH4_POOL = [
   "answerIndex": 0,
   "explanation": "غانت.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#w-systems",
+   "url": "chapters/chapter-4-lesson.html#w-systems", "page": 132,
    "label": "طرق تحديد الإنتاجية"
   }
  },
@@ -1618,7 +1618,7 @@ const CH4_POOL = [
   "answer": true,
   "explanation": "صح (سؤال دورة عن الأجر بالقطعة).",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#w-piece2",
+   "url": "chapters/chapter-4-lesson.html#w-piece2", "page": 132,
    "label": "نظام الأجر بالقطعة"
   }
  },
@@ -1635,7 +1635,7 @@ const CH4_POOL = [
   "answerIndex": 0,
   "explanation": "يؤثر.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#w-increasing",
+   "url": "chapters/chapter-4-lesson.html#w-increasing", "page": 133,
    "label": "الأجور المتزايدة"
   }
  },
@@ -1652,7 +1652,7 @@ const CH4_POOL = [
   "answerIndex": 0,
   "explanation": "يحق.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#w-increasing",
+   "url": "chapters/chapter-4-lesson.html#w-increasing", "page": 133,
    "label": "الأجور المتزايدة"
   }
  },
@@ -1663,7 +1663,7 @@ const CH4_POOL = [
   "answer": false,
   "explanation": "خطأ (سؤال من أسئلة المقرر). بتستند لشعور الرضا من الاعتراف بشخصية العامل واحترامها.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#morale",
+   "url": "chapters/chapter-4-lesson.html#morale", "page": 135,
    "label": "الروح المعنوية"
   },
   "book": 4
@@ -1675,7 +1675,7 @@ const CH4_POOL = [
   "answer": true,
   "explanation": "صح (سؤال دورة). في معامل ارتباط بين ارتفاع الإنتاج والروح المعنوية.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#morale",
+   "url": "chapters/chapter-4-lesson.html#morale", "page": 134,
    "label": "الروح المعنوية"
   }
  },
@@ -1692,7 +1692,7 @@ const CH4_POOL = [
   "answerIndex": 0,
   "explanation": "فكرة العامل عن الإدارة.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#morale",
+   "url": "chapters/chapter-4-lesson.html#morale", "page": 135,
    "label": "الروح المعنوية"
   }
  },
@@ -1703,7 +1703,7 @@ const CH4_POOL = [
   "answer": true,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#material",
+   "url": "chapters/chapter-4-lesson.html#material", "page": 136,
    "label": "الحوافز المادية"
   }
  },
@@ -1720,7 +1720,7 @@ const CH4_POOL = [
   "answerIndex": 0,
   "explanation": "ذات قيمة مباشرة كبيرة.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#material",
+   "url": "chapters/chapter-4-lesson.html#material", "page": 136,
    "label": "الحوافز المادية"
   }
  },
@@ -1737,7 +1737,7 @@ const CH4_POOL = [
   "answerIndex": 0,
   "explanation": "أرجايل.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#material",
+   "url": "chapters/chapter-4-lesson.html#material", "page": 136,
    "label": "الحوافز المادية"
   }
  },
@@ -1754,7 +1754,7 @@ const CH4_POOL = [
   "answerIndex": 0,
   "explanation": "بالقطعة.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#piece-diff",
+   "url": "chapters/chapter-4-lesson.html#piece-diff", "page": 137,
    "label": "طرق توزيع الأجر"
   }
  },
@@ -1765,7 +1765,7 @@ const CH4_POOL = [
   "answer": true,
   "explanation": "صح (سؤال من أسئلة المقرر).",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#mat-diff",
+   "url": "chapters/chapter-4-lesson.html#mat-diff", "page": 139,
    "label": "صعوبات الحوافز المادية"
   },
   "book": 5
@@ -1783,7 +1783,7 @@ const CH4_POOL = [
   "answerIndex": 0,
   "explanation": "أوتيس 1959.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#rewards",
+   "url": "chapters/chapter-4-lesson.html#rewards", "page": 142,
    "label": "المكافآت"
   }
  },
@@ -1800,7 +1800,7 @@ const CH4_POOL = [
   "answerIndex": 0,
   "explanation": "الأجر بالقطعة مادي.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#moral",
+   "url": "chapters/chapter-4-lesson.html#moral", "page": 140,
    "label": "الحوافز المعنوية"
   }
  },
@@ -1811,7 +1811,7 @@ const CH4_POOL = [
   "answer": true,
   "explanation": "صح (سؤال من أسئلة المقرر).",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#moral",
+   "url": "chapters/chapter-4-lesson.html#moral", "page": 141,
    "label": "الحوافز المعنوية"
   },
   "book": 6
@@ -1829,7 +1829,7 @@ const CH4_POOL = [
   "answerIndex": 3,
   "explanation": "سؤال من أسئلة المقرر.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#moral",
+   "url": "chapters/chapter-4-lesson.html#moral", "page": 141,
    "label": "الحوافز المعنوية"
   },
   "book": 10
@@ -1847,7 +1847,7 @@ const CH4_POOL = [
   "answerIndex": 0,
   "explanation": "المنافسة 66% مقابل المكافأة 42%.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#loba",
+   "url": "chapters/chapter-4-lesson.html#loba", "page": 142,
    "label": "لوبا"
   }
  },
@@ -1858,7 +1858,7 @@ const CH4_POOL = [
   "answer": false,
   "explanation": "خطأ. جاء التأمين الصحي أولاً ثم عضوية اتحاد الصناعة، والأجر بالمرتبة التالتة.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#moral",
+   "url": "chapters/chapter-4-lesson.html#moral", "page": 140,
    "label": "الحوافز المعنوية"
   }
  },
@@ -1875,7 +1875,7 @@ const CH4_POOL = [
   "answerIndex": 0,
   "explanation": "الأجر ثمن جهد العامل وبيخضع للعرض والطلب، وبيتحدد حسب المهارة وعمق الخبرة؛ كل ما زادت الندرة زاد الأجر.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#wages",
+   "url": "chapters/chapter-4-lesson.html#wages", "page": 127,
    "label": "مفهوم الأجر"
   }
  },
@@ -1886,7 +1886,7 @@ const CH4_POOL = [
   "answer": false,
   "explanation": "آدم سميث عرّف «حد الكفاف»، أما نظرية الكفاف الظالمة الجائرة فأعلنها ريكاردو.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#wages",
+   "url": "chapters/chapter-4-lesson.html#wages", "page": 128,
    "label": "فلسفة الأجور"
   }
  }

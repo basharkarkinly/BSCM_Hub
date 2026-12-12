@@ -6,7 +6,7 @@ const CH3_POOL = [
   "answer": false,
   "explanation": "خطأ (سؤال من أسئلة المقرر). من موضوعات علم النفس الصناعي.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#ja-book",
+   "url": "chapters/chapter-3-lesson.html#ja-book", "page": 57,
    "label": "أفكار من أسئلة المقرر"
   },
   "book": 1
@@ -18,7 +18,7 @@ const CH3_POOL = [
   "answer": false,
   "explanation": "خطأ حسب مفتاح أسئلة المقرر.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#ja-book",
+   "url": "chapters/chapter-3-lesson.html#ja-book", "page": 57,
    "label": "أفكار من أسئلة المقرر"
   },
   "book": 2
@@ -30,7 +30,7 @@ const CH3_POOL = [
   "answer": false,
   "explanation": "خطأ حسب مفتاح أسئلة المقرر.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#ja-book",
+   "url": "chapters/chapter-3-lesson.html#ja-book", "page": 57,
    "label": "أفكار من أسئلة المقرر"
   },
   "book": 3
@@ -66,7 +66,7 @@ const CH3_POOL = [
   "answerIndex": 0,
   "explanation": "فردية وجماعية = حسب طريقة التطبيق، سرعة وقوة = حسب الزمن.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#tc-response",
+   "url": "chapters/chapter-3-lesson.html#tc-response", "page": 58,
    "label": "حسب طبيعة الاستجابة"
   }
  },
@@ -83,7 +83,7 @@ const CH3_POOL = [
   "answerIndex": 0,
   "explanation": "سؤال عن الاختبار الجماعي من الدورات: فردية وجماعية حسب طريقة التطبيق.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#tc-apply",
+   "url": "chapters/chapter-3-lesson.html#tc-apply", "page": 58,
    "label": "حسب طريقة التطبيق"
   }
  },
@@ -94,7 +94,7 @@ const CH3_POOL = [
   "answer": true,
   "explanation": "صح (سؤال عن الاختبار الجماعي بالدورات). أما الفردي فلا يطبق إلا على فرد واحد.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#tc-apply",
+   "url": "chapters/chapter-3-lesson.html#tc-apply", "page": 58,
    "label": "حسب طريقة التطبيق"
   }
  },
@@ -105,7 +105,7 @@ const CH3_POOL = [
   "answer": false,
   "explanation": "خطأ. بتقيس قوة الفرد وليس سرعته.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#tc-time",
+   "url": "chapters/chapter-3-lesson.html#tc-time", "page": 58,
    "label": "حسب زمن الاختبار"
   }
  },
@@ -122,7 +122,7 @@ const CH3_POOL = [
   "answerIndex": 0,
   "explanation": "حسب الخاصية يلي بيقيسها.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#tc-ability",
+   "url": "chapters/chapter-3-lesson.html#tc-ability", "page": 57,
    "label": "حسب طبيعة الاستعداد"
   }
  },
@@ -139,7 +139,7 @@ const CH3_POOL = [
   "answerIndex": 0,
   "explanation": "سؤال دورة عن ثبات الاختبار.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#reliability",
+   "url": "chapters/chapter-3-lesson.html#reliability", "page": 59,
    "label": "ثبات الاختبار"
   }
  },
@@ -156,7 +156,7 @@ const CH3_POOL = [
   "answerIndex": 0,
   "explanation": "تعريف الصدق.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#validity",
+   "url": "chapters/chapter-3-lesson.html#validity", "page": 59,
    "label": "صدق الاختبار"
   }
  },
@@ -173,7 +173,7 @@ const CH3_POOL = [
   "answerIndex": 0,
   "explanation": "إعادة الاختبار والصور البديلة = طرق الثبات.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#units",
+   "url": "chapters/chapter-3-lesson.html#units", "page": 58,
    "label": "تحليل الوحدات"
   }
  },
@@ -184,7 +184,7 @@ const CH3_POOL = [
   "answer": true,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#reliability",
+   "url": "chapters/chapter-3-lesson.html#reliability", "page": 59,
    "label": "ثبات الاختبار"
   }
  },
@@ -195,7 +195,7 @@ const CH3_POOL = [
   "answer": false,
   "explanation": "خطأ. المدة مو قصيرة (لحتى ما يتذكر استجاباته) ومو طويلة (لحتى ما يتغير استعداده).",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#reliability",
+   "url": "chapters/chapter-3-lesson.html#reliability", "page": 59,
    "label": "ثبات الاختبار"
   }
  },
@@ -212,7 +212,7 @@ const CH3_POOL = [
   "answerIndex": 0,
   "explanation": "المحكات الخمسة: مستوى الأداء، التحصيل، المجموعات المتناقضة، التفرقة بين الأعمار، التقدير الشخصي. (إعادة الاختبار والصور البديلة للثبات).",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#validity",
+   "url": "chapters/chapter-3-lesson.html#validity", "page": 59,
    "label": "صدق الاختبار"
   }
  },
@@ -229,7 +229,7 @@ const CH3_POOL = [
   "answerIndex": 0,
   "explanation": "ارتباط الاختبار بالأداء الفعلي بالعمل.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#validity",
+   "url": "chapters/chapter-3-lesson.html#validity", "page": 59,
    "label": "صدق الاختبار"
   }
  },
@@ -240,7 +240,7 @@ const CH3_POOL = [
   "answer": false,
   "explanation": "خطأ. بس لاختبارات الذكاء قبل سن العشرين.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#validity",
+   "url": "chapters/chapter-3-lesson.html#validity", "page": 60,
    "label": "صدق الاختبار"
   }
  },
@@ -257,7 +257,7 @@ const CH3_POOL = [
   "answerIndex": 0,
   "explanation": "هاد نص المقرر لتعريف الانبساط.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#t-extra",
+   "url": "chapters/chapter-3-lesson.html#t-extra", "page": 60,
    "label": "الانبساط"
   }
  },
@@ -274,7 +274,7 @@ const CH3_POOL = [
   "answerIndex": 0,
   "explanation": "الموضوعية.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#t-objective",
+   "url": "chapters/chapter-3-lesson.html#t-objective", "page": 60,
    "label": "الموضوعية"
   }
  },
@@ -291,7 +291,7 @@ const CH3_POOL = [
   "answerIndex": 0,
   "explanation": "سؤال دورة: الذكاء الاجتماعي.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#t-socialiq",
+   "url": "chapters/chapter-3-lesson.html#t-socialiq", "page": 60,
    "label": "الذكاء الاجتماعي"
   }
  },
@@ -302,7 +302,7 @@ const CH3_POOL = [
   "answer": true,
   "explanation": "صح، هي سمة الخضوع.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#t-submission",
+   "url": "chapters/chapter-3-lesson.html#t-submission", "page": 60,
    "label": "الخضوع"
   }
  },
@@ -319,7 +319,7 @@ const CH3_POOL = [
   "answerIndex": 0,
   "explanation": "السيطرة.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#t-dominance",
+   "url": "chapters/chapter-3-lesson.html#t-dominance", "page": 60,
    "label": "السيطرة"
   }
  },
@@ -336,7 +336,7 @@ const CH3_POOL = [
   "answerIndex": 3,
   "explanation": "كلها من السمات العشر.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#traits",
+   "url": "chapters/chapter-3-lesson.html#traits", "page": 60,
    "label": "السمات الشخصية"
   }
  },
@@ -353,7 +353,7 @@ const CH3_POOL = [
   "answerIndex": 3,
   "explanation": "كلها من المواصفات السبعة.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#good-test",
+   "url": "chapters/chapter-3-lesson.html#good-test", "page": 61,
    "label": "الاختبار الجيد"
   }
  },
@@ -370,7 +370,7 @@ const CH3_POOL = [
   "answerIndex": 0,
   "explanation": "ثبات مرتفع وصدق مرتفع.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#good-test",
+   "url": "chapters/chapter-3-lesson.html#good-test", "page": 61,
    "label": "الاختبار الجيد"
   }
  },
@@ -381,7 +381,7 @@ const CH3_POOL = [
   "answer": true,
   "explanation": "صح (سؤال من أسئلة المقرر). كان هدفها الإداري رقم واحد.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#sel-importance",
+   "url": "chapters/chapter-3-lesson.html#sel-importance", "page": 62,
    "label": "أهمية الاختيار"
   },
   "book": 4
@@ -393,7 +393,7 @@ const CH3_POOL = [
   "answer": false,
   "explanation": "خطأ. بالعكس: الاختيار يبدأ بالعمل وينتهي بالفرد، والتوجيه يبدأ بالفرد وينتهي بالعمل.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#sel-vs-guid",
+   "url": "chapters/chapter-3-lesson.html#sel-vs-guid", "page": 62,
    "label": "الاختيار والتوجيه"
   }
  },
@@ -410,7 +410,7 @@ const CH3_POOL = [
   "answerIndex": 0,
   "explanation": "التاني هو التوجيه المهني.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#sel-vs-guid",
+   "url": "chapters/chapter-3-lesson.html#sel-vs-guid", "page": 62,
    "label": "الاختيار والتوجيه"
   }
  },
@@ -427,7 +427,7 @@ const CH3_POOL = [
   "answerIndex": 3,
   "explanation": "كلها من المصادر الثمانية.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#sources",
+   "url": "chapters/chapter-3-lesson.html#sources", "page": 62,
    "label": "مصادر الاختيار"
   }
  },
@@ -444,7 +444,7 @@ const CH3_POOL = [
   "answerIndex": 3,
   "explanation": "سؤال من أسئلة المقرر وجوابه: جميع الإجابات صحيحة.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#sources",
+   "url": "chapters/chapter-3-lesson.html#sources", "page": 62,
    "label": "مصادر الاختيار"
   },
   "book": 10
@@ -456,7 +456,7 @@ const CH3_POOL = [
   "answer": true,
   "explanation": "صح، وبتكشف الجوانب اللاسوية يلي ممكن يخفيها.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#s-records",
+   "url": "chapters/chapter-3-lesson.html#s-records", "page": 64,
    "label": "السجلات"
   }
  },
@@ -473,7 +473,7 @@ const CH3_POOL = [
   "answerIndex": 0,
   "explanation": "ملف الخدمة السابقة عند الجهات يلي اشتغل فيها.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#s-refs",
+   "url": "chapters/chapter-3-lesson.html#s-refs", "page": 63,
    "label": "جهات وأشخاص"
   }
  },
@@ -490,7 +490,7 @@ const CH3_POOL = [
   "answerIndex": 0,
   "explanation": "صحيفة الاستخدام.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#s-form",
+   "url": "chapters/chapter-3-lesson.html#s-form", "page": 62,
    "label": "صحيفة الاستخدام"
   }
  },
@@ -501,7 +501,7 @@ const CH3_POOL = [
   "answer": true,
   "explanation": "صح، للفروق بالخصائص الجسمية والعقلية والانفعالية والشخصية.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#dd-history",
+   "url": "chapters/chapter-3-lesson.html#dd-history", "page": 64,
    "label": "تاريخ الفروق"
   }
  },
@@ -512,7 +512,7 @@ const CH3_POOL = [
   "answer": false,
   "explanation": "خطأ (سؤال من أسئلة المقرر). كمي وكيفي، وجسمية وعقلية وانفعالية وشخصية.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#dd-history",
+   "url": "chapters/chapter-3-lesson.html#dd-history", "page": 64,
    "label": "تاريخ الفروق"
   },
   "book": 5
@@ -524,7 +524,7 @@ const CH3_POOL = [
   "answer": false,
   "explanation": "خطأ. موجودة كمان بين الكائنات غير الإنسانية (قادة جماعات الفيلة…).",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#dd-history",
+   "url": "chapters/chapter-3-lesson.html#dd-history", "page": 64,
    "label": "تاريخ الفروق"
   }
  },
@@ -541,7 +541,7 @@ const CH3_POOL = [
   "answerIndex": 3,
   "explanation": "الأربعة.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#dd-measure",
+   "url": "chapters/chapter-3-lesson.html#dd-measure", "page": 64,
    "label": "قياس الفروق"
   }
  },
@@ -558,7 +558,7 @@ const CH3_POOL = [
   "answerIndex": 2,
   "explanation": "الاتنين مع بعض.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#dd-measure",
+   "url": "chapters/chapter-3-lesson.html#dd-measure", "page": 64,
    "label": "قياس الفروق"
   }
  },
@@ -569,7 +569,7 @@ const CH3_POOL = [
   "answer": true,
   "explanation": "صح، لهيك منقارن بعينة التقنين.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#dd-norms",
+   "url": "chapters/chapter-3-lesson.html#dd-norms", "page": 65,
    "label": "المعايير الإحصائية"
   }
  },
@@ -580,7 +580,7 @@ const CH3_POOL = [
   "answer": false,
   "explanation": "خطأ. فروق في الدرجة وليس في الكيف.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#dd-nature",
+   "url": "chapters/chapter-3-lesson.html#dd-nature", "page": 66,
    "label": "طبيعة الفروق"
   }
  },
@@ -597,7 +597,7 @@ const CH3_POOL = [
   "answerIndex": 0,
   "explanation": "سؤال دورة.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#dd-nature",
+   "url": "chapters/chapter-3-lesson.html#dd-nature", "page": 66,
    "label": "طبيعة الفروق"
   }
  },
@@ -614,7 +614,7 @@ const CH3_POOL = [
   "answerIndex": 0,
   "explanation": "سؤال من أسئلة المقرر.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#compat-def",
+   "url": "chapters/chapter-3-lesson.html#compat-def", "page": 67,
    "label": "التوافق النفسي المهني"
   },
   "book": 9
@@ -632,7 +632,7 @@ const CH3_POOL = [
   "answerIndex": 0,
   "explanation": "أنجل.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#env",
+   "url": "chapters/chapter-3-lesson.html#env", "page": 67,
    "label": "التوافق مع البيئة"
   }
  },
@@ -643,7 +643,7 @@ const CH3_POOL = [
   "answer": true,
   "explanation": "صح (سؤال دورة).",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#freud-anx",
+   "url": "chapters/chapter-3-lesson.html#freud-anx", "page": 68,
    "label": "فرويد"
   }
  },
@@ -660,7 +660,7 @@ const CH3_POOL = [
   "answerIndex": 0,
   "explanation": "سؤال دورة.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#freud-anx",
+   "url": "chapters/chapter-3-lesson.html#freud-anx", "page": 68,
    "label": "فرويد"
   }
  },
@@ -671,7 +671,7 @@ const CH3_POOL = [
   "answer": true,
   "explanation": "صح (سؤال دورة).",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#freud-anx",
+   "url": "chapters/chapter-3-lesson.html#freud-anx", "page": 68,
    "label": "فرويد"
   }
  },
@@ -682,7 +682,7 @@ const CH3_POOL = [
   "answer": true,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#halfksni",
+   "url": "chapters/chapter-3-lesson.html#halfksni", "page": 68,
    "label": "هالفكسني"
   }
  },
@@ -699,7 +699,7 @@ const CH3_POOL = [
   "answerIndex": 0,
   "explanation": "هالفكسني.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#halfksni",
+   "url": "chapters/chapter-3-lesson.html#halfksni", "page": 68,
    "label": "هالفكسني"
   }
  },
@@ -710,7 +710,7 @@ const CH3_POOL = [
   "answer": false,
   "explanation": "خطأ. هاد كلام إلتون مايو.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#mayo-indiv",
+   "url": "chapters/chapter-3-lesson.html#mayo-indiv", "page": 68,
    "label": "إلتون مايو"
   }
  },
@@ -727,7 +727,7 @@ const CH3_POOL = [
   "answerIndex": 0,
   "explanation": "مو الفرد ولا الأسرة، بل مجموعة أسر.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#social",
+   "url": "chapters/chapter-3-lesson.html#social", "page": 68,
    "label": "التوافق الاجتماعي"
   }
  },
@@ -738,7 +738,7 @@ const CH3_POOL = [
   "answer": true,
   "explanation": "صح، من المتوقع.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#iq",
+   "url": "chapters/chapter-3-lesson.html#iq", "page": 68,
    "label": "الذكاء والتوافق"
   }
  },
@@ -749,7 +749,7 @@ const CH3_POOL = [
   "answer": false,
   "explanation": "خطأ. هاد للشخص ذي الذكاء غير الكافي.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#iq",
+   "url": "chapters/chapter-3-lesson.html#iq", "page": 68,
    "label": "الذكاء والتوافق"
   }
  },
@@ -760,7 +760,7 @@ const CH3_POOL = [
   "answer": false,
   "explanation": "خطأ. هاد الشخص الخارق الذكاء.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#iq",
+   "url": "chapters/chapter-3-lesson.html#iq", "page": 68,
    "label": "الذكاء والتوافق"
   }
  },
@@ -771,7 +771,7 @@ const CH3_POOL = [
   "answer": true,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#iq",
+   "url": "chapters/chapter-3-lesson.html#iq", "page": 69,
    "label": "الذكاء والتوافق"
   }
  },
@@ -788,7 +788,7 @@ const CH3_POOL = [
   "answerIndex": 0,
   "explanation": "شافر.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#process",
+   "url": "chapters/chapter-3-lesson.html#process", "page": 69,
    "label": "العملية التوافقية"
   }
  },
@@ -805,7 +805,7 @@ const CH3_POOL = [
   "answerIndex": 3,
   "explanation": "التلاتة. (سؤال دورة عن أعراض التوافق السيئ).",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#symptoms",
+   "url": "chapters/chapter-3-lesson.html#symptoms", "page": 70,
    "label": "أعراض سوء التوافق"
   }
  },
@@ -816,7 +816,7 @@ const CH3_POOL = [
   "answer": true,
   "explanation": "صح (سؤال من أسئلة المقرر). الأعراض ناتجة عن الإحباط.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#symptoms",
+   "url": "chapters/chapter-3-lesson.html#symptoms", "page": 70,
    "label": "أعراض سوء التوافق"
   },
   "book": 6
@@ -834,7 +834,7 @@ const CH3_POOL = [
   "answerIndex": 0,
   "explanation": "روجرز وريموند.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#self-accept",
+   "url": "chapters/chapter-3-lesson.html#self-accept", "page": 71,
    "label": "تقبل الذات"
   }
  },
@@ -845,7 +845,7 @@ const CH3_POOL = [
   "answer": true,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#self-accept",
+   "url": "chapters/chapter-3-lesson.html#self-accept", "page": 71,
    "label": "تقبل الذات"
   }
  },
@@ -856,7 +856,7 @@ const CH3_POOL = [
   "answer": false,
   "explanation": "خطأ. عام 1960 تأكد ارتباطه بهالبعد.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#self-accept",
+   "url": "chapters/chapter-3-lesson.html#self-accept", "page": 71,
    "label": "تقبل الذات"
   }
  },
@@ -867,7 +867,7 @@ const CH3_POOL = [
   "answer": false,
   "explanation": "خطأ. في دراسات لقت ارتباط سالب أو صفري أو منحني، فالعلاقة لم تتحدد بعد.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#self-accept",
+   "url": "chapters/chapter-3-lesson.html#self-accept", "page": 71,
    "label": "تقبل الذات"
   }
  },
@@ -878,7 +878,7 @@ const CH3_POOL = [
   "answer": false,
   "explanation": "خطأ. من الصعب.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#personal",
+   "url": "chapters/chapter-3-lesson.html#personal", "page": 72,
    "label": "التوافقات الشخصية"
   }
  },
@@ -889,7 +889,7 @@ const CH3_POOL = [
   "answer": false,
   "explanation": "خطأ. بالعكس: بيتوافقوا مع بعض ومع الظروف العامة، لكن بيختلفوا في ردود الفعل.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#personal",
+   "url": "chapters/chapter-3-lesson.html#personal", "page": 72,
    "label": "التوافقات الشخصية"
   }
  },
@@ -900,7 +900,7 @@ const CH3_POOL = [
   "answer": false,
   "explanation": "خطأ. العمال بيتأثروا فيها بالمنزل متل العمل.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#personal",
+   "url": "chapters/chapter-3-lesson.html#personal", "page": 72,
    "label": "التوافقات الشخصية"
   }
  },
@@ -917,7 +917,7 @@ const CH3_POOL = [
   "answerIndex": 0,
   "explanation": "السبعة: الإرجاع العدوانية والانزوائية، التقمص، النكوص والتثبيت، الكبت، التبرير، الإسقاط.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#personal",
+   "url": "chapters/chapter-3-lesson.html#personal", "page": 72,
    "label": "التوافقات الشخصية"
   }
  },
@@ -934,7 +934,7 @@ const CH3_POOL = [
   "answerIndex": 0,
   "explanation": "10% عصاب شديد و20% بحد أدنى.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#kay",
+   "url": "chapters/chapter-3-lesson.html#kay", "page": 73,
    "label": "إيمانويل كي"
   }
  },
@@ -945,7 +945,7 @@ const CH3_POOL = [
   "answer": false,
   "explanation": "خطأ (سؤال دورة). فوللر.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#page",
+   "url": "chapters/chapter-3-lesson.html#page", "page": 73,
    "label": "الصفحة النفسية"
   }
  },
@@ -962,7 +962,7 @@ const CH3_POOL = [
   "answerIndex": 3,
   "explanation": "المحتويات السبعة: المفردات، التصنيف، مهارة الأصابع، تآزر الأصابع، الوضع باليد، الاستدلال الميكانيكي، العلاقات المكانية.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#page",
+   "url": "chapters/chapter-3-lesson.html#page", "page": 73,
    "label": "الصفحة النفسية"
   }
  },
@@ -973,7 +973,7 @@ const CH3_POOL = [
   "answer": true,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#page",
+   "url": "chapters/chapter-3-lesson.html#page", "page": 73,
    "label": "الصفحة النفسية"
   }
  },
@@ -990,7 +990,7 @@ const CH3_POOL = [
   "answerIndex": 0,
   "explanation": "سؤال دورة (السبب لمراجعة المكتب): فشل مهني سابق، وغيره من الأسباب السبعة.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#page",
+   "url": "chapters/chapter-3-lesson.html#page", "page": 73,
    "label": "الصفحة النفسية"
   }
  },
@@ -1007,7 +1007,7 @@ const CH3_POOL = [
   "answerIndex": 0,
   "explanation": "سؤال دورة (كلتا الإجابتين صحيحة).",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#m-rida",
+   "url": "chapters/chapter-3-lesson.html#m-rida", "page": 74,
    "label": "الرضا والإرضاء"
   }
  },
@@ -1024,7 +1024,7 @@ const CH3_POOL = [
   "answerIndex": 0,
   "explanation": "التاني هو الرضا.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#m-rida",
+   "url": "chapters/chapter-3-lesson.html#m-rida", "page": 74,
    "label": "الرضا والإرضاء"
   }
  },
@@ -1035,7 +1035,7 @@ const CH3_POOL = [
   "answer": false,
   "explanation": "خطأ. قد تختلف باختلاف المهن.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#m-patterns",
+   "url": "chapters/chapter-3-lesson.html#m-patterns", "page": 74,
    "label": "نتائج مينيسوتا"
   }
  },
@@ -1052,7 +1052,7 @@ const CH3_POOL = [
   "answerIndex": 0,
   "explanation": "يتأثر.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#m-factors",
+   "url": "chapters/chapter-3-lesson.html#m-factors", "page": 75,
    "label": "نتائج مينيسوتا"
   }
  },
@@ -1063,7 +1063,7 @@ const CH3_POOL = [
   "answer": true,
   "explanation": "صح (سؤال من أسئلة المقرر).",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#m-factors",
+   "url": "chapters/chapter-3-lesson.html#m-factors", "page": 75,
    "label": "نتائج مينيسوتا"
   },
   "book": 7
@@ -1075,7 +1075,7 @@ const CH3_POOL = [
   "answer": true,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#m-sat",
+   "url": "chapters/chapter-3-lesson.html#m-sat", "page": 75,
    "label": "نتائج مينيسوتا"
   }
  },
@@ -1092,7 +1092,7 @@ const CH3_POOL = [
   "answerIndex": 0,
   "explanation": "ومعها الاستعدادات والقدرات، الميول، الصلاحية، استبيان التاريخ المهني.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#m-measure",
+   "url": "chapters/chapter-3-lesson.html#m-measure", "page": 75,
    "label": "نتائج مينيسوتا"
   }
  },
@@ -1109,7 +1109,7 @@ const CH3_POOL = [
   "answerIndex": 0,
   "explanation": "جارسون: العمل، المؤثرات الخارجية، عوامل الشخصية.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#garson",
+   "url": "chapters/chapter-3-lesson.html#garson", "page": 75,
    "label": "جارسون"
   }
  },
@@ -1126,7 +1126,7 @@ const CH3_POOL = [
   "answerIndex": 0,
   "explanation": "المصدرين الأساسيين.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#garson",
+   "url": "chapters/chapter-3-lesson.html#garson", "page": 75,
    "label": "جارسون"
   }
  },
@@ -1137,7 +1137,7 @@ const CH3_POOL = [
   "answer": true,
   "explanation": "صح (سؤال دورة عن عدم التوافق المهني).",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#garson",
+   "url": "chapters/chapter-3-lesson.html#garson", "page": 75,
    "label": "جارسون"
   }
  },
@@ -1154,7 +1154,7 @@ const CH3_POOL = [
   "answerIndex": 0,
   "explanation": "الجوانب الأربعة.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#factors",
+   "url": "chapters/chapter-3-lesson.html#factors", "page": 77,
    "label": "عوامل التوافق"
   }
  },
@@ -1165,7 +1165,7 @@ const CH3_POOL = [
   "answer": false,
   "explanation": "خطأ. المبالغة بقيمة الذكاء حجبت العوامل الانفعالية والاجتماعية.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#factors",
+   "url": "chapters/chapter-3-lesson.html#factors", "page": 76,
    "label": "عوامل التوافق"
   }
  },
@@ -1176,7 +1176,7 @@ const CH3_POOL = [
   "answer": false,
   "explanation": "خطأ (سؤال دورة): مادية ومعنوية.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#motiv-shift",
+   "url": "chapters/chapter-3-lesson.html#motiv-shift", "page": 77,
    "label": "التحفيز"
   }
  },
@@ -1187,7 +1187,7 @@ const CH3_POOL = [
   "answer": true,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#motiv-shift",
+   "url": "chapters/chapter-3-lesson.html#motiv-shift", "page": 77,
    "label": "التحفيز"
   }
  },
@@ -1204,7 +1204,7 @@ const CH3_POOL = [
   "answerIndex": 0,
   "explanation": "«ندفع للتحفيز».",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#motiv-shift",
+   "url": "chapters/chapter-3-lesson.html#motiv-shift", "page": 77,
    "label": "التحفيز"
   }
  },
@@ -1221,7 +1221,7 @@ const CH3_POOL = [
   "answerIndex": 0,
   "explanation": "المرحلة التالتة بالثمانينات.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#stages",
+   "url": "chapters/chapter-3-lesson.html#stages", "page": 78,
    "label": "تطور المطالبات"
   }
  },
@@ -1238,7 +1238,7 @@ const CH3_POOL = [
   "answerIndex": 0,
   "explanation": "سؤال دورة.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#ergonomics",
+   "url": "chapters/chapter-3-lesson.html#ergonomics", "page": 79,
    "label": "الإيرغونومية"
   }
  },
@@ -1255,7 +1255,7 @@ const CH3_POOL = [
   "answerIndex": 0,
   "explanation": "سؤال دورة. العمل للإنسان مو العكس.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#ergonomics",
+   "url": "chapters/chapter-3-lesson.html#ergonomics", "page": 79,
    "label": "الإيرغونومية"
   }
  },
@@ -1266,7 +1266,7 @@ const CH3_POOL = [
   "answer": true,
   "explanation": "صح (سؤال دورة).",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#ergonomics",
+   "url": "chapters/chapter-3-lesson.html#ergonomics", "page": 79,
    "label": "الإيرغونومية"
   }
  },
@@ -1283,7 +1283,7 @@ const CH3_POOL = [
   "answerIndex": 0,
   "explanation": "سؤال دورة بيسأل عن «انخفاض الإنتاج» كمؤشر. المؤشرات التلاتة: إصابات العمل ودوران اليد العاملة، سوء الجودة، انحرافات أو تدني الإنتاجية.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#socio-eco",
+   "url": "chapters/chapter-3-lesson.html#socio-eco", "page": 80,
    "label": "التحليل الاجتماعي الاقتصادي"
   }
  },
@@ -1300,7 +1300,7 @@ const CH3_POOL = [
   "answerIndex": 0,
   "explanation": "التكاليف المخفية.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#socio-eco",
+   "url": "chapters/chapter-3-lesson.html#socio-eco", "page": 80,
    "label": "التحليل الاجتماعي الاقتصادي"
   }
  },
@@ -1311,7 +1311,7 @@ const CH3_POOL = [
   "answer": true,
   "explanation": "صح، أول الإجراءات الستة.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#a-ergo",
+   "url": "chapters/chapter-3-lesson.html#a-ergo", "page": 82,
    "label": "الإجراءات"
   }
  },
@@ -1322,7 +1322,7 @@ const CH3_POOL = [
   "answer": true,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#actions",
+   "url": "chapters/chapter-3-lesson.html#actions", "page": 83,
    "label": "الإجراءات"
   }
  },
@@ -1339,7 +1339,7 @@ const CH3_POOL = [
   "answerIndex": 0,
   "explanation": "الباقي على مستوى العاملين.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#time-results",
+   "url": "chapters/chapter-3-lesson.html#time-results", "page": 83,
    "label": "نتائج تنظيم الوقت"
   }
  },
@@ -1356,7 +1356,7 @@ const CH3_POOL = [
   "answerIndex": 0,
   "explanation": "تخفيض مخاطر الأشياء التالفة على مستوى المؤسسة.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#time-results",
+   "url": "chapters/chapter-3-lesson.html#time-results", "page": 83,
    "label": "نتائج تنظيم الوقت"
   }
  },
@@ -1373,7 +1373,7 @@ const CH3_POOL = [
   "answerIndex": 0,
   "explanation": "من بنود الاختيار المناسب للعاملين جسدياً وذهنياً.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#sel-safety",
+   "url": "chapters/chapter-3-lesson.html#sel-safety", "page": 84,
    "label": "الاختيار المناسب"
   }
  },
@@ -1390,7 +1390,7 @@ const CH3_POOL = [
   "answerIndex": 0,
   "explanation": "إدارة وقت العمل.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#time-mgmt",
+   "url": "chapters/chapter-3-lesson.html#time-mgmt", "page": 85,
    "label": "إدارة وقت العمل"
   }
  },
@@ -1407,7 +1407,7 @@ const CH3_POOL = [
   "answerIndex": 0,
   "explanation": "إدارة وقت العمل.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#time-mgmt",
+   "url": "chapters/chapter-3-lesson.html#time-mgmt", "page": 85,
    "label": "إدارة وقت العمل"
   }
  },
@@ -1424,7 +1424,7 @@ const CH3_POOL = [
   "answerIndex": 0,
   "explanation": "من تشريعات الاستثمار في السلامة.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#invest",
+   "url": "chapters/chapter-3-lesson.html#invest", "page": 85,
    "label": "الاستثمار في السلامة"
   }
  },
@@ -1441,7 +1441,7 @@ const CH3_POOL = [
   "answerIndex": 0,
   "explanation": "أكتر من 50 عنصر.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#invest",
+   "url": "chapters/chapter-3-lesson.html#invest", "page": 85,
    "label": "الاستثمار في السلامة"
   }
  },
@@ -1458,7 +1458,7 @@ const CH3_POOL = [
   "answerIndex": 0,
   "explanation": "التوجيه المهني بيبلّش بالفرد وبينتهي بالعمل (أي وظيفة بتناسبو). الاختيار المهني بيبلّش بالعمل (وظيفة شاغرة) وبينتهي بالفرد.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#selection",
+   "url": "chapters/chapter-3-lesson.html#selection", "page": 62,
    "label": "الاختيار والتوجيه المهني"
   }
  }

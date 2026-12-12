@@ -145,5 +145,22 @@ const CH9_POOL = [
    "url": "chapters/chapter-9-lesson.html#results", "page": 178,
    "label": "إعلان النتائج ودور HR وأخطاء التقييم"
   }
+ },
+ {
+  "origin": "gen",
+  "type": "mcq",
+  "question": "مشرف عطى موظفة «ممتاز» بكل البنود لأنها لطيفة جداً مع الزبائن، رغم أخطائها بالتقارير. هاد خطأ:",
+  "options": [
+   "أثر الهالة",
+   "الميل للوسط",
+   "أثر الحداثة",
+   "التشدد"
+  ],
+  "answerIndex": 0,
+  "explanation": "أثر الهالة: جانب واحد بيأثر على التقدير العام. الحداثة: آخر حدث بيعلق بالذهن.",
+  "ref": {
+   "url": "chapters/chapter-9-lesson.html#results", "page": 178,
+   "label": "أخطاء التقييم"
+  }
  }
 ];

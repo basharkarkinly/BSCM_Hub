@@ -8,7 +8,7 @@ const CH7_POOL = [
   "answer": false,
   "explanation": "خطأ — هذا وصف المقابلة غير المخططة. المخططة أسئلتها معدّة مسبقًا ومطبوعة.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#interview",
+   "url": "chapters/chapter-7-lesson.html#interview", "page": 126,
    "label": "أنواع المقابلات وأخطاؤها"
   }
  },
@@ -19,7 +19,7 @@ const CH7_POOL = [
   "answer": true,
   "explanation": "صح — وهي أبرز سلبياتها.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#interview",
+   "url": "chapters/chapter-7-lesson.html#interview", "page": 126,
    "label": "أنواع المقابلات وأخطاؤها"
   }
  },
@@ -114,7 +114,7 @@ const CH7_POOL = [
   "answerIndex": 2,
   "explanation": "الموجهة بتوفر «مرونة»، أما غير المخططة «قدرًا كبيرًا من المرونة» ومعلومات متنوعة.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#interview",
+   "url": "chapters/chapter-7-lesson.html#interview", "page": 126,
    "label": "أنواع المقابلات وأخطاؤها"
   }
  },
@@ -144,6 +144,23 @@ const CH7_POOL = [
   "ref": {
    "url": "chapters/chapter-7-lesson.html#steps", "page": 129,
    "label": "خطوات الاختيار والتعيين"
+  }
+ },
+ {
+  "origin": "gen",
+  "type": "mcq",
+  "question": "مقابلة فيها أسئلة إرشادية بالنقاط الأساسية والمقابِل بيقدر يضيف أسئلة. نوعها:",
+  "options": [
+   "الموجهة",
+   "المخططة",
+   "غير المخططة",
+   "الجماعية"
+  ],
+  "answerIndex": 0,
+  "explanation": "الموجهة: أسئلة إرشادية كدليل مع إمكانية الإضافة، ومرونتها أعلى من المخططة يلي أسئلتها مطبوعة ومحددة.",
+  "ref": {
+   "url": "chapters/chapter-7-lesson.html#interview", "page": 126,
+   "label": "أنواع المقابلات"
   }
  }
 ];

@@ -627,7 +627,7 @@ const CH9_POOL = [
   "answer": true,
   "explanation": "بجدول الكتاب الحدية بتنزل لحد Q = 5 والوسطية بتضل تنزل لحد Q = 9.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#average-cost",
+   "url": "chapters/chapter-9-lesson.html#average-cost", "page": 227,
    "label": "التكاليف الوسطية والحدية"
   }
  },
@@ -903,6 +903,23 @@ const CH9_POOL = [
   "ref": {
    "url": "chapters/chapter-9-lesson.html#continuous", "page": 223,
    "label": "متغير القرار المستمر"
+  }
+ },
+ {
+  "origin": "gen",
+  "type": "mcq",
+  "question": "إيجار المحل 300,000 والتكلفة المتغيرة 600 للوحدة. التكلفة الكلية لإنتاج 500 وحدة:",
+  "options": [
+   "600,000",
+   "300,000",
+   "300,600",
+   "900,000"
+  ],
+  "answerIndex": 0,
+  "explanation": "VC = 600 × 500 = 300,000، وTC = FC + VC = 300,000 + 300,000 = 600,000.",
+  "ref": {
+   "url": "chapters/chapter-9-lesson.html#fixed-variable", "page": 202,
+   "label": "التكاليف"
   }
  }
 ];

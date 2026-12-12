@@ -448,5 +448,22 @@ const CH3_POOL = [
    "url": "chapters/chapter-3-lesson.html#budget", "page": 71,
    "label": "خيار المستهلك وقيد الميزانية"
   }
+ },
+ {
+  "origin": "gen",
+  "type": "mcq",
+  "question": "المنافع الحدية لأربع سندويشات: 10، 7، 4، 1. المنفعة الكلية بعد التالتة:",
+  "options": [
+   "21",
+   "4",
+   "17",
+   "22"
+  ],
+  "answerIndex": 0,
+  "explanation": "المنفعة الكلية = مجموع المنافع الحدية لحد الوحدة التالتة = 10 + 7 + 4 = 21.",
+  "ref": {
+   "url": "chapters/chapter-3-lesson.html#diminishing", "page": 69,
+   "label": "تناقص المنفعة الحدية"
+  }
  }
 ];

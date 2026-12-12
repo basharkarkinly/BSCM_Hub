@@ -489,7 +489,7 @@ const CH4_POOL = [
   "answerIndex": 0,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#axioms",
+   "url": "chapters/chapter-4-lesson.html#axioms", "page": 83,
    "label": "مسلّمات التفضيلات ومنحنى السواء"
   }
  },
@@ -506,7 +506,7 @@ const CH4_POOL = [
   "answerIndex": 1,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#axioms",
+   "url": "chapters/chapter-4-lesson.html#axioms", "page": 83,
    "label": "مسلّمات التفضيلات ومنحنى السواء"
   }
  },
@@ -685,7 +685,7 @@ const CH4_POOL = [
   "answer": false,
   "explanation": "معناه إنو المستهلك <b>ما بيوصل لحد الإشباع الكامل</b> والأكتر مفضّل.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#non-satiation",
+   "url": "chapters/chapter-4-lesson.html#non-satiation", "page": 103,
    "label": "عدم الإشباع الكامل وتناقص MRS"
   }
  },

@@ -14,7 +14,7 @@ const CH4_POOL = [
   ],
   "answerIndex": 0,
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#exploratory-vs-conclusive",
+   "url": "chapters/chapter-4-lesson.html#exploratory-vs-conclusive", "page": 73,
    "label": "الاستكشافي والاستنتاجي"
   }
  },
@@ -25,7 +25,7 @@ const CH4_POOL = [
   "explanation": "خطأ — يجب اتخاذ القرار بناءً على بحوث استنتاجية أيضاً بعد نتائج البحث الاستكشافي، لأن نتائجه أولية وليست نهائية.",
   "answer": false,
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#design-relations",
+   "url": "chapters/chapter-4-lesson.html#design-relations", "page": 73,
    "label": "العلاقة بين أنواع التصاميم"
   }
  },
@@ -42,7 +42,7 @@ const CH4_POOL = [
   ],
   "answerIndex": 2,
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#design-def",
+   "url": "chapters/chapter-4-lesson.html#design-def", "page": 71,
    "label": "شو هو تصميم البحث؟"
   }
  },
@@ -58,7 +58,7 @@ const CH4_POOL = [
   ],
   "answerIndex": 1,
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#design-def",
+   "url": "chapters/chapter-4-lesson.html#design-def", "page": 71,
    "label": "شو هو تصميم البحث؟"
   }
  },
@@ -75,7 +75,7 @@ const CH4_POOL = [
   ],
   "answerIndex": 3,
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#exploratory-vs-conclusive",
+   "url": "chapters/chapter-4-lesson.html#exploratory-vs-conclusive", "page": 73,
    "label": "الاستكشافي والاستنتاجي"
   }
  },
@@ -92,7 +92,7 @@ const CH4_POOL = [
   ],
   "answerIndex": 2,
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#exploratory-vs-conclusive",
+   "url": "chapters/chapter-4-lesson.html#exploratory-vs-conclusive", "page": 73,
    "label": "الاستكشافي والاستنتاجي"
   }
  },
@@ -109,7 +109,7 @@ const CH4_POOL = [
   ],
   "answerIndex": 3,
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#exploratory",
+   "url": "chapters/chapter-4-lesson.html#exploratory", "page": 73,
    "label": "البحث الاستكشافي"
   }
  },
@@ -126,7 +126,7 @@ const CH4_POOL = [
   ],
   "answerIndex": 2,
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#exploratory-vs-conclusive",
+   "url": "chapters/chapter-4-lesson.html#exploratory-vs-conclusive", "page": 73,
    "label": "الاستكشافي والاستنتاجي"
   }
  },
@@ -143,7 +143,7 @@ const CH4_POOL = [
   ],
   "answerIndex": 3,
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#exploratory-vs-conclusive",
+   "url": "chapters/chapter-4-lesson.html#exploratory-vs-conclusive", "page": 73,
    "label": "الاستكشافي والاستنتاجي"
   }
  },
@@ -160,7 +160,7 @@ const CH4_POOL = [
   ],
   "answerIndex": 1,
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#exploratory-vs-conclusive",
+   "url": "chapters/chapter-4-lesson.html#exploratory-vs-conclusive", "page": 73,
    "label": "الاستكشافي والاستنتاجي"
   }
  },
@@ -177,7 +177,7 @@ const CH4_POOL = [
   ],
   "answerIndex": 0,
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#exploratory",
+   "url": "chapters/chapter-4-lesson.html#exploratory", "page": 73,
    "label": "البحث الاستكشافي"
   }
  },
@@ -194,7 +194,7 @@ const CH4_POOL = [
   ],
   "answerIndex": 2,
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#descriptive",
+   "url": "chapters/chapter-4-lesson.html#descriptive", "page": 74,
    "label": "البحث الوصفي"
   }
  },
@@ -211,7 +211,7 @@ const CH4_POOL = [
   ],
   "answerIndex": 0,
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#exploratory-vs-conclusive",
+   "url": "chapters/chapter-4-lesson.html#exploratory-vs-conclusive", "page": 73,
    "label": "الاستكشافي والاستنتاجي"
   }
  },
@@ -228,7 +228,7 @@ const CH4_POOL = [
   ],
   "answerIndex": 2,
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#design-relations",
+   "url": "chapters/chapter-4-lesson.html#design-relations", "page": 84,
    "label": "العلاقة بين أنواع التصاميم"
   }
  },
@@ -244,7 +244,7 @@ const CH4_POOL = [
   ],
   "answerIndex": 2,
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#designs-compare",
+   "url": "chapters/chapter-4-lesson.html#designs-compare", "page": 83,
    "label": "مقارنة بين التصاميم الثلاثة"
   }
  },
@@ -254,7 +254,7 @@ const CH4_POOL = [
   "answer": false,
   "explanation": "خطأ: التصنيف الرئيسي استكشافي واستنتاجي، والاستنتاجي ينقسم لوصفي وسببي.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#design-types",
+   "url": "chapters/chapter-4-lesson.html#design-types", "page": 73,
    "label": "تصنيف تصاميم البحوث"
   }
  },
@@ -264,7 +264,7 @@ const CH4_POOL = [
   "answer": true,
   "explanation": "صحيح.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#design-relations",
+   "url": "chapters/chapter-4-lesson.html#design-relations", "page": 84,
    "label": "العلاقة بين أنواع التصاميم"
   }
  },
@@ -274,7 +274,7 @@ const CH4_POOL = [
   "answer": false,
   "explanation": "خطأ: هذا التصميم المستمر. المقطعي يعطي لمحة بفترة محددة.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#cross-vs-long",
+   "url": "chapters/chapter-4-lesson.html#cross-vs-long", "page": 76,
    "label": "المقطعي والمستمر"
   }
  },
@@ -284,7 +284,7 @@ const CH4_POOL = [
   "answer": true,
   "explanation": "صحيح.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#exploratory",
+   "url": "chapters/chapter-4-lesson.html#exploratory", "page": 74,
    "label": "البحث الاستكشافي"
   }
  },
@@ -294,7 +294,7 @@ const CH4_POOL = [
   "answer": false,
   "explanation": "خطأ: بتحدد الارتباطات فقط، والسببية بتحتاج تصميماً سببياً.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#causal",
+   "url": "chapters/chapter-4-lesson.html#causal", "page": 80,
    "label": "البحوث السببية"
   }
  },
@@ -304,7 +304,7 @@ const CH4_POOL = [
   "answer": false,
   "explanation": "خطأ: هذا من متطلبات البحوث السببية.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#causal",
+   "url": "chapters/chapter-4-lesson.html#causal", "page": 80,
    "label": "البحوث السببية"
   }
  },
@@ -320,7 +320,7 @@ const CH4_POOL = [
   "answerIndex": 3,
   "explanation": "التصميم بيجي بعد تحديد المشكلة ووضع المنهج.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#design-def",
+   "url": "chapters/chapter-4-lesson.html#design-def", "page": 71,
    "label": "شو هو تصميم البحث؟"
   }
  },
@@ -336,7 +336,7 @@ const CH4_POOL = [
   "answerIndex": 3,
   "explanation": "تطوير الفرضيات من الخطوة الثانية.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#design-def",
+   "url": "chapters/chapter-4-lesson.html#design-def", "page": 89,
    "label": "شو هو تصميم البحث؟"
   }
  },
@@ -352,7 +352,7 @@ const CH4_POOL = [
   "answerIndex": 3,
   "explanation": "تحديد السبب بدقة هو من مهام البحث السببي.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#exploratory",
+   "url": "chapters/chapter-4-lesson.html#exploratory", "page": 89,
    "label": "البحث الاستكشافي"
   }
  },
@@ -368,7 +368,7 @@ const CH4_POOL = [
   "answerIndex": 1,
   "explanation": "تحديد المتغيرات والعلاقات من أهداف الاستكشافي.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#exploratory",
+   "url": "chapters/chapter-4-lesson.html#exploratory", "page": 89,
    "label": "البحث الاستكشافي"
   }
  },
@@ -379,7 +379,7 @@ const CH4_POOL = [
   "answer": false,
   "explanation": "خطأ: العكس صحيح: الاستكشافي نتائجه أولية والاستنتاجي نهائية.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#exploratory-vs-conclusive",
+   "url": "chapters/chapter-4-lesson.html#exploratory-vs-conclusive", "page": 73,
    "label": "الاستكشافي والاستنتاجي"
   }
  },
@@ -390,7 +390,7 @@ const CH4_POOL = [
   "answer": false,
   "explanation": "خطأ: التحليل كمي، والنوعي للاستكشافي.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#exploratory-vs-conclusive",
+   "url": "chapters/chapter-4-lesson.html#exploratory-vs-conclusive", "page": 73,
    "label": "الاستكشافي والاستنتاجي"
   }
  },
@@ -407,7 +407,7 @@ const CH4_POOL = [
   "answerIndex": 1,
   "explanation": "نوع استنتاجي هدفه وصف شيء ما.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#descriptive",
+   "url": "chapters/chapter-4-lesson.html#descriptive", "page": 74,
    "label": "البحث الوصفي"
   }
  },
@@ -424,7 +424,7 @@ const CH4_POOL = [
   "answerIndex": 0,
   "explanation": "من استخداماتها تقدير نسب السلوك ووصف خصائص المجموعات.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#descriptive",
+   "url": "chapters/chapter-4-lesson.html#descriptive", "page": 74,
    "label": "البحث الوصفي"
   }
  },
@@ -441,7 +441,7 @@ const CH4_POOL = [
   "answerIndex": 0,
   "explanation": "المفرد: عينة واحدة. المتعدد: عينتان أو أكثر.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#cross-vs-long",
+   "url": "chapters/chapter-4-lesson.html#cross-vs-long", "page": 75,
    "label": "المقطعي والمستمر"
   }
  },
@@ -458,7 +458,7 @@ const CH4_POOL = [
   "answerIndex": 2,
   "explanation": "التغير عبر الوقت يتطلب عينة ثابتة تُقاس مراراً.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#cross-vs-long",
+   "url": "chapters/chapter-4-lesson.html#cross-vs-long", "page": 76,
    "label": "المقطعي والمستمر"
   }
  },
@@ -469,7 +469,7 @@ const CH4_POOL = [
   "answer": false,
   "explanation": "خطأ: المستمر هو الأفضل بفحص التغيرات والدقة؛ المقطعي أفضل بتمثيل المجتمع.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#cross-vs-long",
+   "url": "chapters/chapter-4-lesson.html#cross-vs-long", "page": 77,
    "label": "المقطعي والمستمر"
   }
  },
@@ -480,7 +480,7 @@ const CH4_POOL = [
   "answer": true,
   "explanation": "صحيح: هاتان ميزتان للمقطعي.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#cross-vs-long",
+   "url": "chapters/chapter-4-lesson.html#cross-vs-long", "page": 76,
    "label": "المقطعي والمستمر"
   }
  },
@@ -497,7 +497,7 @@ const CH4_POOL = [
   "answerIndex": 1,
   "explanation": "السببي بيتطلب تحكماً بالمتغيرات المسببة وهذا تجريبي.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#designs-compare",
+   "url": "chapters/chapter-4-lesson.html#designs-compare", "page": 83,
    "label": "مقارنة بين التصاميم الثلاثة"
   }
  },
@@ -508,7 +508,7 @@ const CH4_POOL = [
   "answer": true,
   "explanation": "صحيح.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#design-relations",
+   "url": "chapters/chapter-4-lesson.html#design-relations", "page": 84,
    "label": "العلاقة بين أنواع التصاميم"
   }
  },
@@ -519,7 +519,7 @@ const CH4_POOL = [
   "answer": false,
   "explanation": "خطأ: قد يبدأ بوصفي أو تجريبي كاستبيانات رضا الموظفين الدورية.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#design-relations",
+   "url": "chapters/chapter-4-lesson.html#design-relations", "page": 84,
    "label": "العلاقة بين أنواع التصاميم"
   }
  },
@@ -536,7 +536,7 @@ const CH4_POOL = [
   "answerIndex": 3,
   "explanation": "بعض الاستبيانات الدورية لا تبدأ ببحث استكشافي.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#design-relations",
+   "url": "chapters/chapter-4-lesson.html#design-relations", "page": 84,
    "label": "العلاقة بين أنواع التصاميم"
   }
  },
@@ -546,7 +546,7 @@ const CH4_POOL = [
   "explanation": "صحيح: نتائج البحث الاستنتاجي نهائية وتُستخدم كمدخلات للقرار.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#design-types",
+   "url": "chapters/chapter-4-lesson.html#design-types", "page": 73,
    "label": "أنواع تصميم البحث"
   }
  },
@@ -556,7 +556,7 @@ const CH4_POOL = [
   "explanation": "خطأ: هذا هو البحث الاستنتاجي؛ الاستكشافي يقدّم رؤى أولية وفهماً للمشكلة.",
   "answer": false,
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#design-types",
+   "url": "chapters/chapter-4-lesson.html#design-types", "page": 73,
    "label": "أنواع تصميم البحث"
   }
  }

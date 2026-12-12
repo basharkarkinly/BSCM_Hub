@@ -8,7 +8,7 @@ const CH7_POOL = [
   "answer": true,
   "explanation": "صح ✔️",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#interface",
+   "url": "chapters/chapter-7-lesson.html#interface", "page": 147,
    "label": "واجهة PowerPoint والعناصر النائبة"
   }
  },
@@ -25,7 +25,7 @@ const CH7_POOL = [
   "answerIndex": 1,
   "explanation": "Thumbnails.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#interface",
+   "url": "chapters/chapter-7-lesson.html#interface", "page": 149,
    "label": "واجهة PowerPoint والعناصر النائبة"
   }
  },
@@ -42,7 +42,7 @@ const CH7_POOL = [
   "answerIndex": 1,
   "explanation": "العناصر النائبة Placeholders.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#interface",
+   "url": "chapters/chapter-7-lesson.html#interface", "page": 149,
    "label": "واجهة PowerPoint والعناصر النائبة"
   }
  },
@@ -53,7 +53,7 @@ const CH7_POOL = [
   "answer": true,
   "explanation": "صح ✔️ — جزء الملاحظات للعارض بس.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#interface",
+   "url": "chapters/chapter-7-lesson.html#interface", "page": 149,
    "label": "واجهة PowerPoint والعناصر النائبة"
   }
  },
@@ -69,7 +69,7 @@ const CH7_POOL = [
   ],
   "explanation": "Presentation = مجموعة شرائح Slides.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#interface",
+   "url": "chapters/chapter-7-lesson.html#interface", "page": 150,
    "label": "واجهة PowerPoint والعناصر النائبة"
   }
  },
@@ -80,7 +80,7 @@ const CH7_POOL = [
   "answer": false,
   "explanation": "خطأ — <b>Ctrl + N</b> لعرض جديد فارغ. Ctrl + O لفتح عرض موجود.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#files",
+   "url": "chapters/chapter-7-lesson.html#files", "page": 150,
    "label": "إنشاء العروض وحفظها وإغلاقها"
   }
  },
@@ -91,7 +91,7 @@ const CH7_POOL = [
   "answer": true,
   "explanation": "صح ✔️",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#files",
+   "url": "chapters/chapter-7-lesson.html#files", "page": 152,
    "label": "إنشاء العروض وحفظها وإغلاقها"
   }
  },
@@ -102,7 +102,7 @@ const CH7_POOL = [
   "answer": true,
   "explanation": "صح ✔️",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#files",
+   "url": "chapters/chapter-7-lesson.html#files", "page": 151,
    "label": "إنشاء العروض وحفظها وإغلاقها"
   }
  },
@@ -113,7 +113,7 @@ const CH7_POOL = [
   "answer": false,
   "explanation": "خطأ — من علامة التبويب <b>File</b> ← Save.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#files",
+   "url": "chapters/chapter-7-lesson.html#files", "page": 151,
    "label": "إنشاء العروض وحفظها وإغلاقها"
   }
  },
@@ -124,7 +124,7 @@ const CH7_POOL = [
   "answer": true,
   "explanation": "صح ✔️ — أو Ctrl + S.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#files",
+   "url": "chapters/chapter-7-lesson.html#files", "page": 151,
    "label": "إنشاء العروض وحفظها وإغلاقها"
   }
  },
@@ -135,7 +135,7 @@ const CH7_POOL = [
   "answer": true,
   "explanation": "صح ✔️",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#files",
+   "url": "chapters/chapter-7-lesson.html#files", "page": 152,
    "label": "إنشاء العروض وحفظها وإغلاقها"
   }
  },
@@ -152,7 +152,7 @@ const CH7_POOL = [
   "answerIndex": 1,
   "explanation": "Template.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#files",
+   "url": "chapters/chapter-7-lesson.html#files", "page": 150,
    "label": "إنشاء العروض وحفظها وإغلاقها"
   }
  },
@@ -163,7 +163,7 @@ const CH7_POOL = [
   "answer": false,
   "explanation": "خطأ — <b>Ctrl + M</b>. (Ctrl + N لعرض تقديمي جديد.)",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#slides",
+   "url": "chapters/chapter-7-lesson.html#slides", "page": 153,
    "label": "إدراج الشرائح وتخطيطها وتحديدها"
   }
  },
@@ -180,7 +180,7 @@ const CH7_POOL = [
   "answerIndex": 1,
   "explanation": "Ctrl + M.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#slides",
+   "url": "chapters/chapter-7-lesson.html#slides", "page": 153,
    "label": "إدراج الشرائح وتخطيطها وتحديدها"
   }
  },
@@ -191,7 +191,7 @@ const CH7_POOL = [
   "answer": true,
   "explanation": "صح ✔️",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#slides",
+   "url": "chapters/chapter-7-lesson.html#slides", "page": 153,
    "label": "إدراج الشرائح وتخطيطها وتحديدها"
   }
  },
@@ -202,7 +202,7 @@ const CH7_POOL = [
   "answer": false,
   "explanation": "خطأ — <b>بيسمح</b>: Home ← Slides ← Layout.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#slides",
+   "url": "chapters/chapter-7-lesson.html#slides", "page": 153,
    "label": "إدراج الشرائح وتخطيطها وتحديدها"
   }
  },
@@ -213,7 +213,7 @@ const CH7_POOL = [
   "answer": true,
   "explanation": "صح ✔️ — أو زر يمين ← Delete Slide.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#slides",
+   "url": "chapters/chapter-7-lesson.html#slides", "page": 156,
    "label": "إدراج الشرائح وتخطيطها وتحديدها"
   }
  },
@@ -230,7 +230,7 @@ const CH7_POOL = [
   "answerIndex": 1,
   "explanation": "Ctrl للمتباعدة، Shift للمتجاورة.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#slides",
+   "url": "chapters/chapter-7-lesson.html#slides", "page": 156,
    "label": "إدراج الشرائح وتخطيطها وتحديدها"
   }
  },
@@ -241,7 +241,7 @@ const CH7_POOL = [
   "answer": false,
   "explanation": "خطأ — هاد <b>العرض العادي Normal</b>.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#views",
+   "url": "chapters/chapter-7-lesson.html#views", "page": 154,
    "label": "طرق استعراض العرض التقديمي"
   }
  },
@@ -252,7 +252,7 @@ const CH7_POOL = [
   "answer": true,
   "explanation": "صح ✔️",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#views",
+   "url": "chapters/chapter-7-lesson.html#views", "page": 154,
    "label": "طرق استعراض العرض التقديمي"
   }
  },
@@ -263,7 +263,7 @@ const CH7_POOL = [
   "answer": true,
   "explanation": "صح ✔️",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#views",
+   "url": "chapters/chapter-7-lesson.html#views", "page": 154,
    "label": "طرق استعراض العرض التقديمي"
   }
  },
@@ -274,7 +274,7 @@ const CH7_POOL = [
   "answer": false,
   "explanation": "خطأ — هاد <b>صفحة الملاحظات Notes Page</b>.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#views",
+   "url": "chapters/chapter-7-lesson.html#views", "page": 154,
    "label": "طرق استعراض العرض التقديمي"
   }
  },
@@ -285,7 +285,7 @@ const CH7_POOL = [
   "answer": true,
   "explanation": "صح ✔️",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#views",
+   "url": "chapters/chapter-7-lesson.html#views", "page": 154,
    "label": "طرق استعراض العرض التقديمي"
   }
  },
@@ -296,7 +296,7 @@ const CH7_POOL = [
   "answer": false,
   "explanation": "خطأ — <b>يمكننا</b>، أو من View ← Views.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#views",
+   "url": "chapters/chapter-7-lesson.html#views", "page": 158,
    "label": "طرق استعراض العرض التقديمي"
   }
  },
@@ -314,7 +314,7 @@ const CH7_POOL = [
   "answerIndex": 0,
   "explanation": "Slide Sorter.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#views",
+   "url": "chapters/chapter-7-lesson.html#views", "page": 154,
    "label": "طرق استعراض العرض التقديمي"
   }
  },
@@ -332,7 +332,7 @@ const CH7_POOL = [
   "answerIndex": 3,
   "explanation": "Normal.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#views",
+   "url": "chapters/chapter-7-lesson.html#views", "page": 154,
    "label": "طرق استعراض العرض التقديمي"
   }
  },
@@ -350,7 +350,7 @@ const CH7_POOL = [
   "answerIndex": 4,
   "explanation": "Outline View.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#views",
+   "url": "chapters/chapter-7-lesson.html#views", "page": 154,
    "label": "طرق استعراض العرض التقديمي"
   }
  },
@@ -368,7 +368,7 @@ const CH7_POOL = [
   "answerIndex": 2,
   "explanation": "Reading View.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#views",
+   "url": "chapters/chapter-7-lesson.html#views", "page": 154,
    "label": "طرق استعراض العرض التقديمي"
   }
  },
@@ -384,7 +384,7 @@ const CH7_POOL = [
   "answerIndex": 1,
   "explanation": "Notes Page.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#views",
+   "url": "chapters/chapter-7-lesson.html#views", "page": 154,
    "label": "طرق استعراض العرض التقديمي"
   }
  },
@@ -395,7 +395,7 @@ const CH7_POOL = [
   "answer": true,
   "explanation": "صح ✔️",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#format",
+   "url": "chapters/chapter-7-lesson.html#format", "page": 157,
    "label": "السمات والخلفية والملاحظات والرأس والتذييل"
   }
  },
@@ -406,7 +406,7 @@ const CH7_POOL = [
   "answer": false,
   "explanation": "خطأ — من <b>Design</b> ← Themes.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#format",
+   "url": "chapters/chapter-7-lesson.html#format", "page": 157,
    "label": "السمات والخلفية والملاحظات والرأس والتذييل"
   }
  },
@@ -423,7 +423,7 @@ const CH7_POOL = [
   "answerIndex": 1,
   "explanation": "Design ← Themes.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#format",
+   "url": "chapters/chapter-7-lesson.html#format", "page": 157,
    "label": "السمات والخلفية والملاحظات والرأس والتذييل"
   }
  },
@@ -434,7 +434,7 @@ const CH7_POOL = [
   "answer": true,
   "explanation": "صح ✔️ — ولشريحة معينة: زر يمين عالسمة ← Apply to Selected Slides.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#format",
+   "url": "chapters/chapter-7-lesson.html#format", "page": 157,
    "label": "السمات والخلفية والملاحظات والرأس والتذييل"
   }
  },
@@ -445,7 +445,7 @@ const CH7_POOL = [
   "answer": false,
   "explanation": "خطأ — من علامة التبويب <b>View</b>.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#format",
+   "url": "chapters/chapter-7-lesson.html#format", "page": 158,
    "label": "السمات والخلفية والملاحظات والرأس والتذييل"
   }
  },
@@ -462,7 +462,7 @@ const CH7_POOL = [
   "answerIndex": 2,
   "explanation": "View (أو سهم Notes بشريط الحالة).",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#format",
+   "url": "chapters/chapter-7-lesson.html#format", "page": 158,
    "label": "السمات والخلفية والملاحظات والرأس والتذييل"
   }
  },
@@ -479,7 +479,7 @@ const CH7_POOL = [
   "answerIndex": 0,
   "explanation": "Insert ← Text ← Header and Footer.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#format",
+   "url": "chapters/chapter-7-lesson.html#format", "page": 158,
    "label": "السمات والخلفية والملاحظات والرأس والتذييل"
   }
  },
@@ -496,7 +496,7 @@ const CH7_POOL = [
   "answerIndex": 1,
   "explanation": "Format Background ← Fill ← Apply to All.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#format",
+   "url": "chapters/chapter-7-lesson.html#format", "page": 158,
    "label": "السمات والخلفية والملاحظات والرأس والتذييل"
   }
  },
@@ -510,7 +510,7 @@ const CH7_POOL = [
   ],
   "explanation": "Apply to All، و Apply للشريحة الحالية بس.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#format",
+   "url": "chapters/chapter-7-lesson.html#format", "page": 158,
    "label": "السمات والخلفية والملاحظات والرأس والتذييل"
   }
  },
@@ -521,7 +521,7 @@ const CH7_POOL = [
   "answer": true,
   "explanation": "صح ✔️",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#show",
+   "url": "chapters/chapter-7-lesson.html#show", "page": 160,
    "label": "تقديم العرض والتنقل وإنهاؤه"
   }
  },
@@ -535,7 +535,7 @@ const CH7_POOL = [
   "answerIndex": 1,
   "explanation": "Shift + F5 من الحالية، و F5 من البداية.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#show",
+   "url": "chapters/chapter-7-lesson.html#show", "page": 160,
    "label": "تقديم العرض والتنقل وإنهاؤه"
   }
  },
@@ -546,7 +546,7 @@ const CH7_POOL = [
   "answer": true,
   "explanation": "صح ✔️",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#show",
+   "url": "chapters/chapter-7-lesson.html#show", "page": 160,
    "label": "تقديم العرض والتنقل وإنهاؤه"
   }
  },
@@ -557,7 +557,7 @@ const CH7_POOL = [
   "answer": false,
   "explanation": "خطأ — <b>Esc</b>، أو زر يمين ← End Show.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#show",
+   "url": "chapters/chapter-7-lesson.html#show", "page": 160,
    "label": "تقديم العرض والتنقل وإنهاؤه"
   }
  },
@@ -575,7 +575,7 @@ const CH7_POOL = [
   "answerIndex": 4,
   "explanation": "كلها بترجعك للسابقة.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#show",
+   "url": "chapters/chapter-7-lesson.html#show", "page": 162,
    "label": "تقديم العرض والتنقل وإنهاؤه"
   }
  },
@@ -592,7 +592,7 @@ const CH7_POOL = [
   "answerIndex": 3,
   "explanation": "Space · Page Down · سهم يمين · سهم تحت · Enter · N.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#show",
+   "url": "chapters/chapter-7-lesson.html#show", "page": 161,
    "label": "تقديم العرض والتنقل وإنهاؤه"
   }
  },
@@ -609,7 +609,7 @@ const CH7_POOL = [
   "answerIndex": 2,
   "explanation": "Go to Slide.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#show",
+   "url": "chapters/chapter-7-lesson.html#show", "page": 161,
    "label": "تقديم العرض والتنقل وإنهاؤه"
   }
  },
@@ -620,7 +620,7 @@ const CH7_POOL = [
   "answer": true,
   "explanation": "صح ✔️ — Transitions.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#effects",
+   "url": "chapters/chapter-7-lesson.html#effects", "page": 162,
    "label": "تأثيرات الانتقال والحركة والطباعة"
   }
  },
@@ -631,7 +631,7 @@ const CH7_POOL = [
   "answer": true,
   "explanation": "صح ✔️",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#effects",
+   "url": "chapters/chapter-7-lesson.html#effects", "page": 163,
    "label": "تأثيرات الانتقال والحركة والطباعة"
   }
  },
@@ -642,7 +642,7 @@ const CH7_POOL = [
   "answer": true,
   "explanation": "صح ✔️",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#effects",
+   "url": "chapters/chapter-7-lesson.html#effects", "page": 163,
    "label": "تأثيرات الانتقال والحركة والطباعة"
   }
  },
@@ -662,7 +662,7 @@ const CH7_POOL = [
   "answerIndex": 6,
   "explanation": "كلها موجودة: Animation · Duration · Start · Delay · Move Earlier/Later · None.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#effects",
+   "url": "chapters/chapter-7-lesson.html#effects", "page": 165,
    "label": "تأثيرات الانتقال والحركة والطباعة"
   }
  },
@@ -679,7 +679,7 @@ const CH7_POOL = [
   "answerIndex": 1,
   "explanation": "Apply to All من مجموعة Timing.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#effects",
+   "url": "chapters/chapter-7-lesson.html#effects", "page": 162,
    "label": "تأثيرات الانتقال والحركة والطباعة"
   }
  },
@@ -696,7 +696,7 @@ const CH7_POOL = [
   "answerIndex": 0,
   "explanation": "None.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#effects",
+   "url": "chapters/chapter-7-lesson.html#effects", "page": 163,
    "label": "تأثيرات الانتقال والحركة والطباعة"
   }
  },
@@ -713,7 +713,7 @@ const CH7_POOL = [
   "answerIndex": 3,
   "explanation": "الشرائح، صفحات الملاحظات، النشرات.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#effects",
+   "url": "chapters/chapter-7-lesson.html#effects", "page": 166,
    "label": "تأثيرات الانتقال والحركة والطباعة"
   }
  },
@@ -724,7 +724,7 @@ const CH7_POOL = [
   "answer": false,
   "explanation": "خطأ — الحركة على الكائن هي <b>Animation</b>. الانتقال Transition بين الشرائح.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#effects",
+   "url": "chapters/chapter-7-lesson.html#effects", "page": 163,
    "label": "تأثيرات الانتقال والحركة والطباعة"
   }
  },
@@ -734,7 +734,7 @@ const CH7_POOL = [
   "explanation": "صح: فيك تطبّق الخلفية على الشريحة الحالية بس أو على كل الشرائح.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#format",
+   "url": "chapters/chapter-7-lesson.html#format", "page": 158,
    "label": "تنسيق العرض"
   }
  },
@@ -744,7 +744,7 @@ const CH7_POOL = [
   "explanation": "خطأ: بدء العرض من أول شريحة F5، ومن الشريحة الحالية Shift + F5.",
   "answer": false,
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#show",
+   "url": "chapters/chapter-7-lesson.html#show", "page": 160,
    "label": "عرض الشرائح"
   }
  },
@@ -754,7 +754,7 @@ const CH7_POOL = [
   "explanation": "صح.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#slides",
+   "url": "chapters/chapter-7-lesson.html#slides", "page": 157,
    "label": "التعامل مع الشرائح"
   }
  },
@@ -764,7 +764,7 @@ const CH7_POOL = [
   "explanation": "خطأ: النسخ Ctrl + C.",
   "answer": false,
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#slides",
+   "url": "chapters/chapter-7-lesson.html#slides", "page": 156,
    "label": "التعامل مع الشرائح"
   }
  },
@@ -780,7 +780,7 @@ const CH7_POOL = [
   ],
   "answerIndex": 1,
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#format",
+   "url": "chapters/chapter-7-lesson.html#format", "page": 157,
    "label": "تنسيق العرض"
   }
  },
@@ -796,7 +796,7 @@ const CH7_POOL = [
   ],
   "answerIndex": 3,
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#slides",
+   "url": "chapters/chapter-7-lesson.html#slides", "page": 158,
    "label": "التعامل مع الشرائح"
   }
  }

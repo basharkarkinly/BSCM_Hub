@@ -8,7 +8,7 @@ const CH5_POOL = [
   "answer": false,
   "explanation": "خطأ: يجب جذب انتباه الجمهور لشخصيتك لا لملابسك، مع مراعاة الملابس والمظهر.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#planning",
+   "url": "chapters/chapter-5-lesson.html#planning", "page": 151,
    "label": "تخطيط العرض"
   }
  },
@@ -19,7 +19,7 @@ const CH5_POOL = [
   "answer": true,
   "explanation": "صحيح، لكن بخطوة أو خطوتين دون تجمّد أو تمشٍّ مستمر.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#qn-5-1",
+   "url": "chapters/chapter-5-lesson.html#qn-5-1", "page": 158,
    "label": "تقديم العرض"
   }
  },
@@ -30,7 +30,7 @@ const CH5_POOL = [
   "answer": false,
   "explanation": "خطأ: تحديد الأهداف هو الخطوة الأولى في تخطيط العرض.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#planning",
+   "url": "chapters/chapter-5-lesson.html#planning", "page": 151,
    "label": "تخطيط العرض"
   }
  },
@@ -41,7 +41,7 @@ const CH5_POOL = [
   "answer": true,
   "explanation": "صحيح.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#anxiety",
+   "url": "chapters/chapter-5-lesson.html#anxiety", "page": 151,
    "label": "السيطرة على القلق"
   }
  },
@@ -52,7 +52,7 @@ const CH5_POOL = [
   "answer": false,
   "explanation": "خطأ: رواية الفكاهات من طرق جذب الانتباه بشرط ربطها بالموضوع وتجنب السخرية والتعصب.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#planning",
+   "url": "chapters/chapter-5-lesson.html#planning", "page": 153,
    "label": "تخطيط العرض"
   }
  },
@@ -63,7 +63,7 @@ const CH5_POOL = [
   "answer": false,
   "explanation": "خطأ: استخدم المؤشر على الشاشة وليس على جهاز العرض العلوي.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#pointer",
+   "url": "chapters/chapter-5-lesson.html#pointer", "page": 155,
    "label": "استخدام المؤشر"
   }
  },
@@ -107,7 +107,7 @@ const CH5_POOL = [
   "answer": true,
   "explanation": "صحيح، وغيابه من الثالوث الخطر.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#delivery",
+   "url": "chapters/chapter-5-lesson.html#delivery", "page": 158,
    "label": "تقديم العرض"
   }
  },
@@ -135,7 +135,7 @@ const CH5_POOL = [
   "answerIndex": 1,
   "explanation": "إلقاء النكت ليس من وسائل السيطرة على القلق.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#anxiety",
+   "url": "chapters/chapter-5-lesson.html#anxiety", "page": 149,
    "label": "السيطرة على القلق"
   }
  },
@@ -152,7 +152,7 @@ const CH5_POOL = [
   "answerIndex": 3,
   "explanation": "«عرض الخطوة القادمة» ليس من مهارات تخطيط العرض.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#planning",
+   "url": "chapters/chapter-5-lesson.html#planning", "page": 151,
    "label": "تخطيط العرض"
   }
  },
@@ -186,7 +186,7 @@ const CH5_POOL = [
   "answerIndex": 3,
   "explanation": "لا تحرّك المؤشر بحركات استعراضية؛ هو للإشارة البصرية السريعة.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#pointer",
+   "url": "chapters/chapter-5-lesson.html#pointer", "page": 155,
    "label": "استخدام المؤشر"
   }
  },
@@ -203,7 +203,7 @@ const CH5_POOL = [
   "answerIndex": 2,
   "explanation": "الثالوث الخطر: التصلب والرتابة وغياب الاتصال البصري؛ أما الإلمام بالموضوع فمن عوامل النجاح.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#danger-trio",
+   "url": "chapters/chapter-5-lesson.html#danger-trio", "page": 158,
    "label": "الثالوث الخطر"
   }
  },
@@ -220,7 +220,7 @@ const CH5_POOL = [
   "answerIndex": 1,
   "explanation": "الخاتمة الجيدة تكرار للأفكار الرئيسة وتستقر بالأذهان.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#conclusion",
+   "url": "chapters/chapter-5-lesson.html#conclusion", "page": 153,
    "label": "إعداد الخاتمة"
   }
  },
@@ -231,7 +231,7 @@ const CH5_POOL = [
   "answer": true,
   "explanation": "صحيح.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#skills-eval",
+   "url": "chapters/chapter-5-lesson.html#skills-eval", "page": 149,
    "label": "تقييم المهارات"
   }
  },
@@ -242,7 +242,7 @@ const CH5_POOL = [
   "answer": true,
   "explanation": "صحيح.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#anxiety",
+   "url": "chapters/chapter-5-lesson.html#anxiety", "page": 149,
    "label": "السيطرة على القلق"
   }
  },
@@ -253,7 +253,7 @@ const CH5_POOL = [
   "answer": true,
   "explanation": "صحيح.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#intro",
+   "url": "chapters/chapter-5-lesson.html#intro", "page": 151,
    "label": "إعداد المقدمة"
   }
  },
@@ -264,7 +264,7 @@ const CH5_POOL = [
   "answer": true,
   "explanation": "صحيح: أقل قدر ممكن من وسائل الإيضاح.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#visual-aids",
+   "url": "chapters/chapter-5-lesson.html#visual-aids", "page": 153,
    "label": "وسائل الإيضاح"
   }
  },
@@ -275,7 +275,7 @@ const CH5_POOL = [
   "answer": true,
   "explanation": "صحيح.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#visual-aids",
+   "url": "chapters/chapter-5-lesson.html#visual-aids", "page": 154,
    "label": "وسائل الإيضاح"
   }
  },
@@ -286,7 +286,7 @@ const CH5_POOL = [
   "answer": false,
   "explanation": "خطأ: تجنب توزيع النشرات أثناء العرض لكي لا يتشتت انتباه الجمهور.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#visual-aids",
+   "url": "chapters/chapter-5-lesson.html#visual-aids", "page": 155,
    "label": "وسائل الإيضاح"
   }
  },
@@ -297,7 +297,7 @@ const CH5_POOL = [
   "answer": true,
   "explanation": "صحيح.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#danger-trio",
+   "url": "chapters/chapter-5-lesson.html#danger-trio", "page": 158,
    "label": "الثالوث الخطر"
   }
  },
@@ -319,7 +319,7 @@ const CH5_POOL = [
   "answer": true,
   "explanation": "صحيح: ثم التحدث.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#improvisation",
+   "url": "chapters/chapter-5-lesson.html#improvisation", "page": 166,
    "label": "الارتجال الناجح"
   }
  },
@@ -336,7 +336,7 @@ const CH5_POOL = [
   "answerIndex": 0,
   "explanation": "الباحث يزيد ثقته بالإكثار من التحدث.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#skills-eval",
+   "url": "chapters/chapter-5-lesson.html#skills-eval", "page": 149,
    "label": "تقييم المهارات"
   }
  },
@@ -353,7 +353,7 @@ const CH5_POOL = [
   "answerIndex": 1,
   "explanation": "لوحة الأرقام: 25–35 رقماً لكل وسيلة إيضاح.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#visual-aids",
+   "url": "chapters/chapter-5-lesson.html#visual-aids", "page": 154,
    "label": "وسائل الإيضاح"
   }
  },
@@ -370,7 +370,7 @@ const CH5_POOL = [
   "answerIndex": 0,
   "explanation": "الاستعداد المسبق من عوامل النجاح.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#danger-trio",
+   "url": "chapters/chapter-5-lesson.html#danger-trio", "page": 158,
    "label": "الثالوث الخطر"
   }
  },
@@ -387,7 +387,7 @@ const CH5_POOL = [
   "answerIndex": 2,
   "explanation": "مع توجيه الكتف نحو الجمهور.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#pointer",
+   "url": "chapters/chapter-5-lesson.html#pointer", "page": 155,
    "label": "استخدام المؤشر"
   }
  },
@@ -398,7 +398,7 @@ const CH5_POOL = [
   "answer": false,
   "explanation": "خطأ: انتبه منها، فهي قد تدل على عدم ثقة المتحدث بإجابته.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#qa",
+   "url": "chapters/chapter-5-lesson.html#qa", "page": 154,
    "label": "الأسئلة والإجابة"
   }
  },
@@ -409,7 +409,7 @@ const CH5_POOL = [
   "answer": false,
   "explanation": "خطأ: التجمد في مكان واحد من الثالوث الخطر؛ تحرك خطوة أو خطوتين.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#delivery",
+   "url": "chapters/chapter-5-lesson.html#delivery", "page": 158,
    "label": "تقديم العرض"
   }
  },
@@ -420,7 +420,7 @@ const CH5_POOL = [
   "answer": false,
   "explanation": "خطأ: ضع ملاحظاتك على بطاقات بخط كبير وتجنب القراءة على الجمهور.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#preparation",
+   "url": "chapters/chapter-5-lesson.html#preparation", "page": 156,
    "label": "تحضير العرض"
   }
  },
@@ -431,7 +431,7 @@ const CH5_POOL = [
   "explanation": "صحيح حسب المقرر، ومع الجمهور الكبير قسّمه لمجموعات.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#delivery",
+   "url": "chapters/chapter-5-lesson.html#delivery", "page": 159,
    "label": "تفاصيل التقديم"
   }
  },
@@ -442,7 +442,7 @@ const CH5_POOL = [
   "explanation": "خطأ: هي إيماءات غير طبيعية تشتت انتباه الجمهور.",
   "answer": false,
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#delivery",
+   "url": "chapters/chapter-5-lesson.html#delivery", "page": 159,
    "label": "تفاصيل التقديم"
   }
  },
@@ -470,7 +470,7 @@ const CH5_POOL = [
   ],
   "answerIndex": 0,
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#visual-aids",
+   "url": "chapters/chapter-5-lesson.html#visual-aids", "page": 155,
    "label": "استخدام المؤشر"
   }
  },
@@ -481,7 +481,7 @@ const CH5_POOL = [
   "explanation": "صحيح حسب المقرر.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#visual-aids",
+   "url": "chapters/chapter-5-lesson.html#visual-aids", "page": 155,
    "label": "وسائل الإيضاح"
   }
  },
@@ -492,10 +492,10 @@ const CH5_POOL = [
   "explanation": "صحيح حسب المقرر.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#preparation",
+   "url": "chapters/chapter-5-lesson.html#preparation", "page": 156,
    "label": "تحضير العرض"
   }
  },
   /* ===== أسئلة الكتاب (آخر الفصل) ===== */
-  {book:10, "origin": "bank", "type": "mcq", "question": "اختر الإجابة الخاطئة — أهم عوامل فشل العرض التقديمي هي:", "options": ["إدراكك وإلمامك لموضوع العرض", "التصلب في المكان", "عدم وجود الاتصال البصري", "رتابة الصوت"], "answerIndex": 0, "explanation": "الإلمام بالموضوع عامل نجاح مو فشل.", "ref": {"url": "chapters/chapter-5-lesson.html#delivery", "label": "تقديم العرض"}}
+  {book:10, "origin": "bank", "type": "mcq", "question": "اختر الإجابة الخاطئة — أهم عوامل فشل العرض التقديمي هي:", "options": ["إدراكك وإلمامك لموضوع العرض", "التصلب في المكان", "عدم وجود الاتصال البصري", "رتابة الصوت"], "answerIndex": 0, "explanation": "الإلمام بالموضوع عامل نجاح مو فشل.", "ref": {"url": "chapters/chapter-5-lesson.html#delivery", "page": 158, "label": "تقديم العرض"}}
 ];

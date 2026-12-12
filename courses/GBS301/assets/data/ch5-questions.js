@@ -6,7 +6,7 @@ const CH5_POOL = [
   "answer": true,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#qn-5-0",
+   "url": "chapters/chapter-5-lesson.html#qn-5-0", "page": 88,
    "label": "نصائح تنظيم المراسلات"
   }
  },
@@ -16,7 +16,7 @@ const CH5_POOL = [
   "answer": true,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#signature",
+   "url": "chapters/chapter-5-lesson.html#signature", "page": 84,
    "label": "التوقيع والمرفقات"
   }
  },
@@ -26,7 +26,7 @@ const CH5_POOL = [
   "answer": false,
   "explanation": "لازم تتأكد إنك اخترت الشخص الصح.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#address",
+   "url": "chapters/chapter-5-lesson.html#address", "page": 82,
    "label": "عنوان البريد الإلكتروني"
   }
  },
@@ -36,7 +36,7 @@ const CH5_POOL = [
   "answer": true,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#importance",
+   "url": "chapters/chapter-5-lesson.html#importance", "page": 81,
    "label": "أهمية قواعد وأدبيات البريد"
   }
  },
@@ -46,7 +46,7 @@ const CH5_POOL = [
   "answer": true,
   "explanation": "ممكن ما تنفهم أو تبيّن عدم جدية.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#body",
+   "url": "chapters/chapter-5-lesson.html#body", "page": 83,
    "label": "محتوى الرسالة"
   }
  },
@@ -56,7 +56,7 @@ const CH5_POOL = [
   "answer": false,
   "explanation": "بريد العمل <b>مو للشؤون الشخصية</b>.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#tips",
+   "url": "chapters/chapter-5-lesson.html#tips", "page": 88,
    "label": "نصائح تنظيم المراسلات"
   }
  },
@@ -66,7 +66,7 @@ const CH5_POOL = [
   "answer": true,
   "explanation": "كثرة المواضيع بتشتت المستقبل.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#tips",
+   "url": "chapters/chapter-5-lesson.html#tips", "page": 88,
    "label": "نصائح تنظيم المراسلات"
   }
  },
@@ -76,7 +76,7 @@ const CH5_POOL = [
   "answer": false,
   "explanation": "تفادى السخرية والاستظراف.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#body",
+   "url": "chapters/chapter-5-lesson.html#body", "page": 83,
    "label": "محتوى الرسالة"
   }
  },
@@ -92,7 +92,7 @@ const CH5_POOL = [
   "answerIndex": 3,
   "explanation": "ومعهن علامات خاصة.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#security",
+   "url": "chapters/chapter-5-lesson.html#security", "page": 86,
    "label": "السرية والأمان"
   }
  },
@@ -108,7 +108,7 @@ const CH5_POOL = [
   "answerIndex": 3,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#body",
+   "url": "chapters/chapter-5-lesson.html#body", "page": 83,
    "label": "محتوى الرسالة"
   }
  },
@@ -124,7 +124,7 @@ const CH5_POOL = [
   "answerIndex": 0,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#tips",
+   "url": "chapters/chapter-5-lesson.html#tips", "page": 88,
    "label": "نصائح تنظيم المراسلات"
   }
  },
@@ -140,7 +140,7 @@ const CH5_POOL = [
   "answerIndex": 3,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#subject",
+   "url": "chapters/chapter-5-lesson.html#subject", "page": 82,
    "label": "موضوع الرسالة"
   }
  },
@@ -157,7 +157,7 @@ const CH5_POOL = [
   "answerIndex": 3,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#importance",
+   "url": "chapters/chapter-5-lesson.html#importance", "page": 81,
    "label": "أهمية قواعد وأدبيات البريد"
   }
  },
@@ -168,7 +168,7 @@ const CH5_POOL = [
   "answer": false,
   "explanation": "العناوين <b>مو حساسة</b> لحالة الأحرف وبتوصل بالحالتين.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#address",
+   "url": "chapters/chapter-5-lesson.html#address", "page": 82,
    "label": "عنوان البريد الإلكتروني"
   }
  },
@@ -179,7 +179,7 @@ const CH5_POOL = [
   "answer": false,
   "explanation": "هاد دور <b>الموضوع (عنوان الرسالة)</b>.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#subject",
+   "url": "chapters/chapter-5-lesson.html#subject", "page": 83,
    "label": "موضوع الرسالة"
   }
  },
@@ -190,7 +190,7 @@ const CH5_POOL = [
   "answer": true,
   "explanation": "أما العنوان فمو حساس.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#address",
+   "url": "chapters/chapter-5-lesson.html#address", "page": 82,
    "label": "عنوان البريد الإلكتروني"
   }
  },
@@ -201,7 +201,7 @@ const CH5_POOL = [
   "answer": true,
   "explanation": "إلغاء الاشتراك بيأكّدلهم إنو عنوانك حقيقي.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#spam",
+   "url": "chapters/chapter-5-lesson.html#spam", "page": 87,
    "label": "الرسائل المزعجة SPAM"
   }
  },
@@ -212,7 +212,7 @@ const CH5_POOL = [
   "answer": true,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#tips",
+   "url": "chapters/chapter-5-lesson.html#tips", "page": 88,
    "label": "نصائح تنظيم المراسلات"
   }
  },
@@ -223,7 +223,7 @@ const CH5_POOL = [
   "answer": false,
   "explanation": "واضح ومباشر.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#subject",
+   "url": "chapters/chapter-5-lesson.html#subject", "page": 82,
    "label": "موضوع الرسالة"
   }
  },
@@ -234,7 +234,7 @@ const CH5_POOL = [
   "answer": false,
   "explanation": "BCC للرسائل اللي <b>ما بدها</b> رد جماعي.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#tips",
+   "url": "chapters/chapter-5-lesson.html#tips", "page": 88,
    "label": "نصائح تنظيم المراسلات"
   }
  },
@@ -245,7 +245,7 @@ const CH5_POOL = [
   "answer": false,
   "explanation": "هي الرسائل <b>المزعجة</b> غير المرغوب فيها.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#spam",
+   "url": "chapters/chapter-5-lesson.html#spam", "page": 86,
    "label": "الرسائل المزعجة SPAM"
   }
  },
@@ -256,7 +256,7 @@ const CH5_POOL = [
   "answer": false,
   "explanation": "<b>مصدر الرسالة مكشوف</b> وبيتعقّب.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#security",
+   "url": "chapters/chapter-5-lesson.html#security", "page": 86,
    "label": "السرية والأمان"
   }
  },
@@ -267,7 +267,7 @@ const CH5_POOL = [
   "answer": true,
   "explanation": "عالأكتر.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#security",
+   "url": "chapters/chapter-5-lesson.html#security", "page": 86,
    "label": "السرية والأمان"
   }
  },
@@ -278,7 +278,7 @@ const CH5_POOL = [
   "answer": false,
   "explanation": "الكبيرة بتعني <b>صراخ</b>.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#body",
+   "url": "chapters/chapter-5-lesson.html#body", "page": 83,
    "label": "محتوى الرسالة"
   }
  },
@@ -289,7 +289,7 @@ const CH5_POOL = [
   "answer": true,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#subject",
+   "url": "chapters/chapter-5-lesson.html#subject", "page": 82,
    "label": "موضوع الرسالة"
   }
  },
@@ -300,7 +300,7 @@ const CH5_POOL = [
   "answer": false,
   "explanation": "كبيرة وصغيرة وعلامات وأرقام.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#security",
+   "url": "chapters/chapter-5-lesson.html#security", "page": 86,
    "label": "السرية والأمان"
   }
  },
@@ -317,7 +317,7 @@ const CH5_POOL = [
   "answerIndex": 0,
   "explanation": "والباقي ممارسات خطيرة.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#security",
+   "url": "chapters/chapter-5-lesson.html#security", "page": 85,
    "label": "السرية والأمان"
   }
  },
@@ -328,7 +328,7 @@ const CH5_POOL = [
   "answer": true,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#importance",
+   "url": "chapters/chapter-5-lesson.html#importance", "page": 81,
    "label": "أهمية قواعد وأدبيات البريد"
   }
  },
@@ -339,7 +339,7 @@ const CH5_POOL = [
   "answer": false,
   "explanation": "بتختلف: الأصدقاء غير الزملاء والعملاء والمدراء.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#importance",
+   "url": "chapters/chapter-5-lesson.html#importance", "page": 81,
    "label": "أهمية قواعد وأدبيات البريد"
   }
  },
@@ -356,7 +356,7 @@ const CH5_POOL = [
   "answerIndex": 0,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#importance",
+   "url": "chapters/chapter-5-lesson.html#importance", "page": 81,
    "label": "أهمية قواعد وأدبيات البريد"
   }
  },
@@ -373,7 +373,7 @@ const CH5_POOL = [
   "answerIndex": 0,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#address",
+   "url": "chapters/chapter-5-lesson.html#address", "page": 82,
    "label": "عنوان البريد الإلكتروني"
   }
  },
@@ -384,7 +384,7 @@ const CH5_POOL = [
   "answer": true,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#body",
+   "url": "chapters/chapter-5-lesson.html#body", "page": 83,
    "label": "محتوى الرسالة"
   }
  },
@@ -401,7 +401,7 @@ const CH5_POOL = [
   "answerIndex": 0,
   "explanation": "ممكن تكون فهمتها غلط.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#body",
+   "url": "chapters/chapter-5-lesson.html#body", "page": 83,
    "label": "محتوى الرسالة"
   }
  },
@@ -412,7 +412,7 @@ const CH5_POOL = [
   "answer": true,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#body",
+   "url": "chapters/chapter-5-lesson.html#body", "page": 84,
    "label": "محتوى الرسالة"
   }
  },
@@ -429,7 +429,7 @@ const CH5_POOL = [
   "answerIndex": 0,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#body",
+   "url": "chapters/chapter-5-lesson.html#body", "page": 83,
    "label": "محتوى الرسالة"
   }
  },
@@ -446,7 +446,7 @@ const CH5_POOL = [
   "answerIndex": 3,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#signature",
+   "url": "chapters/chapter-5-lesson.html#signature", "page": 84,
    "label": "التوقيع والمرفقات"
   }
  },
@@ -457,7 +457,7 @@ const CH5_POOL = [
   "answer": false,
   "explanation": "لازم تنفحص، ممكن تكون مصابة.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#signature",
+   "url": "chapters/chapter-5-lesson.html#signature", "page": 85,
    "label": "التوقيع والمرفقات"
   }
  },
@@ -468,7 +468,7 @@ const CH5_POOL = [
   "answer": true,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#security",
+   "url": "chapters/chapter-5-lesson.html#security", "page": 86,
    "label": "السرية والأمان"
   }
  },
@@ -479,7 +479,7 @@ const CH5_POOL = [
   "answer": false,
   "explanation": "<b>كلمة مختلفة لكل خدمة</b>.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#security",
+   "url": "chapters/chapter-5-lesson.html#security", "page": 86,
    "label": "السرية والأمان"
   }
  },
@@ -496,7 +496,7 @@ const CH5_POOL = [
   "answerIndex": 3,
   "explanation": "وهي مصنّفة كنوع من الاختراق.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#spam",
+   "url": "chapters/chapter-5-lesson.html#spam", "page": 86,
    "label": "الرسائل المزعجة SPAM"
   }
  },
@@ -513,7 +513,7 @@ const CH5_POOL = [
   "answerIndex": 0,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#spam",
+   "url": "chapters/chapter-5-lesson.html#spam", "page": 87,
    "label": "الرسائل المزعجة SPAM"
   }
  },
@@ -524,7 +524,7 @@ const CH5_POOL = [
   "answer": false,
   "explanation": "بيأكّد للمرسلين إنو عنوانك صحيح.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#spam",
+   "url": "chapters/chapter-5-lesson.html#spam", "page": 87,
    "label": "الرسائل المزعجة SPAM"
   }
  },
@@ -535,7 +535,7 @@ const CH5_POOL = [
   "answer": true,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#tips",
+   "url": "chapters/chapter-5-lesson.html#tips", "page": 88,
    "label": "نصائح تنظيم المراسلات"
   }
  },
@@ -546,7 +546,7 @@ const CH5_POOL = [
   "answer": false,
   "explanation": "امسح اللي ما رح ترجعلو ورتّب بمجلدات.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#tips",
+   "url": "chapters/chapter-5-lesson.html#tips", "page": 88,
    "label": "نصائح تنظيم المراسلات"
   }
  }

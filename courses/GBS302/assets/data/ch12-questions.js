@@ -8,7 +8,7 @@ const CH12_POOL = [
   "answer": true,
   "explanation": "صح ✔️",
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#intro",
+   "url": "chapters/chapter-12-lesson.html#intro", "page": 271,
    "label": "البريد الإلكتروني وأجزاء العنوان"
   }
  },
@@ -19,7 +19,7 @@ const CH12_POOL = [
   "answer": true,
   "explanation": "صح ✔️",
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#intro",
+   "url": "chapters/chapter-12-lesson.html#intro", "page": 271,
    "label": "البريد الإلكتروني وأجزاء العنوان"
   }
  },
@@ -30,7 +30,7 @@ const CH12_POOL = [
   "answer": false,
   "explanation": "خطأ — Provider هو <b>اسم مزود الخدمة</b> (Gmail، Yahoo). النشاط بيعبّر عنه الامتداد متل Com.",
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#intro",
+   "url": "chapters/chapter-12-lesson.html#intro", "page": 271,
    "label": "البريد الإلكتروني وأجزاء العنوان"
   }
  },
@@ -41,7 +41,7 @@ const CH12_POOL = [
   "answer": false,
   "explanation": "خطأ — Com = <b>تجاري</b> Commercial.",
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#intro",
+   "url": "chapters/chapter-12-lesson.html#intro", "page": 271,
    "label": "البريد الإلكتروني وأجزاء العنوان"
   }
  },
@@ -52,7 +52,7 @@ const CH12_POOL = [
   "answer": true,
   "explanation": "صح ✔️",
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#intro",
+   "url": "chapters/chapter-12-lesson.html#intro", "page": 271,
    "label": "البريد الإلكتروني وأجزاء العنوان"
   }
  },
@@ -63,7 +63,7 @@ const CH12_POOL = [
   "answer": false,
   "explanation": "خطأ — Gov = <b>حكومي</b>. الهيئة أو المنظمة = Org.",
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#intro",
+   "url": "chapters/chapter-12-lesson.html#intro", "page": 271,
    "label": "البريد الإلكتروني وأجزاء العنوان"
   }
  },
@@ -74,7 +74,7 @@ const CH12_POOL = [
   "answer": true,
   "explanation": "صح ✔️",
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#intro",
+   "url": "chapters/chapter-12-lesson.html#intro", "page": 271,
    "label": "البريد الإلكتروني وأجزاء العنوان"
   }
  },
@@ -90,7 +90,7 @@ const CH12_POOL = [
   "answerIndex": 1,
   "explanation": "اسم النطاق = Provider + Com.",
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#intro",
+   "url": "chapters/chapter-12-lesson.html#intro", "page": 271,
    "label": "البريد الإلكتروني وأجزاء العنوان"
   }
  },
@@ -107,7 +107,7 @@ const CH12_POOL = [
   "answerIndex": 2,
   "explanation": "Organization.",
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#intro",
+   "url": "chapters/chapter-12-lesson.html#intro", "page": 271,
    "label": "البريد الإلكتروني وأجزاء العنوان"
   }
  },
@@ -120,7 +120,7 @@ const CH12_POOL = [
   ],
   "explanation": "UserName@provider.com.",
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#intro",
+   "url": "chapters/chapter-12-lesson.html#intro", "page": 271,
    "label": "البريد الإلكتروني وأجزاء العنوان"
   }
  },
@@ -131,7 +131,7 @@ const CH12_POOL = [
   "answer": true,
   "explanation": "صح ✔️ — الخدمة مجانية مهما كان العدد والمسافة.",
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#pros",
+   "url": "chapters/chapter-12-lesson.html#pros", "page": 272,
    "label": "إيجابيات وسلبيات البريد الإلكتروني"
   }
  },
@@ -142,7 +142,7 @@ const CH12_POOL = [
   "answer": false,
   "explanation": "خطأ — الاعتماد الزائد عليه أدى لـ<b>زيادة</b> ضغط العمل.",
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#pros",
+   "url": "chapters/chapter-12-lesson.html#pros", "page": 272,
    "label": "إيجابيات وسلبيات البريد الإلكتروني"
   }
  },
@@ -152,7 +152,7 @@ const CH12_POOL = [
   "answer": false,
   "explanation": "خطأ — من سلبياته إنه <b>غير آمن</b>: ممكن حدا يعترضه.",
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#pros",
+   "url": "chapters/chapter-12-lesson.html#pros", "page": 272,
    "label": "إيجابيات وسلبيات البريد الإلكتروني"
   }
  },
@@ -163,7 +163,7 @@ const CH12_POOL = [
   "answer": false,
   "explanation": "خطأ — بتوصل <b>بغير رغبتهم</b>.",
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#pros",
+   "url": "chapters/chapter-12-lesson.html#pros", "page": 272,
    "label": "إيجابيات وسلبيات البريد الإلكتروني"
   }
  },
@@ -181,7 +181,7 @@ const CH12_POOL = [
   "answerIndex": 4,
   "explanation": "وكمان السرعة.",
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#pros",
+   "url": "chapters/chapter-12-lesson.html#pros", "page": 272,
    "label": "إيجابيات وسلبيات البريد الإلكتروني"
   }
  },
@@ -198,7 +198,7 @@ const CH12_POOL = [
   "answerIndex": 3,
   "explanation": "وكمان SPAM وزيادة ضغط العمل.",
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#pros",
+   "url": "chapters/chapter-12-lesson.html#pros", "page": 272,
    "label": "إيجابيات وسلبيات البريد الإلكتروني"
   }
  },
@@ -215,7 +215,7 @@ const CH12_POOL = [
   "answerIndex": 1,
   "explanation": "عدم ضمان الوصول.",
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#pros",
+   "url": "chapters/chapter-12-lesson.html#pros", "page": 272,
    "label": "إيجابيات وسلبيات البريد الإلكتروني"
   }
  },
@@ -226,7 +226,7 @@ const CH12_POOL = [
   "answer": true,
   "explanation": "صح ✔️ — وممكن تكون دعاية بريئة بس غير مرغوبة.",
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#security",
+   "url": "chapters/chapter-12-lesson.html#security", "page": 273,
    "label": "مسائل الحماية والأمان"
   }
  },
@@ -237,7 +237,7 @@ const CH12_POOL = [
   "answer": true,
   "explanation": "صح ✔️",
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#security",
+   "url": "chapters/chapter-12-lesson.html#security", "page": 273,
    "label": "مسائل الحماية والأمان"
   }
  },
@@ -248,7 +248,7 @@ const CH12_POOL = [
   "answer": false,
   "explanation": "خطأ — <b>بيأثر</b> سلبياً وبيعدّل طريقة عمله بلا استئذان المستخدم.",
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#security",
+   "url": "chapters/chapter-12-lesson.html#security", "page": 273,
    "label": "مسائل الحماية والأمان"
   }
  },
@@ -259,7 +259,7 @@ const CH12_POOL = [
   "answer": false,
   "explanation": "خطأ — الرد بيثبت هويتك للمرسل، فبيغرقلك بريدك بأكتر منها.",
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#security",
+   "url": "chapters/chapter-12-lesson.html#security", "page": 273,
    "label": "مسائل الحماية والأمان"
   }
  },
@@ -275,7 +275,7 @@ const CH12_POOL = [
   "answerIndex": 0,
   "explanation": "موقع يبدو حقيقي لسرقة بطاقة الائتمان والحسابات.",
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#security",
+   "url": "chapters/chapter-12-lesson.html#security", "page": 273,
    "label": "مسائل الحماية والأمان"
   }
  },
@@ -286,7 +286,7 @@ const CH12_POOL = [
   "answer": true,
   "explanation": "صح ✔️ — من منتجات Microsoft.",
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#ui",
+   "url": "chapters/chapter-12-lesson.html#ui", "page": 274,
    "label": "واجهة Outlook 2016"
   }
  },
@@ -297,7 +297,7 @@ const CH12_POOL = [
   "answer": true,
   "explanation": "صح ✔️",
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#ui",
+   "url": "chapters/chapter-12-lesson.html#ui", "page": 277,
    "label": "واجهة Outlook 2016"
   }
  },
@@ -315,7 +315,7 @@ const CH12_POOL = [
   "answerIndex": 4,
   "explanation": "كله.",
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#ui",
+   "url": "chapters/chapter-12-lesson.html#ui", "page": 275,
    "label": "واجهة Outlook 2016"
   }
  },
@@ -326,7 +326,7 @@ const CH12_POOL = [
   "answer": false,
   "explanation": "خطأ — بيظهر <b>العلامات والأوامر معاً</b>. «Show Tabs» هو اللي بيظهر العلامات بس.",
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#ui",
+   "url": "chapters/chapter-12-lesson.html#ui", "page": 275,
    "label": "واجهة Outlook 2016"
   }
  },
@@ -343,7 +343,7 @@ const CH12_POOL = [
   "answerIndex": 3,
   "explanation": "التلاتة.",
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#ui",
+   "url": "chapters/chapter-12-lesson.html#ui", "page": 275,
    "label": "واجهة Outlook 2016"
   }
  },
@@ -354,7 +354,7 @@ const CH12_POOL = [
   "answer": false,
   "explanation": "خطأ — افتراضياً <b>Send/Receive All Folders</b> و <b>Undo</b>.",
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#ui",
+   "url": "chapters/chapter-12-lesson.html#ui", "page": 277,
    "label": "واجهة Outlook 2016"
   }
  },
@@ -365,7 +365,7 @@ const CH12_POOL = [
   "answer": true,
   "explanation": "صح ✔️ — متل Respond بـHome.",
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#ui",
+   "url": "chapters/chapter-12-lesson.html#ui", "page": 277,
    "label": "واجهة Outlook 2016"
   }
  },
@@ -376,7 +376,7 @@ const CH12_POOL = [
   "answer": false,
   "explanation": "خطأ — من <b>جزء التنقل بين المجلدات</b>.",
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#ui",
+   "url": "chapters/chapter-12-lesson.html#ui", "page": 277,
    "label": "واجهة Outlook 2016"
   }
  },
@@ -387,7 +387,7 @@ const CH12_POOL = [
   "answer": false,
   "explanation": "خطأ — القراءة بـ<b>جزء القراءة Reading Pane</b>.",
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#ui",
+   "url": "chapters/chapter-12-lesson.html#ui", "page": 278,
    "label": "واجهة Outlook 2016"
   }
  },
@@ -403,7 +403,7 @@ const CH12_POOL = [
   "answerIndex": 1,
   "explanation": "Folder Navigation Pane.",
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#ui",
+   "url": "chapters/chapter-12-lesson.html#ui", "page": 277,
    "label": "واجهة Outlook 2016"
   }
  },
@@ -420,7 +420,7 @@ const CH12_POOL = [
   "answerIndex": 0,
   "explanation": "Right أو Bottom.",
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#ui",
+   "url": "chapters/chapter-12-lesson.html#ui", "page": 278,
    "label": "واجهة Outlook 2016"
   }
  },
@@ -431,7 +431,7 @@ const CH12_POOL = [
   "answer": false,
   "explanation": "خطأ — Bcc = نسخة <b>مخفية</b>. طبق الأصل = Cc.",
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#compose",
+   "url": "chapters/chapter-12-lesson.html#compose", "page": 280,
    "label": "إنشاء الرسائل وإرسالها"
   }
  },
@@ -442,7 +442,7 @@ const CH12_POOL = [
   "answer": false,
   "explanation": "خطأ — Cc = نسخة <b>طبق الأصل</b>.",
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#compose",
+   "url": "chapters/chapter-12-lesson.html#compose", "page": 280,
    "label": "إنشاء الرسائل وإرسالها"
   }
  },
@@ -453,7 +453,7 @@ const CH12_POOL = [
   "answer": true,
   "explanation": "صح ✔️",
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#compose",
+   "url": "chapters/chapter-12-lesson.html#compose", "page": 280,
    "label": "إنشاء الرسائل وإرسالها"
   }
  },
@@ -464,7 +464,7 @@ const CH12_POOL = [
   "answer": false,
   "explanation": "خطأ — <b>فاصلة منقوطة</b> ;",
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#compose",
+   "url": "chapters/chapter-12-lesson.html#compose", "page": 280,
    "label": "إنشاء الرسائل وإرسالها"
   }
  },
@@ -475,7 +475,7 @@ const CH12_POOL = [
   "answer": false,
   "explanation": "خطأ — <b>ملف أو أكتر</b>.",
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#compose",
+   "url": "chapters/chapter-12-lesson.html#compose", "page": 281,
    "label": "إنشاء الرسائل وإرسالها"
   }
  },
@@ -486,7 +486,7 @@ const CH12_POOL = [
   "answer": false,
   "explanation": "خطأ — بـAttach File بتقدر ترفق ملف أو أكتر.",
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#compose",
+   "url": "chapters/chapter-12-lesson.html#compose", "page": 281,
    "label": "إنشاء الرسائل وإرسالها"
   }
  },
@@ -497,7 +497,7 @@ const CH12_POOL = [
   "answer": true,
   "explanation": "صح ✔️ — Outlook Item.",
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#compose",
+   "url": "chapters/chapter-12-lesson.html#compose", "page": 281,
    "label": "إنشاء الرسائل وإرسالها"
   }
  },
@@ -508,7 +508,7 @@ const CH12_POOL = [
   "answer": true,
   "explanation": "صح ✔️ — Signature.",
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#compose",
+   "url": "chapters/chapter-12-lesson.html#compose", "page": 282,
    "label": "إنشاء الرسائل وإرسالها"
   }
  },
@@ -519,7 +519,7 @@ const CH12_POOL = [
   "answer": false,
   "explanation": "خطأ — إشارة التعجب الحمرا = <b>أولوية عالية</b>. المنخفضة سهم أزرق لتحت.",
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#compose",
+   "url": "chapters/chapter-12-lesson.html#compose", "page": 282,
    "label": "إنشاء الرسائل وإرسالها"
   }
  },
@@ -530,7 +530,7 @@ const CH12_POOL = [
   "answer": false,
   "explanation": "خطأ — بتنتقل لـ<b>الصادر Outbox</b>.",
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#compose",
+   "url": "chapters/chapter-12-lesson.html#compose", "page": 283,
    "label": "إنشاء الرسائل وإرسالها"
   }
  },
@@ -547,7 +547,7 @@ const CH12_POOL = [
   "answerIndex": 1,
   "explanation": "Outbox.",
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#compose",
+   "url": "chapters/chapter-12-lesson.html#compose", "page": 283,
    "label": "إنشاء الرسائل وإرسالها"
   }
  },
@@ -558,7 +558,7 @@ const CH12_POOL = [
   "answer": false,
   "explanation": "خطأ — <b>قبل الإرسال</b>: Options ← Tracking.",
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#compose",
+   "url": "chapters/chapter-12-lesson.html#compose", "page": 283,
    "label": "إنشاء الرسائل وإرسالها"
   }
  },
@@ -573,7 +573,7 @@ const CH12_POOL = [
   "answerIndex": 2,
   "explanation": "Blind Carbon Copy.",
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#compose",
+   "url": "chapters/chapter-12-lesson.html#compose", "page": 280,
    "label": "إنشاء الرسائل وإرسالها"
   }
  },
@@ -590,7 +590,7 @@ const CH12_POOL = [
   "answerIndex": 0,
   "explanation": "To.",
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#compose",
+   "url": "chapters/chapter-12-lesson.html#compose", "page": 280,
    "label": "إنشاء الرسائل وإرسالها"
   }
  },
@@ -607,7 +607,7 @@ const CH12_POOL = [
   "answerIndex": 2,
   "explanation": "المرسلة.",
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#compose",
+   "url": "chapters/chapter-12-lesson.html#compose", "page": 283,
    "label": "إنشاء الرسائل وإرسالها"
   }
  },
@@ -624,7 +624,7 @@ const CH12_POOL = [
   "answerIndex": 1,
   "explanation": "المسودات.",
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#compose",
+   "url": "chapters/chapter-12-lesson.html#compose", "page": 283,
    "label": "إنشاء الرسائل وإرسالها"
   }
  },
@@ -638,7 +638,7 @@ const CH12_POOL = [
   ],
   "explanation": "Show Fields.",
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#compose",
+   "url": "chapters/chapter-12-lesson.html#compose", "page": 280,
    "label": "إنشاء الرسائل وإرسالها"
   }
  },
@@ -649,7 +649,7 @@ const CH12_POOL = [
   "answer": true,
   "explanation": "صح ✔️ — أو بنقر مزدوج.",
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#inbox",
+   "url": "chapters/chapter-12-lesson.html#inbox", "page": 284,
    "label": "إدارة البريد الوارد"
   }
  },
@@ -660,7 +660,7 @@ const CH12_POOL = [
   "answer": false,
   "explanation": "خطأ — <b>نقر مزدوج</b>.",
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#inbox",
+   "url": "chapters/chapter-12-lesson.html#inbox", "page": 284,
    "label": "إدارة البريد الوارد"
   }
  },
@@ -671,7 +671,7 @@ const CH12_POOL = [
   "answer": true,
   "explanation": "صح ✔️ — Mark as Unread.",
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#inbox",
+   "url": "chapters/chapter-12-lesson.html#inbox", "page": 285,
    "label": "إدارة البريد الوارد"
   }
  },
@@ -682,7 +682,7 @@ const CH12_POOL = [
   "answer": false,
   "explanation": "خطأ — هاد <b>Reply All</b>. الـReply للمرسل بس.",
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#inbox",
+   "url": "chapters/chapter-12-lesson.html#inbox", "page": 285,
    "label": "إدارة البريد الوارد"
   }
  },
@@ -693,7 +693,7 @@ const CH12_POOL = [
   "answer": true,
   "explanation": "صح ✔️",
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#inbox",
+   "url": "chapters/chapter-12-lesson.html#inbox", "page": 285,
    "label": "إدارة البريد الوارد"
   }
  },
@@ -704,7 +704,7 @@ const CH12_POOL = [
   "answer": true,
   "explanation": "صح ✔️",
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#inbox",
+   "url": "chapters/chapter-12-lesson.html#inbox", "page": 285,
    "label": "إدارة البريد الوارد"
   }
  },
@@ -715,7 +715,7 @@ const CH12_POOL = [
   "answer": false,
   "explanation": "خطأ — بتظهر <b>أسفل</b> إطار الرد.",
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#inbox",
+   "url": "chapters/chapter-12-lesson.html#inbox", "page": 286,
    "label": "إدارة البريد الوارد"
   }
  },
@@ -726,7 +726,7 @@ const CH12_POOL = [
   "answer": true,
   "explanation": "صح ✔️ — وبتعبّي To و Cc.",
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#inbox",
+   "url": "chapters/chapter-12-lesson.html#inbox", "page": 286,
    "label": "إدارة البريد الوارد"
   }
  },
@@ -737,7 +737,7 @@ const CH12_POOL = [
   "answer": true,
   "explanation": "صح ✔️",
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#inbox",
+   "url": "chapters/chapter-12-lesson.html#inbox", "page": 277,
    "label": "إدارة البريد الوارد"
   }
  },
@@ -748,7 +748,7 @@ const CH12_POOL = [
   "answer": true,
   "explanation": "صح ✔️ — Folder ← New Folder ثم Home ← Move.",
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#inbox",
+   "url": "chapters/chapter-12-lesson.html#inbox", "page": 288,
    "label": "إدارة البريد الوارد"
   }
  },
@@ -759,7 +759,7 @@ const CH12_POOL = [
   "answer": true,
   "explanation": "صح ✔️ — من Deleted Items بأمر Move.",
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#inbox",
+   "url": "chapters/chapter-12-lesson.html#inbox", "page": 288,
    "label": "إدارة البريد الوارد"
   }
  },
@@ -770,7 +770,7 @@ const CH12_POOL = [
   "answer": false,
   "explanation": "خطأ — <b>يمكن</b>.",
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#inbox",
+   "url": "chapters/chapter-12-lesson.html#inbox", "page": 288,
    "label": "إدارة البريد الوارد"
   }
  },
@@ -781,7 +781,7 @@ const CH12_POOL = [
   "answer": false,
   "explanation": "خطأ — لمجلد <b>الرسائل المحذوفة Deleted Items</b>.",
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#inbox",
+   "url": "chapters/chapter-12-lesson.html#inbox", "page": 288,
    "label": "إدارة البريد الوارد"
   }
  },
@@ -797,7 +797,7 @@ const CH12_POOL = [
   "answerIndex": 1,
   "explanation": "Empty Folder.",
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#inbox",
+   "url": "chapters/chapter-12-lesson.html#inbox", "page": 288,
    "label": "إدارة البريد الوارد"
   }
  },
@@ -808,7 +808,7 @@ const CH12_POOL = [
   "answer": true,
   "explanation": "صح ✔️",
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#contacts",
+   "url": "chapters/chapter-12-lesson.html#contacts", "page": 289,
    "label": "جهات ومجموعات الاتصال"
   }
  },
@@ -819,7 +819,7 @@ const CH12_POOL = [
   "answer": true,
   "explanation": "صح ✔️",
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#contacts",
+   "url": "chapters/chapter-12-lesson.html#contacts", "page": 289,
    "label": "جهات ومجموعات الاتصال"
   }
  },
@@ -835,7 +835,7 @@ const CH12_POOL = [
   "answerIndex": 0,
   "explanation": "شخص محدد.",
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#contacts",
+   "url": "chapters/chapter-12-lesson.html#contacts", "page": 289,
    "label": "جهات ومجموعات الاتصال"
   }
  },
@@ -851,7 +851,7 @@ const CH12_POOL = [
   "answerIndex": 1,
   "explanation": "Contact Group.",
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#contacts",
+   "url": "chapters/chapter-12-lesson.html#contacts", "page": 290,
    "label": "جهات ومجموعات الاتصال"
   }
  },
@@ -867,7 +867,7 @@ const CH12_POOL = [
   "answerIndex": 0,
   "explanation": "من مجموعة Members.",
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#contacts",
+   "url": "chapters/chapter-12-lesson.html#contacts", "page": 289,
    "label": "جهات ومجموعات الاتصال"
   }
  },
@@ -881,7 +881,7 @@ const CH12_POOL = [
   ],
   "explanation": "Address Book.",
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#contacts",
+   "url": "chapters/chapter-12-lesson.html#contacts", "page": 292,
    "label": "جهات ومجموعات الاتصال"
   }
  },
@@ -891,7 +891,7 @@ const CH12_POOL = [
   "explanation": "خطأ: السهم لتحت بيدل على أولوية منخفضة، وإشارة التعجب على أولوية عالية.",
   "answer": false,
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#inbox",
+   "url": "chapters/chapter-12-lesson.html#inbox", "page": 282,
    "label": "البريد الوارد"
   }
  },
@@ -901,7 +901,7 @@ const CH12_POOL = [
   "explanation": "صح: وهاد من مخاطر أمن البريد الإلكتروني.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#security",
+   "url": "chapters/chapter-12-lesson.html#security", "page": 273,
    "label": "أمن البريد الإلكتروني"
   }
  },
@@ -911,7 +911,7 @@ const CH12_POOL = [
   "explanation": "صح: Reply للمرسل بس، وReply All للمرسل ومين بالحقل CC.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#inbox",
+   "url": "chapters/chapter-12-lesson.html#inbox", "page": 285,
    "label": "البريد الوارد"
   }
  },
@@ -921,7 +921,7 @@ const CH12_POOL = [
   "explanation": "صح.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#contacts",
+   "url": "chapters/chapter-12-lesson.html#contacts", "page": 289,
    "label": "جهات الاتصال"
   }
  },
@@ -931,7 +931,7 @@ const CH12_POOL = [
   "explanation": "خطأ: .com منظمة تجارية، والتعليمية .edu.",
   "answer": false,
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#intro",
+   "url": "chapters/chapter-12-lesson.html#intro", "page": 271,
    "label": "مفهوم البريد الإلكتروني"
   }
  },
@@ -941,7 +941,7 @@ const CH12_POOL = [
   "explanation": "خطأ: بتروح على البريد الصادر Outbox لحتى يرجع الاتصال.",
   "answer": false,
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#compose",
+   "url": "chapters/chapter-12-lesson.html#compose", "page": 283,
    "label": "إنشاء الرسائل وإرسالها"
   }
  },
@@ -957,7 +957,7 @@ const CH12_POOL = [
   ],
   "answerIndex": 2,
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#inbox",
+   "url": "chapters/chapter-12-lesson.html#inbox", "page": 285,
    "label": "البريد الوارد"
   }
  },
@@ -973,7 +973,7 @@ const CH12_POOL = [
   ],
   "answerIndex": 1,
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#intro",
+   "url": "chapters/chapter-12-lesson.html#intro", "page": 271,
    "label": "مفهوم البريد الإلكتروني"
   }
  }

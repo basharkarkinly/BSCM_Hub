@@ -8,7 +8,7 @@ const CH5_POOL = [
   "explanation": "صحيح.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#planning-steps",
+   "url": "chapters/chapter-5-lesson.html#planning-steps", "page": 101,
    "label": "خطوات التخطيط"
   }
  },
@@ -19,7 +19,7 @@ const CH5_POOL = [
   "explanation": "شرح الخطة للمعنيين ضروري لتنفيذها بشكل صحيح.",
   "answer": false,
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#planning-steps",
+   "url": "chapters/chapter-5-lesson.html#planning-steps", "page": 101,
    "label": "خطوات التخطيط"
   }
  },
@@ -30,7 +30,7 @@ const CH5_POOL = [
   "explanation": "العكس صحيح: Objectives محددة بفترة، وGoals هي الأهم والأعم.",
   "answer": false,
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#qn-5-2",
+   "url": "chapters/chapter-5-lesson.html#qn-5-2", "page": 101,
    "label": "الأهداف التنظيمية"
   }
  },
@@ -41,7 +41,7 @@ const CH5_POOL = [
   "explanation": "صحيح.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#planning-goals",
+   "url": "chapters/chapter-5-lesson.html#planning-goals", "page": 101,
    "label": "الأهداف التنظيمية"
   }
  },
@@ -52,7 +52,7 @@ const CH5_POOL = [
   "explanation": "يجب أن تكون قابلة للقياس ومحددة بفترة زمنية.",
   "answer": false,
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#planning-goals",
+   "url": "chapters/chapter-5-lesson.html#planning-goals", "page": 104,
    "label": "الأهداف التنظيمية"
   }
  },
@@ -63,7 +63,7 @@ const CH5_POOL = [
   "explanation": "لا يمكن تحديد كل التفاصيل لكل قسم وعامل بهذا الشكل المطلق.",
   "answer": false,
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#qn-5-5",
+   "url": "chapters/chapter-5-lesson.html#qn-5-5", "page": 104,
    "label": "الأهداف التنظيمية"
   }
  },
@@ -74,7 +74,7 @@ const CH5_POOL = [
   "explanation": "خطأ حسب المقرر: إيجاد الموازنة بين التحدي والواقعية من مسؤولية الإدارة، لأنو عدم ضبطها بيأدي للإحباط وانخفاض المعنويات أو لنتائج متواضعة جداً.",
   "answer": false,
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#planning-goals",
+   "url": "chapters/chapter-5-lesson.html#planning-goals", "page": 104,
    "label": "الأهداف التنظيمية"
   }
  },
@@ -85,7 +85,7 @@ const CH5_POOL = [
   "explanation": "هذا تصنيف من حيث الاستخدام، لا من حيث الفترة (طويل/متوسط/قصير).",
   "answer": false,
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#planning-forms",
+   "url": "chapters/chapter-5-lesson.html#planning-forms", "page": 105,
    "label": "أشكال التخطيط"
   }
  },
@@ -96,7 +96,7 @@ const CH5_POOL = [
   "explanation": "هذا وصف التخطيط القصير الأجل، أما المتوسط فأطول من سنة.",
   "answer": false,
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#qn-5-8",
+   "url": "chapters/chapter-5-lesson.html#qn-5-8", "page": 105,
    "label": "أشكال التخطيط"
   }
  },
@@ -107,7 +107,7 @@ const CH5_POOL = [
   "explanation": "صحيح.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#planning-forms",
+   "url": "chapters/chapter-5-lesson.html#planning-forms", "page": 106,
    "label": "أشكال التخطيط"
   }
  },
@@ -118,7 +118,7 @@ const CH5_POOL = [
   "explanation": "صحيح.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#planning-forms",
+   "url": "chapters/chapter-5-lesson.html#planning-forms", "page": 106,
    "label": "أشكال التخطيط"
   }
  },
@@ -129,7 +129,7 @@ const CH5_POOL = [
   "explanation": "البرامج أحادية الاستخدام، أما السياسات والإجراءات والقواعد فهي الدائمة عديدة الاستخدام.",
   "answer": false,
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#planning-forms",
+   "url": "chapters/chapter-5-lesson.html#planning-forms", "page": 107,
    "label": "أشكال التخطيط"
   }
  },
@@ -140,7 +140,7 @@ const CH5_POOL = [
   "explanation": "الموازنة غالبًا سنوية.",
   "answer": false,
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#qn-5-12",
+   "url": "chapters/chapter-5-lesson.html#qn-5-12", "page": 107,
    "label": "أشكال التخطيط"
   }
  },
@@ -151,7 +151,7 @@ const CH5_POOL = [
   "explanation": "صحيح.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#planning-forms",
+   "url": "chapters/chapter-5-lesson.html#planning-forms", "page": 107,
    "label": "أشكال التخطيط"
   }
  },
@@ -162,7 +162,7 @@ const CH5_POOL = [
   "explanation": "صحيح.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#planning-importance-advantages",
+   "url": "chapters/chapter-5-lesson.html#planning-importance-advantages", "page": 108,
    "label": "أهمية ومزايا التخطيط"
   }
  },
@@ -179,7 +179,7 @@ const CH5_POOL = [
   ],
   "answerIndex": 3,
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#planning-definition",
+   "url": "chapters/chapter-5-lesson.html#planning-definition", "page": 100,
    "label": "تعريف التخطيط"
   }
  },
@@ -196,7 +196,7 @@ const CH5_POOL = [
   ],
   "answerIndex": 3,
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#planning-steps",
+   "url": "chapters/chapter-5-lesson.html#planning-steps", "page": 100,
    "label": "خطوات التخطيط"
   }
  },
@@ -213,7 +213,7 @@ const CH5_POOL = [
   ],
   "answerIndex": 3,
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#planning-forms",
+   "url": "chapters/chapter-5-lesson.html#planning-forms", "page": 106,
    "label": "أشكال التخطيط"
   }
  },
@@ -224,7 +224,7 @@ const CH5_POOL = [
   "answer": true,
   "explanation": "صحيح.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#planning-definition",
+   "url": "chapters/chapter-5-lesson.html#planning-definition", "page": 100,
    "label": "ما هو التخطيط"
   }
  },
@@ -235,7 +235,7 @@ const CH5_POOL = [
   "answer": true,
   "explanation": "صحيح.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#planning-definition",
+   "url": "chapters/chapter-5-lesson.html#planning-definition", "page": 100,
    "label": "ما هو التخطيط"
   }
  },
@@ -246,7 +246,7 @@ const CH5_POOL = [
   "answer": true,
   "explanation": "صحيح: ثم تطوير البدائل ثم وضع خطة العمل ثم المتابعة والرقابة.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#planning-steps",
+   "url": "chapters/chapter-5-lesson.html#planning-steps", "page": 100,
    "label": "خطوات التخطيط"
   }
  },
@@ -257,7 +257,7 @@ const CH5_POOL = [
   "answer": false,
   "explanation": "خطأ: هي الخطوة الأخيرة.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#planning-steps",
+   "url": "chapters/chapter-5-lesson.html#planning-steps", "page": 100,
    "label": "خطوات التخطيط"
   }
  },
@@ -268,7 +268,7 @@ const CH5_POOL = [
   "answer": true,
   "explanation": "صحيح، ومرتبطة بمكافآت.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#planning-goals",
+   "url": "chapters/chapter-5-lesson.html#planning-goals", "page": 104,
    "label": "الأهداف التنظيمية وخصائصها"
   }
  },
@@ -279,7 +279,7 @@ const CH5_POOL = [
   "answer": false,
   "explanation": "خطأ: هي خطط دائمة عديدة الاستخدام. الأحادية: البرامج والمشروعات والموازنة.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#planning-forms",
+   "url": "chapters/chapter-5-lesson.html#planning-forms", "page": 107,
    "label": "أشكال التخطيط"
   }
  },
@@ -290,7 +290,7 @@ const CH5_POOL = [
   "answer": true,
   "explanation": "صحيح.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#planning-importance-advantages",
+   "url": "chapters/chapter-5-lesson.html#planning-importance-advantages", "page": 108,
    "label": "أهمية ومزايا التخطيط"
   }
  },
@@ -301,7 +301,7 @@ const CH5_POOL = [
   "answer": false,
   "explanation": "خطأ: يخفض العمل غير المنتج للحد الأدنى.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#planning-importance-advantages",
+   "url": "chapters/chapter-5-lesson.html#planning-importance-advantages", "page": 108,
    "label": "أهمية ومزايا التخطيط"
   }
  },
@@ -318,7 +318,7 @@ const CH5_POOL = [
   "answerIndex": 2,
   "explanation": "التقسيم حسب الفترة هو طويل/متوسط/قصير، وحسب النشاط مالي/سلعي...",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#planning-forms",
+   "url": "chapters/chapter-5-lesson.html#planning-forms", "page": 105,
    "label": "أشكال التخطيط"
   }
  },
@@ -335,7 +335,7 @@ const CH5_POOL = [
   "answerIndex": 0,
   "explanation": "الباقي دائمة عديدة الاستخدام.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#planning-forms",
+   "url": "chapters/chapter-5-lesson.html#planning-forms", "page": 107,
    "label": "أشكال التخطيط"
   }
  },
@@ -352,7 +352,7 @@ const CH5_POOL = [
   "answerIndex": 2,
   "explanation": "إضافة للموقف بالسوق والموارد البشرية والمسؤولية الاجتماعية والتكنولوجيا.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#planning-goals",
+   "url": "chapters/chapter-5-lesson.html#planning-goals", "page": 104,
    "label": "الأهداف التنظيمية وخصائصها"
   }
  },
@@ -369,7 +369,7 @@ const CH5_POOL = [
   "answerIndex": 3,
   "explanation": "وكذلك تقليص الوقت.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#planning-definition",
+   "url": "chapters/chapter-5-lesson.html#planning-definition", "page": 107,
    "label": "ما هو التخطيط"
   }
  },
@@ -380,7 +380,7 @@ const CH5_POOL = [
   "explanation": "خطأ: هاد Objectives. أما Goals فهي أهداف عامة غير مقاسة.",
   "answer": false,
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#planning-goals",
+   "url": "chapters/chapter-5-lesson.html#planning-goals", "page": 101,
    "label": "مفهوم الأهداف"
   }
  },
@@ -391,7 +391,7 @@ const CH5_POOL = [
   "explanation": "صحيح، الخطوة الأولى هي التحليل الموقفي (SWOT).",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#planning-steps",
+   "url": "chapters/chapter-5-lesson.html#planning-steps", "page": 100,
    "label": "خطوات التخطيط"
   }
  },
@@ -402,7 +402,7 @@ const CH5_POOL = [
   "explanation": "خطأ: هاد بيجعل الإدارة معقدة جداً، فالأهداف بتغطي المجالات الرئيسية للعمل.",
   "answer": false,
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#planning-goals",
+   "url": "chapters/chapter-5-lesson.html#planning-goals", "page": 104,
    "label": "خصائص الأهداف"
   }
  },
@@ -413,7 +413,7 @@ const CH5_POOL = [
   "explanation": "صحيح حسب المقرر.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#planning-steps",
+   "url": "chapters/chapter-5-lesson.html#planning-steps", "page": 101,
    "label": "خطوات التخطيط"
   }
  },
@@ -430,7 +430,7 @@ const CH5_POOL = [
   ],
   "answerIndex": 2,
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#planning-goals",
+   "url": "chapters/chapter-5-lesson.html#planning-goals", "page": 104,
    "label": "خصائص الأهداف"
   }
  },
@@ -447,7 +447,7 @@ const CH5_POOL = [
   ],
   "answerIndex": 2,
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#planning-forms",
+   "url": "chapters/chapter-5-lesson.html#planning-forms", "page": 105,
    "label": "أشكال التخطيط"
   }
  },
@@ -458,7 +458,7 @@ const CH5_POOL = [
   "explanation": "خطأ: بتبلش بالتحليل الموقفي وبتنتهي بالمتابعة والرقابة (5 خطوات).",
   "answer": false,
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#planning-steps",
+   "url": "chapters/chapter-5-lesson.html#planning-steps", "page": 100,
    "label": "خطوات التخطيط"
   }
  },
@@ -469,7 +469,7 @@ const CH5_POOL = [
   "explanation": "صحيح، وهي سلسلة الوسائل والغايات.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#planning-goals",
+   "url": "chapters/chapter-5-lesson.html#planning-goals", "page": 102,
    "label": "هرمية الأهداف"
   }
  },
@@ -486,7 +486,7 @@ const CH5_POOL = [
   ],
   "answerIndex": 3,
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#planning-forms",
+   "url": "chapters/chapter-5-lesson.html#planning-forms", "page": 107,
    "label": "أشكال التخطيط"
   }
  },
@@ -497,7 +497,7 @@ const CH5_POOL = [
   "explanation": "صحيح، لأنو التخطيط الجيد بيقلل الأخطاء فبيعطي ارتياح نفسي.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#planning-importance-advantages",
+   "url": "chapters/chapter-5-lesson.html#planning-importance-advantages", "page": 108,
    "label": "مزايا التخطيط"
   }
  }

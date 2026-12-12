@@ -13,7 +13,7 @@ const CH7_POOL = [
   "answerIndex": 1,
   "explanation": "صافي الربح = فائدة رأس المال + الراتب + الأرباح الباقية − فوائد المسحوبات = 180,000+80,000+220,000−50,000 = <b>430,000</b>.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#increase",
+   "url": "chapters/chapter-7-lesson.html#increase", "page": 207,
    "label": "مراجعة: حساب صافي الربح من عناصر التوزيع"
   }
  },
@@ -30,7 +30,7 @@ const CH7_POOL = [
   "answerIndex": 0,
   "explanation": "من أسباب <b>الزيادة</b>: الحاجة لأموال إضافية للتوسع. أما توالي الخسائر وكبر رأس المال وعدم القدرة على توظيفه، فهي أسباب <b>للتخفيض</b>.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#intro",
+   "url": "chapters/chapter-7-lesson.html#intro", "page": 206,
    "label": "أسباب زيادة رأس المال"
   }
  },
@@ -47,7 +47,7 @@ const CH7_POOL = [
   "answerIndex": 0,
   "explanation": "من أسباب التخفيض: التخلص من الأرباح العاطلة، حدوث خسائر ليس من المتوقع تعويضها من الأرباح المستقبلية، أو زيادة رأس المال عن حاجة الشركة الفعلية.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#intro",
+   "url": "chapters/chapter-7-lesson.html#intro", "page": 211,
    "label": "أسباب تخفيض رأس المال"
   }
  },
@@ -64,7 +64,7 @@ const CH7_POOL = [
   "answerIndex": 3,
   "explanation": "تخفيض القيمة الإسمية للسهم هي طريقة <b>لتخفيض</b> رأس المال، وليست للزيادة. طرق الزيادة الأربع: إصدار أسهم جديدة، تحويل الاحتياطيات/الأرباح المحتجزة، تحويل السندات لأسهم، وتحويل الأسهم الممتازة لعادية.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#intro",
+   "url": "chapters/chapter-7-lesson.html#intro", "page": 206,
    "label": "طرق زيادة رأس المال"
   }
  },
@@ -75,7 +75,7 @@ const CH7_POOL = [
   "answer": true,
   "explanation": "صحيح، وهذا هو «حق الأولوية» الذي يحمي المساهم القديم من تخفيف (dilution) غير عادل لحصته.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#increase",
+   "url": "chapters/chapter-7-lesson.html#increase", "page": 207,
    "label": "حق الأولوية"
   }
  },
@@ -92,7 +92,7 @@ const CH7_POOL = [
   "answerIndex": 0,
   "explanation": "القيمة الدفترية قبل الزيادة = إجمالي حقوق الملكية (رأس المال + الاحتياطيات + الأرباح المحتجزة) ÷ عدد الأسهم قبل الزيادة.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#increase",
+   "url": "chapters/chapter-7-lesson.html#increase", "page": 208,
    "label": "القيمة الدفترية قبل الزيادة"
   }
  },
@@ -109,7 +109,7 @@ const CH7_POOL = [
   "answerIndex": 0,
   "explanation": "إصدار أسهم بأقل من القيمة الدفترية يُخفّض القيمة الدفترية بعد الزيادة (لأنو بمتوسط بين القيمة القديمة الأعلى والسعر الجديد الأقل)، وهذا يمثّل خسارة لكل سهم قديم لصالح المساهم الجديد.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#increase",
+   "url": "chapters/chapter-7-lesson.html#increase", "page": 207,
    "label": "أثر سعر الإصدار على القيمة الدفترية"
   }
  },
@@ -126,7 +126,7 @@ const CH7_POOL = [
   "answerIndex": 0,
   "explanation": "علاوة الإصدار اللازمة = القيمة الدفترية للسهم <b>قبل</b> الزيادة − القيمة الإسمية. بهيك سعر الإصدار اللازم (الإسمية + هذه العلاوة) يساوي القيمة الدفترية قبل الزيادة بالضبط، فما حدا بيكسب على حساب التاني.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#increase",
+   "url": "chapters/chapter-7-lesson.html#increase", "page": 208,
    "label": "علاوة الإصدار اللازمة"
   }
  },
@@ -143,7 +143,7 @@ const CH7_POOL = [
   "answerIndex": 1,
   "explanation": "القيمة الدفترية = (40,000,000+8,000,000) ÷ 100,000 = 48,000,000 ÷ 100,000 = <b>480</b> ل.س.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#increase",
+   "url": "chapters/chapter-7-lesson.html#increase", "page": 207,
    "label": "حساب القيمة الدفترية قبل الزيادة"
   }
  },
@@ -160,7 +160,7 @@ const CH7_POOL = [
   "answerIndex": 3,
   "explanation": "زيادة القيمة الإسمية للسهم <b>ليست</b> من طرق التخفيض. الطرق الأربع: تخفيض قيمة السهم، تخفيض عدد الأسهم، رد قيمة السهم (الاستهلاك)، وإلغاء الأسهم المقتناة.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#decrease",
+   "url": "chapters/chapter-7-lesson.html#decrease", "page": 212,
    "label": "طرق تخفيض رأس المال"
   }
  },
@@ -177,7 +177,7 @@ const CH7_POOL = [
   "answerIndex": 0,
   "explanation": "1,000 سهم × 500 ل.س (القيمة الإسمية) = <b>500,000</b> ل.س فقط تُلغى (رأس المال بعد التخفيض = 2,000,000 − 500,000 = 1,500,000، وليس أن التخفيض نفسه 1,500,000). القيد: من ح/ رأس المال - أسهم عادية 500,000 إلى ح/ المساهمين 500,000.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#decrease",
+   "url": "chapters/chapter-7-lesson.html#decrease", "page": 212,
    "label": "إلغاء أسهم برد قيمتها"
   }
  },
@@ -188,7 +188,7 @@ const CH7_POOL = [
   "answer": true,
   "explanation": "صحيح، وهذا أحد أساليب تنفيذ تخفيض عدد الأسهم بعدالة بين المساهمين.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#decrease",
+   "url": "chapters/chapter-7-lesson.html#decrease", "page": 212,
    "label": "تخفيض عدد الأسهم"
   }
  },
@@ -205,7 +205,7 @@ const CH7_POOL = [
   "answerIndex": 0,
   "explanation": "الأسهم الممتازة <b>غير المجمعة</b>: إذا لم تُوزَّع أرباح بسنة معينة، حاملها يخسر حقه بأرباح تلك السنة نهائياً (ما تتراكم لسنة تالية).",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#preferred",
+   "url": "chapters/chapter-7-lesson.html#preferred", "page": 215,
    "label": "الأسهم الممتازة غير المجمعة"
   }
  },
@@ -222,7 +222,7 @@ const CH7_POOL = [
   "answerIndex": 0,
   "explanation": "الأسهم الممتازة <b>المجمعة</b>: أرباحها غير الموزَّعة بسنة معينة تتراكم وتستحق بالسنوات التالية، ويجب دفعها بالكامل (متأخرات + السنة الحالية) <b>قبل</b> أي توزيع لحملة الأسهم العادية.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#preferred",
+   "url": "chapters/chapter-7-lesson.html#preferred", "page": 215,
    "label": "الأسهم الممتازة المجمعة"
   }
  },
@@ -239,7 +239,7 @@ const CH7_POOL = [
   "answerIndex": 0,
   "explanation": "الأسهم الممتازة <b>غير المشاركة</b>: صاحبها بياخد بس نسبته الثابتة المحددة (مثلاً 8%)، ومهما زادت أرباح الشركة، ما بستفيد من الفائض الإضافي بعد حصة العاديين.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#preferred",
+   "url": "chapters/chapter-7-lesson.html#preferred", "page": 215,
    "label": "الأسهم غير المشاركة"
   }
  },
@@ -256,7 +256,7 @@ const CH7_POOL = [
   "answerIndex": 0,
   "explanation": "الأسهم الممتازة <b>المشاركة</b>: بعد حصول العادية على نسبة مساوية للممتازة، يشارك حاملها بأي فائض أرباح إضافي، إما بشكل مطلق (بلا حدود) أو بنسبة محددة (جزئية).",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#preferred",
+   "url": "chapters/chapter-7-lesson.html#preferred", "page": 215,
    "label": "الأسهم المشاركة"
   }
  },
@@ -267,7 +267,7 @@ const CH7_POOL = [
   "answer": true,
   "explanation": "صحيح، وهذا هو الافتراض الأساسي ما لم يُنص على خلافه صراحة بعقد الإصدار.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#preferred",
+   "url": "chapters/chapter-7-lesson.html#preferred", "page": 215,
    "label": "الافتراض الأساسي للأسهم الممتازة"
   }
  },
@@ -284,7 +284,7 @@ const CH7_POOL = [
   "answerIndex": 0,
   "explanation": "نصيب الممتازة = 8% × (10,000 × 500) = 8% × 5,000,000 = <b>400,000</b> ل.س (والباقي 200,000 للعادية).",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#preferred",
+   "url": "chapters/chapter-7-lesson.html#preferred", "page": 215,
    "label": "توزيع أرباح على أسهم ممتازة غير مجمعة وغير مشاركة"
   }
  },
@@ -301,7 +301,7 @@ const CH7_POOL = [
   "answerIndex": 0,
   "explanation": "نصيب السهم العادي = 200,000 ÷ 20,000 = <b>10</b> ل.س للسهم.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#preferred",
+   "url": "chapters/chapter-7-lesson.html#preferred", "page": 207,
    "label": "نصيب السهم العادي من الأرباح"
   }
  },
@@ -318,7 +318,7 @@ const CH7_POOL = [
   "answerIndex": 0,
   "explanation": "الخسارة لكل سهم قديم = القيمة الدفترية <b>قبل</b> الزيادة − القيمة الدفترية <b>بعد</b> الزيادة (لأن القيمة انخفضت نتيجة دخول أسهم جديدة بسعر أقل).",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#increase",
+   "url": "chapters/chapter-7-lesson.html#increase", "page": 208,
    "label": "خسارة المساهم القديم"
   }
  },
@@ -335,7 +335,7 @@ const CH7_POOL = [
   "answerIndex": 0,
   "explanation": "مكسب المساهم الجديد لكل سهم = القيمة الدفترية <b>بعد</b> الزيادة − ما دفعه فعلياً (سعر الإصدار). كلما كان سعر الإصدار أقل من القيمة الدفترية بعد الزيادة، كان مكسبه أكبر.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#increase",
+   "url": "chapters/chapter-7-lesson.html#increase", "page": 209,
    "label": "مكسب المساهم الجديد"
   }
  },
@@ -352,7 +352,7 @@ const CH7_POOL = [
   "answerIndex": 0,
   "explanation": "علاوة الإصدار اللازمة = القيمة الدفترية قبل الزيادة − القيمة الإسمية = 450 − 400 = <b>50</b> ل.س.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#increase",
+   "url": "chapters/chapter-7-lesson.html#increase", "page": 208,
    "label": "حساب علاوة الإصدار اللازمة"
   }
  },
@@ -363,7 +363,7 @@ const CH7_POOL = [
   "answer": true,
   "explanation": "صحيح، وهذا يحمي القيمة الاقتصادية لحق الأفضلية حتى لمن لا يريد المشاركة بالاكتتاب الجديد مباشرة.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#increase",
+   "url": "chapters/chapter-7-lesson.html#increase", "page": 207,
    "label": "تداول حق الأفضلية"
   }
  },
@@ -380,7 +380,7 @@ const CH7_POOL = [
   "answerIndex": 0,
   "explanation": "نصيب السنة الواحدة = 10% × (5,000×500) = 250,000. لثلاث سنوات (سنتان متأخرتان + الحالية) = 250,000 × 3 = <b>750,000</b> ل.س.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#preferred",
+   "url": "chapters/chapter-7-lesson.html#preferred", "page": 215,
    "label": "المتأخرات التراكمية للأسهم الممتازة المجمعة"
   }
  },
@@ -391,7 +391,7 @@ const CH7_POOL = [
   "answer": true,
   "explanation": "صحيح، وهذا هو جوهر ميزة «التجميع»: حماية حامل السهم الممتاز من ضياع حقه بالسنوات التي لم تُوزَّع فيها أرباح.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#preferred",
+   "url": "chapters/chapter-7-lesson.html#preferred", "page": 215,
    "label": "أولوية سداد المتأخرات"
   }
  },
@@ -402,7 +402,7 @@ const CH7_POOL = [
   "answer": true,
   "explanation": "صحيح، ويمكنها إصدار الأسهم على مراحل بحسب حاجتها الفعلية للأموال.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#intro",
+   "url": "chapters/chapter-7-lesson.html#intro", "page": 206,
    "label": "عدم إلزامية إصدار كامل المصرح به"
   }
  },
@@ -419,7 +419,7 @@ const CH7_POOL = [
   "answerIndex": 0,
   "explanation": "رد قيمة السهم (الاستهلاك) يهدف لاسترداد الفائض النقدي دون أن يفقد المساهم صفته أو حقوقه الأخرى بالشركة (كالتصويت والأرباح المستقبلية)، بعكس إلغاء السهم الذي ينهي الصفة بالكامل.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#decrease",
+   "url": "chapters/chapter-7-lesson.html#decrease", "page": 212,
    "label": "رد قيمة السهم (الاستهلاك)"
   }
  },
@@ -436,7 +436,7 @@ const CH7_POOL = [
   "answerIndex": 0,
   "explanation": "حق الأولوية يحمي نسبة ملكية المساهم القديم بالشركة (تصويت وأرباح)، ويعوّضه اقتصادياً عن أي فرق بين القيمة الدفترية وسعر الإصدار الجديد إذا اختار عدم المشاركة (ببيع حقه).",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#increase",
+   "url": "chapters/chapter-7-lesson.html#increase", "page": 207,
    "label": "الغرض من حق الأولوية"
   }
  },
@@ -447,7 +447,7 @@ const CH7_POOL = [
   "answer": true,
   "explanation": "صحيح، وهذا بالضبط سبب حرص الشركات على تسعير الإصدار الجديد قريباً من القيمة الدفترية أو السوقية العادلة.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#increase",
+   "url": "chapters/chapter-7-lesson.html#increase", "page": 207,
    "label": "تسعير الإصدار العادل"
   }
  },
@@ -458,20 +458,20 @@ const CH7_POOL = [
   "answer": true,
   "explanation": "صحيح، وهذه هي معادلة القيمة الدفترية بعد الزيادة بالضبط.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#increase",
+   "url": "chapters/chapter-7-lesson.html#increase", "page": 208,
    "label": "معادلة القيمة الدفترية بعد الزيادة"
   }
  },
   /* ===== أسئلة الكتاب (آخر الفصل) ===== */
-  {book:1, "origin": "bank", "type": "tf", "question": "الأرباح الموزعة على المساهمين (التوزيعات النقدية) هي التدفق النقدي الذي يحصل عليه المساهمون كعائد ملموس على استثماراتهم في الشركة.", "answer": true, "explanation": "صح.", "ref": {"url": "chapters/chapter-7-lesson.html#preferred", "label": "توزيع الأرباح والأسهم الممتازة"}},
-  {book:2, "origin": "bank", "type": "tf", "question": "القيمة الدفترية للسهم قبل زيادة رأس المال = رأس المال ÷ عدد الأسهم المصدرة والمدفوعة.", "answer": false, "explanation": "خطأ: = حقوق الملكية (مو رأس المال بس) ÷ عدد الأسهم.", "ref": {"url": "chapters/chapter-7-lesson.html#increase", "label": "زيادة رأس المال"}},
-  {book:3, "origin": "bank", "type": "tf", "question": "زيادة رأس المال عن حاجة الشركة الفعلية للأموال أحد أسباب زيادة رأس المال في الشركات المساهمة.", "answer": false, "explanation": "خطأ: هاد سبب لتخفيض رأس المال.", "ref": {"url": "chapters/chapter-7-lesson.html#decrease", "label": "تخفيض رأس المال"}},
-  {book:4, "origin": "bank", "type": "tf", "question": "الأسهم العادية هي دوماً غير مجمعة الأرباح ودوماً مشاركة بالكامل بالأرباح.", "answer": true, "explanation": "صح.", "ref": {"url": "chapters/chapter-7-lesson.html#preferred", "label": "توزيع الأرباح والأسهم الممتازة"}},
-  {book:5, "origin": "bank", "type": "tf", "question": "يتم اقتطاع احتياطيات اختيارية بما لا يزيد عن 20% من صافي الأرباح السنوية في الشركات المساهمة.", "answer": true, "explanation": "صح حسب المقرر.", "ref": {"url": "chapters/chapter-7-lesson.html#preferred", "label": "توزيع الأرباح والأسهم الممتازة"}},
-  {book:6, "origin": "bank", "type": "tf", "question": "حملة الأسهم الممتازة المجمعة لا يحصلون على توزيعات الأرباح الأساسية بشكل تراكمي.", "answer": false, "explanation": "خطأ: المجمعة متأخراتها بتتراكم وبتندفع كلها قبل العادية.", "ref": {"url": "chapters/chapter-7-lesson.html#preferred", "label": "توزيع الأرباح والأسهم الممتازة"}},
-  {book:7, "origin": "bank", "type": "mcq", "question": "شركة مساهمة رأس مالها 4,000,000 ل.س موزع على 4,000 سهم بقيمة اسمية 1,000 ل.س، قررت الهيئة العامة غير العادية تخفيض رأس المال بمبلغ 1,000,000 ل.س بإلغاء 1,000 سهم عادي. قيد تخفيض رأس المال هو:", "options": ["من ح/ رأس المال – أسهم عادية 1,000,000 إلى ح/ المساهمين 1,000,000", "من ح/ المساهمين 3,000,000 إلى ح/ رأس المال – أسهم عادية 3,000,000", "من ح/ المصرف – جاري 3,000,000 إلى ح/ المساهمين 3,000,000", "كل ما سبق غير صحيح"], "answerIndex": 0, "explanation": "التخفيض بيقلّل رأس المال (مدين) بقيمة الأسهم الملغاة 1,000,000، والمساهمين دائنين بحقهم.", "ref": {"url": "chapters/chapter-7-lesson.html#decrease", "label": "تخفيض رأس المال"}},
-  {book:8, "origin": "bank", "type": "mcq", "question": "إجمالي حقوق حملة الأسهم العادية 500,000 ل.س وإجمالي حقوق حملة الأسهم الممتازة 900,000 ل.س، وعدد الأسهم العادية 1,000 سهم والممتازة 1,000 سهم. حصة السهم الممتاز تبلغ:", "options": ["900 ل.س", "700 ل.س", "500 ل.س", "كل ما سبق غير صحيح"], "answerIndex": 0, "explanation": "900,000 ÷ 1,000 = 900 ل.س للسهم الممتاز (والعادي 500,000 ÷ 1,000 = 500).", "ref": {"url": "chapters/chapter-7-lesson.html#preferred", "label": "توزيع الأرباح والأسهم الممتازة"}},
-  {book:9, "origin": "bank", "type": "mcq", "question": "القيمة الاسمية للسهم 600 ل.س، والقيمة الدفترية قبل زيادة رأس المال 650 ل.س، وبعد الزيادة 625 ل.س. سعر الإصدار اللازم (كي لا يكسب أحد على حساب الآخر) هو:", "options": ["600 ل.س", "650 ل.س", "625 ل.س", "كل ما سبق غير صحيح"], "answerIndex": 1, "explanation": "سعر الإصدار اللازم = القيمة الدفترية قبل الزيادة = 650.", "ref": {"url": "chapters/chapter-7-lesson.html#increase", "label": "زيادة رأس المال"}},
-  {book:10, "origin": "bank", "type": "mcq", "question": "بالرجوع للسؤال السابق (اسمية 600، دفترية قبل 650، بعد 625)، علاوة الإصدار اللازمة هي:", "options": ["50 ل.س", "25 ل.س", "55 ل.س", "كل ما سبق غير صحيح"], "answerIndex": 0, "explanation": "العلاوة اللازمة = الدفترية قبل − الاسمية = 650 − 600 = 50.", "ref": {"url": "chapters/chapter-7-lesson.html#increase", "label": "زيادة رأس المال"}},
-  {book:11, "origin": "bank", "type": "mcq", "question": "بالرجوع للسؤال السابق (دفترية قبل الزيادة 650، بعدها 625)، قيمة حق الأفضلية هي:", "options": ["50 ل.س", "25 ل.س", "60 ل.س", "كل ما سبق غير صحيح"], "answerIndex": 1, "explanation": "حق الأفضلية = خسارة المساهم القديم = الدفترية قبل − بعد = 650 − 625 = 25.", "ref": {"url": "chapters/chapter-7-lesson.html#increase", "label": "زيادة رأس المال"}}
+  {book:1, "origin": "bank", "type": "tf", "question": "الأرباح الموزعة على المساهمين (التوزيعات النقدية) هي التدفق النقدي الذي يحصل عليه المساهمون كعائد ملموس على استثماراتهم في الشركة.", "answer": true, "explanation": "صح.", "ref": {"url": "chapters/chapter-7-lesson.html#preferred", "page": 212, "label": "توزيع الأرباح والأسهم الممتازة"}},
+  {book:2, "origin": "bank", "type": "tf", "question": "القيمة الدفترية للسهم قبل زيادة رأس المال = رأس المال ÷ عدد الأسهم المصدرة والمدفوعة.", "answer": false, "explanation": "خطأ: = حقوق الملكية (مو رأس المال بس) ÷ عدد الأسهم.", "ref": {"url": "chapters/chapter-7-lesson.html#increase", "page": 207, "label": "زيادة رأس المال"}},
+  {book:3, "origin": "bank", "type": "tf", "question": "زيادة رأس المال عن حاجة الشركة الفعلية للأموال أحد أسباب زيادة رأس المال في الشركات المساهمة.", "answer": false, "explanation": "خطأ: هاد سبب لتخفيض رأس المال.", "ref": {"url": "chapters/chapter-7-lesson.html#decrease", "page": 212, "label": "تخفيض رأس المال"}},
+  {book:4, "origin": "bank", "type": "tf", "question": "الأسهم العادية هي دوماً غير مجمعة الأرباح ودوماً مشاركة بالكامل بالأرباح.", "answer": true, "explanation": "صح.", "ref": {"url": "chapters/chapter-7-lesson.html#preferred", "page": 216, "label": "توزيع الأرباح والأسهم الممتازة"}},
+  {book:5, "origin": "bank", "type": "tf", "question": "يتم اقتطاع احتياطيات اختيارية بما لا يزيد عن 20% من صافي الأرباح السنوية في الشركات المساهمة.", "answer": true, "explanation": "صح حسب المقرر.", "ref": {"url": "chapters/chapter-7-lesson.html#preferred", "page": 213, "label": "توزيع الأرباح والأسهم الممتازة"}},
+  {book:6, "origin": "bank", "type": "tf", "question": "حملة الأسهم الممتازة المجمعة لا يحصلون على توزيعات الأرباح الأساسية بشكل تراكمي.", "answer": false, "explanation": "خطأ: المجمعة متأخراتها بتتراكم وبتندفع كلها قبل العادية.", "ref": {"url": "chapters/chapter-7-lesson.html#preferred", "page": 215, "label": "توزيع الأرباح والأسهم الممتازة"}},
+  {book:7, "origin": "bank", "type": "mcq", "question": "شركة مساهمة رأس مالها 4,000,000 ل.س موزع على 4,000 سهم بقيمة اسمية 1,000 ل.س، قررت الهيئة العامة غير العادية تخفيض رأس المال بمبلغ 1,000,000 ل.س بإلغاء 1,000 سهم عادي. قيد تخفيض رأس المال هو:", "options": ["من ح/ رأس المال – أسهم عادية 1,000,000 إلى ح/ المساهمين 1,000,000", "من ح/ المساهمين 3,000,000 إلى ح/ رأس المال – أسهم عادية 3,000,000", "من ح/ المصرف – جاري 3,000,000 إلى ح/ المساهمين 3,000,000", "كل ما سبق غير صحيح"], "answerIndex": 0, "explanation": "التخفيض بيقلّل رأس المال (مدين) بقيمة الأسهم الملغاة 1,000,000، والمساهمين دائنين بحقهم.", "ref": {"url": "chapters/chapter-7-lesson.html#decrease", "page": 212, "label": "تخفيض رأس المال"}},
+  {book:8, "origin": "bank", "type": "mcq", "question": "إجمالي حقوق حملة الأسهم العادية 500,000 ل.س وإجمالي حقوق حملة الأسهم الممتازة 900,000 ل.س، وعدد الأسهم العادية 1,000 سهم والممتازة 1,000 سهم. حصة السهم الممتاز تبلغ:", "options": ["900 ل.س", "700 ل.س", "500 ل.س", "كل ما سبق غير صحيح"], "answerIndex": 0, "explanation": "900,000 ÷ 1,000 = 900 ل.س للسهم الممتاز (والعادي 500,000 ÷ 1,000 = 500).", "ref": {"url": "chapters/chapter-7-lesson.html#preferred", "page": 215, "label": "توزيع الأرباح والأسهم الممتازة"}},
+  {book:9, "origin": "bank", "type": "mcq", "question": "القيمة الاسمية للسهم 600 ل.س، والقيمة الدفترية قبل زيادة رأس المال 650 ل.س، وبعد الزيادة 625 ل.س. سعر الإصدار اللازم (كي لا يكسب أحد على حساب الآخر) هو:", "options": ["600 ل.س", "650 ل.س", "625 ل.س", "كل ما سبق غير صحيح"], "answerIndex": 1, "explanation": "سعر الإصدار اللازم = القيمة الدفترية قبل الزيادة = 650.", "ref": {"url": "chapters/chapter-7-lesson.html#increase", "page": 208, "label": "زيادة رأس المال"}},
+  {book:10, "origin": "bank", "type": "mcq", "question": "بالرجوع للسؤال السابق (اسمية 600، دفترية قبل 650، بعد 625)، علاوة الإصدار اللازمة هي:", "options": ["50 ل.س", "25 ل.س", "55 ل.س", "كل ما سبق غير صحيح"], "answerIndex": 0, "explanation": "العلاوة اللازمة = الدفترية قبل − الاسمية = 650 − 600 = 50.", "ref": {"url": "chapters/chapter-7-lesson.html#increase", "page": 208, "label": "زيادة رأس المال"}},
+  {book:11, "origin": "bank", "type": "mcq", "question": "بالرجوع للسؤال السابق (دفترية قبل الزيادة 650، بعدها 625)، قيمة حق الأفضلية هي:", "options": ["50 ل.س", "25 ل.س", "60 ل.س", "كل ما سبق غير صحيح"], "answerIndex": 1, "explanation": "حق الأفضلية = خسارة المساهم القديم = الدفترية قبل − بعد = 650 − 625 = 25.", "ref": {"url": "chapters/chapter-7-lesson.html#increase", "page": 208, "label": "زيادة رأس المال"}}
 ];

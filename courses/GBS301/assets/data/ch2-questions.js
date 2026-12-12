@@ -6,7 +6,7 @@ const CH2_POOL = [
   "answer": false,
   "explanation": "الأدلة <b>مبنية يدوياً من البشر</b>.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#directories",
+   "url": "chapters/chapter-2-lesson.html#directories", "page": 33,
    "label": "محركات البحث المعتمدة على الأدلة"
   }
  },
@@ -16,7 +16,7 @@ const CH2_POOL = [
   "answer": true,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#meta",
+   "url": "chapters/chapter-2-lesson.html#meta", "page": 34,
    "label": "محركات البحث الفائقة"
   }
  },
@@ -26,7 +26,7 @@ const CH2_POOL = [
   "answer": true,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#layers",
+   "url": "chapters/chapter-2-lesson.html#layers", "page": 43,
    "label": "طبقات شبكة الإنترنت"
   }
  },
@@ -42,7 +42,7 @@ const CH2_POOL = [
   "answerIndex": 0,
   "explanation": "الإيميل بالعميق، والأخبار بالسطحي.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#layers",
+   "url": "chapters/chapter-2-lesson.html#layers", "page": 43,
    "label": "طبقات شبكة الإنترنت"
   }
  },
@@ -58,7 +58,7 @@ const CH2_POOL = [
   "answerIndex": 1,
   "explanation": "الـ <b>-</b> قبل الكلمة.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#symbols",
+   "url": "chapters/chapter-2-lesson.html#symbols", "page": 37,
    "label": "رموز البحث المتقدم"
   }
  },
@@ -70,7 +70,7 @@ const CH2_POOL = [
   "answerIndex": 2,
   "explanation": "الأنواع التلاتة: المعتمدة على الزاحف، والمعتمدة على الأدلة، والفائقة. ما في نوع «معتمد على السجلات» ولا «يدوي».",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#definition",
+   "url": "chapters/chapter-2-lesson.html#definition", "page": 32,
    "label": "مهارات البحث ومحركات البحث"
   }
  },
@@ -87,7 +87,7 @@ const CH2_POOL = [
   "answerIndex": 0,
   "explanation": "الخيار التاني ميزات <b>الأدلة</b>.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#crawler",
+   "url": "chapters/chapter-2-lesson.html#crawler", "page": 33,
    "label": "محركات البحث المعتمدة على الزاحف"
   }
  },
@@ -104,7 +104,7 @@ const CH2_POOL = [
   "answerIndex": 1,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#directories",
+   "url": "chapters/chapter-2-lesson.html#directories", "page": 34,
    "label": "محركات البحث المعتمدة على الأدلة"
   }
  },
@@ -121,7 +121,7 @@ const CH2_POOL = [
   "answerIndex": 0,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#crawler",
+   "url": "chapters/chapter-2-lesson.html#crawler", "page": 33,
    "label": "محركات البحث المعتمدة على الزاحف"
   }
  },
@@ -138,7 +138,7 @@ const CH2_POOL = [
   "answerIndex": 0,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#crawler",
+   "url": "chapters/chapter-2-lesson.html#crawler", "page": 32,
    "label": "محركات البحث المعتمدة على الزاحف"
   }
  },
@@ -155,7 +155,7 @@ const CH2_POOL = [
   "answerIndex": 1,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#directories",
+   "url": "chapters/chapter-2-lesson.html#directories", "page": 34,
    "label": "محركات البحث المعتمدة على الأدلة"
   }
  },
@@ -172,7 +172,7 @@ const CH2_POOL = [
   "answerIndex": 1,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#directories",
+   "url": "chapters/chapter-2-lesson.html#directories", "page": 34,
    "label": "محركات البحث المعتمدة على الأدلة"
   }
  },
@@ -189,7 +189,7 @@ const CH2_POOL = [
   "answerIndex": 2,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#meta",
+   "url": "chapters/chapter-2-lesson.html#meta", "page": 34,
    "label": "محركات البحث الفائقة"
   }
  },
@@ -206,7 +206,7 @@ const CH2_POOL = [
   "answerIndex": 0,
   "explanation": "الخيارين التانيين عيوب <b>الزاحف</b>.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#directories",
+   "url": "chapters/chapter-2-lesson.html#directories", "page": 34,
    "label": "محركات البحث المعتمدة على الأدلة"
   }
  },
@@ -217,7 +217,7 @@ const CH2_POOL = [
   "answer": true,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#directories",
+   "url": "chapters/chapter-2-lesson.html#directories", "page": 33,
    "label": "محركات البحث المعتمدة على الأدلة"
   }
  },
@@ -234,7 +234,7 @@ const CH2_POOL = [
   "answerIndex": 0,
   "explanation": "الزاحف بيتجوّل من رابط لرابط.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#crawler",
+   "url": "chapters/chapter-2-lesson.html#crawler", "page": 32,
    "label": "محركات البحث المعتمدة على الزاحف"
   }
  },
@@ -251,7 +251,7 @@ const CH2_POOL = [
   "answerIndex": 2,
   "explanation": "<b>المتقدم</b>.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#levels",
+   "url": "chapters/chapter-2-lesson.html#levels", "page": 36,
    "label": "مستويات مهارات البحث"
   }
  },
@@ -268,7 +268,7 @@ const CH2_POOL = [
   "answerIndex": 1,
   "explanation": "<b>البسيط</b>.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#levels",
+   "url": "chapters/chapter-2-lesson.html#levels", "page": 35,
    "label": "مستويات مهارات البحث"
   }
  },
@@ -285,7 +285,7 @@ const CH2_POOL = [
   "answerIndex": 1,
   "explanation": "<b>البسيط</b>.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#levels",
+   "url": "chapters/chapter-2-lesson.html#levels", "page": 35,
    "label": "مستويات مهارات البحث"
   }
  },
@@ -302,7 +302,7 @@ const CH2_POOL = [
   "answerIndex": 0,
   "explanation": "<b>الأساسي</b>.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#levels",
+   "url": "chapters/chapter-2-lesson.html#levels", "page": 35,
    "label": "مستويات مهارات البحث"
   }
  },
@@ -319,7 +319,7 @@ const CH2_POOL = [
   "answerIndex": 3,
   "explanation": "التلاتة.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#layers",
+   "url": "chapters/chapter-2-lesson.html#layers", "page": 43,
    "label": "طبقات شبكة الإنترنت"
   }
  },
@@ -336,7 +336,7 @@ const CH2_POOL = [
   "answerIndex": 0,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#layers",
+   "url": "chapters/chapter-2-lesson.html#layers", "page": 42,
    "label": "طبقات شبكة الإنترنت"
   }
  },
@@ -353,7 +353,7 @@ const CH2_POOL = [
   "answerIndex": 2,
   "explanation": "حوالي <b>16%</b> بس.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#layers",
+   "url": "chapters/chapter-2-lesson.html#layers", "page": 42,
    "label": "طبقات شبكة الإنترنت"
   }
  },
@@ -370,7 +370,7 @@ const CH2_POOL = [
   "answerIndex": 2,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#symbols",
+   "url": "chapters/chapter-2-lesson.html#symbols", "page": 37,
    "label": "رموز البحث المتقدم"
   }
  },
@@ -387,7 +387,7 @@ const CH2_POOL = [
   "answerIndex": 1,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#symbols",
+   "url": "chapters/chapter-2-lesson.html#symbols", "page": 37,
    "label": "رموز البحث المتقدم"
   }
  },
@@ -404,7 +404,7 @@ const CH2_POOL = [
   "answerIndex": 0,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#symbols",
+   "url": "chapters/chapter-2-lesson.html#symbols", "page": 37,
    "label": "رموز البحث المتقدم"
   }
  },
@@ -421,7 +421,7 @@ const CH2_POOL = [
   "answerIndex": 2,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#symbols",
+   "url": "chapters/chapter-2-lesson.html#symbols", "page": 37,
    "label": "رموز البحث المتقدم"
   }
  },
@@ -438,7 +438,7 @@ const CH2_POOL = [
   "answerIndex": 1,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#symbols",
+   "url": "chapters/chapter-2-lesson.html#symbols", "page": 37,
    "label": "رموز البحث المتقدم"
   }
  },
@@ -455,7 +455,7 @@ const CH2_POOL = [
   "answerIndex": 0,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#domains",
+   "url": "chapters/chapter-2-lesson.html#domains", "page": 39,
    "label": "نطاقات المستوى الأعلى"
   }
  },
@@ -472,7 +472,7 @@ const CH2_POOL = [
   "answerIndex": 1,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#domains",
+   "url": "chapters/chapter-2-lesson.html#domains", "page": 39,
    "label": "نطاقات المستوى الأعلى"
   }
  },
@@ -489,7 +489,7 @@ const CH2_POOL = [
   "answerIndex": 0,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#domains",
+   "url": "chapters/chapter-2-lesson.html#domains", "page": 39,
    "label": "نطاقات المستوى الأعلى"
   }
  },
@@ -506,7 +506,7 @@ const CH2_POOL = [
   "answerIndex": 1,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#domains",
+   "url": "chapters/chapter-2-lesson.html#domains", "page": 39,
    "label": "نطاقات المستوى الأعلى"
   }
  },
@@ -523,7 +523,7 @@ const CH2_POOL = [
   "answerIndex": 1,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#domains",
+   "url": "chapters/chapter-2-lesson.html#domains", "page": 39,
    "label": "نطاقات المستوى الأعلى"
   }
  },
@@ -540,7 +540,7 @@ const CH2_POOL = [
   "answerIndex": 0,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#domains",
+   "url": "chapters/chapter-2-lesson.html#domains", "page": 39,
    "label": "نطاقات المستوى الأعلى"
   }
  },
@@ -557,7 +557,7 @@ const CH2_POOL = [
   "answerIndex": 3,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#domains",
+   "url": "chapters/chapter-2-lesson.html#domains", "page": 39,
    "label": "نطاقات المستوى الأعلى"
   }
  },
@@ -574,7 +574,7 @@ const CH2_POOL = [
   "answerIndex": 2,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#domains",
+   "url": "chapters/chapter-2-lesson.html#domains", "page": 39,
    "label": "نطاقات المستوى الأعلى"
   }
  },
@@ -585,7 +585,7 @@ const CH2_POOL = [
   "answer": true,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#definition",
+   "url": "chapters/chapter-2-lesson.html#definition", "page": 32,
    "label": "مهارات البحث ومحركات البحث"
   }
  },
@@ -602,7 +602,7 @@ const CH2_POOL = [
   ],
   "explanation": "واسمو كمان bot أو spider.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#crawler",
+   "url": "chapters/chapter-2-lesson.html#crawler", "page": 32,
    "label": "محركات البحث المعتمدة على الزاحف"
   }
  },
@@ -619,7 +619,7 @@ const CH2_POOL = [
   "answerIndex": 0,
   "explanation": "<b>الفهرسة indexing</b>.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#crawler",
+   "url": "chapters/chapter-2-lesson.html#crawler", "page": 32,
    "label": "محركات البحث المعتمدة على الزاحف"
   }
  },
@@ -636,7 +636,7 @@ const CH2_POOL = [
   "answerIndex": 0,
   "explanation": "ومعها الكم الهائل من المعلومات.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#crawler",
+   "url": "chapters/chapter-2-lesson.html#crawler", "page": 33,
    "label": "محركات البحث المعتمدة على الزاحف"
   }
  },
@@ -647,7 +647,7 @@ const CH2_POOL = [
   "answer": false,
   "explanation": "بتنطابق الكلمات مع <b>الوصف بس</b>.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#directories",
+   "url": "chapters/chapter-2-lesson.html#directories", "page": 34,
    "label": "محركات البحث المعتمدة على الأدلة"
   }
  },
@@ -658,7 +658,7 @@ const CH2_POOL = [
   "answer": true,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#meta",
+   "url": "chapters/chapter-2-lesson.html#meta", "page": 34,
    "label": "محركات البحث الفائقة"
   }
  },
@@ -675,7 +675,7 @@ const CH2_POOL = [
   "answerIndex": 0,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#levels",
+   "url": "chapters/chapter-2-lesson.html#levels", "page": 36,
    "label": "مستويات مهارات البحث"
   }
  },
@@ -692,7 +692,7 @@ const CH2_POOL = [
   "answerIndex": 0,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#levels",
+   "url": "chapters/chapter-2-lesson.html#levels", "page": 36,
    "label": "مستويات مهارات البحث"
   }
  },
@@ -709,7 +709,7 @@ const CH2_POOL = [
   "answerIndex": 0,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#levels",
+   "url": "chapters/chapter-2-lesson.html#levels", "page": 35,
    "label": "مستويات مهارات البحث"
   }
  },
@@ -726,7 +726,7 @@ const CH2_POOL = [
   "answerIndex": 0,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#symbols",
+   "url": "chapters/chapter-2-lesson.html#symbols", "page": 37,
    "label": "رموز البحث المتقدم"
   }
  },
@@ -743,7 +743,7 @@ const CH2_POOL = [
   "answerIndex": 0,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#symbols",
+   "url": "chapters/chapter-2-lesson.html#symbols", "page": 37,
    "label": "رموز البحث المتقدم"
   }
  },
@@ -760,7 +760,7 @@ const CH2_POOL = [
   "answerIndex": 0,
   "explanation": "و sc = نطاق المستوى الثاني.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#url",
+   "url": "chapters/chapter-2-lesson.html#url", "page": 39,
    "label": "قراءة عنوان الويب"
   }
  },
@@ -771,7 +771,7 @@ const CH2_POOL = [
   "answer": false,
   "explanation": "<b>مو إجباري</b>، فبعض المواقع ما بتستخدمو.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#qn-2-48",
+   "url": "chapters/chapter-2-lesson.html#qn-2-48", "page": 38,
    "label": "قراءة عنوان الويب"
   }
  },
@@ -788,7 +788,7 @@ const CH2_POOL = [
   "answerIndex": 0,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#qn-2-49",
+   "url": "chapters/chapter-2-lesson.html#qn-2-49", "page": 38,
    "label": "قراءة عنوان الويب"
   }
  },
@@ -805,7 +805,7 @@ const CH2_POOL = [
   "answerIndex": 0,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#domains",
+   "url": "chapters/chapter-2-lesson.html#domains", "page": 39,
    "label": "نطاقات المستوى الأعلى"
   }
  },
@@ -822,7 +822,7 @@ const CH2_POOL = [
   "answerIndex": 0,
   "explanation": "رموز الدول من حرفين.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#domains",
+   "url": "chapters/chapter-2-lesson.html#domains", "page": 39,
    "label": "نطاقات المستوى الأعلى"
   }
  },
@@ -833,7 +833,7 @@ const CH2_POOL = [
   "answer": true,
   "explanation": "أما .com و.org و.net فبدها تحقق إضافي.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#evaluate",
+   "url": "chapters/chapter-2-lesson.html#evaluate", "page": 41,
    "label": "تقييم صفحة الويب"
   }
  },
@@ -850,7 +850,7 @@ const CH2_POOL = [
   "answerIndex": 3,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#evaluate",
+   "url": "chapters/chapter-2-lesson.html#evaluate", "page": 41,
    "label": "تقييم صفحة الويب"
   }
  },
@@ -861,7 +861,7 @@ const CH2_POOL = [
   "answer": false,
   "explanation": "<b>نادراً</b> ما تجري مراجعة.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#evaluate",
+   "url": "chapters/chapter-2-lesson.html#evaluate", "page": 41,
    "label": "تقييم صفحة الويب"
   }
  },
@@ -872,7 +872,7 @@ const CH2_POOL = [
   "answer": true,
   "explanation": "لأنو الصفحات ممكن تتغيّر أو تختفي.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#evaluate",
+   "url": "chapters/chapter-2-lesson.html#evaluate", "page": 41,
    "label": "تقييم صفحة الويب"
   }
  },
@@ -889,7 +889,7 @@ const CH2_POOL = [
   "answerIndex": 0,
   "explanation": "لأنها بدها أذونات (اسم مستخدم وكلمة مرور).",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#layers",
+   "url": "chapters/chapter-2-lesson.html#layers", "page": 43,
    "label": "طبقات شبكة الإنترنت"
   }
  },
@@ -906,7 +906,7 @@ const CH2_POOL = [
   "answerIndex": 0,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#layers",
+   "url": "chapters/chapter-2-lesson.html#layers", "page": 43,
    "label": "طبقات شبكة الإنترنت"
   }
  },
@@ -917,7 +917,7 @@ const CH2_POOL = [
   "answer": true,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#layers",
+   "url": "chapters/chapter-2-lesson.html#layers", "page": 43,
    "label": "طبقات شبكة الإنترنت"
   }
  },
@@ -934,7 +934,7 @@ const CH2_POOL = [
   "answerIndex": 3,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#tips",
+   "url": "chapters/chapter-2-lesson.html#tips", "page": 43,
    "label": "نصائح أثناء البحث"
   }
  }

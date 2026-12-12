@@ -8,7 +8,7 @@ const CH7_POOL = [
   "answer": true,
   "explanation": "صحيح: وهو أمر لا مفر منه يحدث على كل المستويات.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#conflict-concept",
+   "url": "chapters/chapter-7-lesson.html#conflict-concept", "page": 275,
    "label": "مفهوم الصراع"
   }
  },
@@ -19,7 +19,7 @@ const CH7_POOL = [
   "answer": false,
   "explanation": "خطأ: تظهر في إشاعة الإيجابية والتنافس بين الأفراد.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#conflict-importance",
+   "url": "chapters/chapter-7-lesson.html#conflict-importance", "page": 277,
    "label": "أهمية ومزايا إدارة الصراع"
   }
  },
@@ -30,7 +30,7 @@ const CH7_POOL = [
   "answer": true,
   "explanation": "صحيح.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#conflict-causes",
+   "url": "chapters/chapter-7-lesson.html#conflict-causes", "page": 278,
    "label": "أسباب ومصادر الصراع"
   }
  },
@@ -41,7 +41,7 @@ const CH7_POOL = [
   "answer": true,
   "explanation": "صحيح.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#conflict-causes",
+   "url": "chapters/chapter-7-lesson.html#conflict-causes", "page": 281,
    "label": "أسباب ومصادر الصراع"
   }
  },
@@ -52,7 +52,7 @@ const CH7_POOL = [
   "answer": false,
   "explanation": "خطأ: النزاع يقع حول القضايا وليس شخصياً.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#successful-view",
+   "url": "chapters/chapter-7-lesson.html#successful-view", "page": 281,
    "label": "رؤية الفريق الناجح للصراع"
   }
  },
@@ -63,7 +63,7 @@ const CH7_POOL = [
   "answer": true,
   "explanation": "صحيح.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#conflict-signs",
+   "url": "chapters/chapter-7-lesson.html#conflict-signs", "page": 282,
    "label": "مظاهر الصراع في الفريق"
   }
  },
@@ -74,7 +74,7 @@ const CH7_POOL = [
   "answer": false,
   "explanation": "خطأ: هو من الآثار الإيجابية.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#conflict-results",
+   "url": "chapters/chapter-7-lesson.html#conflict-results", "page": 285,
    "label": "نتائج الصراع"
   }
  },
@@ -85,7 +85,7 @@ const CH7_POOL = [
   "answer": false,
   "explanation": "خطأ: خمس استراتيجيات (نموذج توماس وكيلمان).",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#thomas-kilmann",
+   "url": "chapters/chapter-7-lesson.html#thomas-kilmann", "page": 291,
    "label": "نموذج توماس وكيلمان"
   }
  },
@@ -107,7 +107,7 @@ const CH7_POOL = [
   "answer": false,
   "explanation": "خطأ: القدر المتوسط من الصراع هو الذي يحسن الأداء.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#moderate-conflict",
+   "url": "chapters/chapter-7-lesson.html#moderate-conflict", "page": 276,
    "label": "المستوى المعتدل للصراع"
   }
  },
@@ -118,7 +118,7 @@ const CH7_POOL = [
   "answer": true,
   "explanation": "صحيح.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#conflict-signs",
+   "url": "chapters/chapter-7-lesson.html#conflict-signs", "page": 282,
    "label": "مظاهر الصراع في الفريق"
   }
  },
@@ -129,7 +129,7 @@ const CH7_POOL = [
   "answer": true,
   "explanation": "صحيح.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#conflict-types",
+   "url": "chapters/chapter-7-lesson.html#conflict-types", "page": 284,
    "label": "أنواع الصراع"
   }
  },
@@ -146,7 +146,7 @@ const CH7_POOL = [
   "answerIndex": 2,
   "explanation": "نموذج توماس وكيلمان: التعاون، التجنب، التنازل، التنافس، الحل الوسط.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#thomas-kilmann",
+   "url": "chapters/chapter-7-lesson.html#thomas-kilmann", "page": 293,
    "label": "نموذج توماس وكيلمان"
   }
  },
@@ -163,7 +163,7 @@ const CH7_POOL = [
   "answerIndex": 3,
   "explanation": "التنافس (القوة أو الإجبار).",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#competition",
+   "url": "chapters/chapter-7-lesson.html#competition", "page": 293,
    "label": "أسلوب التنافس"
   }
  },
@@ -180,7 +180,7 @@ const CH7_POOL = [
   "answerIndex": 3,
   "explanation": "كلها من الآثار السلبية.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#conflict-results",
+   "url": "chapters/chapter-7-lesson.html#conflict-results", "page": 288,
    "label": "نتائج الصراع"
   }
  },
@@ -197,7 +197,7 @@ const CH7_POOL = [
   "answerIndex": 2,
   "explanation": "حسب مفتاح المقرر (ص299): الاثنين معاً — التنافس على الموارد المحدودة، والاختلاف في الثقافة والقيم والعادات، من أسباب الصراع.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#conflict-causes",
+   "url": "chapters/chapter-7-lesson.html#conflict-causes", "page": 281,
    "label": "أسباب ومصادر الصراع"
   }
  },
@@ -214,7 +214,7 @@ const CH7_POOL = [
   "answerIndex": 0,
   "explanation": "مذكور ضمن الأسباب العامة للصراع.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#conflict-causes",
+   "url": "chapters/chapter-7-lesson.html#conflict-causes", "page": 281,
    "label": "أسباب ومصادر الصراع"
   }
  },
@@ -231,7 +231,7 @@ const CH7_POOL = [
   "answerIndex": 0,
   "explanation": "أما بُعد الحزم فيُقسَّم إلى حازم وغير حازم.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#thomas-kilmann",
+   "url": "chapters/chapter-7-lesson.html#thomas-kilmann", "page": 291,
    "label": "نموذج توماس وكيلمان"
   }
  },
@@ -242,7 +242,7 @@ const CH7_POOL = [
   "answer": false,
   "explanation": "خطأ: المنظمات الخالية من الصراع تتصف بالسكون والركود.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#conflict-importance",
+   "url": "chapters/chapter-7-lesson.html#conflict-importance", "page": 277,
    "label": "أهمية ومزايا إدارة الصراع"
   }
  },
@@ -253,7 +253,7 @@ const CH7_POOL = [
   "answer": true,
   "explanation": "صحيح.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#conflict-concept",
+   "url": "chapters/chapter-7-lesson.html#conflict-concept", "page": 275,
    "label": "مفهوم الصراع"
   }
  },
@@ -264,7 +264,7 @@ const CH7_POOL = [
   "answer": true,
   "explanation": "صحيح.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#conflict-concept",
+   "url": "chapters/chapter-7-lesson.html#conflict-concept", "page": 276,
    "label": "مفهوم الصراع"
   }
  },
@@ -275,7 +275,7 @@ const CH7_POOL = [
   "answer": true,
   "explanation": "صحيح.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#conflict-causes",
+   "url": "chapters/chapter-7-lesson.html#conflict-causes", "page": 279,
    "label": "أسباب ومصادر الصراع"
   }
  },
@@ -286,7 +286,7 @@ const CH7_POOL = [
   "answer": false,
   "explanation": "خطأ: هذا الصراع البنّاء. الهدّام يحدث في العلاقات والأشخاص والجوانب العاطفية.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#conflict-types",
+   "url": "chapters/chapter-7-lesson.html#conflict-types", "page": 284,
    "label": "أنواع الصراع"
   }
  },
@@ -297,7 +297,7 @@ const CH7_POOL = [
   "answer": true,
   "explanation": "صحيح.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#moderate-conflict",
+   "url": "chapters/chapter-7-lesson.html#moderate-conflict", "page": 284,
    "label": "المستوى المعتدل للصراع"
   }
  },
@@ -308,7 +308,7 @@ const CH7_POOL = [
   "answer": true,
   "explanation": "صحيح.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#moderate-conflict",
+   "url": "chapters/chapter-7-lesson.html#moderate-conflict", "page": 284,
    "label": "المستوى المعتدل للصراع"
   }
  },
@@ -319,7 +319,7 @@ const CH7_POOL = [
   "answer": false,
   "explanation": "خطأ: الرجوع إلى الماضي لا يعتبر حلاً، وحل المشكلات يكون في الحاضر فقط.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#successful-view",
+   "url": "chapters/chapter-7-lesson.html#successful-view", "page": 281,
    "label": "رؤية الفريق الناجح للصراع"
   }
  },
@@ -330,7 +330,7 @@ const CH7_POOL = [
   "answer": true,
   "explanation": "صحيح.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#thomas-kilmann",
+   "url": "chapters/chapter-7-lesson.html#thomas-kilmann", "page": 291,
    "label": "نموذج توماس وكيلمان"
   }
  },
@@ -341,7 +341,7 @@ const CH7_POOL = [
   "answer": true,
   "explanation": "صحيح.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#avoidance",
+   "url": "chapters/chapter-7-lesson.html#avoidance", "page": 293,
    "label": "أسلوب التجنب"
   }
  },
@@ -352,7 +352,7 @@ const CH7_POOL = [
   "answer": true,
   "explanation": "صحيح.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#accommodation",
+   "url": "chapters/chapter-7-lesson.html#accommodation", "page": 293,
    "label": "أسلوب التنازل"
   }
  },
@@ -363,7 +363,7 @@ const CH7_POOL = [
   "answer": false,
   "explanation": "خطأ: علاقة أخذ وعطاء متبادلة لا ينتج عنها رابح وخاسر.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#compromise",
+   "url": "chapters/chapter-7-lesson.html#compromise", "page": 294,
    "label": "أسلوب الحل الوسط"
   }
  },
@@ -374,7 +374,7 @@ const CH7_POOL = [
   "answer": true,
   "explanation": "صحيح.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#conflict-results",
+   "url": "chapters/chapter-7-lesson.html#conflict-results", "page": 287,
    "label": "نتائج الصراع"
   }
  },
@@ -385,7 +385,7 @@ const CH7_POOL = [
   "answer": true,
   "explanation": "صحيح.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#conflict-results",
+   "url": "chapters/chapter-7-lesson.html#conflict-results", "page": 288,
    "label": "نتائج الصراع"
   }
  },
@@ -396,7 +396,7 @@ const CH7_POOL = [
   "answer": false,
   "explanation": "خطأ: الأكثر فائدة صراعات المهام.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#conflict-types",
+   "url": "chapters/chapter-7-lesson.html#conflict-types", "page": 283,
    "label": "أنواع الصراع"
   }
  },
@@ -413,7 +413,7 @@ const CH7_POOL = [
   "answerIndex": 3,
   "explanation": "تدعيم اعتماد الأطراف بأن أهدافهم متوافقة.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#collaboration",
+   "url": "chapters/chapter-7-lesson.html#collaboration", "page": 292,
    "label": "أسلوب التعاون"
   }
  },
@@ -430,7 +430,7 @@ const CH7_POOL = [
   "answerIndex": 3,
   "explanation": "أسلوب التنازل (الإيثار).",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#accommodation",
+   "url": "chapters/chapter-7-lesson.html#accommodation", "page": 292,
    "label": "أسلوب التنازل"
   }
  },
@@ -447,7 +447,7 @@ const CH7_POOL = [
   "answerIndex": 0,
   "explanation": "«منتصف الطريق».",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#compromise",
+   "url": "chapters/chapter-7-lesson.html#compromise", "page": 294,
    "label": "أسلوب الحل الوسط"
   }
  },
@@ -464,7 +464,7 @@ const CH7_POOL = [
   "answerIndex": 0,
   "explanation": "والسياسة (إعادة توزيع القوى بنمط أوتوقراطي).",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#competition",
+   "url": "chapters/chapter-7-lesson.html#competition", "page": 293,
    "label": "أسلوب التنافس"
   }
  },
@@ -481,7 +481,7 @@ const CH7_POOL = [
   "answerIndex": 0,
   "explanation": "وكذلك غياب الجداول والمناقشات الجانبية.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#conflict-signs",
+   "url": "chapters/chapter-7-lesson.html#conflict-signs", "page": 282,
    "label": "مظاهر الصراع في الفريق"
   }
  },
@@ -498,7 +498,7 @@ const CH7_POOL = [
   "answerIndex": 0,
   "explanation": "بين وظائف المنظمة المختلفة مثل التمويل.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#conflict-causes",
+   "url": "chapters/chapter-7-lesson.html#conflict-causes", "page": 278,
    "label": "أسباب ومصادر الصراع"
   }
  },
@@ -509,7 +509,7 @@ const CH7_POOL = [
   "answer": false,
   "explanation": "خطأ: البنّاء إيجابي على الأهداف والخطط، والهدّام سلبي على العلاقات والأشخاص.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#conflict-types",
+   "url": "chapters/chapter-7-lesson.html#conflict-types", "page": 284,
    "label": "أنواع الصراع"
   }
  },
@@ -520,7 +520,7 @@ const CH7_POOL = [
   "answer": false,
   "explanation": "خطأ: غير متعاون وغير حازم.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#avoidance",
+   "url": "chapters/chapter-7-lesson.html#avoidance", "page": 292,
    "label": "أسلوب التجنب"
   }
  },
@@ -531,7 +531,7 @@ const CH7_POOL = [
   "answer": false,
   "explanation": "خطأ: التنافس = عدم التعاون مع حزم واستخدام القوة.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#competition",
+   "url": "chapters/chapter-7-lesson.html#competition", "page": 293,
    "label": "أسلوب التنافس"
   }
  },
@@ -542,7 +542,7 @@ const CH7_POOL = [
   "answer": false,
   "explanation": "خطأ: تتصف بالسكون والركود.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#conflict-importance",
+   "url": "chapters/chapter-7-lesson.html#conflict-importance", "page": 277,
    "label": "أهمية ومزايا إدارة الصراع"
   }
  }

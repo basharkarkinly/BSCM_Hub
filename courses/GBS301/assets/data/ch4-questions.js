@@ -6,7 +6,7 @@ const CH4_POOL = [
   "answer": true,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#components",
+   "url": "chapters/chapter-4-lesson.html#components", "page": 64,
    "label": "مكونات العرض: التعليمي والفني"
   }
  },
@@ -16,7 +16,7 @@ const CH4_POOL = [
   "answer": true,
   "explanation": "لأنها نقص تباين.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#color",
+   "url": "chapters/chapter-4-lesson.html#color", "page": 67,
    "label": "اللون والخلفية"
   }
  },
@@ -26,7 +26,7 @@ const CH4_POOL = [
   "answer": false,
   "explanation": "القاعدة هي <b>التباين</b> بين النص والخلفية، مو «غامق دايماً».",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#color",
+   "url": "chapters/chapter-4-lesson.html#color", "page": 67,
    "label": "اللون والخلفية"
   }
  },
@@ -36,7 +36,7 @@ const CH4_POOL = [
   "answer": false,
   "explanation": "<b>تجنّب الصور كخلفية للكتابة</b>.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#color",
+   "url": "chapters/chapter-4-lesson.html#color", "page": 67,
    "label": "اللون والخلفية"
   }
  },
@@ -46,7 +46,7 @@ const CH4_POOL = [
   "answer": false,
   "explanation": "<b>ما أكتر من 3 أنواع</b>، ومع توحيد نظام الكتابة.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#text",
+   "url": "chapters/chapter-4-lesson.html#text", "page": 69,
    "label": "النص"
   }
  },
@@ -62,7 +62,7 @@ const CH4_POOL = [
   "answerIndex": 3,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#principles",
+   "url": "chapters/chapter-4-lesson.html#principles", "page": 74,
    "label": "المبادئ العامة للتصميم"
   }
  },
@@ -78,7 +78,7 @@ const CH4_POOL = [
   "answerIndex": 3,
   "explanation": "التلاتة صح (والصوت لمجرد التسلية غلط).",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#media",
+   "url": "chapters/chapter-4-lesson.html#media", "page": 71,
    "label": "الصور والصوت والفيديو"
   }
  },
@@ -94,7 +94,7 @@ const CH4_POOL = [
   "answerIndex": 3,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#mistakes",
+   "url": "chapters/chapter-4-lesson.html#mistakes", "page": 74,
    "label": "الأخطاء الشائعة"
   }
  },
@@ -111,7 +111,7 @@ const CH4_POOL = [
   "answerIndex": 3,
   "explanation": "ومعهن بديل عن السبورة.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#uses",
+   "url": "chapters/chapter-4-lesson.html#uses", "page": 63,
    "label": "استخدامات العروض بالتعليم"
   }
  },
@@ -128,7 +128,7 @@ const CH4_POOL = [
   "answerIndex": 3,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#principles",
+   "url": "chapters/chapter-4-lesson.html#principles", "page": 66,
    "label": "المبادئ العامة للتصميم"
   }
  },
@@ -139,7 +139,7 @@ const CH4_POOL = [
   "answer": true,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#principles",
+   "url": "chapters/chapter-4-lesson.html#principles", "page": 66,
    "label": "المبادئ العامة للتصميم"
   }
  },
@@ -156,7 +156,7 @@ const CH4_POOL = [
   "answerIndex": 3,
   "explanation": "صح، وهنن ست مراحل.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#stages",
+   "url": "chapters/chapter-4-lesson.html#stages", "page": 73,
    "label": "مراحل تصميم العرض"
   }
  },
@@ -167,7 +167,7 @@ const CH4_POOL = [
   "answer": true,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#stages",
+   "url": "chapters/chapter-4-lesson.html#stages", "page": 73,
    "label": "مراحل تصميم العرض"
   }
  },
@@ -178,7 +178,7 @@ const CH4_POOL = [
   "answer": false,
   "explanation": "من <b>تلات إلى أربع</b> نقاط أساسية.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#tips",
+   "url": "chapters/chapter-4-lesson.html#tips", "page": 73,
    "label": "نصائح لعرض ناجح"
   }
  },
@@ -189,7 +189,7 @@ const CH4_POOL = [
   "answer": false,
   "explanation": "<b>بدون</b> التعليق النصي المكتوب حتى ما يتشتت المشاهد.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#media",
+   "url": "chapters/chapter-4-lesson.html#media", "page": 71,
    "label": "الصور والصوت والفيديو"
   }
  },
@@ -206,7 +206,7 @@ const CH4_POOL = [
   "answerIndex": 3,
   "explanation": "رسالة الشكر من <b>النصائح</b>.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#mistakes",
+   "url": "chapters/chapter-4-lesson.html#mistakes", "page": 74,
    "label": "الأخطاء الشائعة"
   }
  },
@@ -223,7 +223,7 @@ const CH4_POOL = [
   "answerIndex": 0,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#definition",
+   "url": "chapters/chapter-4-lesson.html#definition", "page": 62,
    "label": "تعريف العرض التقديمي"
   }
  },
@@ -240,7 +240,7 @@ const CH4_POOL = [
   "answerIndex": 3,
   "explanation": "الأربعة مذكورين بالكتاب.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#definition",
+   "url": "chapters/chapter-4-lesson.html#definition", "page": 62,
    "label": "تعريف العرض التقديمي"
   }
  },
@@ -251,7 +251,7 @@ const CH4_POOL = [
   "answer": false,
   "explanation": "بدها <b>معرفة علمية تقنية منظّمة ومهارات عملية عالية</b>.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#definition",
+   "url": "chapters/chapter-4-lesson.html#definition", "page": 62,
    "label": "تعريف العرض التقديمي"
   }
  },
@@ -262,7 +262,7 @@ const CH4_POOL = [
   "answer": true,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#uses",
+   "url": "chapters/chapter-4-lesson.html#uses", "page": 63,
    "label": "استخدامات العروض بالتعليم"
   }
  },
@@ -279,7 +279,7 @@ const CH4_POOL = [
   "answerIndex": 3,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#components",
+   "url": "chapters/chapter-4-lesson.html#components", "page": 64,
    "label": "مكونات العرض: التعليمي والفني"
   }
  },
@@ -296,7 +296,7 @@ const CH4_POOL = [
   "answerIndex": 0,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#components",
+   "url": "chapters/chapter-4-lesson.html#components", "page": 64,
    "label": "مكونات العرض: التعليمي والفني"
   }
  },
@@ -313,7 +313,7 @@ const CH4_POOL = [
   "answerIndex": 0,
   "explanation": "فالتنظيم بيبلّش من الوسط.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#principles",
+   "url": "chapters/chapter-4-lesson.html#principles", "page": 66,
    "label": "المبادئ العامة للتصميم"
   }
  },
@@ -330,7 +330,7 @@ const CH4_POOL = [
   "answerIndex": 3,
   "explanation": "ومعهن النص الطويل بأزرق أو أحمر صريح.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#color",
+   "url": "chapters/chapter-4-lesson.html#color", "page": 67,
    "label": "اللون والخلفية"
   }
  },
@@ -347,7 +347,7 @@ const CH4_POOL = [
   "answerIndex": 0,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#color",
+   "url": "chapters/chapter-4-lesson.html#color", "page": 67,
    "label": "اللون والخلفية"
   }
  },
@@ -358,7 +358,7 @@ const CH4_POOL = [
   "answer": false,
   "explanation": "الخلفيات <b>السادة</b>.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#color",
+   "url": "chapters/chapter-4-lesson.html#color", "page": 67,
    "label": "اللون والخلفية"
   }
  },
@@ -375,7 +375,7 @@ const CH4_POOL = [
   "answerIndex": 1,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#text",
+   "url": "chapters/chapter-4-lesson.html#text", "page": 69,
    "label": "النص"
   }
  },
@@ -392,7 +392,7 @@ const CH4_POOL = [
   "answerIndex": 0,
   "explanation": "وبالنصائح: ما يتجاوز 6 أسطر بالشريحة غير العناوين.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#text",
+   "url": "chapters/chapter-4-lesson.html#text", "page": 69,
    "label": "النص"
   }
  },
@@ -403,7 +403,7 @@ const CH4_POOL = [
   "answer": false,
   "explanation": "<b>البعد عن التمرير</b>، والنص الطويل بيتقسّم على أكتر من شاشة.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#text",
+   "url": "chapters/chapter-4-lesson.html#text", "page": 69,
    "label": "النص"
   }
  },
@@ -414,7 +414,7 @@ const CH4_POOL = [
   "answer": true,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#media",
+   "url": "chapters/chapter-4-lesson.html#media", "page": 70,
    "label": "الصور والصوت والفيديو"
   }
  },
@@ -425,7 +425,7 @@ const CH4_POOL = [
   "answer": false,
   "explanation": "لإضافة فهم لنقطة التعلم.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#media",
+   "url": "chapters/chapter-4-lesson.html#media", "page": 71,
    "label": "الصور والصوت والفيديو"
   }
  },
@@ -442,7 +442,7 @@ const CH4_POOL = [
   "answerIndex": 0,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#media",
+   "url": "chapters/chapter-4-lesson.html#media", "page": 71,
    "label": "الصور والصوت والفيديو"
   }
  },
@@ -459,7 +459,7 @@ const CH4_POOL = [
   "answerIndex": 2,
   "explanation": "تخطيط، تصميم، تنسيق، وسائط، تحسين، مراجعة.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#stages",
+   "url": "chapters/chapter-4-lesson.html#stages", "page": 73,
    "label": "مراحل تصميم العرض"
   }
  },
@@ -476,7 +476,7 @@ const CH4_POOL = [
   "answerIndex": 0,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#stages",
+   "url": "chapters/chapter-4-lesson.html#stages", "page": 73,
    "label": "مراحل تصميم العرض"
   }
  },
@@ -493,7 +493,7 @@ const CH4_POOL = [
   "answerIndex": 0,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#stages",
+   "url": "chapters/chapter-4-lesson.html#stages", "page": 73,
    "label": "مراحل تصميم العرض"
   }
  },
@@ -510,7 +510,7 @@ const CH4_POOL = [
   "answerIndex": 0,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#tips",
+   "url": "chapters/chapter-4-lesson.html#tips", "page": 74,
    "label": "نصائح لعرض ناجح"
   }
  },
@@ -527,7 +527,7 @@ const CH4_POOL = [
   "answerIndex": 3,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#tips",
+   "url": "chapters/chapter-4-lesson.html#tips", "page": 73,
    "label": "نصائح لعرض ناجح"
   }
  },
@@ -538,7 +538,7 @@ const CH4_POOL = [
   "answer": true,
   "explanation": "وبيزيد زمن فتحو.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#mistakes",
+   "url": "chapters/chapter-4-lesson.html#mistakes", "page": 74,
    "label": "الأخطاء الشائعة"
   }
  },
@@ -549,7 +549,7 @@ const CH4_POOL = [
   "answer": false,
   "explanation": "<b>ما بيتطلب</b> لأنو سهل وفيه قوالب جاهزة.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#powerpoint",
+   "url": "chapters/chapter-4-lesson.html#powerpoint", "page": 75,
    "label": "برنامج PowerPoint"
   }
  },
@@ -566,7 +566,7 @@ const CH4_POOL = [
   "answerIndex": 3,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#powerpoint",
+   "url": "chapters/chapter-4-lesson.html#powerpoint", "page": 76,
    "label": "برنامج PowerPoint"
   }
  }

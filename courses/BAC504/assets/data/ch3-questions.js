@@ -13,7 +13,7 @@ const CH3_POOL = [
   "answerIndex": 1,
   "explanation": "متوسط الأرباح = مجموع الأرباح ÷ 3 = (25,200+36,000+23,100)/3 = 84,300/3 = <b>28,100</b>.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#death",
+   "url": "chapters/chapter-3-lesson.html#death", "page": 108,
    "label": "شهرة المحل عند الوفاة"
   }
  },
@@ -30,7 +30,7 @@ const CH3_POOL = [
   "answerIndex": 1,
   "explanation": "شهرة المحل = متوسط الأرباح × 2 = 28,100 × 2 = <b>56,200</b>.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#death",
+   "url": "chapters/chapter-3-lesson.html#death", "page": 108,
    "label": "شهرة المحل عند الوفاة"
   }
  },
@@ -47,7 +47,7 @@ const CH3_POOL = [
   "answerIndex": 1,
   "explanation": "فائدة رأس المال = الحصة × المعدل × (الأشهر/12) = 26,200 × 5% × 6/12 = <b>655</b> ل.س.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#death",
+   "url": "chapters/chapter-3-lesson.html#death", "page": 108,
    "label": "فائدة رأس مال المتوفي"
   }
  },
@@ -64,7 +64,7 @@ const CH3_POOL = [
   "answerIndex": 1,
   "explanation": "المسحوبات دفعات سبق للشريك قبضها، فهي تُخصم من إجمالي مستحقاته: المجموع − المسحوبات = صافي مستحقات الورثة.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#death",
+   "url": "chapters/chapter-3-lesson.html#death", "page": 108,
    "label": "خصم المسحوبات"
   }
  },
@@ -81,7 +81,7 @@ const CH3_POOL = [
   "answerIndex": 3,
   "explanation": "توالي الخسائر سبب لـ<b>تخفيض</b> رأس المال، وليس زيادته. أما الثلاثة الأولى فهي أسباب حقيقية للزيادة.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#increase",
+   "url": "chapters/chapter-3-lesson.html#increase", "page": 65,
    "label": "أسباب زيادة رأس المال"
   }
  },
@@ -98,7 +98,7 @@ const CH3_POOL = [
   "answerIndex": 3,
   "explanation": "تخفيض رأس المال بالخسائر هو طريقة <b>لتخفيض</b> رأس المال، مو لزيادته. باقي الخيارات طرق حقيقية للزيادة (نقد/عيني، احتياطيات، قروض دائنة، أرصدة جارية دائنة، إعادة تقدير أرباح).",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#increase",
+   "url": "chapters/chapter-3-lesson.html#increase", "page": 73,
    "label": "طرق زيادة رأس المال"
   }
  },
@@ -109,7 +109,7 @@ const CH3_POOL = [
   "answer": true,
   "explanation": "صحيح، وهي إحدى الطرق الست لزيادة رأس المال.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#increase",
+   "url": "chapters/chapter-3-lesson.html#increase", "page": 66,
    "label": "طرق زيادة رأس المال"
   }
  },
@@ -120,7 +120,7 @@ const CH3_POOL = [
   "answer": false,
   "explanation": "خطأ: توزَّع أرباح (أو خسائر) إعادة التقدير <b>بنسبة توزيع الأرباح والخسائر</b> المتفق عليها بالعقد، وهي ليست بالضرورة نفس نسبة حصصهم في رأس المال.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#increase",
+   "url": "chapters/chapter-3-lesson.html#increase", "page": 65,
    "label": "توزيع أرباح إعادة التقدير"
   }
  },
@@ -131,7 +131,7 @@ const CH3_POOL = [
   "answer": true,
   "explanation": "صحيح: من ح/ احتياطي عام ← إلى ح/ رأس مال كل شريك، بنسبة توزيع الأرباح والخسائر.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#increase",
+   "url": "chapters/chapter-3-lesson.html#increase", "page": 69,
    "label": "تحويل الاحتياطي العام"
   }
  },
@@ -148,7 +148,7 @@ const CH3_POOL = [
   "answerIndex": 0,
   "explanation": "الزيادة موزّعة بالتساوي على 3 شركاء = 2,000,000 ÷ 3 = <b>666,667</b> تقريباً.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#increase",
+   "url": "chapters/chapter-3-lesson.html#increase", "page": 68,
    "label": "توزيع الزيادة بالتساوي"
   }
  },
@@ -165,7 +165,7 @@ const CH3_POOL = [
   "answerIndex": 1,
   "explanation": "قرض الشريك الدائن (التزام على الشركة) يُقفَل ويُحوَّل ليصبح جزءاً من رأس المال: <b>من ح/ قرض الشريك ← إلى ح/ رأس مال الشريك</b>.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#increase",
+   "url": "chapters/chapter-3-lesson.html#increase", "page": 65,
    "label": "استخدام القروض الدائنة"
   }
  },
@@ -182,7 +182,7 @@ const CH3_POOL = [
   "answerIndex": 2,
   "explanation": "التوسع بالأعمال سبب <b>لزيادة</b> رأس المال، وليس تخفيضه. باقي الأسباب حقيقية للتخفيض (ومنها كمان: الحاجة لإعادة تقدير الأصول لأن قيمها الدفترية أكبر من القيمة السوقية).",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#decrease",
+   "url": "chapters/chapter-3-lesson.html#decrease", "page": 65,
    "label": "أسباب تخفيض رأس المال"
   }
  },
@@ -199,7 +199,7 @@ const CH3_POOL = [
   "answerIndex": 0,
   "explanation": "تخفيض رأس المال بالخسائر بنسبة توزيع الأرباح والخسائر هو إحدى طرق <b>التخفيض</b> الأربع. باقي الخيارات طرق <b>زيادة</b>.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#decrease",
+   "url": "chapters/chapter-3-lesson.html#decrease", "page": 73,
    "label": "طرق تخفيض رأس المال"
   }
  },
@@ -210,7 +210,7 @@ const CH3_POOL = [
   "answer": true,
   "explanation": "صحيح، وهي إحدى طرق التخفيض الأربع.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#decrease",
+   "url": "chapters/chapter-3-lesson.html#decrease", "page": 73,
    "label": "طرق تخفيض رأس المال"
   }
  },
@@ -221,7 +221,7 @@ const CH3_POOL = [
   "answer": true,
   "explanation": "صحيح: إذا كان للشريك رصيد مدين (جاري أو قرض)، بيُقفل بتخفيض حصته في رأس المال.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#decrease",
+   "url": "chapters/chapter-3-lesson.html#decrease", "page": 73,
    "label": "طرق تخفيض رأس المال"
   }
  },
@@ -238,7 +238,7 @@ const CH3_POOL = [
   "answerIndex": 1,
   "explanation": "النسبة 1:2:3 (المجموع 6). الشريك الثالث نصيبه 3/6. بعد التخفيض = 4,500,000 × 3/6 = <b>2,250,000</b>.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#decrease",
+   "url": "chapters/chapter-3-lesson.html#decrease", "page": 73,
    "label": "الحفاظ على نسبة رأس المال"
   }
  },
@@ -255,7 +255,7 @@ const CH3_POOL = [
   "answerIndex": 0,
   "explanation": "حصته قبل = 6,000,000 × 3/6 = 3,000,000. حصته بعد = 2,250,000. التخفيض = 3,000,000 − 2,250,000 = <b>750,000</b>.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#decrease",
+   "url": "chapters/chapter-3-lesson.html#decrease", "page": 75,
    "label": "الحفاظ على نسبة رأس المال"
   }
  },
@@ -272,7 +272,7 @@ const CH3_POOL = [
   "answerIndex": 1,
   "explanation": "الخسائر (تماماً متل الأرباح) تُوزَّع دائماً بنسبة <b>توزيع الأرباح والخسائر</b> المنصوص عليها بالعقد.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#decrease",
+   "url": "chapters/chapter-3-lesson.html#decrease", "page": 65,
    "label": "توزيع الخسائر"
   }
  },
@@ -283,7 +283,7 @@ const CH3_POOL = [
   "answer": true,
   "explanation": "صحيح، بحسب أسلوب حساب رأس مال الشركاء: تُقفل الحسابات الجارية المدينة أولاً، ثم تُوزَّع الخسائر بنسبة الأرباح والخسائر.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#decrease",
+   "url": "chapters/chapter-3-lesson.html#decrease", "page": 73,
    "label": "ترتيب الإقفال"
   }
  },
@@ -300,7 +300,7 @@ const CH3_POOL = [
   "answerIndex": 0,
   "explanation": "الطريقتان: (1) شراء حصة (كل أو جزء) من الشركاء القدامى مباشرة، أو (2) تقديم رأس مال جديد يزيد فيه رأسمال الشركة نفسه.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#admission",
+   "url": "chapters/chapter-3-lesson.html#admission", "page": 79,
    "label": "طرق انضمام شريك جديد"
   }
  },
@@ -311,7 +311,7 @@ const CH3_POOL = [
   "answer": true,
   "explanation": "صحيح: شركات التضامن تقوم على الاعتبار الشخصي والمعرفة والثقة المتبادلة، فلازم إجماع الشركاء على أي تعديل بأشخاص العقد.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#admission",
+   "url": "chapters/chapter-3-lesson.html#admission", "page": 80,
    "label": "شروط الانضمام"
   }
  },
@@ -328,7 +328,7 @@ const CH3_POOL = [
   "answerIndex": 0,
   "explanation": "دفع أكثر من حصته ← اعتراف بقيمة إضافية للشركة ← <b>شهرة محل</b> تُوزَّع على الشركاء القدامى بنسبة توزيع الأرباح والخسائر.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#admission-new",
+   "url": "chapters/chapter-3-lesson.html#admission-new", "page": 85,
    "label": "شهرة المحل عند تقديم رأس مال جديد"
   }
  },
@@ -345,7 +345,7 @@ const CH3_POOL = [
   "answerIndex": 0,
   "explanation": "شهرة المحل = <b>الزيادة المدفوعة × مقلوب نسبة حصة الشريك الجديد في رأس المال</b>. مثلاً لو حصته الربع (1/4)، المقلوب = 4.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#admission-new",
+   "url": "chapters/chapter-3-lesson.html#admission-new", "page": 99,
    "label": "معادلة شهرة المحل"
   }
  },
@@ -362,7 +362,7 @@ const CH3_POOL = [
   "answerIndex": 0,
   "explanation": "دفع أقل من حصته ← الشركاء القدامى «دفعوا الفرق» ضمنياً بقبولهم شريكاً بأقل من القيمة العادلة ← <b>احتياطي رأسمالي</b> يُخصم من رؤوس أموالهم بنسبة توزيع الأرباح والخسائر.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#admission-new",
+   "url": "chapters/chapter-3-lesson.html#admission-new", "page": 85,
    "label": "الاحتياطي الرأسمالي"
   }
  },
@@ -379,7 +379,7 @@ const CH3_POOL = [
   "answerIndex": 1,
   "explanation": "رأس المال بعد الانضمام = 300,000 + 140,000 = 440,000. حصته = 440,000 × 1/4 = <b>110,000</b>.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#admission-new",
+   "url": "chapters/chapter-3-lesson.html#admission-new", "page": 85,
    "label": "حساب حصة الشريك الجديد"
   }
  },
@@ -396,7 +396,7 @@ const CH3_POOL = [
   "answerIndex": 0,
   "explanation": "الزيادة = المدفوع − الحصة الناتجة = 140,000 − 110,000 = <b>30,000</b>.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#admission-new",
+   "url": "chapters/chapter-3-lesson.html#admission-new", "page": 99,
    "label": "الزيادة المدفوعة"
   }
  },
@@ -413,7 +413,7 @@ const CH3_POOL = [
   "answerIndex": 2,
   "explanation": "شهرة المحل = الزيادة × مقلوب حصة الشريك الجديد = 30,000 × 4 = <b>120,000</b>.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#admission-new",
+   "url": "chapters/chapter-3-lesson.html#admission-new", "page": 102,
    "label": "قيمة شهرة المحل"
   }
  },
@@ -430,7 +430,7 @@ const CH3_POOL = [
   "answerIndex": 3,
   "explanation": "المسحوبات (ومسحوبات المخصص من الأرباح) تظهر في <b>جانب ما على الشريك</b> (مدين لحسابه)، لا في جانب ما له. بقية الخيارات كلها لمصلحته.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#death",
+   "url": "chapters/chapter-3-lesson.html#death", "page": 104,
    "label": "حساب الشريك المنفصل/المتوفي"
   }
  },
@@ -441,7 +441,7 @@ const CH3_POOL = [
   "answer": true,
   "explanation": "صحيح: صافي المستحق للورثة = إجمالي المستحقات (حصة رأس المال + فوائد + حصة أرباح + حصة شهرة...) − المسحوبات.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#death",
+   "url": "chapters/chapter-3-lesson.html#death", "page": 108,
    "label": "خصم المسحوبات"
   }
  },
@@ -452,7 +452,7 @@ const CH3_POOL = [
   "answer": true,
   "explanation": "صحيح: بما إن نتيجة السنة الحالية لسا ما ظهرت، بيُستخدم ربح العام السابق كأساس تقديري (منسوباً للمدة حتى الوفاة).",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#death",
+   "url": "chapters/chapter-3-lesson.html#death", "page": 107,
    "label": "تقدير نصيب الأرباح"
   }
  },
@@ -469,7 +469,7 @@ const CH3_POOL = [
   "answerIndex": 1,
   "explanation": "الفائدة = 40,000 × 5% × 6/12 = <b>1,000</b> ل.س.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#death",
+   "url": "chapters/chapter-3-lesson.html#death", "page": 108,
    "label": "فائدة رأس مال المتوفي"
   }
  },
@@ -486,7 +486,7 @@ const CH3_POOL = [
   "answerIndex": 0,
   "explanation": "نصيبه = ربح العام السابق × نسبته × (الأشهر حتى الوفاة/12) = 60,000 × 1/2 × 4/12 = <b>10,000</b>.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#death",
+   "url": "chapters/chapter-3-lesson.html#death", "page": 105,
    "label": "تقدير نصيب الأرباح"
   }
  },
@@ -503,7 +503,7 @@ const CH3_POOL = [
   "answerIndex": 1,
   "explanation": "كل عناصر مستحقات الشريك المتوفي (الأرباح، الأوراق المالية، الشهرة) تُوزَّع بنسبة <b>توزيع الأرباح والخسائر</b> المتفق عليها.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#death",
+   "url": "chapters/chapter-3-lesson.html#death", "page": 107,
    "label": "توزيع الأوراق المالية"
   }
  },
@@ -520,25 +520,25 @@ const CH3_POOL = [
   "answerIndex": 1,
   "explanation": "المبلغ المستحق للورثة يُعتبر <b>قرضاً</b> قدّمه الورثة للشركة (تسدده على دفعات)، ويستحق له فائدة سنوية على الرصيد المتبقي.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#death",
+   "url": "chapters/chapter-3-lesson.html#death", "page": 108,
    "label": "معاملة المبلغ المستحق كقرض"
   }
  },
   /* ===== أسئلة الكتاب (آخر الفصل) ===== */
-  {book:1, "origin": "bank", "type": "tf", "question": "تستخدم أرصدة الحسابات الجارية الدائنة في تخفيض رأس المال.", "answer": false, "explanation": "خطأ: الأرصدة الجارية الدائنة بتستخدم بزيادة رأس المال، والمدينة بتخفيضه.", "ref": {"url": "chapters/chapter-3-lesson.html#increase", "label": "زيادة رأس المال"}},
-  {book:2, "origin": "bank", "type": "tf", "question": "تستخدم أرباح إعادة التقدير في زيادة رأس المال.", "answer": true, "explanation": "صح: من طرق زيادة رأس المال.", "ref": {"url": "chapters/chapter-3-lesson.html#increase", "label": "زيادة رأس المال"}},
-  {book:3, "origin": "bank", "type": "tf", "question": "عند انضمام شريك جديد تقفل أرباح أو خسائر إعادة تقدير الأصول في حساب جاري الشركاء.", "answer": false, "explanation": "خطأ: بتقفل بحسابات رأس مال الشركاء القدامى بنسبة توزيع الأرباح والخسائر.", "ref": {"url": "chapters/chapter-3-lesson.html#admission", "label": "انضمام شريك"}},
-  {book:4, "origin": "bank", "type": "tf", "question": "يتم زيادة رأس المال في حال تزايد حاجة الشركة لتوسيع أعمالها.", "answer": true, "explanation": "صح.", "ref": {"url": "chapters/chapter-3-lesson.html#increase", "label": "زيادة رأس المال"}},
-  {book:5, "origin": "bank", "type": "tf", "question": "يتم توزيع الاحتياطيات والأرباح المحتجزة بنسبة توزيع الأرباح والخسائر بين الشركاء عند استخدامها في زيادة رأس المال.", "answer": true, "explanation": "صح.", "ref": {"url": "chapters/chapter-3-lesson.html#increase", "label": "زيادة رأس المال"}},
-  {book:6, "origin": "bank", "type": "tf", "question": "تقفل الاحتياطيات والأرباح المحتجزة في حساب رأس المال قبل انضمام الشريك الجديد.", "answer": true, "explanation": "صح: لأنها من حق الشركاء القدامى.", "ref": {"url": "chapters/chapter-3-lesson.html#admission", "label": "انضمام شريك"}},
-  {book:7, "origin": "bank", "type": "tf", "question": "يتضمن الجانب الدائن من حساب الشريك المنفصل كل ما يتوجب على الشريك دفعه للشركة.", "answer": false, "explanation": "خطأ: الجانب الدائن فيه حقوق الشريك، والمدين فيه ما يتوجب عليه للشركة.", "ref": {"url": "chapters/chapter-3-lesson.html#death", "label": "انفصال أو وفاة شريك"}},
-  {book:8, "origin": "bank", "type": "tf", "question": "عند انضمام شريك جديد على أساس شراء حصة من رأس مال الشركاء القدامى، فإن المبلغ الذي يسدده يعتبر حقاً للشركة.", "answer": false, "explanation": "خطأ: المبلغ بيروح للشركاء البائعين مباشرة، ورأس مال الشركة ما بيتغير.", "ref": {"url": "chapters/chapter-3-lesson.html#admission", "label": "انضمام شريك"}},
-  {book:9, "origin": "bank", "type": "mcq", "question": "يُعتبر تحويل رصيد حساب الاحتياطي العام أحد طرق:", "options": ["زيادة رأس المال", "تخفيض رأس المال", "انضمام شريك", "كل ما سبق غير صحيح"], "answerIndex": 0, "explanation": "تحويل الاحتياطي لرأس المال = زيادة رأس المال.", "ref": {"url": "chapters/chapter-3-lesson.html#increase", "label": "زيادة رأس المال"}},
-  {book:10, "origin": "bank", "type": "mcq", "question": "تنتج أرباح إعادة تقدير عناصر المركز المالي عند انضمام شريك جديد عن:", "options": ["زيادة في قيمة أصل عما هو عليه", "نقص في قيمة أصل عما هو عليه", "زيادة في قيمة التزام عما هو عليه", "كل ما سبق غير صحيح"], "answerIndex": 0, "explanation": "زيادة قيمة الأصل = ربح. (نقص الأصل أو زيادة الالتزام = خسارة.)", "ref": {"url": "chapters/chapter-3-lesson.html#admission", "label": "انضمام شريك"}},
-  {book:11, "origin": "bank", "type": "mcq", "question": "يكون رأس المال الكلي للشركة بعد انفصال الشريك وسداد حقوقه من الموارد الشخصية للشركاء:", "options": ["مساوياً لرأس المال الكلي قبل انفصال الشريك", "أكبر من رأس المال الكلي قبل انفصال الشريك", "أقل من رأس المال الكلي قبل انفصال الشريك", "كل ما سبق غير صحيح"], "answerIndex": 0, "explanation": "السداد من أموال الشركاء الخاصة بينقل حصة المنفصل لرؤوس أموالهم، فالإجمالي ما بيتغير.", "ref": {"url": "chapters/chapter-3-lesson.html#death", "label": "انفصال أو وفاة شريك"}},
-  {book:12, "origin": "bank", "type": "mcq", "question": "محمد وكريم شركاء في شركة تضامن يقتسمون الأرباح والخسائر بنسبة 2:1، بلغت أرباح إعادة تقدير المباني 200,000 ل.س والمخزون السلعي 100,000 ل.س. قيد إثبات أرباح إعادة التقدير هو:", "options": ["من ح/ إعادة التقدير 300,000 إلى المذكورين: ح/ مباني 200,000، ح/ مخزون سلعي 100,000", "من المذكورين: ح/ مباني 200,000، ح/ مخزون سلعي 100,000 إلى ح/ إعادة التقدير 300,000", "من المذكورين: ح/ مباني 100,000، ح/ مخزون سلعي 200,000 إلى ح/ إعادة التقدير 300,000", "كل ما سبق غير صحيح"], "answerIndex": 1, "explanation": "زيادة قيمة الأصول: الأصول مدينة بمبالغ زيادتها، وحساب إعادة التقدير دائن 300,000.", "ref": {"url": "chapters/chapter-3-lesson.html#admission", "label": "انضمام شريك"}},
-  {book:13, "origin": "bank", "type": "mcq", "question": "بالرجوع للسؤال السابق (أرباح المباني 200,000 والمخزون 100,000)، وبافتراض أن خسائر إعادة تقدير السيارات بلغت 450,000 ل.س، فإن رصيد حساب إعادة التقدير يبلغ:", "options": ["300,000 ل.س ربح إعادة تقدير", "450,000 ل.س خسارة إعادة تقدير", "200,000 ل.س ربح إعادة تقدير", "كل ما سبق غير صحيح"], "answerIndex": 3, "explanation": "300,000 ربح − 450,000 خسارة = 150,000 خسارة إعادة تقدير، ومو موجودة بالخيارات.", "ref": {"url": "chapters/chapter-3-lesson.html#admission", "label": "انضمام شريك"}},
-  {book:14, "origin": "bank", "type": "mcq", "question": "بالرجوع للسؤالين السابقين (خسارة إعادة تقدير 150,000 ونسبة محمد:كريم = 2:1)، قيد إقفال نتيجة إعادة التقدير هو:", "options": ["من المذكورين: ح/ رأس مال محمد 100,000، ح/ رأس مال كريم 50,000 إلى ح/ إعادة التقدير 150,000", "من ح/ إعادة التقدير 150,000 إلى المذكورين: ح/ رأس مال محمد 100,000، ح/ رأس مال كريم 50,000", "من ح/ إعادة التقدير 300,000 إلى المذكورين: ح/ رأس مال محمد 200,000، ح/ رأس مال كريم 100,000", "كل ما سبق غير صحيح"], "answerIndex": 0, "explanation": "الخسارة بتنقفل على رؤوس الأموال (مدينة) بنسبة 2:1، وحساب إعادة التقدير دائن.", "ref": {"url": "chapters/chapter-3-lesson.html#admission", "label": "انضمام شريك"}},
-  {book:15, "origin": "bank", "type": "mcq", "question": "عند سداد حقوق الشريك المنفصل من الموارد الشخصية للشركاء:", "options": ["يُجعل ح/ الشريك المنفصل مديناً وح/ رأس مال الشركاء الباقين دائناً", "يُجعل ح/ الصندوق أو المصرف مديناً وح/ الشريك المنفصل دائناً", "يُجعل ح/ الشريك المنفصل مديناً وح/ الصندوق أو المصرف دائناً", "كل ما سبق غير صحيح"], "answerIndex": 0, "explanation": "الفلوس ما طلعت من الشركة، بس حصة المنفصل انتقلت لرؤوس أموال الباقين.", "ref": {"url": "chapters/chapter-3-lesson.html#death", "label": "انفصال أو وفاة شريك"}},
-  {book:16, "origin": "bank", "type": "mcq", "question": "يتم تخفيض رأس المال من خلال:", "options": ["استخدام أرباح إعادة التقدير", "استخدام أرصدة الحسابات الجارية الدائنة", "استخدام أرصدة الحسابات الجارية المدينة", "كل ما سبق غير صحيح"], "answerIndex": 2, "explanation": "الأرصدة الجارية المدينة بتنقفل برأس المال فبتخفّضه، أما الدائنة وأرباح إعادة التقدير فبتزيده.", "ref": {"url": "chapters/chapter-3-lesson.html#decrease", "label": "تخفيض رأس المال"}}
+  {book:1, "origin": "bank", "type": "tf", "question": "تستخدم أرصدة الحسابات الجارية الدائنة في تخفيض رأس المال.", "answer": false, "explanation": "خطأ: الأرصدة الجارية الدائنة بتستخدم بزيادة رأس المال، والمدينة بتخفيضه.", "ref": {"url": "chapters/chapter-3-lesson.html#increase", "page": 66, "label": "زيادة رأس المال"}},
+  {book:2, "origin": "bank", "type": "tf", "question": "تستخدم أرباح إعادة التقدير في زيادة رأس المال.", "answer": true, "explanation": "صح: من طرق زيادة رأس المال.", "ref": {"url": "chapters/chapter-3-lesson.html#increase", "page": 68, "label": "زيادة رأس المال"}},
+  {book:3, "origin": "bank", "type": "tf", "question": "عند انضمام شريك جديد تقفل أرباح أو خسائر إعادة تقدير الأصول في حساب جاري الشركاء.", "answer": false, "explanation": "خطأ: بتقفل بحسابات رأس مال الشركاء القدامى بنسبة توزيع الأرباح والخسائر.", "ref": {"url": "chapters/chapter-3-lesson.html#admission", "page": 98, "label": "انضمام شريك"}},
+  {book:4, "origin": "bank", "type": "tf", "question": "يتم زيادة رأس المال في حال تزايد حاجة الشركة لتوسيع أعمالها.", "answer": true, "explanation": "صح.", "ref": {"url": "chapters/chapter-3-lesson.html#increase", "page": 65, "label": "زيادة رأس المال"}},
+  {book:5, "origin": "bank", "type": "tf", "question": "يتم توزيع الاحتياطيات والأرباح المحتجزة بنسبة توزيع الأرباح والخسائر بين الشركاء عند استخدامها في زيادة رأس المال.", "answer": true, "explanation": "صح.", "ref": {"url": "chapters/chapter-3-lesson.html#increase", "page": 66, "label": "زيادة رأس المال"}},
+  {book:6, "origin": "bank", "type": "tf", "question": "تقفل الاحتياطيات والأرباح المحتجزة في حساب رأس المال قبل انضمام الشريك الجديد.", "answer": true, "explanation": "صح: لأنها من حق الشركاء القدامى.", "ref": {"url": "chapters/chapter-3-lesson.html#admission", "page": 81, "label": "انضمام شريك"}},
+  {book:7, "origin": "bank", "type": "tf", "question": "يتضمن الجانب الدائن من حساب الشريك المنفصل كل ما يتوجب على الشريك دفعه للشركة.", "answer": false, "explanation": "خطأ: الجانب الدائن فيه حقوق الشريك، والمدين فيه ما يتوجب عليه للشركة.", "ref": {"url": "chapters/chapter-3-lesson.html#death", "page": 105, "label": "انفصال أو وفاة شريك"}},
+  {book:8, "origin": "bank", "type": "tf", "question": "عند انضمام شريك جديد على أساس شراء حصة من رأس مال الشركاء القدامى، فإن المبلغ الذي يسدده يعتبر حقاً للشركة.", "answer": false, "explanation": "خطأ: المبلغ بيروح للشركاء البائعين مباشرة، ورأس مال الشركة ما بيتغير.", "ref": {"url": "chapters/chapter-3-lesson.html#admission", "page": 85, "label": "انضمام شريك"}},
+  {book:9, "origin": "bank", "type": "mcq", "question": "يُعتبر تحويل رصيد حساب الاحتياطي العام أحد طرق:", "options": ["زيادة رأس المال", "تخفيض رأس المال", "انضمام شريك", "كل ما سبق غير صحيح"], "answerIndex": 0, "explanation": "تحويل الاحتياطي لرأس المال = زيادة رأس المال.", "ref": {"url": "chapters/chapter-3-lesson.html#increase", "page": 67, "label": "زيادة رأس المال"}},
+  {book:10, "origin": "bank", "type": "mcq", "question": "تنتج أرباح إعادة تقدير عناصر المركز المالي عند انضمام شريك جديد عن:", "options": ["زيادة في قيمة أصل عما هو عليه", "نقص في قيمة أصل عما هو عليه", "زيادة في قيمة التزام عما هو عليه", "كل ما سبق غير صحيح"], "answerIndex": 0, "explanation": "زيادة قيمة الأصل = ربح. (نقص الأصل أو زيادة الالتزام = خسارة.)", "ref": {"url": "chapters/chapter-3-lesson.html#admission", "page": 102, "label": "انضمام شريك"}},
+  {book:11, "origin": "bank", "type": "mcq", "question": "يكون رأس المال الكلي للشركة بعد انفصال الشريك وسداد حقوقه من الموارد الشخصية للشركاء:", "options": ["مساوياً لرأس المال الكلي قبل انفصال الشريك", "أكبر من رأس المال الكلي قبل انفصال الشريك", "أقل من رأس المال الكلي قبل انفصال الشريك", "كل ما سبق غير صحيح"], "answerIndex": 0, "explanation": "السداد من أموال الشركاء الخاصة بينقل حصة المنفصل لرؤوس أموالهم، فالإجمالي ما بيتغير.", "ref": {"url": "chapters/chapter-3-lesson.html#death", "page": 105, "label": "انفصال أو وفاة شريك"}},
+  {book:12, "origin": "bank", "type": "mcq", "question": "محمد وكريم شركاء في شركة تضامن يقتسمون الأرباح والخسائر بنسبة 2:1، بلغت أرباح إعادة تقدير المباني 200,000 ل.س والمخزون السلعي 100,000 ل.س. قيد إثبات أرباح إعادة التقدير هو:", "options": ["من ح/ إعادة التقدير 300,000 إلى المذكورين: ح/ مباني 200,000، ح/ مخزون سلعي 100,000", "من المذكورين: ح/ مباني 200,000، ح/ مخزون سلعي 100,000 إلى ح/ إعادة التقدير 300,000", "من المذكورين: ح/ مباني 100,000، ح/ مخزون سلعي 200,000 إلى ح/ إعادة التقدير 300,000", "كل ما سبق غير صحيح"], "answerIndex": 1, "explanation": "زيادة قيمة الأصول: الأصول مدينة بمبالغ زيادتها، وحساب إعادة التقدير دائن 300,000.", "ref": {"url": "chapters/chapter-3-lesson.html#admission", "page": 85, "label": "انضمام شريك"}},
+  {book:13, "origin": "bank", "type": "mcq", "question": "بالرجوع للسؤال السابق (أرباح المباني 200,000 والمخزون 100,000)، وبافتراض أن خسائر إعادة تقدير السيارات بلغت 450,000 ل.س، فإن رصيد حساب إعادة التقدير يبلغ:", "options": ["300,000 ل.س ربح إعادة تقدير", "450,000 ل.س خسارة إعادة تقدير", "200,000 ل.س ربح إعادة تقدير", "كل ما سبق غير صحيح"], "answerIndex": 3, "explanation": "300,000 ربح − 450,000 خسارة = 150,000 خسارة إعادة تقدير، ومو موجودة بالخيارات.", "ref": {"url": "chapters/chapter-3-lesson.html#admission", "page": 85, "label": "انضمام شريك"}},
+  {book:14, "origin": "bank", "type": "mcq", "question": "بالرجوع للسؤالين السابقين (خسارة إعادة تقدير 150,000 ونسبة محمد:كريم = 2:1)، قيد إقفال نتيجة إعادة التقدير هو:", "options": ["من المذكورين: ح/ رأس مال محمد 100,000، ح/ رأس مال كريم 50,000 إلى ح/ إعادة التقدير 150,000", "من ح/ إعادة التقدير 150,000 إلى المذكورين: ح/ رأس مال محمد 100,000، ح/ رأس مال كريم 50,000", "من ح/ إعادة التقدير 300,000 إلى المذكورين: ح/ رأس مال محمد 200,000، ح/ رأس مال كريم 100,000", "كل ما سبق غير صحيح"], "answerIndex": 0, "explanation": "الخسارة بتنقفل على رؤوس الأموال (مدينة) بنسبة 2:1، وحساب إعادة التقدير دائن.", "ref": {"url": "chapters/chapter-3-lesson.html#admission", "page": 105, "label": "انضمام شريك"}},
+  {book:15, "origin": "bank", "type": "mcq", "question": "عند سداد حقوق الشريك المنفصل من الموارد الشخصية للشركاء:", "options": ["يُجعل ح/ الشريك المنفصل مديناً وح/ رأس مال الشركاء الباقين دائناً", "يُجعل ح/ الصندوق أو المصرف مديناً وح/ الشريك المنفصل دائناً", "يُجعل ح/ الشريك المنفصل مديناً وح/ الصندوق أو المصرف دائناً", "كل ما سبق غير صحيح"], "answerIndex": 0, "explanation": "الفلوس ما طلعت من الشركة، بس حصة المنفصل انتقلت لرؤوس أموال الباقين.", "ref": {"url": "chapters/chapter-3-lesson.html#death", "page": 105, "label": "انفصال أو وفاة شريك"}},
+  {book:16, "origin": "bank", "type": "mcq", "question": "يتم تخفيض رأس المال من خلال:", "options": ["استخدام أرباح إعادة التقدير", "استخدام أرصدة الحسابات الجارية الدائنة", "استخدام أرصدة الحسابات الجارية المدينة", "كل ما سبق غير صحيح"], "answerIndex": 2, "explanation": "الأرصدة الجارية المدينة بتنقفل برأس المال فبتخفّضه، أما الدائنة وأرباح إعادة التقدير فبتزيده.", "ref": {"url": "chapters/chapter-3-lesson.html#decrease", "page": 73, "label": "تخفيض رأس المال"}}
 ];

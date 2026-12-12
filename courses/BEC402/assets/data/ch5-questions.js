@@ -13,7 +13,7 @@ const CH5_POOL = [
   "answerIndex": 1,
   "explanation": "x* = M/(2Px) = 50 و y* = M/(2Py) = 12.5 (وبيحقق الميزانية: 50 + 50 = 100).",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#dual",
+   "url": "chapters/chapter-5-lesson.html#dual", "page": 139,
    "label": "المسألة الثنوية وتابع الإنفاق"
   }
  },
@@ -30,7 +30,7 @@ const CH5_POOL = [
   "answerIndex": 2,
   "explanation": "التابع مو محدّب، فالحل بزاوية: 25² = 625 أكبر من (50/3)² ≈ 278.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#dual",
+   "url": "chapters/chapter-5-lesson.html#dual", "page": 139,
    "label": "المسألة الثنوية وتابع الإنفاق"
   }
  },
@@ -47,7 +47,7 @@ const CH5_POOL = [
   "answerIndex": 2,
   "explanation": "خط الميزانية ما بيتحرك.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#dual",
+   "url": "chapters/chapter-5-lesson.html#dual", "page": 139,
    "label": "المسألة الثنوية وتابع الإنفاق"
   }
  },
@@ -64,7 +64,7 @@ const CH5_POOL = [
   "answerIndex": 1,
   "explanation": "كل سلعة غيفن دنيا، والعكس مو صحيح.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#giffen",
+   "url": "chapters/chapter-5-lesson.html#giffen", "page": 139,
    "label": "السلعة الدنيا وسلعة غيفن"
   }
  },
@@ -81,7 +81,7 @@ const CH5_POOL = [
   "answerIndex": 1,
   "explanation": "حسب مفتاح الكتاب.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#sub-income",
+   "url": "chapters/chapter-5-lesson.html#sub-income", "page": 140,
    "label": "أثر الإبدال وأثر الدخل"
   }
  },
@@ -98,7 +98,7 @@ const CH5_POOL = [
   "answerIndex": 3,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#price-consumption",
+   "url": "chapters/chapter-5-lesson.html#price-consumption", "page": 140,
    "label": "منحنى سعر-استهلاك والطلب العادي"
   }
  },
@@ -115,7 +115,7 @@ const CH5_POOL = [
   "answerIndex": 0,
   "explanation": "تغيّر سعر السلعة نفسها = حركة على المنحنى.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#price-consumption",
+   "url": "chapters/chapter-5-lesson.html#price-consumption", "page": 140,
    "label": "منحنى سعر-استهلاك والطلب العادي"
   }
  },
@@ -127,7 +127,7 @@ const CH5_POOL = [
   "answerIndex": 2,
   "explanation": "منحنى سعر-استهلاك بيربط نقاط التوازن لما يتغير السعر، ومنو منشتق منحنى الطلب العادي. أما آنجل ونقاط التوازن لما يتغير الدخل فمن منحنى دخل-استهلاك.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#price-consumption",
+   "url": "chapters/chapter-5-lesson.html#price-consumption", "page": 112,
    "label": "منحنى سعر-استهلاك والطلب العادي"
   }
  },
@@ -144,7 +144,7 @@ const CH5_POOL = [
   "answerIndex": 0,
   "explanation": "المجموعة المجدية بتنكمش.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#sub-income",
+   "url": "chapters/chapter-5-lesson.html#sub-income", "page": 121,
    "label": "أثر الإبدال وأثر الدخل"
   }
  },
@@ -161,7 +161,7 @@ const CH5_POOL = [
   "answerIndex": 2,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#engel",
+   "url": "chapters/chapter-5-lesson.html#engel", "page": 110,
    "label": "منحنى آنجل والسلع العادية والدنيا"
   }
  },
@@ -178,7 +178,7 @@ const CH5_POOL = [
   "answerIndex": 2,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#income-consumption",
+   "url": "chapters/chapter-5-lesson.html#income-consumption", "page": 110,
    "label": "منحنى دخل-استهلاك"
   }
  },
@@ -195,7 +195,7 @@ const CH5_POOL = [
   "answerIndex": 3,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#income-consumption",
+   "url": "chapters/chapter-5-lesson.html#income-consumption", "page": 108,
    "label": "منحنى دخل-استهلاك"
   }
  },
@@ -212,7 +212,7 @@ const CH5_POOL = [
   "answerIndex": 1,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#price-consumption",
+   "url": "chapters/chapter-5-lesson.html#price-consumption", "page": 112,
    "label": "منحنى سعر-استهلاك والطلب العادي"
   }
  },
@@ -229,7 +229,7 @@ const CH5_POOL = [
   "answerIndex": 0,
   "explanation": "الدخل هو اللي بيتغيّر ضمنياً.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#compensated",
+   "url": "chapters/chapter-5-lesson.html#compensated", "page": 118,
    "label": "تابع الطلب المعوَّض"
   }
  },
@@ -240,7 +240,7 @@ const CH5_POOL = [
   "answer": true,
   "explanation": "الكمية بتنقص مع الدخل.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#engel",
+   "url": "chapters/chapter-5-lesson.html#engel", "page": 110,
    "label": "منحنى آنجل والسلع العادية والدنيا"
   }
  },
@@ -251,7 +251,7 @@ const CH5_POOL = [
   "answer": false,
   "explanation": "بين سعر <b>سلعة أخرى</b> والكمية المطلوبة من السلعة.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#cross",
+   "url": "chapters/chapter-5-lesson.html#cross", "page": 114,
    "label": "الطلب التقاطعي: البدائل والمكمّلات"
   }
  },
@@ -268,7 +268,7 @@ const CH5_POOL = [
   "answerIndex": 0,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#cross",
+   "url": "chapters/chapter-5-lesson.html#cross", "page": 114,
    "label": "الطلب التقاطعي: البدائل والمكمّلات"
   }
  },
@@ -285,7 +285,7 @@ const CH5_POOL = [
   "answerIndex": 0,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#cross",
+   "url": "chapters/chapter-5-lesson.html#cross", "page": 114,
    "label": "الطلب التقاطعي: البدائل والمكمّلات"
   }
  },
@@ -302,7 +302,7 @@ const CH5_POOL = [
   "answerIndex": 2,
   "explanation": "تصغير الإنفاق بقيد المنفعة.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#dual",
+   "url": "chapters/chapter-5-lesson.html#dual", "page": 130,
    "label": "المسألة الثنوية وتابع الإنفاق"
   }
  },
@@ -313,7 +313,7 @@ const CH5_POOL = [
   "answer": false,
   "explanation": "عن الكمية المطلوبة <b>من السلعة نفسها</b>؛ اللي وصفتو هو التقاطعي.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#price-consumption",
+   "url": "chapters/chapter-5-lesson.html#price-consumption", "page": 114,
    "label": "منحنى سعر-استهلاك والطلب العادي"
   }
  },
@@ -330,7 +330,7 @@ const CH5_POOL = [
   "answerIndex": 0,
   "explanation": "x صارت أرخص نسبياً فالمستهلك بيبدّل لصالحها وعلى حساب y. (تظليل ملف الدورات كان على «زيادة»، وحسب منطق الكتاب الجواب «تخفيض».)",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#sub-income",
+   "url": "chapters/chapter-5-lesson.html#sub-income", "page": 121,
    "label": "أثر الإبدال وأثر الدخل"
   }
  },
@@ -341,7 +341,7 @@ const CH5_POOL = [
   "answer": true,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#income-consumption",
+   "url": "chapters/chapter-5-lesson.html#income-consumption", "page": 108,
    "label": "منحنى دخل-استهلاك"
   }
  },
@@ -352,7 +352,7 @@ const CH5_POOL = [
   "answer": false,
   "explanation": "بتكون عادية للفقير لحد ما يوصل دخلو لحد معيّن.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#engel",
+   "url": "chapters/chapter-5-lesson.html#engel", "page": 110,
    "label": "منحنى آنجل والسلع العادية والدنيا"
   }
  },
@@ -363,7 +363,7 @@ const CH5_POOL = [
   "answer": true,
   "explanation": "خط الميزانية بيصير أشد انحداراً.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#price-consumption",
+   "url": "chapters/chapter-5-lesson.html#price-consumption", "page": 112,
    "label": "منحنى سعر-استهلاك والطلب العادي"
   }
  },
@@ -374,7 +374,7 @@ const CH5_POOL = [
   "answer": true,
   "explanation": "إجمالي لأنو الدخل الحقيقي تغيّر كمان.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#cross",
+   "url": "chapters/chapter-5-lesson.html#cross", "page": 114,
    "label": "الطلب التقاطعي: البدائل والمكمّلات"
   }
  },
@@ -391,7 +391,7 @@ const CH5_POOL = [
   "answerIndex": 0,
   "explanation": "متل السكر والشاي.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#cross",
+   "url": "chapters/chapter-5-lesson.html#cross", "page": 116,
    "label": "الطلب التقاطعي: البدائل والمكمّلات"
   }
  },
@@ -402,7 +402,7 @@ const CH5_POOL = [
   "answer": false,
   "explanation": "<b>هابطة دوماً</b> طالما منحنيات السواء محدّبة.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#compensated",
+   "url": "chapters/chapter-5-lesson.html#compensated", "page": 119,
    "label": "تابع الطلب المعوَّض"
   }
  },
@@ -419,7 +419,7 @@ const CH5_POOL = [
   "answerIndex": 0,
   "explanation": "وأثر الدخل بثبات السعر النسبي.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#sub-income",
+   "url": "chapters/chapter-5-lesson.html#sub-income", "page": 121,
    "label": "أثر الإبدال وأثر الدخل"
   }
  },
@@ -430,7 +430,7 @@ const CH5_POOL = [
   "answer": true,
   "explanation": "نتيجة تناقص المعدل الحدي للإبدال.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#sub-income",
+   "url": "chapters/chapter-5-lesson.html#sub-income", "page": 124,
    "label": "أثر الإبدال وأثر الدخل"
   }
  },
@@ -441,7 +441,7 @@ const CH5_POOL = [
   "answer": false,
   "explanation": "بالعادية بنفس الاتجاه؛ المعاكس بالسلعة الدنيا.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#sub-income",
+   "url": "chapters/chapter-5-lesson.html#sub-income", "page": 124,
    "label": "أثر الإبدال وأثر الدخل"
   }
  },
@@ -458,7 +458,7 @@ const CH5_POOL = [
   "answerIndex": 0,
   "explanation": "شرطين معاً.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#giffen",
+   "url": "chapters/chapter-5-lesson.html#giffen", "page": 126,
    "label": "السلعة الدنيا وسلعة غيفن"
   }
  },
@@ -469,7 +469,7 @@ const CH5_POOL = [
   "answer": false,
   "explanation": "القرائن <b>محدودة جداً</b> وسلعة غيفن لسا «نظرية».",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#giffen",
+   "url": "chapters/chapter-5-lesson.html#giffen", "page": 128,
    "label": "السلعة الدنيا وسلعة غيفن"
   }
  },
@@ -486,7 +486,7 @@ const CH5_POOL = [
   "answerIndex": 0,
   "explanation": "والأولية بتعطي تابع المنفعة غير المباشر.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#dual",
+   "url": "chapters/chapter-5-lesson.html#dual", "page": 129,
    "label": "المسألة الثنوية وتابع الإنفاق"
   }
  },
@@ -503,7 +503,7 @@ const CH5_POOL = [
   "answerIndex": 0,
   "explanation": "من مثال الكتاب.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#dual",
+   "url": "chapters/chapter-5-lesson.html#dual", "page": 131,
    "label": "المسألة الثنوية وتابع الإنفاق"
   }
  }

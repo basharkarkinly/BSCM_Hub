@@ -8,7 +8,7 @@ const CH2_POOL = [
   "answer": false,
   "explanation": "خطأ: الملابس والمظهر العام بتؤثر على الانطباعات الأولية.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#appearance",
+   "url": "chapters/chapter-2-lesson.html#appearance", "page": 41,
    "label": "المظهر العام"
   }
  },
@@ -19,7 +19,7 @@ const CH2_POOL = [
   "answer": false,
   "explanation": "خطأ: الزينة والمجوهرات بالحد الأدنى، وللإناث عدم المبالغة بالحلي والمكياج.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#appearance",
+   "url": "chapters/chapter-2-lesson.html#appearance", "page": 41,
    "label": "المظهر العام"
   }
  },
@@ -30,7 +30,7 @@ const CH2_POOL = [
   "answer": false,
   "explanation": "خطأ: التعليقات السلبية عن مكان عملك الحالي أو السابق من الأمور الممنوعة.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#donts",
+   "url": "chapters/chapter-2-lesson.html#donts", "page": 54,
    "label": "أمور ممنوعة أثناء المقابلة"
   }
  },
@@ -41,7 +41,7 @@ const CH2_POOL = [
   "answer": false,
   "explanation": "خطأ: لا تتحدث عن الراتب قبل قبولك بالوظيفة؛ الاستفسار عنه بيكون بعد القبول.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#donts",
+   "url": "chapters/chapter-2-lesson.html#donts", "page": 54,
    "label": "أمور ممنوعة أثناء المقابلة"
   }
  },
@@ -52,7 +52,7 @@ const CH2_POOL = [
   "answer": true,
   "explanation": "صحيح: اللبس الرسمي النظيف والمرتب جزء أساسي من التحضير.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#appearance",
+   "url": "chapters/chapter-2-lesson.html#appearance", "page": 41,
    "label": "المظهر العام"
   }
  },
@@ -63,7 +63,7 @@ const CH2_POOL = [
   "answer": true,
   "explanation": "صحيح: الأنواع هي الهاتفية والفردية واللجنة وكاميرا الويب والجماعية.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#types",
+   "url": "chapters/chapter-2-lesson.html#types", "page": 46,
    "label": "أنواع مقابلات العمل"
   }
  },
@@ -74,7 +74,7 @@ const CH2_POOL = [
   "answer": false,
   "explanation": "خطأ: التحضير الجيد وتقييم نفسك ومعرفة المطلوب من الوظيفة بيحدد هدفك.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#qn-2-6",
+   "url": "chapters/chapter-2-lesson.html#qn-2-6", "page": 57,
    "label": "كيف تحضّر للمقابلة"
   }
  },
@@ -96,7 +96,7 @@ const CH2_POOL = [
   "answer": true,
   "explanation": "صحيح، أما مقابلة اللجنة فهي لجنة من عدة أشخاص تطرح الأسئلة.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#group",
+   "url": "chapters/chapter-2-lesson.html#group", "page": 46,
    "label": "المقابلة الجماعية"
   }
  },
@@ -113,7 +113,7 @@ const CH2_POOL = [
   "answerIndex": 3,
   "explanation": "مقابلة اللجنة (Panel): عدة أشخاص يسألون المتقدم.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#panel",
+   "url": "chapters/chapter-2-lesson.html#panel", "page": 46,
    "label": "مقابلة اللجنة"
   }
  },
@@ -130,7 +130,7 @@ const CH2_POOL = [
   "answerIndex": 3,
   "explanation": "المقابلة الجماعية (Group): عدة متقدمين بنفس الوقت وسؤال واحد.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#group",
+   "url": "chapters/chapter-2-lesson.html#group", "page": 47,
    "label": "المقابلة الجماعية"
   }
  },
@@ -147,7 +147,7 @@ const CH2_POOL = [
   "answerIndex": 0,
   "explanation": "المقابلة الهاتفية أداة فرز أولي قبل دعوة المتقدم.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#phone",
+   "url": "chapters/chapter-2-lesson.html#phone", "page": 46,
    "label": "المقابلة الهاتفية"
   }
  },
@@ -164,7 +164,7 @@ const CH2_POOL = [
   "answerIndex": 1,
   "explanation": "من أسئلة المقابلة التقليدية لاستكشاف نقاط القوة والضعف.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#traditional",
+   "url": "chapters/chapter-2-lesson.html#traditional", "page": 43,
    "label": "المقابلة التقليدية"
   }
  },
@@ -181,7 +181,7 @@ const CH2_POOL = [
   "answerIndex": 0,
   "explanation": "هذا مثال على أسلوب لعب الأدوار.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#roleplay",
+   "url": "chapters/chapter-2-lesson.html#roleplay", "page": 36,
    "label": "لعب الأدوار"
   }
  },
@@ -198,7 +198,7 @@ const CH2_POOL = [
   "answerIndex": 0,
   "explanation": "اسأل عن فرص التطور الوظيفي والتدريب، لا عن راتب المدير.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#ask",
+   "url": "chapters/chapter-2-lesson.html#ask", "page": 54,
    "label": "الأسئلة بنهاية المقابلة"
   }
  },
@@ -215,7 +215,7 @@ const CH2_POOL = [
   "answerIndex": 1,
   "explanation": "مقابلة كاميرا الويب / الإنترنت (مثل Skype).",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#webcam",
+   "url": "chapters/chapter-2-lesson.html#webcam", "page": 46,
    "label": "مقابلة كاميرا الويب"
   }
  },
@@ -232,7 +232,7 @@ const CH2_POOL = [
   "answerIndex": 1,
   "explanation": "التعليق السلبي عن العمل السابق ممنوع أثناء المقابلة وليس من خطوات التحضير.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#prepare",
+   "url": "chapters/chapter-2-lesson.html#prepare", "page": 41,
    "label": "كيف تحضّر للمقابلة"
   }
  },
@@ -249,7 +249,7 @@ const CH2_POOL = [
   "answerIndex": 1,
   "explanation": "مراحل مقابلة العمل: التحضير ثم المقابلة ثم ما بعدها.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#meaning",
+   "url": "chapters/chapter-2-lesson.html#meaning", "page": 39,
    "label": "ماذا تعني مقابلة العمل"
   }
  },
@@ -266,7 +266,7 @@ const CH2_POOL = [
   "answerIndex": 3,
   "explanation": "الإعلان، ثم استقبال الطلبات والسير، ثم اختبارات التوظيف، ثم مقابلة الموارد البشرية، ثم مقابلة القسم، ثم الاختيار.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#hiring-stages",
+   "url": "chapters/chapter-2-lesson.html#hiring-stages", "page": 39,
    "label": "مراحل عملية التوظيف"
   }
  },
@@ -277,7 +277,7 @@ const CH2_POOL = [
   "answer": true,
   "explanation": "صحيح (Dessler, 2017).",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#meaning",
+   "url": "chapters/chapter-2-lesson.html#meaning", "page": 42,
    "label": "ماذا تعني مقابلة العمل"
   }
  },
@@ -288,7 +288,7 @@ const CH2_POOL = [
   "answer": true,
   "explanation": "صحيح.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#meaning",
+   "url": "chapters/chapter-2-lesson.html#meaning", "page": 47,
    "label": "ماذا تعني مقابلة العمل"
   }
  },
@@ -299,7 +299,7 @@ const CH2_POOL = [
   "answer": true,
   "explanation": "صحيح، وتفقّد المكان قبل يوم أو يومين.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#prepare",
+   "url": "chapters/chapter-2-lesson.html#prepare", "page": 42,
    "label": "كيف تحضّر للمقابلة"
   }
  },
@@ -310,7 +310,7 @@ const CH2_POOL = [
   "answer": true,
   "explanation": "صحيح، ومعهم التحدث بصوت واضح والاستماع الفعال.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#impression",
+   "url": "chapters/chapter-2-lesson.html#impression", "page": 43,
    "label": "إدارة الانطباع"
   }
  },
@@ -321,7 +321,7 @@ const CH2_POOL = [
   "answer": true,
   "explanation": "صحيح.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#types",
+   "url": "chapters/chapter-2-lesson.html#types", "page": 46,
    "label": "أنواع مقابلات العمل"
   }
  },
@@ -343,7 +343,7 @@ const CH2_POOL = [
   "answer": true,
   "explanation": "صحيح.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#stress",
+   "url": "chapters/chapter-2-lesson.html#stress", "page": 36,
    "label": "مقابلة الإجهاد"
   }
  },
@@ -354,7 +354,7 @@ const CH2_POOL = [
   "answer": false,
   "explanation": "خطأ: هذه المقابلة السلوكية. الموقفية بصيغة المستقبل: «ماذا ستفعل لو...».",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#situational",
+   "url": "chapters/chapter-2-lesson.html#situational", "page": 36,
    "label": "المقابلة الموقفية"
   }
  },
@@ -365,7 +365,7 @@ const CH2_POOL = [
   "answer": true,
   "explanation": "صحيح.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#behavioral",
+   "url": "chapters/chapter-2-lesson.html#behavioral", "page": 57,
    "label": "المقابلة السلوكية"
   }
  },
@@ -398,7 +398,7 @@ const CH2_POOL = [
   "answer": true,
   "explanation": "صحيح، وتكون عادةً بعد اختبارات التوظيف ومقابلات الموارد البشرية.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#technical",
+   "url": "chapters/chapter-2-lesson.html#technical", "page": 43,
    "label": "المقابلة الفنية"
   }
  },
@@ -409,7 +409,7 @@ const CH2_POOL = [
   "answer": false,
   "explanation": "خطأ: ضع الموبايل صامتاً.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#donts",
+   "url": "chapters/chapter-2-lesson.html#donts", "page": 54,
    "label": "أمور ممنوعة أثناء المقابلة"
   }
  },
@@ -420,7 +420,7 @@ const CH2_POOL = [
   "answer": false,
   "explanation": "خطأ: اشكرهم مهما كانت نتيجة المقابلة.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#after",
+   "url": "chapters/chapter-2-lesson.html#after", "page": 55,
    "label": "ما بعد المقابلة"
   }
  },
@@ -454,7 +454,7 @@ const CH2_POOL = [
   "answerIndex": 1,
   "explanation": "أسئلة بصيغة الماضي تطلب مثالاً = المقابلة السلوكية.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#behavioral",
+   "url": "chapters/chapter-2-lesson.html#behavioral", "page": 60,
    "label": "المقابلة السلوكية"
   }
  },
@@ -471,7 +471,7 @@ const CH2_POOL = [
   "answerIndex": 0,
   "explanation": "بعد القبول: استفسر عن الراتب وفاوضهم عليه.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#accepted",
+   "url": "chapters/chapter-2-lesson.html#accepted", "page": 55,
    "label": "عند قبولك بالوظيفة"
   }
  },
@@ -488,7 +488,7 @@ const CH2_POOL = [
   "answerIndex": 1,
   "explanation": "للاستفسار عن النتيجة وإظهار الاهتمام.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#after-interview",
+   "url": "chapters/chapter-2-lesson.html#after-interview", "page": 54,
    "label": "ما بعد المقابلة"
   }
  },
@@ -499,7 +499,7 @@ const CH2_POOL = [
   "answer": false,
   "explanation": "خطأ: التأخر يترك انطباعاً سلبياً؛ الوصول قبل الموعد بـ 5 إلى 10 دقائق.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#prepare",
+   "url": "chapters/chapter-2-lesson.html#prepare", "page": 42,
    "label": "كيف تحضّر للمقابلة"
   }
  },
@@ -510,7 +510,7 @@ const CH2_POOL = [
   "answer": false,
   "explanation": "خطأ: تكون عادةً بعد اختبارات التوظيف ومقابلات الموارد البشرية.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#technical",
+   "url": "chapters/chapter-2-lesson.html#technical", "page": 39,
    "label": "المقابلة الفنية"
   }
  },
@@ -521,7 +521,7 @@ const CH2_POOL = [
   "answer": false,
   "explanation": "خطأ: هذه المقابلة الموقفية. السلوكية بصيغة الماضي وتطلب أمثلة من تجاربك.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#behavioral",
+   "url": "chapters/chapter-2-lesson.html#behavioral", "page": 57,
    "label": "المقابلة السلوكية"
   }
  },
@@ -532,7 +532,7 @@ const CH2_POOL = [
   "answer": false,
   "explanation": "خطأ: من تقنياتها الاستفزاز وقلة الاهتمام وطرح أسئلة ضاغطة.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#stress",
+   "url": "chapters/chapter-2-lesson.html#stress", "page": 36,
    "label": "مقابلة الإجهاد"
   }
  },
@@ -543,7 +543,7 @@ const CH2_POOL = [
   "answer": false,
   "explanation": "خطأ: بعدها اختبارات التوظيف ثم المقابلات ثم اختيار المرشح المناسب.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#hiring-stages",
+   "url": "chapters/chapter-2-lesson.html#hiring-stages", "page": 39,
    "label": "مراحل عملية التوظيف"
   }
  },
@@ -554,7 +554,7 @@ const CH2_POOL = [
   "explanation": "خطأ: مقابلة الموارد البشرية تقيّم صفاتك الشخصية ودقة معلومات سيرتك، أما المعرفة الفنية فتقيّمها المقابلة الفنية مع المدير المعني.",
   "answer": false,
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#impression",
+   "url": "chapters/chapter-2-lesson.html#impression", "page": 43,
    "label": "إدارة الانطباع"
   }
  },
@@ -565,7 +565,7 @@ const CH2_POOL = [
   "explanation": "صحيح حسب المقرر.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#prepare",
+   "url": "chapters/chapter-2-lesson.html#prepare", "page": 42,
    "label": "التحضير للمقابلة"
   }
  },
@@ -576,7 +576,7 @@ const CH2_POOL = [
   "explanation": "صحيح: الإيجابي قد ينقلب بسهولة، أما العكس فهو الأصعب.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#impression",
+   "url": "chapters/chapter-2-lesson.html#impression", "page": 43,
    "label": "إدارة الانطباع"
   }
  },
@@ -587,7 +587,7 @@ const CH2_POOL = [
   "explanation": "خطأ: المصافحة الجيدة هي المصافحة الحازمة.",
   "answer": false,
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#impression",
+   "url": "chapters/chapter-2-lesson.html#impression", "page": 43,
    "label": "إدارة الانطباع"
   }
  },
@@ -598,7 +598,7 @@ const CH2_POOL = [
   "explanation": "خطأ: الاستماع قبل الإجابة وعدم المقاطعة من خطوات الانطباع الإيجابي.",
   "answer": false,
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#impression",
+   "url": "chapters/chapter-2-lesson.html#impression", "page": 43,
    "label": "إدارة الانطباع"
   }
  },
@@ -609,7 +609,7 @@ const CH2_POOL = [
   "explanation": "صحيح حسب المقرر.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#impression",
+   "url": "chapters/chapter-2-lesson.html#impression", "page": 43,
    "label": "إدارة الانطباع"
   }
  },
@@ -626,7 +626,7 @@ const CH2_POOL = [
   ],
   "answerIndex": 1,
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#impression",
+   "url": "chapters/chapter-2-lesson.html#impression", "page": 45,
    "label": "إدارة الانطباع"
   }
  },
@@ -643,7 +643,7 @@ const CH2_POOL = [
   ],
   "answerIndex": 0,
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#phone",
+   "url": "chapters/chapter-2-lesson.html#phone", "page": 46,
    "label": "أنواع المقابلات"
   }
  },
@@ -660,7 +660,7 @@ const CH2_POOL = [
   ],
   "answerIndex": 2,
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#stress",
+   "url": "chapters/chapter-2-lesson.html#stress", "page": 36,
    "label": "مقابلة الإجهاد"
   }
  },
@@ -677,7 +677,7 @@ const CH2_POOL = [
   ],
   "answerIndex": 1,
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#situational",
+   "url": "chapters/chapter-2-lesson.html#situational", "page": 42,
    "label": "المقابلة الموقفية"
   }
  },
@@ -711,7 +711,7 @@ const CH2_POOL = [
   ],
   "answerIndex": 0,
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#competencies",
+   "url": "chapters/chapter-2-lesson.html#competencies", "page": 57,
    "label": "الكفاءات"
   }
  },
@@ -722,7 +722,7 @@ const CH2_POOL = [
   "explanation": "صحيح حسب المقرر.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#competencies",
+   "url": "chapters/chapter-2-lesson.html#competencies", "page": 57,
    "label": "الكفاءات"
   }
  },
@@ -733,7 +733,7 @@ const CH2_POOL = [
   "explanation": "صحيح، وهي اختبار لك أيضاً لتقييم مكان العمل.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#probation",
+   "url": "chapters/chapter-2-lesson.html#probation", "page": 56,
    "label": "فترة الاختبار"
   }
  },
@@ -744,7 +744,7 @@ const CH2_POOL = [
   "explanation": "صحيح حسب المقرر، والتزم بذلك.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#accepted",
+   "url": "chapters/chapter-2-lesson.html#accepted", "page": 55,
    "label": "عند قبولك"
   }
  },
@@ -755,16 +755,16 @@ const CH2_POOL = [
   "explanation": "خطأ: الهدف غالباً طريقة الإجابة والتصرف بهدوء.",
   "answer": false,
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#stress",
+   "url": "chapters/chapter-2-lesson.html#stress", "page": 36,
    "label": "مقابلة الإجهاد"
   }
  },
   /* ===== أسئلة الكتاب (آخر الفصل) ===== */
-  {book:2, "origin": "bank", "type": "tf", "question": "ليس للملابس التي نرتديها إلى مقابلة العمل أي تأثير على نتيجة المقابلة.", "answer": false, "explanation": "خطأ: المظهر جزء أساسي من الانطباع الأولي.", "ref": {"url": "chapters/chapter-2-lesson.html#impression", "label": "الانطباع الأول"}},
-  {book:4, "origin": "bank", "type": "tf", "question": "من الصعب تغيير الانطباعات الأولية لدى الآخرين بعد تشكلها.", "answer": true, "explanation": "صح.", "ref": {"url": "chapters/chapter-2-lesson.html#impression", "label": "الانطباع الأول"}},
-  {book:5, "origin": "bank", "type": "tf", "question": "يؤثر التواصل البصري الجيد بشكل إيجابي على الانطباع الأولي.", "answer": true, "explanation": "صح.", "ref": {"url": "chapters/chapter-2-lesson.html#impression", "label": "الانطباع الأول"}},
-  {book:7, "origin": "bank", "type": "tf", "question": "الابتسام والتحدث بصوت واضح يتركان انطباعات أولية إيجابية.", "answer": true, "explanation": "صح.", "ref": {"url": "chapters/chapter-2-lesson.html#impression", "label": "الانطباع الأول"}},
-  {book:10, "origin": "bank", "type": "mcq", "question": "يقوم المقابِل في هذا النوع من المقابلات بجعل المتقدم ينتظر مدة زمنية طويلة نسبياً:", "options": ["المقابلة الهاتفية", "المقابلة التقليدية", "مقابلة الإجهاد", "جميع الأجوبة صحيحة"], "answerIndex": 2, "explanation": "مقابلة الإجهاد بتختبر ردة فعلك تحت الضغط.", "ref": {"url": "chapters/chapter-2-lesson.html#types", "label": "أنواع المقابلات"}},
+  {book:2, "origin": "bank", "type": "tf", "question": "ليس للملابس التي نرتديها إلى مقابلة العمل أي تأثير على نتيجة المقابلة.", "answer": false, "explanation": "خطأ: المظهر جزء أساسي من الانطباع الأولي.", "ref": {"url": "chapters/chapter-2-lesson.html#impression", "page": 43, "label": "الانطباع الأول"}},
+  {book:4, "origin": "bank", "type": "tf", "question": "من الصعب تغيير الانطباعات الأولية لدى الآخرين بعد تشكلها.", "answer": true, "explanation": "صح.", "ref": {"url": "chapters/chapter-2-lesson.html#impression", "page": 43, "label": "الانطباع الأول"}},
+  {book:5, "origin": "bank", "type": "tf", "question": "يؤثر التواصل البصري الجيد بشكل إيجابي على الانطباع الأولي.", "answer": true, "explanation": "صح.", "ref": {"url": "chapters/chapter-2-lesson.html#impression", "page": 43, "label": "الانطباع الأول"}},
+  {book:7, "origin": "bank", "type": "tf", "question": "الابتسام والتحدث بصوت واضح يتركان انطباعات أولية إيجابية.", "answer": true, "explanation": "صح.", "ref": {"url": "chapters/chapter-2-lesson.html#impression", "page": 43, "label": "الانطباع الأول"}},
+  {book:10, "origin": "bank", "type": "mcq", "question": "يقوم المقابِل في هذا النوع من المقابلات بجعل المتقدم ينتظر مدة زمنية طويلة نسبياً:", "options": ["المقابلة الهاتفية", "المقابلة التقليدية", "مقابلة الإجهاد", "جميع الأجوبة صحيحة"], "answerIndex": 2, "explanation": "مقابلة الإجهاد بتختبر ردة فعلك تحت الضغط.", "ref": {"url": "chapters/chapter-2-lesson.html#types", "page": 46, "label": "أنواع المقابلات"}},
   {book:11, "origin": "bank", "type": "mcq", "question": "«لنفرض أنك مشرف القسم وحصل نزاع ما بين موظفين اثنين لديك، كيف ستتصرف؟» هذا النوع من الأسئلة هو من أسئلة:", "options": ["المقابلة التقليدية", "المقابلة الافتراضية", "مقابلة الإجهاد", "المقابلة السلوكية"], "answerIndex": 1, "explanation": "موقف افتراضي «لنفرض…كيف ستتصرف» = مقابلة افتراضية.", "ref": {"url": "chapters/chapter-2-lesson.html#techniques", "label": "أساليب المقابلة"}},
   {book:12, "origin": "bank", "type": "mcq", "question": "«حدثني عن موقف اضطررت فيه إلى التعامل مع زبون غاضب بدأ في الصراخ عليك»، هذا النوع من الأسئلة هو من أسئلة:", "options": ["المقابلة التقليدية", "المقابلة الافتراضية", "مقابلة الإجهاد", "المقابلة السلوكية"], "answerIndex": 3, "explanation": "سؤال عن موقف حقيقي صار معك = مقابلة سلوكية.", "ref": {"url": "chapters/chapter-2-lesson.html#techniques", "label": "أساليب المقابلة"}}
 ];

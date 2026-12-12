@@ -14,7 +14,7 @@ const CH6_POOL = [
   "answerIndex": 0,
   "explanation": "الجواب: <b>شريكين أو أكثر مسؤولين شخصياً وبالتضامن بكل أموالهم</b>.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#tadamun",
+   "url": "chapters/chapter-6-lesson.html#tadamun", "page": 161,
    "label": "شركة التضامن وخصائصها"
   }
  },
@@ -25,7 +25,7 @@ const CH6_POOL = [
   "answer": true,
   "explanation": "صح ✔️",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#tadamun",
+   "url": "chapters/chapter-6-lesson.html#tadamun", "page": 161,
    "label": "شركة التضامن وخصائصها"
   }
  },
@@ -36,7 +36,7 @@ const CH6_POOL = [
   "answer": true,
   "explanation": "صح ✔️ (سؤال من أسئلة الفصل بالمقرر)",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#tadamun",
+   "url": "chapters/chapter-6-lesson.html#tadamun", "page": 162,
    "label": "شركة التضامن وخصائصها"
   }
  },
@@ -47,7 +47,7 @@ const CH6_POOL = [
   "answer": false,
   "explanation": "خطأ — من خصائصها <b>عدم قابلية تداول الحصص</b>: التنازل بدو رضاء <b>جميع</b> الشركاء (إلا إذا العقد نص على غير هيك). بس بيجوز يتنازل عن أرباحه = <b>اتفاق الرديف</b>.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#tadamun",
+   "url": "chapters/chapter-6-lesson.html#tadamun", "page": 162,
    "label": "شركة التضامن وخصائصها"
   }
  },
@@ -64,7 +64,7 @@ const CH6_POOL = [
   "answerIndex": 0,
   "explanation": "الجواب: <b>اتفاق الرديف</b> — بيجوز بدون موافقة الشركاء لأنه ما بيدخّل الغير كشريك.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#tadamun",
+   "url": "chapters/chapter-6-lesson.html#tadamun", "page": 162,
    "label": "شركة التضامن وخصائصها"
   }
  },
@@ -81,7 +81,7 @@ const CH6_POOL = [
   "answerIndex": 0,
   "explanation": "الجواب: <b>أسماء الشركاء أو بعضهم + «وشركاهم»</b> — متل «شركة عمر وشركاه».",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#tadamun",
+   "url": "chapters/chapter-6-lesson.html#tadamun", "page": 163,
    "label": "شركة التضامن وخصائصها"
   }
  },
@@ -92,7 +92,7 @@ const CH6_POOL = [
   "answer": true,
   "explanation": "صح ✔️",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#tadamun",
+   "url": "chapters/chapter-6-lesson.html#tadamun", "page": 163,
    "label": "شركة التضامن وخصائصها"
   }
  },
@@ -103,7 +103,7 @@ const CH6_POOL = [
   "answer": true,
   "explanation": "صح ✔️ — لأنه مسؤول بأمواله الخاصة وبالتضامن.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#tadamun",
+   "url": "chapters/chapter-6-lesson.html#tadamun", "page": 164,
    "label": "شركة التضامن وخصائصها"
   }
  },
@@ -114,7 +114,7 @@ const CH6_POOL = [
   "answer": true,
   "explanation": "صح ✔️ — وبعدين الشريك اللي دفع بيرجع على باقي الشركاء.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#tadamun",
+   "url": "chapters/chapter-6-lesson.html#tadamun", "page": 165,
    "label": "شركة التضامن وخصائصها"
   }
  },
@@ -125,7 +125,7 @@ const CH6_POOL = [
   "answer": false,
   "explanation": "خطأ — بيضل مسؤول عن الالتزامات <b>السابقة</b> لخروجه. بيُعفى بس من اللي بتنشأ بعد خروجه، بشرط شهر انسحابه ورفع اسمه من العنوان.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#tadamun",
+   "url": "chapters/chapter-6-lesson.html#tadamun", "page": 166,
    "label": "شركة التضامن وخصائصها"
   }
  },
@@ -136,7 +136,7 @@ const CH6_POOL = [
   "answer": false,
   "explanation": "خطأ — بيكون مسؤول بالتضامن عن التزامات الشركة <b>السابقة</b> لانضمامه كمان.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#tadamun",
+   "url": "chapters/chapter-6-lesson.html#tadamun", "page": 166,
    "label": "شركة التضامن وخصائصها"
   }
  },
@@ -153,7 +153,7 @@ const CH6_POOL = [
   "answerIndex": 0,
   "explanation": "الجواب: <b>المدير النظامي</b> — بيتعين بعقد الشركة. أما اللي بيتعين باتفاق لاحق فهو <b>المدير الاتفاقي</b>.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#manager",
+   "url": "chapters/chapter-6-lesson.html#manager", "page": 169,
    "label": "إدارة شركة التضامن"
   }
  },
@@ -170,7 +170,7 @@ const CH6_POOL = [
   "answerIndex": 0,
   "explanation": "الجواب: <b>بيتعين باتفاق لاحق</b>.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#manager",
+   "url": "chapters/chapter-6-lesson.html#manager", "page": 169,
    "label": "إدارة شركة التضامن"
   }
  },
@@ -181,7 +181,7 @@ const CH6_POOL = [
   "answer": false,
   "explanation": "خطأ — تعيينه جزء من العقد، والعقد ما بيتعدل إلا <b>بإجماع</b> الشركاء (إلا إذا العقد نص على العزل بأغلبية معينة).",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#manager",
+   "url": "chapters/chapter-6-lesson.html#manager", "page": 169,
    "label": "إدارة شركة التضامن"
   }
  },
@@ -192,7 +192,7 @@ const CH6_POOL = [
   "answer": true,
   "explanation": "صح ✔️ — وما بيأثر عزله على استمرار الشركة.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#manager",
+   "url": "chapters/chapter-6-lesson.html#manager", "page": 170,
    "label": "إدارة شركة التضامن"
   }
  },
@@ -209,7 +209,7 @@ const CH6_POOL = [
   "answerIndex": 3,
   "explanation": "الجواب: <b>جميع ما سبق</b> — وكمان ممارسة نشاط مشابه، والاشتراك بشركة تضامن أو توصية منافسة، والتصرف بمشاريع الشركة.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#manager",
+   "url": "chapters/chapter-6-lesson.html#manager", "page": 171,
    "label": "إدارة شركة التضامن"
   }
  },
@@ -220,7 +220,7 @@ const CH6_POOL = [
   "answer": true,
   "explanation": "صح ✔️ — ولأغلبية الشركاء رفض الاعتراض ما لم يكن العمل مخالف لنظام الشركة.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#manager",
+   "url": "chapters/chapter-6-lesson.html#manager", "page": 172,
    "label": "إدارة شركة التضامن"
   }
  },
@@ -237,7 +237,7 @@ const CH6_POOL = [
   "answerIndex": 0,
   "explanation": "الجواب: <b>متضامنين + موصين</b>.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#tawsiya",
+   "url": "chapters/chapter-6-lesson.html#tawsiya", "page": 177,
    "label": "شركة التوصية"
   }
  },
@@ -254,7 +254,7 @@ const CH6_POOL = [
   "answerIndex": 0,
   "explanation": "الجواب: الموصي <b>بيقدم حصة، ما بيدير، مسؤول بقدر حصته، وما بيكتسب صفة التاجر</b>.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#tawsiya",
+   "url": "chapters/chapter-6-lesson.html#tawsiya", "page": 176,
    "label": "شركة التوصية"
   }
  },
@@ -265,7 +265,7 @@ const CH6_POOL = [
   "answer": false,
   "explanation": "خطأ — شخصية الموصي ما بتأثر على حياة الشركة، فما بتنحل إلا إذا العقد نص على هيك.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#tawsiya",
+   "url": "chapters/chapter-6-lesson.html#tawsiya", "page": 176,
    "label": "شركة التوصية"
   }
  },
@@ -282,7 +282,7 @@ const CH6_POOL = [
   "answerIndex": 2,
   "explanation": "الجواب: <b>مسؤولاً عن ديونها تجاه الغير</b> (حسن النية). ما بيصير شريك. (سؤال من أسئلة الفصل بالمقرر)",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#tawsiya",
+   "url": "chapters/chapter-6-lesson.html#tawsiya", "page": 163,
    "label": "شركة التوصية"
   }
  },
@@ -293,7 +293,7 @@ const CH6_POOL = [
   "answer": true,
   "explanation": "صح ✔️",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#tawsiya",
+   "url": "chapters/chapter-6-lesson.html#tawsiya", "page": 163,
    "label": "شركة التوصية"
   }
  },
@@ -304,7 +304,7 @@ const CH6_POOL = [
   "answer": false,
   "explanation": "خطأ — العنوان بيتألف من أسماء <b>المتضامنين فقط</b>. إذا سمح الموصي بإدراج اسمه ← بيصير مسؤول كشريك متضامن تجاه الغير.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#tawsiya",
+   "url": "chapters/chapter-6-lesson.html#tawsiya", "page": 177,
    "label": "شركة التوصية"
   }
  },
@@ -315,7 +315,7 @@ const CH6_POOL = [
   "answer": true,
   "explanation": "صح ✔️",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#tawsiya",
+   "url": "chapters/chapter-6-lesson.html#tawsiya", "page": 177,
    "label": "شركة التوصية"
   }
  },
@@ -332,7 +332,7 @@ const CH6_POOL = [
   "answerIndex": 0,
   "explanation": "الجواب: <b>شركة توصية</b> — بتقوم على الاعتبار الشخصي (عيلة)، والمولود عديم الأهلية ما بيصير متضامن (بدها أهلية تجارية) بس بيصير <b>موصي</b>. (حالة عملية من أسئلة الفصل بالمقرر)",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#tawsiya",
+   "url": "chapters/chapter-6-lesson.html#tawsiya", "page": 188,
    "label": "شركة التوصية"
   }
  },
@@ -349,7 +349,7 @@ const CH6_POOL = [
   "answerIndex": 0,
   "explanation": "الجواب: <b>المتضامنين (كلهم أو بعضهم أو واحد) أو أجنبي</b> — الموصي ما بيحقله يتدخل بالإدارة ولو بتوكيل.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#tawsiya_admin",
+   "url": "chapters/chapter-6-lesson.html#tawsiya_admin", "page": 178,
    "label": "إدارة شركة التوصية والقرارات فيها"
   }
  },
@@ -360,7 +360,7 @@ const CH6_POOL = [
   "answer": true,
   "explanation": "صح ✔️ — بس بيحقله يراقب ويطلع على الدفاتر ويتداول مع المديرين طالما ما ظهر كمدير.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#tawsiya_admin",
+   "url": "chapters/chapter-6-lesson.html#tawsiya_admin", "page": 178,
    "label": "إدارة شركة التوصية والقرارات فيها"
   }
  },
@@ -371,7 +371,7 @@ const CH6_POOL = [
   "answer": false,
   "explanation": "خطأ — بيكفي موافقة <b>الشركاء المتضامنين فقط</b>. (سؤال من أسئلة الفصل بالمقرر)",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#tawsiya_admin",
+   "url": "chapters/chapter-6-lesson.html#tawsiya_admin", "page": 179,
    "label": "إدارة شركة التوصية والقرارات فيها"
   }
  },
@@ -388,7 +388,7 @@ const CH6_POOL = [
   "answerIndex": 0,
   "explanation": "الجواب: <b>المتضامنين فقط</b>. أما دخول شريك <b>موصٍ</b> جديد فبدو موافقة <b>الجميع</b> ما لم ينص العقد على خلاف ذلك.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#tawsiya_admin",
+   "url": "chapters/chapter-6-lesson.html#tawsiya_admin", "page": 179,
    "label": "إدارة شركة التوصية والقرارات فيها"
   }
  },
@@ -399,7 +399,7 @@ const CH6_POOL = [
   "answer": true,
   "explanation": "صح ✔️ — باقي القرارات التصويت فيها للمتضامنين.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#tawsiya_admin",
+   "url": "chapters/chapter-6-lesson.html#tawsiya_admin", "page": 179,
    "label": "إدارة شركة التوصية والقرارات فيها"
   }
  },
@@ -416,7 +416,7 @@ const CH6_POOL = [
   "answerIndex": 0,
   "explanation": "الجواب: <b>شركة مستترة</b>، ما بيعرف فيها الغير، وكيانها منحصر بين المتعاقدين.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#muhassa",
+   "url": "chapters/chapter-6-lesson.html#muhassa", "page": 180,
    "label": "شركة المحاصة"
   }
  },
@@ -427,7 +427,7 @@ const CH6_POOL = [
   "answer": true,
   "explanation": "صح ✔️ — لأنها ما إلها شخصية اعتبارية.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#muhassa",
+   "url": "chapters/chapter-6-lesson.html#muhassa", "page": 182,
    "label": "شركة المحاصة"
   }
  },
@@ -444,7 +444,7 @@ const CH6_POOL = [
   "answerIndex": 3,
   "explanation": "الجواب: <b>ما في عنوان لشركة المحاصة</b>. (سؤال من أسئلة الفصل بالمقرر)",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#muhassa",
+   "url": "chapters/chapter-6-lesson.html#muhassa", "page": 182,
    "label": "شركة المحاصة"
   }
  },
@@ -455,7 +455,7 @@ const CH6_POOL = [
   "answer": false,
   "explanation": "خطأ — <b>ما إلها شخصية اعتبارية</b> وما بتخضع للشهر.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#muhassa",
+   "url": "chapters/chapter-6-lesson.html#muhassa", "page": 182,
    "label": "شركة المحاصة"
   }
  },
@@ -472,7 +472,7 @@ const CH6_POOL = [
   "answerIndex": 3,
   "explanation": "الجواب: <b>جميع ما سبق</b> — الدعاوى بترفع من أو على الشريك اللي تعاقد مع الغير، والإفلاس بيكون للشريك المتعاقد إذا كان تاجر.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#muhassa",
+   "url": "chapters/chapter-6-lesson.html#muhassa", "page": 182,
    "label": "شركة المحاصة"
   }
  },
@@ -483,7 +483,7 @@ const CH6_POOL = [
   "answer": true,
   "explanation": "صح ✔️",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#muhassa",
+   "url": "chapters/chapter-6-lesson.html#muhassa", "page": 183,
    "label": "شركة المحاصة"
   }
  },
@@ -494,7 +494,7 @@ const CH6_POOL = [
   "answer": true,
   "explanation": "صح ✔️ — لأن باقي الشركاء مو معروفين بالنسبة إله.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#muhassa",
+   "url": "chapters/chapter-6-lesson.html#muhassa", "page": 182,
    "label": "شركة المحاصة"
   }
  },
@@ -505,7 +505,7 @@ const CH6_POOL = [
   "answer": false,
   "explanation": "خطأ — ما بتنتقل للشركة لأنه <b>ما إلها ذمة مالية مستقلة</b>. الشركاء بيتفقوا: إما تضل الحصة لصاحبها، أو تنتقل للمدير، أو تصير ملك مشاع للجميع.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#muhassa",
+   "url": "chapters/chapter-6-lesson.html#muhassa", "page": 183,
    "label": "شركة المحاصة"
   }
  },
@@ -516,7 +516,7 @@ const CH6_POOL = [
   "answer": true,
   "explanation": "صح ✔️ — لأنها بتقوم على الاعتبار الشخصي، وهو فيها أوضح من باقي شركات الأشخاص.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#muhassa",
+   "url": "chapters/chapter-6-lesson.html#muhassa", "page": 181,
    "label": "شركة المحاصة"
   }
  }

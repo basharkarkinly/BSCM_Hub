@@ -8,7 +8,7 @@ const CH4_POOL = [
   "answer": false,
   "explanation": "خطأ — تحليل العمل بيجي أولًا، وبطاقة الوصف آخر مرحلة.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#definition",
+   "url": "chapters/chapter-4-lesson.html#definition", "page": 67,
    "label": "تعريف تصميم وتحليل العمل"
   }
  },
@@ -19,7 +19,7 @@ const CH4_POOL = [
   "answer": true,
   "explanation": "صح — العمل الأول توصيف الوظيفة، والتاني تحديد مواصفات شاغلها.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#definition",
+   "url": "chapters/chapter-4-lesson.html#definition", "page": 67,
    "label": "تعريف تصميم وتحليل العمل"
   }
  },
@@ -30,7 +30,7 @@ const CH4_POOL = [
   "answer": true,
   "explanation": "صح حسب مفتاح المقرر (بعض الملخصات بتجاوبها خطأ — المقرر هو المرجع).",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#faults",
+   "url": "chapters/chapter-4-lesson.html#faults", "page": 81,
    "label": "أخطاء التوصيف الوظيفي ومتطلباته"
   }
  },
@@ -47,7 +47,7 @@ const CH4_POOL = [
   "answerIndex": 0,
   "explanation": "الإغناء = توسيع عمودي. الخيار التاني توسيع أفقي، والتالت فريق العمل، والرابع ملاءمة العمل لخصائص الفرد.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#approaches",
+   "url": "chapters/chapter-4-lesson.html#approaches", "page": 70,
    "label": "مداخل تصميم العمل"
   }
  },
@@ -64,7 +64,7 @@ const CH4_POOL = [
   "answerIndex": 0,
   "explanation": "المدخل العلمي: تجزئة، تكرار، تقليل النقل والمناولة، ظروف مناخية جيدة، تخصيص دقيق.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#approaches",
+   "url": "chapters/chapter-4-lesson.html#approaches", "page": 69,
    "label": "مداخل تصميم العمل"
   }
  },
@@ -81,7 +81,7 @@ const CH4_POOL = [
   "answerIndex": 0,
   "explanation": "الهدف الحقيقي: رفع الكفاءة الإنتاجية للفرد من خلال حبه لعمله — مو اختيار المنتجات.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#objectives",
+   "url": "chapters/chapter-4-lesson.html#objectives", "page": 68,
    "label": "أهداف وأهمية تصميم وتحليل العمل"
   }
  },
@@ -92,7 +92,7 @@ const CH4_POOL = [
   "answer": true,
   "explanation": "صح — وهالشي بيشعره بالأهمية والإنجاز وبيقوّي الروابط الاجتماعية.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#approaches",
+   "url": "chapters/chapter-4-lesson.html#approaches", "page": 70,
    "label": "مداخل تصميم العمل"
   }
  },
@@ -103,7 +103,7 @@ const CH4_POOL = [
   "answer": true,
   "explanation": "صح — وكمان رغبة الأفراد، والتغيير التكنولوجي، والخطر الصحي.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#redesign",
+   "url": "chapters/chapter-4-lesson.html#redesign", "page": 71,
    "label": "إعادة تصميم الأعمال"
   }
  },
@@ -120,7 +120,7 @@ const CH4_POOL = [
   "answerIndex": 1,
   "explanation": "الاستقصاء (الاستبانة) = نموذج أسئلة لشاغل الوظيفة. تفتيت الوظيفة هو التحليل الوظيفي، والكتب والمراجع = تحليل المحتوى.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#stages",
+   "url": "chapters/chapter-4-lesson.html#stages", "page": 77,
    "label": "مراحل الوصف الوظيفي وعناصر البطاقة"
   }
  },
@@ -137,7 +137,7 @@ const CH4_POOL = [
   "answerIndex": 0,
   "explanation": "عناصر البطاقة: تعريف بالوظيفة، ملخصها، واجباتها، ظروف العمل، ومواصفات شاغلها.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#stages",
+   "url": "chapters/chapter-4-lesson.html#stages", "page": 77,
    "label": "مراحل الوصف الوظيفي وعناصر البطاقة"
   }
  },
@@ -148,7 +148,7 @@ const CH4_POOL = [
   "answer": false,
   "explanation": "خطأ — الخطوات: تحديد الأعمال، أسلوب الدراسة، اختيار المنفذين، المراجعة، التحليل، إعداد الكشوف.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#steps",
+   "url": "chapters/chapter-4-lesson.html#steps", "page": 72,
    "label": "خطوات تحليل العمل"
   }
  }

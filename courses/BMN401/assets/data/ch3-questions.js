@@ -8,7 +8,7 @@ const CH3_POOL = [
   "explanation": "صحيح.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#mbo-definition",
+   "url": "chapters/chapter-3-lesson.html#mbo-definition", "page": 50,
    "label": "مدخل الإدارة بالأهداف"
   }
  },
@@ -30,7 +30,7 @@ const CH3_POOL = [
   "explanation": "الهدف هو الوسيلة للوصول للنتائج المرغوبة، لا غاية بحد ذاته.",
   "answer": false,
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#mbo-definition",
+   "url": "chapters/chapter-3-lesson.html#mbo-definition", "page": 51,
    "label": "مدخل الإدارة بالأهداف"
   }
  },
@@ -41,7 +41,7 @@ const CH3_POOL = [
   "explanation": "صحيح، من كتابه «ممارسة الإدارة».",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#mbo-drucker",
+   "url": "chapters/chapter-3-lesson.html#mbo-drucker", "page": 50,
    "label": "بيتر دركر"
   }
  },
@@ -52,7 +52,7 @@ const CH3_POOL = [
   "explanation": "أهم دعائمها الاعتراف بالعنصر الإنساني وقدرة الفرد الذاتية، لا المادي.",
   "answer": false,
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#mbo-drucker",
+   "url": "chapters/chapter-3-lesson.html#mbo-drucker", "page": 51,
    "label": "بيتر دركر"
   }
  },
@@ -63,7 +63,7 @@ const CH3_POOL = [
   "explanation": "صحيح.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#mbo-drucker",
+   "url": "chapters/chapter-3-lesson.html#mbo-drucker", "page": 51,
    "label": "بيتر دركر"
   }
  },
@@ -74,7 +74,7 @@ const CH3_POOL = [
   "explanation": "صحيح.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#mbo-drucker",
+   "url": "chapters/chapter-3-lesson.html#mbo-drucker", "page": 51,
    "label": "بيتر دركر"
   }
  },
@@ -119,7 +119,7 @@ const CH3_POOL = [
   ],
   "answerIndex": 0,
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#mbo-drucker",
+   "url": "chapters/chapter-3-lesson.html#mbo-drucker", "page": 50,
    "label": "بيتر دركر"
   }
  },
@@ -141,7 +141,7 @@ const CH3_POOL = [
   "answer": true,
   "explanation": "صحيح.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#mbo-definition",
+   "url": "chapters/chapter-3-lesson.html#mbo-definition", "page": 51,
    "label": "مدخل الإدارة بالأهداف"
   }
  },
@@ -174,7 +174,7 @@ const CH3_POOL = [
   "answer": true,
   "explanation": "صحيح.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#mbo-drucker",
+   "url": "chapters/chapter-3-lesson.html#mbo-drucker", "page": 50,
    "label": "بيتر دركر"
   }
  },
@@ -185,7 +185,7 @@ const CH3_POOL = [
   "answer": true,
   "explanation": "صحيح، ويسمح للفرد بتحقيق قوته الذاتية ومسؤوليته.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#mbo-drucker",
+   "url": "chapters/chapter-3-lesson.html#mbo-drucker", "page": 51,
    "label": "بيتر دركر"
   }
  },
@@ -196,7 +196,7 @@ const CH3_POOL = [
   "answer": true,
   "explanation": "صحيح: وليس العنصر المادي.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#mbo-drucker",
+   "url": "chapters/chapter-3-lesson.html#mbo-drucker", "page": 51,
    "label": "بيتر دركر"
   }
  },
@@ -207,7 +207,7 @@ const CH3_POOL = [
   "answer": false,
   "explanation": "خطأ: تتبنى نظرية Y (الإنسان يحب العمل ويتحمل المسؤولية طوعاً).",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#mbo-drucker",
+   "url": "chapters/chapter-3-lesson.html#mbo-drucker", "page": 50,
    "label": "بيتر دركر"
   }
  },
@@ -246,7 +246,7 @@ const CH3_POOL = [
   "answerIndex": 1,
   "explanation": "Goals عامة وأشمل، وObjectives محددة بفترة.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#goals-objectives",
+   "url": "chapters/chapter-3-lesson.html#goals-objectives", "page": 51,
    "label": "Goals مقابل Objectives"
   }
  },
@@ -280,7 +280,7 @@ const CH3_POOL = [
   "answerIndex": 1,
   "explanation": "في كتابه «ممارسة الإدارة».",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#mbo-drucker",
+   "url": "chapters/chapter-3-lesson.html#mbo-drucker", "page": 50,
    "label": "بيتر دركر"
   }
  },
@@ -297,7 +297,7 @@ const CH3_POOL = [
   "answerIndex": 3,
   "explanation": "الإنسان يحب العمل ويتحمل المسؤولية.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#mbo-drucker",
+   "url": "chapters/chapter-3-lesson.html#mbo-drucker", "page": 50,
    "label": "بيتر دركر"
   }
  },
@@ -308,7 +308,7 @@ const CH3_POOL = [
   "explanation": "خطأ: على أساس عدم التعجل بالترقية؛ الموظف العادي بيترقى لمساعد رئيس قسم بمدة ما بتقل عن 8 سنين.",
   "answer": false,
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#japanese",
+   "url": "chapters/chapter-3-lesson.html#japanese", "page": 53,
    "label": "الإدارة اليابانية"
   }
  },
@@ -319,7 +319,7 @@ const CH3_POOL = [
   "explanation": "صحيح: القائد بالإدارة بالأهداف عضو بفريق متكامل وبيقود بالمشاركة.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#mbo-drucker",
+   "url": "chapters/chapter-3-lesson.html#mbo-drucker", "page": 51,
    "label": "دعائم الإدارة بالأهداف"
   }
  },
@@ -330,7 +330,7 @@ const CH3_POOL = [
   "explanation": "صحيح، ولهيك بتعتمد عدم التخصص والتناوب الوظيفي.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#japanese",
+   "url": "chapters/chapter-3-lesson.html#japanese", "page": 53,
    "label": "الإدارة اليابانية"
   }
  },
@@ -347,7 +347,7 @@ const CH3_POOL = [
   ],
   "answerIndex": 0,
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#mbo-drucker",
+   "url": "chapters/chapter-3-lesson.html#mbo-drucker", "page": 50,
    "label": "دعائم الإدارة بالأهداف"
   }
  },
@@ -358,7 +358,7 @@ const CH3_POOL = [
   "explanation": "خطأ: الإدارة اللي بتعتنق نظرية Y هي المؤهلة، لأنو الأسلوب بيتطلب انضباط وتحفيز ذاتي وقبول تطوعي للمسؤولية.",
   "answer": false,
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#mbo-drucker",
+   "url": "chapters/chapter-3-lesson.html#mbo-drucker", "page": 51,
    "label": "دعائم الإدارة بالأهداف"
   }
  },
@@ -369,7 +369,7 @@ const CH3_POOL = [
   "explanation": "خطأ: فريق العمل هو الوحدة الأساسية مش الفرد.",
   "answer": false,
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#japanese",
+   "url": "chapters/chapter-3-lesson.html#japanese", "page": 53,
    "label": "الإدارة اليابانية"
   }
  },
@@ -380,7 +380,7 @@ const CH3_POOL = [
   "explanation": "صحيح حسب المقرر.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#japanese",
+   "url": "chapters/chapter-3-lesson.html#japanese", "page": 54,
    "label": "الإدارة اليابانية"
   }
  },
@@ -397,7 +397,7 @@ const CH3_POOL = [
   ],
   "answerIndex": 2,
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#japanese",
+   "url": "chapters/chapter-3-lesson.html#japanese", "page": 55,
    "label": "نظرية Z"
   }
  },
@@ -414,7 +414,7 @@ const CH3_POOL = [
   ],
   "answerIndex": 1,
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#japanese",
+   "url": "chapters/chapter-3-lesson.html#japanese", "page": 55,
    "label": "نظرية Z"
   }
  },
@@ -431,7 +431,7 @@ const CH3_POOL = [
   ],
   "answerIndex": 1,
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#japanese",
+   "url": "chapters/chapter-3-lesson.html#japanese", "page": 54,
    "label": "الإدارة اليابانية"
   }
  },
@@ -442,7 +442,7 @@ const CH3_POOL = [
   "explanation": "صحيح حسب المقرر.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#mbo-drucker",
+   "url": "chapters/chapter-3-lesson.html#mbo-drucker", "page": 51,
    "label": "دعائم الإدارة بالأهداف"
   }
  }

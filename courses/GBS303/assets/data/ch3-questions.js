@@ -8,7 +8,7 @@ const CH3_POOL = [
   "answer": true,
   "explanation": "صحيح: هذا هو التعريف.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#counseling",
+   "url": "chapters/chapter-3-lesson.html#counseling", "page": 66,
    "label": "الإرشاد الوظيفي"
   }
  },
@@ -19,7 +19,7 @@ const CH3_POOL = [
   "answer": true,
   "explanation": "صحيح: قبل الالتحاق بسوق العمل مو بعده.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#counseling",
+   "url": "chapters/chapter-3-lesson.html#counseling", "page": 66,
    "label": "الإرشاد الوظيفي"
   }
  },
@@ -30,7 +30,7 @@ const CH3_POOL = [
   "answer": true,
   "explanation": "صحيح: لأنو بيشبع كتير من الحاجات النفسية والمادية.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#counseling",
+   "url": "chapters/chapter-3-lesson.html#counseling", "page": 66,
    "label": "الإرشاد الوظيفي"
   }
  },
@@ -41,7 +41,7 @@ const CH3_POOL = [
   "answer": false,
   "explanation": "خطأ: التطوع مع NGO أو منظمات دولية من خطوات البحث عن عمل وله قيمة مضافة.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#steps",
+   "url": "chapters/chapter-3-lesson.html#steps", "page": 90,
    "label": "خطوات البحث عن عمل"
   }
  },
@@ -52,7 +52,7 @@ const CH3_POOL = [
   "answer": false,
   "explanation": "خطأ: هي مسؤولية مشتركة، ومنها الشركات والمؤسسات والخريجين أنفسهم.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#qn-3-4",
+   "url": "chapters/chapter-3-lesson.html#qn-3-4", "page": 66,
    "label": "الإرشاد الوظيفي"
   }
  },
@@ -63,7 +63,7 @@ const CH3_POOL = [
   "answer": true,
   "explanation": "صحيح: العمل الجماعي والتواصل وحل المشكلات وإدارة الوقت والقيادة.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#skills",
+   "url": "chapters/chapter-3-lesson.html#skills", "page": 73,
    "label": "المهارات"
   }
  },
@@ -74,7 +74,7 @@ const CH3_POOL = [
   "answer": true,
   "explanation": "صحيح.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#integration",
+   "url": "chapters/chapter-3-lesson.html#integration", "page": 86,
    "label": "التأقلم التنظيمي"
   }
  },
@@ -85,7 +85,7 @@ const CH3_POOL = [
   "answer": true,
   "explanation": "صحيح.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#integration",
+   "url": "chapters/chapter-3-lesson.html#integration", "page": 83,
    "label": "التأقلم التنظيمي"
   }
  },
@@ -96,7 +96,7 @@ const CH3_POOL = [
   "answer": false,
   "explanation": "خطأ: البحث عن فرص عمل بالإنترنت من قنوات البحث الأساسية للخريجين.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#steps",
+   "url": "chapters/chapter-3-lesson.html#steps", "page": 68,
    "label": "خطوات البحث عن عمل"
   }
  },
@@ -107,7 +107,7 @@ const CH3_POOL = [
   "answer": false,
   "explanation": "خطأ: أهداف قصيرة ومتوسطة وطويلة الأجل.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#career-path",
+   "url": "chapters/chapter-3-lesson.html#career-path", "page": 76,
    "label": "التخطيط للمسار الوظيفي"
   }
  },
@@ -124,7 +124,7 @@ const CH3_POOL = [
   "answerIndex": 3,
   "explanation": "كلها من أهداف الإرشاد الوظيفي.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#objectives",
+   "url": "chapters/chapter-3-lesson.html#objectives", "page": 89,
    "label": "أهداف الإرشاد الوظيفي"
   }
  },
@@ -141,7 +141,7 @@ const CH3_POOL = [
   "answerIndex": 3,
   "explanation": "ما قبل الوصول ثم المواجهة ثم التحول.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#adaptation-stages",
+   "url": "chapters/chapter-3-lesson.html#adaptation-stages", "page": 84,
    "label": "مراحل التأقلم"
   }
  },
@@ -158,7 +158,7 @@ const CH3_POOL = [
   "answerIndex": 1,
   "explanation": "التدريب على مشكلات ميدانية حقيقية بطرائق إبداعية علمية.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#skills",
+   "url": "chapters/chapter-3-lesson.html#skills", "page": 72,
    "label": "المهارات"
   }
  },
@@ -175,7 +175,7 @@ const CH3_POOL = [
   "answerIndex": 3,
   "explanation": "هذا تعريف الوظيفة.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#know-company",
+   "url": "chapters/chapter-3-lesson.html#know-company", "page": 74,
    "label": "شو لازم تعرف عن الشركة والوظيفة"
   }
  },
@@ -192,7 +192,7 @@ const CH3_POOL = [
   "answerIndex": 1,
   "explanation": "المناطق الصناعية بسوريا مثل: عدرا الصناعية، حسيا، الشيخ نجار.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#qn-3-14",
+   "url": "chapters/chapter-3-lesson.html#qn-3-14", "page": 70,
    "label": "خطوات البحث عن عمل"
   }
  },
@@ -209,7 +209,7 @@ const CH3_POOL = [
   "answerIndex": 0,
   "explanation": "Recruitment ثم Selection ثم Placement.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#recruitment",
+   "url": "chapters/chapter-3-lesson.html#recruitment", "page": 74,
    "label": "مراحل التوظيف"
   }
  },
@@ -226,7 +226,7 @@ const CH3_POOL = [
   "answerIndex": 0,
   "explanation": "التوازن بين الخبرة والمعرفة أول اعتبار.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#career-path",
+   "url": "chapters/chapter-3-lesson.html#career-path", "page": 75,
    "label": "التخطيط للمسار الوظيفي"
   }
  },
@@ -237,7 +237,7 @@ const CH3_POOL = [
   "answer": true,
   "explanation": "صحيح.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#skills",
+   "url": "chapters/chapter-3-lesson.html#skills", "page": 73,
    "label": "المهارات"
   }
  },
@@ -248,7 +248,7 @@ const CH3_POOL = [
   "answer": true,
   "explanation": "صحيح، مع الإشراف والتمرين المتكرر والتوجيه الفردي.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#principles",
+   "url": "chapters/chapter-3-lesson.html#principles", "page": 74,
    "label": "مبادئ تنمية المهارات"
   }
  },
@@ -259,7 +259,7 @@ const CH3_POOL = [
   "answer": false,
   "explanation": "خطأ: يحتاج توجيهاً فردياً لاختلاف استعدادات الأفراد وقدراتهم.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#principles",
+   "url": "chapters/chapter-3-lesson.html#principles", "page": 74,
    "label": "مبادئ تنمية المهارات"
   }
  },
@@ -270,7 +270,7 @@ const CH3_POOL = [
   "answer": true,
   "explanation": "صحيح.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#steps",
+   "url": "chapters/chapter-3-lesson.html#steps", "page": 69,
    "label": "خطوات البحث عن عمل"
   }
  },
@@ -281,7 +281,7 @@ const CH3_POOL = [
   "answer": true,
   "explanation": "صحيح.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#objectives",
+   "url": "chapters/chapter-3-lesson.html#objectives", "page": 66,
    "label": "أهداف الإرشاد الوظيفي"
   }
  },
@@ -292,7 +292,7 @@ const CH3_POOL = [
   "answer": true,
   "explanation": "صحيح.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#adaptation-stages",
+   "url": "chapters/chapter-3-lesson.html#adaptation-stages", "page": 91,
    "label": "مراحل التأقلم"
   }
  },
@@ -303,7 +303,7 @@ const CH3_POOL = [
   "answer": true,
   "explanation": "صحيح.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#integration",
+   "url": "chapters/chapter-3-lesson.html#integration", "page": 83,
    "label": "التأقلم التنظيمي"
   }
  },
@@ -314,7 +314,7 @@ const CH3_POOL = [
   "answer": true,
   "explanation": "صحيح.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#life-skills",
+   "url": "chapters/chapter-3-lesson.html#life-skills", "page": 81,
    "label": "البرامج التدريبية"
   }
  },
@@ -325,7 +325,7 @@ const CH3_POOL = [
   "answer": true,
   "explanation": "صحيح.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#career-path",
+   "url": "chapters/chapter-3-lesson.html#career-path", "page": 81,
    "label": "التخطيط للمسار الوظيفي"
   }
  },
@@ -342,7 +342,7 @@ const CH3_POOL = [
   "answerIndex": 3,
   "explanation": "العقبات الخمس: اختيار المهنة، النقص بالمعلومات، نوع العمل، الإعداد، والالتحاق.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#obstacles",
+   "url": "chapters/chapter-3-lesson.html#obstacles", "page": 67,
    "label": "العقبات عند اختيار المهنة"
   }
  },
@@ -359,7 +359,7 @@ const CH3_POOL = [
   "answerIndex": 1,
   "explanation": "مرحلة المواجهة هي جسر لمرحلة التحول.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#adaptation-stages",
+   "url": "chapters/chapter-3-lesson.html#adaptation-stages", "page": 84,
    "label": "مراحل التأقلم"
   }
  },
@@ -376,7 +376,7 @@ const CH3_POOL = [
   "answerIndex": 1,
   "explanation": "إدارة الوقت من المهارات الخمس.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#skills",
+   "url": "chapters/chapter-3-lesson.html#skills", "page": 89,
    "label": "المهارات"
   }
  },
@@ -393,7 +393,7 @@ const CH3_POOL = [
   "answerIndex": 3,
   "explanation": "كل القنوات المذكورة بالدرس.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#steps",
+   "url": "chapters/chapter-3-lesson.html#steps", "page": 90,
    "label": "خطوات البحث عن عمل"
   }
  },
@@ -404,7 +404,7 @@ const CH3_POOL = [
   "answer": false,
   "explanation": "خطأ: يبدأ خلال فترة الدراسة وقبل الالتحاق بسوق العمل.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#counseling",
+   "url": "chapters/chapter-3-lesson.html#counseling", "page": 66,
    "label": "الإرشاد الوظيفي"
   }
  },
@@ -415,7 +415,7 @@ const CH3_POOL = [
   "answer": false,
   "explanation": "خطأ: الترتيب: ما قبل الوصول ثم المواجهة ثم التحول.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#adaptation-stages",
+   "url": "chapters/chapter-3-lesson.html#adaptation-stages", "page": 84,
    "label": "مراحل التأقلم"
   }
  },
@@ -426,7 +426,7 @@ const CH3_POOL = [
   "answer": false,
   "explanation": "خطأ: الترتيب الصحيح: الاستقطاب ثم الاختيار ثم التعيين.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#recruitment",
+   "url": "chapters/chapter-3-lesson.html#recruitment", "page": 74,
    "label": "مراحل التوظيف"
   }
  },
@@ -437,7 +437,7 @@ const CH3_POOL = [
   "explanation": "خطأ: تعني أداء العمل الصحيح الذي يخدم الأهداف بشكل فعال، مع تحديد أولويات المهام.",
   "answer": false,
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#skills",
+   "url": "chapters/chapter-3-lesson.html#skills", "page": 73,
    "label": "المهارات"
   }
  },
@@ -448,7 +448,7 @@ const CH3_POOL = [
   "explanation": "صحيح حسب المقرر.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#skills",
+   "url": "chapters/chapter-3-lesson.html#skills", "page": 72,
    "label": "المهارات"
   }
  },
@@ -459,7 +459,7 @@ const CH3_POOL = [
   "explanation": "خطأ: قد لا تكون مجانية في بعض الشبكات.",
   "answer": false,
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#steps",
+   "url": "chapters/chapter-3-lesson.html#steps", "page": 70,
    "label": "خطوات البحث عن عمل"
   }
  },
@@ -470,7 +470,7 @@ const CH3_POOL = [
   "explanation": "صحيح حسب المقرر.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#steps",
+   "url": "chapters/chapter-3-lesson.html#steps", "page": 69,
    "label": "خطوات البحث عن عمل"
   }
  },
@@ -487,7 +487,7 @@ const CH3_POOL = [
   ],
   "answerIndex": 0,
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#career-path",
+   "url": "chapters/chapter-3-lesson.html#career-path", "page": 80,
    "label": "دور الموارد البشرية"
   }
  },
@@ -498,7 +498,7 @@ const CH3_POOL = [
   "explanation": "صحيح حسب المقرر.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#career-path",
+   "url": "chapters/chapter-3-lesson.html#career-path", "page": 80,
    "label": "دور الموارد البشرية"
   }
  },
@@ -509,10 +509,10 @@ const CH3_POOL = [
   "explanation": "خطأ: هي وظيفة فريدة يشغلها فرد واحد، بعكس المحاسب أو العامل الماهر.",
   "answer": false,
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#know-company",
+   "url": "chapters/chapter-3-lesson.html#know-company", "page": 74,
    "label": "ما يجب معرفته عن الشركة"
   }
  },
   /* ===== أسئلة الكتاب (آخر الفصل) ===== */
-  {book:4, "origin": "bank", "type": "tf", "question": "يعد الاهتمام بثقافة الشركة من أهم المهارات التي تبحث عنها الشركات؛ ويجب أن يكتسبها الطلاب خلال أعوام الدراسة في الجامعة.", "answer": false, "explanation": "خطأ حسب المقرر.", "ref": {"url": "chapters/chapter-3-lesson.html#know-company", "label": "التعرف على ثقافة الشركة"}}
+  {book:4, "origin": "bank", "type": "tf", "question": "يعد الاهتمام بثقافة الشركة من أهم المهارات التي تبحث عنها الشركات؛ ويجب أن يكتسبها الطلاب خلال أعوام الدراسة في الجامعة.", "answer": false, "explanation": "خطأ حسب المقرر.", "ref": {"url": "chapters/chapter-3-lesson.html#know-company", "page": 74, "label": "التعرف على ثقافة الشركة"}}
 ];

@@ -13,7 +13,7 @@ const CH12_POOL = [
   "answerIndex": 0,
   "explanation": "المهم البديل القريب والمنافسة، مو الحجم.",
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#definition",
+   "url": "chapters/chapter-12-lesson.html#definition", "page": 264,
    "label": "المفهوم الاقتصادي للاحتكار"
   }
  },
@@ -24,7 +24,7 @@ const CH12_POOL = [
   "answer": false,
   "explanation": "كشك التبغ الوحيد بقرية نائية محتكر صغير.",
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#definition",
+   "url": "chapters/chapter-12-lesson.html#definition", "page": 264,
    "label": "المفهوم الاقتصادي للاحتكار"
   }
  },
@@ -41,7 +41,7 @@ const CH12_POOL = [
   "answerIndex": 0,
   "explanation": "ما بيعقل تقدّم الخدمة أكتر من منشأة.",
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#definition",
+   "url": "chapters/chapter-12-lesson.html#definition", "page": 264,
    "label": "المفهوم الاقتصادي للاحتكار"
   }
  },
@@ -52,7 +52,7 @@ const CH12_POOL = [
   "answer": false,
   "explanation": "غير مراقبة صحياً وأغلى بشكل فاحش، فمو بديل قريب.",
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#definition",
+   "url": "chapters/chapter-12-lesson.html#definition", "page": 264,
    "label": "المفهوم الاقتصادي للاحتكار"
   }
  },
@@ -63,7 +63,7 @@ const CH12_POOL = [
   "answer": true,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#definition",
+   "url": "chapters/chapter-12-lesson.html#definition", "page": 264,
    "label": "المفهوم الاقتصادي للاحتكار"
   }
  },
@@ -80,7 +80,7 @@ const CH12_POOL = [
   "answerIndex": 0,
   "explanation": "بخلاف المنشأة التنافسية.",
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#demand",
+   "url": "chapters/chapter-12-lesson.html#demand", "page": 265,
    "label": "منحنى الطلب الذي يواجهه المحتكر"
   }
  },
@@ -91,7 +91,7 @@ const CH12_POOL = [
   "answer": false,
   "explanation": "بيحدد <b>واحد</b> منهم والسوق بيحدد التاني.",
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#demand",
+   "url": "chapters/chapter-12-lesson.html#demand", "page": 265,
    "label": "منحنى الطلب الذي يواجهه المحتكر"
   }
  },
@@ -102,7 +102,7 @@ const CH12_POOL = [
   "answer": true,
   "explanation": "من A لـ B.",
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#demand",
+   "url": "chapters/chapter-12-lesson.html#demand", "page": 266,
    "label": "منحنى الطلب الذي يواجهه المحتكر"
   }
  },
@@ -113,7 +113,7 @@ const CH12_POOL = [
   "answer": false,
   "explanation": "ما بيقتضي قوة غير محدودة؛ مقيّد بمنحنى الطلب.",
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#demand",
+   "url": "chapters/chapter-12-lesson.html#demand", "page": 265,
    "label": "منحنى الطلب الذي يواجهه المحتكر"
   }
  },
@@ -130,7 +130,7 @@ const CH12_POOL = [
   "answerIndex": 0,
   "explanation": "والعكس لا اقتصاديات الحجم.",
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#sources",
+   "url": "chapters/chapter-12-lesson.html#sources", "page": 266,
    "label": "مصادر قوة المحتكر"
   }
  },
@@ -147,7 +147,7 @@ const CH12_POOL = [
   "answerIndex": 0,
   "explanation": "scope economies.",
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#sources",
+   "url": "chapters/chapter-12-lesson.html#sources", "page": 267,
    "label": "مصادر قوة المحتكر"
   }
  },
@@ -164,7 +164,7 @@ const CH12_POOL = [
   "answerIndex": 0,
   "explanation": "cost complementarities.",
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#sources",
+   "url": "chapters/chapter-12-lesson.html#sources", "page": 267,
    "label": "مصادر قوة المحتكر"
   }
  },
@@ -181,7 +181,7 @@ const CH12_POOL = [
   "answerIndex": 0,
   "explanation": "البقية عوائق تكنولوجية.",
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#sources",
+   "url": "chapters/chapter-12-lesson.html#sources", "page": 267,
    "label": "مصادر قوة المحتكر"
   }
  },
@@ -198,7 +198,7 @@ const CH12_POOL = [
   "answerIndex": 0,
   "explanation": "بدون حماية، المنافسين بينتجوا بلا تكلفة الابتكار.",
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#sources",
+   "url": "chapters/chapter-12-lesson.html#sources", "page": 268,
    "label": "مصادر قوة المحتكر"
   }
  },
@@ -209,7 +209,7 @@ const CH12_POOL = [
   "answer": false,
   "explanation": "<b>نادراً</b>: المنافسين بيطوّروا بدائل قريبة بسرعة.",
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#sources",
+   "url": "chapters/chapter-12-lesson.html#sources", "page": 268,
    "label": "مصادر قوة المحتكر"
   }
  },
@@ -220,7 +220,7 @@ const CH12_POOL = [
   "answer": true,
   "explanation": "بتنتج بتكلفة حدية أقل.",
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#sources",
+   "url": "chapters/chapter-12-lesson.html#sources", "page": 267,
    "label": "مصادر قوة المحتكر"
   }
  },
@@ -237,7 +237,7 @@ const CH12_POOL = [
   "answerIndex": 0,
   "explanation": "متكافئ المرونة وMR = 0.",
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#revenue",
+   "url": "chapters/chapter-12-lesson.html#revenue", "page": 269,
    "label": "الإيراد الكلي والحدي للمحتكر"
   }
  },
@@ -248,7 +248,7 @@ const CH12_POOL = [
   "answer": false,
   "explanation": "<b>أقل</b> دايماً: السعر الأدنى بينسحب على كل الكمية.",
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#revenue",
+   "url": "chapters/chapter-12-lesson.html#revenue", "page": 270,
    "label": "الإيراد الكلي والحدي للمحتكر"
   }
  },
@@ -265,7 +265,7 @@ const CH12_POOL = [
   "answerIndex": 0,
   "explanation": "<bdi dir=\"ltr\">2 × 60 − 80 = 40</bdi>، أقل من السعر.",
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#revenue",
+   "url": "chapters/chapter-12-lesson.html#revenue", "page": 269,
    "label": "الإيراد الكلي والحدي للمحتكر"
   }
  },
@@ -276,7 +276,7 @@ const CH12_POOL = [
   "answer": true,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#revenue",
+   "url": "chapters/chapter-12-lesson.html#revenue", "page": 270,
    "label": "الإيراد الكلي والحدي للمحتكر"
   }
  },
@@ -293,7 +293,7 @@ const CH12_POOL = [
   "answerIndex": 0,
   "explanation": "<bdi dir=\"ltr\">MR = P(1 + 1/ε)</bdi>.",
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#revenue",
+   "url": "chapters/chapter-12-lesson.html#revenue", "page": 269,
    "label": "الإيراد الكلي والحدي للمحتكر"
   }
  },
@@ -310,7 +310,7 @@ const CH12_POOL = [
   "answerIndex": 0,
   "explanation": "وهون TR بأقصاه.",
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#revenue",
+   "url": "chapters/chapter-12-lesson.html#revenue", "page": 269,
    "label": "الإيراد الكلي والحدي للمحتكر"
   }
  },
@@ -321,7 +321,7 @@ const CH12_POOL = [
   "answer": true,
   "explanation": "MR موجب.",
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#revenue",
+   "url": "chapters/chapter-12-lesson.html#revenue", "page": 269,
    "label": "الإيراد الكلي والحدي للمحتكر"
   }
  },
@@ -332,7 +332,7 @@ const CH12_POOL = [
   "answer": true,
   "explanation": "لأنو السعر ثابت.",
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#revenue",
+   "url": "chapters/chapter-12-lesson.html#revenue", "page": 269,
    "label": "الإيراد الكلي والحدي للمحتكر"
   }
  },
@@ -349,7 +349,7 @@ const CH12_POOL = [
   "answerIndex": 0,
   "explanation": "قاعدة عامة لكل المنشآت.",
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#decision",
+   "url": "chapters/chapter-12-lesson.html#decision", "page": 273,
    "label": "قرار الإنتاج: MR = MC"
   }
  },
@@ -360,7 +360,7 @@ const CH12_POOL = [
   "answer": true,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#decision",
+   "url": "chapters/chapter-12-lesson.html#decision", "page": 273,
    "label": "قرار الإنتاج: MR = MC"
   }
  },
@@ -377,7 +377,7 @@ const CH12_POOL = [
   "answerIndex": 0,
   "explanation": "التوفير بالتكلفة أكبر من خسارة الإيراد.",
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#decision",
+   "url": "chapters/chapter-12-lesson.html#decision", "page": 274,
    "label": "قرار الإنتاج: MR = MC"
   }
  },
@@ -394,7 +394,7 @@ const CH12_POOL = [
   "answerIndex": 0,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#decision",
+   "url": "chapters/chapter-12-lesson.html#decision", "page": 274,
    "label": "قرار الإنتاج: MR = MC"
   }
  },
@@ -411,7 +411,7 @@ const CH12_POOL = [
   "answerIndex": 0,
   "explanation": "المستطيل.",
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#decision",
+   "url": "chapters/chapter-12-lesson.html#decision", "page": 274,
    "label": "قرار الإنتاج: MR = MC"
   }
  },
@@ -428,7 +428,7 @@ const CH12_POOL = [
   "answerIndex": 0,
   "explanation": "<bdi dir=\"ltr\">MR = dTR/dQ = 200 − 8Q</bdi> و <bdi dir=\"ltr\">MC = 4</bdi>.",
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#decision",
+   "url": "chapters/chapter-12-lesson.html#decision", "page": 274,
    "label": "قرار الإنتاج: MR = MC"
   }
  },
@@ -462,7 +462,7 @@ const CH12_POOL = [
   "answerIndex": 0,
   "explanation": "<bdi dir=\"ltr\">P = 200 − 4(24) = 104</bdi>.",
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#decision",
+   "url": "chapters/chapter-12-lesson.html#decision", "page": 269,
    "label": "قرار الإنتاج: MR = MC"
   }
  },
@@ -473,7 +473,7 @@ const CH12_POOL = [
   "answer": false,
   "explanation": "ما في منحنى عرض: هو صانع السعر وقرارو مبني على MR.",
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#no-supply",
+   "url": "chapters/chapter-12-lesson.html#no-supply", "page": 275,
    "label": "أين منحنى عرض السوق؟"
   }
  },
@@ -490,7 +490,7 @@ const CH12_POOL = [
   "answerIndex": 0,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#no-supply",
+   "url": "chapters/chapter-12-lesson.html#no-supply", "page": 275,
    "label": "أين منحنى عرض السوق؟"
   }
  },
@@ -501,7 +501,7 @@ const CH12_POOL = [
   "answer": true,
   "explanation": "كمية أقل بسعر أعلى.",
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#no-supply",
+   "url": "chapters/chapter-12-lesson.html#no-supply", "page": 275,
    "label": "أين منحنى عرض السوق؟"
   }
  },
@@ -512,7 +512,7 @@ const CH12_POOL = [
   "answer": true,
   "explanation": "لهيك الناتج اللي بيتساوى فيه السعر مع MC أفضل اجتماعياً.",
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#no-supply",
+   "url": "chapters/chapter-12-lesson.html#no-supply", "page": 277,
    "label": "أين منحنى عرض السوق؟"
   }
  }

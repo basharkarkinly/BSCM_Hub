@@ -8,7 +8,7 @@ const CH3_POOL = [
   "answer": false,
   "explanation": "خطأ — أخلاقيات الأعمال أساسية، وإدارة الموارد البشرية مطالبة بترسيخها بكل المستويات.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#concept",
+   "url": "chapters/chapter-3-lesson.html#concept", "page": 49,
    "label": "مفهوم وأهداف أخلاقيات الأعمال"
   }
  },
@@ -19,7 +19,7 @@ const CH3_POOL = [
   "answer": true,
   "explanation": "صح — هي من قواعد سيخار الست.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#foundation",
+   "url": "chapters/chapter-3-lesson.html#foundation", "page": 53,
    "label": "الأساس الأخلاقي وقواعد سيخار"
   }
  },
@@ -36,7 +36,7 @@ const CH3_POOL = [
   "answerIndex": 2,
   "explanation": "المطلوب: الجرأة بتحمل المسؤولية، الإبلاغ عن الضرر، والعمل كفريق متعاون — والخيار الصحيح عدم الإضرار بالصحة العقلية والبدنية.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#employee",
+   "url": "chapters/chapter-3-lesson.html#employee", "page": 65,
    "label": "دور الموظف بأخلاقيات العمل"
   }
  },
@@ -53,7 +53,7 @@ const CH3_POOL = [
   "answerIndex": 0,
   "explanation": "حسب مفتاح المقرر: الامتيازات والترفيه والرياضة والمناسبات. النماذج والاستمارات مكانها دليل السياسات والإجراءات.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#handbook",
+   "url": "chapters/chapter-3-lesson.html#handbook", "page": 59,
    "label": "كتيّب الموظف The Employee Handbook"
   }
  },
@@ -70,7 +70,7 @@ const CH3_POOL = [
   "answerIndex": 1,
   "explanation": "المصداقية والحفاظ على الأسرار من أخلاقيات فترة التجربة. باقي الخيارات من قيم إدارة الموارد البشرية نفسها.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#promotion",
+   "url": "chapters/chapter-3-lesson.html#promotion", "page": 54,
    "label": "الترويج لأخلاقيات العمل"
   }
  },
@@ -81,7 +81,7 @@ const CH3_POOL = [
   "answer": true,
   "explanation": "صح — هي القاعدة الذهبية حسب المقرر.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#concept",
+   "url": "chapters/chapter-3-lesson.html#concept", "page": 49,
    "label": "مفهوم وأهداف أخلاقيات الأعمال"
   }
  },
@@ -92,7 +92,7 @@ const CH3_POOL = [
   "answer": true,
   "explanation": "صح — حسب نص المقرر، وغرس الأخلاقيات بيصير بمرحلة تقديم الموظف المستجد.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#concept",
+   "url": "chapters/chapter-3-lesson.html#concept", "page": 49,
    "label": "مفهوم وأهداف أخلاقيات الأعمال"
   }
  },
@@ -103,7 +103,7 @@ const CH3_POOL = [
   "answer": false,
   "explanation": "خطأ — هو عمل غير أخلاقي وبيتعارض مع مبدأ الأجر المتساوي للعمل المتساوي.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#concept",
+   "url": "chapters/chapter-3-lesson.html#concept", "page": 51,
    "label": "مفهوم وأهداف أخلاقيات الأعمال"
   }
  },
@@ -120,7 +120,7 @@ const CH3_POOL = [
   "answerIndex": 3,
   "explanation": "القواعد الست: الاستقامة، السلوك المهذب، تكامل الصفات، المظهر العام، اعتبار مشاعر الآخرين، اللباقة.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#golden",
+   "url": "chapters/chapter-3-lesson.html#golden", "page": 57,
    "label": "القواعد الذهبية بأخلاقيات العمل"
   }
  },
@@ -137,7 +137,7 @@ const CH3_POOL = [
   "answerIndex": 1,
   "explanation": "دليل السياسات والإجراءات، بيتوزّع على المديرين والمسؤولين المعنيين وما بيتوزّع على جهات خارجية.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#manual",
+   "url": "chapters/chapter-3-lesson.html#manual", "page": 59,
    "label": "دليل سياسات وإجراءات شؤون الموظفين"
   }
  },
@@ -148,7 +148,7 @@ const CH3_POOL = [
   "answer": true,
   "explanation": "صح — لهيك من قيم HR عدم المماطلة بإجراءات القبول.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#values",
+   "url": "chapters/chapter-3-lesson.html#values", "page": 55,
    "label": "القيم والأخلاق بمجال إدارة الموارد البشرية"
   }
  }

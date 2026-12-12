@@ -6,7 +6,7 @@ const CH6_POOL = [
   "answer": false,
   "explanation": "بالعكس، <b>بتسمح</b> للأفراد بإنشاء ملفات شخصية.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#definition",
+   "url": "chapters/chapter-6-lesson.html#definition", "page": 93,
    "label": "تعريف الشبكات الاجتماعية"
   }
  },
@@ -16,7 +16,7 @@ const CH6_POOL = [
   "answer": true,
   "explanation": "ضبط الخصوصية أول معيار.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#standards",
+   "url": "chapters/chapter-6-lesson.html#standards", "page": 99,
    "label": "المعايير المطلوبة"
   }
  },
@@ -26,7 +26,7 @@ const CH6_POOL = [
   "answer": false,
   "explanation": "منتنقل لنمط تعليم <b>منفتح</b>.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#importance",
+   "url": "chapters/chapter-6-lesson.html#importance", "page": 95,
    "label": "أهمية الشبكات بالتعليم"
   }
  },
@@ -42,7 +42,7 @@ const CH6_POOL = [
   "answerIndex": 1,
   "explanation": "الباقي كلها معايير.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#standards",
+   "url": "chapters/chapter-6-lesson.html#standards", "page": 99,
    "label": "المعايير المطلوبة"
   }
  },
@@ -53,7 +53,7 @@ const CH6_POOL = [
   "answerIndex": 2,
   "explanation": "المجموعات والفيديو التعليمي، مو الحالات الشخصية. ومنصة الإعلانات بالكتاب هي تويتر.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#facebook",
+   "url": "chapters/chapter-6-lesson.html#facebook", "page": 99,
    "label": "Facebook بالتعليم"
   }
  },
@@ -69,7 +69,7 @@ const CH6_POOL = [
   "answerIndex": 3,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#twitter",
+   "url": "chapters/chapter-6-lesson.html#twitter", "page": 102,
    "label": "Twitter بالتعليم"
   }
  },
@@ -86,7 +86,7 @@ const CH6_POOL = [
   "answerIndex": 0,
   "explanation": "SixDegree.com.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#history",
+   "url": "chapters/chapter-6-lesson.html#history", "page": 94,
    "label": "تاريخ نشوء الشبكات الاجتماعية"
   }
  },
@@ -103,7 +103,7 @@ const CH6_POOL = [
   "answerIndex": 1,
   "explanation": "لطلاب هارفرد أولاً.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#history",
+   "url": "chapters/chapter-6-lesson.html#history", "page": 94,
    "label": "تاريخ نشوء الشبكات الاجتماعية"
   }
  },
@@ -120,7 +120,7 @@ const CH6_POOL = [
   "answerIndex": 2,
   "explanation": "مشروع بحثي لشركة أوديو.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#history",
+   "url": "chapters/chapter-6-lesson.html#history", "page": 94,
    "label": "تاريخ نشوء الشبكات الاجتماعية"
   }
  },
@@ -137,7 +137,7 @@ const CH6_POOL = [
   "answerIndex": 3,
   "explanation": "أسسه 3 موظفين سابقين من PayPal.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#history",
+   "url": "chapters/chapter-6-lesson.html#history", "page": 94,
    "label": "تاريخ نشوء الشبكات الاجتماعية"
   }
  },
@@ -154,7 +154,7 @@ const CH6_POOL = [
   "answerIndex": 0,
   "explanation": "رفعه أحد مؤسسي الموقع.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#history",
+   "url": "chapters/chapter-6-lesson.html#history", "page": 94,
    "label": "تاريخ نشوء الشبكات الاجتماعية"
   }
  },
@@ -171,7 +171,7 @@ const CH6_POOL = [
   "answerIndex": 0,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#history",
+   "url": "chapters/chapter-6-lesson.html#history", "page": 94,
    "label": "تاريخ نشوء الشبكات الاجتماعية"
   }
  },
@@ -188,7 +188,7 @@ const CH6_POOL = [
   "answerIndex": 0,
   "explanation": "SixDegree.com عام 1997.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#history",
+   "url": "chapters/chapter-6-lesson.html#history", "page": 94,
    "label": "تاريخ نشوء الشبكات الاجتماعية"
   }
  },
@@ -205,7 +205,7 @@ const CH6_POOL = [
   "answerIndex": 2,
   "explanation": "تقريباً 90%.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#importance",
+   "url": "chapters/chapter-6-lesson.html#importance", "page": 95,
    "label": "أهمية الشبكات بالتعليم"
   }
  },
@@ -223,7 +223,7 @@ const CH6_POOL = [
   "answerIndex": 4,
   "explanation": "كلها من المعوقات.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#obstacles",
+   "url": "chapters/chapter-6-lesson.html#obstacles", "page": 96,
    "label": "المعوقات والسلبيات"
   }
  },
@@ -240,7 +240,7 @@ const CH6_POOL = [
   "answerIndex": 3,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#facebook",
+   "url": "chapters/chapter-6-lesson.html#facebook", "page": 99,
    "label": "Facebook بالتعليم"
   }
  },
@@ -251,7 +251,7 @@ const CH6_POOL = [
   "answer": false,
   "explanation": "ما استمر بسبب <b>مشكلات تقنية</b>.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#history",
+   "url": "chapters/chapter-6-lesson.html#history", "page": 94,
    "label": "تاريخ نشوء الشبكات الاجتماعية"
   }
  },
@@ -262,7 +262,7 @@ const CH6_POOL = [
   "answer": false,
   "explanation": "نمط <b>منفتح</b> بيعتمد التواصل والمشاركة.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#importance",
+   "url": "chapters/chapter-6-lesson.html#importance", "page": 95,
    "label": "أهمية الشبكات بالتعليم"
   }
  },
@@ -273,7 +273,7 @@ const CH6_POOL = [
   "answer": true,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#howto",
+   "url": "chapters/chapter-6-lesson.html#howto", "page": 98,
    "label": "كيف منستخدمها بالتعليم"
   }
  },
@@ -284,7 +284,7 @@ const CH6_POOL = [
   "answer": false,
   "explanation": "حسب الكتاب، <b>تويتر</b> هو اللي منستخدمو كمنصة لنشر الإعلانات للطلاب.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#twitter",
+   "url": "chapters/chapter-6-lesson.html#twitter", "page": 102,
    "label": "Twitter بالتعليم"
   }
  },
@@ -295,7 +295,7 @@ const CH6_POOL = [
   "answer": true,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#definition",
+   "url": "chapters/chapter-6-lesson.html#definition", "page": 93,
    "label": "تعريف الشبكات الاجتماعية"
   }
  },
@@ -306,7 +306,7 @@ const CH6_POOL = [
   "answer": true,
   "explanation": "ما تمكّن من الاستمرار.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#history",
+   "url": "chapters/chapter-6-lesson.html#history", "page": 94,
    "label": "تاريخ نشوء الشبكات الاجتماعية"
   }
  },
@@ -323,7 +323,7 @@ const CH6_POOL = [
   "answerIndex": 0,
   "explanation": "أما Friendster فمشكلات تقنية.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#history",
+   "url": "chapters/chapter-6-lesson.html#history", "page": 94,
    "label": "تاريخ نشوء الشبكات الاجتماعية"
   }
  },
@@ -334,7 +334,7 @@ const CH6_POOL = [
   "answer": true,
   "explanation": "وانلغى الشرط من 2005.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#history",
+   "url": "chapters/chapter-6-lesson.html#history", "page": 94,
    "label": "تاريخ نشوء الشبكات الاجتماعية"
   }
  },
@@ -351,7 +351,7 @@ const CH6_POOL = [
   "answerIndex": 0,
   "explanation": "وصار شركة مستقلة نيسان 2007.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#history",
+   "url": "chapters/chapter-6-lesson.html#history", "page": 94,
    "label": "تاريخ نشوء الشبكات الاجتماعية"
   }
  },
@@ -362,7 +362,7 @@ const CH6_POOL = [
   "answer": true,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#history",
+   "url": "chapters/chapter-6-lesson.html#history", "page": 94,
    "label": "تاريخ نشوء الشبكات الاجتماعية"
   }
  },
@@ -373,7 +373,7 @@ const CH6_POOL = [
   "answer": true,
   "explanation": "بتحل مشكلة «التعلم الجامد».",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#importance",
+   "url": "chapters/chapter-6-lesson.html#importance", "page": 96,
    "label": "أهمية الشبكات بالتعليم"
   }
  },
@@ -384,7 +384,7 @@ const CH6_POOL = [
   "answer": false,
   "explanation": "بتكاليف <b>زهيدة</b> بلا دعم مالي كبير.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#importance",
+   "url": "chapters/chapter-6-lesson.html#importance", "page": 96,
    "label": "أهمية الشبكات بالتعليم"
   }
  },
@@ -401,7 +401,7 @@ const CH6_POOL = [
   "answerIndex": 0,
   "explanation": "نشر محتوى بلا إذن صاحب الحقوق.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#obstacles",
+   "url": "chapters/chapter-6-lesson.html#obstacles", "page": 97,
    "label": "المعوقات والسلبيات"
   }
  },
@@ -412,7 +412,7 @@ const CH6_POOL = [
   "answer": true,
   "explanation": "من المعوقات.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#obstacles",
+   "url": "chapters/chapter-6-lesson.html#obstacles", "page": 96,
    "label": "المعوقات والسلبيات"
   }
  },
@@ -429,7 +429,7 @@ const CH6_POOL = [
   "answerIndex": 0,
   "explanation": "والبصري بيفضّل يوتيوب.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#howto",
+   "url": "chapters/chapter-6-lesson.html#howto", "page": 97,
    "label": "كيف منستخدمها بالتعليم"
   }
  },
@@ -440,7 +440,7 @@ const CH6_POOL = [
   "answer": true,
   "explanation": "كل متعلم بيختار الشبكة اللي بتناسب نمط تعلمو.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#howto",
+   "url": "chapters/chapter-6-lesson.html#howto", "page": 97,
    "label": "كيف منستخدمها بالتعليم"
   }
  },
@@ -451,7 +451,7 @@ const CH6_POOL = [
   "answer": false,
   "explanation": "بالعكس: من <b>التنافس</b> إلى <b>التكامل</b>.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#howto",
+   "url": "chapters/chapter-6-lesson.html#howto", "page": 97,
    "label": "كيف منستخدمها بالتعليم"
   }
  },
@@ -468,7 +468,7 @@ const CH6_POOL = [
   "answerIndex": 0,
   "explanation": "والمفتوحة لأي حدا بدو.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#standards",
+   "url": "chapters/chapter-6-lesson.html#standards", "page": 98,
    "label": "المعايير المطلوبة"
   }
  },
@@ -485,7 +485,7 @@ const CH6_POOL = [
   "answerIndex": 0,
   "explanation": "أكتر من ملياري مستخدم فعّال شهرياً.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#facebook",
+   "url": "chapters/chapter-6-lesson.html#facebook", "page": 99,
    "label": "Facebook بالتعليم"
   }
  },
@@ -496,7 +496,7 @@ const CH6_POOL = [
   "answer": true,
   "explanation": "وهاد بيحفّزهم يتفاعلوا أكتر.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#facebook",
+   "url": "chapters/chapter-6-lesson.html#facebook", "page": 100,
    "label": "Facebook بالتعليم"
   }
  },
@@ -513,7 +513,7 @@ const CH6_POOL = [
   "answerIndex": 0,
   "explanation": "تدوين مصغّر.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#twitter",
+   "url": "chapters/chapter-6-lesson.html#twitter", "page": 102,
    "label": "Twitter بالتعليم"
   }
  },
@@ -524,7 +524,7 @@ const CH6_POOL = [
   "answer": true,
   "explanation": "متل #مراجعة_الوحدة_الأولى.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#twitter",
+   "url": "chapters/chapter-6-lesson.html#twitter", "page": 102,
    "label": "Twitter بالتعليم"
   }
  },
@@ -535,7 +535,7 @@ const CH6_POOL = [
   "answer": false,
   "explanation": "<b>ما بيُسمح فيها إلا بالمحتوى التعليمي</b>.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#youtube",
+   "url": "chapters/chapter-6-lesson.html#youtube", "page": 104,
    "label": "YouTube بالتعليم"
   }
  },
@@ -552,7 +552,7 @@ const CH6_POOL = [
   "answerIndex": 0,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#youtube",
+   "url": "chapters/chapter-6-lesson.html#youtube", "page": 104,
    "label": "YouTube بالتعليم"
   }
  },
@@ -569,7 +569,7 @@ const CH6_POOL = [
   "answerIndex": 0,
   "explanation": "بشرط البرنامج والإنترنت عند الطرفين.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#svu-apps",
+   "url": "chapters/chapter-6-lesson.html#svu-apps", "page": 105,
    "label": "شبكة الجامعة وبرامج التواصل"
   }
  },
@@ -580,7 +580,7 @@ const CH6_POOL = [
   "answer": true,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#svu-apps",
+   "url": "chapters/chapter-6-lesson.html#svu-apps", "page": 106,
    "label": "شبكة الجامعة وبرامج التواصل"
   }
  },
@@ -591,7 +591,7 @@ const CH6_POOL = [
   "answer": true,
   "explanation": "فيها ملفات شخصية ومجموعات وصفحات للمقررات.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#svu-apps",
+   "url": "chapters/chapter-6-lesson.html#svu-apps", "page": 105,
    "label": "شبكة الجامعة وبرامج التواصل"
   }
  }

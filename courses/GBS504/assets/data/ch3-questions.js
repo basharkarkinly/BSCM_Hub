@@ -14,7 +14,7 @@ const CH3_POOL = [
   "answerIndex": 1,
   "explanation": "هذا هو التعريف المباشر لنظام إدارة قواعد البيانات DBMS.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#c3-dbms-def",
+   "url": "chapters/chapter-3-lesson.html#c3-dbms-def", "page": 119,
    "label": "نظام إدارة قواعد البيانات (DBMS)"
   }
  },
@@ -31,7 +31,7 @@ const CH3_POOL = [
   "answerIndex": 3,
   "explanation": "قاعدة البيانات الحديثة (كملف Access) تشمل جداول ونماذج واستعلامات وتقارير معاً.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#c3-db-contents",
+   "url": "chapters/chapter-3-lesson.html#c3-db-contents", "page": 117,
    "label": "محتويات قاعدة البيانات"
   }
  },
@@ -48,7 +48,7 @@ const CH3_POOL = [
   "answerIndex": 0,
   "explanation": "هذا هو تعريف \"التكامل\" تحديداً كما ورد في الملخص.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#c3-integrated",
+   "url": "chapters/chapter-3-lesson.html#c3-integrated", "page": 121,
    "label": "التكامل (Integrated)"
   }
  },
@@ -65,7 +65,7 @@ const CH3_POOL = [
   "answerIndex": 2,
   "explanation": "هذا هو تعريف \"التشارك\" في قواعد البيانات.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#c3-shared",
+   "url": "chapters/chapter-3-lesson.html#c3-shared", "page": 121,
    "label": "التشارك (Shared)"
   }
  },
@@ -82,7 +82,7 @@ const CH3_POOL = [
   "answerIndex": 2,
   "explanation": "DDL هي اللغة المخصصة لتعريف وتوصيف الملفات والسجلات والحقول والعلاقات.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#c3-ddl",
+   "url": "chapters/chapter-3-lesson.html#c3-ddl", "page": 122,
    "label": "لغة تعريف البيانات"
   }
  },
@@ -99,7 +99,7 @@ const CH3_POOL = [
   "answerIndex": 3,
   "explanation": "هذه الفعالية (تحديد البيانات المطلوب تخزينها) تندرج ضمن مرحلة التصميم المنطقي لقاعدة البيانات.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#c3-logical",
+   "url": "chapters/chapter-3-lesson.html#c3-logical", "page": 129,
    "label": "المنطقي (Logical)"
   }
  },
@@ -116,7 +116,7 @@ const CH3_POOL = [
   "answerIndex": 0,
   "explanation": "مستوى المستخدم المفرد (نهائي أو مبرمج) هو من يحتاج لغة معالجة بيانات DML/SQL لتنفيذ عملياته.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#c3-external",
+   "url": "chapters/chapter-3-lesson.html#c3-external", "page": 129,
    "label": "الخارجي/المستخدم (External)"
   }
  },
@@ -133,7 +133,7 @@ const CH3_POOL = [
   "answerIndex": 0,
   "explanation": "المستوى الفيزيائي هو الأقرب لآلية التخزين الفعلية على الوسائط، وهو الأقل تجريداً.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#c3-physical",
+   "url": "chapters/chapter-3-lesson.html#c3-physical", "page": 130,
    "label": "الفيزيائي (Physical)"
   }
  },
@@ -150,7 +150,7 @@ const CH3_POOL = [
   "answerIndex": 0,
   "explanation": "المستوى المنطقي يستخدم لغة توصيف البيانات القياسية (DDL) لبناء تراكيب الجداول.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#c3-logical",
+   "url": "chapters/chapter-3-lesson.html#c3-logical", "page": 129,
    "label": "المنطقي (Logical)"
   }
  },
@@ -167,7 +167,7 @@ const CH3_POOL = [
   "answerIndex": 3,
   "explanation": "كل هذه المزايا الثلاث من فوائد استخدام نظم إدارة قواعد البيانات.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#c3-advantages",
+   "url": "chapters/chapter-3-lesson.html#c3-advantages", "page": 131,
    "label": "مزايا استخدام قواعد البيانات (مقابل نظم الملفات التقليدية)"
   }
  },
@@ -184,7 +184,7 @@ const CH3_POOL = [
   "answerIndex": 1,
   "explanation": "هذه هي مشكلة تكرار البيانات الكلاسيكية في نظم الملفات التقليدية قبل استخدام DBMS.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#c3-file-flaws",
+   "url": "chapters/chapter-3-lesson.html#c3-file-flaws", "page": 131,
    "label": "مساوئ نظم الملفات التقليدية"
   }
  },
@@ -201,7 +201,7 @@ const CH3_POOL = [
   "answerIndex": 1,
   "explanation": "SQL Server هو نظام إدارة قواعد بيانات حقيقي (DBMS)، بخلاف باقي البرامج المذكورة.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#c3-dbms-examples",
+   "url": "chapters/chapter-3-lesson.html#c3-dbms-examples", "page": 117,
    "label": "أمثلة DBMS واستخداماتها"
   }
  },
@@ -218,7 +218,7 @@ const CH3_POOL = [
   "answerIndex": 1,
   "explanation": "محلل النظم هو من يجمع المتطلبات ويحوّلها إلى مواصفات لتصميم قاعدة البيانات.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#c3-analyst",
+   "url": "chapters/chapter-3-lesson.html#c3-analyst", "page": 128,
    "label": "محلل النظم"
   }
  },
@@ -235,7 +235,7 @@ const CH3_POOL = [
   "answerIndex": 3,
   "explanation": "DBMS أداة شاملة تغطي الإنشاء والتوصيف والإدخال والمعالجة معاً.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#c3-dbms-examples",
+   "url": "chapters/chapter-3-lesson.html#c3-dbms-examples", "page": 122,
    "label": "أمثلة DBMS واستخداماتها"
   }
  },
@@ -252,7 +252,7 @@ const CH3_POOL = [
   "answerIndex": 3,
   "explanation": "أمن البيانات = الحماية من الوصول غير المصرّح به، وتحديد صلاحيات المستخدمين.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#c3-dba",
+   "url": "chapters/chapter-3-lesson.html#c3-dba", "page": 125,
    "label": "مدير قاعدة البيانات (DBA)"
   }
  },
@@ -269,7 +269,7 @@ const CH3_POOL = [
   "answerIndex": 2,
   "explanation": "قاموس البيانات هو \"قاعدة بيانات عن قاعدة البيانات\" يحفظ مواصفات كل الحقول.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#c3-dictionary",
+   "url": "chapters/chapter-3-lesson.html#c3-dictionary", "page": 126,
    "label": "قاموس البيانات (Data Dictionary)"
   }
  },
@@ -286,7 +286,7 @@ const CH3_POOL = [
   "answerIndex": 2,
   "explanation": "هذا وصف مباشر لنظم قواعد البيانات الترابطية وهي الأكثر شيوعاً واعتماداً.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#c3-db-types",
+   "url": "chapters/chapter-3-lesson.html#c3-db-types", "page": 134,
    "label": "ترابطية/علائقية (Relational)"
   }
  },
@@ -320,7 +320,7 @@ const CH3_POOL = [
   "answerIndex": 1,
   "explanation": "النظم الترابطية هي الأكثر انتشاراً بسبب البساطة والمرونة وسهولة العرض على شكل جداول.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#c3-db-types",
+   "url": "chapters/chapter-3-lesson.html#c3-db-types", "page": 134,
    "label": "ترابطية/علائقية (Relational)"
   }
  },
@@ -331,7 +331,7 @@ const CH3_POOL = [
   "answer": true,
   "explanation": "صحيح: هذا تعريف تطبيق قاعدة البيانات.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#c3-extended",
+   "url": "chapters/chapter-3-lesson.html#c3-extended", "page": 122,
    "label": "من أسئلة الدورات السابقة"
   }
  },
@@ -342,7 +342,7 @@ const CH3_POOL = [
   "answer": false,
   "explanation": "خطأ: الاستقلالية الصحيحة أن تعديلات البرامج لا تؤثر على تراكيب البيانات.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#c3-adv-independence",
+   "url": "chapters/chapter-3-lesson.html#c3-adv-independence", "page": 132,
    "label": "استقلالية البرامج عن البيانات"
   }
  },
@@ -359,7 +359,7 @@ const CH3_POOL = [
   "answerIndex": 0,
   "explanation": "استقلالية البرامج عن البيانات وتقليل التكرار هما أهم مزايا DBMS مقارنة بنظم الملفات التقليدية.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#c3-adv-independence",
+   "url": "chapters/chapter-3-lesson.html#c3-adv-independence", "page": 132,
    "label": "استقلالية البرامج عن البيانات"
   }
  },
@@ -376,7 +376,7 @@ const CH3_POOL = [
   "answerIndex": 1,
   "explanation": "أربعة مكونات أساسية يتكون منها نظام المعلومات المؤتمت.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#c3-automated-system",
+   "url": "chapters/chapter-3-lesson.html#c3-automated-system", "page": 120,
    "label": "مكونات نظام المعلومات المؤتمت"
   }
  },
@@ -393,7 +393,7 @@ const CH3_POOL = [
   "answerIndex": 0,
   "explanation": "من أهم مهام DBA: الأمن، الصلاحيات، إعادة التنظيم، والتنسيق بين متطلبات المستخدمين.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#c3-dba",
+   "url": "chapters/chapter-3-lesson.html#c3-dba", "page": 127,
    "label": "مدير قاعدة البيانات (DBA)"
   }
  },
@@ -404,7 +404,7 @@ const CH3_POOL = [
   "answer": false,
   "explanation": "خطأ: تحويل التراكيب إلى ملفات باستخدام DDL يتم في مرحلة التصميم المادي (الفيزيائي).",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#c3-physical-design",
+   "url": "chapters/chapter-3-lesson.html#c3-physical-design", "page": 129,
    "label": "التصميم المادي"
   }
  },
@@ -415,7 +415,7 @@ const CH3_POOL = [
   "answer": true,
   "explanation": "صحيح: هذا تعريف قاعدة البيانات.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#c3-db-def",
+   "url": "chapters/chapter-3-lesson.html#c3-db-def", "page": 120,
    "label": "قاعدة البيانات"
   }
  },
@@ -426,7 +426,7 @@ const CH3_POOL = [
   "answer": false,
   "explanation": "خطأ: هذا تعريف قاعدة البيانات؛ أما DBMS فحزمة برمجية لإنشائها ومعالجتها.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#c3-dbms-def",
+   "url": "chapters/chapter-3-lesson.html#c3-dbms-def", "page": 119,
    "label": "نظام إدارة قواعد البيانات (DBMS)"
   }
  },
@@ -443,7 +443,7 @@ const CH3_POOL = [
   "answerIndex": 0,
   "explanation": "الغرض: تخزين البيانات واسترجاعها وتحديثها حسب حاجة المستخدم.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#c3-db-purpose",
+   "url": "chapters/chapter-3-lesson.html#c3-db-purpose", "page": 119,
    "label": "الغرض من نظام قاعدة البيانات"
   }
  },
@@ -460,7 +460,7 @@ const CH3_POOL = [
   "answerIndex": 1,
   "explanation": "المكونات: قاعدة البيانات + البرمجيات + التجهيزات المادية + المستخدمون.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#c3-automated-system",
+   "url": "chapters/chapter-3-lesson.html#c3-automated-system", "page": 120,
    "label": "مكونات نظام المعلومات المؤتمت"
   }
  },
@@ -471,7 +471,7 @@ const CH3_POOL = [
   "answer": true,
   "explanation": "صحيح.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#c3-relation",
+   "url": "chapters/chapter-3-lesson.html#c3-relation", "page": 121,
    "label": "الرابطة (Relation)"
   }
  },
@@ -488,7 +488,7 @@ const CH3_POOL = [
   "answerIndex": 0,
   "explanation": "السجل: سطر واحد من حقول.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#c3-record",
+   "url": "chapters/chapter-3-lesson.html#c3-record", "page": 121,
    "label": "السجل (Record)"
   }
  },
@@ -505,7 +505,7 @@ const CH3_POOL = [
   "answerIndex": 3,
   "explanation": "DML لغة معالجة البيانات.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#c3-dml",
+   "url": "chapters/chapter-3-lesson.html#c3-dml", "page": 124,
    "label": "لغة معالجة البيانات (DML)"
   }
  },
@@ -516,7 +516,7 @@ const CH3_POOL = [
   "answer": false,
   "explanation": "خطأ: هذه وظيفة DML؛ أما DDL فلتعريف الملفات والسجلات والحقول والعلاقات.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#c3-ddl",
+   "url": "chapters/chapter-3-lesson.html#c3-ddl", "page": 123,
    "label": "لغة تعريف البيانات (DDL)"
   }
  },
@@ -533,7 +533,7 @@ const CH3_POOL = [
   "answerIndex": 0,
   "explanation": "SQL لغة الاستعلام.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#c3-sql",
+   "url": "chapters/chapter-3-lesson.html#c3-sql", "page": 124,
    "label": "لغة الاستعلام (SQL)"
   }
  },
@@ -544,7 +544,7 @@ const CH3_POOL = [
   "answer": true,
   "explanation": "صحيح: وهو قاعدة بيانات خاصة بالنظام نفسه.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#c3-dictionary",
+   "url": "chapters/chapter-3-lesson.html#c3-dictionary", "page": 126,
    "label": "قاموس البيانات"
   }
  },
@@ -555,7 +555,7 @@ const CH3_POOL = [
   "answer": false,
   "explanation": "خطأ: هو قاعدة بيانات خاصة بالنظام نفسه وليست بالمستخدم.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#c3-dictionary",
+   "url": "chapters/chapter-3-lesson.html#c3-dictionary", "page": 126,
    "label": "قاموس البيانات"
   }
  },
@@ -566,7 +566,7 @@ const CH3_POOL = [
   "answer": true,
   "explanation": "صحيح: وهو المستوى الأقل تجريداً.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#c3-physical",
+   "url": "chapters/chapter-3-lesson.html#c3-physical", "page": 130,
    "label": "المستوى الفيزيائي"
   }
  },
@@ -583,7 +583,7 @@ const CH3_POOL = [
   "answerIndex": 2,
   "explanation": "المستوى المنطقي هو أهم مرحلة.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#c3-logical",
+   "url": "chapters/chapter-3-lesson.html#c3-logical", "page": 129,
    "label": "المستوى المنطقي"
   }
  },
@@ -594,7 +594,7 @@ const CH3_POOL = [
   "answer": true,
   "explanation": "صحيح.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#c3-dba",
+   "url": "chapters/chapter-3-lesson.html#c3-dba", "page": 127,
    "label": "مدير قاعدة البيانات (DBA)"
   }
  },
@@ -611,7 +611,7 @@ const CH3_POOL = [
   "answerIndex": 2,
   "explanation": "هذه مهمة مبرمجي التطبيقات.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#c3-programmers",
+   "url": "chapters/chapter-3-lesson.html#c3-programmers", "page": 128,
    "label": "مبرمجو التطبيقات"
   }
  },
@@ -628,7 +628,7 @@ const CH3_POOL = [
   "answerIndex": 0,
   "explanation": "عبر البرامج أو لغات كـ SQL.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#c3-endusers",
+   "url": "chapters/chapter-3-lesson.html#c3-endusers", "page": 128,
    "label": "المستخدمون النهائيون"
   }
  },
@@ -639,7 +639,7 @@ const CH3_POOL = [
   "answer": false,
   "explanation": "خطأ: من مساوئها أن الملفات تابعة لبرنامج التطبيق.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#c3-file-flaws",
+   "url": "chapters/chapter-3-lesson.html#c3-file-flaws", "page": 132,
    "label": "مساوئ نظم الملفات التقليدية"
   }
  },
@@ -656,7 +656,7 @@ const CH3_POOL = [
   "answerIndex": 3,
   "explanation": "التكرار والحشو من مساوئها؛ والباقي من مزايا DBMS.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#c3-file-flaws",
+   "url": "chapters/chapter-3-lesson.html#c3-file-flaws", "page": 131,
    "label": "مساوئ نظم الملفات التقليدية"
   }
  },
@@ -673,7 +673,7 @@ const CH3_POOL = [
   "answerIndex": 1,
   "explanation": "الأنواع: هرمية وشبكية وترابطية.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#c3-db-types",
+   "url": "chapters/chapter-3-lesson.html#c3-db-types", "page": 134,
    "label": "أنواع نظم قواعد البيانات"
   }
  },
@@ -695,7 +695,7 @@ const CH3_POOL = [
   "explanation": "صح حسب المقرر: الطلب على نظم إدارة قواعد البيانات التجارية القوية عم يزيد عند كل الشركات مهما كان حجمها.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#c3-db-dbms",
+   "url": "chapters/chapter-3-lesson.html#c3-db-dbms", "page": 119,
    "label": "قاعدة البيانات ونظام إدارتها"
   }
  },
@@ -712,7 +712,7 @@ const CH3_POOL = [
   ],
   "answerIndex": 3,
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#c3-functions-languages",
+   "url": "chapters/chapter-3-lesson.html#c3-functions-languages", "page": 122,
    "label": "وظائف ولغات نظم إدارة قواعد البيانات"
   }
  }

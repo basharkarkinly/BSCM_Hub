@@ -14,7 +14,7 @@ const CH7_POOL = [
   ],
   "answerIndex": 3,
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#size",
+   "url": "chapters/chapter-7-lesson.html#size", "page": 133,
    "label": "الفصل 7"
   }
  },
@@ -25,7 +25,7 @@ const CH7_POOL = [
   "explanation": "صحيح.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#size",
+   "url": "chapters/chapter-7-lesson.html#size", "page": 133,
    "label": "الفصل 7"
   }
  },
@@ -36,7 +36,7 @@ const CH7_POOL = [
   "explanation": "صحيح.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#size",
+   "url": "chapters/chapter-7-lesson.html#size", "page": 133,
    "label": "الفصل 7"
   }
  },
@@ -47,7 +47,7 @@ const CH7_POOL = [
   "explanation": "تتجه نحو اللامركزية.",
   "answer": false,
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#size",
+   "url": "chapters/chapter-7-lesson.html#size", "page": 133,
    "label": "الفصل 7"
   }
  },
@@ -58,7 +58,7 @@ const CH7_POOL = [
   "explanation": "صحيح.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#power",
+   "url": "chapters/chapter-7-lesson.html#power", "page": 137,
    "label": "الفصل 7"
   },
   "book": 4
@@ -75,7 +75,7 @@ const CH7_POOL = [
   ],
   "answerIndex": 2,
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#size",
+   "url": "chapters/chapter-7-lesson.html#size", "page": 137,
    "label": "الفصل 7"
   }
  },
@@ -86,7 +86,7 @@ const CH7_POOL = [
   "explanation": "صحيح.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#size",
+   "url": "chapters/chapter-7-lesson.html#size", "page": 135,
    "label": "الفصل 7"
   }
  },
@@ -97,7 +97,7 @@ const CH7_POOL = [
   "explanation": "صحيح.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#size",
+   "url": "chapters/chapter-7-lesson.html#size", "page": 135,
    "label": "الفصل 7"
   }
  },
@@ -108,7 +108,7 @@ const CH7_POOL = [
   "explanation": "هذا تعريف القدرة مش السلطة.",
   "answer": false,
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#power",
+   "url": "chapters/chapter-7-lesson.html#power", "page": 137,
    "label": "الفصل 7"
   }
  },
@@ -125,7 +125,7 @@ const CH7_POOL = [
   ],
   "answerIndex": 3,
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#power",
+   "url": "chapters/chapter-7-lesson.html#power", "page": 137,
    "label": "الفصل 7"
   }
  },
@@ -136,7 +136,7 @@ const CH7_POOL = [
   "explanation": "العكس صحيح، المال وسيلة أساسية لشراء النفوذ.",
   "answer": false,
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#power",
+   "url": "chapters/chapter-7-lesson.html#power", "page": 138,
    "label": "الفصل 7"
   },
   "book": 3
@@ -148,7 +148,7 @@ const CH7_POOL = [
   "explanation": "صحيح.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#size",
+   "url": "chapters/chapter-7-lesson.html#size", "page": 133,
    "label": "حجم المنظمة"
   }
  },
@@ -159,7 +159,7 @@ const CH7_POOL = [
   "explanation": "التصحيح: تتجه نحو اللامركزية لتفويض جزء من الصلاحيات للمستويات الأدنى.",
   "answer": false,
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#size",
+   "url": "chapters/chapter-7-lesson.html#size", "page": 133,
    "label": "حجم المنظمة"
   }
  },
@@ -170,7 +170,7 @@ const CH7_POOL = [
   "explanation": "هذا تعريف القدرة؛ السلطة هي الحق القانوني باتخاذ القرارات وإعطاء الأوامر.",
   "answer": false,
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#power",
+   "url": "chapters/chapter-7-lesson.html#power", "page": 137,
    "label": "السلطة والقدرة"
   }
  },
@@ -181,7 +181,7 @@ const CH7_POOL = [
   "explanation": "صحيح.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#size",
+   "url": "chapters/chapter-7-lesson.html#size", "page": 135,
    "label": "حجم المنظمة"
   }
  },
@@ -197,7 +197,7 @@ const CH7_POOL = [
   ],
   "answerIndex": 2,
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#size",
+   "url": "chapters/chapter-7-lesson.html#size", "page": 133,
    "label": "طرق قياس الحجم"
   }
  },
@@ -214,7 +214,7 @@ const CH7_POOL = [
   ],
   "answerIndex": 3,
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#power",
+   "url": "chapters/chapter-7-lesson.html#power", "page": 137,
    "label": "مصادر القوة والنفوذ"
   }
  },
@@ -228,7 +228,7 @@ const CH7_POOL = [
    "الروتينية"
   ],
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#power-structure",
+   "url": "chapters/chapter-7-lesson.html#power-structure", "page": 138,
    "label": "تأثير النفوذ على الهيكل"
   }
  },
@@ -244,7 +244,7 @@ const CH7_POOL = [
   ],
   "answerIndex": 2,
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#power-structure",
+   "url": "chapters/chapter-7-lesson.html#power-structure", "page": 138,
    "label": "تأثير النفوذ على الهيكل"
   }
  },
@@ -255,7 +255,7 @@ const CH7_POOL = [
   "explanation": "الزيادة تكون بنسبة أقل من نسبة زيادة الحجم، مش بنفس النسبة (الفصل 7).",
   "answer": false,
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#size",
+   "url": "chapters/chapter-7-lesson.html#size", "page": 133,
    "label": "الفصل 7"
   }
  },
@@ -283,7 +283,7 @@ const CH7_POOL = [
   "explanation": "صحيح: البحوث بتأكد على زيادة توجه المنظمة نحو اللامركزية مع زيادة حجمها.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#size",
+   "url": "chapters/chapter-7-lesson.html#size", "page": 133,
    "label": "علاقة الحجم بالأبعاد"
   },
   "book": 1
@@ -295,7 +295,7 @@ const CH7_POOL = [
   "explanation": "صحيح: المنظمات الصغيرة بتتصف بسرعة الاستجابة والمرونة العالية.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#size",
+   "url": "chapters/chapter-7-lesson.html#size", "page": 135,
    "label": "خصائص المنظمات الصغيرة"
   },
   "book": 2
@@ -313,7 +313,7 @@ const CH7_POOL = [
   ],
   "answerIndex": 2,
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#size",
+   "url": "chapters/chapter-7-lesson.html#size", "page": 134,
    "label": "خصائص المنظمات الصغيرة"
   },
   "book": 5
@@ -325,7 +325,7 @@ const CH7_POOL = [
   "explanation": "صحيح: منظمة بـ200 عامل مش بالضرورة ضعف منظمة بـ100 لا بالحجم ولا بالكفاءة.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#size",
+   "url": "chapters/chapter-7-lesson.html#size", "page": 133,
    "label": "طرق قياس الحجم"
   }
  },
@@ -342,7 +342,7 @@ const CH7_POOL = [
   ],
   "answerIndex": 3,
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#size",
+   "url": "chapters/chapter-7-lesson.html#size", "page": 133,
    "label": "طرق قياس حجم المنظمة"
   },
   "book": 6

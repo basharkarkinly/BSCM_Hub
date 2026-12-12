@@ -6,7 +6,7 @@ const CH11_POOL = [
   "answer": true,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#definition",
+   "url": "chapters/chapter-11-lesson.html#definition", "page": 211,
    "label": "تعريف الواقع المعزز"
   }
  },
@@ -16,7 +16,7 @@ const CH11_POOL = [
   "answer": false,
   "explanation": "هاد الواقع <b>الافتراضي</b>. المعزز بيسمح.",
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#compare",
+   "url": "chapters/chapter-11-lesson.html#compare", "page": 213,
    "label": "مقارنة بين الواقع الافتراضي والمعزز"
   }
  },
@@ -26,7 +26,7 @@ const CH11_POOL = [
   "answer": true,
   "explanation": "صح حسب جدول المقارنة بالمقرر.",
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#compare",
+   "url": "chapters/chapter-11-lesson.html#compare", "page": 213,
    "label": "مقارنة بين الواقع الافتراضي والمعزز"
   }
  },
@@ -42,7 +42,7 @@ const CH11_POOL = [
   "answerIndex": 2,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#types",
+   "url": "chapters/chapter-11-lesson.html#types", "page": 215,
    "label": "أنواع الواقع المعزز"
   }
  },
@@ -58,7 +58,7 @@ const CH11_POOL = [
   "answerIndex": 3,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#devices",
+   "url": "chapters/chapter-11-lesson.html#devices", "page": 209,
    "label": "الأجهزة والطرفيات"
   }
  },
@@ -75,7 +75,7 @@ const CH11_POOL = [
   "answerIndex": 2,
   "explanation": "صاغو توماس كوديل.",
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#history",
+   "url": "chapters/chapter-11-lesson.html#history", "page": 212,
    "label": "تاريخ الواقع المعزز"
   }
  },
@@ -92,7 +92,7 @@ const CH11_POOL = [
   "answerIndex": 1,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#history",
+   "url": "chapters/chapter-11-lesson.html#history", "page": 212,
    "label": "تاريخ الواقع المعزز"
   }
  },
@@ -109,7 +109,7 @@ const CH11_POOL = [
   "answerIndex": 2,
   "explanation": "Videoplace.",
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#history",
+   "url": "chapters/chapter-11-lesson.html#history", "page": 212,
    "label": "تاريخ الواقع المعزز"
   }
  },
@@ -126,7 +126,7 @@ const CH11_POOL = [
   "answerIndex": 3,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#history",
+   "url": "chapters/chapter-11-lesson.html#history", "page": 212,
    "label": "تاريخ الواقع المعزز"
   }
  },
@@ -137,7 +137,7 @@ const CH11_POOL = [
   "answer": true,
   "explanation": "عام 1962.",
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#history",
+   "url": "chapters/chapter-11-lesson.html#history", "page": 212,
    "label": "تاريخ الواقع المعزز"
   }
  },
@@ -148,7 +148,7 @@ const CH11_POOL = [
   "answer": true,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#history",
+   "url": "chapters/chapter-11-lesson.html#history", "page": 212,
    "label": "تاريخ الواقع المعزز"
   }
  },
@@ -159,7 +159,7 @@ const CH11_POOL = [
   "answer": true,
   "explanation": "عام 1990.",
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#history",
+   "url": "chapters/chapter-11-lesson.html#history", "page": 212,
    "label": "تاريخ الواقع المعزز"
   }
  },
@@ -170,7 +170,7 @@ const CH11_POOL = [
   "answer": false,
   "explanation": "لـ<b>أواخر الستينات</b>.",
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#history",
+   "url": "chapters/chapter-11-lesson.html#history", "page": 212,
    "label": "تاريخ الواقع المعزز"
   }
  },
@@ -188,7 +188,7 @@ const CH11_POOL = [
   "answerIndex": 4,
   "explanation": "تقسيم ميلجرام وكيشينو.",
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#compare",
+   "url": "chapters/chapter-11-lesson.html#compare", "page": 213,
    "label": "مقارنة بين الواقع الافتراضي والمعزز"
   }
  },
@@ -205,7 +205,7 @@ const CH11_POOL = [
   "answerIndex": 2,
   "explanation": "الباقي صفات الواقع المعزز.",
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#compare",
+   "url": "chapters/chapter-11-lesson.html#compare", "page": 214,
    "label": "مقارنة بين الواقع الافتراضي والمعزز"
   }
  },
@@ -216,7 +216,7 @@ const CH11_POOL = [
   "answer": false,
   "explanation": "المعزز <b>متزامن</b>، والافتراضي غير متزامن.",
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#compare",
+   "url": "chapters/chapter-11-lesson.html#compare", "page": 214,
    "label": "مقارنة بين الواقع الافتراضي والمعزز"
   }
  },
@@ -227,7 +227,7 @@ const CH11_POOL = [
   "answer": false,
   "explanation": "هاد <b>المعزز</b>. الافتراضي واقع اصطناعي.",
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#compare",
+   "url": "chapters/chapter-11-lesson.html#compare", "page": 213,
    "label": "مقارنة بين الواقع الافتراضي والمعزز"
   }
  },
@@ -238,7 +238,7 @@ const CH11_POOL = [
   "answer": false,
   "explanation": "<b>ما بيسمح</b> برؤية العالم الحقيقي.",
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#compare",
+   "url": "chapters/chapter-11-lesson.html#compare", "page": 213,
    "label": "مقارنة بين الواقع الافتراضي والمعزز"
   }
  },
@@ -249,7 +249,7 @@ const CH11_POOL = [
   "answer": true,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#compare",
+   "url": "chapters/chapter-11-lesson.html#compare", "page": 214,
    "label": "مقارنة بين الواقع الافتراضي والمعزز"
   }
  },
@@ -260,7 +260,7 @@ const CH11_POOL = [
   "answer": true,
   "explanation": "حسب المقرر 4 أنواع: بوجود علامة، بدون علامة، الإسقاط، التراكب.",
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#types",
+   "url": "chapters/chapter-11-lesson.html#types", "page": 214,
    "label": "أنواع الواقع المعزز"
   }
  },
@@ -271,7 +271,7 @@ const CH11_POOL = [
   "answer": false,
   "explanation": "بيعتمد عليه.",
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#types",
+   "url": "chapters/chapter-11-lesson.html#types", "page": 215,
    "label": "أنواع الواقع المعزز"
   }
  },
@@ -282,7 +282,7 @@ const CH11_POOL = [
   "answer": true,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#devices",
+   "url": "chapters/chapter-11-lesson.html#devices", "page": 216,
    "label": "الأجهزة والطرفيات"
   }
  },
@@ -293,7 +293,7 @@ const CH11_POOL = [
   "answer": true,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#devices",
+   "url": "chapters/chapter-11-lesson.html#devices", "page": 216,
    "label": "الأجهزة والطرفيات"
   }
  },
@@ -304,7 +304,7 @@ const CH11_POOL = [
   "answer": false,
   "explanation": "العرض المخصص للعين من أجهزة <b>الواقع المعزز</b>.",
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#devices",
+   "url": "chapters/chapter-11-lesson.html#devices", "page": 217,
    "label": "الأجهزة والطرفيات"
   }
  },
@@ -315,7 +315,7 @@ const CH11_POOL = [
   "answer": true,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#uses",
+   "url": "chapters/chapter-11-lesson.html#uses", "page": 217,
    "label": "استخدامات الواقع المعزز"
   }
  },
@@ -333,7 +333,7 @@ const CH11_POOL = [
   "answerIndex": 4,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#learning",
+   "url": "chapters/chapter-11-lesson.html#learning", "page": 209,
    "label": "الواقع المعزز بالتعلم"
   }
  },
@@ -350,7 +350,7 @@ const CH11_POOL = [
   "answerIndex": 3,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#apps",
+   "url": "chapters/chapter-11-lesson.html#apps", "page": 219,
    "label": "تطبيقات الأجهزة الذكية للواقع المعزز"
   }
  },
@@ -367,7 +367,7 @@ const CH11_POOL = [
   "answerIndex": 2,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#apps",
+   "url": "chapters/chapter-11-lesson.html#apps", "page": 220,
    "label": "تطبيقات الأجهزة الذكية للواقع المعزز"
   }
  },
@@ -384,7 +384,7 @@ const CH11_POOL = [
   "answerIndex": 1,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#apps",
+   "url": "chapters/chapter-11-lesson.html#apps", "page": 220,
    "label": "تطبيقات الأجهزة الذكية للواقع المعزز"
   }
  },
@@ -401,7 +401,7 @@ const CH11_POOL = [
   "answerIndex": 0,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#apps",
+   "url": "chapters/chapter-11-lesson.html#apps", "page": 219,
    "label": "تطبيقات الأجهزة الذكية للواقع المعزز"
   }
  },
@@ -412,7 +412,7 @@ const CH11_POOL = [
   "answer": false,
   "explanation": "من أكتر الأخطاء الشائعة.",
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#definition",
+   "url": "chapters/chapter-11-lesson.html#definition", "page": 211,
    "label": "تعريف الواقع المعزز"
   }
  },
@@ -423,7 +423,7 @@ const CH11_POOL = [
   "answer": true,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#qn-11-31",
+   "url": "chapters/chapter-11-lesson.html#qn-11-31", "page": 211,
    "label": "تعريف الواقع المعزز"
   }
  },
@@ -440,7 +440,7 @@ const CH11_POOL = [
   "answerIndex": 0,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#history",
+   "url": "chapters/chapter-11-lesson.html#history", "page": 212,
    "label": "تاريخ الواقع المعزز"
   }
  },
@@ -457,7 +457,7 @@ const CH11_POOL = [
   "answerIndex": 0,
   "explanation": "والافتراضي المعزز أقرب للافتراضي.",
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#compare",
+   "url": "chapters/chapter-11-lesson.html#compare", "page": 213,
    "label": "مقارنة بين الواقع الافتراضي والمعزز"
   }
  },
@@ -468,7 +468,7 @@ const CH11_POOL = [
   "answer": true,
   "explanation": "والافتراضي صبغة واقعية على منظر خيالي.",
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#compare",
+   "url": "chapters/chapter-11-lesson.html#compare", "page": 214,
    "label": "مقارنة بين الواقع الافتراضي والمعزز"
   }
  },
@@ -485,7 +485,7 @@ const CH11_POOL = [
   "answerIndex": 0,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#types",
+   "url": "chapters/chapter-11-lesson.html#types", "page": 214,
    "label": "أنواع الواقع المعزز"
   }
  },
@@ -502,7 +502,7 @@ const CH11_POOL = [
   "answerIndex": 0,
   "explanation": "مع الخريطة والبوصلة ومقياس التسارع.",
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#types",
+   "url": "chapters/chapter-11-lesson.html#types", "page": 215,
    "label": "أنواع الواقع المعزز"
   }
  },
@@ -519,7 +519,7 @@ const CH11_POOL = [
   "answerIndex": 0,
   "explanation": "استبدال كلي أو جزئي.",
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#types",
+   "url": "chapters/chapter-11-lesson.html#types", "page": 216,
    "label": "أنواع الواقع المعزز"
   }
  },
@@ -534,7 +534,7 @@ const CH11_POOL = [
   ],
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#types",
+   "url": "chapters/chapter-11-lesson.html#types", "page": 214,
    "label": "أنواع الواقع المعزز"
   }
  },
@@ -551,7 +551,7 @@ const CH11_POOL = [
   "answerIndex": 0,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#devices",
+   "url": "chapters/chapter-11-lesson.html#devices", "page": 217,
    "label": "الأجهزة والطرفيات"
   }
  },
@@ -568,7 +568,7 @@ const CH11_POOL = [
   "answerIndex": 0,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#uses",
+   "url": "chapters/chapter-11-lesson.html#uses", "page": 217,
    "label": "استخدامات الواقع المعزز"
   }
  },
@@ -579,7 +579,7 @@ const CH11_POOL = [
   "answer": true,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#learning",
+   "url": "chapters/chapter-11-lesson.html#learning", "page": 218,
    "label": "الواقع المعزز بالتعلم"
   }
  },
@@ -590,7 +590,7 @@ const CH11_POOL = [
   "answer": true,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#trends",
+   "url": "chapters/chapter-11-lesson.html#trends", "page": 221,
    "label": "أبرز توجهات الواقع المعزز"
   }
  },
@@ -607,7 +607,7 @@ const CH11_POOL = [
   "answerIndex": 0,
   "explanation": "بتحسّن السلامة.",
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#trends",
+   "url": "chapters/chapter-11-lesson.html#trends", "page": 222,
    "label": "أبرز توجهات الواقع المعزز"
   }
  }

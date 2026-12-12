@@ -15,7 +15,7 @@ const CH1_POOL = [
   "answerIndex": 2,
   "explanation": "<b>✅ الجواب الصحيح: 1400</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step m\">\\(1540=P+0.1P\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(1540=1.1P\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(P=\\frac{1540}{1.1}=1400\\)</div></div><b>❌ انتبه:</b> 1386 جاية من طرح 10% من 1540 — غلط، الضريبة محسوبة على \\(P\\) مو على سعر البيع.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#percent",
+   "url": "chapters/chapter-1-lesson.html#percent", "page": 27,
    "label": "النسب المئوية وتطبيقاتها"
   }
  },
@@ -32,7 +32,7 @@ const CH1_POOL = [
   "answerIndex": 1,
   "explanation": "<b>✅ الجواب الصحيح: 20%</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step m\">\\(\\frac{10000}{50000}\\times100\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(=20\\%\\)</div></div>",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#percent",
+   "url": "chapters/chapter-1-lesson.html#percent", "page": 24,
    "label": "النسب المئوية وتطبيقاتها"
   }
  },
@@ -42,7 +42,7 @@ const CH1_POOL = [
   "answer": true,
   "explanation": "<b>✅ الجواب الصحيح: صح</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step m\">\\(a^n=\\underbrace{a\\times a\\times\\dots\\times a}_{n}\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step\">مثال: \\(2^3=2\\times2\\times2=8\\)</div></div>",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#powers",
+   "url": "chapters/chapter-1-lesson.html#powers", "page": 14,
    "label": "الأسس والجذور واللوغاريتم (تذكير)"
   }
  },
@@ -52,7 +52,7 @@ const CH1_POOL = [
   "answer": false,
   "explanation": "<b>✅ الجواب الصحيح: خطأ</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step\">القوس عند \\(a\\) مفتوح \\(]\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(a\\lt x\\le b\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step\">يعني \\(a\\) <b>مو</b> منه (بس \\(b\\) منه)</div></div>",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#numbers",
+   "url": "chapters/chapter-1-lesson.html#numbers", "page": 10,
    "label": "الأعداد الحقيقية وقواعد الحساب"
   }
  },
@@ -62,7 +62,7 @@ const CH1_POOL = [
   "answer": false,
   "explanation": "<b>✅ الجواب الصحيح: خطأ</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step m\">\\(3+8=8+3=11\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(2\\times5=5\\times2=10\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step\">الجمع والضرب بـ\\(\\mathbb{R}\\) <b>تبديليين</b></div></div>",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#numbers",
+   "url": "chapters/chapter-1-lesson.html#numbers", "page": 7,
    "label": "الأعداد الحقيقية وقواعد الحساب"
   }
  },
@@ -72,7 +72,7 @@ const CH1_POOL = [
   "answer": false,
   "explanation": "<b>✅ الجواب الصحيح: خطأ</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step\">في ترتيب محدد: أقواس</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step\">قوى وجذور</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step\">ضرب وقسمة</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step\">جمع وطرح</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step\">مثال: \\(2+3\\times4=14\\) مو \\(20\\)</div></div>",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#numbers",
+   "url": "chapters/chapter-1-lesson.html#numbers", "page": 13,
    "label": "الأعداد الحقيقية وقواعد الحساب"
   }
  },
@@ -82,7 +82,7 @@ const CH1_POOL = [
   "answer": true,
   "explanation": "<b>✅ الجواب الصحيح: صح</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step\">\\(f'(x)\\gt0\\) على المجال</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step\">التابع متزايد</div></div>",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#deriv",
+   "url": "chapters/chapter-1-lesson.html#deriv", "page": 21,
    "label": "تذكير بالمشتق: التزايد والتقعر"
   }
  },
@@ -102,7 +102,7 @@ const CH1_POOL = [
   "answer": true,
   "explanation": "<b>✅ الجواب الصحيح: صح</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step m\">\\(300\\times\\frac{20}{100}\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(=60\\)</div></div>",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#percent",
+   "url": "chapters/chapter-1-lesson.html#percent", "page": 23,
    "label": "النسب المئوية وتطبيقاتها"
   }
  },
@@ -112,7 +112,7 @@ const CH1_POOL = [
   "answer": false,
   "explanation": "<b>✅ الجواب الصحيح: خطأ</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step\">\\(\\sqrt[n]{0}=0\\) مهما كانت \\(n\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step\">قيمة وحدة بس</div></div>",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#powers",
+   "url": "chapters/chapter-1-lesson.html#powers", "page": 15,
    "label": "الأسس والجذور واللوغاريتم (تذكير)"
   }
  },
@@ -129,7 +129,7 @@ const CH1_POOL = [
   "answerIndex": 1,
   "explanation": "<b>✅ الجواب الصحيح: 4800 ل.س</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step m\">\\(40000\\times\\frac{12}{100}\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(=4800\\)</div></div>",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#percent",
+   "url": "chapters/chapter-1-lesson.html#percent", "page": 23,
    "label": "النسب المئوية وتطبيقاتها"
   }
  },
@@ -165,7 +165,7 @@ const CH1_POOL = [
   "answerIndex": 2,
   "explanation": "<b>✅ الجواب الصحيح: \\(a\\lt x\\lt b\\)</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step\">مفتوح من الجهتين</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step\">ولا طرف منه</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(a\\lt x\\lt b\\)</div></div>",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#numbers",
+   "url": "chapters/chapter-1-lesson.html#numbers", "page": 10,
    "label": "الأعداد الحقيقية وقواعد الحساب"
   }
  },
@@ -183,7 +183,7 @@ const CH1_POOL = [
   "answerIndex": 1,
   "explanation": "<b>✅ الجواب الصحيح: 25%</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step m\">\\(\\frac{250-200}{200}\\times100\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(=25\\%\\)</div></div><b>❌ انتبه:</b> لا تقسم على السعر الجديد (\\(\\frac{50}{250}=20\\%\\)) — القسمة دايماً على القديم.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#percent",
+   "url": "chapters/chapter-1-lesson.html#percent", "page": 25,
    "label": "النسب المئوية وتطبيقاتها"
   }
  },
@@ -201,7 +201,7 @@ const CH1_POOL = [
   "answerIndex": 1,
   "explanation": "<b>✅ الجواب الصحيح: 1500</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step m\">\\(20000=5000+10P\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(10P=15000\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(P=1500\\)</div></div>",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#apps",
+   "url": "chapters/chapter-1-lesson.html#apps", "page": 30,
    "label": "تطبيق: موازنة الدعاية والمبيعات"
   }
  },
@@ -219,7 +219,7 @@ const CH1_POOL = [
   "answerIndex": 1,
   "explanation": "<b>✅ الجواب الصحيح: 50</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step\"><span class=\"sol-lbl\">القوة أولاً</span><div class=\"m\">\\(4^2=16\\)</div></div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step\"><span class=\"sol-lbl\">بعدين الضرب</span><div class=\"m\">\\(3\\times16=48\\)</div></div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step\"><span class=\"sol-lbl\">آخر شي الجمع</span><div class=\"m\">\\(2+48=50\\)</div></div></div><b>❌ انتبه:</b> إذا جمعت أول: \\((2+3)\\times16=80\\) — غلط بالترتيب.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#numbers",
+   "url": "chapters/chapter-1-lesson.html#numbers", "page": 14,
    "label": "الأعداد الحقيقية وقواعد الحساب"
   }
  },
@@ -235,19 +235,19 @@ const CH1_POOL = [
   }
  },
   /* ===== أسئلة الكتاب (آخر الفصل) ===== */
-  {book:4, "origin": "bank", "type": "tf", "question": "القيمة المطلقة للعدد \\(a\\) تعني تجاهل الإشارة، أي القيمة الموجبة فقط للعدد.", "answer": true, "explanation": "صح: \\(\\lvert a\\rvert\\) هي العدد بدون إشارة، فدايماً موجبة أو صفر.", "ref": {"url": "chapters/chapter-1-lesson.html#numbers", "label": "الأعداد والعمليات"}},
-  {book:5, "origin": "bank", "type": "tf", "question": "يمكن إجراء جميع العمليات الرياضية على طرفي المعادلة دون قيود.", "answer": false, "explanation": "خطأ: في قيود، أهمها ما منقسم الطرفين على صفر، وما منضرب أو منقسم على مقدار ممكن يساوي صفر بدون ما ننتبه.", "ref": {"url": "chapters/chapter-1-lesson.html#numbers", "label": "الأعداد والعمليات"}},
-  {book:6, "origin": "bank", "type": "tf", "question": "يُقصد بدراسة إشارة كثير الحدود \\(F(x)\\) تحديد قيم \\(x\\) التي تجعل \\(F(x)\\) سالباً أو موجباً.", "answer": true, "explanation": "صح.", "ref": {"url": "chapters/chapter-1-lesson.html#numbers", "label": "الأعداد والعمليات"}},
-  {book:7, "origin": "bank", "type": "tf", "question": "الخط البياني لتابع من الدرجة الأولى هو دوماً مستقيم.", "answer": true, "explanation": "صح: \\(y=ax+b\\) بيترسم دايماً كمستقيم.", "ref": {"url": "chapters/chapter-1-lesson.html#deriv", "label": "التوابع والمشتقات"}},
-  {book:12, "origin": "bank", "type": "tf", "question": "مجموعة تعريف تابع هي القيم التي يأخذها التابع من مجموعة الأعداد الحقيقية.", "answer": false, "explanation": "خطأ: مجموعة التعريف هي قيم \\(x\\) اللي بيكون التابع معرّف عندها، أما القيم اللي بياخدها التابع فهي مجموعة القيم (المدى).", "ref": {"url": "chapters/chapter-1-lesson.html#deriv", "label": "التوابع والمشتقات"}},
-  {book:13, "origin": "bank", "type": "tf", "question": "كل تابع قابل للاشتقاق عند نقطة ما، فهو مستمر عند هذه النقطة.", "answer": true, "explanation": "صح: الاشتقاق بيستلزم الاستمرار (والعكس مو صحيح دايماً).", "ref": {"url": "chapters/chapter-1-lesson.html#deriv", "label": "التوابع والمشتقات"}},
-  {book:15, "origin": "bank", "type": "mcq", "question": "قيمة العبارة الجبرية \\(\\sqrt{4a^2}\\) عندما \\(a=5\\) هي:", "options": ["10", "25", "100", "جميع الأجوبة خاطئة"], "answerIndex": 0, "explanation": "\\(\\sqrt{4\\times25}=\\sqrt{100}=10\\).", "ref": {"url": "chapters/chapter-1-lesson.html#powers", "label": "القوى والجذور"}},
-  {book:16, "origin": "bank", "type": "mcq", "question": "حاصل جداء أو جمع عددين طبيعيين هو دوماً:", "options": ["عدد سالب", "عدد طبيعي", "عدد حقيقي سالب أو موجب", "جميع الأجوبة خاطئة"], "answerIndex": 1, "explanation": "مجموعة الأعداد الطبيعية مغلقة بالنسبة للجمع والضرب.", "ref": {"url": "chapters/chapter-1-lesson.html#numbers", "label": "الأعداد والعمليات"}},
-  {book:17, "origin": "bank", "type": "mcq", "question": "حاصل قسمة الكسر \\(\\frac{c}{d}\\) على العدد \\(a\\) (حيث \\(a\\neq0\\)) هو:", "options": ["\\(\\frac{c}{a\\,d}\\)", "\\(a\\,c\\,d\\)", "\\(\\frac{c\\,a}{d}\\)", "جميع الأجوبة خاطئة"], "answerIndex": 0, "explanation": "القسمة على \\(a\\) = الضرب بمقلوبه: \\(\\frac{c}{d}\\times\\frac1a=\\frac{c}{a\\,d}\\).", "ref": {"url": "chapters/chapter-1-lesson.html#numbers", "label": "الأعداد والعمليات"}},
-  {book:19, "origin": "bank", "type": "mcq", "question": "القيمة المطلقة للعدد \\(-5\\) هي:", "options": ["العدد \\(-5\\)", "العدد \\(5\\)", "العددان \\(5\\) أو \\(-5\\)", "جميع الأجوبة خاطئة"], "answerIndex": 1, "explanation": "القيمة المطلقة دايماً موجبة: 5.", "ref": {"url": "chapters/chapter-1-lesson.html#numbers", "label": "الأعداد والعمليات"}},
-  {book:20, "origin": "bank", "type": "mcq", "question": "حلول المعادلة \\(x^2-4=0\\) في \\(\\mathbb R\\) هي:", "options": ["ليس لها حلول في \\(\\mathbb R\\)", "\\(x=-2\\) أو \\(x=+2\\)", "\\(x=0\\) أو \\(x=4\\)", "جميع الأجوبة السابقة خاطئة"], "answerIndex": 1, "explanation": "\\(x^2=4\\Rightarrow x=\\pm2\\).", "ref": {"url": "chapters/chapter-1-lesson.html#numbers", "label": "الأعداد والعمليات"}},
+  {book:4, "origin": "bank", "type": "tf", "question": "القيمة المطلقة للعدد \\(a\\) تعني تجاهل الإشارة، أي القيمة الموجبة فقط للعدد.", "answer": true, "explanation": "صح: \\(\\lvert a\\rvert\\) هي العدد بدون إشارة، فدايماً موجبة أو صفر.", "ref": {"url": "chapters/chapter-1-lesson.html#numbers", "page": 10, "label": "الأعداد والعمليات"}},
+  {book:5, "origin": "bank", "type": "tf", "question": "يمكن إجراء جميع العمليات الرياضية على طرفي المعادلة دون قيود.", "answer": false, "explanation": "خطأ: في قيود، أهمها ما منقسم الطرفين على صفر، وما منضرب أو منقسم على مقدار ممكن يساوي صفر بدون ما ننتبه.", "ref": {"url": "chapters/chapter-1-lesson.html#numbers", "page": 10, "label": "الأعداد والعمليات"}},
+  {book:6, "origin": "bank", "type": "tf", "question": "يُقصد بدراسة إشارة كثير الحدود \\(F(x)\\) تحديد قيم \\(x\\) التي تجعل \\(F(x)\\) سالباً أو موجباً.", "answer": true, "explanation": "صح.", "ref": {"url": "chapters/chapter-1-lesson.html#numbers", "page": 45, "label": "الأعداد والعمليات"}},
+  {book:7, "origin": "bank", "type": "tf", "question": "الخط البياني لتابع من الدرجة الأولى هو دوماً مستقيم.", "answer": true, "explanation": "صح: \\(y=ax+b\\) بيترسم دايماً كمستقيم.", "ref": {"url": "chapters/chapter-1-lesson.html#deriv", "page": 12, "label": "التوابع والمشتقات"}},
+  {book:12, "origin": "bank", "type": "tf", "question": "مجموعة تعريف تابع هي القيم التي يأخذها التابع من مجموعة الأعداد الحقيقية.", "answer": false, "explanation": "خطأ: مجموعة التعريف هي قيم \\(x\\) اللي بيكون التابع معرّف عندها، أما القيم اللي بياخدها التابع فهي مجموعة القيم (المدى).", "ref": {"url": "chapters/chapter-1-lesson.html#deriv", "page": 20, "label": "التوابع والمشتقات"}},
+  {book:13, "origin": "bank", "type": "tf", "question": "كل تابع قابل للاشتقاق عند نقطة ما، فهو مستمر عند هذه النقطة.", "answer": true, "explanation": "صح: الاشتقاق بيستلزم الاستمرار (والعكس مو صحيح دايماً).", "ref": {"url": "chapters/chapter-1-lesson.html#deriv", "page": 21, "label": "التوابع والمشتقات"}},
+  {book:15, "origin": "bank", "type": "mcq", "question": "قيمة العبارة الجبرية \\(\\sqrt{4a^2}\\) عندما \\(a=5\\) هي:", "options": ["10", "25", "100", "جميع الأجوبة خاطئة"], "answerIndex": 0, "explanation": "\\(\\sqrt{4\\times25}=\\sqrt{100}=10\\).", "ref": {"url": "chapters/chapter-1-lesson.html#powers", "page": 10, "label": "القوى والجذور"}},
+  {book:16, "origin": "bank", "type": "mcq", "question": "حاصل جداء أو جمع عددين طبيعيين هو دوماً:", "options": ["عدد سالب", "عدد طبيعي", "عدد حقيقي سالب أو موجب", "جميع الأجوبة خاطئة"], "answerIndex": 1, "explanation": "مجموعة الأعداد الطبيعية مغلقة بالنسبة للجمع والضرب.", "ref": {"url": "chapters/chapter-1-lesson.html#numbers", "page": 7, "label": "الأعداد والعمليات"}},
+  {book:17, "origin": "bank", "type": "mcq", "question": "حاصل قسمة الكسر \\(\\frac{c}{d}\\) على العدد \\(a\\) (حيث \\(a\\neq0\\)) هو:", "options": ["\\(\\frac{c}{a\\,d}\\)", "\\(a\\,c\\,d\\)", "\\(\\frac{c\\,a}{d}\\)", "جميع الأجوبة خاطئة"], "answerIndex": 0, "explanation": "القسمة على \\(a\\) = الضرب بمقلوبه: \\(\\frac{c}{d}\\times\\frac1a=\\frac{c}{a\\,d}\\).", "ref": {"url": "chapters/chapter-1-lesson.html#numbers", "page": 7, "label": "الأعداد والعمليات"}},
+  {book:19, "origin": "bank", "type": "mcq", "question": "القيمة المطلقة للعدد \\(-5\\) هي:", "options": ["العدد \\(-5\\)", "العدد \\(5\\)", "العددان \\(5\\) أو \\(-5\\)", "جميع الأجوبة خاطئة"], "answerIndex": 1, "explanation": "القيمة المطلقة دايماً موجبة: 5.", "ref": {"url": "chapters/chapter-1-lesson.html#numbers", "page": 10, "label": "الأعداد والعمليات"}},
+  {book:20, "origin": "bank", "type": "mcq", "question": "حلول المعادلة \\(x^2-4=0\\) في \\(\\mathbb R\\) هي:", "options": ["ليس لها حلول في \\(\\mathbb R\\)", "\\(x=-2\\) أو \\(x=+2\\)", "\\(x=0\\) أو \\(x=4\\)", "جميع الأجوبة السابقة خاطئة"], "answerIndex": 1, "explanation": "\\(x^2=4\\Rightarrow x=\\pm2\\).", "ref": {"url": "chapters/chapter-1-lesson.html#numbers", "page": 43, "label": "الأعداد والعمليات"}},
   {book:21, "origin": "bank", "type": "mcq", "question": "حلول المتراجحة \\(4x<20\\) في \\(\\mathbb R\\) هي:", "options": ["ليس لها حلول في \\(\\mathbb R\\)", "\\(x>5\\)", "\\(x<5\\)", "جميع الأجوبة السابقة خاطئة"], "answerIndex": 2, "explanation": "منقسم على 4 (موجب) فما بيتغير الاتجاه: \\(x<5\\).", "ref": {"url": "chapters/chapter-1-lesson.html#numbers", "label": "الأعداد والعمليات"}},
-  {book:22, "origin": "bank", "type": "mcq", "question": "المتراجحة \\(x^2+1>0\\) هي:", "options": ["غير محققة في \\(\\mathbb R\\)", "محققة وغير محققة حسب قيم \\(x\\)", "دوماً محققة في \\(\\mathbb R\\)", "جميع الأجوبة السابقة خاطئة"], "answerIndex": 2, "explanation": "\\(x^2\\ge0\\) فـ \\(x^2+1\\ge1>0\\) دايماً.", "ref": {"url": "chapters/chapter-1-lesson.html#numbers", "label": "الأعداد والعمليات"}},
-  {book:25, "origin": "bank", "type": "mcq", "question": "حاصل الجداء \\(2^3\\times3^2\\) هو:", "options": ["72", "36", "لا يمكن حسابه", "جميع الأجوبة خاطئة"], "answerIndex": 0, "explanation": "\\(8\\times9=72\\).", "ref": {"url": "chapters/chapter-1-lesson.html#powers", "label": "القوى والجذور"}},
-  {book:26, "origin": "bank", "type": "mcq", "question": "الحد الأعلى للتابع \\(F(x)=2\\sin x+4\\) هو:", "options": ["2", "6", "غير معرّف", "جميع الأجوبة السابقة خاطئة"], "answerIndex": 1, "explanation": "أكبر قيمة لـ \\(\\sin x\\) هي 1، فالحد الأعلى \\(2+4=6\\).", "ref": {"url": "chapters/chapter-1-lesson.html#deriv", "label": "التوابع والمشتقات"}}
+  {book:22, "origin": "bank", "type": "mcq", "question": "المتراجحة \\(x^2+1>0\\) هي:", "options": ["غير محققة في \\(\\mathbb R\\)", "محققة وغير محققة حسب قيم \\(x\\)", "دوماً محققة في \\(\\mathbb R\\)", "جميع الأجوبة السابقة خاطئة"], "answerIndex": 2, "explanation": "\\(x^2\\ge0\\) فـ \\(x^2+1\\ge1>0\\) دايماً.", "ref": {"url": "chapters/chapter-1-lesson.html#numbers", "page": 11, "label": "الأعداد والعمليات"}},
+  {book:25, "origin": "bank", "type": "mcq", "question": "حاصل الجداء \\(2^3\\times3^2\\) هو:", "options": ["72", "36", "لا يمكن حسابه", "جميع الأجوبة خاطئة"], "answerIndex": 0, "explanation": "\\(8\\times9=72\\).", "ref": {"url": "chapters/chapter-1-lesson.html#powers", "page": 14, "label": "القوى والجذور"}},
+  {book:26, "origin": "bank", "type": "mcq", "question": "الحد الأعلى للتابع \\(F(x)=2\\sin x+4\\) هو:", "options": ["2", "6", "غير معرّف", "جميع الأجوبة السابقة خاطئة"], "answerIndex": 1, "explanation": "أكبر قيمة لـ \\(\\sin x\\) هي 1، فالحد الأعلى \\(2+4=6\\).", "ref": {"url": "chapters/chapter-1-lesson.html#deriv", "page": 21, "label": "التوابع والمشتقات"}}
 ];

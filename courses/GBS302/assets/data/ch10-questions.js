@@ -8,7 +8,7 @@ const CH10_POOL = [
   "answer": true,
   "explanation": "صح ✔️",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#intro",
+   "url": "chapters/chapter-10-lesson.html#intro", "page": 225,
    "label": "شو هي المخططات"
   }
  },
@@ -19,7 +19,7 @@ const CH10_POOL = [
   "answer": true,
   "explanation": "صح ✔️",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#intro",
+   "url": "chapters/chapter-10-lesson.html#intro", "page": 225,
    "label": "شو هي المخططات"
   }
  },
@@ -36,7 +36,7 @@ const CH10_POOL = [
   "answerIndex": 1,
   "explanation": "المخططات الموصى بها Recommended Charts.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#intro",
+   "url": "chapters/chapter-10-lesson.html#intro", "page": 225,
    "label": "شو هي المخططات"
   }
  },
@@ -53,7 +53,7 @@ const CH10_POOL = [
   "answerIndex": 1,
   "explanation": "Insert ← Charts.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#intro",
+   "url": "chapters/chapter-10-lesson.html#intro", "page": 225,
    "label": "شو هي المخططات"
   }
  },
@@ -64,7 +64,7 @@ const CH10_POOL = [
   "answer": true,
   "explanation": "صح ✔️ — ومعهم الخطية وغيرها.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#types",
+   "url": "chapters/chapter-10-lesson.html#types", "page": 225,
    "label": "المخططات العمودية والدائرية والخطية"
   }
  },
@@ -74,7 +74,7 @@ const CH10_POOL = [
   "answer": false,
   "explanation": "خطأ — هاد وصف <b>المخططات العمودية</b>.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#types",
+   "url": "chapters/chapter-10-lesson.html#types", "page": 225,
    "label": "المخططات العمودية والدائرية والخطية"
   }
  },
@@ -85,7 +85,7 @@ const CH10_POOL = [
   "answer": false,
   "explanation": "خطأ — الدائري بيرسم بيانات مرتبة بـ<b>عمود أو صف واحد فقط</b>.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#types",
+   "url": "chapters/chapter-10-lesson.html#types", "page": 227,
    "label": "المخططات العمودية والدائرية والخطية"
   }
  },
@@ -95,7 +95,7 @@ const CH10_POOL = [
   "answer": false,
   "explanation": "خطأ — هاد <b>المخطط الدائري</b>. العمودي بيتعامل مع عدة سلاسل بيانات.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#types",
+   "url": "chapters/chapter-10-lesson.html#types", "page": 227,
    "label": "المخططات العمودية والدائرية والخطية"
   }
  },
@@ -105,7 +105,7 @@ const CH10_POOL = [
   "answer": true,
   "explanation": "صح ✔️ — القيم بتتمثل كنقاط على خط.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#types",
+   "url": "chapters/chapter-10-lesson.html#types", "page": 230,
    "label": "المخططات العمودية والدائرية والخطية"
   }
  },
@@ -122,7 +122,7 @@ const CH10_POOL = [
   "answerIndex": 1,
   "explanation": "العمودي، وبيتعامل مع عدة سلاسل.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#types",
+   "url": "chapters/chapter-10-lesson.html#types", "page": 225,
    "label": "المخططات العمودية والدائرية والخطية"
   }
  },
@@ -139,7 +139,7 @@ const CH10_POOL = [
   "answerIndex": 1,
   "explanation": "الدائري، متل نسبة الذكور والإناث بصف واحد.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#types",
+   "url": "chapters/chapter-10-lesson.html#types", "page": 227,
    "label": "المخططات العمودية والدائرية والخطية"
   }
  },
@@ -156,7 +156,7 @@ const CH10_POOL = [
   "answerIndex": 3,
   "explanation": "وكمان ما تكون معظم القيم صفر.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#types",
+   "url": "chapters/chapter-10-lesson.html#types", "page": 227,
    "label": "المخططات العمودية والدائرية والخطية"
   }
  },
@@ -173,7 +173,7 @@ const CH10_POOL = [
   "answerIndex": 1,
   "explanation": "الخطي للاتجاهات عبر فترات زمنية متساوية.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#types",
+   "url": "chapters/chapter-10-lesson.html#types", "page": 230,
    "label": "المخططات العمودية والدائرية والخطية"
   }
  },
@@ -188,7 +188,7 @@ const CH10_POOL = [
   ],
   "explanation": "حسب المقرر: ما بيكون في أكتر من 7 فئات.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#types",
+   "url": "chapters/chapter-10-lesson.html#types", "page": 227,
    "label": "المخططات العمودية والدائرية والخطية"
   }
  },
@@ -199,7 +199,7 @@ const CH10_POOL = [
   "answer": false,
   "explanation": "خطأ — <b>نقرة واحدة</b> ضمن إطار المخطط.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#ops",
+   "url": "chapters/chapter-10-lesson.html#ops", "page": 232,
    "label": "العمليات على المخططات"
   }
  },
@@ -210,7 +210,7 @@ const CH10_POOL = [
   "answer": true,
   "explanation": "صح ✔️",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#ops",
+   "url": "chapters/chapter-10-lesson.html#ops", "page": 232,
    "label": "العمليات على المخططات"
   }
  },
@@ -227,7 +227,7 @@ const CH10_POOL = [
   "answerIndex": 0,
   "explanation": "Change Chart Type من Design.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#ops",
+   "url": "chapters/chapter-10-lesson.html#ops", "page": 232,
    "label": "العمليات على المخططات"
   }
  },
@@ -244,7 +244,7 @@ const CH10_POOL = [
   "answerIndex": 0,
   "explanation": "Format ← Shape Styles ← Shape Fill.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#ops",
+   "url": "chapters/chapter-10-lesson.html#ops", "page": 232,
    "label": "العمليات على المخططات"
   }
  },
@@ -255,7 +255,7 @@ const CH10_POOL = [
   "answer": true,
   "explanation": "صح ✔️ — بتنقر عليها وبتكتب العنوان الجديد.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#ops",
+   "url": "chapters/chapter-10-lesson.html#ops", "page": 232,
    "label": "العمليات على المخططات"
   }
  },
@@ -266,7 +266,7 @@ const CH10_POOL = [
   "answer": true,
   "explanation": "صح ✔️ — من عناصر المخطط Chart Elements.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#elements",
+   "url": "chapters/chapter-10-lesson.html#elements", "page": 233,
    "label": "عناصر المخطط وأنماطه ومرشحاته"
   }
  },
@@ -283,7 +283,7 @@ const CH10_POOL = [
   "answerIndex": 0,
   "explanation": "المحاور Axis.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#elements",
+   "url": "chapters/chapter-10-lesson.html#elements", "page": 233,
    "label": "عناصر المخطط وأنماطه ومرشحاته"
   }
  },
@@ -294,7 +294,7 @@ const CH10_POOL = [
   "answer": true,
   "explanation": "صح ✔️ — Error Bars.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#elements",
+   "url": "chapters/chapter-10-lesson.html#elements", "page": 233,
    "label": "عناصر المخطط وأنماطه ومرشحاته"
   }
  },
@@ -311,7 +311,7 @@ const CH10_POOL = [
   "answerIndex": 1,
   "explanation": "Legend.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#elements",
+   "url": "chapters/chapter-10-lesson.html#elements", "page": 233,
    "label": "عناصر المخطط وأنماطه ومرشحاته"
   }
  },
@@ -328,7 +328,7 @@ const CH10_POOL = [
   "answerIndex": 1,
   "explanation": "Trendline.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#elements",
+   "url": "chapters/chapter-10-lesson.html#elements", "page": 233,
    "label": "عناصر المخطط وأنماطه ومرشحاته"
   }
  },
@@ -345,7 +345,7 @@ const CH10_POOL = [
   "answerIndex": 1,
   "explanation": "Chart Filters.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#elements",
+   "url": "chapters/chapter-10-lesson.html#elements", "page": 234,
    "label": "عناصر المخطط وأنماطه ومرشحاته"
   }
  },
@@ -356,7 +356,7 @@ const CH10_POOL = [
   "answer": false,
   "explanation": "خطأ — من <b>أنماط المخطط Chart Styles</b> ← Color.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#elements",
+   "url": "chapters/chapter-10-lesson.html#elements", "page": 233,
    "label": "عناصر المخطط وأنماطه ومرشحاته"
   }
  },
@@ -367,7 +367,7 @@ const CH10_POOL = [
   "answer": true,
   "explanation": "صح ✔️ — بيساعد بتنظيم البيانات وتلخيصها وتحليلها.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#pivot",
+   "url": "chapters/chapter-10-lesson.html#pivot", "page": 235,
    "label": "الجداول المحورية"
   }
  },
@@ -384,7 +384,7 @@ const CH10_POOL = [
   "answerIndex": 3,
   "explanation": "4 مناطق: Filters · Columns · Rows · Values.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#pivot",
+   "url": "chapters/chapter-10-lesson.html#pivot", "page": 239,
    "label": "الجداول المحورية"
   }
  },
@@ -401,7 +401,7 @@ const CH10_POOL = [
   "answerIndex": 3,
   "explanation": "Values.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#pivot",
+   "url": "chapters/chapter-10-lesson.html#pivot", "page": 239,
    "label": "الجداول المحورية"
   }
  },
@@ -418,7 +418,7 @@ const CH10_POOL = [
   "answerIndex": 0,
   "explanation": "Insert ← PivotTable.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#pivot",
+   "url": "chapters/chapter-10-lesson.html#pivot", "page": 237,
    "label": "الجداول المحورية"
   }
  },
@@ -435,7 +435,7 @@ const CH10_POOL = [
   "answerIndex": 0,
   "explanation": "المرشحات Filters.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#pivot",
+   "url": "chapters/chapter-10-lesson.html#pivot", "page": 239,
    "label": "الجداول المحورية"
   }
  },
@@ -452,7 +452,7 @@ const CH10_POOL = [
   "answerIndex": 0,
   "explanation": "Value Field Settings ← Average.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#pivot",
+   "url": "chapters/chapter-10-lesson.html#pivot", "page": 241,
    "label": "الجداول المحورية"
   }
  },
@@ -468,7 +468,7 @@ const CH10_POOL = [
   ],
   "explanation": "Filters · Columns · Rows · Values.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#pivot",
+   "url": "chapters/chapter-10-lesson.html#pivot", "page": 239,
    "label": "الجداول المحورية"
   }
  },
@@ -479,7 +479,7 @@ const CH10_POOL = [
   "answer": true,
   "explanation": "صح ✔️ — وبيتعامل معه متل المخططات العادية.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#pivotchart",
+   "url": "chapters/chapter-10-lesson.html#pivotchart", "page": 243,
    "label": "المخططات المحورية"
   }
  },
@@ -496,7 +496,7 @@ const CH10_POOL = [
   "answerIndex": 0,
   "explanation": "Insert ← PivotChart.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#pivotchart",
+   "url": "chapters/chapter-10-lesson.html#pivotchart", "page": 243,
    "label": "المخططات المحورية"
   }
  },
@@ -506,7 +506,7 @@ const CH10_POOL = [
   "explanation": "صح: من شروط المخطط الدائري: سلسلة بيانات وحدة وما في قيم سالبة.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#types",
+   "url": "chapters/chapter-10-lesson.html#types", "page": 227,
    "label": "أنواع المخططات"
   }
  },
@@ -522,7 +522,7 @@ const CH10_POOL = [
   ],
   "answerIndex": 2,
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#elements",
+   "url": "chapters/chapter-10-lesson.html#elements", "page": 233,
    "label": "عناصر المخطط"
   }
  },
@@ -538,7 +538,7 @@ const CH10_POOL = [
   ],
   "answerIndex": 0,
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#types",
+   "url": "chapters/chapter-10-lesson.html#types", "page": 227,
    "label": "أنواع المخططات"
   }
  }

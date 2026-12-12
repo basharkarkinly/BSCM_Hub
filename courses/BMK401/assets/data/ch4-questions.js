@@ -14,7 +14,7 @@ const CH4_POOL = [
   "answerIndex": 1,
   "explanation": "هذا تعريف نظام معلومات التسويق MIS.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#mis",
+   "url": "chapters/chapter-4-lesson.html#mis", "page": 70,
    "label": "نظام معلومات التسويق"
   }
  },
@@ -31,7 +31,7 @@ const CH4_POOL = [
   "answerIndex": 3,
   "explanation": "النظام يعتمد كثيراً على البيانات الداخلية، والخاصية الرابعة الصحيحة: دمج البيانات القديمة والحديثة.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#mis",
+   "url": "chapters/chapter-4-lesson.html#mis", "page": 70,
    "label": "نظام معلومات التسويق"
   }
  },
@@ -48,7 +48,7 @@ const CH4_POOL = [
   "answerIndex": 3,
   "explanation": "العوامل الثلاثة حسب المقرر.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#mis",
+   "url": "chapters/chapter-4-lesson.html#mis", "page": 72,
    "label": "نظام معلومات التسويق"
   }
  },
@@ -65,7 +65,7 @@ const CH4_POOL = [
   "answerIndex": 2,
   "explanation": "مخزن البيانات Data warehouse.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#data",
+   "url": "chapters/chapter-4-lesson.html#data", "page": 76,
    "label": "قواعد البيانات ومخازنها والبيانات الضخمة"
   }
  },
@@ -82,7 +82,7 @@ const CH4_POOL = [
   "answerIndex": 0,
   "explanation": "نظام دعم القرار DSS.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#dss",
+   "url": "chapters/chapter-4-lesson.html#dss", "page": 72,
    "label": "نظام دعم القرار"
   }
  },
@@ -99,7 +99,7 @@ const CH4_POOL = [
   "answerIndex": 3,
   "explanation": "كل هذه البيانات حسب المقرر.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#dss",
+   "url": "chapters/chapter-4-lesson.html#dss", "page": 73,
    "label": "نظام دعم القرار"
   }
  },
@@ -116,7 +116,7 @@ const CH4_POOL = [
   "answerIndex": 3,
   "explanation": "كل هذه نقاط اختلاف حسب المقرر.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#dss",
+   "url": "chapters/chapter-4-lesson.html#dss", "page": 73,
    "label": "نظام دعم القرار"
   }
  },
@@ -133,7 +133,7 @@ const CH4_POOL = [
   "answerIndex": 3,
   "explanation": "التنقيب في البيانات Data mining.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#data",
+   "url": "chapters/chapter-4-lesson.html#data", "page": 76,
    "label": "قواعد البيانات ومخازنها والبيانات الضخمة"
   }
  },
@@ -150,7 +150,7 @@ const CH4_POOL = [
   "answerIndex": 0,
   "explanation": "البيانات الضخمة Big Data.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#data",
+   "url": "chapters/chapter-4-lesson.html#data", "page": 76,
    "label": "قواعد البيانات ومخازنها والبيانات الضخمة"
   }
  },
@@ -167,7 +167,7 @@ const CH4_POOL = [
   "answerIndex": 3,
   "explanation": "مبدأ 3Vs: الحجم والتنوع والسرعة.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#data",
+   "url": "chapters/chapter-4-lesson.html#data", "page": 77,
    "label": "قواعد البيانات ومخازنها والبيانات الضخمة"
   }
  },
@@ -184,7 +184,7 @@ const CH4_POOL = [
   "answerIndex": 3,
   "explanation": "البيانات الضخمة لا يمكن معالجتها بالطرق التقليدية.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#data",
+   "url": "chapters/chapter-4-lesson.html#data", "page": 77,
    "label": "قواعد البيانات ومخازنها والبيانات الضخمة"
   }
  },
@@ -201,7 +201,7 @@ const CH4_POOL = [
   "answerIndex": 2,
   "explanation": "البحوث التسويقية هي حلقة الوصل.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#research",
+   "url": "chapters/chapter-4-lesson.html#research", "page": 78,
    "label": "البحث التسويقي ودوره"
   }
  },
@@ -218,7 +218,7 @@ const CH4_POOL = [
   "answerIndex": 0,
   "explanation": "تحديد (تعريف) المشكلة.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#steps",
+   "url": "chapters/chapter-4-lesson.html#steps", "page": 81,
    "label": "خطوات البحث التسويقي"
   }
  },
@@ -235,7 +235,7 @@ const CH4_POOL = [
   "answerIndex": 3,
   "explanation": "كل ما سبق حسب المقرر.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#steps",
+   "url": "chapters/chapter-4-lesson.html#steps", "page": 85,
    "label": "خطوات البحث التسويقي"
   }
  },
@@ -252,7 +252,7 @@ const CH4_POOL = [
   "answerIndex": 1,
   "explanation": "تصميم الاستبيان من خطوة تصميم البحث.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#steps",
+   "url": "chapters/chapter-4-lesson.html#steps", "page": 82,
    "label": "خطوات البحث التسويقي"
   }
  },
@@ -269,7 +269,7 @@ const CH4_POOL = [
   "answerIndex": 2,
   "explanation": "تصميم البحث Research Design.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#steps",
+   "url": "chapters/chapter-4-lesson.html#steps", "page": 82,
    "label": "خطوات البحث التسويقي"
   }
  },
@@ -286,7 +286,7 @@ const CH4_POOL = [
   "answerIndex": 3,
   "explanation": "تصميم البحث.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#steps",
+   "url": "chapters/chapter-4-lesson.html#steps", "page": 82,
    "label": "خطوات البحث التسويقي"
   }
  },
@@ -303,7 +303,7 @@ const CH4_POOL = [
   "answerIndex": 3,
   "explanation": "وكمان طرق جمع البيانات الكمية وخطة التحليل.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#steps",
+   "url": "chapters/chapter-4-lesson.html#steps", "page": 82,
    "label": "خطوات البحث التسويقي"
   }
  },
@@ -320,7 +320,7 @@ const CH4_POOL = [
   "answerIndex": 3,
   "explanation": "التحضير = مراجعة وتشفير وأرشفة. جمع البيانات خطوة مستقلة قبلها.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#steps",
+   "url": "chapters/chapter-4-lesson.html#steps", "page": 85,
    "label": "خطوات البحث التسويقي"
   }
  },
@@ -337,7 +337,7 @@ const CH4_POOL = [
   "answerIndex": 0,
   "explanation": "الخطوة الأخيرة: إعداد التقرير وتقديمه.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#steps",
+   "url": "chapters/chapter-4-lesson.html#steps", "page": 85,
    "label": "خطوات البحث التسويقي"
   }
  },
@@ -354,7 +354,7 @@ const CH4_POOL = [
   "answerIndex": 3,
   "explanation": "سؤال من أسئلة المقرر.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#mis",
+   "url": "chapters/chapter-4-lesson.html#mis", "page": 70,
    "label": "نظام معلومات التسويق"
   }
  },
@@ -365,7 +365,7 @@ const CH4_POOL = [
   "answer": true,
   "explanation": "صح — بالإضافة لمعلومات يتم شراؤها من مؤسسات البحوث.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#sources",
+   "url": "chapters/chapter-4-lesson.html#sources", "page": 70,
    "label": "المعلومات التسويقية ومصادرها"
   }
  },
@@ -376,7 +376,7 @@ const CH4_POOL = [
   "answer": false,
   "explanation": "خطأ — هو مصدر داخلي لكنه تفاعلي يسمح لصناع القرار بالتفاعل مباشرة مع البيانات.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#sources",
+   "url": "chapters/chapter-4-lesson.html#sources", "page": 70,
    "label": "المعلومات التسويقية ومصادرها"
   }
  },
@@ -387,7 +387,7 @@ const CH4_POOL = [
   "answer": false,
   "explanation": "خطأ — حتى المعلومات البسيطة نسبياً تحسّن قرارات الإدارة في المنظمات الصغيرة والمتوسطة.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#mis",
+   "url": "chapters/chapter-4-lesson.html#mis", "page": 72,
    "label": "نظام معلومات التسويق"
   }
  },
@@ -398,7 +398,7 @@ const CH4_POOL = [
   "answer": true,
   "explanation": "صح حسب المقرر.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#dss",
+   "url": "chapters/chapter-4-lesson.html#dss", "page": 74,
    "label": "نظام دعم القرار"
   }
  },
@@ -415,7 +415,7 @@ const CH4_POOL = [
   "answerIndex": 0,
   "explanation": "قاعدة البيانات Database.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#data",
+   "url": "chapters/chapter-4-lesson.html#data", "page": 76,
    "label": "قواعد البيانات ومخازنها والبيانات الضخمة"
   }
  },
@@ -432,7 +432,7 @@ const CH4_POOL = [
   "answerIndex": 0,
   "explanation": "الحجم Volume قد يكون الخاصية الأكثر أهمية.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#data",
+   "url": "chapters/chapter-4-lesson.html#data", "page": 77,
    "label": "قواعد البيانات ومخازنها والبيانات الضخمة"
   }
  },
@@ -443,7 +443,7 @@ const CH4_POOL = [
   "answer": true,
   "explanation": "صح حسب المقرر.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#data",
+   "url": "chapters/chapter-4-lesson.html#data", "page": 78,
    "label": "قواعد البيانات ومخازنها والبيانات الضخمة"
   }
  },
@@ -454,7 +454,7 @@ const CH4_POOL = [
   "answer": true,
   "explanation": "صح — الذكاء الاصطناعي لديه القدرة على التعلم والاستنتاج ورد الفعل على أوضاع لم تُبرمج.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#data",
+   "url": "chapters/chapter-4-lesson.html#data", "page": 77,
    "label": "قواعد البيانات ومخازنها والبيانات الضخمة"
   }
  },
@@ -471,7 +471,7 @@ const CH4_POOL = [
   "answerIndex": 0,
   "explanation": "مثال المقرر ضمن تحديد المشكلة.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#steps",
+   "url": "chapters/chapter-4-lesson.html#steps", "page": 81,
    "label": "خطوات البحث التسويقي"
   }
  },
@@ -488,7 +488,7 @@ const CH4_POOL = [
   "answerIndex": 3,
   "explanation": "الملاحظة ضمن العمل الميداني وجمع البيانات.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#steps",
+   "url": "chapters/chapter-4-lesson.html#steps", "page": 83,
    "label": "خطوات البحث التسويقي"
   }
  },
@@ -499,7 +499,7 @@ const CH4_POOL = [
   "answer": true,
   "explanation": "صح حسب المقرر.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#steps",
+   "url": "chapters/chapter-4-lesson.html#steps", "page": 86,
    "label": "خطوات البحث التسويقي"
   }
  },
@@ -510,7 +510,7 @@ const CH4_POOL = [
   "answer": false,
   "explanation": "خطأ — البيانات الثانوية مجمّعة مسبقاً لغايات غير البحث، داخلية أو خارجية.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#steps",
+   "url": "chapters/chapter-4-lesson.html#steps", "page": 81,
    "label": "خطوات البحث التسويقي"
   }
  },
@@ -521,7 +521,7 @@ const CH4_POOL = [
   "answer": true,
   "explanation": "صح حسب المقرر.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#qn-4-33",
+   "url": "chapters/chapter-4-lesson.html#qn-4-33", "page": 84,
    "label": "خطوات البحث التسويقي"
   }
  },
@@ -538,7 +538,7 @@ const CH4_POOL = [
   ],
   "answerIndex": 0,
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#steps",
+   "url": "chapters/chapter-4-lesson.html#steps", "page": 82,
    "label": "خطوات البحث التسويقي"
   }
  }

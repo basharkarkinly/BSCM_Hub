@@ -6,7 +6,7 @@ const CH3_POOL = [
   "answer": true,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#intro",
+   "url": "chapters/chapter-3-lesson.html#intro", "page": 48,
    "label": "شو هو التقرير؟"
   }
  },
@@ -16,7 +16,7 @@ const CH3_POOL = [
   "answer": false,
   "explanation": "في اختلافات أساسية (الجدول 3-1)، ونقل قواعد المقال للتقرير <b>خطأ شائع</b>.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#article",
+   "url": "chapters/chapter-3-lesson.html#article", "page": 54,
    "label": "الفرق بين التقرير والمقال"
   }
  },
@@ -26,7 +26,7 @@ const CH3_POOL = [
   "answer": true,
   "explanation": "وبينحط بأولو.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#executive",
+   "url": "chapters/chapter-3-lesson.html#executive", "page": 51,
    "label": "الملخص التنفيذي"
   }
  },
@@ -36,7 +36,7 @@ const CH3_POOL = [
   "answer": true,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#conclusion",
+   "url": "chapters/chapter-3-lesson.html#conclusion", "page": 52,
    "label": "الخاتمة والتوصيات"
   }
  },
@@ -46,7 +46,7 @@ const CH3_POOL = [
   "answer": false,
   "explanation": "منطلّعها من المتن <b>لتسهيل القراءة</b> ومنحطّها بالنهاية.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#references",
+   "url": "chapters/chapter-3-lesson.html#references", "page": 53,
    "label": "المراجع والملاحق"
   }
  },
@@ -62,7 +62,7 @@ const CH3_POOL = [
   "answerIndex": 0,
   "explanation": "عرض الحجج للـ<b>مقال</b>.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#article",
+   "url": "chapters/chapter-3-lesson.html#article", "page": 55,
    "label": "الفرق بين التقرير والمقال"
   }
  },
@@ -78,7 +78,7 @@ const CH3_POOL = [
   "answerIndex": 3,
   "explanation": "كلهن.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#article",
+   "url": "chapters/chapter-3-lesson.html#article", "page": 54,
    "label": "الفرق بين التقرير والمقال"
   }
  },
@@ -95,7 +95,7 @@ const CH3_POOL = [
   "answerIndex": 1,
   "explanation": "الضروري: العنوان والمقدمة والعرض والخاتمة. و<b>التوصيات</b> بتنضاف «إذا كان مناسباً». (بعض حلول الدورات بتعطي «المقدمة»، بس المقدمة عليها ⭐ بالكتاب.)",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#sections",
+   "url": "chapters/chapter-3-lesson.html#sections", "page": 49,
    "label": "الأقسام الرئيسية للتقرير"
   }
  },
@@ -111,7 +111,7 @@ const CH3_POOL = [
   "answerIndex": 2,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#sections",
+   "url": "chapters/chapter-3-lesson.html#sections", "page": 48,
    "label": "الأقسام الرئيسية للتقرير"
   }
  },
@@ -127,7 +127,7 @@ const CH3_POOL = [
   "answerIndex": 0,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#referral",
+   "url": "chapters/chapter-3-lesson.html#referral", "page": 49,
    "label": "كتاب الإحالة وعنوان الصفحة"
   }
  },
@@ -144,7 +144,7 @@ const CH3_POOL = [
   "answerIndex": 3,
   "explanation": "ومعهن الشكر والامتنان.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#referral",
+   "url": "chapters/chapter-3-lesson.html#referral", "page": 49,
    "label": "كتاب الإحالة وعنوان الصفحة"
   }
  },
@@ -161,7 +161,7 @@ const CH3_POOL = [
   "answerIndex": 3,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#body",
+   "url": "chapters/chapter-3-lesson.html#body", "page": 51,
    "label": "المقدمة والعرض"
   }
  },
@@ -178,7 +178,7 @@ const CH3_POOL = [
   "answerIndex": 3,
   "explanation": "التلاتة.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#references",
+   "url": "chapters/chapter-3-lesson.html#references", "page": 52,
    "label": "المراجع والملاحق"
   }
  },
@@ -189,7 +189,7 @@ const CH3_POOL = [
   "answer": true,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#mistakes",
+   "url": "chapters/chapter-3-lesson.html#mistakes", "page": 54,
    "label": "الأخطاء الشائعة"
   }
  },
@@ -200,7 +200,7 @@ const CH3_POOL = [
   "answer": false,
   "explanation": "هاد <b>التقرير</b>. المقال لازم ينقرأ بعناية.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#article",
+   "url": "chapters/chapter-3-lesson.html#article", "page": 55,
    "label": "الفرق بين التقرير والمقال"
   }
  },
@@ -211,7 +211,7 @@ const CH3_POOL = [
   "answer": true,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#article",
+   "url": "chapters/chapter-3-lesson.html#article", "page": 55,
    "label": "الفرق بين التقرير والمقال"
   }
  },
@@ -223,7 +223,7 @@ const CH3_POOL = [
   "answerIndex": 0,
   "explanation": "التقرير قد يحتاج خلاصة وبيستخدم عناوين مرقمة وفرعية. المراجع دايماً وعرض الحجج ووجهة النظر للمقال.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#article",
+   "url": "chapters/chapter-3-lesson.html#article", "page": 55,
    "label": "الفرق بين التقرير والمقال"
   }
  },
@@ -240,7 +240,7 @@ const CH3_POOL = [
   "answerIndex": 3,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#conclusion",
+   "url": "chapters/chapter-3-lesson.html#conclusion", "page": 52,
    "label": "الخاتمة والتوصيات"
   }
  },
@@ -257,7 +257,7 @@ const CH3_POOL = [
   "answerIndex": 2,
   "explanation": "المعلومات الأساسية للمقدمة، والتلخيص للخاتمة.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#body",
+   "url": "chapters/chapter-3-lesson.html#body", "page": 51,
    "label": "المقدمة والعرض"
   }
  },
@@ -274,7 +274,7 @@ const CH3_POOL = [
   "answerIndex": 1,
   "explanation": "حسب الكتاب: «تجري كتابة الملخص التنفيذي <b>بعد كتابة التقرير</b>». (بعض الحلول بتعطي «الخاتمة»، والكتاب بيقول التقرير كلو.)",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#executive",
+   "url": "chapters/chapter-3-lesson.html#executive", "page": 51,
    "label": "الملخص التنفيذي"
   }
  },
@@ -291,7 +291,7 @@ const CH3_POOL = [
   "answerIndex": 0,
   "explanation": "قصيرة، وبنود وتعدادات.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#article",
+   "url": "chapters/chapter-3-lesson.html#article", "page": 55,
    "label": "الفرق بين التقرير والمقال"
   }
  },
@@ -308,7 +308,7 @@ const CH3_POOL = [
   "answerIndex": 2,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#mistakes",
+   "url": "chapters/chapter-3-lesson.html#mistakes", "page": 54,
    "label": "الأخطاء الشائعة"
   }
  },
@@ -325,7 +325,7 @@ const CH3_POOL = [
   "answerIndex": 3,
   "explanation": "ومعهن الاستنتاجات والتوصيات.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#executive",
+   "url": "chapters/chapter-3-lesson.html#executive", "page": 51,
    "label": "الملخص التنفيذي"
   }
  },
@@ -342,7 +342,7 @@ const CH3_POOL = [
   "answerIndex": 2,
   "explanation": "عشرة، منهن أربعة ضرورية.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#sections",
+   "url": "chapters/chapter-3-lesson.html#sections", "page": 49,
    "label": "الأقسام الرئيسية للتقرير"
   }
  },
@@ -359,7 +359,7 @@ const CH3_POOL = [
   "answerIndex": 0,
   "explanation": "اللي عليهن علامة ⭐.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#sections",
+   "url": "chapters/chapter-3-lesson.html#sections", "page": 49,
    "label": "الأقسام الرئيسية للتقرير"
   }
  },
@@ -370,7 +370,7 @@ const CH3_POOL = [
   "answer": true,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#referral",
+   "url": "chapters/chapter-3-lesson.html#referral", "page": 49,
    "label": "كتاب الإحالة وعنوان الصفحة"
   }
  },
@@ -387,7 +387,7 @@ const CH3_POOL = [
   "answerIndex": 3,
   "explanation": "ومعهن تفاصيل اللي انعمل التقرير عنهم.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#referral",
+   "url": "chapters/chapter-3-lesson.html#referral", "page": 49,
    "label": "كتاب الإحالة وعنوان الصفحة"
   }
  },
@@ -398,7 +398,7 @@ const CH3_POOL = [
   "answer": true,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#toc",
+   "url": "chapters/chapter-3-lesson.html#toc", "page": 50,
    "label": "جدول المحتويات والاختصارات"
   }
  },
@@ -415,7 +415,7 @@ const CH3_POOL = [
   "answerIndex": 0,
   "explanation": "قائمة أبجدية.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#toc",
+   "url": "chapters/chapter-3-lesson.html#toc", "page": 50,
    "label": "جدول المحتويات والاختصارات"
   }
  },
@@ -426,7 +426,7 @@ const CH3_POOL = [
   "answer": false,
   "explanation": "<b>بيختلف تماماً</b> عن المقدمة.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#executive",
+   "url": "chapters/chapter-3-lesson.html#executive", "page": 50,
    "label": "الملخص التنفيذي"
   }
  },
@@ -443,7 +443,7 @@ const CH3_POOL = [
   "answerIndex": 0,
   "explanation": "ليشوف طالب التقرير النتائج المجملة قبل التفاصيل.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#executive",
+   "url": "chapters/chapter-3-lesson.html#executive", "page": 51,
    "label": "الملخص التنفيذي"
   }
  },
@@ -460,7 +460,7 @@ const CH3_POOL = [
   "answerIndex": 0,
   "explanation": "والنتائج كمان بالماضي.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#body",
+   "url": "chapters/chapter-3-lesson.html#body", "page": 51,
    "label": "المقدمة والعرض"
   }
  },
@@ -477,7 +477,7 @@ const CH3_POOL = [
   "answerIndex": 0,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#body",
+   "url": "chapters/chapter-3-lesson.html#body", "page": 51,
    "label": "المقدمة والعرض"
   }
  },
@@ -488,7 +488,7 @@ const CH3_POOL = [
   "answer": true,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#conclusion",
+   "url": "chapters/chapter-3-lesson.html#conclusion", "page": 52,
    "label": "الخاتمة والتوصيات"
   }
  },
@@ -505,7 +505,7 @@ const CH3_POOL = [
   "answerIndex": 0,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#references",
+   "url": "chapters/chapter-3-lesson.html#references", "page": 52,
    "label": "المراجع والملاحق"
   }
  },
@@ -522,7 +522,7 @@ const CH3_POOL = [
   "answerIndex": 0,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#references",
+   "url": "chapters/chapter-3-lesson.html#references", "page": 52,
    "label": "المراجع والملاحق"
   }
  },
@@ -539,7 +539,7 @@ const CH3_POOL = [
   "answerIndex": 0,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#references",
+   "url": "chapters/chapter-3-lesson.html#references", "page": 53,
    "label": "المراجع والملاحق"
   }
  },
@@ -556,7 +556,7 @@ const CH3_POOL = [
   "answerIndex": 3,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#tips",
+   "url": "chapters/chapter-3-lesson.html#tips", "page": 54,
    "label": "نصائح لتقرير سهل القراءة"
   }
  },
@@ -567,7 +567,7 @@ const CH3_POOL = [
   "answer": true,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#mistakes",
+   "url": "chapters/chapter-3-lesson.html#mistakes", "page": 54,
    "label": "الأخطاء الشائعة"
   }
  },
@@ -584,7 +584,7 @@ const CH3_POOL = [
   "answerIndex": 0,
   "explanation": "رواية أحداث بحيادية تامة.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#article",
+   "url": "chapters/chapter-3-lesson.html#article", "page": 54,
    "label": "الفرق بين التقرير والمقال"
   }
  },
@@ -595,7 +595,7 @@ const CH3_POOL = [
   "answer": false,
   "explanation": "هاد <b>التقرير</b>، المقال نادراً.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#article",
+   "url": "chapters/chapter-3-lesson.html#article", "page": 55,
    "label": "الفرق بين التقرير والمقال"
   }
  },
@@ -612,7 +612,7 @@ const CH3_POOL = [
   "answerIndex": 3,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#article",
+   "url": "chapters/chapter-3-lesson.html#article", "page": 54,
    "label": "الفرق بين التقرير والمقال"
   }
  }

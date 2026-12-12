@@ -8,7 +8,7 @@ const CH11_POOL = [
   "explanation": "خطأ: أنشطة إدارة الإنتاج والعمليات سبعة، منها تخطيط الطاقة والترتيب الداخلي والجدولة وضبط الجودة، مش بس تصميم المنتج.",
   "answer": false,
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#production-system",
+   "url": "chapters/chapter-11-lesson.html#production-system", "page": 268,
    "label": "أنشطة إدارة الإنتاج"
   }
  },
@@ -19,7 +19,7 @@ const CH11_POOL = [
   "explanation": "صحيح حسب المقرر.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#materials",
+   "url": "chapters/chapter-11-lesson.html#materials", "page": 269,
    "label": "إدارة المواد: الشراء"
   }
  },
@@ -30,7 +30,7 @@ const CH11_POOL = [
   "explanation": "خطأ: هذا وصف الحاجات (Needs)؛ هي الضرورية للبقاء والتسويق يبدأ بها، أما الرغبات فمرحلة متقدمة منها.",
   "answer": false,
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#marketing-elements",
+   "url": "chapters/chapter-11-lesson.html#marketing-elements", "page": 279,
    "label": "عناصر النشاط التسويقي"
   }
  },
@@ -41,7 +41,7 @@ const CH11_POOL = [
   "explanation": "صحيح، وهي حلقة رئيسية في سلسلة الإمداد.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#materials",
+   "url": "chapters/chapter-11-lesson.html#materials", "page": 269,
    "label": "إدارة المواد: الشراء"
   }
  },
@@ -58,7 +58,7 @@ const CH11_POOL = [
   ],
   "answerIndex": 3,
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#hr",
+   "url": "chapters/chapter-11-lesson.html#hr", "page": 286,
    "label": "أهداف إدارة الموارد البشرية"
   }
  },
@@ -75,7 +75,7 @@ const CH11_POOL = [
   ],
   "answerIndex": 3,
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#marketing-elements",
+   "url": "chapters/chapter-11-lesson.html#marketing-elements", "page": 280,
    "label": "المزيج التسويقي"
   }
  },
@@ -86,7 +86,7 @@ const CH11_POOL = [
   "explanation": "صحيح: الإنتاج والعمليات، المواد، التسويق، الموارد البشرية بالفصل 11، والأربعة الباقية بالفصل 12.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#tech-functions",
+   "url": "chapters/chapter-11-lesson.html#tech-functions", "page": 261,
    "label": "الوظائف الفنية"
   }
  },
@@ -97,7 +97,7 @@ const CH11_POOL = [
   "explanation": "صحيح، وهذا من أسباب دراسة إدارة الإنتاج والعمليات.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#production",
+   "url": "chapters/chapter-11-lesson.html#production", "page": 265,
    "label": "ليش مندرس إدارة الإنتاج"
   }
  },
@@ -114,7 +114,7 @@ const CH11_POOL = [
   ],
   "answerIndex": 2,
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#production-system",
+   "url": "chapters/chapter-11-lesson.html#production-system", "page": 267,
    "label": "عمليات التحويل"
   }
  },
@@ -131,7 +131,7 @@ const CH11_POOL = [
   ],
   "answerIndex": 0,
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#production-system",
+   "url": "chapters/chapter-11-lesson.html#production-system", "page": 267,
    "label": "عمليات التحويل"
   }
  },
@@ -148,7 +148,7 @@ const CH11_POOL = [
   ],
   "answerIndex": 3,
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#production-system",
+   "url": "chapters/chapter-11-lesson.html#production-system", "page": 266,
    "label": "نظام الإنتاج"
   }
  },
@@ -159,7 +159,7 @@ const CH11_POOL = [
   "explanation": "صحيح، وهو من الاتجاهات الحديثة بإدارة الإنتاج.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#production-system",
+   "url": "chapters/chapter-11-lesson.html#production-system", "page": 268,
    "label": "الاتجاهات الحديثة"
   }
  },
@@ -170,7 +170,7 @@ const CH11_POOL = [
   "explanation": "خطأ: Procurement أوسع، يشمل الشراء والنقل والخزن والاستقبال.",
   "answer": false,
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#materials",
+   "url": "chapters/chapter-11-lesson.html#materials", "page": 269,
    "label": "الشراء والحصول على الاحتياجات"
   }
  },
@@ -187,7 +187,7 @@ const CH11_POOL = [
   ],
   "answerIndex": 1,
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#materials",
+   "url": "chapters/chapter-11-lesson.html#materials", "page": 270,
    "label": "أهمية الشراء"
   }
  },
@@ -204,7 +204,7 @@ const CH11_POOL = [
   ],
   "answerIndex": 2,
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#purchasing-strategies",
+   "url": "chapters/chapter-11-lesson.html#purchasing-strategies", "page": 272,
    "label": "استراتيجيات الشراء"
   }
  },
@@ -215,7 +215,7 @@ const CH11_POOL = [
   "explanation": "صحيح حسب المقرر.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#purchasing-strategies",
+   "url": "chapters/chapter-11-lesson.html#purchasing-strategies", "page": 273,
    "label": "استراتيجيات الشراء"
   }
  },
@@ -232,7 +232,7 @@ const CH11_POOL = [
   ],
   "answerIndex": 0,
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#purchasing-strategies",
+   "url": "chapters/chapter-11-lesson.html#purchasing-strategies", "page": 271,
    "label": "استراتيجيات الشراء"
   }
  },
@@ -243,7 +243,7 @@ const CH11_POOL = [
   "explanation": "خطأ: هو قرار من الإدارة العليا.",
   "answer": false,
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#purchasing-strategies",
+   "url": "chapters/chapter-11-lesson.html#purchasing-strategies", "page": 273,
    "label": "استراتيجيات الشراء"
   }
  },
@@ -260,7 +260,7 @@ const CH11_POOL = [
   ],
   "answerIndex": 1,
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#purchasing-strategies",
+   "url": "chapters/chapter-11-lesson.html#purchasing-strategies", "page": 270,
    "label": "وظيفة الخزن"
   }
  },
@@ -271,7 +271,7 @@ const CH11_POOL = [
   "explanation": "صحيح، وهما سببان من الأسباب العشرة.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#purchasing-strategies",
+   "url": "chapters/chapter-11-lesson.html#purchasing-strategies", "page": 274,
    "label": "أسباب وجود المخزون"
   }
  },
@@ -288,7 +288,7 @@ const CH11_POOL = [
   ],
   "answerIndex": 2,
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#marketing",
+   "url": "chapters/chapter-11-lesson.html#marketing", "page": 278,
    "label": "مراحل تطور التسويق"
   }
  },
@@ -305,7 +305,7 @@ const CH11_POOL = [
   ],
   "answerIndex": 3,
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#marketing",
+   "url": "chapters/chapter-11-lesson.html#marketing", "page": 278,
    "label": "مراحل تطور التسويق"
   }
  },
@@ -316,7 +316,7 @@ const CH11_POOL = [
   "explanation": "صحيح (1900–1925، ورائده تايلور).",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#marketing",
+   "url": "chapters/chapter-11-lesson.html#marketing", "page": 277,
    "label": "مراحل تطور التسويق"
   }
  },
@@ -333,7 +333,7 @@ const CH11_POOL = [
   ],
   "answerIndex": 1,
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#marketing-elements",
+   "url": "chapters/chapter-11-lesson.html#marketing-elements", "page": 279,
    "label": "عناصر النشاط التسويقي"
   }
  },
@@ -344,7 +344,7 @@ const CH11_POOL = [
   "explanation": "صحيح حسب المقرر.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#marketing-elements",
+   "url": "chapters/chapter-11-lesson.html#marketing-elements", "page": 279,
    "label": "عناصر النشاط التسويقي"
   }
  },
@@ -361,7 +361,7 @@ const CH11_POOL = [
   ],
   "answerIndex": 0,
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#marketing-elements",
+   "url": "chapters/chapter-11-lesson.html#marketing-elements", "page": 282,
    "label": "خطوات إدارة التسويق"
   }
  },
@@ -372,7 +372,7 @@ const CH11_POOL = [
   "explanation": "صحيح حسب المقرر.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#hr",
+   "url": "chapters/chapter-11-lesson.html#hr", "page": 283,
    "label": "وظيفة الموارد البشرية"
   }
  },
@@ -383,7 +383,7 @@ const CH11_POOL = [
   "explanation": "صحيح، وهو من العوامل المذكورة بالمقرر.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#hr",
+   "url": "chapters/chapter-11-lesson.html#hr", "page": 286,
    "label": "عوامل الاهتمام"
   }
  },
@@ -394,7 +394,7 @@ const CH11_POOL = [
   "explanation": "خطأ: هذا وصف المعلومات الذاتية؛ الموضوعية تصف شيئاً معروفاً كمياً.",
   "answer": false,
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#hr",
+   "url": "chapters/chapter-11-lesson.html#hr", "page": 284,
    "label": "وظيفة الموارد البشرية"
   }
  },
@@ -411,7 +411,7 @@ const CH11_POOL = [
   ],
   "answerIndex": 2,
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#materials",
+   "url": "chapters/chapter-11-lesson.html#materials", "page": 269,
    "label": "إدارة المواد: الشراء"
   }
  }

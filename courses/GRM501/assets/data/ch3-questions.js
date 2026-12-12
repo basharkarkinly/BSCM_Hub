@@ -7,7 +7,7 @@ const CH3_POOL = [
   "explanation": "خطأ — العكس هو الصحيح: المتغير المستقل يؤثر على المتغير التابع.",
   "answer": false,
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#variables",
+   "url": "chapters/chapter-3-lesson.html#variables", "page": 55,
    "label": "المتغيرات وأنواعها"
   }
  },
@@ -24,7 +24,7 @@ const CH3_POOL = [
   ],
   "answerIndex": 1,
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#required-info",
+   "url": "chapters/chapter-3-lesson.html#required-info", "page": 49,
    "label": "تحديد المعلومات المطلوبة"
   }
  },
@@ -41,7 +41,7 @@ const CH3_POOL = [
   ],
   "answerIndex": 0,
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#research-questions",
+   "url": "chapters/chapter-3-lesson.html#research-questions", "page": 54,
    "label": "تساؤلات البحث"
   }
  },
@@ -52,7 +52,7 @@ const CH3_POOL = [
   "explanation": "صحيح — والمتغير المستقل يؤثر على المتغير التابع.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#variables",
+   "url": "chapters/chapter-3-lesson.html#variables", "page": 55,
    "label": "المتغيرات وأنواعها"
   }
  },
@@ -63,7 +63,7 @@ const CH3_POOL = [
   "explanation": "صحيح — هيك بالضبط العلاقة بينهما.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#variables",
+   "url": "chapters/chapter-3-lesson.html#variables", "page": 55,
    "label": "المتغيرات وأنواعها"
   }
  },
@@ -74,7 +74,7 @@ const CH3_POOL = [
   "explanation": "صحيح — الباحث يصيغها لما ما يلاقي دليل على وجود علاقة أو تأثير.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#null-hypothesis",
+   "url": "chapters/chapter-3-lesson.html#null-hypothesis", "page": 58,
    "label": "فرضية العدم"
   }
  },
@@ -85,7 +85,7 @@ const CH3_POOL = [
   "explanation": "صحيح — عكس فرضية العدم تماماً.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#alt-hypothesis",
+   "url": "chapters/chapter-3-lesson.html#alt-hypothesis", "page": 58,
    "label": "الفرضية البديلة"
   }
  },
@@ -96,7 +96,7 @@ const CH3_POOL = [
   "explanation": "خطأ — صياغة تساؤلات البحث موجهة بتحديد المشكلة والإطار النظري والنموذج التحليلي المتبنى سوية.",
   "answer": false,
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#research-questions",
+   "url": "chapters/chapter-3-lesson.html#research-questions", "page": 55,
    "label": "تساؤلات البحث"
   }
  },
@@ -113,7 +113,7 @@ const CH3_POOL = [
   ],
   "answerIndex": 2,
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#required-info",
+   "url": "chapters/chapter-3-lesson.html#required-info", "page": 49,
    "label": "تحديد المعلومات المطلوبة"
   }
  },
@@ -130,7 +130,7 @@ const CH3_POOL = [
   ],
   "answerIndex": 0,
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#alt-hypothesis",
+   "url": "chapters/chapter-3-lesson.html#alt-hypothesis", "page": 58,
    "label": "الفرضية البديلة"
   }
  },
@@ -141,7 +141,7 @@ const CH3_POOL = [
   "explanation": "خطأ — لا يمكن الجمع بين صياغة العدم والبديلة لنفس الفرضية بآن واحد، لأن هذا يسبب حيرة ولبس للقارئ.",
   "answer": false,
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#hypothesis-rules",
+   "url": "chapters/chapter-3-lesson.html#hypothesis-rules", "page": 59,
    "label": "قاعدة الصياغة"
   }
  },
@@ -158,7 +158,7 @@ const CH3_POOL = [
   ],
   "answerIndex": 0,
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#variables",
+   "url": "chapters/chapter-3-lesson.html#variables", "page": 55,
    "label": "المتغيرات وأنواعها"
   }
  },
@@ -175,7 +175,7 @@ const CH3_POOL = [
   ],
   "answerIndex": 3,
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#alt-hypothesis",
+   "url": "chapters/chapter-3-lesson.html#alt-hypothesis", "page": 58,
    "label": "الفرضية البديلة"
   }
  },
@@ -186,7 +186,7 @@ const CH3_POOL = [
   "explanation": "صحيح — كل ما كانت الفرضية محددة (باسم الشركة أو المجتمع المدروس) كل ما كانت أوضح وأقرب للصياغة الصحيحة.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#hypothesis-rules",
+   "url": "chapters/chapter-3-lesson.html#hypothesis-rules", "page": 59,
    "label": "قاعدة الصياغة"
   }
  },
@@ -196,7 +196,7 @@ const CH3_POOL = [
   "answer": false,
   "explanation": "خطأ: الجمع بينهما بيسبب حيرة ولبس للقارئ.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#hypothesis-rules",
+   "url": "chapters/chapter-3-lesson.html#hypothesis-rules", "page": 59,
    "label": "قاعدة الصياغة"
   }
  },
@@ -206,7 +206,7 @@ const CH3_POOL = [
   "answer": true,
   "explanation": "صحيح: التساؤلات بتُشتق من مخرجات الخطوة الأولى (المسببات الأولية).",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#research-questions",
+   "url": "chapters/chapter-3-lesson.html#research-questions", "page": 49,
    "label": "تساؤلات البحث"
   }
  },
@@ -216,7 +216,7 @@ const CH3_POOL = [
   "answer": true,
   "explanation": "صحيح: إجابة محتملة.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#hypotheses",
+   "url": "chapters/chapter-3-lesson.html#hypotheses", "page": 56,
    "label": "فرضيات البحث"
   }
  },
@@ -226,7 +226,7 @@ const CH3_POOL = [
   "answer": false,
   "explanation": "خطأ: صيغتها تصريحية قابلة للاختبار.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#hypotheses",
+   "url": "chapters/chapter-3-lesson.html#hypotheses", "page": 56,
    "label": "فرضيات البحث"
   }
  },
@@ -236,7 +236,7 @@ const CH3_POOL = [
   "answer": true,
   "explanation": "صحيح: خاصية قابلة للقياس يعبر عنها كمياً.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#variables",
+   "url": "chapters/chapter-3-lesson.html#variables", "page": 55,
    "label": "المتغيرات وأنواعها"
   }
  },
@@ -252,7 +252,7 @@ const CH3_POOL = [
   "answerIndex": 2,
   "explanation": "البحوث النوعية من مهام الخطوة الأولى (التحديد الأولي للمشكلة).",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#required-info",
+   "url": "chapters/chapter-3-lesson.html#required-info", "page": 60,
    "label": "تحديد المعلومات المطلوبة"
   }
  },
@@ -268,7 +268,7 @@ const CH3_POOL = [
   "answerIndex": 0,
   "explanation": "المتغير خاصية قابلة للقياس بتحملها الأشياء أو الأشخاص.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#variables",
+   "url": "chapters/chapter-3-lesson.html#variables", "page": 55,
    "label": "المتغيرات وأنواعها"
   }
  },
@@ -284,7 +284,7 @@ const CH3_POOL = [
   "answerIndex": 2,
   "explanation": "الترتيب: تحديد أولي ← مقاربة ← تصميم البحث.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#required-info",
+   "url": "chapters/chapter-3-lesson.html#required-info", "page": 67,
    "label": "تحديد المعلومات المطلوبة"
   }
  },
@@ -301,7 +301,7 @@ const CH3_POOL = [
   "answerIndex": 1,
   "explanation": "تفسير علمي لموضوع معين بتحديد العلاقة بين المتغيرات.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#theory",
+   "url": "chapters/chapter-3-lesson.html#theory", "page": 51,
    "label": "الإطار النظري"
   }
  },
@@ -312,7 +312,7 @@ const CH3_POOL = [
   "answer": true,
   "explanation": "صحيح.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#theory",
+   "url": "chapters/chapter-3-lesson.html#theory", "page": 52,
    "label": "الإطار النظري"
   }
  },
@@ -329,7 +329,7 @@ const CH3_POOL = [
   "answerIndex": 1,
   "explanation": "استعراض الدراسات السابقة.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#theory",
+   "url": "chapters/chapter-3-lesson.html#theory", "page": 52,
    "label": "الإطار النظري"
   }
  },
@@ -340,7 +340,7 @@ const CH3_POOL = [
   "answer": false,
   "explanation": "خطأ: قد تكون غير مكتملة وتتعامل مع عدد محدود من المتغيرات، فعلى الباحث فحص متغيرات أخرى.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#theory",
+   "url": "chapters/chapter-3-lesson.html#theory", "page": 53,
    "label": "الإطار النظري"
   }
  },
@@ -351,7 +351,7 @@ const CH3_POOL = [
   "answer": true,
   "explanation": "صحيح: من أدوارها بالمراحل المختلفة.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#theory-roles",
+   "url": "chapters/chapter-3-lesson.html#theory-roles", "page": 53,
    "label": "أدوار النظرية"
   }
  },
@@ -368,7 +368,7 @@ const CH3_POOL = [
   "answerIndex": 2,
   "explanation": "العلاقات المقترحة بتدل على استخدام تصميم استكشافي أو وصفي أو تجريبي.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#theory-roles",
+   "url": "chapters/chapter-3-lesson.html#theory-roles", "page": 53,
    "label": "أدوار النظرية"
   }
  },
@@ -385,7 +385,7 @@ const CH3_POOL = [
   "answerIndex": 0,
   "explanation": "التعبيري = مكتوب، البياني = شكل، الرياضي = معادلات.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#analytical-models",
+   "url": "chapters/chapter-3-lesson.html#analytical-models", "page": 54,
    "label": "النماذج التحليلية"
   }
  },
@@ -402,7 +402,7 @@ const CH3_POOL = [
   "answerIndex": 0,
   "explanation": "النموذج الرياضي.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#analytical-models",
+   "url": "chapters/chapter-3-lesson.html#analytical-models", "page": 54,
    "label": "النماذج التحليلية"
   }
  },
@@ -413,7 +413,7 @@ const CH3_POOL = [
   "answer": false,
   "explanation": "خطأ: التمثيل المكتوب هو النموذج التعبيري؛ البياني يقدم صورة أو شكلاً.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#analytical-models",
+   "url": "chapters/chapter-3-lesson.html#analytical-models", "page": 54,
    "label": "النماذج التحليلية"
   }
  },
@@ -430,7 +430,7 @@ const CH3_POOL = [
   "answerIndex": 2,
   "explanation": "الفرضية جملة تصريحية قابلة للاختبار.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#hypotheses",
+   "url": "chapters/chapter-3-lesson.html#hypotheses", "page": 56,
    "label": "فرضيات البحث"
   }
  },
@@ -447,7 +447,7 @@ const CH3_POOL = [
   "answerIndex": 0,
   "explanation": "تنفي وجود العلاقة فهي فرضية عدم.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#null-hypothesis",
+   "url": "chapters/chapter-3-lesson.html#null-hypothesis", "page": 58,
    "label": "فرضية العدم"
   }
  },
@@ -464,7 +464,7 @@ const CH3_POOL = [
   "answerIndex": 1,
   "explanation": "الوسيط يتوسط العلاقة، والمعدِّل يعدّلها.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#variables",
+   "url": "chapters/chapter-3-lesson.html#variables", "page": 55,
    "label": "المتغيرات وأنواعها"
   }
  },
@@ -475,7 +475,7 @@ const CH3_POOL = [
   "answer": false,
   "explanation": "خطأ: الذي يتوسط العلاقة هو الوسيط، أما المعدِّل فيعدّل العلاقة.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#variables",
+   "url": "chapters/chapter-3-lesson.html#variables", "page": 55,
    "label": "المتغيرات وأنواعها"
   }
  },
@@ -486,7 +486,7 @@ const CH3_POOL = [
   "answer": false,
   "explanation": "خطأ: هذا المستقل. التابع يتغير نتيجة التغير بالمستقل.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#variables",
+   "url": "chapters/chapter-3-lesson.html#variables", "page": 55,
    "label": "المتغيرات وأنواعها"
   }
  },
@@ -503,7 +503,7 @@ const CH3_POOL = [
   "answerIndex": 3,
   "explanation": "الخبرة تؤثر على الإنتاجية فهي المستقل.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#variables",
+   "url": "chapters/chapter-3-lesson.html#variables", "page": 55,
    "label": "المتغيرات وأنواعها"
   }
  },
@@ -513,7 +513,7 @@ const CH3_POOL = [
   "explanation": "خطأ: الخطوة الثانية هي تطوير معالجة للمشكلة (النظرية والتساؤلات والفرضيات)، أما النتائج اللي بتساعد بالقرار فبتجي بآخر خطوات البحث.",
   "answer": false,
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#research-questions",
+   "url": "chapters/chapter-3-lesson.html#research-questions", "page": 49,
    "label": "التساؤلات البحثية"
   }
  },
@@ -529,7 +529,7 @@ const CH3_POOL = [
   ],
   "answerIndex": 0,
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#required-info",
+   "url": "chapters/chapter-3-lesson.html#required-info", "page": 67,
    "label": "المعلومات المطلوبة"
   }
  }

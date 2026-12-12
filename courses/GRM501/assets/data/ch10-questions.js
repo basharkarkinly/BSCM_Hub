@@ -29,7 +29,7 @@ const CH10_POOL = [
   "answerIndex": 2,
   "explanation": "الصدق = يقيس ما وُضع لقياسه؛ المتقاربة = ثبات.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#step8-10",
+   "url": "chapters/chapter-10-lesson.html#step8-10", "page": 212,
    "label": "الخطوات 8–10"
   }
  },
@@ -65,7 +65,7 @@ const CH10_POOL = [
   "answer": false,
   "explanation": "خطأ: هذا الثبات.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#step8-10",
+   "url": "chapters/chapter-10-lesson.html#step8-10", "page": 211,
    "label": "الخطوات 8–10"
   }
  },
@@ -102,7 +102,7 @@ const CH10_POOL = [
   "answerIndex": 2,
   "explanation": "العاشرة: الاختبار.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#steps-overview",
+   "url": "chapters/chapter-10-lesson.html#steps-overview", "page": 212,
    "label": "المراحل العشر"
   }
  },
@@ -119,7 +119,7 @@ const CH10_POOL = [
   "answerIndex": 1,
   "explanation": "ثم طريقة المقابلة.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#steps-overview",
+   "url": "chapters/chapter-10-lesson.html#steps-overview", "page": 211,
    "label": "المراحل العشر"
   }
  },
@@ -192,7 +192,7 @@ const CH10_POOL = [
   "answer": false,
   "explanation": "خطأ: تُحذف العبارة أو السؤال الذي لا يمكن استخدام بياناته بالتحليل.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#step3",
+   "url": "chapters/chapter-10-lesson.html#step3", "page": 245,
    "label": "الخطوة الثالثة"
   }
  },
@@ -383,7 +383,7 @@ const CH10_POOL = [
   "answer": true,
   "explanation": "صحيح.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#qn-10-26",
+   "url": "chapters/chapter-10-lesson.html#qn-10-26", "page": 238,
    "label": "الكلمات والترتيب"
   }
  },
@@ -405,7 +405,7 @@ const CH10_POOL = [
   "answer": false,
   "explanation": "خطأ: لا يجوز.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#step8-10",
+   "url": "chapters/chapter-10-lesson.html#step8-10", "page": 238,
    "label": "الخطوات 8–10"
   }
  },

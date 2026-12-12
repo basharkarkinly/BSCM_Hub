@@ -8,7 +8,7 @@ const CH4_POOL = [
   "explanation": "أربعة أنواع فقط.",
   "answer": false,
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#miles-snow",
+   "url": "chapters/chapter-4-lesson.html#miles-snow", "page": 71,
    "label": "الفصل 4"
   }
  },
@@ -25,7 +25,7 @@ const CH4_POOL = [
   ],
   "answerIndex": 0,
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#types",
+   "url": "chapters/chapter-4-lesson.html#types", "page": 69,
    "label": "الفصل 4"
   }
  },
@@ -41,7 +41,7 @@ const CH4_POOL = [
   ],
   "answerIndex": 1,
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#miles-snow",
+   "url": "chapters/chapter-4-lesson.html#miles-snow", "page": 73,
    "label": "الفصل 4"
   }
  },
@@ -52,7 +52,7 @@ const CH4_POOL = [
   "explanation": "هذا وصف استراتيجية التميز مش ضبط الكلفة.",
   "answer": false,
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#types",
+   "url": "chapters/chapter-4-lesson.html#types", "page": 69,
    "label": "الفصل 4"
   }
  },
@@ -63,7 +63,7 @@ const CH4_POOL = [
   "explanation": "صحيح.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#types",
+   "url": "chapters/chapter-4-lesson.html#types", "page": 69,
    "label": "الفصل 4"
   }
  },
@@ -74,7 +74,7 @@ const CH4_POOL = [
   "explanation": "العكس صحيح: تقليل التكلفة.",
   "answer": false,
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#types",
+   "url": "chapters/chapter-4-lesson.html#types", "page": 70,
    "label": "الفصل 4"
   }
  },
@@ -85,7 +85,7 @@ const CH4_POOL = [
   "explanation": "العكس: من بسيطة إلى أكثر تعقيدًا.",
   "answer": false,
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#chandler",
+   "url": "chapters/chapter-4-lesson.html#chandler", "page": 70,
    "label": "الفصل 4"
   }
  },
@@ -96,7 +96,7 @@ const CH4_POOL = [
   "explanation": "صحيح، من الاتجاهات الثلاثة الممكنة بالعلاقة.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#chandler",
+   "url": "chapters/chapter-4-lesson.html#chandler", "page": 74,
    "label": "الفصل 4"
   }
  },
@@ -107,7 +107,7 @@ const CH4_POOL = [
   "explanation": "صحيح.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#miles-snow",
+   "url": "chapters/chapter-4-lesson.html#miles-snow", "page": 72,
    "label": "الفصل 4"
   }
  },
@@ -118,7 +118,7 @@ const CH4_POOL = [
   "explanation": "هذا بحث مايلز وسنو (1978)، مش تشاندلر.",
   "answer": false,
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#miles-snow",
+   "url": "chapters/chapter-4-lesson.html#miles-snow", "page": 71,
    "label": "الفصل 4"
   }
  },
@@ -129,7 +129,7 @@ const CH4_POOL = [
   "explanation": "صحيح، حسب المقرر بعض المنظمات الصغيرة قد تفضل اللامركزية.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#qn-4-10",
+   "url": "chapters/chapter-4-lesson.html#qn-4-10", "page": 70,
    "label": "الفصل 4"
   }
  },
@@ -140,7 +140,7 @@ const CH4_POOL = [
   "explanation": "صحيح، هذا أحد الاتجاهات الثلاثة.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#chandler",
+   "url": "chapters/chapter-4-lesson.html#chandler", "page": 74,
    "label": "الفصل 4"
   }
  },
@@ -151,7 +151,7 @@ const CH4_POOL = [
   "explanation": "صحيح.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#miles-snow",
+   "url": "chapters/chapter-4-lesson.html#miles-snow", "page": 72,
    "label": "الفصل 4"
   }
  },
@@ -162,7 +162,7 @@ const CH4_POOL = [
   "explanation": "صحيح: المدافعون، المنقبون، المحللون، المستجيبون.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#miles-snow",
+   "url": "chapters/chapter-4-lesson.html#miles-snow", "page": 71,
    "label": "استراتيجيات مايلز وسنو"
   }
  },
@@ -173,7 +173,7 @@ const CH4_POOL = [
   "explanation": "أربعة أنواع فقط.",
   "answer": false,
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#miles-snow",
+   "url": "chapters/chapter-4-lesson.html#miles-snow", "page": 71,
    "label": "استراتيجيات مايلز وسنو"
   }
  },
@@ -184,7 +184,7 @@ const CH4_POOL = [
   "explanation": "هذا وصف استراتيجية التميز؛ ضبط الكلفة تركّز على تقليل النفقات للحصول على أكبر حصة سوقية.",
   "answer": false,
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#types",
+   "url": "chapters/chapter-4-lesson.html#types", "page": 69,
    "label": "أنواع الاستراتيجيات"
   }
  },
@@ -195,7 +195,7 @@ const CH4_POOL = [
   "explanation": "صحيح، هذه نتيجة دراسته الأساسية.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#chandler",
+   "url": "chapters/chapter-4-lesson.html#chandler", "page": 70,
    "label": "دراسة تشاندلر"
   }
  },
@@ -206,7 +206,7 @@ const CH4_POOL = [
   "explanation": "صحيح.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#miles-snow",
+   "url": "chapters/chapter-4-lesson.html#miles-snow", "page": 73,
    "label": "استراتيجيات مايلز وسنو"
   }
  },
@@ -223,7 +223,7 @@ const CH4_POOL = [
   ],
   "answerIndex": 2,
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#miles-snow",
+   "url": "chapters/chapter-4-lesson.html#miles-snow", "page": 72,
    "label": "استراتيجيات مايلز وسنو"
   }
  },
@@ -239,7 +239,7 @@ const CH4_POOL = [
   ],
   "answerIndex": 0,
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#miles-snow",
+   "url": "chapters/chapter-4-lesson.html#miles-snow", "page": 72,
    "label": "استراتيجيات مايلز وسنو"
   }
  },
@@ -253,7 +253,7 @@ const CH4_POOL = [
    "المحللين"
   ],
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#miles-snow",
+   "url": "chapters/chapter-4-lesson.html#miles-snow", "page": 71,
    "label": "استراتيجيات مايلز وسنو"
   }
  },
@@ -269,7 +269,7 @@ const CH4_POOL = [
   ],
   "answerIndex": 1,
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#miles-snow",
+   "url": "chapters/chapter-4-lesson.html#miles-snow", "page": 72,
    "label": "استراتيجيات مايلز وسنو"
   }
  },
@@ -286,7 +286,7 @@ const CH4_POOL = [
   ],
   "answerIndex": 0,
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#miles-snow",
+   "url": "chapters/chapter-4-lesson.html#miles-snow", "page": 71,
    "label": "الفصل 4"
   }
  },
@@ -303,7 +303,7 @@ const CH4_POOL = [
   ],
   "answerIndex": 2,
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#miles-snow",
+   "url": "chapters/chapter-4-lesson.html#miles-snow", "page": 72,
    "label": "الفصل 4"
   }
  },
@@ -314,7 +314,7 @@ const CH4_POOL = [
   "explanation": "تشاندلر درس علاقة الاستراتيجية بالهيكل عبر تتبع تطور 100 شركة عبر الزمن، بينما مايلز وسنو صنّفوا الاستراتيجيات لأربعة أنواع وربطوها بالبيئة والخصائص الهيكلية — منهجيتان مختلفتان (الفصل 4).",
   "answer": false,
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#chandler",
+   "url": "chapters/chapter-4-lesson.html#chandler", "page": 70,
    "label": "الفصل 4"
   }
  },
@@ -325,7 +325,7 @@ const CH4_POOL = [
   "explanation": "خطأ: هاد تعريف استراتيجية الإبداع. التميز بتركز على خلق ولاء الزبائن والتجاوب مع رغباتهم.",
   "answer": false,
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#types",
+   "url": "chapters/chapter-4-lesson.html#types", "page": 69,
    "label": "أنواع الاستراتيجيات"
   },
   "book": 1
@@ -337,7 +337,7 @@ const CH4_POOL = [
   "explanation": "صحيح حسب المقرر (مثال: البنوك اللي بتفتح فروع بعدة مدن).",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#types",
+   "url": "chapters/chapter-4-lesson.html#types", "page": 69,
    "label": "أنواع الاستراتيجيات"
   },
   "book": 2
@@ -349,7 +349,7 @@ const CH4_POOL = [
   "explanation": "خطأ: هاد وصف استراتيجية المنقبين. المحللون استراتيجية وسيطة بين المدافعين والمنقبين.",
   "answer": false,
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#miles-snow",
+   "url": "chapters/chapter-4-lesson.html#miles-snow", "page": 72,
    "label": "مايلز وسنو"
   },
   "book": 3
@@ -361,7 +361,7 @@ const CH4_POOL = [
   "explanation": "صحيح حسب المقرر.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#miles-snow",
+   "url": "chapters/chapter-4-lesson.html#miles-snow", "page": 71,
    "label": "مايلز وسنو"
   },
   "book": 4
@@ -379,7 +379,7 @@ const CH4_POOL = [
   ],
   "answerIndex": 3,
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#types",
+   "url": "chapters/chapter-4-lesson.html#types", "page": 69,
    "label": "أنواع الاستراتيجيات"
   },
   "book": 5
@@ -397,7 +397,7 @@ const CH4_POOL = [
   ],
   "answerIndex": 0,
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#miles-snow",
+   "url": "chapters/chapter-4-lesson.html#miles-snow", "page": 72,
    "label": "مايلز وسنو"
   },
   "book": 6
@@ -415,7 +415,7 @@ const CH4_POOL = [
   ],
   "answerIndex": 2,
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#strategy-structure",
+   "url": "chapters/chapter-4-lesson.html#strategy-structure", "page": 73,
    "label": "تأثير الاستراتيجية على الهيكل"
   }
  }

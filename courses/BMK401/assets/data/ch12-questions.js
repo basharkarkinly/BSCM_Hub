@@ -14,7 +14,7 @@ const CH12_POOL = [
   "answerIndex": 3,
   "explanation": "الإعلان عنصر من المزيج الترويجي.",
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#process",
+   "url": "chapters/chapter-12-lesson.html#process", "page": 250,
    "label": "مفهوم عملية الاتصال وعناصرها"
   }
  },
@@ -31,7 +31,7 @@ const CH12_POOL = [
   "answerIndex": 3,
   "explanation": "الاتصال Communication.",
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#process",
+   "url": "chapters/chapter-12-lesson.html#process", "page": 252,
    "label": "مفهوم عملية الاتصال وعناصرها"
   }
  },
@@ -48,7 +48,7 @@ const CH12_POOL = [
   "answerIndex": 0,
   "explanation": "الترميز Encoding.",
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#process",
+   "url": "chapters/chapter-12-lesson.html#process", "page": 253,
    "label": "مفهوم عملية الاتصال وعناصرها"
   }
  },
@@ -65,7 +65,7 @@ const CH12_POOL = [
   "answerIndex": 0,
   "explanation": "التشويش Noise.",
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#process",
+   "url": "chapters/chapter-12-lesson.html#process", "page": 254,
    "label": "مفهوم عملية الاتصال وعناصرها"
   }
  },
@@ -82,7 +82,7 @@ const CH12_POOL = [
   "answerIndex": 2,
   "explanation": "الرسالة Message.",
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#process",
+   "url": "chapters/chapter-12-lesson.html#process", "page": 253,
    "label": "مفهوم عملية الاتصال وعناصرها"
   }
  },
@@ -99,7 +99,7 @@ const CH12_POOL = [
   "answerIndex": 0,
   "explanation": "فك الترميز Decoding.",
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#process",
+   "url": "chapters/chapter-12-lesson.html#process", "page": 253,
    "label": "مفهوم عملية الاتصال وعناصرها"
   }
  },
@@ -116,7 +116,7 @@ const CH12_POOL = [
   "answerIndex": 0,
   "explanation": "الاستجابة Response.",
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#process",
+   "url": "chapters/chapter-12-lesson.html#process", "page": 254,
    "label": "مفهوم عملية الاتصال وعناصرها"
   }
  },
@@ -133,7 +133,7 @@ const CH12_POOL = [
   "answerIndex": 1,
   "explanation": "التغذية العكسية Feedback.",
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#process",
+   "url": "chapters/chapter-12-lesson.html#process", "page": 254,
    "label": "مفهوم عملية الاتصال وعناصرها"
   }
  },
@@ -150,7 +150,7 @@ const CH12_POOL = [
   "answerIndex": 3,
   "explanation": "وكمان العلاقات العامة والتسويق المباشر.",
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#imc",
+   "url": "chapters/chapter-12-lesson.html#imc", "page": 251,
    "label": "مفهوم الاتصالات التسويقية المتكاملة"
   }
  },
@@ -167,7 +167,7 @@ const CH12_POOL = [
   "answerIndex": 0,
   "explanation": "الإعلان Advertising.",
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#advertising",
+   "url": "chapters/chapter-12-lesson.html#advertising", "page": 256,
    "label": "الإعلان"
   }
  },
@@ -184,7 +184,7 @@ const CH12_POOL = [
   "answerIndex": 0,
   "explanation": "وكمان غياب التغذية العكسية المباشرة.",
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#advertising",
+   "url": "chapters/chapter-12-lesson.html#advertising", "page": 257,
    "label": "الإعلان"
   }
  },
@@ -201,7 +201,7 @@ const CH12_POOL = [
   "answerIndex": 1,
   "explanation": "البيع الشخصي Personal selling.",
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#selling",
+   "url": "chapters/chapter-12-lesson.html#selling", "page": 257,
    "label": "البيع الشخصي"
   }
  },
@@ -217,7 +217,7 @@ const CH12_POOL = [
   "answerIndex": 3,
   "explanation": "كل العبارات صحيحة.",
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#selling",
+   "url": "chapters/chapter-12-lesson.html#selling", "page": 257,
    "label": "البيع الشخصي"
   }
  },
@@ -234,7 +234,7 @@ const CH12_POOL = [
   "answerIndex": 3,
   "explanation": "الأدوار الثلاثة حسب المقرر.",
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#selling",
+   "url": "chapters/chapter-12-lesson.html#selling", "page": 257,
    "label": "البيع الشخصي"
   }
  },
@@ -251,7 +251,7 @@ const CH12_POOL = [
   "answerIndex": 2,
   "explanation": "تنشيط المبيعات Sales promotion.",
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#promotion",
+   "url": "chapters/chapter-12-lesson.html#promotion", "page": 258,
    "label": "تنشيط المبيعات"
   }
  },
@@ -268,7 +268,7 @@ const CH12_POOL = [
   "answerIndex": 1,
   "explanation": "التحكم بمن يُقدم له العرض وسماع رد الفعل من مزايا البيع الشخصي.",
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#promotion",
+   "url": "chapters/chapter-12-lesson.html#promotion", "page": 258,
    "label": "تنشيط المبيعات"
   }
  },
@@ -284,7 +284,7 @@ const CH12_POOL = [
   "answerIndex": 3,
   "explanation": "يوجه للوسطاء وللمستهلك النهائي.",
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#promotion",
+   "url": "chapters/chapter-12-lesson.html#promotion", "page": 258,
    "label": "تنشيط المبيعات"
   }
  },
@@ -301,7 +301,7 @@ const CH12_POOL = [
   "answerIndex": 2,
   "explanation": "تنشيط المبيعات.",
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#promotion",
+   "url": "chapters/chapter-12-lesson.html#promotion", "page": 258,
    "label": "تنشيط المبيعات"
   }
  },
@@ -318,7 +318,7 @@ const CH12_POOL = [
   "answerIndex": 0,
   "explanation": "العلاقات العامة PR.",
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#pr",
+   "url": "chapters/chapter-12-lesson.html#pr", "page": 259,
    "label": "العلاقات العامة"
   }
  },
@@ -335,7 +335,7 @@ const CH12_POOL = [
   "answerIndex": 3,
   "explanation": "المهام حسب المقرر مرتبطة بجمهور الشركة وصورتها والدعاية والشائعات.",
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#pr",
+   "url": "chapters/chapter-12-lesson.html#pr", "page": 259,
    "label": "العلاقات العامة"
   }
  },
@@ -352,7 +352,7 @@ const CH12_POOL = [
   "answerIndex": 2,
   "explanation": "الهدايا والقسائم من أدوات تنشيط المبيعات.",
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#pr",
+   "url": "chapters/chapter-12-lesson.html#pr", "page": 259,
    "label": "العلاقات العامة"
   }
  },
@@ -369,7 +369,7 @@ const CH12_POOL = [
   "answerIndex": 3,
   "explanation": "التسويق المباشر Direct marketing.",
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#direct",
+   "url": "chapters/chapter-12-lesson.html#direct", "page": 259,
    "label": "التسويق المباشر"
   }
  },
@@ -386,7 +386,7 @@ const CH12_POOL = [
   "answerIndex": 3,
   "explanation": "العيوب الثلاثة حسب المقرر.",
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#direct",
+   "url": "chapters/chapter-12-lesson.html#direct", "page": 260,
    "label": "التسويق المباشر"
   }
  },
@@ -402,7 +402,7 @@ const CH12_POOL = [
   "answerIndex": 3,
   "explanation": "وكمان التسويق عبر الهواتف الخليوية.",
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#direct",
+   "url": "chapters/chapter-12-lesson.html#direct", "page": 260,
    "label": "التسويق المباشر"
   }
  },
@@ -419,7 +419,7 @@ const CH12_POOL = [
   "answerIndex": 3,
   "explanation": "وكمان اختيار الوسائل والميزانية وقياس الفعالية.",
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#design",
+   "url": "chapters/chapter-12-lesson.html#design", "page": 261,
    "label": "تصميم مزيج الاتصالات: الجمهور والأهداف"
   }
  },
@@ -436,7 +436,7 @@ const CH12_POOL = [
   "answerIndex": 3,
   "explanation": "وأحياناً الوسطاء.",
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#design",
+   "url": "chapters/chapter-12-lesson.html#design", "page": 261,
    "label": "تصميم مزيج الاتصالات: الجمهور والأهداف"
   }
  },
@@ -453,7 +453,7 @@ const CH12_POOL = [
   "answerIndex": 0,
   "explanation": "Attention, Interest, Desire, Action.",
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#design",
+   "url": "chapters/chapter-12-lesson.html#design", "page": 263,
    "label": "تصميم مزيج الاتصالات: الجمهور والأهداف"
   }
  },
@@ -469,7 +469,7 @@ const CH12_POOL = [
   "answerIndex": 1,
   "explanation": "Interest = الاهتمام.",
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#design",
+   "url": "chapters/chapter-12-lesson.html#design", "page": 250,
    "label": "تصميم مزيج الاتصالات: الجمهور والأهداف"
   }
  },
@@ -486,7 +486,7 @@ const CH12_POOL = [
   "answerIndex": 0,
   "explanation": "Push — يناسبها البيع الشخصي وتنشيط المبيعات.",
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#design",
+   "url": "chapters/chapter-12-lesson.html#design", "page": 261,
    "label": "تصميم مزيج الاتصالات: الجمهور والأهداف"
   }
  },
@@ -503,7 +503,7 @@ const CH12_POOL = [
   "answerIndex": 0,
   "explanation": "Pull.",
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#design",
+   "url": "chapters/chapter-12-lesson.html#design", "page": 261,
    "label": "تصميم مزيج الاتصالات: الجمهور والأهداف"
   }
  },
@@ -520,7 +520,7 @@ const CH12_POOL = [
   "answerIndex": 0,
   "explanation": "المرحلة الأولى من AIDA.",
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#design",
+   "url": "chapters/chapter-12-lesson.html#design", "page": 263,
    "label": "تصميم مزيج الاتصالات: الجمهور والأهداف"
   }
  },
@@ -537,7 +537,7 @@ const CH12_POOL = [
   "answerIndex": 3,
   "explanation": "الأنواع الثلاثة.",
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#message",
+   "url": "chapters/chapter-12-lesson.html#message", "page": 264,
    "label": "الرسالة والوسائل والميزانية والفعالية"
   }
  },
@@ -554,7 +554,7 @@ const CH12_POOL = [
   "answerIndex": 3,
   "explanation": "وكمان الأثر المطلوب وتكلفة الرسالة بكل وسيلة.",
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#message",
+   "url": "chapters/chapter-12-lesson.html#message", "page": 265,
    "label": "الرسالة والوسائل والميزانية والفعالية"
   }
  },
@@ -571,7 +571,7 @@ const CH12_POOL = [
   "answerIndex": 2,
   "explanation": "تكلفة الرسالة من عوامل اختيار الوسائل.",
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#message",
+   "url": "chapters/chapter-12-lesson.html#message", "page": 268,
    "label": "الرسالة والوسائل والميزانية والفعالية"
   }
  },
@@ -588,7 +588,7 @@ const CH12_POOL = [
   "answerIndex": 3,
   "explanation": "الأهداف الثلاثة: إعلام، إقناع، تذكير.",
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#imc",
+   "url": "chapters/chapter-12-lesson.html#imc", "page": 251,
    "label": "مفهوم الاتصالات التسويقية المتكاملة"
   }
  },
@@ -599,7 +599,7 @@ const CH12_POOL = [
   "answer": true,
   "explanation": "صح حسب المقرر.",
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#pr",
+   "url": "chapters/chapter-12-lesson.html#pr", "page": 259,
    "label": "العلاقات العامة"
   }
  },
@@ -616,7 +616,7 @@ const CH12_POOL = [
   "answerIndex": 2,
   "explanation": "الجاذبية الأخلاقية Moral appeals.",
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#message",
+   "url": "chapters/chapter-12-lesson.html#message", "page": 265,
    "label": "الرسالة والوسائل والميزانية والفعالية"
   }
  },
@@ -633,7 +633,7 @@ const CH12_POOL = [
   "answerIndex": 3,
   "explanation": "تحديد الأهداف ثم المهام ثم تكاليفها.",
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#message",
+   "url": "chapters/chapter-12-lesson.html#message", "page": 268,
    "label": "الرسالة والوسائل والميزانية والفعالية"
   }
  },
@@ -644,7 +644,7 @@ const CH12_POOL = [
   "answer": true,
   "explanation": "صح حسب المقرر.",
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#message",
+   "url": "chapters/chapter-12-lesson.html#message", "page": 267,
    "label": "الرسالة والوسائل والميزانية والفعالية"
   }
  },
@@ -655,7 +655,7 @@ const CH12_POOL = [
   "answer": false,
   "explanation": "خطأ — لا يمكن لأن الأرباح مؤقتة والمبيعات تنخفض عند انتهاء العرض.",
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#promotion",
+   "url": "chapters/chapter-12-lesson.html#promotion", "page": 258,
    "label": "تنشيط المبيعات"
   }
  }

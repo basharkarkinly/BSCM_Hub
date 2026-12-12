@@ -611,7 +611,12 @@ function showFeedback(el, isCorrect, explanation, correctAnswerHint, ref, answer
   const refLink = refHref
     ? `<a class="review-link" href="${refHref}" target="_blank" rel="noopener">📍 راجع الموضوع: ${ref.label || "افتح الصفحة"}</a>`
     : "";
-  el.innerHTML = `<span>${icon}</span><span class="fb-body"><b>${lead}</b> ${explanation || ""}${hint}${refLink}</span>`;
+  // رقم صفحة الجواب بكتاب المقرر (ref.page) جنب «راجع الموضوع»
+  const bookPage = ref && ref.page
+    ? `<span class="book-page">📖 بالكتاب: صفحة ${ref.page}</span>`
+    : "";
+  const links = (refLink || bookPage) ? `<span class="ref-row">${refLink}${bookPage}</span>` : "";
+  el.innerHTML = `<span>${icon}</span><span class="fb-body"><b>${lead}</b> ${explanation || ""}${hint}${links}</span>`;
 }
 
 function renderResult(container, r){

@@ -8,7 +8,7 @@ const CH9_POOL = [
   "answer": false,
   "explanation": "خطأ — التقييم حكم على الأداء، والتقويم تصحيح الانحرافات.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#concept",
+   "url": "chapters/chapter-9-lesson.html#concept", "page": 162,
    "label": "مفهوم قياس وتقويم الأداء"
   }
  },
@@ -19,7 +19,7 @@ const CH9_POOL = [
   "answer": false,
   "explanation": "خطأ — ما زالت صالحة وفعالة حسب الحالة.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#methods",
+   "url": "chapters/chapter-9-lesson.html#methods", "page": 157,
    "label": "طرق وأساليب قياس وتقويم الأداء"
   }
  },
@@ -30,7 +30,7 @@ const CH9_POOL = [
   "answer": true,
   "explanation": "صح — تعريف المقرر.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#criteria",
+   "url": "chapters/chapter-9-lesson.html#criteria", "page": 163,
    "label": "معايير الأداء ومراحل التقويم"
   }
  },
@@ -47,7 +47,7 @@ const CH9_POOL = [
   "answerIndex": 3,
   "explanation": "التقييم بيقوم على الرأي الشخصي وفي احتمال كبير للتحيز — لهيك الخيار الرابع مو من الخصائص.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#features",
+   "url": "chapters/chapter-9-lesson.html#features", "page": 162,
    "label": "خصائص قياس وتقييم الأداء ومجالات استخدامه"
   }
  },
@@ -64,7 +64,7 @@ const CH9_POOL = [
   "answerIndex": 0,
   "explanation": "الترتيب: معدلات ← مراقبة ← تغذية عكسية ← قرارات ← خطط التطوير أخيرًا.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#criteria",
+   "url": "chapters/chapter-9-lesson.html#criteria", "page": 183,
    "label": "معايير الأداء ومراحل التقويم"
   }
  },
@@ -81,7 +81,7 @@ const CH9_POOL = [
   "answerIndex": 0,
   "explanation": "التاني والتالت على مستوى العاملين، والرابع على مستوى المديرين.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#goals",
+   "url": "chapters/chapter-9-lesson.html#goals", "page": 183,
    "label": "أهداف التقويم بثلاث مستويات"
   }
  },
@@ -92,7 +92,7 @@ const CH9_POOL = [
   "answer": false,
   "explanation": "خطأ — تحسين المحيط الاجتماعي هدف على مستوى المنظمة.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#goals",
+   "url": "chapters/chapter-9-lesson.html#goals", "page": 161,
    "label": "أهداف التقويم بثلاث مستويات"
   }
  },
@@ -103,7 +103,7 @@ const CH9_POOL = [
   "answer": false,
   "explanation": "خطأ — كل الموظفين بمختلف المستويات بيخضعوا للتقييم ليحسّوا بالعدالة.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#features",
+   "url": "chapters/chapter-9-lesson.html#features", "page": 162,
    "label": "خصائص قياس وتقييم الأداء ومجالات استخدامه"
   }
  },
@@ -114,7 +114,7 @@ const CH9_POOL = [
   "answer": false,
   "explanation": "خطأ — هي بالضبط الحالات اللي ما بيصلح فيها.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#raters",
+   "url": "chapters/chapter-9-lesson.html#raters", "page": 174,
    "label": "مين بيقوم بالتقويم؟"
   }
  },
@@ -125,7 +125,7 @@ const CH9_POOL = [
   "answer": false,
   "explanation": "خطأ — هاي مقاييس تقليدية. الحديثة: قوائم المراجعة والاختيار الإجباري.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#methods",
+   "url": "chapters/chapter-9-lesson.html#methods", "page": 165,
    "label": "طرق وأساليب قياس وتقويم الأداء"
   }
  },
@@ -142,7 +142,7 @@ const CH9_POOL = [
   "answerIndex": 3,
   "explanation": "كلها من دور HR بتقويم الأداء.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#results",
+   "url": "chapters/chapter-9-lesson.html#results", "page": 178,
    "label": "إعلان النتائج ودور HR وأخطاء التقييم"
   }
  }

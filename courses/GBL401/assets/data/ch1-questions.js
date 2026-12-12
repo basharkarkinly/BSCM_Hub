@@ -8,7 +8,7 @@ const CH1_POOL = [
   "answer": true,
   "explanation": "صح ✔️ — هي <b>تقريرية</b> لأنها بتقرر واقع بيتحقق دايماً إذا توفرت أسبابه بلا أي استثناء. أما قواعد السلوك اللي بيدرسها القانون فهي <b>تقويمية</b>.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#term",
+   "url": "chapters/chapter-1-lesson.html#term", "page": 7,
    "label": "مصطلح القانون وتعريفه"
   }
  },
@@ -19,7 +19,7 @@ const CH1_POOL = [
   "answer": false,
   "explanation": "خطأ — هاي قاعدة <b>تقويمية</b> لأنها بتقوّم سلوك الأفراد. التقريرية هي قوانين الطبيعة (الجاذبية، نيوتن).",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#term",
+   "url": "chapters/chapter-1-lesson.html#term", "page": 7,
    "label": "مصطلح القانون وتعريفه"
   }
  },
@@ -36,7 +36,7 @@ const CH1_POOL = [
   "answerIndex": 0,
   "explanation": "الجواب: <b>مجموعة القواعد المنظمة لسلوك الأفراد ... ولو بالقوة</b>. الأحكام القضائية وآراء الفقهاء والعادات مو هي تعريف القانون.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#term",
+   "url": "chapters/chapter-1-lesson.html#term", "page": 8,
    "label": "مصطلح القانون وتعريفه"
   }
  },
@@ -47,7 +47,7 @@ const CH1_POOL = [
   "answer": true,
   "explanation": "صح ✔️ — وكمان ممكن يُقصد فيها معنى خاص: مجموعة قواعد تضعها السلطة التشريعية لتنظيم أمر معين (قانون تنظيم مهنة المحاماة).",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#term",
+   "url": "chapters/chapter-1-lesson.html#term", "page": 8,
    "label": "مصطلح القانون وتعريفه"
   }
  },
@@ -64,7 +64,7 @@ const CH1_POOL = [
   "answerIndex": 0,
   "explanation": "الجواب: <b>خطاب موجه إلى الأشخاص في صيغة عامة له قوة الإلزام</b> — وهاد التعريف بيطلع منه الخصائص التلاتة مباشرة.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#rule",
+   "url": "chapters/chapter-1-lesson.html#rule", "page": 8,
    "label": "القاعدة القانونية وخصائصها"
   }
  },
@@ -81,7 +81,7 @@ const CH1_POOL = [
   "answerIndex": 0,
   "explanation": "الجواب: <b>خطاب موجه إلى الأشخاص</b>. القاعدة <b>عامة</b> (مو خاصة) و<b>ملزمة</b>، فخيار «جميع ما سبق» غلط. (سؤال من أسئلة الفصل بالمقرر)",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#rule",
+   "url": "chapters/chapter-1-lesson.html#rule", "page": 9,
    "label": "القاعدة القانونية وخصائصها"
   }
  },
@@ -98,7 +98,7 @@ const CH1_POOL = [
   "answerIndex": 0,
   "explanation": "الجواب: <b>خطاب موجه للأشخاص، عامة ومجردة، ملزمة</b>. انتبه: مو شرط تكون مكتوبة (العرف قاعدة غير مكتوبة).",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#rule",
+   "url": "chapters/chapter-1-lesson.html#rule", "page": 9,
    "label": "القاعدة القانونية وخصائصها"
   }
  },
@@ -109,7 +109,7 @@ const CH1_POOL = [
   "answer": false,
   "explanation": "خطأ — الحكم <b>مو</b> قاعدة قانونية لأنه ما فيه صفة <b>التجريد والعموم</b>: بيخص شخص معين بالذات (هالسائق). (سؤال من أسئلة الفصل بالمقرر)",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#rule",
+   "url": "chapters/chapter-1-lesson.html#rule", "page": 11,
    "label": "القاعدة القانونية وخصائصها"
   }
  },
@@ -120,7 +120,7 @@ const CH1_POOL = [
   "answer": true,
   "explanation": "صح ✔️ — بيخص شخص معين بالذات وواقعة معينة، فهو مو قاعدة عامة ومجردة.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#rule",
+   "url": "chapters/chapter-1-lesson.html#rule", "page": 11,
    "label": "القاعدة القانونية وخصائصها"
   }
  },
@@ -131,7 +131,7 @@ const CH1_POOL = [
   "answer": true,
   "explanation": "صح ✔️ — متل قواعد تنظيم مهنة الهندسة أو المحاماة: بتنطبق على فئة، بس ما بتسمّي حدا بالاسم، فبتضل عامة ومجردة.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#rule",
+   "url": "chapters/chapter-1-lesson.html#rule", "page": 11,
    "label": "القاعدة القانونية وخصائصها"
   }
  },
@@ -142,7 +142,7 @@ const CH1_POOL = [
   "answer": false,
   "explanation": "خطأ — بتضل قواعد قانونية عامة ومجردة، لأنها ما بتحدد الأشخاص بأسمائهم بل <b>بصفتهم</b> (كل محامٍ).",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#rule",
+   "url": "chapters/chapter-1-lesson.html#rule", "page": 11,
    "label": "القاعدة القانونية وخصائصها"
   }
  },
@@ -159,7 +159,7 @@ const CH1_POOL = [
   "answerIndex": 2,
   "explanation": "الجواب: <b>مباشر — إباحة</b>: «يجوز» يعني التخيير بين الفعل والترك؛ الوكيل حر يتنازل أو لا.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#rule",
+   "url": "chapters/chapter-1-lesson.html#rule", "page": 10,
    "label": "القاعدة القانونية وخصائصها"
   }
  },
@@ -176,7 +176,7 @@ const CH1_POOL = [
   "answerIndex": 0,
   "explanation": "الجواب: <b>أمر</b> — القاعدة بتأمر البائع بالتسليم. (النهي = «لا يجوز»، الإباحة = «يجوز»)",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#rule",
+   "url": "chapters/chapter-1-lesson.html#rule", "page": 9,
    "label": "القاعدة القانونية وخصائصها"
   }
  },
@@ -193,7 +193,7 @@ const CH1_POOL = [
   "answerIndex": 1,
   "explanation": "الجواب: <b>نهي</b> — حظرت على المحامين فعل معين («لا يجوز»).",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#rule",
+   "url": "chapters/chapter-1-lesson.html#rule", "page": 9,
    "label": "القاعدة القانونية وخصائصها"
   }
  },
@@ -210,7 +210,7 @@ const CH1_POOL = [
   "answerIndex": 2,
   "explanation": "الجواب: <b>غير مباشر (تهديدي)</b> — ما قالت «لا تقتل»، بل هددت بالعقوبة لمن يقتل، وهاد أسلوب منتشر بقانون العقوبات.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#rule",
+   "url": "chapters/chapter-1-lesson.html#rule", "page": 10,
    "label": "القاعدة القانونية وخصائصها"
   }
  },
@@ -221,7 +221,7 @@ const CH1_POOL = [
   "answer": false,
   "explanation": "خطأ — بغالب الأحوال الناس بيتبعوا القانون <b>من تلقاء أنفسهم</b> لأنهم حاسين إنو احترامه ضروري لبقاء المجتمع. الجزاء عنصر لازم بالقاعدة بس مو هو الدافع دايماً.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#sanction",
+   "url": "chapters/chapter-1-lesson.html#sanction", "page": 11,
    "label": "عنصر الجزاء: المؤيد الجزائي والمدني"
   }
  },
@@ -232,7 +232,7 @@ const CH1_POOL = [
   "answer": true,
   "explanation": "صح ✔️ — القاعدة القانونية مؤيدة من الدولة، ومخالفها بيُجبر على احترامها بالقوة عند الاقتضاء.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#sanction",
+   "url": "chapters/chapter-1-lesson.html#sanction", "page": 11,
    "label": "عنصر الجزاء: المؤيد الجزائي والمدني"
   }
  },
@@ -249,7 +249,7 @@ const CH1_POOL = [
   "answerIndex": 0,
   "explanation": "الجواب: <b>يوقع على المخالف بهدف الردع والزجر</b>. جبر الضرر وإبطال التصرف من صور <b>المؤيد المدني</b>.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#sanction",
+   "url": "chapters/chapter-1-lesson.html#sanction", "page": 12,
    "label": "عنصر الجزاء: المؤيد الجزائي والمدني"
   }
  },
@@ -266,7 +266,7 @@ const CH1_POOL = [
   "answerIndex": 2,
   "explanation": "الجواب: <b>ماله (الغرامة) وحريته (السجن) وحياته (الإعدام)</b>.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#sanction",
+   "url": "chapters/chapter-1-lesson.html#sanction", "page": 12,
    "label": "عنصر الجزاء: المؤيد الجزائي والمدني"
   }
  },
@@ -283,7 +283,7 @@ const CH1_POOL = [
   "answerIndex": 1,
   "explanation": "الجواب: <b>جبر الضرر وإصلاحه</b> وإعادة الأمور لما كانت عليه قدر الإمكان. الردع والسجن من المؤيد الجزائي.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#sanction",
+   "url": "chapters/chapter-1-lesson.html#sanction", "page": 12,
    "label": "عنصر الجزاء: المؤيد الجزائي والمدني"
   }
  },
@@ -300,7 +300,7 @@ const CH1_POOL = [
   "answerIndex": 3,
   "explanation": "الجواب: <b>جميع ما سبق</b> — التنفيذ العيني (إجبار البائع على التسليم)، التعويض إذا تعذر التنفيذ أو صار ضرر، وإبطال العقد المبرم تحت غلط أو تدليس أو إكراه.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#sanction",
+   "url": "chapters/chapter-1-lesson.html#sanction", "page": 12,
    "label": "عنصر الجزاء: المؤيد الجزائي والمدني"
   }
  },
@@ -311,7 +311,7 @@ const CH1_POOL = [
   "answer": true,
   "explanation": "صح ✔️ — مثال المقرر: سائق مسرع صدم شخص وتوفي ← حبس (جزائي) + تعويض لأولاد المتوفى (مدني).",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#sanction",
+   "url": "chapters/chapter-1-lesson.html#sanction", "page": 12,
    "label": "عنصر الجزاء: المؤيد الجزائي والمدني"
   }
  },
@@ -322,7 +322,7 @@ const CH1_POOL = [
   "answer": false,
   "explanation": "خطأ — شدة العقوبة بتختلف حسب <b>نوع الجريمة</b>: جناية أو جنحة أو مخالفة.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#sanction",
+   "url": "chapters/chapter-1-lesson.html#sanction", "page": 12,
    "label": "عنصر الجزاء: المؤيد الجزائي والمدني"
   }
  },
@@ -339,7 +339,7 @@ const CH1_POOL = [
   "answerIndex": 1,
   "explanation": "الجواب: <b>مؤيد مدني</b> — إبطال التصرف القانوني من صور المؤيد المدني لأن العقد ما حقق شروطه القانونية.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#sanction",
+   "url": "chapters/chapter-1-lesson.html#sanction", "page": 12,
    "label": "عنصر الجزاء: المؤيد الجزائي والمدني"
   }
  },
@@ -356,7 +356,7 @@ const CH1_POOL = [
   "answerIndex": 0,
   "explanation": "الجواب: <b>القاعدة الآمرة</b>. التكميلية بالعكس: بيجوز الاتفاق على خلافها.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#types",
+   "url": "chapters/chapter-1-lesson.html#types", "page": 13,
    "label": "القاعدة الآمرة والقاعدة التكميلية"
   }
  },
@@ -373,7 +373,7 @@ const CH1_POOL = [
   "answerIndex": 0,
   "explanation": "الجواب: <b>يجوز للأفراد استبعاد حكمها والاتفاق على خلافها</b> لأنها ما بتتعلق بكيان المجتمع ومقوماته.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#types",
+   "url": "chapters/chapter-1-lesson.html#types", "page": 13,
    "label": "القاعدة الآمرة والقاعدة التكميلية"
   }
  },
@@ -384,7 +384,7 @@ const CH1_POOL = [
   "answer": false,
   "explanation": "خطأ — هاد تعريف <b>القاعدة التكميلية</b>. الآمرة ما بيجوز الاتفاق على مخالفتها لأنها متعلقة بكيان المجتمع.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#types",
+   "url": "chapters/chapter-1-lesson.html#types", "page": 13,
    "label": "القاعدة الآمرة والقاعدة التكميلية"
   }
  },
@@ -395,7 +395,7 @@ const CH1_POOL = [
   "answer": true,
   "explanation": "صح ✔️ — وهاد الفرق الأساسي بينها وبين الآمرة.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#types",
+   "url": "chapters/chapter-1-lesson.html#types", "page": 13,
    "label": "القاعدة الآمرة والقاعدة التكميلية"
   }
  },
@@ -412,7 +412,7 @@ const CH1_POOL = [
   "answerIndex": 0,
   "explanation": "الجواب: <b>القانون الشكلي أو الإجرائي</b> متل أصول المحاكمات. المدني والتجاري قوانين <b>موضوعية</b> بتحدد الحقوق والواجبات.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#branches",
+   "url": "chapters/chapter-1-lesson.html#branches", "page": 14,
    "label": "أقسام القانون وفروعه"
   }
  },
@@ -423,7 +423,7 @@ const CH1_POOL = [
   "answer": true,
   "explanation": "صح ✔️ — والقانون الخاص بينظم علاقة الفرد بغيره أو بالدولة <b>لما تتخلى عن صفة السيادة</b>.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#branches",
+   "url": "chapters/chapter-1-lesson.html#branches", "page": 14,
    "label": "أقسام القانون وفروعه"
   }
  },
@@ -434,7 +434,7 @@ const CH1_POOL = [
   "answer": false,
   "explanation": "خطأ — لما الدولة بتتخلى عن صفة السيادة بتعاملها، العلاقة بتخضع <b>للقانون الخاص</b>.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#branches",
+   "url": "chapters/chapter-1-lesson.html#branches", "page": 14,
    "label": "أقسام القانون وفروعه"
   }
  },
@@ -451,7 +451,7 @@ const CH1_POOL = [
   "answerIndex": 0,
   "explanation": "الجواب: <b>الدولي العام، الدستوري، الإداري</b>. المدني والتجاري من فروع القانون <b>الخاص</b>.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#branches",
+   "url": "chapters/chapter-1-lesson.html#branches", "page": 14,
    "label": "أقسام القانون وفروعه"
   }
  },
@@ -468,7 +468,7 @@ const CH1_POOL = [
   "answerIndex": 3,
   "explanation": "الجواب: <b>القانون المدني</b> — هو من أهم فروع القانون الخاص.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#branches",
+   "url": "chapters/chapter-1-lesson.html#branches", "page": 15,
    "label": "أقسام القانون وفروعه"
   }
  },
@@ -485,7 +485,7 @@ const CH1_POOL = [
   "answerIndex": 1,
   "explanation": "الجواب: <b>القانون الجزائي</b>. (سؤال من أسئلة الفصل بالمقرر)",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#branches",
+   "url": "chapters/chapter-1-lesson.html#branches", "page": 14,
    "label": "أقسام القانون وفروعه"
   }
  },
@@ -502,7 +502,7 @@ const CH1_POOL = [
   "answerIndex": 1,
   "explanation": "الجواب: <b>الدستوري</b>. الإداري = علاقة السلطة التنفيذية بالعاملين لديها أو بالأفراد، والدولي العام = علاقة الدولة بغيرها من الدول والمؤسسات الدولية.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#branches",
+   "url": "chapters/chapter-1-lesson.html#branches", "page": 14,
    "label": "أقسام القانون وفروعه"
   }
  },
@@ -519,7 +519,7 @@ const CH1_POOL = [
   "answerIndex": 0,
   "explanation": "الجواب: <b>القانون الإداري</b>.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#branches",
+   "url": "chapters/chapter-1-lesson.html#branches", "page": 14,
    "label": "أقسام القانون وفروعه"
   }
  },
@@ -530,7 +530,7 @@ const CH1_POOL = [
   "answer": true,
   "explanation": "صح ✔️ — أما قانون التجارة فبيهتم بتنظيم <b>الأعمال التجارية والتجار</b> تحديداً.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#branches",
+   "url": "chapters/chapter-1-lesson.html#branches", "page": 15,
    "label": "أقسام القانون وفروعه"
   }
  },
@@ -547,7 +547,7 @@ const CH1_POOL = [
   "answerIndex": 3,
   "explanation": "الجواب: <b>جميع ما سبق</b> — تشريعات مالية، وجزائية، واتفاقيات دولية.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#branches",
+   "url": "chapters/chapter-1-lesson.html#branches", "page": 15,
    "label": "أقسام القانون وفروعه"
   }
  },
@@ -558,7 +558,7 @@ const CH1_POOL = [
   "answer": true,
   "explanation": "صح ✔️ — السرعة (كثرة الصفقات وتقلب الأسعار وتلف البضائع) والائتمان (معظم الصفقات بأجل). (سؤال من أسئلة الفصل بالمقرر)",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#why",
+   "url": "chapters/chapter-1-lesson.html#why", "page": 16,
    "label": "لماذا قانون تجاري جنب القانون المدني؟"
   }
  },
@@ -569,7 +569,7 @@ const CH1_POOL = [
   "answer": false,
   "explanation": "خطأ — السببان هما <b>السرعة والائتمان</b>.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#why",
+   "url": "chapters/chapter-1-lesson.html#why", "page": 16,
    "label": "لماذا قانون تجاري جنب القانون المدني؟"
   }
  },
@@ -586,7 +586,7 @@ const CH1_POOL = [
   "answerIndex": 3,
   "explanation": "الجواب: <b>جميع ما سبق</b> — هي التلات ضمانات اللي ذكرها المقرر.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#why",
+   "url": "chapters/chapter-1-lesson.html#why", "page": 17,
    "label": "لماذا قانون تجاري جنب القانون المدني؟"
   }
  },
@@ -597,7 +597,7 @@ const CH1_POOL = [
   "answer": true,
   "explanation": "صح ✔️ — وهاي من ضمانات دعم <b>الائتمان</b>.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#why",
+   "url": "chapters/chapter-1-lesson.html#why", "page": 17,
    "label": "لماذا قانون تجاري جنب القانون المدني؟"
   }
  },
@@ -608,7 +608,7 @@ const CH1_POOL = [
   "answer": true,
   "explanation": "صح ✔️ — بس تطبيقه بيكون <b>بنسبة اتفاقه</b> مع المبادئ المختصة بقانون التجارة والعرف التجاري.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#why",
+   "url": "chapters/chapter-1-lesson.html#why", "page": 16,
    "label": "لماذا قانون تجاري جنب القانون المدني؟"
   }
  },
@@ -625,7 +625,7 @@ const CH1_POOL = [
   "answerIndex": 0,
   "explanation": "الجواب: <b>قانون التجارة</b> — النص التشريعي الرئيس الأول بالمواد التجارية.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#sources",
+   "url": "chapters/chapter-1-lesson.html#sources", "page": 17,
    "label": "مصادر القانون التجاري"
   }
  },
@@ -642,7 +642,7 @@ const CH1_POOL = [
   "answerIndex": 0,
   "explanation": "الجواب: <b>القانون رقم 33 تاريخ 9/12/2007</b>، وبلّش العمل فيه من <b>1/4/2008</b>.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#sources",
+   "url": "chapters/chapter-1-lesson.html#sources", "page": 17,
    "label": "مصادر القانون التجاري"
   }
  },
@@ -659,7 +659,7 @@ const CH1_POOL = [
   "answerIndex": 2,
   "explanation": "الجواب: <b>أربعة كتب</b>: (1) التجارة والتجار والمتجر (2) العقود التجارية (3) الأسناد التجارية (4) الصلح الواقي والإفلاس.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#sources",
+   "url": "chapters/chapter-1-lesson.html#sources", "page": 17,
    "label": "مصادر القانون التجاري"
   }
  },
@@ -670,7 +670,7 @@ const CH1_POOL = [
   "answer": true,
   "explanation": "صح ✔️ — وهو مصدر أساسي بيجي بالأهمية <b>بعد التشريع</b>. (سؤال من أسئلة الفصل بالمقرر)",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#sources",
+   "url": "chapters/chapter-1-lesson.html#sources", "page": 18,
    "label": "مصادر القانون التجاري"
   }
  },
@@ -681,7 +681,7 @@ const CH1_POOL = [
   "answer": false,
   "explanation": "خطأ — هاد وصف <b>العرف</b>. العادة بيتواتر اتباعها بدون اعتقاد بإلزاميتها، وبيجوز للأطراف الخروج عليها بنص صريح بالعقد (لهيك بتنسمى العادة الاتفاقية).",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#sources",
+   "url": "chapters/chapter-1-lesson.html#sources", "page": 19,
    "label": "مصادر القانون التجاري"
   }
  },
@@ -692,7 +692,7 @@ const CH1_POOL = [
   "answer": true,
   "explanation": "صح ✔️ — حسب قانون التجارة السوري.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#sources",
+   "url": "chapters/chapter-1-lesson.html#sources", "page": 19,
    "label": "مصادر القانون التجاري"
   }
  },
@@ -709,7 +709,7 @@ const CH1_POOL = [
   "answerIndex": 3,
   "explanation": "الجواب: <b>جميع ما سبق</b> — البيوع البحرية والعمليات المصرفية (الحسابات الجارية والاعتمادات المستندية).",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#sources",
+   "url": "chapters/chapter-1-lesson.html#sources", "page": 18,
    "label": "مصادر القانون التجاري"
   }
  },
@@ -720,7 +720,7 @@ const CH1_POOL = [
   "answer": true,
   "explanation": "صح ✔️ — هاد نص قانون التجارة السوري عن <b>الاجتهاد القضائي</b>.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#sources",
+   "url": "chapters/chapter-1-lesson.html#sources", "page": 19,
    "label": "مصادر القانون التجاري"
   }
  },
@@ -731,7 +731,7 @@ const CH1_POOL = [
   "answer": false,
   "explanation": "خطأ — الفقه <b>مصدر غير رسمي</b>، والقاضي مو ملزم بآراء الفقهاء بس فيه يستعين فيها ويسترشد.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#sources",
+   "url": "chapters/chapter-1-lesson.html#sources", "page": 19,
    "label": "مصادر القانون التجاري"
   }
  },
@@ -742,7 +742,7 @@ const CH1_POOL = [
   "answer": false,
   "explanation": "خطأ — الفقه من المصادر <b>غير الرسمية</b>. الشق التاني صح (القاضي مو ملزم)، بس الجملة كلها غلط بسبب «الرسمية».",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#sources",
+   "url": "chapters/chapter-1-lesson.html#sources", "page": 20,
    "label": "مصادر القانون التجاري"
   }
  },
@@ -759,7 +759,7 @@ const CH1_POOL = [
   "answerIndex": 0,
   "explanation": "الجواب: <b>الفقه</b>. الاجتهاد القضائي = ما استقرت عليه أحكام المحاكم.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#sources",
+   "url": "chapters/chapter-1-lesson.html#sources", "page": 19,
    "label": "مصادر القانون التجاري"
   }
  },
@@ -770,7 +770,7 @@ const CH1_POOL = [
   "answer": true,
   "explanation": "صح ✔️",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#sources",
+   "url": "chapters/chapter-1-lesson.html#sources", "page": 20,
    "label": "مصادر القانون التجاري"
   }
  },
@@ -781,7 +781,7 @@ const CH1_POOL = [
   "answer": true,
   "explanation": "صح ✔️ — قانون التجارة حسبها «قانون التجار» حصراً، فما بيطبق على غيرهم حتى لو قاموا بأعمال مماثلة بشكل عرضي.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#theories",
+   "url": "chapters/chapter-1-lesson.html#theories", "page": 20,
    "label": "النظرية الشخصية والنظرية الموضوعية"
   }
  },
@@ -792,7 +792,7 @@ const CH1_POOL = [
   "answer": true,
   "explanation": "صح ✔️ — معيارها <b>مادي بحت</b>: العمل التجاري نفسه، مو صفة الشخص.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#theories",
+   "url": "chapters/chapter-1-lesson.html#theories", "page": 21,
    "label": "النظرية الشخصية والنظرية الموضوعية"
   }
  },
@@ -803,7 +803,7 @@ const CH1_POOL = [
   "answer": false,
   "explanation": "خطأ — النظرية الشخصية ما بتطبق إلا على <b>التجار</b>، وهاد الشخص بيمارس العمل بشكل عرضي بدون احتراف.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#theories",
+   "url": "chapters/chapter-1-lesson.html#theories", "page": 20,
    "label": "النظرية الشخصية والنظرية الموضوعية"
   }
  },
@@ -820,7 +820,7 @@ const CH1_POOL = [
   "answerIndex": 1,
   "explanation": "الجواب: <b>الموضوعية</b> — لأنها بتطبق على كل عمل تجاري أياً كان فاعله، تاجر أو غير تاجر.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#theories",
+   "url": "chapters/chapter-1-lesson.html#theories", "page": 21,
    "label": "النظرية الشخصية والنظرية الموضوعية"
   }
  },
@@ -837,7 +837,7 @@ const CH1_POOL = [
   "answerIndex": 2,
   "explanation": "الجواب: <b>تبنى النظريتين</b> — اعتمد على العمل التجاري بكثير من أحكامه، وطبّق كمان قواعد كتيرة على التجار.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#theories",
+   "url": "chapters/chapter-1-lesson.html#theories", "page": 21,
    "label": "النظرية الشخصية والنظرية الموضوعية"
   }
  }

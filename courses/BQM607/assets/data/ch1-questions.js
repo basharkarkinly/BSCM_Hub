@@ -13,7 +13,7 @@ const CH1_POOL = [
   "answerIndex": 2,
   "explanation": "بالمشروع بيشارك <b>عدد من أقسام</b> المنظمة، مو قسم واحد. الباقي كلّو من خصائص المشروع.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#definition",
+   "url": "chapters/chapter-1-lesson.html#definition", "page": 37,
    "label": "تعريف المشروع وخصائصه"
   }
  },
@@ -30,7 +30,7 @@ const CH1_POOL = [
   "answerIndex": 1,
   "explanation": "فريق المشروع <b>متنوّع</b> (من عدة أقسام)، مو متجانس.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#definition",
+   "url": "chapters/chapter-1-lesson.html#definition", "page": 37,
    "label": "تعريف المشروع وخصائصه"
   }
  },
@@ -47,7 +47,7 @@ const CH1_POOL = [
   "answerIndex": 0,
   "explanation": "«الأهمية الأولى على مستوى المنظمة» مو من خصائص المشروع. المشروع مؤقت، وعمل غير مألوف، وكتير بيتنفّذ كوسيلة ضمن خطة أشمل للمؤسسة.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#definition",
+   "url": "chapters/chapter-1-lesson.html#definition", "page": 37,
    "label": "تعريف المشروع وخصائصه"
   }
  },
@@ -64,7 +64,7 @@ const CH1_POOL = [
   "answerIndex": 3,
   "explanation": "المتحولات التلاتة: <b>الزمن والتكلفة والأداء</b>. العلاقة مع الزبون مو منها.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#triangle",
+   "url": "chapters/chapter-1-lesson.html#triangle", "page": 37,
    "label": "مفاضلة المثلث والقيود"
   }
  },
@@ -81,7 +81,7 @@ const CH1_POOL = [
   "answerIndex": 0,
   "explanation": "«زيادة التركيز على الزبائن» من <b>أسباب زيادة الاهتمام</b> بإدارة المشاريع، مو من فوائدها.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#benefits",
+   "url": "chapters/chapter-1-lesson.html#benefits", "page": 14,
    "label": "فوائد وتحديات إدارة المشاريع"
   }
  },
@@ -98,7 +98,7 @@ const CH1_POOL = [
   "answerIndex": 0,
   "explanation": "المسؤول عن العمليات القائمة والجارية هو <b>المدير الوظيفي</b>.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#manager",
+   "url": "chapters/chapter-1-lesson.html#manager", "page": 29,
    "label": "مدير المشروع"
   }
  },
@@ -115,7 +115,7 @@ const CH1_POOL = [
   "answerIndex": 1,
   "explanation": "إدارة المشاريع أسلوب إدارة بيركّز على النتائج، يعني <b>الإدارة بالأهداف</b>.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#importance",
+   "url": "chapters/chapter-1-lesson.html#importance", "page": 13,
    "label": "أهمية إدارة المشاريع"
   }
  },
@@ -132,7 +132,7 @@ const CH1_POOL = [
   "answerIndex": 0,
   "explanation": "حسب الكتاب: الزمن والتكلفة والجودة، وهي مترابطة: التغيير بواحد بيأثر عالباقي.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#importance",
+   "url": "chapters/chapter-1-lesson.html#importance", "page": 13,
    "label": "أهمية إدارة المشاريع"
   }
  },
@@ -149,7 +149,7 @@ const CH1_POOL = [
   "answerIndex": 0,
   "explanation": "الإدارة الجيدة للمشاريع بتتناول <b>الزمن والتكلفة والأداء</b>.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#triangle",
+   "url": "chapters/chapter-1-lesson.html#triangle", "page": 24,
    "label": "مفاضلة المثلث والقيود"
   }
  },
@@ -166,7 +166,7 @@ const CH1_POOL = [
   "answerIndex": 0,
   "explanation": "المخاطر = <b>مزيج احتمالية وقوع الحدث وتأثيره</b> على المشروع إذا وقع.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#triangle",
+   "url": "chapters/chapter-1-lesson.html#triangle", "page": 27,
    "label": "مفاضلة المثلث والقيود"
   }
  },
@@ -183,7 +183,7 @@ const CH1_POOL = [
   "answerIndex": 0,
   "explanation": "الجودة = مجموعة <b>المقاييس والمعايير</b> اللي لازم تنسلّم النواتج حسبها.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#triangle",
+   "url": "chapters/chapter-1-lesson.html#triangle", "page": 27,
    "label": "مفاضلة المثلث والقيود"
   }
  },
@@ -200,7 +200,7 @@ const CH1_POOL = [
   "answerIndex": 1,
   "explanation": "القيود التلاتة: <b>النطاق والزمن والتكاليف</b>. رضى الزبون مو منها.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#triangle",
+   "url": "chapters/chapter-1-lesson.html#triangle", "page": 24,
    "label": "مفاضلة المثلث والقيود"
   }
  },
@@ -217,7 +217,7 @@ const CH1_POOL = [
   "answerIndex": 3,
   "explanation": "الكتاب بيذكر التلاتة سوا.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#is-project",
+   "url": "chapters/chapter-1-lesson.html#is-project", "page": 19,
    "label": "كيف بتعرف إنو هاد مشروع؟"
   }
  },
@@ -234,7 +234,7 @@ const CH1_POOL = [
   "answerIndex": 1,
   "explanation": "الدليل الحقيقي هو إنو المديرين <b>ما بيعتمدوا</b> على أفضل الممارسات. الاعتماد عليها شي منيح، مو دليل خطر.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#success",
+   "url": "chapters/chapter-1-lesson.html#success", "page": 21,
    "label": "نجاح وفشل المشروع"
   }
  },
@@ -245,7 +245,7 @@ const CH1_POOL = [
   "answer": true,
   "explanation": "هاد تعريف PMI حرفياً.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#definition",
+   "url": "chapters/chapter-1-lesson.html#definition", "page": 16,
    "label": "تعريف المشروع وخصائصه"
   }
  },
@@ -256,7 +256,7 @@ const CH1_POOL = [
   "answer": false,
   "explanation": "مؤقت يعني <b>إلو بداية ونهاية محددتين</b>، مو قصير. المشاريع مدتها من أسابيع لأكتر من خمس سنين.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#definition",
+   "url": "chapters/chapter-1-lesson.html#definition", "page": 17,
    "label": "تعريف المشروع وخصائصه"
   }
  },
@@ -267,7 +267,7 @@ const CH1_POOL = [
   "answer": true,
   "explanation": "هيك عرّفها الكتاب.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#definition",
+   "url": "chapters/chapter-1-lesson.html#definition", "page": 17,
    "label": "تعريف المشروع وخصائصه"
   }
  },
@@ -284,7 +284,7 @@ const CH1_POOL = [
   "answerIndex": 3,
   "explanation": "التكرار بنفس النتائج صفة <b>العمليات التشغيلية</b>. المشروع بينتهي بتحقيق أهدافه، أو باستحالتها، أو بانتفاء الحاجة إلو.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#definition",
+   "url": "chapters/chapter-1-lesson.html#definition", "page": 17,
    "label": "تعريف المشروع وخصائصه"
   }
  },
@@ -295,7 +295,7 @@ const CH1_POOL = [
   "answer": true,
   "explanation": "الكتاب: «يمكن أن ينفذها شخص واحد أو حتى آلاف الأشخاص».",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#definition",
+   "url": "chapters/chapter-1-lesson.html#definition", "page": 17,
    "label": "تعريف المشروع وخصائصه"
   }
  },
@@ -306,7 +306,7 @@ const CH1_POOL = [
   "answer": false,
   "explanation": "المشاريع بتتنفّذ <b>بكل مستويات المؤسسة</b>.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#definition",
+   "url": "chapters/chapter-1-lesson.html#definition", "page": 17,
    "label": "تعريف المشروع وخصائصه"
   }
  },
@@ -323,7 +323,7 @@ const CH1_POOL = [
   "answerIndex": 1,
   "explanation": "من بضعة أسابيع لأكتر من خمس سنين.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#definition",
+   "url": "chapters/chapter-1-lesson.html#definition", "page": 17,
    "label": "تعريف المشروع وخصائصه"
   }
  },
@@ -334,7 +334,7 @@ const CH1_POOL = [
   "answer": true,
   "explanation": "صح، مو شرط يكون بقسم واحد ولا بمؤسسة وحدة.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#definition",
+   "url": "chapters/chapter-1-lesson.html#definition", "page": 17,
    "label": "تعريف المشروع وخصائصه"
   }
  },
@@ -351,7 +351,7 @@ const CH1_POOL = [
   "answerIndex": 1,
   "explanation": "مثال الكتاب: <b>تصميم</b> كل موديل جديد مشروع فريد، أما <b>التجميع</b> فعملية تشغيلية متكررة.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#operations",
+   "url": "chapters/chapter-1-lesson.html#operations", "page": 18,
    "label": "مشروع ولا عملية تشغيلية؟"
   }
  },
@@ -362,7 +362,7 @@ const CH1_POOL = [
   "answer": true,
   "explanation": "هاد جوهر الفرق.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#operations",
+   "url": "chapters/chapter-1-lesson.html#operations", "page": 18,
    "label": "مشروع ولا عملية تشغيلية؟"
   }
  },
@@ -379,7 +379,7 @@ const CH1_POOL = [
   "answerIndex": 1,
   "explanation": "العمليات غرضها <b>الحفاظ على عمل المنظمة</b>، والمشروع غرضه تحقيق أهدافه.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#operations",
+   "url": "chapters/chapter-1-lesson.html#operations", "page": 18,
    "label": "مشروع ولا عملية تشغيلية؟"
   }
  },
@@ -395,7 +395,7 @@ const CH1_POOL = [
   ],
   "explanation": "العمليات ما إلها تاريخ انتهاء، بعكس المشروع.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#operations",
+   "url": "chapters/chapter-1-lesson.html#operations", "page": 18,
    "label": "مشروع ولا عملية تشغيلية؟"
   }
  },
@@ -406,7 +406,7 @@ const CH1_POOL = [
   "answer": true,
   "explanation": "صح، الفرادة ممكن تكون بالطريقة مو بالخدمة نفسها.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#is-project",
+   "url": "chapters/chapter-1-lesson.html#is-project", "page": 19,
    "label": "كيف بتعرف إنو هاد مشروع؟"
   }
  },
@@ -423,7 +423,7 @@ const CH1_POOL = [
   "answerIndex": 1,
   "explanation": "التوقعات بتنكتب <b>متطلبات</b> وقت التخطيط، وبالآخر منقارنها بالمنتج النهائي.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#is-project",
+   "url": "chapters/chapter-1-lesson.html#is-project", "page": 20,
    "label": "كيف بتعرف إنو هاد مشروع؟"
   }
  },
@@ -440,7 +440,7 @@ const CH1_POOL = [
   "answerIndex": 3,
   "explanation": "الخمسة: ضغط دورة حياة المنتج، الانفجار المعرفي، استدامة الأعمال، تقليص حجم الشركات، زيادة التركيز على الزبائن.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#interest",
+   "url": "chapters/chapter-1-lesson.html#interest", "page": 14,
    "label": "ليش الاهتمام عم يزيد"
   }
  },
@@ -451,7 +451,7 @@ const CH1_POOL = [
   "answer": true,
   "explanation": "صح. بس انتبه: مو من <b>فوائدها</b>.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#interest",
+   "url": "chapters/chapter-1-lesson.html#interest", "page": 14,
    "label": "ليش الاهتمام عم يزيد"
   }
  },
@@ -462,7 +462,7 @@ const CH1_POOL = [
   "answer": false,
   "explanation": "هاد <b>سبب</b> لزيادة الاهتمام بإدارة المشاريع، مو فائدة.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#interest",
+   "url": "chapters/chapter-1-lesson.html#interest", "page": 14,
    "label": "ليش الاهتمام عم يزيد"
   }
  },
@@ -479,7 +479,7 @@ const CH1_POOL = [
   "answerIndex": 3,
   "explanation": "كلهن من الفوائد اللي بيعدّها الكتاب.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#benefits",
+   "url": "chapters/chapter-1-lesson.html#benefits", "page": 12,
    "label": "فوائد وتحديات إدارة المشاريع"
   }
  },
@@ -496,7 +496,7 @@ const CH1_POOL = [
   "answerIndex": 1,
   "explanation": "الأوامر المتضاربة <b>تحدّي</b>. الباقي فوائد.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#benefits",
+   "url": "chapters/chapter-1-lesson.html#benefits", "page": 16,
    "label": "فوائد وتحديات إدارة المشاريع"
   }
  },
@@ -507,7 +507,7 @@ const CH1_POOL = [
   "answer": true,
   "explanation": "صح، من التحديات المتعلقة بالعاملين.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#benefits",
+   "url": "chapters/chapter-1-lesson.html#benefits", "page": 16,
    "label": "فوائد وتحديات إدارة المشاريع"
   }
  },
@@ -518,7 +518,7 @@ const CH1_POOL = [
   "answer": true,
   "explanation": "صح، وبعدين انتشر لكل القطاعات.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#importance",
+   "url": "chapters/chapter-1-lesson.html#importance", "page": 14,
    "label": "أهمية إدارة المشاريع"
   }
  },
@@ -529,7 +529,7 @@ const CH1_POOL = [
   "answer": true,
   "explanation": "صح، الرواد الشباب بهالقطاع بيطلّعوا منتجات بشكل مستمر.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#importance",
+   "url": "chapters/chapter-1-lesson.html#importance", "page": 14,
    "label": "أهمية إدارة المشاريع"
   }
  },
@@ -540,7 +540,7 @@ const CH1_POOL = [
   "answer": true,
   "explanation": "وهاد من أسباب انتشارها: المنظمات لازم تتغيّر لتعيش.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#importance",
+   "url": "chapters/chapter-1-lesson.html#importance", "page": 12,
    "label": "أهمية إدارة المشاريع"
   }
  },
@@ -557,7 +557,7 @@ const CH1_POOL = [
   "answerIndex": 1,
   "explanation": "32% نجحت، 44% انسلّمت بمشاكل، 24% فشلت.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#success",
+   "url": "chapters/chapter-1-lesson.html#success", "page": 21,
    "label": "نجاح وفشل المشروع"
   }
  },
@@ -574,7 +574,7 @@ const CH1_POOL = [
   "answerIndex": 0,
   "explanation": "24% فشلت.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#success",
+   "url": "chapters/chapter-1-lesson.html#success", "page": 21,
    "label": "نجاح وفشل المشروع"
   }
  },
@@ -591,7 +591,7 @@ const CH1_POOL = [
   "answerIndex": 2,
   "explanation": "44%.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#success",
+   "url": "chapters/chapter-1-lesson.html#success", "page": 21,
    "label": "نجاح وفشل المشروع"
   }
  },
@@ -608,7 +608,7 @@ const CH1_POOL = [
   "answerIndex": 0,
   "explanation": "26% فشلت وتوقفت، و46% تجاوزت الموازنة وتأخرت.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#success",
+   "url": "chapters/chapter-1-lesson.html#success", "page": 20,
    "label": "نجاح وفشل المشروع"
   }
  },
@@ -619,7 +619,7 @@ const CH1_POOL = [
   "answer": true,
   "explanation": "وكل ما كانت المتطلبات موثّقة بدقة، زاد احتمال النجاح.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#success",
+   "url": "chapters/chapter-1-lesson.html#success", "page": 20,
    "label": "نجاح وفشل المشروع"
   }
  },
@@ -630,7 +630,7 @@ const CH1_POOL = [
   "answer": false,
   "explanation": "ما بيقضي عليها تماماً. قيمة الإدارة الجيدة إنو في <b>عمليات قياسية</b> للتعامل مع الطوارئ.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#success",
+   "url": "chapters/chapter-1-lesson.html#success", "page": 22,
    "label": "نجاح وفشل المشروع"
   }
  },
@@ -647,7 +647,7 @@ const CH1_POOL = [
   "answerIndex": 3,
   "explanation": "التلاتة من الدلائل العشرة.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#success",
+   "url": "chapters/chapter-1-lesson.html#success", "page": 21,
    "label": "نجاح وفشل المشروع"
   }
  },
@@ -664,7 +664,7 @@ const CH1_POOL = [
   "answerIndex": 1,
   "explanation": "هاد التعريف كامل.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#pm",
+   "url": "chapters/chapter-1-lesson.html#pm", "page": 22,
    "label": "شو هي إدارة المشاريع؟"
   }
  },
@@ -681,7 +681,7 @@ const CH1_POOL = [
   "answerIndex": 0,
   "explanation": "تعريف PMI.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#pm",
+   "url": "chapters/chapter-1-lesson.html#pm", "page": 22,
    "label": "شو هي إدارة المشاريع؟"
   }
  },
@@ -692,7 +692,7 @@ const CH1_POOL = [
   "answer": true,
   "explanation": "هاد مبدأ التدرّج بالمشروع.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#pm",
+   "url": "chapters/chapter-1-lesson.html#pm", "page": 22,
    "label": "شو هي إدارة المشاريع؟"
   }
  },
@@ -706,7 +706,7 @@ const CH1_POOL = [
   ],
   "explanation": "اسمها <b>الإدارة بالمشاريع</b>.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#pm",
+   "url": "chapters/chapter-1-lesson.html#pm", "page": 23,
    "label": "شو هي إدارة المشاريع؟"
   }
  },
@@ -717,7 +717,7 @@ const CH1_POOL = [
   "answer": false,
   "explanation": "الرؤوس: <b>الزمن والتكلفة والنطاق</b>، و<b>الجودة بالمركز</b> لأنها بتتقاطع مع التلاتة.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#triangle",
+   "url": "chapters/chapter-1-lesson.html#triangle", "page": 25,
    "label": "مفاضلة المثلث والقيود"
   }
  },
@@ -734,7 +734,7 @@ const CH1_POOL = [
   "answerIndex": 1,
   "explanation": "الرؤوس الأربعة: الزمن والتكلفة والنطاق والجودة، والمركز: <b>توقعات الزبون</b>.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#triangle",
+   "url": "chapters/chapter-1-lesson.html#triangle", "page": 25,
    "label": "مفاضلة المثلث والقيود"
   }
  },
@@ -745,7 +745,7 @@ const CH1_POOL = [
   "answer": true,
   "explanation": "هاد جوهر المفاضلة.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#triangle",
+   "url": "chapters/chapter-1-lesson.html#triangle", "page": 24,
    "label": "مفاضلة المثلث والقيود"
   }
  },
@@ -762,7 +762,7 @@ const CH1_POOL = [
   "answerIndex": 1,
   "explanation": "مثال الكتاب حرفياً.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#triangle",
+   "url": "chapters/chapter-1-lesson.html#triangle", "page": 28,
    "label": "مفاضلة المثلث والقيود"
   }
  },
@@ -779,7 +779,7 @@ const CH1_POOL = [
   "answerIndex": 0,
   "explanation": "الموارد المتاحة رح تاخد وقت أطول ← <b>نمدّد الجدول الزمني</b>.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#triangle",
+   "url": "chapters/chapter-1-lesson.html#triangle", "page": 28,
    "label": "مفاضلة المثلث والقيود"
   }
  },
@@ -796,7 +796,7 @@ const CH1_POOL = [
   "answerIndex": 1,
   "explanation": "الكتاب: «غالباً ما يكون الوقت هو القيد الأكثر مراقبةً».",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#triangle",
+   "url": "chapters/chapter-1-lesson.html#triangle", "page": 28,
    "label": "مفاضلة المثلث والقيود"
   }
  },
@@ -810,7 +810,7 @@ const CH1_POOL = [
   ],
   "explanation": "الكتاب: «النطاق هو سبب المشروع والغرض منه».",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#triangle",
+   "url": "chapters/chapter-1-lesson.html#triangle", "page": 27,
    "label": "مفاضلة المثلث والقيود"
   }
  },
@@ -821,7 +821,7 @@ const CH1_POOL = [
   "answer": true,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#triangle",
+   "url": "chapters/chapter-1-lesson.html#triangle", "page": 27,
    "label": "مفاضلة المثلث والقيود"
   }
  },
@@ -838,7 +838,7 @@ const CH1_POOL = [
   "answerIndex": 3,
   "explanation": "الموارد: أشخاص أو معدات أو مرافق أو تمويل أو أي شي لازم للأنشطة.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#triangle",
+   "url": "chapters/chapter-1-lesson.html#triangle", "page": 27,
    "label": "مفاضلة المثلث والقيود"
   }
  },
@@ -849,7 +849,7 @@ const CH1_POOL = [
   "answer": true,
   "explanation": "صح، ومعظم الفريق ولاؤو الأكبر لمديريه الوظيفيين.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#manager",
+   "url": "chapters/chapter-1-lesson.html#manager", "page": 29,
    "label": "مدير المشروع"
   }
  },
@@ -860,7 +860,7 @@ const CH1_POOL = [
   "answer": false,
   "explanation": "بالعكس: الأهم <b>الخبرة بإدارة المشاريع</b>، لأنو الفريق التقني بيدعمو بالنواحي التقنية.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#manager",
+   "url": "chapters/chapter-1-lesson.html#manager", "page": 29,
    "label": "مدير المشروع"
   }
  },
@@ -877,7 +877,7 @@ const CH1_POOL = [
   "answerIndex": 1,
   "explanation": "<b>المعايير</b> مو إلزامية، أما <b>اللوائح</b> فإلزامية متل القوانين.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#manager",
+   "url": "chapters/chapter-1-lesson.html#manager", "page": 30,
    "label": "مدير المشروع"
   }
  },
@@ -894,7 +894,7 @@ const CH1_POOL = [
   "answerIndex": 1,
   "explanation": "اللوائح = إلزامية.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#manager",
+   "url": "chapters/chapter-1-lesson.html#manager", "page": 30,
    "label": "مدير المشروع"
   }
  },
@@ -911,7 +911,7 @@ const CH1_POOL = [
   "answerIndex": 2,
   "explanation": "<b>العوامل المادية</b> (المناطق الزمنية والأمكنة) أسهل شي، والثقافية والدولية غالباً بتنساء أو بتنتجاهل.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#manager",
+   "url": "chapters/chapter-1-lesson.html#manager", "page": 31,
    "label": "مدير المشروع"
   }
  },
@@ -928,7 +928,7 @@ const CH1_POOL = [
   "answerIndex": 1,
   "explanation": "بأوروبا ومعظم العالم <b>2 آب</b>، وبأمريكا الشمالية 8 شباط. مشان هيك لازم الكل يتفق على تنسيق التاريخ.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#manager",
+   "url": "chapters/chapter-1-lesson.html#manager", "page": 32,
    "label": "مدير المشروع"
   }
  },
@@ -945,7 +945,7 @@ const CH1_POOL = [
   "answerIndex": 2,
   "explanation": "90% من وقتهم.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#skills",
+   "url": "chapters/chapter-1-lesson.html#skills", "page": 33,
    "label": "مهارات التعامل مع الآخرين"
   }
  },
@@ -962,7 +962,7 @@ const CH1_POOL = [
   "answerIndex": 0,
   "explanation": "«من يحتاج إلى أي معلومات ومتى» والتأكد إنها وصلت.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#skills",
+   "url": "chapters/chapter-1-lesson.html#skills", "page": 34,
    "label": "مهارات التعامل مع الآخرين"
   }
  },
@@ -979,7 +979,7 @@ const CH1_POOL = [
   "answerIndex": 2,
   "explanation": "الست: التواصل، التأثير، القيادة، التحفيز، التفاوض، حل المشكلات.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#skills",
+   "url": "chapters/chapter-1-lesson.html#skills", "page": 34,
    "label": "مهارات التعامل مع الآخرين"
   }
  },
@@ -996,7 +996,7 @@ const CH1_POOL = [
   "answerIndex": 0,
   "explanation": "هاد تعريف <b>القيادة</b>.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#skills",
+   "url": "chapters/chapter-1-lesson.html#skills", "page": 34,
    "label": "مهارات التعامل مع الآخرين"
   }
  },
@@ -1013,7 +1013,7 @@ const CH1_POOL = [
   "answerIndex": 0,
   "explanation": "<b>التأثير</b>: فهم التأثيرات غير المعلنة بالمنظمة.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#skills",
+   "url": "chapters/chapter-1-lesson.html#skills", "page": 34,
    "label": "مهارات التعامل مع الآخرين"
   }
  },
@@ -1024,7 +1024,7 @@ const CH1_POOL = [
   "answer": false,
   "explanation": "إذا عالجت الأعراض بس، المشكلة بتضل طول حياة المشروع، ويمكن تكبر. لازم تحليل <b>السبب الجذري</b>.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#skills",
+   "url": "chapters/chapter-1-lesson.html#skills", "page": 35,
    "label": "مهارات التعامل مع الآخرين"
   }
  },
@@ -1035,7 +1035,7 @@ const CH1_POOL = [
   "answer": true,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#skills",
+   "url": "chapters/chapter-1-lesson.html#skills", "page": 36,
    "label": "مهارات التعامل مع الآخرين"
   }
  },
@@ -1049,7 +1049,7 @@ const CH1_POOL = [
   ],
   "explanation": "حل المشكلات بيبلّش بتعريف المشكلة وفهم سببها.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#skills",
+   "url": "chapters/chapter-1-lesson.html#skills", "page": 35,
    "label": "مهارات التعامل مع الآخرين"
   }
  },
@@ -1060,7 +1060,7 @@ const CH1_POOL = [
   "answer": true,
   "explanation": "صح، في ناس ما بتحب ينعترف بإنجازها قدام غيرها.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#skills",
+   "url": "chapters/chapter-1-lesson.html#skills", "page": 35,
    "label": "مهارات التعامل مع الآخرين"
   }
  },
@@ -1077,7 +1077,7 @@ const CH1_POOL = [
   "answerIndex": 1,
   "explanation": "<b>خطة إدارة الاتصالات</b>.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#skills",
+   "url": "chapters/chapter-1-lesson.html#skills", "page": 34,
    "label": "مهارات التعامل مع الآخرين"
   }
  }

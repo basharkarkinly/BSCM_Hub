@@ -14,7 +14,7 @@ const CH5_POOL = [
   ],
   "answerIndex": 2,
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#focus-pros-cons",
+   "url": "chapters/chapter-5-lesson.html#focus-pros-cons", "page": 100,
    "label": "الإيجابيات والعيوب"
   }
  },
@@ -48,7 +48,7 @@ const CH5_POOL = [
   ],
   "answerIndex": 2,
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#qual-compare",
+   "url": "chapters/chapter-5-lesson.html#qual-compare", "page": 112,
    "label": "مقارنة بين الأساليب النوعية الثلاثة"
   }
  },
@@ -65,7 +65,7 @@ const CH5_POOL = [
   ],
   "answerIndex": 2,
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#online-focus",
+   "url": "chapters/chapter-5-lesson.html#online-focus", "page": 101,
    "label": "مجموعات التركيز عبر الإنترنت"
   }
  },
@@ -82,7 +82,7 @@ const CH5_POOL = [
   ],
   "answerIndex": 1,
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#qual-compare",
+   "url": "chapters/chapter-5-lesson.html#qual-compare", "page": 112,
    "label": "مقارنة بين الأساليب النوعية الثلاثة"
   }
  },
@@ -99,7 +99,7 @@ const CH5_POOL = [
   ],
   "answerIndex": 3,
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#qual-compare",
+   "url": "chapters/chapter-5-lesson.html#qual-compare", "page": 112,
    "label": "مقارنة بين الأساليب النوعية الثلاثة"
   }
  },
@@ -116,7 +116,7 @@ const CH5_POOL = [
   ],
   "answerIndex": 2,
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#qual-compare",
+   "url": "chapters/chapter-5-lesson.html#qual-compare", "page": 112,
    "label": "مقارنة بين الأساليب النوعية الثلاثة"
   }
  },
@@ -127,7 +127,7 @@ const CH5_POOL = [
   "answer": false,
   "explanation": "خطأ: مجموعات التركيز بتقابل المجموعة سوية؛ الإفرادية هي المقابلات المعمقة.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#focus-groups",
+   "url": "chapters/chapter-5-lesson.html#focus-groups", "page": 100,
    "label": "مجموعات التركيز"
   }
  },
@@ -138,7 +138,7 @@ const CH5_POOL = [
   "answer": false,
   "explanation": "خطأ: المقابلة المعمقة مع مستجوب وحيد.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#in-depth",
+   "url": "chapters/chapter-5-lesson.html#in-depth", "page": 101,
    "label": "المقابلات المعمقة"
   }
  },
@@ -149,7 +149,7 @@ const CH5_POOL = [
   "answer": false,
   "explanation": "خطأ: توليد الأفكار الجديدة من ميزات مجموعات التركيز.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#qn-5-9",
+   "url": "chapters/chapter-5-lesson.html#qn-5-9", "page": 117,
    "label": "المقابلات المعمقة"
   }
  },
@@ -160,7 +160,7 @@ const CH5_POOL = [
   "answer": true,
   "explanation": "صحيح.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#in-depth",
+   "url": "chapters/chapter-5-lesson.html#in-depth", "page": 101,
    "label": "المقابلات المعمقة"
   }
  },
@@ -171,7 +171,7 @@ const CH5_POOL = [
   "answer": false,
   "explanation": "خطأ: تحليل نوعي غير إحصائي.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#focus-groups",
+   "url": "chapters/chapter-5-lesson.html#focus-groups", "page": 117,
    "label": "مجموعات التركيز"
   }
  },
@@ -182,7 +182,7 @@ const CH5_POOL = [
   "answer": false,
   "explanation": "خطأ: قدرتها منخفضة، والإسقاطية الأعلى.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#qual-compare",
+   "url": "chapters/chapter-5-lesson.html#qual-compare", "page": 112,
    "label": "مقارنة بين الأساليب النوعية الثلاثة"
   }
  },
@@ -193,7 +193,7 @@ const CH5_POOL = [
   "answer": true,
   "explanation": "صحيح.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#projective",
+   "url": "chapters/chapter-5-lesson.html#projective", "page": 112,
    "label": "الأساليب الإسقاطية"
   }
  },
@@ -204,7 +204,7 @@ const CH5_POOL = [
   "answer": false,
   "explanation": "خطأ: «مفيدة لحد ما».",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#qual-compare",
+   "url": "chapters/chapter-5-lesson.html#qual-compare", "page": 112,
    "label": "مقارنة بين الأساليب النوعية الثلاثة"
   }
  },
@@ -221,7 +221,7 @@ const CH5_POOL = [
   "answerIndex": 2,
   "explanation": "التوصية باتخاذ قرار من مخرجات البحث الكمي.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#qual-vs-quant",
+   "url": "chapters/chapter-5-lesson.html#qual-vs-quant", "page": 94,
    "label": "البحث النوعي مقابل الكمي"
   }
  },
@@ -238,7 +238,7 @@ const CH5_POOL = [
   "answerIndex": 0,
   "explanation": "توليد الفرضيات وتحديد المتغيرات من تطبيقاتها.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#focus-uses",
+   "url": "chapters/chapter-5-lesson.html#focus-uses", "page": 117,
    "label": "حالات الاستخدام"
   }
  },
@@ -255,7 +255,7 @@ const CH5_POOL = [
   "answerIndex": 3,
   "explanation": "المعمقة فردية، والتركيز جماعي.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#focus-vs-indepth",
+   "url": "chapters/chapter-5-lesson.html#focus-vs-indepth", "page": 104,
    "label": "مقارنة المعمقة بمجموعات التركيز"
   }
  },
@@ -272,7 +272,7 @@ const CH5_POOL = [
   "answerIndex": 0,
   "explanation": "مرتفعة نسبياً مقارنة بالأساليب الأخرى.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#qual-compare",
+   "url": "chapters/chapter-5-lesson.html#qual-compare", "page": 112,
    "label": "مقارنة بين الأساليب النوعية الثلاثة"
   }
  },
@@ -289,7 +289,7 @@ const CH5_POOL = [
   "answerIndex": 2,
   "explanation": "الإسقاطية: مرتفعة، المعمقة: متوسطة، التركيز: منخفضة.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#qual-compare",
+   "url": "chapters/chapter-5-lesson.html#qual-compare", "page": 112,
    "label": "مقارنة بين الأساليب النوعية الثلاثة"
   }
  },
@@ -317,7 +317,7 @@ const CH5_POOL = [
   "answerIndex": 1,
   "explanation": "8–12 شخصاً، مقابل 4–6 لمجموعات الإنترنت.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#focus-characteristics",
+   "url": "chapters/chapter-5-lesson.html#focus-characteristics", "page": 101,
    "label": "خصائص مجموعات التركيز"
   }
  },
@@ -334,7 +334,7 @@ const CH5_POOL = [
   "answerIndex": 1,
   "explanation": "من 1 إلى 3 ساعات.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#focus-characteristics",
+   "url": "chapters/chapter-5-lesson.html#focus-characteristics", "page": 101,
    "label": "خصائص مجموعات التركيز"
   }
  },
@@ -362,7 +362,7 @@ const CH5_POOL = [
   "answerIndex": 1,
   "explanation": "يبدأ بتحديد الأهداف والمشكلة.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#focus-steps",
+   "url": "chapters/chapter-5-lesson.html#focus-steps", "page": 96,
    "label": "خطوات التنفيذ"
   }
  },
@@ -379,7 +379,7 @@ const CH5_POOL = [
   "answerIndex": 3,
   "explanation": "عدم تمثيل مفرداتها للمجتمع بشكل عام.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#focus-pros-cons",
+   "url": "chapters/chapter-5-lesson.html#focus-pros-cons", "page": 100,
    "label": "الإيجابيات والعيوب"
   }
  },
@@ -390,7 +390,7 @@ const CH5_POOL = [
   "answer": false,
   "explanation": "خطأ: هي أقل تكلفة ولا يوجد فيها تكاليف سفر.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#online-focus",
+   "url": "chapters/chapter-5-lesson.html#online-focus", "page": 101,
    "label": "مجموعات التركيز عبر الإنترنت"
   }
  },
@@ -401,7 +401,7 @@ const CH5_POOL = [
   "answer": false,
   "explanation": "خطأ: صعب التحقق منها، وهو سهل بالتقليدية.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#online-focus",
+   "url": "chapters/chapter-5-lesson.html#online-focus", "page": 101,
    "label": "مجموعات التركيز عبر الإنترنت"
   }
  },
@@ -418,7 +418,7 @@ const CH5_POOL = [
   "answerIndex": 3,
   "explanation": "الباقي أساليب إسقاطية.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#in-depth",
+   "url": "chapters/chapter-5-lesson.html#in-depth", "page": 117,
    "label": "المقابلات المعمقة"
   }
  },
@@ -429,7 +429,7 @@ const CH5_POOL = [
   "answer": true,
   "explanation": "صحيح.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#in-depth",
+   "url": "chapters/chapter-5-lesson.html#in-depth", "page": 103,
    "label": "المقابلات المعمقة"
   }
  },
@@ -446,7 +446,7 @@ const CH5_POOL = [
   "answerIndex": 1,
   "explanation": "الإكمال: عبارات أو قصة.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#projective",
+   "url": "chapters/chapter-5-lesson.html#projective", "page": 109,
    "label": "الأساليب الإسقاطية"
   }
  },
@@ -463,7 +463,7 @@ const CH5_POOL = [
   "answerIndex": 1,
   "explanation": "الإنشائية: الاستجابة للصور واختبار الكارتون.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#projective",
+   "url": "chapters/chapter-5-lesson.html#projective", "page": 110,
    "label": "الأساليب الإسقاطية"
   }
  },
@@ -480,7 +480,7 @@ const CH5_POOL = [
   "answerIndex": 0,
   "explanation": "التعبيرية: لعب الدور والشخص الثالث.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#projective",
+   "url": "chapters/chapter-5-lesson.html#projective", "page": 111,
    "label": "الأساليب الإسقاطية"
   }
  },
@@ -491,7 +491,7 @@ const CH5_POOL = [
   "answer": true,
   "explanation": "صحيح.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#projective",
+   "url": "chapters/chapter-5-lesson.html#projective", "page": 108,
    "label": "الأساليب الإسقاطية"
   }
  },
@@ -508,7 +508,7 @@ const CH5_POOL = [
   "answerIndex": 3,
   "explanation": "تخفيض/ضغط البيانات ← عرضها ← استخلاص النتائج والتثبت.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#qual-analysis",
+   "url": "chapters/chapter-5-lesson.html#qual-analysis", "page": 113,
    "label": "تحليل البيانات النوعية"
   }
  },
@@ -525,7 +525,7 @@ const CH5_POOL = [
   ],
   "answerIndex": 3,
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#focus-vs-indepth",
+   "url": "chapters/chapter-5-lesson.html#focus-vs-indepth", "page": 104,
    "label": "المقارنة بين مجموعات التركيز والمقابلات المعمقة"
   }
  },
@@ -542,7 +542,7 @@ const CH5_POOL = [
   ],
   "answerIndex": 3,
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#projective",
+   "url": "chapters/chapter-5-lesson.html#projective", "page": 117,
    "label": "الأساليب الإسقاطية"
   }
  },
@@ -559,7 +559,7 @@ const CH5_POOL = [
   ],
   "answerIndex": 0,
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#qual-compare",
+   "url": "chapters/chapter-5-lesson.html#qual-compare", "page": 112,
    "label": "مقارنة الأساليب النوعية"
   }
  }

@@ -13,7 +13,7 @@ const CH6_POOL = [
   "answerIndex": 0,
   "explanation": "قسط الاكتتاب يُحصَّل عن <b>كل</b> الأسهم المكتتب بها فعلياً (200,000 سهم، شاملة الزيادة)، وليس فقط الأسهم المطروحة. القيمة = 200,000 × 200 ل.س = <b>40,000,000</b> ل.س.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#subscription",
+   "url": "chapters/chapter-6-lesson.html#subscription", "page": 194,
    "label": "تحويل حساب البنك اكتتاب"
   }
  },
@@ -30,7 +30,7 @@ const CH6_POOL = [
   "answerIndex": 0,
   "explanation": "قسط التخصيص يُطلب فقط عن الأسهم <b>المخصصة فعلياً</b> للمساهمين (150,000 سهم، العدد المطروح أصلاً)، وليس عن كامل عدد الأسهم المكتتب بها. القيمة = 150,000 × 150 = <b>22,500,000</b> ل.س.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#subscription",
+   "url": "chapters/chapter-6-lesson.html#subscription", "page": 195,
    "label": "طلب قسط التخصيص"
   }
  },
@@ -47,7 +47,7 @@ const CH6_POOL = [
   "answerIndex": 2,
   "explanation": "عرّف القانون الشركة المساهمة بأنها تتألف من عدد من المساهمين <b>لا يقل عن عشرة</b>، رأسمالها مقسّم إلى أسهم متساوية القيمة قابلة للتداول والإدراج بأسواق الأوراق المالية.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#jsc",
+   "url": "chapters/chapter-6-lesson.html#jsc", "page": 186,
    "label": "تعريف الشركة المساهمة"
   }
  },
@@ -64,7 +64,7 @@ const CH6_POOL = [
   "answerIndex": 2,
   "explanation": "من خصائص الشركة المساهمة أن <b>مدتها غير محدودة</b> (وليست محدودة إلزامياً). باقي الخصائص صحيحة: مسؤولية محدودة، انفصال الملكية عن الإدارة، ومجلس إدارة منتخب.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#jsc",
+   "url": "chapters/chapter-6-lesson.html#jsc", "page": 186,
    "label": "خصائص الشركة المساهمة"
   }
  },
@@ -81,7 +81,7 @@ const CH6_POOL = [
   "answerIndex": 1,
   "explanation": "تضم شركة التوصية بالأسهم: <b>متضامنين</b> (لهم حقوق وواجبات شركاء التضامن، مسؤولية غير محدودة) و<b>موصين</b> (حصصهم أسهم متساوية القيمة، يُعاملون كالمساهمين، مسؤولية محدودة).",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#jsc",
+   "url": "chapters/chapter-6-lesson.html#jsc", "page": 187,
    "label": "شركة التوصية بالأسهم"
   }
  },
@@ -92,7 +92,7 @@ const CH6_POOL = [
   "answer": true,
   "explanation": "صحيح، وهي شركة هجينة بهذا المعنى: طابع شخصي بالعلاقة بين الشركاء، لكن مسؤولية محدودة متل شركات الأموال.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#jsc",
+   "url": "chapters/chapter-6-lesson.html#jsc", "page": 187,
    "label": "الشركة ذات المسؤولية المحدودة"
   }
  },
@@ -109,7 +109,7 @@ const CH6_POOL = [
   "answerIndex": 0,
   "explanation": "<b>رأس المال المصرح به:</b> الحد الأقصى الذي يسمح به عقد التأسيس، وليس بالضرورة أن يُصدَر كله دفعة واحدة عند التأسيس.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#capital",
+   "url": "chapters/chapter-6-lesson.html#capital", "page": 188,
    "label": "رأس المال المصرح به"
   }
  },
@@ -126,7 +126,7 @@ const CH6_POOL = [
   "answerIndex": 1,
   "explanation": "<b>رأس المال المُصدَر:</b> عدد الأسهم التي بيعت فعلياً وأُصدرت بها شهادات، ويتساوى مع رأس المال المصرح به أو يقل عنه.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#capital",
+   "url": "chapters/chapter-6-lesson.html#capital", "page": 188,
    "label": "رأس المال المصدر"
   }
  },
@@ -143,7 +143,7 @@ const CH6_POOL = [
   "answerIndex": 0,
   "explanation": "هذا الفرق هو <b>رأس المال غير المُصدَر</b>، وهو الجزء المتبقي الذي يمكن للشركة إصداره لاحقاً بحدود المصرح به.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#capital",
+   "url": "chapters/chapter-6-lesson.html#capital", "page": 188,
    "label": "رأس المال غير المصدر"
   }
  },
@@ -154,7 +154,7 @@ const CH6_POOL = [
   "answer": true,
   "explanation": "صحيح، ومجموع الاثنين معاً هو رأس المال المدفوع الذي سلّمه المساهمون للشركة.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#capital",
+   "url": "chapters/chapter-6-lesson.html#capital", "page": 188,
    "label": "رأس المال المدفوع"
   }
  },
@@ -165,7 +165,7 @@ const CH6_POOL = [
   "answer": false,
   "explanation": "خطأ: الأرباح المحتجزة (رأس المال المكتسب) تنتج من نشاط الشركة نفسها وليس من دفعات المساهمين، وتتألف من كل الأرباح غير الموزعة التي يُعاد استثمارها.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#capital",
+   "url": "chapters/chapter-6-lesson.html#capital", "page": 188,
    "label": "الأرباح المحتجزة"
   }
  },
@@ -182,7 +182,7 @@ const CH6_POOL = [
   "answerIndex": 0,
   "explanation": "الأسهم <b>الإسمية</b> تحمل اسم المساهم وتُثبَت ملكيته بسجل المساهمين لدى الشركة، بعكس الأسهم <b>لحاملها</b> التي لا تحمل اسماً ويُعتبر حاملها هو المالك.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#shares",
+   "url": "chapters/chapter-6-lesson.html#shares", "page": 189,
    "label": "تصنيف الأسهم حسب طبيعة الملكية"
   }
  },
@@ -199,7 +199,7 @@ const CH6_POOL = [
   "answerIndex": 1,
   "explanation": "الأسهم <b>العينية</b> يتم الوفاء بقيمتها بتقديم موجودات عينية عدا النقدية، بخلاف الأسهم النقدية التي تُدفع قيمتها نقداً.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#shares",
+   "url": "chapters/chapter-6-lesson.html#shares", "page": 189,
    "label": "تصنيف الأسهم حسب طريقة السداد"
   }
  },
@@ -216,7 +216,7 @@ const CH6_POOL = [
   "answerIndex": 1,
   "explanation": "<b>الأسهم العادية</b> ليس لها أي أفضلية، وتوزيعاتها تُقرَّر سنوياً من الجمعية العامة، وتحقّ لحملتها المطالبة بالأرباح العادية.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#shares",
+   "url": "chapters/chapter-6-lesson.html#shares", "page": 189,
    "label": "الأسهم العادية"
   }
  },
@@ -233,7 +233,7 @@ const CH6_POOL = [
   "answerIndex": 3,
   "explanation": "حق التصويت الحصري <b>ليس</b> من مزايا الأسهم الممتازة المذكورة. مزاياها: الأولوية بتوزيعات الأرباح، الأولوية بالتصفية، والقابلية للتحويل لأسهم عادية.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#shares",
+   "url": "chapters/chapter-6-lesson.html#shares", "page": 189,
    "label": "مزايا الأسهم الممتازة"
   }
  },
@@ -250,7 +250,7 @@ const CH6_POOL = [
   "answerIndex": 0,
   "explanation": "<b>القيمة الإسمية:</b> القيمة المذكورة على صك السهم، ويحدّدها عقد تأسيس الشركة، وتُحسب على أساسها القيمة الإسمية لمجموع رأس المال.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#values",
+   "url": "chapters/chapter-6-lesson.html#values", "page": 190,
    "label": "القيمة الإسمية"
   }
  },
@@ -267,7 +267,7 @@ const CH6_POOL = [
   "answerIndex": 1,
   "explanation": "<b>قيمة الإصدار (سعر الإصدار):</b> القيمة التي يصدر بها السهم فعلياً، ولا يجوز أن تقل عن القيمة الإسمية، لكن يجوز أن تزيد عنها.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#values",
+   "url": "chapters/chapter-6-lesson.html#values", "page": 190,
    "label": "قيمة الإصدار"
   }
  },
@@ -284,7 +284,7 @@ const CH6_POOL = [
   "answerIndex": 0,
   "explanation": "هذا الفرق يُسمى <b>علاوة الإصدار</b> أو <b>رأس المال الإضافي</b>، ويُقيَّد في حساب مستقل ضمن رأس المال المدفوع.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#values",
+   "url": "chapters/chapter-6-lesson.html#values", "page": 190,
    "label": "علاوة الإصدار"
   }
  },
@@ -301,7 +301,7 @@ const CH6_POOL = [
   "answerIndex": 0,
   "explanation": "<b>القيمة الدفترية:</b> نصيب السهم من صافي الأصول = حقوق الملكية ÷ عدد الأسهم، وتُستمَد من الدفاتر والسجلات المحاسبية.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#values",
+   "url": "chapters/chapter-6-lesson.html#values", "page": 191,
    "label": "القيمة الدفترية"
   }
  },
@@ -318,7 +318,7 @@ const CH6_POOL = [
   "answerIndex": 0,
   "explanation": "القيمة الحقيقية = القيمة الدفترية لكن بعد <b>إعادة تقييم الموجودات</b> حسب الأسعار الجارية (السوقية) بدل القيم الدفترية التاريخية.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#values",
+   "url": "chapters/chapter-6-lesson.html#values", "page": 191,
    "label": "القيمة الحقيقية"
   }
  },
@@ -335,7 +335,7 @@ const CH6_POOL = [
   "answerIndex": 2,
   "explanation": "<b>القيمة السوقية:</b> السعر المتداول بالسوق، ويتأثر بعوامل العرض والطلب، والأرباح المحققة والمتوقعة، وليس بالضرورة يساوي القيمة الدفترية أو الإسمية.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#values",
+   "url": "chapters/chapter-6-lesson.html#values", "page": 191,
    "label": "القيمة السوقية"
   }
  },
@@ -352,7 +352,7 @@ const CH6_POOL = [
   "answerIndex": 0,
   "explanation": "<b>قيمة التصفية:</b> ما يحصل عليه حامل السهم فعلياً عند تصفية الشركة، وقد تختلف عن القيمة الدفترية أو الإسمية حسب نتائج التصفية الفعلية.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#values",
+   "url": "chapters/chapter-6-lesson.html#values", "page": 191,
    "label": "قيمة التصفية"
   }
  },
@@ -369,7 +369,7 @@ const CH6_POOL = [
   "answerIndex": 0,
   "explanation": "البيع بالقيمة الإسمية بالضبط (بدون علاوة): من ح/ النقدية (أو المصرف) إلى ح/ رأس المال - أسهم عادية، بكامل المبلغ = 20,000 × 500 = <b>10,000,000</b>.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#issuance",
+   "url": "chapters/chapter-6-lesson.html#issuance", "page": 192,
    "label": "إصدار الأسهم نقداً بالقيمة الإسمية"
   }
  },
@@ -386,7 +386,7 @@ const CH6_POOL = [
   "answerIndex": 0,
   "explanation": "علاوة الإصدار = (520 − 500) × 10,000 = 20 × 10,000 = <b>200,000</b> ل.س.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#issuance",
+   "url": "chapters/chapter-6-lesson.html#issuance", "page": 192,
    "label": "حساب علاوة الإصدار"
   }
  },
@@ -403,7 +403,7 @@ const CH6_POOL = [
   "answerIndex": 0,
   "explanation": "لازم نفصل: <b>القيمة الإسمية</b> (5,000,000) لحساب رأس المال، و<b>الزيادة</b> (200,000) لحساب رأس المال الإضافي (علاوة الإصدار) بشكل منفصل.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#issuance",
+   "url": "chapters/chapter-6-lesson.html#issuance", "page": 192,
    "label": "قيد الإصدار بعلاوة"
   }
  },
@@ -414,7 +414,7 @@ const CH6_POOL = [
   "answer": true,
   "explanation": "صحيح، وهذا حد أدنى قانوني لقسط الاكتتاب الأول.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#subscription",
+   "url": "chapters/chapter-6-lesson.html#subscription", "page": 193,
    "label": "الحد الأدنى لقسط الاكتتاب"
   }
  },
@@ -431,7 +431,7 @@ const CH6_POOL = [
   "answerIndex": 0,
   "explanation": "الزيادة (اكتتابات بأسهم أكثر من المطروح) تُحوَّل لحساب <b>اكتتابات محصلة بالزيادة</b>، وتُستخدم لسداد جزء من قسط التخصيص أو الأقساط اللاحقة قبل تحصيلها من باقي المساهمين.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#subscription",
+   "url": "chapters/chapter-6-lesson.html#subscription", "page": 195,
    "label": "الاكتتاب الزائد"
   }
  },
@@ -442,7 +442,7 @@ const CH6_POOL = [
   "answer": true,
   "explanation": "صحيح: قسط الاكتتاب يُحصَّل عن كل الأسهم المكتتب بها (شاملة الزيادة)، أما قسط التخصيص وما يليه فيُطلب فقط عن الأسهم المخصصة فعلاً (العدد المطروح أصلاً).",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#subscription",
+   "url": "chapters/chapter-6-lesson.html#subscription", "page": 195,
    "label": "أساس حساب قسط التخصيص"
   }
  },
@@ -453,7 +453,7 @@ const CH6_POOL = [
   "answer": true,
   "explanation": "صحيح، ويُستخدم الرصيد المتبقي من الزيادة لتغطية أي قسط لاحق قبل اللجوء لتحصيله من المساهمين مباشرة.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#subscription",
+   "url": "chapters/chapter-6-lesson.html#subscription", "page": 195,
    "label": "استخدام الزيادة بالأقساط اللاحقة"
   }
  },
@@ -470,13 +470,13 @@ const CH6_POOL = [
   "answerIndex": 1,
   "explanation": "تُعتبر الشركات المساهمة أكثر أنواع شركات الأموال <b>شيوعاً</b>، ويتميز كل نوع بخصائص معينة تميزه عن الأنواع الأخرى.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#jsc",
+   "url": "chapters/chapter-6-lesson.html#jsc", "page": 186,
    "label": "شيوع الشركات المساهمة"
   }
  },
   /* ===== أسئلة الكتاب (آخر الفصل) ===== */
-  {book:1, "origin": "bank", "type": "tf", "question": "في حال عدم وجود رصيد لحساب اكتتابات محصّلة بالزيادة يتوجب على المساهمين سداد كامل قيمة الأقساط اللاحقة.", "answer": true, "explanation": "صح.", "ref": {"url": "chapters/chapter-6-lesson.html#subscription", "label": "الاكتتاب"}},
-  {book:2, "origin": "bank", "type": "tf", "question": "لا يمكن استخدام رصيد حساب اكتتابات محصّلة بالزيادة لسداد الأقساط اللاحقة.", "answer": false, "explanation": "خطأ: فيك تستخدمه لسداد الأقساط اللاحقة.", "ref": {"url": "chapters/chapter-6-lesson.html#subscription", "label": "الاكتتاب"}},
-  {book:3, "origin": "bank", "type": "tf", "question": "يتم إقفال جميع الحسابات التي يتم فتحها عند تأسيس الشركة المساهمة بما فيها حساب البنك.", "answer": false, "explanation": "خطأ: حساب البنك ما بينقفل، بيضل رصيده بالميزانية.", "ref": {"url": "chapters/chapter-6-lesson.html#issuance", "label": "إصدار الأسهم"}},
-  {book:4, "origin": "bank", "type": "tf", "question": "يمكن للشركة المساهمة متابعة التأسيس في حال تم الاكتتاب بأقل من الأسهم المُصدرة.", "answer": true, "explanation": "صح حسب المقرر.", "ref": {"url": "chapters/chapter-6-lesson.html#subscription", "label": "الاكتتاب"}}
+  {book:1, "origin": "bank", "type": "tf", "question": "في حال عدم وجود رصيد لحساب اكتتابات محصّلة بالزيادة يتوجب على المساهمين سداد كامل قيمة الأقساط اللاحقة.", "answer": true, "explanation": "صح.", "ref": {"url": "chapters/chapter-6-lesson.html#subscription", "page": 195, "label": "الاكتتاب"}},
+  {book:2, "origin": "bank", "type": "tf", "question": "لا يمكن استخدام رصيد حساب اكتتابات محصّلة بالزيادة لسداد الأقساط اللاحقة.", "answer": false, "explanation": "خطأ: فيك تستخدمه لسداد الأقساط اللاحقة.", "ref": {"url": "chapters/chapter-6-lesson.html#subscription", "page": 195, "label": "الاكتتاب"}},
+  {book:3, "origin": "bank", "type": "tf", "question": "يتم إقفال جميع الحسابات التي يتم فتحها عند تأسيس الشركة المساهمة بما فيها حساب البنك.", "answer": false, "explanation": "خطأ: حساب البنك ما بينقفل، بيضل رصيده بالميزانية.", "ref": {"url": "chapters/chapter-6-lesson.html#issuance", "page": 196, "label": "إصدار الأسهم"}},
+  {book:4, "origin": "bank", "type": "tf", "question": "يمكن للشركة المساهمة متابعة التأسيس في حال تم الاكتتاب بأقل من الأسهم المُصدرة.", "answer": true, "explanation": "صح حسب المقرر.", "ref": {"url": "chapters/chapter-6-lesson.html#subscription", "page": 200, "label": "الاكتتاب"}}
 ];

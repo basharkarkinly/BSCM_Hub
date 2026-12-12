@@ -18,7 +18,7 @@ const CH7_POOL = [
   "answer": true,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#tools",
+   "url": "chapters/chapter-7-lesson.html#tools", "page": 134,
    "label": "أدوات المسح الاستبياني"
   }
  },
@@ -29,7 +29,7 @@ const CH7_POOL = [
   "answer": false,
   "explanation": "<b>منستخدمو</b> لقياسها.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#closed",
+   "url": "chapters/chapter-7-lesson.html#closed", "page": 115,
    "label": "الأسئلة المغلقة ومقياس ليكرت"
   }
  },
@@ -51,7 +51,7 @@ const CH7_POOL = [
   "answer": false,
   "explanation": "هو مفتوح <b>رقمي</b>.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#open-mixed",
+   "url": "chapters/chapter-7-lesson.html#open-mixed", "page": 136,
    "label": "المفتوحة والمزدوجة والمصورة"
   }
  },
@@ -79,7 +79,7 @@ const CH7_POOL = [
   "answerIndex": 3,
   "explanation": "ومعها الإيميل والويب والورقي أو الحاسوبي المباشر.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#tools",
+   "url": "chapters/chapter-7-lesson.html#tools", "page": 134,
    "label": "أدوات المسح الاستبياني"
   }
  },
@@ -97,7 +97,7 @@ const CH7_POOL = [
   "answerIndex": 4,
   "explanation": "ولقياس جودة التعليم كمان.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#types",
+   "url": "chapters/chapter-7-lesson.html#types", "page": 115,
    "label": "أنواع الاستبيان"
   }
  },
@@ -119,7 +119,7 @@ const CH7_POOL = [
   "answer": true,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#concept",
+   "url": "chapters/chapter-7-lesson.html#concept", "page": 134,
    "label": "مفهوم الاستبيان والمسح الاستبياني"
   }
  },
@@ -164,7 +164,7 @@ const CH7_POOL = [
   "answer": true,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#types",
+   "url": "chapters/chapter-7-lesson.html#types", "page": 115,
    "label": "أنواع الاستبيان"
   }
  },
@@ -209,7 +209,7 @@ const CH7_POOL = [
   "answerIndex": 0,
   "explanation": "متل أهداف استخدام الإنترنت.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#closed",
+   "url": "chapters/chapter-7-lesson.html#closed", "page": 115,
    "label": "الأسئلة المغلقة ومقياس ليكرت"
   }
  },
@@ -226,7 +226,7 @@ const CH7_POOL = [
   "answerIndex": 0,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#closed",
+   "url": "chapters/chapter-7-lesson.html#closed", "page": 115,
    "label": "الأسئلة المغلقة ومقياس ليكرت"
   }
  },
@@ -243,7 +243,7 @@ const CH7_POOL = [
   "answerIndex": 0,
   "explanation": "Rensis Likert.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#closed",
+   "url": "chapters/chapter-7-lesson.html#closed", "page": 115,
    "label": "الأسئلة المغلقة ومقياس ليكرت"
   }
  },
@@ -260,7 +260,7 @@ const CH7_POOL = [
   "answerIndex": 0,
   "explanation": "أوافق بشدة ← غير موافق بشدة.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#closed",
+   "url": "chapters/chapter-7-lesson.html#closed", "page": 115,
    "label": "الأسئلة المغلقة ومقياس ليكرت"
   }
  },
@@ -316,7 +316,7 @@ const CH7_POOL = [
   "answerIndex": 0,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#open-mixed",
+   "url": "chapters/chapter-7-lesson.html#open-mixed", "page": 134,
    "label": "المفتوحة والمزدوجة والمصورة"
   }
  },
@@ -344,7 +344,7 @@ const CH7_POOL = [
   "answer": true,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#types",
+   "url": "chapters/chapter-7-lesson.html#types", "page": 134,
    "label": "أنواع الاستبيان"
   }
  },
@@ -361,7 +361,7 @@ const CH7_POOL = [
   "answerIndex": 0,
   "explanation": "اللي عمرو 20 بيقدر يختار خيارين.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#errors",
+   "url": "chapters/chapter-7-lesson.html#errors", "page": 120,
    "label": "أخطاء صياغة الأسئلة والأجوبة"
   }
  },
@@ -378,7 +378,7 @@ const CH7_POOL = [
   "answerIndex": 0,
   "explanation": "الجواب معروف سلفاً.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#errors",
+   "url": "chapters/chapter-7-lesson.html#errors", "page": 120,
    "label": "أخطاء صياغة الأسئلة والأجوبة"
   }
  },
@@ -440,7 +440,7 @@ const CH7_POOL = [
   "answer": true,
   "explanation": "سؤالين بسؤال.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#rules",
+   "url": "chapters/chapter-7-lesson.html#rules", "page": 115,
    "label": "قواعد ونصائح تصميم الاستبيان"
   }
  },
@@ -503,7 +503,7 @@ const CH7_POOL = [
   "answer": false,
   "explanation": "<b>بتجنّب الإكثار</b> منها.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#sequence",
+   "url": "chapters/chapter-7-lesson.html#sequence", "page": 125,
    "label": "تسلسل الأسئلة والأجوبة ومظهر الاستبيان"
   }
  },
@@ -520,7 +520,7 @@ const CH7_POOL = [
   "answerIndex": 1,
   "explanation": "Google Forms وSurvey Monkey. أما Outlook فللبريد وWord لتحرير النصوص.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#google-forms",
+   "url": "chapters/chapter-7-lesson.html#google-forms", "page": 125,
    "label": "بناء الاستبيان على Google Forms"
   }
  },
@@ -537,7 +537,7 @@ const CH7_POOL = [
   "answerIndex": 0,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#google-forms",
+   "url": "chapters/chapter-7-lesson.html#google-forms", "page": 129,
    "label": "بناء الاستبيان على Google Forms"
   }
  },
@@ -554,7 +554,7 @@ const CH7_POOL = [
   "answerIndex": 0,
   "explanation": "من الإعدادات ← عام.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#google-forms",
+   "url": "chapters/chapter-7-lesson.html#google-forms", "page": 131,
    "label": "بناء الاستبيان على Google Forms"
   }
  },
@@ -565,7 +565,7 @@ const CH7_POOL = [
   "answer": true,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#google-forms",
+   "url": "chapters/chapter-7-lesson.html#google-forms", "page": 131,
    "label": "بناء الاستبيان على Google Forms"
   }
  },
@@ -582,7 +582,7 @@ const CH7_POOL = [
   "answerIndex": 0,
   "explanation": "الإجابات.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#google-forms",
+   "url": "chapters/chapter-7-lesson.html#google-forms", "page": 126,
    "label": "بناء الاستبيان على Google Forms"
   }
  },
@@ -599,7 +599,7 @@ const CH7_POOL = [
   "answerIndex": 0,
   "explanation": "تليها الجداول ثم النصوص.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#results",
+   "url": "chapters/chapter-7-lesson.html#results", "page": 134,
    "label": "عرض النتائج"
   }
  },
@@ -616,7 +616,7 @@ const CH7_POOL = [
   "answerIndex": 3,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#results",
+   "url": "chapters/chapter-7-lesson.html#results", "page": 134,
    "label": "عرض النتائج"
   }
  },
@@ -633,7 +633,7 @@ const CH7_POOL = [
   ],
   "answerIndex": 0,
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#closed",
+   "url": "chapters/chapter-7-lesson.html#closed", "page": 137,
    "label": "أنواع الأسئلة المغلقة"
   }
  }

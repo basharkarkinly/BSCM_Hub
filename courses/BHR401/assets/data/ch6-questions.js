@@ -8,7 +8,7 @@ const CH6_POOL = [
   "answer": false,
   "explanation": "خطأ — الخارجي يعني من خارج المنظمة (مكاتب عمل، جامعات، إعلانات…).",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#external",
+   "url": "chapters/chapter-6-lesson.html#external", "page": 120,
    "label": "المصادر الخارجية للاستقطاب"
   }
  },
@@ -19,7 +19,7 @@ const CH6_POOL = [
   "answer": false,
   "explanation": "خطأ — زيادة الدافعية والحماس من مزايا الاستقطاب الداخلي.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#compare",
+   "url": "chapters/chapter-6-lesson.html#compare", "page": 120,
    "label": "مزايا ومساوئ الاستقطاب الداخلي والخارجي"
   }
  },
@@ -30,7 +30,7 @@ const CH6_POOL = [
   "answer": false,
   "explanation": "خطأ — هالميزة للاستقطاب الخارجي. الداخلي ممكن يؤدي لجمود الأفكار.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#compare",
+   "url": "chapters/chapter-6-lesson.html#compare", "page": 120,
    "label": "مزايا ومساوئ الاستقطاب الداخلي والخارجي"
   }
  },
@@ -47,7 +47,7 @@ const CH6_POOL = [
   "answerIndex": 0,
   "explanation": "المرشح الداخلي بيعرف المنظمة وتجاربها. الأفكار والدماء الجديدة والوعاء الأكبر مزايا الاستقطاب الخارجي.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#compare",
+   "url": "chapters/chapter-6-lesson.html#compare", "page": 120,
    "label": "مزايا ومساوئ الاستقطاب الداخلي والخارجي"
   }
  },
@@ -64,7 +64,7 @@ const CH6_POOL = [
   "answerIndex": 3,
   "explanation": "التلاتة من مآخذ الترقية.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#internal",
+   "url": "chapters/chapter-6-lesson.html#internal", "page": 120,
    "label": "المصادر الداخلية للاستقطاب"
   }
  },
@@ -81,7 +81,7 @@ const CH6_POOL = [
   "answerIndex": 2,
   "explanation": "الترقية ممكن تزيد الحساسيات والصراعات بين الأفراد — مو تقللها.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#qn-6-5",
+   "url": "chapters/chapter-6-lesson.html#qn-6-5", "page": 120,
    "label": "المصادر الداخلية للاستقطاب"
   }
  },
@@ -92,7 +92,7 @@ const CH6_POOL = [
   "answer": true,
   "explanation": "صح — بالمنظمات الكبيرة والمتوسطة إدارة الموارد البشرية هي المسؤولة.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#who",
+   "url": "chapters/chapter-6-lesson.html#who", "page": 104,
    "label": "مين بيقوم بعملية الاستقطاب؟"
   }
  },
@@ -103,7 +103,7 @@ const CH6_POOL = [
   "answer": false,
   "explanation": "خطأ — إدارة الموارد البشرية هي المسؤولة، والعبء الأكبر على مديرها.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#who",
+   "url": "chapters/chapter-6-lesson.html#who", "page": 104,
    "label": "مين بيقوم بعملية الاستقطاب؟"
   }
  },
@@ -114,7 +114,7 @@ const CH6_POOL = [
   "answer": true,
   "explanation": "صح — النقل لخلق توازن بعدد العاملين بالإدارات.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#internal",
+   "url": "chapters/chapter-6-lesson.html#internal", "page": 106,
    "label": "المصادر الداخلية للاستقطاب"
   }
  },
@@ -131,7 +131,7 @@ const CH6_POOL = [
   "answerIndex": 0,
   "explanation": "أربع خطوات بالترتيب: تخطيط ← طلبات ← شواغر ← مراجعة التحليل والمواصفات.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#steps",
+   "url": "chapters/chapter-6-lesson.html#steps", "page": 104,
    "label": "خطوات عملية الاستقطاب"
   }
  },
@@ -142,7 +142,7 @@ const CH6_POOL = [
   "answer": false,
   "explanation": "خطأ — المقرر بيعتبرهم مصدر داخلي (كأنهم موظفين من الداخل).",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#external",
+   "url": "chapters/chapter-6-lesson.html#external", "page": 107,
    "label": "المصادر الخارجية للاستقطاب"
   }
  }

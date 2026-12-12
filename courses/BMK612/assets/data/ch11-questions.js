@@ -15,7 +15,7 @@ const CH11_POOL = [
   "answerIndex": 2,
   "explanation": "✅ advertising. (📖 سؤال الكتاب 1، ص 218؛ الجواب ص 207)",
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#advertising",
+   "url": "chapters/chapter-11-lesson.html#advertising", "page": 207,
    "label": "Advertising"
   },
   "ar": {
@@ -42,7 +42,7 @@ const CH11_POOL = [
   "answerIndex": 3,
   "explanation": "✅ All of the above (بالكتاب «A+B+C»). (📖 سؤال الكتاب 2، ص 218؛ الجواب ص 212)",
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#pr",
+   "url": "chapters/chapter-11-lesson.html#pr", "page": 212,
    "label": "PR tools"
   },
   "ar": {
@@ -69,7 +69,7 @@ const CH11_POOL = [
   "answerIndex": 2,
   "explanation": "✅ product placement. (📖 سؤال الكتاب 3، ص 218؛ الجواب ص 214)",
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#placement",
+   "url": "chapters/chapter-11-lesson.html#placement", "page": 214,
    "label": "Product placement"
   },
   "ar": {
@@ -90,7 +90,7 @@ const CH11_POOL = [
   "answer": false,
   "explanation": "❌ خطأ: <b>more difficult</b> بسبب المسافة وفجوة التواصل. (📖 سؤال الكتاب 4، ص 218؛ الجواب ص 211)",
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#evaluation",
+   "url": "chapters/chapter-11-lesson.html#evaluation", "page": 218,
    "label": "Advertising evaluation"
   },
   "ar": {
@@ -111,7 +111,7 @@ const CH11_POOL = [
   "answerIndex": 0,
   "explanation": "✅ Communication.",
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#process",
+   "url": "chapters/chapter-11-lesson.html#process", "page": 205,
    "label": "Communication"
   },
   "ar": {
@@ -137,7 +137,7 @@ const CH11_POOL = [
   "answerIndex": 3,
   "explanation": "✅ All of the above.",
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#process",
+   "url": "chapters/chapter-11-lesson.html#process", "page": 205,
    "label": "Elements"
   },
   "ar": {
@@ -157,7 +157,7 @@ const CH11_POOL = [
   "answer": true,
   "explanation": "✅ صح.",
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#attributes",
+   "url": "chapters/chapter-11-lesson.html#attributes", "page": 205,
    "label": "Noise"
   },
   "ar": {
@@ -171,7 +171,7 @@ const CH11_POOL = [
   "answer": true,
   "explanation": "✅ صح.",
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#attributes",
+   "url": "chapters/chapter-11-lesson.html#attributes", "page": 205,
    "label": "Effective communication"
   },
   "ar": {
@@ -191,7 +191,7 @@ const CH11_POOL = [
   "answerIndex": 2,
   "explanation": "✅ Language differences.",
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#comm-factors",
+   "url": "chapters/chapter-11-lesson.html#comm-factors", "page": 205,
    "label": "Language"
   },
   "ar": {
@@ -211,7 +211,7 @@ const CH11_POOL = [
   "answer": false,
   "explanation": "❌ خطأ: <b>راديوهات أكتر</b> من تلفزيونات.",
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#comm-factors",
+   "url": "chapters/chapter-11-lesson.html#comm-factors", "page": 206,
    "label": "Economic differences"
   },
   "ar": {
@@ -225,7 +225,7 @@ const CH11_POOL = [
   "answer": true,
   "explanation": "✅ صح.",
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#comm-factors",
+   "url": "chapters/chapter-11-lesson.html#comm-factors", "page": 206,
    "label": "Economic differences"
   },
   "ar": {
@@ -245,7 +245,7 @@ const CH11_POOL = [
   "answerIndex": 3,
   "explanation": "✅ Sociocultural differences.",
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#comm-factors",
+   "url": "chapters/chapter-11-lesson.html#comm-factors", "page": 207,
    "label": "Sociocultural"
   },
   "ar": {
@@ -271,7 +271,7 @@ const CH11_POOL = [
   "answerIndex": 0,
   "explanation": "✅ Tobacco and alcohol.",
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#comm-factors",
+   "url": "chapters/chapter-11-lesson.html#comm-factors", "page": 207,
    "label": "Legal"
   },
   "ar": {
@@ -297,7 +297,7 @@ const CH11_POOL = [
   "answerIndex": 2,
   "explanation": "✅ Direct marketing وPersonal selling. الإعلان والـPR وترويج المبيعات one-way.",
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#tools",
+   "url": "chapters/chapter-11-lesson.html#tools", "page": 207,
    "label": "Communication tools"
   },
   "ar": {
@@ -317,7 +317,7 @@ const CH11_POOL = [
   "answer": false,
   "explanation": "❌ خطأ: <b>non-personal</b> و<b>one-way</b>.",
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#tools",
+   "url": "chapters/chapter-11-lesson.html#tools", "page": 221,
    "label": "Advertising"
   },
   "ar": {
@@ -331,7 +331,7 @@ const CH11_POOL = [
   "answer": true,
   "explanation": "✅ صح.",
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#advertising",
+   "url": "chapters/chapter-11-lesson.html#advertising", "page": 207,
    "label": "Advertising"
   },
   "ar": {
@@ -351,7 +351,7 @@ const CH11_POOL = [
   "answerIndex": 3,
   "explanation": "✅ All of the above (+ الشراء الاندفاعي وتحسين صورة الشركة).",
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#ad-objectives",
+   "url": "chapters/chapter-11-lesson.html#ad-objectives", "page": 207,
    "label": "Objectives"
   },
   "ar": {
@@ -377,7 +377,7 @@ const CH11_POOL = [
   "answerIndex": 2,
   "explanation": "✅ Percentage of sales (affordable approach).",
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#pct",
+   "url": "chapters/chapter-11-lesson.html#pct", "page": 208,
    "label": "Percentage of sales"
   },
   "ar": {
@@ -403,7 +403,7 @@ const CH11_POOL = [
   "answerIndex": 2,
   "explanation": "✅ عادلة وسهل تبرّرها. باقي الخيارات عكس عيوبها.",
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#pct",
+   "url": "chapters/chapter-11-lesson.html#pct", "page": 208,
    "label": "Advantages"
   },
   "ar": {
@@ -423,7 +423,7 @@ const CH11_POOL = [
   "answer": true,
   "explanation": "✅ صح.",
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#pct",
+   "url": "chapters/chapter-11-lesson.html#pct", "page": 208,
    "label": "Disadvantages"
   },
   "ar": {
@@ -437,7 +437,7 @@ const CH11_POOL = [
   "answer": false,
   "explanation": "❌ خطأ: بتعتمد عالأداء <b>الماضي (historical)</b>.",
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#pct",
+   "url": "chapters/chapter-11-lesson.html#pct", "page": 208,
    "label": "Disadvantages"
   },
   "ar": {
@@ -457,7 +457,7 @@ const CH11_POOL = [
   "answerIndex": 2,
   "explanation": "✅ Competitive parity.",
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#budget",
+   "url": "chapters/chapter-11-lesson.html#budget", "page": 208,
    "label": "Competitive parity"
   },
   "ar": {
@@ -483,7 +483,7 @@ const CH11_POOL = [
   "answerIndex": 3,
   "explanation": "✅ Objective and task.",
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#budget",
+   "url": "chapters/chapter-11-lesson.html#budget", "page": 209,
    "label": "Objective and task"
   },
   "ar": {
@@ -509,7 +509,7 @@ const CH11_POOL = [
   "answerIndex": 3,
   "explanation": "✅ All of the above.",
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#message",
+   "url": "chapters/chapter-11-lesson.html#message", "page": 209,
    "label": "Standardization"
   },
   "ar": {
@@ -529,7 +529,7 @@ const CH11_POOL = [
   "answer": true,
   "explanation": "✅ صح.",
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#std-ads",
+   "url": "chapters/chapter-11-lesson.html#std-ads", "page": 209,
    "label": "Standardized print"
   },
   "ar": {
@@ -549,7 +549,7 @@ const CH11_POOL = [
   "answerIndex": 3,
   "explanation": "✅ Strong visual appeal.",
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#std-ads",
+   "url": "chapters/chapter-11-lesson.html#std-ads", "page": 209,
    "label": "Chivas Regal"
   },
   "ar": {
@@ -569,7 +569,7 @@ const CH11_POOL = [
   "answer": true,
   "explanation": "✅ صح.",
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#std-ads",
+   "url": "chapters/chapter-11-lesson.html#std-ads", "page": 209,
    "label": "Voice-overs"
   },
   "ar": {
@@ -583,7 +583,7 @@ const CH11_POOL = [
   "answer": true,
   "explanation": "✅ صح، والسويد بتمنع الإعلان للأطفال تحت 12.",
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#media",
+   "url": "chapters/chapter-11-lesson.html#media", "page": 210,
    "label": "Media"
   },
   "ar": {
@@ -603,7 +603,7 @@ const CH11_POOL = [
   "answerIndex": 3,
   "explanation": "✅ 12.",
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#media",
+   "url": "chapters/chapter-11-lesson.html#media", "page": 210,
    "label": "Sweden"
   },
   "ar": {
@@ -629,7 +629,7 @@ const CH11_POOL = [
   "answerIndex": 3,
   "explanation": "✅ Electronic media.",
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#media",
+   "url": "chapters/chapter-11-lesson.html#media", "page": 210,
    "label": "Electronic media"
   },
   "ar": {
@@ -649,7 +649,7 @@ const CH11_POOL = [
   "answer": false,
   "explanation": "❌ خطأ: عم <b>تتراجع</b> لصالح الإنترنت.",
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#media",
+   "url": "chapters/chapter-11-lesson.html#media", "page": 210,
    "label": "Newspapers"
   },
   "ar": {
@@ -669,7 +669,7 @@ const CH11_POOL = [
   "answerIndex": 3,
   "explanation": "✅ All of the above.",
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#agency",
+   "url": "chapters/chapter-11-lesson.html#agency", "page": 211,
    "label": "Agency selection"
   },
   "ar": {
@@ -689,7 +689,7 @@ const CH11_POOL = [
   "answer": true,
   "explanation": "✅ صح، أما الـniche بقطاعات متخصصة فممكن وكالة محلية.",
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#agency",
+   "url": "chapters/chapter-11-lesson.html#agency", "page": 211,
    "label": "Nature of advertising"
   },
   "ar": {
@@ -703,7 +703,7 @@ const CH11_POOL = [
   "answer": false,
   "explanation": "❌ خطأ: هون <b>a local agency might be preferred</b>.",
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#agency",
+   "url": "chapters/chapter-11-lesson.html#agency", "page": 211,
    "label": "Nature of advertising"
   },
   "ar": {
@@ -723,7 +723,7 @@ const CH11_POOL = [
   "answerIndex": 3,
   "explanation": "✅ Distance and communication gap.",
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#evaluation",
+   "url": "chapters/chapter-11-lesson.html#evaluation", "page": 211,
    "label": "Evaluation"
   },
   "ar": {
@@ -743,7 +743,7 @@ const CH11_POOL = [
   "answer": true,
   "explanation": "✅ صح.",
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#evaluation",
+   "url": "chapters/chapter-11-lesson.html#evaluation", "page": 212,
    "label": "Awareness testing"
   },
   "ar": {
@@ -763,7 +763,7 @@ const CH11_POOL = [
   "answerIndex": 3,
   "explanation": "✅ Sales. المستقلة: كمية الإعلان، مزيج الوسائل، USP، وتكرار العرض.",
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#evaluation",
+   "url": "chapters/chapter-11-lesson.html#evaluation", "page": 212,
    "label": "Experiment"
   },
   "ar": {
@@ -789,7 +789,7 @@ const CH11_POOL = [
   "answerIndex": 1,
   "explanation": "✅ Public relations (publicity).",
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#pr",
+   "url": "chapters/chapter-11-lesson.html#pr", "page": 212,
    "label": "PR"
   },
   "ar": {
@@ -815,7 +815,7 @@ const CH11_POOL = [
   "answerIndex": 3,
   "explanation": "✅ All of the above.",
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#pr",
+   "url": "chapters/chapter-11-lesson.html#pr", "page": 212,
    "label": "PR strategies"
   },
   "ar": {
@@ -835,7 +835,7 @@ const CH11_POOL = [
   "answer": true,
   "explanation": "✅ صح (P&G بلندن 2012).",
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#sponsorship",
+   "url": "chapters/chapter-11-lesson.html#sponsorship", "page": 213,
    "label": "Sponsorship"
   },
   "ar": {
@@ -855,7 +855,7 @@ const CH11_POOL = [
   "answerIndex": 3,
   "explanation": "✅ Cause-related marketing.",
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#sponsorship",
+   "url": "chapters/chapter-11-lesson.html#sponsorship", "page": 213,
    "label": "Cause-related"
   },
   "ar": {
@@ -881,7 +881,7 @@ const CH11_POOL = [
   "answerIndex": 3,
   "explanation": "✅ All of the above: 4 مخاطر.",
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#sponsor-risks",
+   "url": "chapters/chapter-11-lesson.html#sponsor-risks", "page": 213,
    "label": "Sponsorship risks"
   },
   "ar": {
@@ -907,7 +907,7 @@ const CH11_POOL = [
   "answerIndex": 1,
   "explanation": "✅ Ambush marketing (Bavaria بكأس العالم 2010).",
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#sponsor-risks",
+   "url": "chapters/chapter-11-lesson.html#sponsor-risks", "page": 213,
    "label": "Ambush marketing"
   },
   "ar": {
@@ -927,7 +927,7 @@ const CH11_POOL = [
   "answer": false,
   "explanation": "❌ خطأ: <b>15%</b> بس عرفوا اتنين، و40% واحد (elusive payback).",
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#sponsor-risks",
+   "url": "chapters/chapter-11-lesson.html#sponsor-risks", "page": 213,
    "label": "Elusive payback"
   },
   "ar": {
@@ -941,7 +941,7 @@ const CH11_POOL = [
   "answer": true,
   "explanation": "✅ صح.",
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#celebrity",
+   "url": "chapters/chapter-11-lesson.html#celebrity", "page": 214,
    "label": "Celebrity endorsement"
   },
   "ar": {
@@ -955,7 +955,7 @@ const CH11_POOL = [
   "answer": false,
   "explanation": "❌ خطأ: بالعكس، الناس بتصدّق إنو دافعن <b>حب حقيقي للمنتج</b> مو الأجر.",
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#celebrity",
+   "url": "chapters/chapter-11-lesson.html#celebrity", "page": 214,
    "label": "Celebrity endorsement"
   },
   "ar": {
@@ -969,7 +969,7 @@ const CH11_POOL = [
   "answer": true,
   "explanation": "✅ صح.",
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#celebrity",
+   "url": "chapters/chapter-11-lesson.html#celebrity", "page": 214,
    "label": "Agent"
   },
   "ar": {
@@ -989,7 +989,7 @@ const CH11_POOL = [
   "answerIndex": 1,
   "explanation": "✅ Pull marketing: بيزيد المعرفة والطلب.",
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#placement",
+   "url": "chapters/chapter-11-lesson.html#placement", "page": 214,
    "label": "Pull marketing"
   },
   "ar": {
@@ -1009,7 +1009,7 @@ const CH11_POOL = [
   "answer": true,
   "explanation": "✅ صح.",
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#placement",
+   "url": "chapters/chapter-11-lesson.html#placement", "page": 215,
    "label": "Apple"
   },
   "ar": {
@@ -1023,7 +1023,7 @@ const CH11_POOL = [
   "answer": false,
   "explanation": "❌ خطأ: ممكن يكون <b>much more cost-effective</b>.",
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#placement",
+   "url": "chapters/chapter-11-lesson.html#placement", "page": 215,
    "label": "Cost-effectiveness"
   },
   "ar": {
@@ -1043,7 +1043,7 @@ const CH11_POOL = [
   "answerIndex": 0,
   "explanation": "✅ Ethnocentric approach (ما بيراعي الثقافة).",
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#pr-world",
+   "url": "chapters/chapter-11-lesson.html#pr-world", "page": 216,
    "label": "Ethnocentric PR"
   },
   "ar": {
@@ -1063,7 +1063,7 @@ const CH11_POOL = [
   "answer": true,
   "explanation": "✅ صح.",
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#pr-world",
+   "url": "chapters/chapter-11-lesson.html#pr-world", "page": 216,
    "label": "Polycentric PR"
   },
   "ar": {
@@ -1077,7 +1077,7 @@ const CH11_POOL = [
   "answer": true,
   "explanation": "✅ صح.",
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#pr-world",
+   "url": "chapters/chapter-11-lesson.html#pr-world", "page": 216,
    "label": "Crisis"
   },
   "ar": {
@@ -1091,7 +1091,7 @@ const CH11_POOL = [
   "answer": true,
   "explanation": "✅ صح.",
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#pr-world",
+   "url": "chapters/chapter-11-lesson.html#pr-world", "page": 215,
    "label": "Developing countries"
   },
   "ar": {

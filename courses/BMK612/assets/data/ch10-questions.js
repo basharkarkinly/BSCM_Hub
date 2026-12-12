@@ -15,7 +15,7 @@ const CH10_POOL = [
   "answerIndex": 2,
   "explanation": "✅ distribution structure (الكتاب كاتبها «distributor structure» بالخيارات). (📖 سؤال الكتاب 1، ص 202؛ الجواب ص 185)",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#importance",
+   "url": "chapters/chapter-10-lesson.html#importance", "page": 185,
    "label": "Distribution structure"
   },
   "ar": {
@@ -42,7 +42,7 @@ const CH10_POOL = [
   "answerIndex": 1,
   "explanation": "✅ eBay. (📖 سؤال الكتاب 2، ص 202؛ الجواب ص 186)",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#customer",
+   "url": "chapters/chapter-10-lesson.html#customer", "page": 186,
    "label": "Peer-to-peer"
   },
   "ar": {
@@ -69,7 +69,7 @@ const CH10_POOL = [
   "answerIndex": 0,
   "explanation": "✅ rail. (📖 سؤال الكتاب 3، ص 202؛ الجواب ص 199)",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#transport",
+   "url": "chapters/chapter-10-lesson.html#transport", "page": 199,
    "label": "Rail"
   },
   "ar": {
@@ -96,7 +96,7 @@ const CH10_POOL = [
   "answerIndex": 0,
   "explanation": "✅ order handling. (📖 سؤال الكتاب 4، ص 202؛ الجواب ص 198)",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#order",
+   "url": "chapters/chapter-10-lesson.html#order", "page": 198,
    "label": "Order handling"
   },
   "ar": {
@@ -123,7 +123,7 @@ const CH10_POOL = [
   "answerIndex": 2,
   "explanation": "✅ Buying and selling negotiations.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#importance",
+   "url": "chapters/chapter-10-lesson.html#importance", "page": 185,
    "label": "Distribution process"
   },
   "ar": {
@@ -149,7 +149,7 @@ const CH10_POOL = [
   "answerIndex": 0,
   "explanation": "✅ Place utility.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#utilities",
+   "url": "chapters/chapter-10-lesson.html#utilities", "page": 185,
    "label": "Place utility"
   },
   "ar": {
@@ -175,7 +175,7 @@ const CH10_POOL = [
   "answerIndex": 2,
   "explanation": "✅ Form utility.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#utilities",
+   "url": "chapters/chapter-10-lesson.html#utilities", "page": 185,
    "label": "Form utility"
   },
   "ar": {
@@ -195,7 +195,7 @@ const CH10_POOL = [
   "answer": true,
   "explanation": "✅ صح.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#utilities",
+   "url": "chapters/chapter-10-lesson.html#utilities", "page": 185,
    "label": "Time utility"
   },
   "ar": {
@@ -209,7 +209,7 @@ const CH10_POOL = [
   "answer": false,
   "explanation": "❌ خطأ: هي <b>أجوبة ومعلومات</b> عن ميزات المنتج. المكان المريح = Place utility.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#utilities",
+   "url": "chapters/chapter-10-lesson.html#utilities", "page": 185,
    "label": "Information utility"
   },
   "ar": {
@@ -229,7 +229,7 @@ const CH10_POOL = [
   "answerIndex": 3,
   "explanation": "✅ All of the above (+ control/cost وأهداف التغطية).",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#determinants",
+   "url": "chapters/chapter-10-lesson.html#determinants", "page": 184,
    "label": "Determinants"
   },
   "ar": {
@@ -249,7 +249,7 @@ const CH10_POOL = [
   "answer": true,
   "explanation": "✅ صح.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#customer",
+   "url": "chapters/chapter-10-lesson.html#customer", "page": 185,
    "label": "Customer"
   },
   "ar": {
@@ -263,7 +263,7 @@ const CH10_POOL = [
   "answer": false,
   "explanation": "❌ خطأ: <b>أطول</b> لأنو الزبائن أكتر ومنتشرين وبيشتروا كميات أصغر.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#customer",
+   "url": "chapters/chapter-10-lesson.html#customer", "page": 186,
    "label": "Consumer channels"
   },
   "ar": {
@@ -283,7 +283,7 @@ const CH10_POOL = [
   "answerIndex": 3,
   "explanation": "✅ All of the above.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#customer",
+   "url": "chapters/chapter-10-lesson.html#customer", "page": 186,
    "label": "Consumer channels"
   },
   "ar": {
@@ -303,7 +303,7 @@ const CH10_POOL = [
   "answer": true,
   "explanation": "✅ صح.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#customer",
+   "url": "chapters/chapter-10-lesson.html#customer", "page": 186,
    "label": "Channel length"
   },
   "ar": {
@@ -317,7 +317,7 @@ const CH10_POOL = [
   "answer": true,
   "explanation": "✅ صح، وهاد أكبر عائق قدام السيارات الأمريكية هناك.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#customer",
+   "url": "chapters/chapter-10-lesson.html#customer", "page": 186,
    "label": "Door-to-door"
   },
   "ar": {
@@ -337,7 +337,7 @@ const CH10_POOL = [
   "answerIndex": 0,
   "explanation": "✅ Intensive distribution.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#nature",
+   "url": "chapters/chapter-10-lesson.html#nature", "page": 187,
    "label": "Nature of product"
   },
   "ar": {
@@ -357,7 +357,7 @@ const CH10_POOL = [
   "answer": true,
   "explanation": "✅ صح: الزبون بيقارن وبيدوّر بنفسو، والظهور المحدود مو عائق.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#nature",
+   "url": "chapters/chapter-10-lesson.html#nature", "page": 187,
    "label": "Prestigious product"
   },
   "ar": {
@@ -377,7 +377,7 @@ const CH10_POOL = [
   "answerIndex": 1,
   "explanation": "✅ Legal regulations.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#legal10",
+   "url": "chapters/chapter-10-lesson.html#legal10", "page": 188,
    "label": "Legal regulations"
   },
   "ar": {
@@ -397,7 +397,7 @@ const CH10_POOL = [
   "answer": true,
   "explanation": "✅ صح.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#legal10",
+   "url": "chapters/chapter-10-lesson.html#legal10", "page": 188,
    "label": "Saudi Arabia"
   },
   "ar": {
@@ -411,7 +411,7 @@ const CH10_POOL = [
   "answer": true,
   "explanation": "✅ صح.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#legal10",
+   "url": "chapters/chapter-10-lesson.html#legal10", "page": 188,
    "label": "Japanese distribution"
   },
   "ar": {
@@ -425,7 +425,7 @@ const CH10_POOL = [
   "answer": true,
   "explanation": "✅ صح.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#legal10",
+   "url": "chapters/chapter-10-lesson.html#legal10", "page": 188,
    "label": "Exclusive representation"
   },
   "ar": {
@@ -439,7 +439,7 @@ const CH10_POOL = [
   "answer": false,
   "explanation": "❌ خطأ: بيأدي لـ<b>خسارة جزء من التحكم</b>. التحكم العالي من قوة البيع الخاصة بالشركة.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#control10",
+   "url": "chapters/chapter-10-lesson.html#control10", "page": 189,
    "label": "Control/cost"
   },
   "ar": {
@@ -459,7 +459,7 @@ const CH10_POOL = [
   "answerIndex": 0,
   "explanation": "✅ Control vs resource commitment costs.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#control10",
+   "url": "chapters/chapter-10-lesson.html#control10", "page": 189,
    "label": "Control/cost"
   },
   "ar": {
@@ -485,7 +485,7 @@ const CH10_POOL = [
   "answerIndex": 0,
   "explanation": "✅ Intensive coverage.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#coverage",
+   "url": "chapters/chapter-10-lesson.html#coverage", "page": 189,
    "label": "Intensive"
   },
   "ar": {
@@ -511,7 +511,7 @@ const CH10_POOL = [
   "answerIndex": 2,
   "explanation": "✅ Exclusive coverage.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#coverage",
+   "url": "chapters/chapter-10-lesson.html#coverage", "page": 189,
    "label": "Exclusive"
   },
   "ar": {
@@ -531,7 +531,7 @@ const CH10_POOL = [
   "answer": true,
   "explanation": "✅ صح.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#coverage",
+   "url": "chapters/chapter-10-lesson.html#coverage", "page": 189,
    "label": "Selective"
   },
   "ar": {
@@ -551,7 +551,7 @@ const CH10_POOL = [
   "answerIndex": 1,
   "explanation": "✅ Foreign distributor (غالباً بيعتبر مستورد أو تاجر جملة أجنبي).",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#direct-int",
+   "url": "chapters/chapter-10-lesson.html#direct-int", "page": 191,
    "label": "Foreign distributor"
   },
   "ar": {
@@ -571,7 +571,7 @@ const CH10_POOL = [
   "answer": false,
   "explanation": "❌ خطأ: لازم يكون <b>استهلاكي</b>.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#direct-int",
+   "url": "chapters/chapter-10-lesson.html#direct-int", "page": 191,
    "label": "Foreign retailer"
   },
   "ar": {
@@ -591,7 +591,7 @@ const CH10_POOL = [
   "answerIndex": 2,
   "explanation": "✅ State-controlled trading companies.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#direct-int",
+   "url": "chapters/chapter-10-lesson.html#direct-int", "page": 191,
    "label": "State-controlled"
   },
   "ar": {
@@ -611,7 +611,7 @@ const CH10_POOL = [
   "answer": true,
   "explanation": "✅ صح.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#direct-int",
+   "url": "chapters/chapter-10-lesson.html#direct-int", "page": 191,
    "label": "End user"
   },
   "ar": {
@@ -631,7 +631,7 @@ const CH10_POOL = [
   "answerIndex": 2,
   "explanation": "✅ Export broker.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#indirect-int",
+   "url": "chapters/chapter-10-lesson.html#indirect-int", "page": 191,
    "label": "Export broker"
   },
   "ar": {
@@ -651,7 +651,7 @@ const CH10_POOL = [
   "answer": false,
   "explanation": "❌ خطأ: <b>does not take the title</b>.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#indirect-int",
+   "url": "chapters/chapter-10-lesson.html#indirect-int", "page": 192,
    "label": "Export broker"
   },
   "ar": {
@@ -665,7 +665,7 @@ const CH10_POOL = [
   "answer": true,
   "explanation": "✅ صح، والاتنين بعمولة.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#indirect-int",
+   "url": "chapters/chapter-10-lesson.html#indirect-int", "page": 192,
    "label": "Export agent"
   },
   "ar": {
@@ -685,7 +685,7 @@ const CH10_POOL = [
   "answerIndex": 3,
   "explanation": "✅ Manufacturer's export agent (sales representative).",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#indirect-int",
+   "url": "chapters/chapter-10-lesson.html#indirect-int", "page": 192,
    "label": "Export agent"
   },
   "ar": {
@@ -711,7 +711,7 @@ const CH10_POOL = [
   "answerIndex": 3,
   "explanation": "✅ EMC: أجرها عمولة، راتب، أو retainer + عمولة.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#indirect-int",
+   "url": "chapters/chapter-10-lesson.html#indirect-int", "page": 192,
    "label": "EMC"
   },
   "ar": {
@@ -737,7 +737,7 @@ const CH10_POOL = [
   "answerIndex": 3,
   "explanation": "✅ Cooperative exporter.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#indirect-int",
+   "url": "chapters/chapter-10-lesson.html#indirect-int", "page": 193,
    "label": "Cooperative exporter"
   },
   "ar": {
@@ -763,7 +763,7 @@ const CH10_POOL = [
   "answerIndex": 2,
   "explanation": "✅ Purchasing/buying agent.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#indirect-int",
+   "url": "chapters/chapter-10-lesson.html#indirect-int", "page": 193,
    "label": "Buying agent"
   },
   "ar": {
@@ -783,7 +783,7 @@ const CH10_POOL = [
   "answer": true,
   "explanation": "✅ صح.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#indirect-int",
+   "url": "chapters/chapter-10-lesson.html#indirect-int", "page": 193,
    "label": "Country-controlled buying agent"
   },
   "ar": {
@@ -803,7 +803,7 @@ const CH10_POOL = [
   "answerIndex": 1,
   "explanation": "✅ Export merchant.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#indirect-int",
+   "url": "chapters/chapter-10-lesson.html#indirect-int", "page": 194,
    "label": "Export merchant"
   },
   "ar": {
@@ -829,7 +829,7 @@ const CH10_POOL = [
   "answerIndex": 2,
   "explanation": "✅ Sogo shosha (trading companies).",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#indirect-int",
+   "url": "chapters/chapter-10-lesson.html#indirect-int", "page": 194,
    "label": "Trading companies"
   },
   "ar": {
@@ -849,7 +849,7 @@ const CH10_POOL = [
   "answer": true,
   "explanation": "✅ صح.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#indirect-int",
+   "url": "chapters/chapter-10-lesson.html#indirect-int", "page": 194,
    "label": "Trading companies"
   },
   "ar": {
@@ -863,7 +863,7 @@ const CH10_POOL = [
   "answer": true,
   "explanation": "✅ صح، وإلو حق حصري.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#indirect-int",
+   "url": "chapters/chapter-10-lesson.html#indirect-int", "page": 194,
    "label": "Export distributor"
   },
   "ar": {
@@ -877,7 +877,7 @@ const CH10_POOL = [
   "answer": true,
   "explanation": "✅ صح.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#online",
+   "url": "chapters/chapter-10-lesson.html#online", "page": 194,
    "label": "Online retail"
   },
   "ar": {
@@ -897,7 +897,7 @@ const CH10_POOL = [
   "answerIndex": 1,
   "explanation": "✅ Multi-channel retailing.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#online",
+   "url": "chapters/chapter-10-lesson.html#online", "page": 194,
    "label": "Multi-channel retailing"
   },
   "ar": {
@@ -923,7 +923,7 @@ const CH10_POOL = [
   "answerIndex": 3,
   "explanation": "✅ Information delivery (offline/online) + Transaction fulfillment (pick up/delivered).",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#matrix",
+   "url": "chapters/chapter-10-lesson.html#matrix", "page": 195,
    "label": "Matrix"
   },
   "ar": {
@@ -949,7 +949,7 @@ const CH10_POOL = [
   "answerIndex": 3,
   "explanation": "✅ All of the above.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#dealing",
+   "url": "chapters/chapter-10-lesson.html#dealing", "page": 196,
    "label": "Guidelines"
   },
   "ar": {
@@ -969,7 +969,7 @@ const CH10_POOL = [
   "answer": false,
   "explanation": "❌ خطأ: بالعكس، دوّر على <b>اللي بيبني سوق</b>.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#dealing",
+   "url": "chapters/chapter-10-lesson.html#dealing", "page": 196,
    "label": "Guidelines"
   },
   "ar": {
@@ -983,7 +983,7 @@ const CH10_POOL = [
   "answer": false,
   "explanation": "❌ خطأ: <b>long-term partners</b>.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#dealing",
+   "url": "chapters/chapter-10-lesson.html#dealing", "page": 196,
    "label": "Guidelines"
   },
   "ar": {
@@ -1003,7 +1003,7 @@ const CH10_POOL = [
   "answerIndex": 2,
   "explanation": "✅ One or two years.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#contract",
+   "url": "chapters/chapter-10-lesson.html#contract", "page": 196,
    "label": "Contract duration"
   },
   "ar": {
@@ -1029,7 +1029,7 @@ const CH10_POOL = [
   "answerIndex": 2,
   "explanation": "✅ 10–20%، أما الموزعين فمن الخصومات (functional discount).",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#contract",
+   "url": "chapters/chapter-10-lesson.html#contract", "page": 197,
    "label": "Payment"
   },
   "ar": {
@@ -1055,7 +1055,7 @@ const CH10_POOL = [
   "answerIndex": 3,
   "explanation": "✅ All of the above (+ payment، product and conditions of sale).",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#contract",
+   "url": "chapters/chapter-10-lesson.html#contract", "page": 197,
    "label": "Contract elements"
   },
   "ar": {
@@ -1075,7 +1075,7 @@ const CH10_POOL = [
   "answer": true,
   "explanation": "✅ صح.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#contract",
+   "url": "chapters/chapter-10-lesson.html#contract", "page": 197,
    "label": "Geographic boundaries"
   },
   "ar": {
@@ -1095,7 +1095,7 @@ const CH10_POOL = [
   "answerIndex": 0,
   "explanation": "✅ Physical distribution.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#physical",
+   "url": "chapters/chapter-10-lesson.html#physical", "page": 197,
    "label": "Physical distribution"
   },
   "ar": {
@@ -1121,7 +1121,7 @@ const CH10_POOL = [
   "answerIndex": 3,
   "explanation": "✅ Logistics.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#physical",
+   "url": "chapters/chapter-10-lesson.html#physical", "page": 197,
    "label": "Logistics"
   },
   "ar": {
@@ -1147,7 +1147,7 @@ const CH10_POOL = [
   "answerIndex": 3,
   "explanation": "✅ All of the above.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#physical",
+   "url": "chapters/chapter-10-lesson.html#physical", "page": 197,
    "label": "Activities"
   },
   "ar": {
@@ -1173,7 +1173,7 @@ const CH10_POOL = [
   "answerIndex": 3,
   "explanation": "✅ Order delivery.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#order",
+   "url": "chapters/chapter-10-lesson.html#order", "page": 198,
    "label": "Order delivery"
   },
   "ar": {
@@ -1199,7 +1199,7 @@ const CH10_POOL = [
   "answerIndex": 3,
   "explanation": "✅ Distribution center. (المستودع بيخزّن لحد البيع.)",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#warehousing",
+   "url": "chapters/chapter-10-lesson.html#warehousing", "page": 198,
    "label": "Distribution center"
   },
   "ar": {
@@ -1219,7 +1219,7 @@ const CH10_POOL = [
   "answer": true,
   "explanation": "✅ صح.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#warehousing",
+   "url": "chapters/chapter-10-lesson.html#warehousing", "page": 198,
    "label": "Warehousing"
   },
   "ar": {
@@ -1233,7 +1233,7 @@ const CH10_POOL = [
   "answer": true,
   "explanation": "✅ صح.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#inventory",
+   "url": "chapters/chapter-10-lesson.html#inventory", "page": 198,
    "label": "Inventory management"
   },
   "ar": {
@@ -1253,7 +1253,7 @@ const CH10_POOL = [
   "answerIndex": 0,
   "explanation": "✅ Truck.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#transport",
+   "url": "chapters/chapter-10-lesson.html#transport", "page": 199,
    "label": "Truck"
   },
   "ar": {
@@ -1273,7 +1273,7 @@ const CH10_POOL = [
   "answer": true,
   "explanation": "✅ صح.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#transport",
+   "url": "chapters/chapter-10-lesson.html#transport", "page": 199,
    "label": "Inland water"
   },
   "ar": {
@@ -1287,7 +1287,7 @@ const CH10_POOL = [
   "answer": false,
   "explanation": "❌ خطأ: <b>low</b>، لأنو تقريباً 200 سفينة شحن بتغرق كل سنة.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#transport",
+   "url": "chapters/chapter-10-lesson.html#transport", "page": 200,
    "label": "Water reliability"
   },
   "ar": {
@@ -1307,7 +1307,7 @@ const CH10_POOL = [
   "answerIndex": 3,
   "explanation": "✅ Air، بس الأغلى.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#transport",
+   "url": "chapters/chapter-10-lesson.html#transport", "page": 200,
    "label": "Air"
   },
   "ar": {
@@ -1333,7 +1333,7 @@ const CH10_POOL = [
   "answerIndex": 0,
   "explanation": "✅ Low capability. مزاياه: كلفة قليلة وموثوقية عالية.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#transport",
+   "url": "chapters/chapter-10-lesson.html#transport", "page": 200,
    "label": "Internet"
   },
   "ar": {

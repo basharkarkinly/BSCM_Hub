@@ -8,7 +8,7 @@ const CH7_POOL = [
   "answer": true,
   "explanation": "صح ✔️ — القانون أعطاها الصفة التجارية أياً كان موضوعها مدني أو تجاري. (سؤال من أسئلة الفصل بالمقرر)",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#llc",
+   "url": "chapters/chapter-7-lesson.html#llc", "page": 191,
    "label": "الشركة المحدودة المسؤولية وخصائصها"
   }
  },
@@ -25,7 +25,7 @@ const CH7_POOL = [
   "answerIndex": 0,
   "explanation": "الجواب: <b>المحدودة المسؤولية</b> (ومثلها المساهمة المغفلة).",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#llc",
+   "url": "chapters/chapter-7-lesson.html#llc", "page": 191,
    "label": "الشركة المحدودة المسؤولية وخصائصها"
   }
  },
@@ -36,7 +36,7 @@ const CH7_POOL = [
   "answer": false,
   "explanation": "خطأ — الشريك بالمحدودة <b>ما بيكتسب صفة التاجر</b> ولو كان مدير، وإفلاس الشركة ما بيجر إفلاسه.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#llc",
+   "url": "chapters/chapter-7-lesson.html#llc", "page": 192,
    "label": "الشركة المحدودة المسؤولية وخصائصها"
   }
  },
@@ -53,7 +53,7 @@ const CH7_POOL = [
   "answerIndex": 3,
   "explanation": "الجواب: <b>جميع ما سبق</b> — التلاتة حالات اللي بتتجاوز فيها المسؤولية حدود الحصة (الأخيرة على المديرين).",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#llc",
+   "url": "chapters/chapter-7-lesson.html#llc", "page": 192,
    "label": "الشركة المحدودة المسؤولية وخصائصها"
   }
  },
@@ -64,7 +64,7 @@ const CH7_POOL = [
   "answer": true,
   "explanation": "صح ✔️ — إذا ترتب على هالشي خداع الغير.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#llc",
+   "url": "chapters/chapter-7-lesson.html#llc", "page": 192,
    "label": "الشركة المحدودة المسؤولية وخصائصها"
   }
  },
@@ -75,7 +75,7 @@ const CH7_POOL = [
   "answer": true,
   "explanation": "صح ✔️",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#llc",
+   "url": "chapters/chapter-7-lesson.html#llc", "page": 193,
    "label": "الشركة المحدودة المسؤولية وخصائصها"
   }
  },
@@ -92,7 +92,7 @@ const CH7_POOL = [
   "answerIndex": 0,
   "explanation": "الجواب: <b>المحدودة المسؤولية</b>.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#llc",
+   "url": "chapters/chapter-7-lesson.html#llc", "page": 192,
    "label": "الشركة المحدودة المسؤولية وخصائصها"
   }
  },
@@ -109,7 +109,7 @@ const CH7_POOL = [
   "answerIndex": 0,
   "explanation": "الجواب: <b>حصص متساوية القيمة غير قابلة للتجزئة</b>.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#llc_capital",
+   "url": "chapters/chapter-7-lesson.html#llc_capital", "page": 204,
    "label": "رأس مال المحدودة وإدارتها"
   }
  },
@@ -126,7 +126,7 @@ const CH7_POOL = [
   "answerIndex": 3,
   "explanation": "الجواب: <b>مالك الجزء الأكبر</b>. وإذا تساوت الملكية ← المدير بيحدد. (سؤال من أسئلة الفصل بالمقرر)",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#llc_capital",
+   "url": "chapters/chapter-7-lesson.html#llc_capital", "page": 193,
    "label": "رأس مال المحدودة وإدارتها"
   }
  },
@@ -137,7 +137,7 @@ const CH7_POOL = [
   "answer": false,
   "explanation": "خطأ — <b>ما بيجوز</b>: لا اكتتاب عام، ولا إدراج بسوق مالية، ولا أسناد قرض. وممنوع عليها كمان: التأمين، المصارف، والتوفير.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#llc_capital",
+   "url": "chapters/chapter-7-lesson.html#llc_capital", "page": 194,
    "label": "رأس مال المحدودة وإدارتها"
   }
  },
@@ -154,7 +154,7 @@ const CH7_POOL = [
   "answerIndex": 3,
   "explanation": "الجواب: <b>جميع ما سبق</b>.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#llc_capital",
+   "url": "chapters/chapter-7-lesson.html#llc_capital", "page": 194,
    "label": "رأس مال المحدودة وإدارتها"
   }
  },
@@ -171,7 +171,7 @@ const CH7_POOL = [
   "answerIndex": 0,
   "explanation": "الجواب: <b>المدير (أو المديرين)، مفتشو الحسابات، الهيئة العامة</b>.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#llc_capital",
+   "url": "chapters/chapter-7-lesson.html#llc_capital", "page": 194,
    "label": "رأس مال المحدودة وإدارتها"
   }
  },
@@ -188,7 +188,7 @@ const CH7_POOL = [
   "answerIndex": 0,
   "explanation": "الجواب: <b>5 مديرين</b>، وبتوصل لـ<b>7</b> إذا الشركاء أكتر من 25.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#llc_capital",
+   "url": "chapters/chapter-7-lesson.html#llc_capital", "page": 195,
    "label": "رأس مال المحدودة وإدارتها"
   }
  },
@@ -205,7 +205,7 @@ const CH7_POOL = [
   "answerIndex": 0,
   "explanation": "الجواب: <b>75%</b> من الحصص الممثلة، وما تقل عن <b>نص رأس المال</b>. باقي القرارات: أكتر من 50% من رأس المال الممثل.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#llc_capital",
+   "url": "chapters/chapter-7-lesson.html#llc_capital", "page": 197,
    "label": "رأس مال المحدودة وإدارتها"
   }
  },
@@ -222,7 +222,7 @@ const CH7_POOL = [
   "answerIndex": 0,
   "explanation": "الجواب: <b>75%</b> من الحصص الممثلة بالاجتماع.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#llc_capital",
+   "url": "chapters/chapter-7-lesson.html#llc_capital", "page": 197,
    "label": "رأس مال المحدودة وإدارتها"
   }
  },
@@ -233,7 +233,7 @@ const CH7_POOL = [
   "answer": true,
   "explanation": "صح ✔️ — وإذا ما توفر، بتتأجل ساعة، وبعدين جلسة تانية بعد 24 ساعة على الأقل بتكون قانونية بمن حضر (إلا قرارات التعديل والحل والدمج والتحويل: بدها حضور 50% من الحصص).",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#llc_capital",
+   "url": "chapters/chapter-7-lesson.html#llc_capital", "page": 196,
    "label": "رأس مال المحدودة وإدارتها"
   }
  },
@@ -250,7 +250,7 @@ const CH7_POOL = [
   "answerIndex": 0,
   "explanation": "الجواب: <b>10%</b> للاحتياطي الإجباري. (الـ20% هي الحد الأقصى للاحتياطي <b>الاختياري</b>)",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#reserve",
+   "url": "chapters/chapter-7-lesson.html#reserve", "page": 197,
    "label": "مالية المحدودة: الاحتياطي الإجباري والاختياري"
   }
  },
@@ -261,7 +261,7 @@ const CH7_POOL = [
   "answer": true,
   "explanation": "صح ✔️",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#reserve",
+   "url": "chapters/chapter-7-lesson.html#reserve", "page": 197,
    "label": "مالية المحدودة: الاحتياطي الإجباري والاختياري"
   }
  },
@@ -278,7 +278,7 @@ const CH7_POOL = [
   "answerIndex": 0,
   "explanation": "الجواب: <b>ربع رأس المال</b>. بس الهيئة العامة بيجوز تقرر الاستمرار لحتى يعادل رأس المال.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#reserve",
+   "url": "chapters/chapter-7-lesson.html#reserve", "page": 197,
    "label": "مالية المحدودة: الاحتياطي الإجباري والاختياري"
   }
  },
@@ -289,7 +289,7 @@ const CH7_POOL = [
   "answer": false,
   "explanation": "خطأ — الالتزام بيوقف لما الاحتياطي يوصل <b>ربع رأس المال</b>. الاستمرار لحد ما يعادل رأس المال <b>جوازي</b> بقرار من الهيئة العامة.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#reserve",
+   "url": "chapters/chapter-7-lesson.html#reserve", "page": 197,
    "label": "مالية المحدودة: الاحتياطي الإجباري والاختياري"
   }
  },
@@ -300,7 +300,7 @@ const CH7_POOL = [
   "answer": true,
   "explanation": "صح ✔️",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#reserve",
+   "url": "chapters/chapter-7-lesson.html#reserve", "page": 198,
    "label": "مالية المحدودة: الاحتياطي الإجباري والاختياري"
   }
  },
@@ -317,7 +317,7 @@ const CH7_POOL = [
   "answerIndex": 0,
   "explanation": "الجواب: <b>20%</b> — وبيجوز توزيعه كأرباح على الشركاء.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#reserve",
+   "url": "chapters/chapter-7-lesson.html#reserve", "page": 198,
    "label": "مالية المحدودة: الاحتياطي الإجباري والاختياري"
   }
  },
@@ -328,7 +328,7 @@ const CH7_POOL = [
   "answer": false,
   "explanation": "خطأ — بتستعمل لتجديد المواد والآلات المستهلكة أو إصلاحها، و<b>ما بيجوز توزيعها</b> كأرباح.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#reserve",
+   "url": "chapters/chapter-7-lesson.html#reserve", "page": 198,
    "label": "مالية المحدودة: الاحتياطي الإجباري والاختياري"
   }
  },
@@ -345,7 +345,7 @@ const CH7_POOL = [
   "answerIndex": 0,
   "explanation": "الجواب: <b>عشرة</b>، وأسهمها قابلة للتداول والإدراج بالسوق. <b>الخاصة</b>: لا تقل عن <b>تلاتة</b> وما بتنطرح أسهمها للاكتتاب العام.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#jsc",
+   "url": "chapters/chapter-7-lesson.html#jsc", "page": 209,
    "label": "الشركة المساهمة المغفلة وخصائصها"
   }
  },
@@ -356,7 +356,7 @@ const CH7_POOL = [
   "answer": false,
   "explanation": "خطأ — هاد للمساهمة <b>العامة</b>. الخاصة ما بتطرح أسهمها للاكتتاب العام.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#jsc",
+   "url": "chapters/chapter-7-lesson.html#jsc", "page": 203,
    "label": "الشركة المساهمة المغفلة وخصائصها"
   }
  },
@@ -367,7 +367,7 @@ const CH7_POOL = [
   "answer": false,
   "explanation": "خطأ — بيجوز <b>إذا كان غرض الشركة استثمار براءة اختراع مسجلة باسم هالشخص</b>. (سؤال من أسئلة الفصل بالمقرر)",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#jsc",
+   "url": "chapters/chapter-7-lesson.html#jsc", "page": 201,
    "label": "الشركة المساهمة المغفلة وخصائصها"
   }
  },
@@ -378,7 +378,7 @@ const CH7_POOL = [
   "answer": false,
   "explanation": "خطأ — حسب المقرر: المساهم <b>ما بيكتسب صفة التاجر</b>، وإفلاس الشركة ما بيجر إفلاسه، ومسؤوليته بقدر القيمة الاسمية لأسهمه. (الشركة نفسها هي التاجر)",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#jsc",
+   "url": "chapters/chapter-7-lesson.html#jsc", "page": 202,
    "label": "الشركة المساهمة المغفلة وخصائصها"
   }
  },
@@ -395,7 +395,7 @@ const CH7_POOL = [
   "answerIndex": 0,
   "explanation": "الجواب: <b>بقدر القيمة الاسمية لأسهمه</b>.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#jsc",
+   "url": "chapters/chapter-7-lesson.html#jsc", "page": 202,
    "label": "الشركة المساهمة المغفلة وخصائصها"
   }
  },
@@ -412,7 +412,7 @@ const CH7_POOL = [
   "answerIndex": 0,
   "explanation": "الجواب: <b>الاشتراك الفعلي + الرغبة الصادقة بتحمل المسؤولية</b>. وعدد المؤسسين ما بيقل عن <b>تلاتة</b> بلجنة مؤسسين، وبلا حد أقصى.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#jsc",
+   "url": "chapters/chapter-7-lesson.html#jsc", "page": 203,
    "label": "الشركة المساهمة المغفلة وخصائصها"
   }
  },
@@ -429,7 +429,7 @@ const CH7_POOL = [
   "answerIndex": 0,
   "explanation": "الجواب: <b>100 ل.س</b> — والقيمة السوقية ممكن تختلف.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#jsc",
+   "url": "chapters/chapter-7-lesson.html#jsc", "page": 203,
    "label": "الشركة المساهمة المغفلة وخصائصها"
   }
  },
@@ -440,7 +440,7 @@ const CH7_POOL = [
   "answer": true,
   "explanation": "صح ✔️ — ضماناً لحقوق دائني الشركة.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#jsc",
+   "url": "chapters/chapter-7-lesson.html#jsc", "page": 210,
    "label": "الشركة المساهمة المغفلة وخصائصها"
   }
  },
@@ -457,7 +457,7 @@ const CH7_POOL = [
   "answerIndex": 2,
   "explanation": "الجواب: <b>أسهم التمتع</b> — استهلاك = رد قيمة السهم للمساهم أثناء حياة الشركة. (سؤال من أسئلة الفصل بالمقرر)",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#shares",
+   "url": "chapters/chapter-7-lesson.html#shares", "page": 221,
    "label": "أنواع الأسهم"
   }
  },
@@ -474,7 +474,7 @@ const CH7_POOL = [
   "answerIndex": 0,
   "explanation": "الجواب: <b>أسهم الامتياز</b>.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#shares",
+   "url": "chapters/chapter-7-lesson.html#shares", "page": 218,
    "label": "أنواع الأسهم"
   }
  },
@@ -491,7 +491,7 @@ const CH7_POOL = [
   "answerIndex": 0,
   "explanation": "الجواب: <b>الأسهم الاسمية</b> — بتصدر باسم شخص معين وبتنتقل بقيد بسجل الشركة.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#shares",
+   "url": "chapters/chapter-7-lesson.html#shares", "page": 214,
    "label": "أنواع الأسهم"
   }
  },
@@ -508,7 +508,7 @@ const CH7_POOL = [
   "answerIndex": 0,
   "explanation": "الجواب: <b>نقدية وعينية</b>. (الشكل: اسمية/لأمر/لحامل — توزيع الأرباح: عادية/امتياز — العلاقة برأس المال: رأس مال/تمتع)",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#shares",
+   "url": "chapters/chapter-7-lesson.html#shares", "page": 221,
    "label": "أنواع الأسهم"
   }
  },
@@ -525,7 +525,7 @@ const CH7_POOL = [
   "answerIndex": 0,
   "explanation": "الجواب: <b>40%</b>، والباقي خلال مدة ما بتزيد عن 3 سنين من التصديق على النظام الأساسي. وما بيجوز تداول أسهم المؤسسين النقدية قبل 3 سنين من الشهر.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#shares",
+   "url": "chapters/chapter-7-lesson.html#shares", "page": 211,
    "label": "أنواع الأسهم"
   }
  },
@@ -542,7 +542,7 @@ const CH7_POOL = [
   "answerIndex": 0,
   "explanation": "الجواب: <b>التأسيسية</b> — بتنعقد خلال 30 يوم من تخصيص الأسهم، وبتنتخب أول مجلس إدارة ومدققي الحسابات.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#jsc_admin",
+   "url": "chapters/chapter-7-lesson.html#jsc_admin", "page": 223,
    "label": "إدارة المساهمة المغفلة: الهيئات العامة ومجلس الإدارة"
   }
  },
@@ -553,7 +553,7 @@ const CH7_POOL = [
   "answer": true,
   "explanation": "صح ✔️ — والجلسة الأولى قانونية بحضور أكتر من نص الأسهم، وقراراتها بأكثرية تزيد على 50% من الأسهم الممثلة.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#jsc_admin",
+   "url": "chapters/chapter-7-lesson.html#jsc_admin", "page": 225,
    "label": "إدارة المساهمة المغفلة: الهيئات العامة ومجلس الإدارة"
   }
  },
@@ -570,7 +570,7 @@ const CH7_POOL = [
   "answerIndex": 0,
   "explanation": "الجواب: <b>75%</b>. الجلسة التانية: <b>40%</b>. والدعوة بطلب مساهمين يحملون <b>25%</b> على الأقل.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#jsc_admin",
+   "url": "chapters/chapter-7-lesson.html#jsc_admin", "page": 227,
    "label": "إدارة المساهمة المغفلة: الهيئات العامة ومجلس الإدارة"
   }
  },
@@ -587,7 +587,7 @@ const CH7_POOL = [
   "answerIndex": 0,
   "explanation": "الجواب: <b>ثلثي الأسهم الممثلة</b>، ولازم تكون <b>أكتر من نص رأس المال</b> بالتعديل والدمج والحل.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#jsc_admin",
+   "url": "chapters/chapter-7-lesson.html#jsc_admin", "page": 227,
    "label": "إدارة المساهمة المغفلة: الهيئات العامة ومجلس الإدارة"
   }
  },
@@ -604,7 +604,7 @@ const CH7_POOL = [
   "answerIndex": 0,
   "explanation": "الجواب: ثلثا الممثلة = 800,000، بس بالحل لازم الأكثرية <b>تزيد على نص رأس المال</b> = أكتر من <b>1,000,000</b> ← فالحد الأدنى أكتر من مليون سهم. (حالة عملية من أسئلة الفصل بالمقرر)",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#jsc_admin",
+   "url": "chapters/chapter-7-lesson.html#jsc_admin", "page": 227,
    "label": "إدارة المساهمة المغفلة: الهيئات العامة ومجلس الإدارة"
   }
  },
@@ -615,7 +615,7 @@ const CH7_POOL = [
   "answer": true,
   "explanation": "صح ✔️ — والقرارات بأغلبية الحاضرين والممثلين وملزمة للكل.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#jsc_admin",
+   "url": "chapters/chapter-7-lesson.html#jsc_admin", "page": 228,
    "label": "إدارة المساهمة المغفلة: الهيئات العامة ومجلس الإدارة"
   }
  },
@@ -626,7 +626,7 @@ const CH7_POOL = [
   "answer": false,
   "explanation": "خطأ — ما بيجوز يكون مدقق: مساهم، أو بيتقاضى أجر منها، أو شريك أو قريب لعضو مجلس إدارة حتى الدرجة الرابعة.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#jsc_admin",
+   "url": "chapters/chapter-7-lesson.html#jsc_admin", "page": 228,
    "label": "إدارة المساهمة المغفلة: الهيئات العامة ومجلس الإدارة"
   }
  }

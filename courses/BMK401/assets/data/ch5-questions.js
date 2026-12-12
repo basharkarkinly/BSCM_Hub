@@ -14,7 +14,7 @@ const CH5_POOL = [
   "answerIndex": 2,
   "explanation": "هذا تعريف سلوك المستهلك.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#concept",
+   "url": "chapters/chapter-5-lesson.html#concept", "page": 91,
    "label": "مفهوم سلوك المستهلك"
   }
  },
@@ -31,7 +31,7 @@ const CH5_POOL = [
   "answerIndex": 0,
   "explanation": "المستهلك النهائي (الفرد) End User.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#concept",
+   "url": "chapters/chapter-5-lesson.html#concept", "page": 91,
    "label": "مفهوم سلوك المستهلك"
   }
  },
@@ -48,7 +48,7 @@ const CH5_POOL = [
   "answerIndex": 1,
   "explanation": "المستهلك الصناعي (من شركات الأعمال).",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#concept",
+   "url": "chapters/chapter-5-lesson.html#concept", "page": 92,
    "label": "مفهوم سلوك المستهلك"
   }
  },
@@ -65,7 +65,7 @@ const CH5_POOL = [
   "answerIndex": 0,
   "explanation": "المرحلة الأولى: إدراك الحاجة.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#process",
+   "url": "chapters/chapter-5-lesson.html#process", "page": 93,
    "label": "مراحل عملية اتخاذ قرار الشراء"
   }
  },
@@ -82,7 +82,7 @@ const CH5_POOL = [
   "answerIndex": 1,
   "explanation": "البحث عن المعلومات.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#process",
+   "url": "chapters/chapter-5-lesson.html#process", "page": 93,
    "label": "مراحل عملية اتخاذ قرار الشراء"
   }
  },
@@ -99,7 +99,7 @@ const CH5_POOL = [
   "answerIndex": 0,
   "explanation": "هذا إدراك الحاجة.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#process",
+   "url": "chapters/chapter-5-lesson.html#process", "page": 93,
    "label": "مراحل عملية اتخاذ قرار الشراء"
   }
  },
@@ -116,7 +116,7 @@ const CH5_POOL = [
   "answerIndex": 1,
   "explanation": "بعد إدراك الحاجة: البحث عن المعلومات.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#process",
+   "url": "chapters/chapter-5-lesson.html#process", "page": 93,
    "label": "مراحل عملية اتخاذ قرار الشراء"
   }
  },
@@ -133,7 +133,7 @@ const CH5_POOL = [
   "answerIndex": 1,
   "explanation": "البحث عن المعلومات.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#process",
+   "url": "chapters/chapter-5-lesson.html#process", "page": 93,
    "label": "مراحل عملية اتخاذ قرار الشراء"
   }
  },
@@ -150,7 +150,7 @@ const CH5_POOL = [
   "answerIndex": 0,
   "explanation": "التقييم ما بعد الشراء.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#process",
+   "url": "chapters/chapter-5-lesson.html#process", "page": 97,
    "label": "مراحل عملية اتخاذ قرار الشراء"
   }
  },
@@ -167,7 +167,7 @@ const CH5_POOL = [
   "answerIndex": 2,
   "explanation": "تقييم البدائل.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#process",
+   "url": "chapters/chapter-5-lesson.html#process", "page": 96,
    "label": "مراحل عملية اتخاذ قرار الشراء"
   }
  },
@@ -184,7 +184,7 @@ const CH5_POOL = [
   "answerIndex": 2,
   "explanation": "تقييم البدائل = الصندوق الأسود.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#process",
+   "url": "chapters/chapter-5-lesson.html#process", "page": 96,
    "label": "مراحل عملية اتخاذ قرار الشراء"
   }
  },
@@ -201,7 +201,7 @@ const CH5_POOL = [
   "answerIndex": 3,
   "explanation": "لهيك صعب نفصل تقييم البدائل عن جمع المعلومات.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#process",
+   "url": "chapters/chapter-5-lesson.html#process", "page": 95,
    "label": "مراحل عملية اتخاذ قرار الشراء"
   }
  },
@@ -218,7 +218,7 @@ const CH5_POOL = [
   "answerIndex": 3,
   "explanation": "السلع الميسرة = شراء روتيني، تكلفة قليلة، مخاطرة منخفضة.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#types",
+   "url": "chapters/chapter-5-lesson.html#types", "page": 99,
    "label": "أنواع قرار الشراء"
   }
  },
@@ -235,7 +235,7 @@ const CH5_POOL = [
   "answerIndex": 3,
   "explanation": "تتصف بواحدة على الأقل من هذه الخصائص الثلاث.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#types",
+   "url": "chapters/chapter-5-lesson.html#types", "page": 98,
    "label": "أنواع قرار الشراء"
   }
  },
@@ -252,7 +252,7 @@ const CH5_POOL = [
   "answerIndex": 3,
   "explanation": "الشراء المعقد تكراره قليل جداً.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#types",
+   "url": "chapters/chapter-5-lesson.html#types", "page": 99,
    "label": "أنواع قرار الشراء"
   }
  },
@@ -269,7 +269,7 @@ const CH5_POOL = [
   "answerIndex": 0,
   "explanation": "روتيني: منخفضة، محدود: متوسطة، معقد: مرتفعة.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#types",
+   "url": "chapters/chapter-5-lesson.html#types", "page": 99,
    "label": "أنواع قرار الشراء"
   }
  },
@@ -286,7 +286,7 @@ const CH5_POOL = [
   "answerIndex": 2,
   "explanation": "الشراء الروتيني مخاطرته منخفضة.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#types",
+   "url": "chapters/chapter-5-lesson.html#types", "page": 99,
    "label": "أنواع قرار الشراء"
   }
  },
@@ -303,7 +303,7 @@ const CH5_POOL = [
   "answerIndex": 1,
   "explanation": "المخاطر الاجتماعية.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#risks",
+   "url": "chapters/chapter-5-lesson.html#risks", "page": 100,
    "label": "المخاطر المرتبطة بقرار الشراء"
   }
  },
@@ -320,7 +320,7 @@ const CH5_POOL = [
   "answerIndex": 0,
   "explanation": "المخاطر المادية.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#risks",
+   "url": "chapters/chapter-5-lesson.html#risks", "page": 100,
    "label": "المخاطر المرتبطة بقرار الشراء"
   }
  },
@@ -337,7 +337,7 @@ const CH5_POOL = [
   "answerIndex": 3,
   "explanation": "مخاطر الأداء أو الوظيفية.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#risks",
+   "url": "chapters/chapter-5-lesson.html#risks", "page": 100,
    "label": "المخاطر المرتبطة بقرار الشراء"
   }
  },
@@ -354,7 +354,7 @@ const CH5_POOL = [
   "answerIndex": 2,
   "explanation": "المخاطر النفسية.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#risks",
+   "url": "chapters/chapter-5-lesson.html#risks", "page": 100,
    "label": "المخاطر المرتبطة بقرار الشراء"
   }
  },
@@ -371,7 +371,7 @@ const CH5_POOL = [
   "answerIndex": 2,
   "explanation": "العوامل النفسية.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#psych",
+   "url": "chapters/chapter-5-lesson.html#psych", "page": 105,
    "label": "العوامل النفسية"
   }
  },
@@ -388,7 +388,7 @@ const CH5_POOL = [
   "answerIndex": 3,
   "explanation": "العوامل الشخصية.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#personal",
+   "url": "chapters/chapter-5-lesson.html#personal", "page": 113,
    "label": "العوامل الشخصية"
   }
  },
@@ -405,7 +405,7 @@ const CH5_POOL = [
   "answerIndex": 1,
   "explanation": "الإدراك ينتج عن تقاطع عوامل المثير (الحجم، اللون…) والعوامل الشخصية.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#psych",
+   "url": "chapters/chapter-5-lesson.html#psych", "page": 105,
    "label": "العوامل النفسية"
   }
  },
@@ -422,7 +422,7 @@ const CH5_POOL = [
   "answerIndex": 1,
   "explanation": "الدافع Motive.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#psych",
+   "url": "chapters/chapter-5-lesson.html#psych", "page": 102,
    "label": "العوامل النفسية"
   }
  },
@@ -439,7 +439,7 @@ const CH5_POOL = [
   "answerIndex": 1,
   "explanation": "الدوافع (الحوافز) Drives — أول متغيرات التعلم.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#psych",
+   "url": "chapters/chapter-5-lesson.html#psych", "page": 106,
    "label": "العوامل النفسية"
   }
  },
@@ -456,7 +456,7 @@ const CH5_POOL = [
   "answerIndex": 0,
   "explanation": "التعلم Learning.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#psych",
+   "url": "chapters/chapter-5-lesson.html#psych", "page": 105,
    "label": "العوامل النفسية"
   }
  },
@@ -473,7 +473,7 @@ const CH5_POOL = [
   "answerIndex": 0,
   "explanation": "الإدراك Perception.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#psych",
+   "url": "chapters/chapter-5-lesson.html#psych", "page": 104,
    "label": "العوامل النفسية"
   }
  },
@@ -490,7 +490,7 @@ const CH5_POOL = [
   "answerIndex": 3,
   "explanation": "الاتجاهات Attitudes.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#psych",
+   "url": "chapters/chapter-5-lesson.html#psych", "page": 107,
    "label": "العوامل النفسية"
   }
  },
@@ -507,7 +507,7 @@ const CH5_POOL = [
   "answerIndex": 0,
   "explanation": "المثيرات الحسية (المنبهات) Stimulus.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#psych",
+   "url": "chapters/chapter-5-lesson.html#psych", "page": 106,
    "label": "العوامل النفسية"
   }
  },
@@ -524,7 +524,7 @@ const CH5_POOL = [
   "answerIndex": 2,
   "explanation": "الاستجابة Response.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#psych",
+   "url": "chapters/chapter-5-lesson.html#psych", "page": 106,
    "label": "العوامل النفسية"
   }
  },
@@ -541,7 +541,7 @@ const CH5_POOL = [
   "answerIndex": 3,
   "explanation": "التعزيز Reinforcement.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#psych",
+   "url": "chapters/chapter-5-lesson.html#psych", "page": 106,
    "label": "العوامل النفسية"
   }
  },
@@ -558,7 +558,7 @@ const CH5_POOL = [
   "answerIndex": 1,
   "explanation": "المعتقدات.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#psych",
+   "url": "chapters/chapter-5-lesson.html#psych", "page": 107,
    "label": "العوامل النفسية"
   }
  },
@@ -575,7 +575,7 @@ const CH5_POOL = [
   "answerIndex": 1,
   "explanation": "الثقافة Culture.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#cultural",
+   "url": "chapters/chapter-5-lesson.html#cultural", "page": 108,
    "label": "العوامل الثقافية"
   }
  },
@@ -592,7 +592,7 @@ const CH5_POOL = [
   "answerIndex": 1,
   "explanation": "مثال المقرر على أثر الثقافة.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#cultural",
+   "url": "chapters/chapter-5-lesson.html#cultural", "page": 108,
    "label": "العوامل الثقافية"
   }
  },
@@ -609,7 +609,7 @@ const CH5_POOL = [
   "answerIndex": 2,
   "explanation": "الطبقات الاجتماعية Social Classes.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#cultural",
+   "url": "chapters/chapter-5-lesson.html#cultural", "page": 110,
    "label": "العوامل الثقافية"
   }
  },
@@ -626,7 +626,7 @@ const CH5_POOL = [
   "answerIndex": 2,
   "explanation": "الطبقات الاجتماعية من العوامل الثقافية.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#social",
+   "url": "chapters/chapter-5-lesson.html#social", "page": 108,
    "label": "العوامل الاجتماعية"
   }
  },
@@ -643,7 +643,7 @@ const CH5_POOL = [
   "answerIndex": 3,
   "explanation": "الطرق الثلاث حسب المقرر.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#social",
+   "url": "chapters/chapter-5-lesson.html#social", "page": 111,
    "label": "العوامل الاجتماعية"
   }
  },
@@ -660,7 +660,7 @@ const CH5_POOL = [
   "answerIndex": 1,
   "explanation": "قادة الرأي Opinion Leaders.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#social",
+   "url": "chapters/chapter-5-lesson.html#social", "page": 112,
    "label": "العوامل الاجتماعية"
   }
  },
@@ -677,7 +677,7 @@ const CH5_POOL = [
   "answerIndex": 1,
   "explanation": "مثال المقرر على قادة الرأي.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#social",
+   "url": "chapters/chapter-5-lesson.html#social", "page": 112,
    "label": "العوامل الاجتماعية"
   }
  },
@@ -694,7 +694,7 @@ const CH5_POOL = [
   "answerIndex": 3,
   "explanation": "AIO = Activities, Interests, Opinions.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#personal",
+   "url": "chapters/chapter-5-lesson.html#personal", "page": 115,
    "label": "العوامل الشخصية"
   }
  },
@@ -711,7 +711,7 @@ const CH5_POOL = [
   "answerIndex": 1,
   "explanation": "مفهوم الذات: ما يمتلكه الفرد يعكس شخصيته.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#personal",
+   "url": "chapters/chapter-5-lesson.html#personal", "page": 116,
    "label": "العوامل الشخصية"
   }
  },
@@ -728,7 +728,7 @@ const CH5_POOL = [
   "answerIndex": 1,
   "explanation": "سؤال من أسئلة المقرر.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#roles",
+   "url": "chapters/chapter-5-lesson.html#roles", "page": 101,
    "label": "أدوار المستهلك في قرار الشراء"
   }
  },
@@ -739,7 +739,7 @@ const CH5_POOL = [
   "answer": false,
   "explanation": "خطأ — قد يتجاوز بعض المراحل، مثل الشراء الاندفاعي أو المستهلك الوفي.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#process",
+   "url": "chapters/chapter-5-lesson.html#process", "page": 92,
    "label": "مراحل عملية اتخاذ قرار الشراء"
   }
  },
@@ -750,7 +750,7 @@ const CH5_POOL = [
   "answer": true,
   "explanation": "صح — البحث الداخلي = مراجعة الذاكرة والخبرة السابقة.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#process",
+   "url": "chapters/chapter-5-lesson.html#process", "page": 94,
    "label": "مراحل عملية اتخاذ قرار الشراء"
   }
  },
@@ -767,7 +767,7 @@ const CH5_POOL = [
   "answerIndex": 3,
   "explanation": "المصادر التجارية.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#process",
+   "url": "chapters/chapter-5-lesson.html#process", "page": 94,
    "label": "مراحل عملية اتخاذ قرار الشراء"
   }
  },
@@ -778,7 +778,7 @@ const CH5_POOL = [
   "answer": true,
   "explanation": "صح حسب المقرر.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#process",
+   "url": "chapters/chapter-5-lesson.html#process", "page": 97,
    "label": "مراحل عملية اتخاذ قرار الشراء"
   }
  },
@@ -795,7 +795,7 @@ const CH5_POOL = [
   "answerIndex": 0,
   "explanation": "المبادر.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#roles",
+   "url": "chapters/chapter-5-lesson.html#roles", "page": 101,
    "label": "أدوار المستهلك في قرار الشراء"
   }
  },
@@ -806,7 +806,7 @@ const CH5_POOL = [
   "answer": true,
   "explanation": "صح حسب المقرر.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#roles",
+   "url": "chapters/chapter-5-lesson.html#roles", "page": 101,
    "label": "أدوار المستهلك في قرار الشراء"
   }
  },
@@ -823,7 +823,7 @@ const CH5_POOL = [
   "answerIndex": 1,
   "explanation": "الحاجة إلى الأمان (المستوى الثاني).",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#psych",
+   "url": "chapters/chapter-5-lesson.html#psych", "page": 103,
    "label": "العوامل النفسية"
   }
  },
@@ -834,7 +834,7 @@ const CH5_POOL = [
   "answer": true,
   "explanation": "صح، مع ملاحظة أن الترتيب قد يختلف باختلاف الثقافات.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#psych",
+   "url": "chapters/chapter-5-lesson.html#psych", "page": 103,
    "label": "العوامل النفسية"
   }
  },
@@ -845,7 +845,7 @@ const CH5_POOL = [
   "answer": false,
   "explanation": "خطأ — في الدول المتقدمة شكل الألماسة (الطبقة الوسطى أكبر)، وفي الدول النامية شكل الهرم.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#cultural",
+   "url": "chapters/chapter-5-lesson.html#cultural", "page": 110,
    "label": "العوامل الثقافية"
   }
  },
@@ -856,7 +856,7 @@ const CH5_POOL = [
   "answer": false,
   "explanation": "خطأ — تُصنف حسب المهنة والدخل والتعليم وخصائص الأسرة ومكان الإقامة.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#cultural",
+   "url": "chapters/chapter-5-lesson.html#cultural", "page": 110,
    "label": "العوامل الثقافية"
   }
  },
@@ -867,7 +867,7 @@ const CH5_POOL = [
   "answer": true,
   "explanation": "صح حسب المقرر.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#social",
+   "url": "chapters/chapter-5-lesson.html#social", "page": 112,
    "label": "العوامل الاجتماعية"
   }
  },
@@ -884,7 +884,7 @@ const CH5_POOL = [
   ],
   "answerIndex": 0,
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#types",
+   "url": "chapters/chapter-5-lesson.html#types", "page": 99,
    "label": "أنواع قرارات الشراء"
   }
  },
@@ -901,7 +901,7 @@ const CH5_POOL = [
   ],
   "answerIndex": 3,
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#psych",
+   "url": "chapters/chapter-5-lesson.html#psych", "page": 90,
    "label": "العوامل النفسية"
   }
  }

@@ -15,7 +15,7 @@ const CH4_POOL = [
   "answerIndex": 3,
   "explanation": "✅ The international marketing information system.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#mis",
+   "url": "chapters/chapter-4-lesson.html#mis", "page": 72,
    "label": "IMIS"
   },
   "ar": {
@@ -41,7 +41,7 @@ const CH4_POOL = [
   "answerIndex": 3,
   "explanation": "✅ All of the above.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#mis-uses",
+   "url": "chapters/chapter-4-lesson.html#mis-uses", "page": 72,
    "label": "Uses of IMIS"
   },
   "ar": {
@@ -61,7 +61,7 @@ const CH4_POOL = [
   "answer": false,
   "explanation": "❌ خطأ: الكتاب بيقول <b>international</b> environment مو local (سؤال دورات).",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#mis-uses",
+   "url": "chapters/chapter-4-lesson.html#mis-uses", "page": 72,
    "label": "Uses of IMIS"
   },
   "ar": {
@@ -81,7 +81,7 @@ const CH4_POOL = [
   "answerIndex": 3,
   "explanation": "✅ All of the above.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#mis-elements",
+   "url": "chapters/chapter-4-lesson.html#mis-elements", "page": 72,
    "label": "Market information"
   },
   "ar": {
@@ -107,7 +107,7 @@ const CH4_POOL = [
   "answerIndex": 3,
   "explanation": "✅ All of the above.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#mis-elements",
+   "url": "chapters/chapter-4-lesson.html#mis-elements", "page": 72,
    "label": "Environmental factors"
   },
   "ar": {
@@ -133,7 +133,7 @@ const CH4_POOL = [
   "answerIndex": 3,
   "explanation": "✅ All of the above (كلهن بقائمة Financial factors بالكتاب).",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#mis-financial",
+   "url": "chapters/chapter-4-lesson.html#mis-financial", "page": 73,
    "label": "Financial factors"
   },
   "ar": {
@@ -159,7 +159,7 @@ const CH4_POOL = [
   "answerIndex": 0,
   "explanation": "✅ Marketing research.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#research-def",
+   "url": "chapters/chapter-4-lesson.html#research-def", "page": 74,
    "label": "Marketing research"
   },
   "ar": {
@@ -185,7 +185,7 @@ const CH4_POOL = [
   "answerIndex": 3,
   "explanation": "✅ International marketing research.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#research-def",
+   "url": "chapters/chapter-4-lesson.html#research-def", "page": 74,
    "label": "International marketing research"
   },
   "ar": {
@@ -211,7 +211,7 @@ const CH4_POOL = [
   "answerIndex": 3,
   "explanation": "✅ Cultural differences.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#ch-cultural",
+   "url": "chapters/chapter-4-lesson.html#ch-cultural", "page": 74,
    "label": "Cultural differences"
   },
   "ar": {
@@ -237,7 +237,7 @@ const CH4_POOL = [
   "answerIndex": 0,
   "explanation": "✅ Racial differences.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#ch-racial",
+   "url": "chapters/chapter-4-lesson.html#ch-racial", "page": 74,
    "label": "Racial differences"
   },
   "ar": {
@@ -257,7 +257,7 @@ const CH4_POOL = [
   "answer": false,
   "explanation": "❌ خطأ: <b>physical</b> features مو cultural (سؤال دورات).",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#ch-racial",
+   "url": "chapters/chapter-4-lesson.html#ch-racial", "page": 74,
    "label": "Racial differences"
   },
   "ar": {
@@ -277,7 +277,7 @@ const CH4_POOL = [
   "answerIndex": 0,
   "explanation": "✅ Historical differences (سؤال دورات).",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#ch-historical",
+   "url": "chapters/chapter-4-lesson.html#ch-historical", "page": 75,
    "label": "Historical differences"
   },
   "ar": {
@@ -297,7 +297,7 @@ const CH4_POOL = [
   "answer": true,
   "explanation": "✅ صح (سؤال دورات).",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#ch-target",
+   "url": "chapters/chapter-4-lesson.html#ch-target", "page": 75,
    "label": "Target groups"
   },
   "ar": {
@@ -317,7 +317,7 @@ const CH4_POOL = [
   "answerIndex": 0,
   "explanation": "✅ Spain.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#ch-target",
+   "url": "chapters/chapter-4-lesson.html#ch-target", "page": 75,
    "label": "Target groups"
   },
   "ar": {
@@ -337,7 +337,7 @@ const CH4_POOL = [
   "answer": true,
   "explanation": "✅ صح.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#challenges",
+   "url": "chapters/chapter-4-lesson.html#challenges", "page": 75,
    "label": "Research challenges"
   },
   "ar": {
@@ -357,7 +357,7 @@ const CH4_POOL = [
   "answerIndex": 0,
   "explanation": "✅ problem formulation and research objectives.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#step-1",
+   "url": "chapters/chapter-4-lesson.html#step-1", "page": 75,
    "label": "Step 1"
   },
   "ar": {
@@ -377,7 +377,7 @@ const CH4_POOL = [
   "answer": true,
   "explanation": "✅ صح.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#step-1",
+   "url": "chapters/chapter-4-lesson.html#step-1", "page": 75,
    "label": "Step 1"
   },
   "ar": {
@@ -391,7 +391,7 @@ const CH4_POOL = [
   "answer": true,
   "explanation": "✅ صح.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#step-2",
+   "url": "chapters/chapter-4-lesson.html#step-2", "page": 76,
    "label": "Step 2"
   },
   "ar": {
@@ -411,7 +411,7 @@ const CH4_POOL = [
   "answerIndex": 1,
   "explanation": "✅ primary data: هي من الخطوة 5 (research design). بالخطوة 3 منسأل عن secondary data وreliability وcomparability وvalidity (سؤال دورات بصيغة تقريبية).",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#step-3",
+   "url": "chapters/chapter-4-lesson.html#step-3", "page": 76,
    "label": "Step 3"
   },
   "ar": {
@@ -431,7 +431,7 @@ const CH4_POOL = [
   "answer": true,
   "explanation": "✅ صح.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#step-3",
+   "url": "chapters/chapter-4-lesson.html#step-3", "page": 76,
    "label": "Step 3"
   },
   "ar": {
@@ -445,7 +445,7 @@ const CH4_POOL = [
   "answer": true,
   "explanation": "✅ صح: مشكلة reliability.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#step-3",
+   "url": "chapters/chapter-4-lesson.html#step-3", "page": 76,
    "label": "Step 3"
   },
   "ar": {
@@ -459,7 +459,7 @@ const CH4_POOL = [
   "answer": true,
   "explanation": "✅ صح: Step 4 (assess value).",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#step-4",
+   "url": "chapters/chapter-4-lesson.html#step-4", "page": 77,
    "label": "Step 4"
   },
   "ar": {
@@ -479,7 +479,7 @@ const CH4_POOL = [
   "answerIndex": 1,
   "explanation": "✅ Primary data.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#step-5",
+   "url": "chapters/chapter-4-lesson.html#step-5", "page": 77,
    "label": "Primary data"
   },
   "ar": {
@@ -505,7 +505,7 @@ const CH4_POOL = [
   "answerIndex": 3,
   "explanation": "✅ Qualitative research.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#qual",
+   "url": "chapters/chapter-4-lesson.html#qual", "page": 78,
    "label": "Qualitative"
   },
   "ar": {
@@ -531,7 +531,7 @@ const CH4_POOL = [
   "answerIndex": 3,
   "explanation": "✅ All of the above.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#qual",
+   "url": "chapters/chapter-4-lesson.html#qual", "page": 78,
    "label": "Qualitative"
   },
   "ar": {
@@ -557,7 +557,7 @@ const CH4_POOL = [
   "answerIndex": 3,
   "explanation": "✅ Quantitative research.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#quant",
+   "url": "chapters/chapter-4-lesson.html#quant", "page": 78,
    "label": "Quantitative"
   },
   "ar": {
@@ -583,7 +583,7 @@ const CH4_POOL = [
   "answerIndex": 3,
   "explanation": "✅ Existing markets.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#markets",
+   "url": "chapters/chapter-4-lesson.html#markets", "page": 78,
    "label": "Markets"
   },
   "ar": {
@@ -609,7 +609,7 @@ const CH4_POOL = [
   "answerIndex": 0,
   "explanation": "✅ Potential markets.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#markets",
+   "url": "chapters/chapter-4-lesson.html#markets", "page": 79,
    "label": "Markets"
   },
   "ar": {
@@ -635,7 +635,7 @@ const CH4_POOL = [
   "answerIndex": 2,
   "explanation": "✅ latent market (سؤال دورات).",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#markets",
+   "url": "chapters/chapter-4-lesson.html#markets", "page": 79,
    "label": "Latent market"
   },
   "ar": {
@@ -655,7 +655,7 @@ const CH4_POOL = [
   "answer": true,
   "explanation": "✅ صح.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#markets",
+   "url": "chapters/chapter-4-lesson.html#markets", "page": 79,
    "label": "Latent market"
   },
   "ar": {
@@ -675,7 +675,7 @@ const CH4_POOL = [
   "answerIndex": 2,
   "explanation": "✅ prime mover advantage.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#markets",
+   "url": "chapters/chapter-4-lesson.html#markets", "page": 79,
    "label": "Prime mover"
   },
   "ar": {
@@ -701,7 +701,7 @@ const CH4_POOL = [
   "answerIndex": 3,
   "explanation": "✅ incipient market.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#markets",
+   "url": "chapters/chapter-4-lesson.html#markets", "page": 79,
    "label": "Incipient market"
   },
   "ar": {
@@ -727,7 +727,7 @@ const CH4_POOL = [
   "answerIndex": 2,
   "explanation": "✅ Survey.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#survey",
+   "url": "chapters/chapter-4-lesson.html#survey", "page": 79,
    "label": "Survey"
   },
   "ar": {
@@ -753,7 +753,7 @@ const CH4_POOL = [
   "answerIndex": 3,
   "explanation": "✅ All of the above (+ market trend؛ سؤال دورات).",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#survey",
+   "url": "chapters/chapter-4-lesson.html#survey", "page": 80,
    "label": "Survey"
   },
   "ar": {
@@ -773,7 +773,7 @@ const CH4_POOL = [
   "answer": true,
   "explanation": "✅ صح.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#survey",
+   "url": "chapters/chapter-4-lesson.html#survey", "page": 80,
    "label": "Survey"
   },
   "ar": {
@@ -793,7 +793,7 @@ const CH4_POOL = [
   "answerIndex": 0,
   "explanation": "✅ back translation.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#survey",
+   "url": "chapters/chapter-4-lesson.html#survey", "page": 80,
    "label": "Back translation"
   },
   "ar": {
@@ -819,7 +819,7 @@ const CH4_POOL = [
   "answerIndex": 1,
   "explanation": "✅ Back translation. (📖 سؤال الكتاب 4، ص 86؛ الجواب ص 80)",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#survey",
+   "url": "chapters/chapter-4-lesson.html#survey", "page": 80,
    "label": "Back translation"
   },
   "ar": {
@@ -846,7 +846,7 @@ const CH4_POOL = [
   "answerIndex": 0,
   "explanation": "✅ parallel translations.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#survey",
+   "url": "chapters/chapter-4-lesson.html#survey", "page": 80,
    "label": "Parallel translations"
   },
   "ar": {
@@ -872,7 +872,7 @@ const CH4_POOL = [
   "answerIndex": 0,
   "explanation": "✅ consumer panel. (📖 سؤال الكتاب 3، ص 86؛ الجواب ص 80)",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#methods",
+   "url": "chapters/chapter-4-lesson.html#methods", "page": 80,
    "label": "Consumer panel"
   },
   "ar": {
@@ -899,7 +899,7 @@ const CH4_POOL = [
   "answerIndex": 2,
   "explanation": "✅ Online surveys.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#methods",
+   "url": "chapters/chapter-4-lesson.html#methods", "page": 80,
    "label": "Online surveys"
   },
   "ar": {
@@ -919,7 +919,7 @@ const CH4_POOL = [
   "answer": true,
   "explanation": "✅ صح.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#methods",
+   "url": "chapters/chapter-4-lesson.html#methods", "page": 80,
    "label": "Online surveys"
   },
   "ar": {
@@ -939,7 +939,7 @@ const CH4_POOL = [
   "answerIndex": 0,
   "explanation": "✅ focus group.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#methods",
+   "url": "chapters/chapter-4-lesson.html#methods", "page": 80,
    "label": "Focus group"
   },
   "ar": {
@@ -959,7 +959,7 @@ const CH4_POOL = [
   "answer": false,
   "explanation": "❌ خطأ: بيعطي <b>qualitative</b> data ما بتتعمّم إحصائياً (سؤال دورات).",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#methods",
+   "url": "chapters/chapter-4-lesson.html#methods", "page": 81,
    "label": "Focus group"
   },
   "ar": {
@@ -979,7 +979,7 @@ const CH4_POOL = [
   "answerIndex": 1,
   "explanation": "✅ Observation.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#observation",
+   "url": "chapters/chapter-4-lesson.html#observation", "page": 81,
    "label": "Observation"
   },
   "ar": {
@@ -999,7 +999,7 @@ const CH4_POOL = [
   "answer": true,
   "explanation": "✅ صح.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#observation",
+   "url": "chapters/chapter-4-lesson.html#observation", "page": 81,
    "label": "Observation"
   },
   "ar": {
@@ -1019,7 +1019,7 @@ const CH4_POOL = [
   "answerIndex": 3,
   "explanation": "✅ Scalar equivalence.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#scales",
+   "url": "chapters/chapter-4-lesson.html#scales", "page": 82,
    "label": "Scalar equivalence"
   },
   "ar": {
@@ -1045,7 +1045,7 @@ const CH4_POOL = [
   "answerIndex": 1,
   "explanation": "✅ sample.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#sampling",
+   "url": "chapters/chapter-4-lesson.html#sampling", "page": 82,
    "label": "Sample"
   },
   "ar": {
@@ -1071,7 +1071,7 @@ const CH4_POOL = [
   "answerIndex": 3,
   "explanation": "✅ probability. (📖 سؤال الكتاب 2، ص 86؛ الجواب ص 82)",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#sampling",
+   "url": "chapters/chapter-4-lesson.html#sampling", "page": 82,
    "label": "Probability sample"
   },
   "ar": {
@@ -1098,7 +1098,7 @@ const CH4_POOL = [
   "answerIndex": 1,
   "explanation": "✅ nonprobability.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#sampling",
+   "url": "chapters/chapter-4-lesson.html#sampling", "page": 82,
    "label": "Nonprobability"
   },
   "ar": {
@@ -1124,7 +1124,7 @@ const CH4_POOL = [
   "answerIndex": 3,
   "explanation": "✅ convenience sample.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#sampling",
+   "url": "chapters/chapter-4-lesson.html#sampling", "page": 82,
    "label": "Convenience sample"
   },
   "ar": {
@@ -1150,7 +1150,7 @@ const CH4_POOL = [
   "answerIndex": 0,
   "explanation": "✅ quota. (📖 سؤال الكتاب 1، ص 86؛ الجواب ص 82)",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#sampling",
+   "url": "chapters/chapter-4-lesson.html#sampling", "page": 86,
    "label": "Quota"
   },
   "ar": {
@@ -1177,7 +1177,7 @@ const CH4_POOL = [
   "answerIndex": 0,
   "explanation": "✅ quota sample.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#sampling",
+   "url": "chapters/chapter-4-lesson.html#sampling", "page": 82,
    "label": "Quota sample"
   },
   "ar": {
@@ -1197,7 +1197,7 @@ const CH4_POOL = [
   "answer": true,
   "explanation": "✅ صح.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#sampling",
+   "url": "chapters/chapter-4-lesson.html#sampling", "page": 83,
    "label": "Nonprobability"
   },
   "ar": {
@@ -1217,7 +1217,7 @@ const CH4_POOL = [
   "answerIndex": 1,
   "explanation": "✅ Factor analysis.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#analysis",
+   "url": "chapters/chapter-4-lesson.html#analysis", "page": 83,
    "label": "Factor analysis"
   },
   "ar": {
@@ -1243,7 +1243,7 @@ const CH4_POOL = [
   "answerIndex": 2,
   "explanation": "✅ Cluster analysis.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#analysis",
+   "url": "chapters/chapter-4-lesson.html#analysis", "page": 83,
    "label": "Cluster analysis"
   },
   "ar": {
@@ -1269,7 +1269,7 @@ const CH4_POOL = [
   "answerIndex": 3,
   "explanation": "✅ الخاصيتين حسب الكتاب: ما بيصنّف تابع/مستقل، وبينفع بالـpsychographic segmentation.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#analysis",
+   "url": "chapters/chapter-4-lesson.html#analysis", "page": 83,
    "label": "Cluster analysis"
   },
   "ar": {
@@ -1295,7 +1295,7 @@ const CH4_POOL = [
   "answerIndex": 1,
   "explanation": "✅ Cluster analysis.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#analysis",
+   "url": "chapters/chapter-4-lesson.html#analysis", "page": 83,
    "label": "Cluster analysis"
   },
   "ar": {
@@ -1321,7 +1321,7 @@ const CH4_POOL = [
   "answerIndex": 3,
   "explanation": "✅ All of the above.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#problems",
+   "url": "chapters/chapter-4-lesson.html#problems", "page": 75,
    "label": "Problems"
   },
   "ar": {

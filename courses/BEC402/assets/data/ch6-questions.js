@@ -7,7 +7,7 @@ const CH6_POOL = [
   "answer": true,
   "explanation": "بتقيس الاستجابة النسبية للكمية المطلوبة لتغيّر نسبي بالسعر. (حساسية المنتج ← مرونة العرض.)",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#price-elasticity",
+   "url": "chapters/chapter-6-lesson.html#price-elasticity", "page": 146,
    "label": "مرونة الطلب السعرية: القوسية والنقطية"
   }
  },
@@ -18,7 +18,7 @@ const CH6_POOL = [
   "answer": true,
   "explanation": "لأنو المستهلكين رح يشتروا نفس الكميات تقريباً.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#revenue",
+   "url": "chapters/chapter-6-lesson.html#revenue", "page": 158,
    "label": "المرونة والإيراد الكلي"
   }
  },
@@ -29,7 +29,7 @@ const CH6_POOL = [
   "answer": true,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#revenue",
+   "url": "chapters/chapter-6-lesson.html#revenue", "page": 158,
    "label": "المرونة والإيراد الكلي"
   }
  },
@@ -40,7 +40,7 @@ const CH6_POOL = [
   "answer": false,
   "explanation": "المرونة <b>نسبة مئوية على نسبة مئوية</b> فهي <b>عديمة الوحدة</b>؛ المشتق تغيّر مطلق وبيحتفظ بالوحدة.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#sensitivity",
+   "url": "chapters/chapter-6-lesson.html#sensitivity", "page": 158,
    "label": "حساسية العرض والطلب للسعر"
   }
  },
@@ -51,7 +51,7 @@ const CH6_POOL = [
   "answer": true,
   "explanation": "مثلاً مرونة دخلية 2 عاللحم الأحمر: كل 1% نمو حقيقي ← 2% زيادة بالكمية المطلوبة.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#income",
+   "url": "chapters/chapter-6-lesson.html#income", "page": 159,
    "label": "مرونة الطلب الدخلية"
   }
  },
@@ -68,7 +68,7 @@ const CH6_POOL = [
   "answerIndex": 0,
   "explanation": "الإنفاق = السعر × الكمية. انخفض الإنفاق بنفس نسبة السعر ← الكمية <b>ما تغيّرت</b> ← عديم المرونة.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#levels",
+   "url": "chapters/chapter-6-lesson.html#levels", "page": 159,
    "label": "مستويات مرونة الطلب"
   }
  },
@@ -85,7 +85,7 @@ const CH6_POOL = [
   "answerIndex": 3,
   "explanation": "مرن: %Δ الكمية (بعكس اتجاه السعر) أكبر من %Δ السعر.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#levels",
+   "url": "chapters/chapter-6-lesson.html#levels", "page": 160,
    "label": "مستويات مرونة الطلب"
   }
  },
@@ -102,7 +102,7 @@ const CH6_POOL = [
   "answerIndex": 3,
   "explanation": "<bdi dir=\"ltr\">(5/10) ÷ (−5/20) = 0.5 ÷ (−0.25) = −2</bdi>.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#price-elasticity",
+   "url": "chapters/chapter-6-lesson.html#price-elasticity", "page": 146,
    "label": "مرونة الطلب السعرية: القوسية والنقطية"
   }
  },
@@ -119,7 +119,7 @@ const CH6_POOL = [
   "answerIndex": 0,
   "explanation": "(أ) بالطلب المرن خفض السعر <b>بيزيد</b> الإيراد. (ب) الدخلية للدنيا <b>سالبة</b>. (ت) المتقاطعة للمكمّلات <b>سالبة</b>. (مفتاح الكتاب كاتب «ت صحيحة فقط»، بس هالشي بيناقض شرح الكتاب نفسو ص153، فاعتمدنا الشرح.)",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#cross",
+   "url": "chapters/chapter-6-lesson.html#cross", "page": 161,
    "label": "مرونة الطلب المتقاطعة"
   }
  },
@@ -136,7 +136,7 @@ const CH6_POOL = [
   "answerIndex": 1,
   "explanation": "التالت = الدخلية، والرابع = المتقاطعة.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#price-elasticity",
+   "url": "chapters/chapter-6-lesson.html#price-elasticity", "page": 161,
    "label": "مرونة الطلب السعرية: القوسية والنقطية"
   }
  },
@@ -153,7 +153,7 @@ const CH6_POOL = [
   "answerIndex": 3,
   "explanation": "المنحنى الأفقي = <b>لانهائي المرونة</b>.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#levels",
+   "url": "chapters/chapter-6-lesson.html#levels", "page": 161,
    "label": "مستويات مرونة الطلب"
   }
  },
@@ -170,7 +170,7 @@ const CH6_POOL = [
   "answerIndex": 0,
   "explanation": "العمودي = <b>عديم المرونة</b>.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#levels",
+   "url": "chapters/chapter-6-lesson.html#levels", "page": 148,
    "label": "مستويات مرونة الطلب"
   }
  },
@@ -187,7 +187,7 @@ const CH6_POOL = [
   "answerIndex": 1,
   "explanation": "الكمية بتنقص بنسبة أكبر من ارتفاع السعر ← <bdi dir=\"ltr\">P↑ × Q↓↓ = TR↓</bdi>.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#revenue",
+   "url": "chapters/chapter-6-lesson.html#revenue", "page": 152,
    "label": "المرونة والإيراد الكلي"
   }
  },
@@ -204,7 +204,7 @@ const CH6_POOL = [
   "answerIndex": 0,
   "explanation": "مرن بالنصف الأعلى، متكافئ بالمنتصف، غير مرن بالنصف الأدنى.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#linear",
+   "url": "chapters/chapter-6-lesson.html#linear", "page": 149,
    "label": "المرونة على منحنى الطلب الخطي"
   }
  },
@@ -215,7 +215,7 @@ const CH6_POOL = [
   "answer": false,
   "explanation": "منحنى العرض <b>صاعد</b> (علاقة طردية). اللي صار هو <b>انزياح</b> العرض لليمين، مو منحنى هابط.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#qn-6-14",
+   "url": "chapters/chapter-6-lesson.html#qn-6-14", "page": 162,
    "label": "مرونة العرض السعرية"
   }
  },
@@ -226,7 +226,7 @@ const CH6_POOL = [
   "answer": false,
   "explanation": "إذا تراجع عدد المخالفين فالإيراد <b>ما بيتضاعف</b>: الإيراد = الغرامة × عدد المخالفات، وكيف ما تغيّر بيعتمد عالمرونة.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#revenue",
+   "url": "chapters/chapter-6-lesson.html#revenue", "page": 162,
    "label": "المرونة والإيراد الكلي"
   }
  },
@@ -237,7 +237,7 @@ const CH6_POOL = [
   "answer": false,
   "explanation": "هيك السلعتين <b>مكمّلتين</b> (مرونة متقاطعة سالبة).",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#cross",
+   "url": "chapters/chapter-6-lesson.html#cross", "page": 153,
    "label": "مرونة الطلب المتقاطعة"
   }
  },
@@ -248,7 +248,7 @@ const CH6_POOL = [
   "answer": true,
   "explanation": "زيادة العرض بثبات الطلب هي اللي بتنزّل السعر.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#qn-6-17",
+   "url": "chapters/chapter-6-lesson.html#qn-6-17", "page": 152,
    "label": "مرونة العرض السعرية"
   }
  },
@@ -259,7 +259,7 @@ const CH6_POOL = [
   "answer": false,
   "explanation": "ممكن: الجبن المستورد والبلدي عاديتين وبديلتين. البديل والمكمّل بيتحدد من سلوك المستهلك.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#cross",
+   "url": "chapters/chapter-6-lesson.html#cross", "page": 153,
    "label": "مرونة الطلب المتقاطعة"
   }
  },
@@ -270,7 +270,7 @@ const CH6_POOL = [
   "answer": false,
   "explanation": "السعر <b>غير محدد</b>: بيرتفع إذا زيادة الطلب أكبر، وبينزل إذا زيادة العرض أكبر. الأكيد إنو الكمية بتزيد.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#qn-6-19",
+   "url": "chapters/chapter-6-lesson.html#qn-6-19", "page": 144,
    "label": "مرونة العرض السعرية"
   }
  },
@@ -281,7 +281,7 @@ const CH6_POOL = [
   "answer": false,
   "explanation": "بيؤدي <b>لانخفاض</b> الطلب على مكمّلاتها (والزيادة بتكون عالبدائل).",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#cross",
+   "url": "chapters/chapter-6-lesson.html#cross", "page": 140,
    "label": "مرونة الطلب المتقاطعة"
   }
  },
@@ -298,7 +298,7 @@ const CH6_POOL = [
   "answerIndex": 0,
   "explanation": "الكمية ما بتتغيّر مهما تغيّر السعر.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#levels",
+   "url": "chapters/chapter-6-lesson.html#levels", "page": 148,
    "label": "مستويات مرونة الطلب"
   }
  },
@@ -309,7 +309,7 @@ const CH6_POOL = [
   "answer": false,
   "explanation": "بتقبل <b>الموجب</b> (بدائل) و<b>السالب</b> (مكمّلات).",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#cross",
+   "url": "chapters/chapter-6-lesson.html#cross", "page": 153,
    "label": "مرونة الطلب المتقاطعة"
   }
  },
@@ -326,7 +326,7 @@ const CH6_POOL = [
   "answerIndex": 0,
   "explanation": "<bdi dir=\"ltr\">|ε| = 3 ÷ 30 = 0.1</bdi>، أكبر من صفر وأصغر من 1.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#levels",
+   "url": "chapters/chapter-6-lesson.html#levels", "page": 148,
    "label": "مستويات مرونة الطلب"
   }
  },
@@ -343,7 +343,7 @@ const CH6_POOL = [
   "answerIndex": 1,
   "explanation": "<bdi dir=\"ltr\">%ΔQ = ε × %ΔP = (−3) × (−10%) = +30%</bdi>.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#price-elasticity",
+   "url": "chapters/chapter-6-lesson.html#price-elasticity", "page": 153,
    "label": "مرونة الطلب السعرية: القوسية والنقطية"
   }
  },
@@ -360,7 +360,7 @@ const CH6_POOL = [
   "answerIndex": 1,
   "explanation": "الضرورة والتكامل بيقلّلوا المرونة، وبالخطي المرونة بتقلّ لما ينزل السعر.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#determinants",
+   "url": "chapters/chapter-6-lesson.html#determinants", "page": 152,
    "label": "العوامل المؤثرة على مرونة الطلب"
   }
  },
@@ -377,7 +377,7 @@ const CH6_POOL = [
   "answerIndex": 0,
   "explanation": "الكمية بتنقص بنسبة أصغر من ارتفاع السعر ← الإنفاق (إيراد المنتج) بيزيد.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#revenue",
+   "url": "chapters/chapter-6-lesson.html#revenue", "page": 152,
    "label": "المرونة والإيراد الكلي"
   }
  },
@@ -394,7 +394,7 @@ const CH6_POOL = [
   "answerIndex": 3,
   "explanation": "التغيّرات <b>المطلقة ما بتكفي</b> لحساب المرونة: لازم نعرف السعر والكمية الأصليين.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#price-elasticity",
+   "url": "chapters/chapter-6-lesson.html#price-elasticity", "page": 147,
    "label": "مرونة الطلب السعرية: القوسية والنقطية"
   }
  },
@@ -411,7 +411,7 @@ const CH6_POOL = [
   "answerIndex": 0,
   "explanation": "سلعة سعرها زهيد متل علبة الكبريت طلبها ضعيف المرونة، فكل ما كبر نصيبها من الدخل كل ما زادت حساسية المستهلك.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#determinants",
+   "url": "chapters/chapter-6-lesson.html#determinants", "page": 152,
    "label": "العوامل المؤثرة على مرونة الطلب"
   }
  },
@@ -428,7 +428,7 @@ const CH6_POOL = [
   "answerIndex": 2,
   "explanation": "<bdi dir=\"ltr\">15% ÷ 10% = 1.5</bdi>، دخلية لأنو اللي تغيّر الدخل. وموجبة ← سلعة عادية.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#income",
+   "url": "chapters/chapter-6-lesson.html#income", "page": 154,
    "label": "مرونة الطلب الدخلية"
   }
  },
@@ -445,7 +445,7 @@ const CH6_POOL = [
   "answerIndex": 1,
   "explanation": "رفع السعر زاد الإيراد ← الطلب غير مرن.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#revenue",
+   "url": "chapters/chapter-6-lesson.html#revenue", "page": 152,
    "label": "المرونة والإيراد الكلي"
   }
  },
@@ -462,7 +462,7 @@ const CH6_POOL = [
   "answerIndex": 0,
   "explanation": "خفض السعر زاد الإيراد ← الطلب مرن.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#revenue",
+   "url": "chapters/chapter-6-lesson.html#revenue", "page": 152,
    "label": "المرونة والإيراد الكلي"
   }
  },
@@ -479,7 +479,7 @@ const CH6_POOL = [
   "answerIndex": 1,
   "explanation": "عديم المرونة = عمودي.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#levels",
+   "url": "chapters/chapter-6-lesson.html#levels", "page": 155,
    "label": "مستويات مرونة الطلب"
   }
  },
@@ -496,7 +496,7 @@ const CH6_POOL = [
   "answerIndex": 3,
   "explanation": "<bdi dir=\"ltr\">|ε| = 13 ÷ 10 = 1.3</bdi> أكبر من 1.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#levels",
+   "url": "chapters/chapter-6-lesson.html#levels", "page": 152,
    "label": "مستويات مرونة الطلب"
   }
  },
@@ -513,7 +513,7 @@ const CH6_POOL = [
   "answerIndex": 0,
   "explanation": "سعر سلعة تانية ← تقاطعية، والعصيرين بدائل ← موجبة.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#cross",
+   "url": "chapters/chapter-6-lesson.html#cross", "page": 153,
    "label": "مرونة الطلب المتقاطعة"
   }
  },
@@ -524,7 +524,7 @@ const CH6_POOL = [
   "answer": true,
   "explanation": "الدواء ضروري وطلبو غير مرن، فالإيراد بيمشي مع السعر.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#revenue",
+   "url": "chapters/chapter-6-lesson.html#revenue", "page": 149,
    "label": "المرونة والإيراد الكلي"
   }
  },
@@ -535,7 +535,7 @@ const CH6_POOL = [
   "answer": true,
   "explanation": "الحلوى مو ضرورية وإلها بدائل، فطلبها مرن والإيراد بيمشي عكس السعر.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#revenue",
+   "url": "chapters/chapter-6-lesson.html#revenue", "page": 152,
    "label": "المرونة والإيراد الكلي"
   }
  },
@@ -546,7 +546,7 @@ const CH6_POOL = [
   "answer": true,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#levels",
+   "url": "chapters/chapter-6-lesson.html#levels", "page": 148,
    "label": "مستويات مرونة الطلب"
   }
  },
@@ -557,7 +557,7 @@ const CH6_POOL = [
   "answer": true,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#income",
+   "url": "chapters/chapter-6-lesson.html#income", "page": 154,
    "label": "مرونة الطلب الدخلية"
   }
  },
@@ -574,7 +574,7 @@ const CH6_POOL = [
   "answerIndex": 0,
   "explanation": "الكماليات من أهم أمثلة الطلب الحساس للسعر.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#sensitivity",
+   "url": "chapters/chapter-6-lesson.html#sensitivity", "page": 144,
    "label": "حساسية العرض والطلب للسعر"
   }
  },
@@ -591,7 +591,7 @@ const CH6_POOL = [
   "answerIndex": 0,
   "explanation": "المنتج بيوائم الكمية مع السعر ليحافظ على إيرادو.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#supply",
+   "url": "chapters/chapter-6-lesson.html#supply", "page": 156,
    "label": "مرونة العرض السعرية"
   }
  },
@@ -608,7 +608,7 @@ const CH6_POOL = [
   "answerIndex": 1,
   "explanation": "<bdi dir=\"ltr\">(−80/200) ÷ (20/100) = −0.4 ÷ 0.2 = −2</bdi>.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#price-elasticity",
+   "url": "chapters/chapter-6-lesson.html#price-elasticity", "page": 147,
    "label": "مرونة الطلب السعرية: القوسية والنقطية"
   }
  },
@@ -625,7 +625,7 @@ const CH6_POOL = [
   "answerIndex": 1,
   "explanation": "<bdi dir=\"ltr\">(−80/240) ÷ (20/90) = −0.33 ÷ 0.22 = −1.5</bdi>.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#price-elasticity",
+   "url": "chapters/chapter-6-lesson.html#price-elasticity", "page": 147,
    "label": "مرونة الطلب السعرية: القوسية والنقطية"
   }
  },
@@ -636,7 +636,7 @@ const CH6_POOL = [
   "answer": false,
   "explanation": "بالعكس: <b>القوسية</b> للتغيّرات الجوهرية ولسلاسل البيانات الزمنية.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#price-elasticity",
+   "url": "chapters/chapter-6-lesson.html#price-elasticity", "page": 148,
    "label": "مرونة الطلب السعرية: القوسية والنقطية"
   }
  },
@@ -647,7 +647,7 @@ const CH6_POOL = [
   "answer": true,
   "explanation": "المستهلك بيوائم الكمية عالسعر ضمن ميزانية ثابتة.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#levels",
+   "url": "chapters/chapter-6-lesson.html#levels", "page": 149,
    "label": "مستويات مرونة الطلب"
   }
  },
@@ -658,7 +658,7 @@ const CH6_POOL = [
   "answer": false,
   "explanation": "الميل ثابت بس المرونة <b>بتتغيّر</b> حسب <b>موضع النقطة</b> عالمنحنى.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#linear",
+   "url": "chapters/chapter-6-lesson.html#linear", "page": 149,
    "label": "المرونة على منحنى الطلب الخطي"
   }
  },
@@ -669,7 +669,7 @@ const CH6_POOL = [
   "answer": true,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#linear",
+   "url": "chapters/chapter-6-lesson.html#linear", "page": 149,
    "label": "المرونة على منحنى الطلب الخطي"
   }
  },
@@ -686,7 +686,7 @@ const CH6_POOL = [
   "answerIndex": 2,
   "explanation": "<bdi dir=\"ltr\">400 × 400 = 160,000</bdi>.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#revenue",
+   "url": "chapters/chapter-6-lesson.html#revenue", "page": 151,
    "label": "المرونة والإيراد الكلي"
   }
  },
@@ -697,7 +697,7 @@ const CH6_POOL = [
   "answer": false,
   "explanation": "بالعكس: ضعيف المرونة <b>بالقصير</b> ومرن <b>بالطويل</b>.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#determinants",
+   "url": "chapters/chapter-6-lesson.html#determinants", "page": 152,
    "label": "العوامل المؤثرة على مرونة الطلب"
   }
  },
@@ -714,7 +714,7 @@ const CH6_POOL = [
   "answerIndex": 0,
   "explanation": "الزباين بيروحوا للمنافسين.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#determinants",
+   "url": "chapters/chapter-6-lesson.html#determinants", "page": 152,
    "label": "العوامل المؤثرة على مرونة الطلب"
   }
  },
@@ -725,7 +725,7 @@ const CH6_POOL = [
   "answer": true,
   "explanation": "درجة التكامل مع السلع الأخرى.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#determinants",
+   "url": "chapters/chapter-6-lesson.html#determinants", "page": 153,
    "label": "العوامل المؤثرة على مرونة الطلب"
   }
  },
@@ -736,7 +736,7 @@ const CH6_POOL = [
   "answer": false,
   "explanation": "على شكل <b>انزياح</b> بمنحنى الطلب، لأنو الدخل محدد غير السعر.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#income",
+   "url": "chapters/chapter-6-lesson.html#income", "page": 154,
    "label": "مرونة الطلب الدخلية"
   }
  },
@@ -753,7 +753,7 @@ const CH6_POOL = [
   "answerIndex": 0,
   "explanation": "<bdi dir=\"ltr\">20% ÷ 10% = 2</bdi>، وموجبة اتفاقاً مع قانون العرض.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#supply",
+   "url": "chapters/chapter-6-lesson.html#supply", "page": 155,
    "label": "مرونة العرض السعرية"
   }
  },
@@ -770,7 +770,7 @@ const CH6_POOL = [
   "answerIndex": 0,
   "explanation": "ما في كمية إضافية من تحف ما إلها مثيل.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#supply",
+   "url": "chapters/chapter-6-lesson.html#supply", "page": 155,
    "label": "مرونة العرض السعرية"
   }
  },
@@ -781,7 +781,7 @@ const CH6_POOL = [
   "answer": true,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#supply",
+   "url": "chapters/chapter-6-lesson.html#supply", "page": 157,
    "label": "مرونة العرض السعرية"
   }
  },
@@ -792,7 +792,7 @@ const CH6_POOL = [
   "answer": false,
   "explanation": "البطالة المنخفضة بتصعّب إيجاد يد عاملة ← مرونة العرض <b>أقل</b>.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#supply",
+   "url": "chapters/chapter-6-lesson.html#supply", "page": 156,
    "label": "مرونة العرض السعرية"
   }
  }

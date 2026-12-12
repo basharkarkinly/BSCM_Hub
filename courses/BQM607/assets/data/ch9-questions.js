@@ -13,7 +13,7 @@ const CH9_POOL = [
   "answerIndex": 3,
   "explanation": "تحديد ← تقييم ← استجابة ← مراقبة الاستجابة.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#process",
+   "url": "chapters/chapter-9-lesson.html#process", "page": 247,
    "label": "عملية إدارة المخاطر"
   }
  },
@@ -30,7 +30,7 @@ const CH9_POOL = [
   "answerIndex": 1,
   "explanation": "ما في <b>منطقة زرقاء</b>.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#matrix",
+   "url": "chapters/chapter-9-lesson.html#matrix", "page": 247,
    "label": "مصفوفة الشدة وFMEA"
   }
  },
@@ -47,7 +47,7 @@ const CH9_POOL = [
   "answerIndex": 0,
   "explanation": "البعد التالت: <b>Detection</b> (الكشف).",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#matrix",
+   "url": "chapters/chapter-9-lesson.html#matrix", "page": 247,
    "label": "مصفوفة الشدة وFMEA"
   }
  },
@@ -64,7 +64,7 @@ const CH9_POOL = [
   "answerIndex": 2,
   "explanation": "<b>التخفيف</b>.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#strategies",
+   "url": "chapters/chapter-9-lesson.html#strategies", "page": 248,
    "label": "استراتيجيات الاستجابة"
   }
  },
@@ -81,7 +81,7 @@ const CH9_POOL = [
   "answerIndex": 1,
   "explanation": "<b>النقل والتحويل</b>.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#strategies",
+   "url": "chapters/chapter-9-lesson.html#strategies", "page": 248,
    "label": "استراتيجيات الاستجابة"
   }
  },
@@ -98,7 +98,7 @@ const CH9_POOL = [
   "answerIndex": 3,
   "explanation": "<b>القبول</b>.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#strategies",
+   "url": "chapters/chapter-9-lesson.html#strategies", "page": 248,
    "label": "استراتيجيات الاستجابة"
   }
  },
@@ -115,7 +115,7 @@ const CH9_POOL = [
   "answerIndex": 2,
   "explanation": "مصفوفة الاحتمالات أداة <b>تقييم</b>، مو مخرج من خطة الاستجابة.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#response",
+   "url": "chapters/chapter-9-lesson.html#response", "page": 248,
    "label": "الاستجابة للمخاطر"
   }
  },
@@ -132,7 +132,7 @@ const CH9_POOL = [
   "answerIndex": 0,
   "explanation": "<b>سجل المخاطر</b>.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#control",
+   "url": "chapters/chapter-9-lesson.html#control", "page": 244,
    "label": "مراقبة المخاطر وسجلها"
   }
  },
@@ -149,7 +149,7 @@ const CH9_POOL = [
   "answerIndex": 1,
   "explanation": "<b>اللوجستية</b>.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#sources",
+   "url": "chapters/chapter-9-lesson.html#sources", "page": 232,
    "label": "مصادر المخاطر"
   }
  },
@@ -166,7 +166,7 @@ const CH9_POOL = [
   "answerIndex": 0,
   "explanation": "Impact × Probability × Detection.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#matrix",
+   "url": "chapters/chapter-9-lesson.html#matrix", "page": 247,
    "label": "مصفوفة الشدة وFMEA"
   }
  },
@@ -177,7 +177,7 @@ const CH9_POOL = [
   "answer": false,
   "explanation": "مو كلها: اللي بتساعد اسمها <b>فرصة</b>، ومنتعامل معها كمخاطرة.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#risk",
+   "url": "chapters/chapter-9-lesson.html#risk", "page": 226,
    "label": "شو هي المخاطرة؟"
   }
  },
@@ -188,7 +188,7 @@ const CH9_POOL = [
   "answer": true,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#risk",
+   "url": "chapters/chapter-9-lesson.html#risk", "page": 225,
    "label": "شو هي المخاطرة؟"
   }
  },
@@ -200,7 +200,7 @@ const CH9_POOL = [
   "answerIndex": 1,
   "explanation": "المخاطرة حدث أو حالة غير مؤكدة، وأثرها ممكن يكون إيجابي (فرصة) أو سلبي.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#risk",
+   "url": "chapters/chapter-9-lesson.html#risk", "page": 226,
    "label": "شو هي المخاطرة؟"
   }
  },
@@ -211,7 +211,7 @@ const CH9_POOL = [
   "answer": false,
   "explanation": "لازم نخطط من البداية <b>ونرجع نخطط على طول المشروع</b>.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#risk",
+   "url": "chapters/chapter-9-lesson.html#risk", "page": 226,
    "label": "شو هي المخاطرة؟"
   }
  },
@@ -228,7 +228,7 @@ const CH9_POOL = [
   "answerIndex": 0,
   "explanation": "<b>خطة إدارة المخاطر</b>.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#risk",
+   "url": "chapters/chapter-9-lesson.html#risk", "page": 226,
    "label": "شو هي المخاطرة؟"
   }
  },
@@ -239,7 +239,7 @@ const CH9_POOL = [
   "answer": true,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#process",
+   "url": "chapters/chapter-9-lesson.html#process", "page": 227,
    "label": "عملية إدارة المخاطر"
   }
  },
@@ -256,7 +256,7 @@ const CH9_POOL = [
   "answerIndex": 0,
   "explanation": "<b>تهديدات</b>، لأنها برّا منطقة مسؤولية المدير والفريق.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#process",
+   "url": "chapters/chapter-9-lesson.html#process", "page": 227,
    "label": "عملية إدارة المخاطر"
   }
  },
@@ -273,7 +273,7 @@ const CH9_POOL = [
   "answerIndex": 0,
   "explanation": "الغياب داخلي، والباقي خارجي.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#process",
+   "url": "chapters/chapter-9-lesson.html#process", "page": 227,
    "label": "عملية إدارة المخاطر"
   }
  },
@@ -284,7 +284,7 @@ const CH9_POOL = [
   "answer": false,
   "explanation": "كل الأفكار <b>مرحّب فيها</b> بهالمرحلة، والتقييم <b>لاحقاً</b>.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#process",
+   "url": "chapters/chapter-9-lesson.html#process", "page": 227,
    "label": "عملية إدارة المخاطر"
   }
  },
@@ -301,7 +301,7 @@ const CH9_POOL = [
   "answerIndex": 0,
   "explanation": "<b>RBS</b>.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#identification",
+   "url": "chapters/chapter-9-lesson.html#identification", "page": 229,
    "label": "تحديد المخاطر"
   }
  },
@@ -312,7 +312,7 @@ const CH9_POOL = [
   "answer": true,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#identification",
+   "url": "chapters/chapter-9-lesson.html#identification", "page": 230,
    "label": "تحديد المخاطر"
   }
  },
@@ -329,7 +329,7 @@ const CH9_POOL = [
   "answerIndex": 0,
   "explanation": "<b>ملف المخاطر</b>.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#identification",
+   "url": "chapters/chapter-9-lesson.html#identification", "page": 231,
    "label": "تحديد المخاطر"
   }
  },
@@ -346,7 +346,7 @@ const CH9_POOL = [
   "answerIndex": 3,
   "explanation": "كلهن.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#identification",
+   "url": "chapters/chapter-9-lesson.html#identification", "page": 229,
    "label": "تحديد المخاطر"
   }
  },
@@ -363,7 +363,7 @@ const CH9_POOL = [
   "answerIndex": 0,
   "explanation": "<b>بشرية</b>.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#sources",
+   "url": "chapters/chapter-9-lesson.html#sources", "page": 232,
    "label": "مصادر المخاطر"
   }
  },
@@ -380,7 +380,7 @@ const CH9_POOL = [
   "answerIndex": 0,
   "explanation": "<b>توافر الموارد</b>.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#sources",
+   "url": "chapters/chapter-9-lesson.html#sources", "page": 232,
    "label": "مصادر المخاطر"
   }
  },
@@ -397,7 +397,7 @@ const CH9_POOL = [
   "answerIndex": 0,
   "explanation": "<b>السوق</b>.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#sources",
+   "url": "chapters/chapter-9-lesson.html#sources", "page": 232,
    "label": "مصادر المخاطر"
   }
  },
@@ -414,7 +414,7 @@ const CH9_POOL = [
   "answerIndex": 0,
   "explanation": "<b>مالية</b>.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#sources",
+   "url": "chapters/chapter-9-lesson.html#sources", "page": 231,
    "label": "مصادر المخاطر"
   }
  },
@@ -431,7 +431,7 @@ const CH9_POOL = [
   "answerIndex": 0,
   "explanation": "<b>بيئية</b>.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#sources",
+   "url": "chapters/chapter-9-lesson.html#sources", "page": 231,
    "label": "مصادر المخاطر"
   }
  },
@@ -442,7 +442,7 @@ const CH9_POOL = [
   "answer": true,
   "explanation": "تكنولوجيا جديدة = تعقيد أعلى ومخاطر أعلى.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#evaluation",
+   "url": "chapters/chapter-9-lesson.html#evaluation", "page": 232,
    "label": "تقييم المخاطر"
   }
  },
@@ -459,7 +459,7 @@ const CH9_POOL = [
   "answerIndex": 0,
   "explanation": "<b>تحليل السيناريو</b>.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#evaluation",
+   "url": "chapters/chapter-9-lesson.html#evaluation", "page": 233,
    "label": "تقييم المخاطر"
   }
  },
@@ -476,7 +476,7 @@ const CH9_POOL = [
   "answerIndex": 0,
   "explanation": "الاحتمال والأثر.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#evaluation",
+   "url": "chapters/chapter-9-lesson.html#evaluation", "page": 233,
    "label": "تقييم المخاطر"
   }
  },
@@ -487,7 +487,7 @@ const CH9_POOL = [
   "answer": true,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#evaluation",
+   "url": "chapters/chapter-9-lesson.html#evaluation", "page": 238,
    "label": "تقييم المخاطر"
   }
  },
@@ -504,7 +504,7 @@ const CH9_POOL = [
   "answerIndex": 0,
   "explanation": "<b>مونت كارلو</b>.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#evaluation",
+   "url": "chapters/chapter-9-lesson.html#evaluation", "page": 238,
    "label": "تقييم المخاطر"
   }
  },
@@ -515,7 +515,7 @@ const CH9_POOL = [
   "answer": true,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#matrix",
+   "url": "chapters/chapter-9-lesson.html#matrix", "page": 247,
    "label": "مصفوفة الشدة وFMEA"
   }
  },
@@ -526,7 +526,7 @@ const CH9_POOL = [
   "answer": false,
   "explanation": "الأولوية للحمراء ثم الصفراء، والخضراء <b>غالباً بتنتجاهل</b>.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#matrix",
+   "url": "chapters/chapter-9-lesson.html#matrix", "page": 237,
    "label": "مصفوفة الشدة وFMEA"
   }
  },
@@ -537,7 +537,7 @@ const CH9_POOL = [
   "answer": false,
   "explanation": "بالعكس: <b>التأثير أهم</b> (10% لخسارة مليون أخطر من 90% لخسارة 1000).",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#matrix",
+   "url": "chapters/chapter-9-lesson.html#matrix", "page": 236,
    "label": "مصفوفة الشدة وFMEA"
   }
  },
@@ -554,7 +554,7 @@ const CH9_POOL = [
   "answerIndex": 3,
   "explanation": "5 × 5 × 5 = <b>125</b>.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#matrix",
+   "url": "chapters/chapter-9-lesson.html#matrix", "page": 237,
    "label": "مصفوفة الشدة وFMEA"
   }
  },
@@ -571,7 +571,7 @@ const CH9_POOL = [
   "answerIndex": 0,
   "explanation": "4 × 3 × 2 = <b>24</b>.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#matrix",
+   "url": "chapters/chapter-9-lesson.html#matrix", "page": 237,
    "label": "مصفوفة الشدة وFMEA"
   }
  },
@@ -588,7 +588,7 @@ const CH9_POOL = [
   "answerIndex": 0,
   "explanation": "5 = ما منكتشفها إلا بعد فوات الأوان، و1 = بيبيّن بسهولة.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#matrix",
+   "url": "chapters/chapter-9-lesson.html#matrix", "page": 237,
    "label": "مصفوفة الشدة وFMEA"
   }
  },
@@ -599,7 +599,7 @@ const CH9_POOL = [
   "answer": true,
   "explanation": "وهيك ما منضطر لقرارات سريعة غير مدروسة.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#response",
+   "url": "chapters/chapter-9-lesson.html#response", "page": 239,
    "label": "الاستجابة للمخاطر"
   }
  },
@@ -616,7 +616,7 @@ const CH9_POOL = [
   "answerIndex": 0,
   "explanation": "<b>خطة طوارئ</b>.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#response",
+   "url": "chapters/chapter-9-lesson.html#response", "page": 243,
    "label": "الاستجابة للمخاطر"
   }
  },
@@ -633,7 +633,7 @@ const CH9_POOL = [
   "answerIndex": 0,
   "explanation": "على مستوى <b>المشروع ككل</b>.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#response",
+   "url": "chapters/chapter-9-lesson.html#response", "page": 243,
    "label": "الاستجابة للمخاطر"
   }
  },
@@ -644,7 +644,7 @@ const CH9_POOL = [
   "answer": true,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#response",
+   "url": "chapters/chapter-9-lesson.html#response", "page": 243,
    "label": "الاستجابة للمخاطر"
   }
  },
@@ -661,7 +661,7 @@ const CH9_POOL = [
   "answerIndex": 0,
   "explanation": "<b>التجنب</b>.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#strategies",
+   "url": "chapters/chapter-9-lesson.html#strategies", "page": 239,
    "label": "استراتيجيات الاستجابة"
   }
  },
@@ -678,7 +678,7 @@ const CH9_POOL = [
   "answerIndex": 0,
   "explanation": "<b>المشاركة</b>.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#strategies",
+   "url": "chapters/chapter-9-lesson.html#strategies", "page": 240,
    "label": "استراتيجيات الاستجابة"
   }
  },
@@ -695,7 +695,7 @@ const CH9_POOL = [
   "answerIndex": 0,
   "explanation": "الكتاب بيذكرها تحت <b>التخفيف</b>.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#strategies",
+   "url": "chapters/chapter-9-lesson.html#strategies", "page": 240,
    "label": "استراتيجيات الاستجابة"
   }
  },
@@ -712,7 +712,7 @@ const CH9_POOL = [
   "answerIndex": 0,
   "explanation": "<b>التخفيف</b> (بتقلّل الأثر).",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#strategies",
+   "url": "chapters/chapter-9-lesson.html#strategies", "page": 241,
    "label": "استراتيجيات الاستجابة"
   }
  },
@@ -729,7 +729,7 @@ const CH9_POOL = [
   "answerIndex": 0,
   "explanation": "<b>النقل</b> من المالك للمقاول.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#strategies",
+   "url": "chapters/chapter-9-lesson.html#strategies", "page": 241,
    "label": "استراتيجيات الاستجابة"
   }
  },
@@ -740,7 +740,7 @@ const CH9_POOL = [
   "answer": false,
   "explanation": "عادة <b>بكلفة أعلى</b> (استراتيجية بديلة احتمال نجاحها أكبر).",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#strategies",
+   "url": "chapters/chapter-9-lesson.html#strategies", "page": 239,
    "label": "استراتيجيات الاستجابة"
   }
  },
@@ -751,7 +751,7 @@ const CH9_POOL = [
   "answer": true,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#strategies",
+   "url": "chapters/chapter-9-lesson.html#strategies", "page": 240,
    "label": "استراتيجيات الاستجابة"
   }
  },
@@ -768,7 +768,7 @@ const CH9_POOL = [
   "answerIndex": 0,
   "explanation": "منستجيب وبعدين منراجع الخطة.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#control",
+   "url": "chapters/chapter-9-lesson.html#control", "page": 244,
    "label": "مراقبة المخاطر وسجلها"
   }
  },
@@ -779,7 +779,7 @@ const CH9_POOL = [
   "answer": true,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#control",
+   "url": "chapters/chapter-9-lesson.html#control", "page": 244,
    "label": "مراقبة المخاطر وسجلها"
   }
  },
@@ -796,7 +796,7 @@ const CH9_POOL = [
   "answerIndex": 0,
   "explanation": "<b>البدء</b>.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#phases",
+   "url": "chapters/chapter-9-lesson.html#phases", "page": 245,
    "label": "المخاطر حسب المراحل"
   }
  },
@@ -807,7 +807,7 @@ const CH9_POOL = [
   "answer": true,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#phases",
+   "url": "chapters/chapter-9-lesson.html#phases", "page": 245,
    "label": "المخاطر حسب المراحل"
   }
  },
@@ -824,7 +824,7 @@ const CH9_POOL = [
   "answerIndex": 0,
   "explanation": "<b>الإغلاق</b>.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#phases",
+   "url": "chapters/chapter-9-lesson.html#phases", "page": 246,
    "label": "المخاطر حسب المراحل"
   }
  }

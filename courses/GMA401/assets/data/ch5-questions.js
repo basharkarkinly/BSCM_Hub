@@ -8,7 +8,7 @@ const CH5_POOL = [
   "answer": true,
   "explanation": "<b>✅ الجواب الصحيح: صح</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step\">تعريف المقرر</div></div>",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#def",
+   "url": "chapters/chapter-5-lesson.html#def", "page": 90,
    "label": "تعريف المصفوفة"
   }
  },
@@ -26,7 +26,7 @@ const CH5_POOL = [
   "answerIndex": 0,
   "explanation": "<b>✅ الجواب الصحيح: \\(m\\) سطر و \\(n\\) عمود</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step\">المرتبة \\(m\\times n\\): الرقم الأول للأسطر والتاني للأعمدة</div></div>",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#def",
+   "url": "chapters/chapter-5-lesson.html#def", "page": 90,
    "label": "تعريف المصفوفة"
   }
  },
@@ -44,7 +44,7 @@ const CH5_POOL = [
   "answerIndex": 0,
   "explanation": "<b>✅ الجواب الصحيح: -1</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step\">\\(a_{23}\\): السطر التاني، العمود التالت</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step\"><span class=\"sol-lbl\">السطر التاني</span><div class=\"m\">\\(0,\\ 1,\\ -1\\)</div></div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step\"><span class=\"sol-lbl\">العنصر التالت</span><div class=\"m\">\\(-1\\)</div></div></div><b>❌ انتبه:</b> \\(a_{32}\\) (السطر التالت، العمود التاني) قيمته 0.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#def",
+   "url": "chapters/chapter-5-lesson.html#def", "page": 90,
    "label": "تعريف المصفوفة"
   }
  },
@@ -62,7 +62,7 @@ const CH5_POOL = [
   "answerIndex": 1,
   "explanation": "<b>✅ الجواب الصحيح: 12</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step m\">\\(3\\times4=12\\)</div></div>",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#def",
+   "url": "chapters/chapter-5-lesson.html#def", "page": 90,
    "label": "تعريف المصفوفة"
   }
  },
@@ -73,7 +73,7 @@ const CH5_POOL = [
   "answer": true,
   "explanation": "<b>✅ الجواب الصحيح: صح</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step\">وعناصر \\(s_{11},s_{22},\\dots,s_{nn}\\) هي القطر الرئيسي</div></div>",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#types",
+   "url": "chapters/chapter-5-lesson.html#types", "page": 92,
    "label": "أشكال المصفوفات"
   }
  },
@@ -84,7 +84,7 @@ const CH5_POOL = [
   "answer": true,
   "explanation": "<b>✅ الجواب الصحيح: صح</b>",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#types",
+   "url": "chapters/chapter-5-lesson.html#types", "page": 90,
    "label": "أشكال المصفوفات"
   }
  },
@@ -102,7 +102,7 @@ const CH5_POOL = [
   "answerIndex": 1,
   "explanation": "<b>✅ الجواب الصحيح: مصفوفة سطر</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step m\">\\(m=1\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step\">سطر واحد</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step\">شعاع سطر</div></div>",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#types",
+   "url": "chapters/chapter-5-lesson.html#types", "page": 90,
    "label": "أشكال المصفوفات"
   }
  },
@@ -120,7 +120,7 @@ const CH5_POOL = [
   "answerIndex": 1,
   "explanation": "<b>✅ الجواب الصحيح: المصفوفة الواحدية \\(I\\)</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step\">\\(I_{(n,n)}\\): أحادية (واحدة)</div></div>",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#types",
+   "url": "chapters/chapter-5-lesson.html#types", "page": 90,
    "label": "أشكال المصفوفات"
   }
  },
@@ -138,7 +138,7 @@ const CH5_POOL = [
   "answerIndex": 0,
   "explanation": "<b>✅ الجواب الصحيح: قطرية</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step m\">\\(D=\\begin{bmatrix}d_{11}&0\\\\0&d_{22}\\end{bmatrix}\\)</div></div>",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#types",
+   "url": "chapters/chapter-5-lesson.html#types", "page": 90,
    "label": "أشكال المصفوفات"
   }
  },
@@ -156,7 +156,7 @@ const CH5_POOL = [
   "answerIndex": 0,
   "explanation": "<b>✅ الجواب الصحيح: مثلثية عليا</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step m\">\\(T=\\begin{bmatrix}t_{11}&t_{12}\\\\0&t_{22}\\end{bmatrix}\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step\">الأصفار تحت القطر</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step\">عليا</div></div><b>❌ انتبه:</b> المثلثية الدنيا: الأصفار <b>فوق</b> القطر.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#types",
+   "url": "chapters/chapter-5-lesson.html#types", "page": 90,
    "label": "أشكال المصفوفات"
   }
  },
@@ -174,7 +174,7 @@ const CH5_POOL = [
   "answerIndex": 0,
   "explanation": "<b>✅ الجواب الصحيح: عددية</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step m\">\\(B=\\begin{bmatrix}b&0\\\\0&b\\end{bmatrix}=b\\cdot I\\)</div></div>",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#types",
+   "url": "chapters/chapter-5-lesson.html#types", "page": 92,
    "label": "أشكال المصفوفات"
   }
  },
@@ -185,7 +185,7 @@ const CH5_POOL = [
   "answer": true,
   "explanation": "<b>✅ الجواب الصحيح: صح</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step m\">\\(\\sum_i m_{ij}=1,\\ m_{ij}\\ge0\\)</div></div>",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#types",
+   "url": "chapters/chapter-5-lesson.html#types", "page": 92,
    "label": "أشكال المصفوفات"
   }
  },
@@ -203,7 +203,7 @@ const CH5_POOL = [
   "answerIndex": 0,
   "explanation": "<b>✅ الجواب الصحيح: متناظرة</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step\">العناصر المتقابلة بالنسبة للقطر الرئيسي متساوية</div></div>",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#types",
+   "url": "chapters/chapter-5-lesson.html#types", "page": 92,
    "label": "أشكال المصفوفات"
   }
  },
@@ -221,7 +221,7 @@ const CH5_POOL = [
   "answerIndex": 1,
   "explanation": "<b>✅ الجواب الصحيح: متعاكسة التناظر (المتقابلة)</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step\">المتقابلة بالنسبة للقطر: نفس القيمة المطلقة وإشارة معاكسة</div></div>",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#types",
+   "url": "chapters/chapter-5-lesson.html#types", "page": 92,
    "label": "أشكال المصفوفات"
   }
  },
@@ -232,7 +232,7 @@ const CH5_POOL = [
   "answer": true,
   "explanation": "<b>✅ الجواب الصحيح: صح</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step m\">\\(x_{ii}=-x_{ii}\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(2x_{ii}=0\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(x_{ii}=0\\)</div></div>",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#types",
+   "url": "chapters/chapter-5-lesson.html#types", "page": 92,
    "label": "أشكال المصفوفات"
   }
  },
@@ -243,7 +243,7 @@ const CH5_POOL = [
   "answer": true,
   "explanation": "<b>✅ الجواب الصحيح: صح</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step\">ملاحظة المقرر</div></div>",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#types",
+   "url": "chapters/chapter-5-lesson.html#types", "page": 92,
    "label": "أشكال المصفوفات"
   }
  },
@@ -261,7 +261,7 @@ const CH5_POOL = [
   "answerIndex": 1,
   "explanation": "<b>✅ الجواب الصحيح: متعاكسة التناظر</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step\">القطر أصفار</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(a_{12}=1,\\ a_{21}=-1\\) · \\(a_{13}=2,\\ a_{31}=-2\\) · \\(a_{23}=-3,\\ a_{32}=3\\)</div></div>",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#types",
+   "url": "chapters/chapter-5-lesson.html#types", "page": 92,
    "label": "أشكال المصفوفات"
   }
  },
@@ -279,7 +279,7 @@ const CH5_POOL = [
   "answerIndex": 1,
   "explanation": "<b>✅ الجواب الصحيح: لهما نفس المرتبة وكل عنصر يساوي مقابله</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step\">\\(x_{ij}=y_{ij}\\) لكل \\(i,j\\)، ونفس المرتبة</div></div>",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#types",
+   "url": "chapters/chapter-5-lesson.html#types", "page": 93,
    "label": "أشكال المصفوفات"
   }
  },
@@ -297,7 +297,7 @@ const CH5_POOL = [
   "answerIndex": 0,
   "explanation": "<b>✅ الجواب الصحيح: \\(a=-2,\\ b=\\tfrac52\\)</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step\"><span class=\"sol-lbl\">العنصر الأول</span><div class=\"m\">\\(a+2b=3\\)</div></div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(a=3-2b\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step\"><span class=\"sol-lbl\">العنصر الأخير</span><div class=\"m\">\\(2b+3a=-1\\)</div></div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(2b+9-6b=-1\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(b=\\tfrac52\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(a=3-5=-2\\)</div></div>",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#types",
+   "url": "chapters/chapter-5-lesson.html#types", "page": 92,
    "label": "أشكال المصفوفات"
   }
  },
@@ -308,7 +308,7 @@ const CH5_POOL = [
   "answer": true,
   "explanation": "<b>✅ الجواب الصحيح: صح</b>",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#add",
+   "url": "chapters/chapter-5-lesson.html#add", "page": 93,
    "label": "جمع المصفوفات وضربها بعدد"
   }
  },
@@ -319,7 +319,7 @@ const CH5_POOL = [
   "answer": true,
   "explanation": "<b>✅ الجواب الصحيح: صح</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step\">\\(X+Y=Y+X\\) و \\((X+Y)+Z=X+(Y+Z)\\)</div></div>",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#add",
+   "url": "chapters/chapter-5-lesson.html#add", "page": 93,
    "label": "جمع المصفوفات وضربها بعدد"
   }
  },
@@ -330,7 +330,7 @@ const CH5_POOL = [
   "answer": true,
   "explanation": "<b>✅ الجواب الصحيح: صح</b>",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#add",
+   "url": "chapters/chapter-5-lesson.html#add", "page": 93,
    "label": "جمع المصفوفات وضربها بعدد"
   }
  },
@@ -348,7 +348,7 @@ const CH5_POOL = [
   "answerIndex": 0,
   "explanation": "<b>✅ الجواب الصحيح: \\(\\begin{bmatrix}2 & 8 & -2 \\\\ 0 & -1 & 0 \\\\ 3 & 3 & 4\\end{bmatrix}\\)</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step\">منجمع كل عنصر مع مقابله</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step\"><span class=\"sol-lbl\">مثلاً</span><div class=\"m\">\\(-2+4=2\\) · \\(3+5=8\\) · \\(1+(-3)=-2\\)</div></div></div>",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#add",
+   "url": "chapters/chapter-5-lesson.html#add", "page": 93,
    "label": "جمع المصفوفات وضربها بعدد"
   }
  },
@@ -366,7 +366,7 @@ const CH5_POOL = [
   "answerIndex": 0,
   "explanation": "<b>✅ الجواب الصحيح: \\(\\begin{bmatrix}5 & 4 & -2 \\\\ 13 & -9 & 2\\end{bmatrix}\\)</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step m\">\\(3A=\\begin{bmatrix}3&6&0\\\\9&-3&12\\end{bmatrix}\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(2B=\\begin{bmatrix}-2&2&2\\\\-4&6&10\\end{bmatrix}\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(3A-2B=\\begin{bmatrix}5&4&-2\\\\13&-9&2\\end{bmatrix}\\)</div></div>",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#add",
+   "url": "chapters/chapter-5-lesson.html#add", "page": 93,
    "label": "جمع المصفوفات وضربها بعدد"
   }
  },
@@ -384,7 +384,7 @@ const CH5_POOL = [
   "answerIndex": 1,
   "explanation": "<b>✅ الجواب الصحيح: ضرب كل عنصر من عناصرها بـ\\(\\alpha\\)</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step m\">\\(\\alpha X=[\\alpha\\,x_{ij}]\\)</div></div>",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#add",
+   "url": "chapters/chapter-5-lesson.html#add", "page": 93,
    "label": "جمع المصفوفات وضربها بعدد"
   }
  },
@@ -395,7 +395,7 @@ const CH5_POOL = [
   "answer": false,
   "explanation": "<b>✅ الجواب الصحيح: خطأ</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step\">المصفوفة: كل العناصر</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step\">المعين: سطر واحد أو عمود واحد بس (رح نشوفها بالفصل 6)</div></div>",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#qn-5-25",
+   "url": "chapters/chapter-5-lesson.html#qn-5-25", "page": 105,
    "label": "جمع المصفوفات وضربها بعدد"
   }
  },
@@ -406,7 +406,7 @@ const CH5_POOL = [
   "answer": true,
   "explanation": "<b>✅ الجواب الصحيح: صح</b>",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#add",
+   "url": "chapters/chapter-5-lesson.html#add", "page": 94,
    "label": "جمع المصفوفات وضربها بعدد"
   }
  },
@@ -417,7 +417,7 @@ const CH5_POOL = [
   "answer": true,
   "explanation": "<b>✅ الجواب الصحيح: صح</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step m\">\\(X_{(m,n)}\\cdot Y_{(n,p)}=Z_{(m,p)}\\)</div></div>",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#mult",
+   "url": "chapters/chapter-5-lesson.html#mult", "page": 94,
    "label": "ضرب مصفوفة بمصفوفة"
   }
  },
@@ -435,7 +435,7 @@ const CH5_POOL = [
   "answerIndex": 0,
   "explanation": "<b>✅ الجواب الصحيح: \\((2,4)\\)</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step\"><span class=\"sol-lbl\">الدليلين الداخليين متساويين</span><div class=\"m\">\\(3=3\\)</div></div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step\">ممكن</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step\"><span class=\"sol-lbl\">الناتج بالدليلين الخارجيين</span><div class=\"m\">\\((2,4)\\)</div></div></div>",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#mult",
+   "url": "chapters/chapter-5-lesson.html#mult", "page": 95,
    "label": "ضرب مصفوفة بمصفوفة"
   }
  },
@@ -453,7 +453,7 @@ const CH5_POOL = [
   "answerIndex": 2,
   "explanation": "<b>✅ الجواب الصحيح: \\(X_{(2,3)}\\cdot Y_{(2,3)}\\)</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step\">\\(X_{(2,3)}\\cdot Y_{(2,3)}\\): أعمدة الأولى 3 ≠ أسطر التانية 2</div></div>",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#mult",
+   "url": "chapters/chapter-5-lesson.html#mult", "page": 94,
    "label": "ضرب مصفوفة بمصفوفة"
   }
  },
@@ -471,7 +471,7 @@ const CH5_POOL = [
   "answerIndex": 1,
   "explanation": "<b>✅ الجواب الصحيح: مصفوفة مربعة \\((4,4)\\)</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step m\">\\((4,1)\\cdot(1,4)\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\((4,4)\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step\">بالعكس \\(Y_{(1,4)}\\cdot X_{(4,1)}\\) بيعطي \\((1,1)\\) يعني عدد</div></div>",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#mult",
+   "url": "chapters/chapter-5-lesson.html#mult", "page": 96,
    "label": "ضرب مصفوفة بمصفوفة"
   }
  },
@@ -507,7 +507,7 @@ const CH5_POOL = [
   "answerIndex": 0,
   "explanation": "<b>✅ الجواب الصحيح: \\(\\begin{bmatrix}2 & 4 \\\\ 1 & 5\\end{bmatrix}\\)</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step m\">\\(z_{11}=2(1)+(-1)(0)=2\\) · \\(z_{12}=2(3)+(-1)(2)=4\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(z_{21}=1(1)+1(0)=1\\) · \\(z_{22}=1(3)+1(2)=5\\)</div></div><b>❌ انتبه:</b> «سطر × عمود» مو عنصر × عنصر.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#mult",
+   "url": "chapters/chapter-5-lesson.html#mult", "page": 98,
    "label": "ضرب مصفوفة بمصفوفة"
   }
  },
@@ -518,7 +518,7 @@ const CH5_POOL = [
   "answer": true,
   "explanation": "<b>✅ الجواب الصحيح: صح</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step\">مثلاً \\(PQ=\\begin{bmatrix}2&4\\\\1&5\\end{bmatrix}\\) بينما \\(QP=\\begin{bmatrix}5&2\\\\2&2\\end{bmatrix}\\)</div></div>",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#mult",
+   "url": "chapters/chapter-5-lesson.html#mult", "page": 96,
    "label": "ضرب مصفوفة بمصفوفة"
   }
  },
@@ -529,7 +529,7 @@ const CH5_POOL = [
   "answer": true,
   "explanation": "<b>✅ الجواب الصحيح: صح</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step m\">\\(I\\cdot A=A\\cdot I=A\\)</div></div>",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#mult",
+   "url": "chapters/chapter-5-lesson.html#mult", "page": 97,
    "label": "ضرب مصفوفة بمصفوفة"
   }
  },
@@ -540,7 +540,7 @@ const CH5_POOL = [
   "answer": true,
   "explanation": "<b>✅ الجواب الصحيح: صح</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step\"><span class=\"sol-lbl\">مثال المقرر (6-5)</span><div class=\"m\">\\(\\begin{bmatrix}1&0&3\\\\0&1&1\\end{bmatrix}\\begin{bmatrix}3&15\\\\1&5\\\\-1&-5\\end{bmatrix}=\\begin{bmatrix}0&0\\\\0&0\\end{bmatrix}\\)</div></div></div>",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#mult",
+   "url": "chapters/chapter-5-lesson.html#mult", "page": 97,
    "label": "ضرب مصفوفة بمصفوفة"
   }
  },
@@ -551,7 +551,7 @@ const CH5_POOL = [
   "answer": false,
   "explanation": "<b>✅ الجواب الصحيح: خطأ</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step\">بضرب المصفوفات ما فينا نختصر (ملاحظة المقرر رقم 7)</div></div>",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#mult",
+   "url": "chapters/chapter-5-lesson.html#mult", "page": 98,
    "label": "ضرب مصفوفة بمصفوفة"
   }
  },
@@ -562,7 +562,7 @@ const CH5_POOL = [
   "answer": true,
   "explanation": "<b>✅ الجواب الصحيح: صح</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step\">خاصة 6 بالمقرر (ومن اليمين: الأعمدة)</div></div>",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#mult",
+   "url": "chapters/chapter-5-lesson.html#mult", "page": 98,
    "label": "ضرب مصفوفة بمصفوفة"
   }
  },
@@ -580,7 +580,7 @@ const CH5_POOL = [
   "answerIndex": 0,
   "explanation": "<b>✅ الجواب الصحيح: \\(\\begin{bmatrix}-3 & -15 \\\\ 5 & 25 \\\\ -2 & -10\\end{bmatrix}\\)</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step\">قطرية من اليسار</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step\">كل سطر بينضرب بعنصره القطري</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step\">السطر 1 × \\((-1)\\) · السطر 2 × 5 · السطر 3 × 2</div></div>",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#mult",
+   "url": "chapters/chapter-5-lesson.html#mult", "page": 98,
    "label": "ضرب مصفوفة بمصفوفة"
   }
  },
@@ -598,7 +598,7 @@ const CH5_POOL = [
   "answerIndex": 0,
   "explanation": "<b>✅ الجواب الصحيح: \\(\\begin{bmatrix}3 & -8 \\\\ -4 & 11\\end{bmatrix}\\)</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step m\">\\(A^2=A\\cdot A\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(\\begin{bmatrix}1+2&-2-6\\\\-1-3&2+9\\end{bmatrix}=\\begin{bmatrix}3&-8\\\\-4&11\\end{bmatrix}\\)</div></div><b>❌ انتبه:</b> \\(A^2\\) مو تربيع كل عنصر.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#mult",
+   "url": "chapters/chapter-5-lesson.html#mult", "page": 98,
    "label": "ضرب مصفوفة بمصفوفة"
   }
  },
@@ -616,7 +616,7 @@ const CH5_POOL = [
   "answerIndex": 0,
   "explanation": "<b>✅ الجواب الصحيح: \\(\\begin{bmatrix}1 & 0 & 3 & 0 \\\\ 0 & 6 & -1 & 2 \\\\ 2 & 5 & 10 & 3\\end{bmatrix}\\)</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step\">الأسطر بتصير أعمدة</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step\"><span class=\"sol-lbl\">السطر الأول</span><div class=\"m\">\\(1,0,2\\)</div></div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step\">العمود الأول</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step\"><span class=\"sol-lbl\">المرتبة بتصير</span><div class=\"m\">\\((3,4)\\)</div></div></div>",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#trans",
+   "url": "chapters/chapter-5-lesson.html#trans", "page": 98,
    "label": "منقول (مدور) المصفوفة والمتناظرة"
   }
  },
@@ -627,7 +627,7 @@ const CH5_POOL = [
   "answer": true,
   "explanation": "<b>✅ الجواب الصحيح: صح</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step\">خواص المدور بالمقرر</div></div>",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#trans",
+   "url": "chapters/chapter-5-lesson.html#trans", "page": 99,
    "label": "منقول (مدور) المصفوفة والمتناظرة"
   }
  },
@@ -645,7 +645,7 @@ const CH5_POOL = [
   "answerIndex": 1,
   "explanation": "<b>✅ الجواب الصحيح: \\(Y^T\\cdot X^T\\)</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step\">مدور الجداء = جداء المدورين <b>بعد تبديل مكانيهما</b></div></div><b>❌ انتبه:</b> \\(X^TY^T\\) غلط (الترتيب بيتعكس).",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#trans",
+   "url": "chapters/chapter-5-lesson.html#trans", "page": 99,
    "label": "منقول (مدور) المصفوفة والمتناظرة"
   }
  },
@@ -656,7 +656,7 @@ const CH5_POOL = [
   "answer": true,
   "explanation": "<b>✅ الجواب الصحيح: صح</b>",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#trans",
+   "url": "chapters/chapter-5-lesson.html#trans", "page": 99,
    "label": "منقول (مدور) المصفوفة والمتناظرة"
   }
  },
@@ -667,7 +667,7 @@ const CH5_POOL = [
   "answer": true,
   "explanation": "<b>✅ الجواب الصحيح: صح</b>",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#trans",
+   "url": "chapters/chapter-5-lesson.html#trans", "page": 99,
    "label": "منقول (مدور) المصفوفة والمتناظرة"
   }
  },
@@ -685,7 +685,7 @@ const CH5_POOL = [
   "answerIndex": 0,
   "explanation": "<b>✅ الجواب الصحيح: \\(S=\\frac12(M+M^T),\\ A=\\frac12(M-M^T)\\)</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step m\">\\(M^T=S-A\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step\"><span class=\"sol-lbl\">نجمع</span><div class=\"m\">\\(M+M^T=2S\\)</div></div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step\"><span class=\"sol-lbl\">نطرح</span><div class=\"m\">\\(M-M^T=2A\\)</div></div></div>",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#trans",
+   "url": "chapters/chapter-5-lesson.html#trans", "page": 99,
    "label": "منقول (مدور) المصفوفة والمتناظرة"
   }
  },
@@ -703,7 +703,7 @@ const CH5_POOL = [
   "answerIndex": 0,
   "explanation": "<b>✅ الجواب الصحيح: \\(\\begin{bmatrix}0 & 2 \\\\ 2 & 4\\end{bmatrix}\\)</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step m\">\\(M^T=\\begin{bmatrix}0&3\\\\1&4\\end{bmatrix}\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(S=\\frac12(M+M^T)=\\frac12\\begin{bmatrix}0&4\\\\4&8\\end{bmatrix}=\\begin{bmatrix}0&2\\\\2&4\\end{bmatrix}\\)</div></div>",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#trans",
+   "url": "chapters/chapter-5-lesson.html#trans", "page": 99,
    "label": "منقول (مدور) المصفوفة والمتناظرة"
   }
  }

@@ -8,7 +8,7 @@ const CH10_POOL = [
   "explanation": "صحيح.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#decision-definition-stages",
+   "url": "chapters/chapter-10-lesson.html#decision-definition-stages", "page": 225,
    "label": "تعريف القرار ومراحله"
   }
  },
@@ -19,7 +19,7 @@ const CH10_POOL = [
   "explanation": "صحيح.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#decision-definition-stages",
+   "url": "chapters/chapter-10-lesson.html#decision-definition-stages", "page": 226,
    "label": "تعريف القرار ومراحله"
   }
  },
@@ -30,7 +30,7 @@ const CH10_POOL = [
   "explanation": "تتضمن كل البدائل الممكنة، لا الإيجابية فقط.",
   "answer": false,
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#decision-definition-stages",
+   "url": "chapters/chapter-10-lesson.html#decision-definition-stages", "page": 229,
    "label": "تعريف القرار ومراحله"
   }
  },
@@ -41,7 +41,7 @@ const CH10_POOL = [
   "explanation": "صحيح.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#decision-definition-stages",
+   "url": "chapters/chapter-10-lesson.html#decision-definition-stages", "page": 241,
    "label": "تعريف القرار ومراحله"
   }
  },
@@ -52,7 +52,7 @@ const CH10_POOL = [
   "explanation": "صحيح.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#decision-definition-stages",
+   "url": "chapters/chapter-10-lesson.html#decision-definition-stages", "page": 226,
    "label": "تعريف القرار ومراحله"
   }
  },
@@ -63,7 +63,7 @@ const CH10_POOL = [
   "explanation": "صحيح.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#decision-types",
+   "url": "chapters/chapter-10-lesson.html#decision-types", "page": 235,
    "label": "أنواع القرارات"
   }
  },
@@ -74,7 +74,7 @@ const CH10_POOL = [
   "explanation": "القرارات غير المهيكلة هي التي تحتاج جهدًا فكريًا وابداعًا، أما المهيكلة فبسيطة.",
   "answer": false,
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#decision-types",
+   "url": "chapters/chapter-10-lesson.html#decision-types", "page": 232,
    "label": "أنواع القرارات"
   }
  },
@@ -85,7 +85,7 @@ const CH10_POOL = [
   "explanation": "القرارات المهيكلة بسيطة، والمعقدة هي غير المهيكلة.",
   "answer": false,
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#decision-types",
+   "url": "chapters/chapter-10-lesson.html#decision-types", "page": 233,
    "label": "أنواع القرارات"
   }
  },
@@ -96,7 +96,7 @@ const CH10_POOL = [
   "explanation": "القرارات تتأثر فعليًا بالظروف البيئية المحيطة.",
   "answer": false,
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#decision-states",
+   "url": "chapters/chapter-10-lesson.html#decision-states", "page": 236,
    "label": "حالات ومعايير القرار"
   }
  },
@@ -107,7 +107,7 @@ const CH10_POOL = [
   "explanation": "هذا معيار التشاؤم، أما التفاؤل فيفترض أن البيئة تعمل لصالحه.",
   "answer": false,
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#decision-states",
+   "url": "chapters/chapter-10-lesson.html#decision-states", "page": 237,
    "label": "حالات ومعايير القرار"
   }
  },
@@ -118,7 +118,7 @@ const CH10_POOL = [
   "explanation": "صحيح.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#decision-states",
+   "url": "chapters/chapter-10-lesson.html#decision-states", "page": 239,
    "label": "حالات ومعايير القرار"
   }
  },
@@ -129,7 +129,7 @@ const CH10_POOL = [
   "explanation": "هذا وصف «التدرجية»، أما العقلانية فتعتمد على التحليل العلمي والمنطقي الكامل.",
   "answer": false,
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#decision-approach",
+   "url": "chapters/chapter-10-lesson.html#decision-approach", "page": 240,
    "label": "المدخل الفكري لاتخاذ القرارات"
   }
  },
@@ -146,7 +146,7 @@ const CH10_POOL = [
   ],
   "answerIndex": 1,
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#decision-types",
+   "url": "chapters/chapter-10-lesson.html#decision-types", "page": 233,
    "label": "أنواع القرارات"
   }
  },
@@ -163,7 +163,7 @@ const CH10_POOL = [
   ],
   "answerIndex": 2,
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#decision-states",
+   "url": "chapters/chapter-10-lesson.html#decision-states", "page": 237,
    "label": "حالات ومعايير القرار"
   }
  },
@@ -180,7 +180,7 @@ const CH10_POOL = [
   ],
   "answerIndex": 3,
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#decision-definition-stages",
+   "url": "chapters/chapter-10-lesson.html#decision-definition-stages", "page": 229,
    "label": "تعريف القرار ومراحله"
   }
  },
@@ -191,7 +191,7 @@ const CH10_POOL = [
   "answer": true,
   "explanation": "صحيح.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#decision-definition-stages",
+   "url": "chapters/chapter-10-lesson.html#decision-definition-stages", "page": 225,
    "label": "تعريف القرار ومراحله"
   }
  },
@@ -202,7 +202,7 @@ const CH10_POOL = [
   "answer": true,
   "explanation": "صحيح: ثم وضع البدائل ثم اختيار الأنسب ثم التنفيذ ثم المتابعة والتقييم.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#decision-definition-stages",
+   "url": "chapters/chapter-10-lesson.html#decision-definition-stages", "page": 229,
    "label": "تعريف القرار ومراحله"
   }
  },
@@ -213,7 +213,7 @@ const CH10_POOL = [
   "answer": false,
   "explanation": "خطأ: هذه المهيكلة. غير المهيكلة معقدة وغير متكررة وتُتخذ من الإدارة العليا.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#decision-types",
+   "url": "chapters/chapter-10-lesson.html#decision-types", "page": 233,
    "label": "أنواع القرارات"
   }
  },
@@ -224,7 +224,7 @@ const CH10_POOL = [
   "answer": true,
   "explanation": "صحيح.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#decision-types",
+   "url": "chapters/chapter-10-lesson.html#decision-types", "page": 236,
    "label": "أنواع القرارات"
   }
  },
@@ -235,7 +235,7 @@ const CH10_POOL = [
   "answer": true,
   "explanation": "صحيح.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#decision-states",
+   "url": "chapters/chapter-10-lesson.html#decision-states", "page": 236,
    "label": "حالات ومعايير اتخاذ القرار"
   }
  },
@@ -246,7 +246,7 @@ const CH10_POOL = [
   "answer": true,
   "explanation": "صحيح.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#decision-states",
+   "url": "chapters/chapter-10-lesson.html#decision-states", "page": 239,
    "label": "حالات ومعايير اتخاذ القرار"
   }
  },
@@ -257,7 +257,7 @@ const CH10_POOL = [
   "answer": false,
   "explanation": "خطأ: هذا معيار التفاؤل. التشاؤم: اختيار البديل الأقل خسارة.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#decision-states",
+   "url": "chapters/chapter-10-lesson.html#decision-states", "page": 237,
    "label": "حالات ومعايير اتخاذ القرار"
   }
  },
@@ -268,7 +268,7 @@ const CH10_POOL = [
   "answer": true,
   "explanation": "صحيح.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#decision-approach",
+   "url": "chapters/chapter-10-lesson.html#decision-approach", "page": 240,
    "label": "المدخل الفكري"
   }
  },
@@ -285,7 +285,7 @@ const CH10_POOL = [
   "answerIndex": 0,
   "explanation": "التدرجي: تعديلات جزئية.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#decision-approach",
+   "url": "chapters/chapter-10-lesson.html#decision-approach", "page": 240,
    "label": "المدخل الفكري"
   }
  },
@@ -302,7 +302,7 @@ const CH10_POOL = [
   "answerIndex": 1,
   "explanation": "هذا تصنيف حسب جهة القرار.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#decision-types",
+   "url": "chapters/chapter-10-lesson.html#decision-types", "page": 235,
    "label": "أنواع القرارات"
   }
  },
@@ -313,7 +313,7 @@ const CH10_POOL = [
   "explanation": "خطأ: بتتضمن بدائل إيجابية وسلبية.",
   "answer": false,
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#decision-definition-stages",
+   "url": "chapters/chapter-10-lesson.html#decision-definition-stages", "page": 226,
    "label": "تعريف القرار"
   }
  },
@@ -324,7 +324,7 @@ const CH10_POOL = [
   "explanation": "صحيح: عملية حيوية مستمرة بتتداخل مع التخطيط والتنظيم والتوجيه والرقابة.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#decision-definition-stages",
+   "url": "chapters/chapter-10-lesson.html#decision-definition-stages", "page": 226,
    "label": "علاقة القرار بالوظائف"
   }
  },
@@ -335,7 +335,7 @@ const CH10_POOL = [
   "explanation": "خطأ حسب المقرر: عملية حل المشكلة إلها 5 مراحل، واتخاذ القرار بيمثل المراحل التلاتة الأولى منها (تحديد المشكلة، وضع البدائل، الاختيار).",
   "answer": false,
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#decision-definition-stages",
+   "url": "chapters/chapter-10-lesson.html#decision-definition-stages", "page": 230,
    "label": "مراحل اتخاذ القرار"
   }
  },
@@ -346,7 +346,7 @@ const CH10_POOL = [
   "explanation": "صحيح، وغالباً بتنتخذ بالإدارة الوسطى.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#decision-types",
+   "url": "chapters/chapter-10-lesson.html#decision-types", "page": 232,
    "label": "أنواع القرارات"
   }
  },
@@ -363,7 +363,7 @@ const CH10_POOL = [
   ],
   "answerIndex": 3,
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#decision-definition-stages",
+   "url": "chapters/chapter-10-lesson.html#decision-definition-stages", "page": 226,
    "label": "تعريف القرار"
   }
  },
@@ -380,7 +380,7 @@ const CH10_POOL = [
   ],
   "answerIndex": 1,
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#decision-states",
+   "url": "chapters/chapter-10-lesson.html#decision-states", "page": 236,
    "label": "حالات اتخاذ القرار"
   }
  },
@@ -391,7 +391,7 @@ const CH10_POOL = [
   "explanation": "خطأ: العكس؛ الموظف صانع القرار (قدرة مهنية وتقنية)، والمدير متخذ القرار (بحكم مركزو الوظيفي).",
   "answer": false,
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#decision-taking-making",
+   "url": "chapters/chapter-10-lesson.html#decision-taking-making", "page": 241,
    "label": "اتخاذ وصنع القرار"
   }
  },
@@ -408,7 +408,7 @@ const CH10_POOL = [
   ],
   "answerIndex": 2,
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#decision-states",
+   "url": "chapters/chapter-10-lesson.html#decision-states", "page": 238,
    "label": "معايير عدم التأكد"
   }
  },
@@ -425,7 +425,7 @@ const CH10_POOL = [
   ],
   "answerIndex": 2,
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#decision-types",
+   "url": "chapters/chapter-10-lesson.html#decision-types", "page": 233,
    "label": "أنواع القرارات"
   }
  },
@@ -436,7 +436,7 @@ const CH10_POOL = [
   "explanation": "صحيح، بس بتنبرر الكلفة لما تكون الفائدة الاحتمالية عالية.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#decision-types",
+   "url": "chapters/chapter-10-lesson.html#decision-types", "page": 234,
    "label": "أنواع القرارات"
   }
  },
@@ -447,7 +447,7 @@ const CH10_POOL = [
   "explanation": "صحيح حسب المقرر.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#decision-taking-making",
+   "url": "chapters/chapter-10-lesson.html#decision-taking-making", "page": 242,
    "label": "اتخاذ وصنع القرار"
   }
  }

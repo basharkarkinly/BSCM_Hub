@@ -13,7 +13,7 @@ const CH10_POOL = [
   "answerIndex": 3,
   "explanation": "تشكيل ← اقتحام ← تطبيع ← أداء ← انفضاض.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#stages",
+   "url": "chapters/chapter-10-lesson.html#stages", "page": 274,
    "label": "المراحل الخمس لتطوّر الفريق"
   }
  },
@@ -30,7 +30,7 @@ const CH10_POOL = [
   "answerIndex": 2,
   "explanation": "<b>التطبيع</b>.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#stages",
+   "url": "chapters/chapter-10-lesson.html#stages", "page": 274,
    "label": "المراحل الخمس لتطوّر الفريق"
   }
  },
@@ -47,7 +47,7 @@ const CH10_POOL = [
   "answerIndex": 1,
   "explanation": "<b>الاقتحام</b>.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#stages",
+   "url": "chapters/chapter-10-lesson.html#stages", "page": 274,
    "label": "المراحل الخمس لتطوّر الفريق"
   }
  },
@@ -64,7 +64,7 @@ const CH10_POOL = [
   "answerIndex": 0,
   "explanation": "<b>التفاوض</b>.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#negotiation",
+   "url": "chapters/chapter-10-lesson.html#negotiation", "page": 259,
    "label": "التفاوض"
   }
  },
@@ -81,7 +81,7 @@ const CH10_POOL = [
   "answerIndex": 3,
   "explanation": "<b>الذكاء العاطفي</b>.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#emotional",
+   "url": "chapters/chapter-10-lesson.html#emotional", "page": 253,
    "label": "الذكاء العاطفي"
   }
  },
@@ -98,7 +98,7 @@ const CH10_POOL = [
   "answerIndex": 1,
   "explanation": "<b>بند العمل</b>.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#meetings",
+   "url": "chapters/chapter-10-lesson.html#meetings", "page": 267,
    "label": "اجتماعات الفريق"
   }
  },
@@ -115,7 +115,7 @@ const CH10_POOL = [
   "answerIndex": 0,
   "explanation": "<b>ثقافة المشروع</b>.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#culture",
+   "url": "chapters/chapter-10-lesson.html#culture", "page": 272,
    "label": "ثقافة المشروع"
   }
  },
@@ -126,7 +126,7 @@ const CH10_POOL = [
   "answer": true,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#individuals",
+   "url": "chapters/chapter-10-lesson.html#individuals", "page": 253,
    "label": "العمل مع الأفراد"
   }
  },
@@ -137,7 +137,7 @@ const CH10_POOL = [
   "answer": true,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#emotional",
+   "url": "chapters/chapter-10-lesson.html#emotional", "page": 253,
    "label": "الذكاء العاطفي"
   }
  },
@@ -148,7 +148,7 @@ const CH10_POOL = [
   "answer": false,
   "explanation": "بالعكس: كل ما تعقّد المشروع <b>زادت</b> أهمية الذكاء العاطفي.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#emotional",
+   "url": "chapters/chapter-10-lesson.html#emotional", "page": 254,
    "label": "الذكاء العاطفي"
   }
  },
@@ -165,7 +165,7 @@ const CH10_POOL = [
   "answerIndex": 3,
   "explanation": "التفويض مهارة قيادة، مو من مكوّنات الذكاء العاطفي.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#emotional",
+   "url": "chapters/chapter-10-lesson.html#emotional", "page": 253,
    "label": "الذكاء العاطفي"
   }
  },
@@ -182,7 +182,7 @@ const CH10_POOL = [
   "answerIndex": 0,
   "explanation": "<b>Carl Jung</b>.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#personality",
+   "url": "chapters/chapter-10-lesson.html#personality", "page": 254,
    "label": "أنواع الشخصية"
   }
  },
@@ -199,7 +199,7 @@ const CH10_POOL = [
   "answerIndex": 2,
   "explanation": "<b>16 نوع</b> من 4 تفضيلات.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#personality",
+   "url": "chapters/chapter-10-lesson.html#personality", "page": 254,
    "label": "أنواع الشخصية"
   }
  },
@@ -216,7 +216,7 @@ const CH10_POOL = [
   "answerIndex": 0,
   "explanation": "T-F لاتخاذ القرارات.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#personality",
+   "url": "chapters/chapter-10-lesson.html#personality", "page": 255,
    "label": "أنواع الشخصية"
   }
  },
@@ -233,7 +233,7 @@ const CH10_POOL = [
   "answerIndex": 0,
   "explanation": "E-I.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#personality",
+   "url": "chapters/chapter-10-lesson.html#personality", "page": 255,
    "label": "أنواع الشخصية"
   }
  },
@@ -244,7 +244,7 @@ const CH10_POOL = [
   "answer": false,
   "explanation": "<b>ما في نوع أفضل من غيرو</b>؛ الهدف فهم وتقدير الاختلافات.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#personality",
+   "url": "chapters/chapter-10-lesson.html#personality", "page": 255,
    "label": "أنواع الشخصية"
   }
  },
@@ -261,7 +261,7 @@ const CH10_POOL = [
   "answerIndex": 0,
   "explanation": "الانطوائي بيفضّل <b>الكتابي</b>، والمنفتح وجهاً لوجه.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#personality",
+   "url": "chapters/chapter-10-lesson.html#personality", "page": 255,
    "label": "أنواع الشخصية"
   }
  },
@@ -278,7 +278,7 @@ const CH10_POOL = [
   "answerIndex": 0,
   "explanation": "<b>DISC</b>.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#personality",
+   "url": "chapters/chapter-10-lesson.html#personality", "page": 255,
    "label": "أنواع الشخصية"
   }
  },
@@ -295,7 +295,7 @@ const CH10_POOL = [
   "answerIndex": 0,
   "explanation": "الثبات = صبر ومثابرة.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#personality",
+   "url": "chapters/chapter-10-lesson.html#personality", "page": 255,
    "label": "أنواع الشخصية"
   }
  },
@@ -312,7 +312,7 @@ const CH10_POOL = [
   "answerIndex": 0,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#styles",
+   "url": "chapters/chapter-10-lesson.html#styles", "page": 256,
    "label": "أساليب القيادة"
   }
  },
@@ -329,7 +329,7 @@ const CH10_POOL = [
   "answerIndex": 0,
   "explanation": "<b>التحويليون</b>.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#styles",
+   "url": "chapters/chapter-10-lesson.html#styles", "page": 256,
    "label": "أساليب القيادة"
   }
  },
@@ -346,7 +346,7 @@ const CH10_POOL = [
   "answerIndex": 0,
   "explanation": "<b>المعاملات</b>.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#styles",
+   "url": "chapters/chapter-10-lesson.html#styles", "page": 256,
    "label": "أساليب القيادة"
   }
  },
@@ -363,7 +363,7 @@ const CH10_POOL = [
   "answerIndex": 0,
   "explanation": "<b>رواد الطريق</b>.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#styles",
+   "url": "chapters/chapter-10-lesson.html#styles", "page": 256,
    "label": "أساليب القيادة"
   }
  },
@@ -374,7 +374,7 @@ const CH10_POOL = [
   "answer": false,
   "explanation": "ما في نهج واحد؛ بيتفاوت حسب <b>تعقيد المشروع</b>.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#styles",
+   "url": "chapters/chapter-10-lesson.html#styles", "page": 257,
    "label": "أساليب القيادة"
   }
  },
@@ -391,7 +391,7 @@ const CH10_POOL = [
   "answerIndex": 0,
   "explanation": "<b>تحويلي</b> أكتر.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#styles",
+   "url": "chapters/chapter-10-lesson.html#styles", "page": 257,
    "label": "أساليب القيادة"
   }
  },
@@ -402,7 +402,7 @@ const CH10_POOL = [
   "answer": true,
   "explanation": "صح، والإدارة العليا لازم توازن.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#styles",
+   "url": "chapters/chapter-10-lesson.html#styles", "page": 257,
    "label": "أساليب القيادة"
   }
  },
@@ -419,7 +419,7 @@ const CH10_POOL = [
   "answerIndex": 0,
   "explanation": "<b>التنظيمية</b>.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#skills",
+   "url": "chapters/chapter-10-lesson.html#skills", "page": 258,
    "label": "مهارات القيادة"
   }
  },
@@ -436,7 +436,7 @@ const CH10_POOL = [
   "answerIndex": 0,
   "explanation": "<b>بناء الفريق</b>.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#skills",
+   "url": "chapters/chapter-10-lesson.html#skills", "page": 258,
    "label": "مهارات القيادة"
   }
  },
@@ -453,7 +453,7 @@ const CH10_POOL = [
   "answerIndex": 0,
   "explanation": "<b>الاتصال</b>.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#skills",
+   "url": "chapters/chapter-10-lesson.html#skills", "page": 258,
    "label": "مهارات القيادة"
   }
  },
@@ -464,7 +464,7 @@ const CH10_POOL = [
   "answer": true,
   "explanation": "صح، وبالكبيرة بيحتاج مهارات تنظيمية أكتر.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#skills",
+   "url": "chapters/chapter-10-lesson.html#skills", "page": 258,
    "label": "مهارات القيادة"
   }
  },
@@ -481,7 +481,7 @@ const CH10_POOL = [
   "answerIndex": 0,
   "explanation": "<b>الإصغاء الفعّال</b>.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#skills",
+   "url": "chapters/chapter-10-lesson.html#skills", "page": 259,
    "label": "مهارات القيادة"
   }
  },
@@ -498,7 +498,7 @@ const CH10_POOL = [
   "answerIndex": 3,
   "explanation": "كلهن، ومعهن توليد خيارات بتعزّز المصالح المشتركة.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#negotiation",
+   "url": "chapters/chapter-10-lesson.html#negotiation", "page": 259,
    "label": "التفاوض"
   }
  },
@@ -509,7 +509,7 @@ const CH10_POOL = [
   "answer": false,
   "explanation": "الهدف <b>أكبر قيمة للمشروع</b>، مع إنو الكلفة اعتبار رئيسي.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#negotiation",
+   "url": "chapters/chapter-10-lesson.html#negotiation", "page": 260,
    "label": "التفاوض"
   }
  },
@@ -526,7 +526,7 @@ const CH10_POOL = [
   "answerIndex": 0,
   "explanation": "<b>نجاح المشروع</b>، يعني تعريف مشترك للنجاح.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#negotiation",
+   "url": "chapters/chapter-10-lesson.html#negotiation", "page": 260,
    "label": "التفاوض"
   }
  },
@@ -537,7 +537,7 @@ const CH10_POOL = [
   "answer": true,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#negotiation",
+   "url": "chapters/chapter-10-lesson.html#negotiation", "page": 261,
    "label": "التفاوض"
   }
  },
@@ -554,7 +554,7 @@ const CH10_POOL = [
   "answerIndex": 2,
   "explanation": "<b>خمسة</b>: تجنب، إجبار، تعاون، مساومة، استيعاب.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#conflict",
+   "url": "chapters/chapter-10-lesson.html#conflict", "page": 261,
    "label": "حل النزاعات"
   }
  },
@@ -571,7 +571,7 @@ const CH10_POOL = [
   "answerIndex": 3,
   "explanation": "التفويض مو من حلول النزاع.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#conflict",
+   "url": "chapters/chapter-10-lesson.html#conflict", "page": 261,
    "label": "حل النزاعات"
   }
  },
@@ -588,7 +588,7 @@ const CH10_POOL = [
   "answerIndex": 0,
   "explanation": "القضية مقابل العلاقة.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#conflict",
+   "url": "chapters/chapter-10-lesson.html#conflict", "page": 261,
    "label": "حل النزاعات"
   }
  },
@@ -605,7 +605,7 @@ const CH10_POOL = [
   "answerIndex": 0,
   "explanation": "<b>الإجبار</b>.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#conflict",
+   "url": "chapters/chapter-10-lesson.html#conflict", "page": 262,
    "label": "حل النزاعات"
   }
  },
@@ -616,7 +616,7 @@ const CH10_POOL = [
   "answer": true,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#conflict",
+   "url": "chapters/chapter-10-lesson.html#conflict", "page": 261,
    "label": "حل النزاعات"
   }
  },
@@ -627,7 +627,7 @@ const CH10_POOL = [
   "answer": true,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#delegation",
+   "url": "chapters/chapter-10-lesson.html#delegation", "page": 262,
    "label": "التفويض"
   }
  },
@@ -638,7 +638,7 @@ const CH10_POOL = [
   "answer": false,
   "explanation": "تفويض كتير لناس ما عندهم المعرفة بيعمل مشاكل؛ المهارة = <b>التوازن</b>.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#delegation",
+   "url": "chapters/chapter-10-lesson.html#delegation", "page": 262,
    "label": "التفويض"
   }
  },
@@ -649,7 +649,7 @@ const CH10_POOL = [
   "answer": true,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#delegation",
+   "url": "chapters/chapter-10-lesson.html#delegation", "page": 263,
    "label": "التفويض"
   }
  },
@@ -666,7 +666,7 @@ const CH10_POOL = [
   "answerIndex": 0,
   "explanation": "<b>التشكيل</b>.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#stages",
+   "url": "chapters/chapter-10-lesson.html#stages", "page": 264,
    "label": "المراحل الخمس لتطوّر الفريق"
   }
  },
@@ -683,7 +683,7 @@ const CH10_POOL = [
   "answerIndex": 0,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#stages",
+   "url": "chapters/chapter-10-lesson.html#stages", "page": 265,
    "label": "المراحل الخمس لتطوّر الفريق"
   }
  },
@@ -700,7 +700,7 @@ const CH10_POOL = [
   "answerIndex": 0,
   "explanation": "للمجموعات التقليدية آخر مرحلة <b>الأداء</b>، والمشاريع إلها <b>الانفضاض</b>.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#stages",
+   "url": "chapters/chapter-10-lesson.html#stages", "page": 265,
    "label": "المراحل الخمس لتطوّر الفريق"
   }
  },
@@ -717,7 +717,7 @@ const CH10_POOL = [
   "answerIndex": 0,
   "explanation": "<b>الأداء</b>.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#stages",
+   "url": "chapters/chapter-10-lesson.html#stages", "page": 265,
    "label": "المراحل الخمس لتطوّر الفريق"
   }
  },
@@ -728,7 +728,7 @@ const CH10_POOL = [
   "answer": true,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#stages",
+   "url": "chapters/chapter-10-lesson.html#stages", "page": 266,
    "label": "المراحل الخمس لتطوّر الفريق"
   }
  },
@@ -739,7 +739,7 @@ const CH10_POOL = [
   "answer": true,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#trust",
+   "url": "chapters/chapter-10-lesson.html#trust", "page": 266,
    "label": "الثقة"
   }
  },
@@ -750,7 +750,7 @@ const CH10_POOL = [
   "answer": true,
   "explanation": "صح، بس ضرورية لتحديد النطاق.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#trust",
+   "url": "chapters/chapter-10-lesson.html#trust", "page": 266,
    "label": "الثقة"
   }
  },
@@ -767,7 +767,7 @@ const CH10_POOL = [
   "answerIndex": 0,
   "explanation": "الصغيرة بتمشي بحدود العقد.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#trust",
+   "url": "chapters/chapter-10-lesson.html#trust", "page": 267,
    "label": "الثقة"
   }
  },
@@ -784,7 +784,7 @@ const CH10_POOL = [
   "answerIndex": 0,
   "explanation": "<b>بمدير المشروع</b>.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#trust",
+   "url": "chapters/chapter-10-lesson.html#trust", "page": 267,
    "label": "الثقة"
   }
  },
@@ -795,7 +795,7 @@ const CH10_POOL = [
   "answer": false,
   "explanation": "هي <b>للمشاركة مو لحل المشكلات</b>؛ كل مشكلة إلها اجتماع تاني.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#meetings",
+   "url": "chapters/chapter-10-lesson.html#meetings", "page": 268,
    "label": "اجتماعات الفريق"
   }
  },
@@ -812,7 +812,7 @@ const CH10_POOL = [
   "answerIndex": 0,
   "explanation": "<b>الإدارة</b>.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#meetings",
+   "url": "chapters/chapter-10-lesson.html#meetings", "page": 269,
    "label": "اجتماعات الفريق"
   }
  },
@@ -829,7 +829,7 @@ const CH10_POOL = [
   "answerIndex": 0,
   "explanation": "<b>القيادة</b>.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#meetings",
+   "url": "chapters/chapter-10-lesson.html#meetings", "page": 270,
    "label": "اجتماعات الفريق"
   }
  },
@@ -840,7 +840,7 @@ const CH10_POOL = [
   "answer": true,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#meetings",
+   "url": "chapters/chapter-10-lesson.html#meetings", "page": 269,
    "label": "اجتماعات الفريق"
   }
  },
@@ -857,7 +857,7 @@ const CH10_POOL = [
   "answerIndex": 0,
   "explanation": "الكتابة مهمة فردية (الفريق بيعطي مدخلات).",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#teams",
+   "url": "chapters/chapter-10-lesson.html#teams", "page": 271,
    "label": "أنواع الفرق"
   }
  },
@@ -874,7 +874,7 @@ const CH10_POOL = [
   "answerIndex": 0,
   "explanation": "<b>متعددة الوظائف</b>.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#teams",
+   "url": "chapters/chapter-10-lesson.html#teams", "page": 271,
    "label": "أنواع الفرق"
   }
  },
@@ -891,7 +891,7 @@ const CH10_POOL = [
   "answerIndex": 0,
   "explanation": "<b>حل المشكلات</b>.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#teams",
+   "url": "chapters/chapter-10-lesson.html#teams", "page": 271,
    "label": "أنواع الفرق"
   }
  },
@@ -908,7 +908,7 @@ const CH10_POOL = [
   "answerIndex": 0,
   "explanation": "<b>الافتراضات</b>.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#culture",
+   "url": "chapters/chapter-10-lesson.html#culture", "page": 272,
    "label": "ثقافة المشروع"
   }
  },
@@ -925,7 +925,7 @@ const CH10_POOL = [
   "answerIndex": 0,
   "explanation": "<b>السلوكيات</b>.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#culture",
+   "url": "chapters/chapter-10-lesson.html#culture", "page": 272,
    "label": "ثقافة المشروع"
   }
  },
@@ -942,7 +942,7 @@ const CH10_POOL = [
   "answerIndex": 0,
   "explanation": "الرسمية = المنصوص عليها، والتشغيلية = المفروضة.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#culture",
+   "url": "chapters/chapter-10-lesson.html#culture", "page": 272,
    "label": "ثقافة المشروع"
   }
  }

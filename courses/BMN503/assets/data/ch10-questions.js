@@ -8,7 +8,7 @@ const CH10_POOL = [
   "explanation": "صحيح.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#perspectives10",
+   "url": "chapters/chapter-10-lesson.html#perspectives10", "page": 202,
    "label": "الفصل 10"
   }
  },
@@ -19,7 +19,7 @@ const CH10_POOL = [
   "explanation": "هؤلاء رواد الفكر الكلاسيكي مش الإنساني.",
   "answer": false,
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#perspectives10",
+   "url": "chapters/chapter-10-lesson.html#perspectives10", "page": 202,
    "label": "الفصل 10"
   }
  },
@@ -30,7 +30,7 @@ const CH10_POOL = [
   "explanation": "صحيح.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#perspectives10",
+   "url": "chapters/chapter-10-lesson.html#perspectives10", "page": 202,
    "label": "الفصل 10"
   }
  },
@@ -41,7 +41,7 @@ const CH10_POOL = [
   "explanation": "صحيح.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#perspectives10",
+   "url": "chapters/chapter-10-lesson.html#perspectives10", "page": 199,
    "label": "الفصل 10"
   }
  },
@@ -52,7 +52,7 @@ const CH10_POOL = [
   "explanation": "صحيح.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#perspectives10",
+   "url": "chapters/chapter-10-lesson.html#perspectives10", "page": 203,
    "label": "الفصل 10"
   }
  },
@@ -63,7 +63,7 @@ const CH10_POOL = [
   "explanation": "خطأ حسب المقرر: صاحب فكرة «المنظمات نظم معقدة من 4 مكونات مستقلة متفاعلة: الأهداف التنظيمية، التركيب، التكنولوجيا، الأفراد» هو ليفت، مش كليرث. كليرث وزملاؤه ركّزوا على إيجاد توافقات مختلفة تصب باتجاه أداء عالي.",
   "answer": false,
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#thinkers",
+   "url": "chapters/chapter-10-lesson.html#thinkers", "page": 203,
    "label": "الفصل 10"
   },
   "book": 1
@@ -80,7 +80,7 @@ const CH10_POOL = [
   ],
   "answerIndex": 2,
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#thinkers",
+   "url": "chapters/chapter-10-lesson.html#thinkers", "page": 208,
    "label": "الفصل 10"
   }
  },
@@ -91,7 +91,7 @@ const CH10_POOL = [
   "explanation": "تايلر هو من أسّس هذه الفكرة، مش ليفت.",
   "answer": false,
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#perspectives10",
+   "url": "chapters/chapter-10-lesson.html#perspectives10", "page": 202,
    "label": "الفصل 10"
   }
  },
@@ -102,7 +102,7 @@ const CH10_POOL = [
   "explanation": "صحيح.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#thinkers",
+   "url": "chapters/chapter-10-lesson.html#thinkers", "page": 204,
    "label": "الفصل 10"
   }
  },
@@ -118,7 +118,7 @@ const CH10_POOL = [
   ],
   "answerIndex": 1,
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#thinkers",
+   "url": "chapters/chapter-10-lesson.html#thinkers", "page": 205,
    "label": "الفصل 10"
   }
  },
@@ -134,7 +134,7 @@ const CH10_POOL = [
   ],
   "answerIndex": 1,
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#thinkers",
+   "url": "chapters/chapter-10-lesson.html#thinkers", "page": 204,
    "label": "الفصل 10"
   }
  },
@@ -150,7 +150,7 @@ const CH10_POOL = [
   ],
   "answerIndex": 0,
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#perspectives10",
+   "url": "chapters/chapter-10-lesson.html#perspectives10", "page": 202,
    "label": "الفصل 10"
   }
  },
@@ -167,7 +167,7 @@ const CH10_POOL = [
   ],
   "answerIndex": 3,
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#perspectives10",
+   "url": "chapters/chapter-10-lesson.html#perspectives10", "page": 202,
    "label": "الفصل 10"
   }
  },
@@ -178,7 +178,7 @@ const CH10_POOL = [
   "explanation": "صحيح، هي فكرة ليفت حسب المقرر، وكل هالمكونات بتستجيب لتأثيرات البيئة الخارجية الاقتصادية والسياسية والاجتماعية.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#thinkers",
+   "url": "chapters/chapter-10-lesson.html#thinkers", "page": 203,
    "label": "مفكرو الفكر المعاصر"
   }
  },
@@ -189,7 +189,7 @@ const CH10_POOL = [
   "explanation": "صحيح.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#thinkers",
+   "url": "chapters/chapter-10-lesson.html#thinkers", "page": 208,
    "label": "مفكرو الفكر المعاصر"
   }
  },
@@ -200,7 +200,7 @@ const CH10_POOL = [
   "explanation": "صحيح.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#thinkers",
+   "url": "chapters/chapter-10-lesson.html#thinkers", "page": 205,
    "label": "مفكرو الفكر المعاصر"
   },
   "book": 6
@@ -217,7 +217,7 @@ const CH10_POOL = [
   ],
   "answerIndex": 1,
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#perspectives10",
+   "url": "chapters/chapter-10-lesson.html#perspectives10", "page": 203,
    "label": "الأفكار الأربعة"
   }
  },
@@ -233,7 +233,7 @@ const CH10_POOL = [
   ],
   "answerIndex": 1,
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#perspectives10",
+   "url": "chapters/chapter-10-lesson.html#perspectives10", "page": 202,
    "label": "الفكر الكلاسيكي"
   }
  },
@@ -249,7 +249,7 @@ const CH10_POOL = [
   ],
   "answerIndex": 2,
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#thinkers",
+   "url": "chapters/chapter-10-lesson.html#thinkers", "page": 208,
    "label": "مفكرو الفكر المعاصر"
   }
  },
@@ -265,7 +265,7 @@ const CH10_POOL = [
   ],
   "answerIndex": 2,
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#perspectives10",
+   "url": "chapters/chapter-10-lesson.html#perspectives10", "page": 203,
    "label": "الأفكار الأربعة"
   }
  },
@@ -276,7 +276,7 @@ const CH10_POOL = [
   "explanation": "الفكر الكلاسيكي يفترض تصميمًا مثاليًا ثابتًا، بينما التداؤبي يرى التصميم استجابة متغيرة لتحديات البيئة (الفصل 10).",
   "answer": false,
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#perspectives10",
+   "url": "chapters/chapter-10-lesson.html#perspectives10", "page": 203,
    "label": "الفصل 10"
   }
  },
@@ -287,7 +287,7 @@ const CH10_POOL = [
   "answer": false,
   "explanation": "خطأ: هي فكرة وترمان وزملاؤه حسب المقرر. كايدل طرح فكرة بناء التوازنات (الرقابة/المركزية، الاستقلالية/اللامركزية، الرغبة بالمشاركة والتعاون).",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#thinkers",
+   "url": "chapters/chapter-10-lesson.html#thinkers", "page": 208,
    "label": "أبرز مفكري الفكر المعاصر"
   }
  },
@@ -304,7 +304,7 @@ const CH10_POOL = [
   "answerIndex": 2,
   "explanation": "وترمان وزملاؤه حسب المقرر؛ وإذا تحقق هالتلاؤم بفاعلية بيبرز الاعتمادية بين تصميم المنظمة ومستويات تميزها بالأداء.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#thinkers",
+   "url": "chapters/chapter-10-lesson.html#thinkers", "page": 207,
    "label": "أبرز مفكري الفكر المعاصر"
   },
   "book": 3
@@ -322,7 +322,7 @@ const CH10_POOL = [
   "answerIndex": 3,
   "explanation": "توازنات كايدل التلاتة: التداؤبية مقابل المساءلة، المرونة مقابل الانسجام، المنظور العالمي مقابل الاستجابة المحلية.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#thinkers",
+   "url": "chapters/chapter-10-lesson.html#thinkers", "page": 208,
    "label": "أبرز مفكري الفكر المعاصر"
   }
  },
@@ -333,7 +333,7 @@ const CH10_POOL = [
   "explanation": "صحيح حسب المقرر.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#perspectives10",
+   "url": "chapters/chapter-10-lesson.html#perspectives10", "page": 202,
    "label": "المنظورات المفسرة"
   },
   "book": 2
@@ -345,7 +345,7 @@ const CH10_POOL = [
   "explanation": "صحيح حسب المقرر.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#perspectives10",
+   "url": "chapters/chapter-10-lesson.html#perspectives10", "page": 202,
    "label": "المنظورات المفسرة"
   },
   "book": 4
@@ -363,7 +363,7 @@ const CH10_POOL = [
   ],
   "answerIndex": 3,
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#perspectives10",
+   "url": "chapters/chapter-10-lesson.html#perspectives10", "page": 203,
    "label": "المنظورات المفسرة"
   },
   "book": 5
@@ -375,7 +375,7 @@ const CH10_POOL = [
   "explanation": "صحيح، هي من تحديات التصميم حسب المقرر.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#design-challenges",
+   "url": "chapters/chapter-10-lesson.html#design-challenges", "page": 210,
    "label": "تحديات التصميم"
   }
  },
@@ -386,7 +386,7 @@ const CH10_POOL = [
   "explanation": "صحيح حسب المقرر.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#design-balances",
+   "url": "chapters/chapter-10-lesson.html#design-balances", "page": 212,
    "label": "التوازنات في التصميم"
   }
  }

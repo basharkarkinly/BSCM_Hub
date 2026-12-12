@@ -6,7 +6,7 @@ const CH10_POOL = [
   "answer": false,
   "explanation": "بالعكس، هي من مزاياه.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#importance",
+   "url": "chapters/chapter-10-lesson.html#importance", "page": 201,
    "label": "أهمية الواقع الافتراضي بالتعلم"
   }
  },
@@ -16,7 +16,7 @@ const CH10_POOL = [
   "answer": true,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#types",
+   "url": "chapters/chapter-10-lesson.html#types", "page": 196,
    "label": "أنواع الواقع الافتراضي"
   }
  },
@@ -26,7 +26,7 @@ const CH10_POOL = [
   "answer": true,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#game-parts",
+   "url": "chapters/chapter-10-lesson.html#game-parts", "page": 204,
    "label": "مكونات وفوائد وأمثلة الألعاب التعليمية"
   }
  },
@@ -43,7 +43,7 @@ const CH10_POOL = [
   "answerIndex": 3,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#devices",
+   "url": "chapters/chapter-10-lesson.html#devices", "page": 198,
    "label": "أجهزة الواقع الافتراضي"
   }
  },
@@ -60,7 +60,7 @@ const CH10_POOL = [
   "answerIndex": 3,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#importance",
+   "url": "chapters/chapter-10-lesson.html#importance", "page": 201,
    "label": "أهمية الواقع الافتراضي بالتعلم"
   }
  },
@@ -71,7 +71,7 @@ const CH10_POOL = [
   "answer": false,
   "explanation": "بالعكس، منتعامل معو <b>عن طريق الشاشة</b>.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#types",
+   "url": "chapters/chapter-10-lesson.html#types", "page": 196,
    "label": "أنواع الواقع الافتراضي"
   }
  },
@@ -82,7 +82,7 @@ const CH10_POOL = [
   "answer": true,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#types",
+   "url": "chapters/chapter-10-lesson.html#types", "page": 194,
    "label": "أنواع الواقع الافتراضي"
   }
  },
@@ -93,7 +93,7 @@ const CH10_POOL = [
   "answer": true,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#types",
+   "url": "chapters/chapter-10-lesson.html#types", "page": 195,
    "label": "أنواع الواقع الافتراضي"
   }
  },
@@ -104,7 +104,7 @@ const CH10_POOL = [
   "answer": true,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#importance",
+   "url": "chapters/chapter-10-lesson.html#importance", "page": 201,
    "label": "أهمية الواقع الافتراضي بالتعلم"
   }
  },
@@ -115,7 +115,7 @@ const CH10_POOL = [
   "answer": true,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#devices",
+   "url": "chapters/chapter-10-lesson.html#devices", "page": 198,
    "label": "أجهزة الواقع الافتراضي"
   }
  },
@@ -126,7 +126,7 @@ const CH10_POOL = [
   "answer": true,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#devices",
+   "url": "chapters/chapter-10-lesson.html#devices", "page": 197,
    "label": "أجهزة الواقع الافتراضي"
   }
  },
@@ -137,7 +137,7 @@ const CH10_POOL = [
   "answer": true,
   "explanation": "بس السمع والبصر واللمس.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#cons",
+   "url": "chapters/chapter-10-lesson.html#cons", "page": 201,
    "label": "سلبيات الواقع الافتراضي"
   }
  },
@@ -148,7 +148,7 @@ const CH10_POOL = [
   "answer": true,
   "explanation": "Human body VR 3D.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#apps",
+   "url": "chapters/chapter-10-lesson.html#apps", "page": 202,
    "label": "تطبيقات الأجهزة الذكية للواقع الافتراضي"
   }
  },
@@ -159,7 +159,7 @@ const CH10_POOL = [
   "answer": true,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#game-parts",
+   "url": "chapters/chapter-10-lesson.html#game-parts", "page": 205,
    "label": "مكونات وفوائد وأمثلة الألعاب التعليمية"
   }
  },
@@ -170,7 +170,7 @@ const CH10_POOL = [
   "answer": true,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#importance",
+   "url": "chapters/chapter-10-lesson.html#importance", "page": 201,
    "label": "أهمية الواقع الافتراضي بالتعلم"
   }
  },
@@ -181,7 +181,7 @@ const CH10_POOL = [
   "answer": false,
   "explanation": "الكتاب بيذكر Human body VR 3D وGoogle Street View وTitans of Space.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#apps",
+   "url": "chapters/chapter-10-lesson.html#apps", "page": 203,
    "label": "تطبيقات الأجهزة الذكية للواقع الافتراضي"
   }
  },
@@ -192,7 +192,7 @@ const CH10_POOL = [
   "answer": true,
   "explanation": "لأنو فيك تعيد المرحلة.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#game-parts",
+   "url": "chapters/chapter-10-lesson.html#game-parts", "page": 205,
    "label": "مكونات وفوائد وأمثلة الألعاب التعليمية"
   }
  },
@@ -203,7 +203,7 @@ const CH10_POOL = [
   "answer": true,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#definition",
+   "url": "chapters/chapter-10-lesson.html#definition", "page": 193,
    "label": "تعريف الواقع الافتراضي"
   }
  },
@@ -220,7 +220,7 @@ const CH10_POOL = [
   "answerIndex": 0,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#elements",
+   "url": "chapters/chapter-10-lesson.html#elements", "page": 194,
    "label": "عناصر تجربة الواقع الافتراضي"
   }
  },
@@ -237,7 +237,7 @@ const CH10_POOL = [
   "answerIndex": 3,
   "explanation": "أربعة عناصر.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#elements",
+   "url": "chapters/chapter-10-lesson.html#elements", "page": 193,
    "label": "عناصر تجربة الواقع الافتراضي"
   }
  },
@@ -248,7 +248,7 @@ const CH10_POOL = [
   "answer": false,
   "explanation": "بالعكس، <b>مؤثّر ومتأثّر</b>.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#elements",
+   "url": "chapters/chapter-10-lesson.html#elements", "page": 194,
    "label": "عناصر تجربة الواقع الافتراضي"
   }
  },
@@ -265,7 +265,7 @@ const CH10_POOL = [
   "answerIndex": 0,
   "explanation": "أجهزة المحاكاة.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#types",
+   "url": "chapters/chapter-10-lesson.html#types", "page": 195,
    "label": "أنواع الواقع الافتراضي"
   }
  },
@@ -282,7 +282,7 @@ const CH10_POOL = [
   "answerIndex": 0,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#types",
+   "url": "chapters/chapter-10-lesson.html#types", "page": 196,
    "label": "أنواع الواقع الافتراضي"
   }
  },
@@ -293,7 +293,7 @@ const CH10_POOL = [
   "answer": true,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#devices",
+   "url": "chapters/chapter-10-lesson.html#devices", "page": 196,
    "label": "أجهزة الواقع الافتراضي"
   }
  },
@@ -310,7 +310,7 @@ const CH10_POOL = [
   "answerIndex": 0,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#devices",
+   "url": "chapters/chapter-10-lesson.html#devices", "page": 198,
    "label": "أجهزة الواقع الافتراضي"
   }
  },
@@ -327,7 +327,7 @@ const CH10_POOL = [
   "answerIndex": 0,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#devices",
+   "url": "chapters/chapter-10-lesson.html#devices", "page": 197,
    "label": "أجهزة الواقع الافتراضي"
   }
  },
@@ -338,7 +338,7 @@ const CH10_POOL = [
   "answer": false,
   "explanation": "<b>ما بتحقق</b> الانغماس الكامل.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#devices",
+   "url": "chapters/chapter-10-lesson.html#devices", "page": 198,
    "label": "أجهزة الواقع الافتراضي"
   }
  },
@@ -355,7 +355,7 @@ const CH10_POOL = [
   "answerIndex": 0,
   "explanation": "وتسمى عصا التحكم ثلاثية الأبعاد.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#devices",
+   "url": "chapters/chapter-10-lesson.html#devices", "page": 200,
    "label": "أجهزة الواقع الافتراضي"
   }
  },
@@ -372,7 +372,7 @@ const CH10_POOL = [
   "answerIndex": 0,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#cons",
+   "url": "chapters/chapter-10-lesson.html#cons", "page": 202,
    "label": "سلبيات الواقع الافتراضي"
   }
  },
@@ -383,7 +383,7 @@ const CH10_POOL = [
   "answer": true,
   "explanation": "محدودية الاستخدام.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#cons",
+   "url": "chapters/chapter-10-lesson.html#cons", "page": 201,
    "label": "سلبيات الواقع الافتراضي"
   }
  },
@@ -400,7 +400,7 @@ const CH10_POOL = [
   "answerIndex": 0,
   "explanation": "لمعلمي التاريخ والجغرافيا.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#apps",
+   "url": "chapters/chapter-10-lesson.html#apps", "page": 203,
    "label": "تطبيقات الأجهزة الذكية للواقع الافتراضي"
   }
  },
@@ -417,7 +417,7 @@ const CH10_POOL = [
   "answerIndex": 0,
   "explanation": "رحلة بالفضاء.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#apps",
+   "url": "chapters/chapter-10-lesson.html#apps", "page": 203,
    "label": "تطبيقات الأجهزة الذكية للواقع الافتراضي"
   }
  },
@@ -428,7 +428,7 @@ const CH10_POOL = [
   "answer": true,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#gamification",
+   "url": "chapters/chapter-10-lesson.html#gamification", "page": 204,
    "label": "التعلم عن طريق الألعاب"
   }
  },
@@ -445,7 +445,7 @@ const CH10_POOL = [
   "answerIndex": 0,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#game-parts",
+   "url": "chapters/chapter-10-lesson.html#game-parts", "page": 204,
    "label": "مكونات وفوائد وأمثلة الألعاب التعليمية"
   }
  },
@@ -462,7 +462,7 @@ const CH10_POOL = [
   "answerIndex": 0,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#game-parts",
+   "url": "chapters/chapter-10-lesson.html#game-parts", "page": 204,
    "label": "مكونات وفوائد وأمثلة الألعاب التعليمية"
   }
  },
@@ -479,7 +479,7 @@ const CH10_POOL = [
   "answerIndex": 0,
   "explanation": "أكتر من مليون لاعب.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#game-parts",
+   "url": "chapters/chapter-10-lesson.html#game-parts", "page": 206,
    "label": "مكونات وفوائد وأمثلة الألعاب التعليمية"
   }
  },
@@ -493,7 +493,7 @@ const CH10_POOL = [
   ],
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#gamification",
+   "url": "chapters/chapter-10-lesson.html#gamification", "page": 191,
    "label": "التعلم عن طريق الألعاب"
   }
  }

@@ -14,7 +14,7 @@ const CH2_POOL = [
   "answerIndex": 1,
   "explanation": "هذا تعريف الاستراتيجية حسب المقرر.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#concept",
+   "url": "chapters/chapter-2-lesson.html#concept", "page": 28,
    "label": "مفهوم التخطيط الاستراتيجي"
   }
  },
@@ -31,7 +31,7 @@ const CH2_POOL = [
   "answerIndex": 1,
   "explanation": "هذا تعريف التخطيط الاستراتيجي.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#concept",
+   "url": "chapters/chapter-2-lesson.html#concept", "page": 28,
    "label": "مفهوم التخطيط الاستراتيجي"
   }
  },
@@ -48,7 +48,7 @@ const CH2_POOL = [
   "answerIndex": 0,
   "explanation": "التخطيط على مستوى المنظمة Corporate level.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#levels",
+   "url": "chapters/chapter-2-lesson.html#levels", "page": 29,
    "label": "مستويات التخطيط في المنظمات"
   }
  },
@@ -65,7 +65,7 @@ const CH2_POOL = [
   "answerIndex": 2,
   "explanation": "التخطيط على المستوى الوظيفي Functional level.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#levels",
+   "url": "chapters/chapter-2-lesson.html#levels", "page": 29,
    "label": "مستويات التخطيط في المنظمات"
   }
  },
@@ -82,7 +82,7 @@ const CH2_POOL = [
   "answerIndex": 1,
   "explanation": "هذا التخطيط على مستوى وحدة العمل الاستراتيجي (SBU).",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#levels",
+   "url": "chapters/chapter-2-lesson.html#levels", "page": 29,
    "label": "مستويات التخطيط في المنظمات"
   }
  },
@@ -116,7 +116,7 @@ const CH2_POOL = [
   "answerIndex": 3,
   "explanation": "الخطوات الأربع: المهمة، الأهداف، محفظة الأعمال، الاستراتيجيات — فكل الخيارات من الخطوات.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#mission",
+   "url": "chapters/chapter-2-lesson.html#mission", "page": 27,
    "label": "تحديد مهمة المنظمة"
   }
  },
@@ -133,7 +133,7 @@ const CH2_POOL = [
   "answerIndex": 0,
   "explanation": "الترتيب: المهمة ← الأهداف ← المحفظة ← الاستراتيجيات.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#mission",
+   "url": "chapters/chapter-2-lesson.html#mission", "page": 27,
    "label": "تحديد مهمة المنظمة"
   }
  },
@@ -150,7 +150,7 @@ const CH2_POOL = [
   "answerIndex": 0,
   "explanation": "هذا تعريف مهمة المنظمة Corporate Mission.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#mission",
+   "url": "chapters/chapter-2-lesson.html#mission", "page": 27,
    "label": "تحديد مهمة المنظمة"
   }
  },
@@ -184,7 +184,7 @@ const CH2_POOL = [
   "answerIndex": 0,
   "explanation": "هذا تعريف الخطة التسويقية Marketing Plan.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#plan",
+   "url": "chapters/chapter-2-lesson.html#plan", "page": 42,
    "label": "الخطة التسويقية ومكوناتها"
   }
  },
@@ -196,7 +196,7 @@ const CH2_POOL = [
   "answerIndex": 1,
   "explanation": "الخطة بتشرح طريقة تحقيق الأهداف وبتحدد المهام التسويقية. تمييز نشاطات المنظمة عن الغير من وظائف مهمة (رسالة) المنظمة، مو من فوائد الخطة.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#plan",
+   "url": "chapters/chapter-2-lesson.html#plan", "page": 42,
    "label": "الخطة التسويقية ومكوناتها"
   }
  },
@@ -213,7 +213,7 @@ const CH2_POOL = [
   "answerIndex": 2,
   "explanation": "جزء الاستراتيجية التسويقية = خطة اللعب.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#plan",
+   "url": "chapters/chapter-2-lesson.html#plan", "page": 46,
    "label": "الخطة التسويقية ومكوناتها"
   }
  },
@@ -230,7 +230,7 @@ const CH2_POOL = [
   "answerIndex": 0,
   "explanation": "الوحدات المنفصلة = وحدات الأعمال الاستراتيجية، وتنظيمها هو تصميم محفظة الأعمال.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#portfolio",
+   "url": "chapters/chapter-2-lesson.html#portfolio", "page": 33,
    "label": "تصميم محفظة الأعمال ومصفوفة بوسطن"
   }
  },
@@ -247,7 +247,7 @@ const CH2_POOL = [
   "answerIndex": 0,
   "explanation": "الخطة بتبلّش بالملخص التنفيذي، وبعده مباشرةً جدول المحتويات.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#plan",
+   "url": "chapters/chapter-2-lesson.html#plan", "page": 44,
    "label": "الخطة التسويقية ومكوناتها"
   }
  },
@@ -264,7 +264,7 @@ const CH2_POOL = [
   "answerIndex": 0,
   "explanation": "بعد SWOT مباشرةً الأهداف التسويقية.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#plan",
+   "url": "chapters/chapter-2-lesson.html#plan", "page": 46,
    "label": "الخطة التسويقية ومكوناتها"
   }
  },
@@ -281,7 +281,7 @@ const CH2_POOL = [
   "answerIndex": 1,
   "explanation": "تحليل الوضع Situation Analysis.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#plan",
+   "url": "chapters/chapter-2-lesson.html#plan", "page": 44,
    "label": "الخطة التسويقية ومكوناتها"
   }
  },
@@ -298,7 +298,7 @@ const CH2_POOL = [
   "answerIndex": 1,
   "explanation": "تحليل الوضع هو الأصعب لأنه لازم يكون شامل ومركّز على الأساسيات بنفس الوقت.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#plan",
+   "url": "chapters/chapter-2-lesson.html#plan", "page": 45,
    "label": "الخطة التسويقية ومكوناتها"
   }
  },
@@ -310,7 +310,7 @@ const CH2_POOL = [
   "answerIndex": 2,
   "explanation": "هما أهم أداتين لتقييم وحدات الأعمال حسب المقرر. الملخص التنفيذي أول مكوّن بالخطة التسويقية، وSWOT جزء من تحليل الوضع.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#portfolio",
+   "url": "chapters/chapter-2-lesson.html#portfolio", "page": 27,
    "label": "تصميم محفظة الأعمال ومصفوفة بوسطن"
   }
  },
@@ -327,7 +327,7 @@ const CH2_POOL = [
   "answerIndex": 3,
   "explanation": "العوامل الثلاثة لمصفوفة بوسطن.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#portfolio",
+   "url": "chapters/chapter-2-lesson.html#portfolio", "page": 34,
    "label": "تصميم محفظة الأعمال ومصفوفة بوسطن"
   }
  },
@@ -343,7 +343,7 @@ const CH2_POOL = [
   "answerIndex": 0,
   "explanation": "التغلغل أو اختراق السوق Market Penetration.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#growth",
+   "url": "chapters/chapter-2-lesson.html#growth", "page": 41,
    "label": "طرق النمو (مصفوفة توسع السوق/المنتج)"
   }
  },
@@ -360,7 +360,7 @@ const CH2_POOL = [
   "answerIndex": 0,
   "explanation": "مثال المقرر على اختراق السوق.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#growth",
+   "url": "chapters/chapter-2-lesson.html#growth", "page": 41,
    "label": "طرق النمو (مصفوفة توسع السوق/المنتج)"
   }
  },
@@ -377,7 +377,7 @@ const CH2_POOL = [
   "answerIndex": 1,
   "explanation": "تطوير الأسواق Market Development.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#growth",
+   "url": "chapters/chapter-2-lesson.html#growth", "page": 41,
    "label": "طرق النمو (مصفوفة توسع السوق/المنتج)"
   }
  },
@@ -394,7 +394,7 @@ const CH2_POOL = [
   "answerIndex": 2,
   "explanation": "تطوير المنتجات Product Development.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#growth",
+   "url": "chapters/chapter-2-lesson.html#growth", "page": 41,
    "label": "طرق النمو (مصفوفة توسع السوق/المنتج)"
   }
  },
@@ -411,7 +411,7 @@ const CH2_POOL = [
   "answerIndex": 2,
   "explanation": "مثال المقرر على تطوير المنتجات.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#growth",
+   "url": "chapters/chapter-2-lesson.html#growth", "page": 41,
    "label": "طرق النمو (مصفوفة توسع السوق/المنتج)"
   }
  },
@@ -428,7 +428,7 @@ const CH2_POOL = [
   "answerIndex": 3,
   "explanation": "التنويع Diversification.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#growth",
+   "url": "chapters/chapter-2-lesson.html#growth", "page": 42,
    "label": "طرق النمو (مصفوفة توسع السوق/المنتج)"
   }
  },
@@ -445,7 +445,7 @@ const CH2_POOL = [
   "answerIndex": 3,
   "explanation": "وكمان قدرة الشركة على المنافسة السعرية.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#ge-matrix",
+   "url": "chapters/chapter-2-lesson.html#ge-matrix", "page": 39,
    "label": "مصفوفة جاذبية السوق والقدرة على المنافسة"
   }
  },
@@ -461,7 +461,7 @@ const CH2_POOL = [
   "answerIndex": 3,
   "explanation": "عوامل جاذبية السوق الثلاثة حسب المقرر.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#ge-matrix",
+   "url": "chapters/chapter-2-lesson.html#ge-matrix", "page": 39,
    "label": "مصفوفة جاذبية السوق والقدرة على المنافسة"
   }
  },
@@ -478,7 +478,7 @@ const CH2_POOL = [
   "answerIndex": 1,
   "explanation": "الحصاد Harvest = تقليل تدريجي.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#bcg-strategies",
+   "url": "chapters/chapter-2-lesson.html#bcg-strategies", "page": 39,
    "label": "استراتيجيات مجموعات بوسطن"
   }
  },
@@ -495,7 +495,7 @@ const CH2_POOL = [
   "answerIndex": 0,
   "explanation": "الاستبعاد Divest = انسحاب فوري.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#bcg-strategies",
+   "url": "chapters/chapter-2-lesson.html#bcg-strategies", "page": 39,
    "label": "استراتيجيات مجموعات بوسطن"
   }
  },
@@ -512,7 +512,7 @@ const CH2_POOL = [
   "answerIndex": 0,
   "explanation": "النجوم Stars.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#portfolio",
+   "url": "chapters/chapter-2-lesson.html#portfolio", "page": 35,
    "label": "تصميم محفظة الأعمال ومصفوفة بوسطن"
   }
  },
@@ -529,7 +529,7 @@ const CH2_POOL = [
   "answerIndex": 3,
   "explanation": "الكلاب Dogs (المجموعة الضعيفة).",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#portfolio",
+   "url": "chapters/chapter-2-lesson.html#portfolio", "page": 36,
    "label": "تصميم محفظة الأعمال ومصفوفة بوسطن"
   }
  },
@@ -546,7 +546,7 @@ const CH2_POOL = [
   "answerIndex": 1,
   "explanation": "البقرات النقدية Cash Cows (المجموعة القوية).",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#portfolio",
+   "url": "chapters/chapter-2-lesson.html#portfolio", "page": 35,
    "label": "تصميم محفظة الأعمال ومصفوفة بوسطن"
   }
  },
@@ -563,7 +563,7 @@ const CH2_POOL = [
   "answerIndex": 0,
   "explanation": "النجوم Stars (المجموعة الممتازة).",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#portfolio",
+   "url": "chapters/chapter-2-lesson.html#portfolio", "page": 35,
    "label": "تصميم محفظة الأعمال ومصفوفة بوسطن"
   }
  },
@@ -580,7 +580,7 @@ const CH2_POOL = [
   "answerIndex": 2,
   "explanation": "علامات الاستفهام Question Marks (المجموعة الحرجة).",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#portfolio",
+   "url": "chapters/chapter-2-lesson.html#portfolio", "page": 35,
    "label": "تصميم محفظة الأعمال ومصفوفة بوسطن"
   }
  },
@@ -596,7 +596,7 @@ const CH2_POOL = [
   "answerIndex": 0,
   "explanation": "استراتيجية البناء Build.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#bcg-strategies",
+   "url": "chapters/chapter-2-lesson.html#bcg-strategies", "page": 37,
    "label": "استراتيجيات مجموعات بوسطن"
   }
  },
@@ -612,7 +612,7 @@ const CH2_POOL = [
   "answerIndex": 2,
   "explanation": "الاستبعاد يناسب الوحدات الضعيفة (الكلاب).",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#bcg-strategies",
+   "url": "chapters/chapter-2-lesson.html#bcg-strategies", "page": 37,
    "label": "استراتيجيات مجموعات بوسطن"
   }
  },
@@ -629,7 +629,7 @@ const CH2_POOL = [
   "answerIndex": 2,
   "explanation": "استراتيجية الحفاظ Hold.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#bcg-strategies",
+   "url": "chapters/chapter-2-lesson.html#bcg-strategies", "page": 37,
    "label": "استراتيجيات مجموعات بوسطن"
   }
  },
@@ -646,7 +646,7 @@ const CH2_POOL = [
   "answerIndex": 1,
   "explanation": "استراتيجية الحصاد Harvest.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#bcg-strategies",
+   "url": "chapters/chapter-2-lesson.html#bcg-strategies", "page": 37,
    "label": "استراتيجيات مجموعات بوسطن"
   }
  },
@@ -657,7 +657,7 @@ const CH2_POOL = [
   "answer": true,
   "explanation": "صح — تعريف المقرر للتخطيط.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#concept",
+   "url": "chapters/chapter-2-lesson.html#concept", "page": 28,
    "label": "مفهوم التخطيط الاستراتيجي"
   }
  },
@@ -668,7 +668,7 @@ const CH2_POOL = [
   "answer": false,
   "explanation": "خطأ — لا يوجد نظام عام؛ التخطيط يختلف باختلاف المنظمة وحجمها والعوامل البيئية والفرص.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#concept",
+   "url": "chapters/chapter-2-lesson.html#concept", "page": 28,
    "label": "مفهوم التخطيط الاستراتيجي"
   }
  },
@@ -690,7 +690,7 @@ const CH2_POOL = [
   "answer": true,
   "explanation": "صح حسب المقرر.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#mission",
+   "url": "chapters/chapter-2-lesson.html#mission", "page": 32,
    "label": "تحديد مهمة المنظمة"
   }
  },
@@ -701,7 +701,7 @@ const CH2_POOL = [
   "answer": true,
   "explanation": "صح — والإدارة العليا لا تتدخل في إدارة كل وحدة بل تقوّي وتضيف الوحدات المزدهرة.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#portfolio",
+   "url": "chapters/chapter-2-lesson.html#portfolio", "page": 34,
    "label": "تصميم محفظة الأعمال ومصفوفة بوسطن"
   }
  },
@@ -712,7 +712,7 @@ const CH2_POOL = [
   "answer": false,
   "explanation": "خطأ — تتحول النجوم إلى بقرات نقدية (وحدات قوية) عند انخفاض معدلات النمو.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#portfolio",
+   "url": "chapters/chapter-2-lesson.html#portfolio", "page": 35,
    "label": "تصميم محفظة الأعمال ومصفوفة بوسطن"
   }
  },
@@ -729,7 +729,7 @@ const CH2_POOL = [
   "answerIndex": 1,
   "explanation": "ابتكرتها جنرال إلكتريك مع ماكينزي، وطوّرتها فورد للأسواق الدولية.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#ge-matrix",
+   "url": "chapters/chapter-2-lesson.html#ge-matrix", "page": 38,
    "label": "مصفوفة جاذبية السوق والقدرة على المنافسة"
   }
  },
@@ -746,7 +746,7 @@ const CH2_POOL = [
   "answerIndex": 1,
   "explanation": "مرتفعة: نمو · متوسطة: حفاظ وسعي للنمو · منخفضة: حصاد أو استبعاد.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#ge-matrix",
+   "url": "chapters/chapter-2-lesson.html#ge-matrix", "page": 39,
    "label": "مصفوفة جاذبية السوق والقدرة على المنافسة"
   }
  },
@@ -763,7 +763,7 @@ const CH2_POOL = [
   "answerIndex": 1,
   "explanation": "تطوير الأسواق قد يعني إيجاد استخدامات جديدة للمنتج تستهدف زبائن مختلفين.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#growth",
+   "url": "chapters/chapter-2-lesson.html#growth", "page": 41,
    "label": "طرق النمو (مصفوفة توسع السوق/المنتج)"
   }
  },
@@ -774,7 +774,7 @@ const CH2_POOL = [
   "answer": true,
   "explanation": "صح حسب المقرر.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#growth",
+   "url": "chapters/chapter-2-lesson.html#growth", "page": 42,
    "label": "طرق النمو (مصفوفة توسع السوق/المنتج)"
   }
  },
@@ -785,7 +785,7 @@ const CH2_POOL = [
   "answer": false,
   "explanation": "خطأ — يأتي في المقدمة لكنه لا يُكتب عادة إلا بعد الانتهاء من كتابة كافة مكونات الخطة.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#plan",
+   "url": "chapters/chapter-2-lesson.html#plan", "page": 44,
    "label": "الخطة التسويقية ومكوناتها"
   }
  },
@@ -796,7 +796,7 @@ const CH2_POOL = [
   "answer": true,
   "explanation": "صح — الخيارات الاستراتيجية مكانها جزء الاستراتيجية التسويقية.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#plan",
+   "url": "chapters/chapter-2-lesson.html#plan", "page": 45,
    "label": "الخطة التسويقية ومكوناتها"
   }
  },
@@ -813,7 +813,7 @@ const CH2_POOL = [
   "answerIndex": 1,
   "explanation": "جزء التنفيذ Implementation.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#plan",
+   "url": "chapters/chapter-2-lesson.html#plan", "page": 48,
    "label": "الخطة التسويقية ومكوناتها"
   }
  },
@@ -830,7 +830,7 @@ const CH2_POOL = [
   "answerIndex": 0,
   "explanation": "الرقابة التسويقية Marketing Control — آخر جزء من الخطة.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#plan",
+   "url": "chapters/chapter-2-lesson.html#plan", "page": 49,
    "label": "الخطة التسويقية ومكوناتها"
   }
  }

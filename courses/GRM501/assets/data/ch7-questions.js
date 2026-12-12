@@ -7,7 +7,7 @@ const CH7_POOL = [
   "explanation": "خطأ — هاد وصف الملاحظة المنتظمة. غير المنتظمة هي مراقبة كل جوانب الظاهرة بدون تحديد تفاصيل مسبقاً.",
   "answer": false,
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#structure-types",
+   "url": "chapters/chapter-7-lesson.html#structure-types", "page": 143,
    "label": "المنتظمة وغير المنتظمة"
   }
  },
@@ -18,7 +18,7 @@ const CH7_POOL = [
   "explanation": "صحيح — هاد فعلاً من أهم عيوب المالحظة، خصوصاً الخفية منها.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#obs-vs-survey",
+   "url": "chapters/chapter-7-lesson.html#obs-vs-survey", "page": 154,
    "label": "الملاحظة مقابل الاستقصاء"
   }
  },
@@ -35,7 +35,7 @@ const CH7_POOL = [
   ],
   "answerIndex": 3,
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#methods",
+   "url": "chapters/chapter-7-lesson.html#methods", "page": 148,
    "label": "أساليب تنفيذ الملاحظة"
   }
  },
@@ -52,7 +52,7 @@ const CH7_POOL = [
   ],
   "answerIndex": 0,
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#methods",
+   "url": "chapters/chapter-7-lesson.html#methods", "page": 148,
    "label": "أساليب تنفيذ الملاحظة"
   }
  },
@@ -63,7 +63,7 @@ const CH7_POOL = [
   "explanation": "صحيح — مثل الكاميرات وعدادات الزوار وأجهزة مراقبة العين.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#methods",
+   "url": "chapters/chapter-7-lesson.html#methods", "page": 148,
    "label": "أساليب تنفيذ الملاحظة"
   }
  },
@@ -80,7 +80,7 @@ const CH7_POOL = [
   ],
   "answerIndex": 1,
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#occurrence-types",
+   "url": "chapters/chapter-7-lesson.html#occurrence-types", "page": 146,
    "label": "حقيقية أو اصطناعية"
   }
  },
@@ -97,7 +97,7 @@ const CH7_POOL = [
   ],
   "answerIndex": 0,
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#structure-types",
+   "url": "chapters/chapter-7-lesson.html#structure-types", "page": 143,
    "label": "المنتظمة وغير المنتظمة"
   }
  },
@@ -108,7 +108,7 @@ const CH7_POOL = [
   "explanation": "صحيح — الأفضل النظر للملاحظة كمكمّلة للاستقصاء، مش بديلة عنه.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#obs-vs-survey",
+   "url": "chapters/chapter-7-lesson.html#obs-vs-survey", "page": 158,
    "label": "الملاحظة مقابل الاستقصاء"
   }
  },
@@ -125,7 +125,7 @@ const CH7_POOL = [
   ],
   "answerIndex": 3,
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#methods",
+   "url": "chapters/chapter-7-lesson.html#methods", "page": 151,
    "label": "أساليب تنفيذ الملاحظة"
   }
  },
@@ -135,7 +135,7 @@ const CH7_POOL = [
   "answer": true,
   "explanation": "صحيح.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#occurrence-types",
+   "url": "chapters/chapter-7-lesson.html#occurrence-types", "page": 146,
    "label": "حقيقية أو اصطناعية"
   }
  },
@@ -145,7 +145,7 @@ const CH7_POOL = [
   "answer": true,
   "explanation": "صحيح.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#awareness-types",
+   "url": "chapters/chapter-7-lesson.html#awareness-types", "page": 145,
    "label": "الخفية والعلنية"
   }
  },
@@ -156,7 +156,7 @@ const CH7_POOL = [
   "answer": false,
   "explanation": "خطأ: هذا وصف المنتظمة.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#structure-types",
+   "url": "chapters/chapter-7-lesson.html#structure-types", "page": 143,
    "label": "المنتظمة وغير المنتظمة"
   }
  },
@@ -166,7 +166,7 @@ const CH7_POOL = [
   "answer": true,
   "explanation": "صحيح.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#structure-types",
+   "url": "chapters/chapter-7-lesson.html#structure-types", "page": 143,
    "label": "المنتظمة وغير المنتظمة"
   }
  },
@@ -183,7 +183,7 @@ const CH7_POOL = [
   "answerIndex": 1,
   "explanation": "هذه ميزات الملاحظة الشخصية.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#methods",
+   "url": "chapters/chapter-7-lesson.html#methods", "page": 148,
    "label": "أساليب تنفيذ الملاحظة"
   }
  },
@@ -200,7 +200,7 @@ const CH7_POOL = [
   "answerIndex": 2,
   "explanation": "مكملان لا منافسان.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#obs-vs-survey",
+   "url": "chapters/chapter-7-lesson.html#obs-vs-survey", "page": 158,
    "label": "الملاحظة مقابل الاستقصاء"
   }
  },
@@ -211,7 +211,7 @@ const CH7_POOL = [
   "answer": true,
   "explanation": "صحيح.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#obs-vs-survey",
+   "url": "chapters/chapter-7-lesson.html#obs-vs-survey", "page": 153,
    "label": "الملاحظة مقابل الاستقصاء"
   }
  },
@@ -222,7 +222,7 @@ const CH7_POOL = [
   "answer": false,
   "explanation": "خطأ: لا تحدد الأسباب والدوافع.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#obs-vs-survey",
+   "url": "chapters/chapter-7-lesson.html#obs-vs-survey", "page": 154,
    "label": "الملاحظة مقابل الاستقصاء"
   }
  },
@@ -233,7 +233,7 @@ const CH7_POOL = [
   "answer": true,
   "explanation": "صحيح.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#obs-vs-survey",
+   "url": "chapters/chapter-7-lesson.html#obs-vs-survey", "page": 154,
    "label": "الملاحظة مقابل الاستقصاء"
   }
  },
@@ -250,7 +250,7 @@ const CH7_POOL = [
   "answerIndex": 3,
   "explanation": "المراقبة دون معرفة الناس إشكال أخلاقي.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#obs-vs-survey",
+   "url": "chapters/chapter-7-lesson.html#obs-vs-survey", "page": 154,
    "label": "الملاحظة مقابل الاستقصاء"
   }
  },
@@ -267,7 +267,7 @@ const CH7_POOL = [
   "answerIndex": 3,
   "explanation": "هذه أدواتها.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#awareness-types",
+   "url": "chapters/chapter-7-lesson.html#awareness-types", "page": 144,
    "label": "الخفية والعلنية"
   }
  },
@@ -278,7 +278,7 @@ const CH7_POOL = [
   "answer": false,
   "explanation": "خطأ: في الخفية لا يعلمون بالمراقبة فيتصرفون على طبيعتهم.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#awareness-types",
+   "url": "chapters/chapter-7-lesson.html#awareness-types", "page": 144,
    "label": "الخفية والعلنية"
   }
  },
@@ -295,7 +295,7 @@ const CH7_POOL = [
   "answerIndex": 0,
   "explanation": "هي أدق لكن مكلفة بالانتظار.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#occurrence-types",
+   "url": "chapters/chapter-7-lesson.html#occurrence-types", "page": 146,
    "label": "حقيقية أو اصطناعية"
   }
  },
@@ -312,7 +312,7 @@ const CH7_POOL = [
   "answerIndex": 2,
   "explanation": "الأساليب: شخصية، آلية، مراجعة، محتوى، أثر.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#methods",
+   "url": "chapters/chapter-7-lesson.html#methods", "page": 153,
    "label": "أساليب تنفيذ الملاحظة"
   }
  },
@@ -329,7 +329,7 @@ const CH7_POOL = [
   "answerIndex": 1,
   "explanation": "فحص السجلات.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#methods",
+   "url": "chapters/chapter-7-lesson.html#methods", "page": 149,
    "label": "أساليب تنفيذ الملاحظة"
   }
  },
@@ -346,7 +346,7 @@ const CH7_POOL = [
   "answerIndex": 1,
   "explanation": "مواد مطبوعة ومعروضة.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#methods",
+   "url": "chapters/chapter-7-lesson.html#methods", "page": 150,
    "label": "أساليب تنفيذ الملاحظة"
   }
  },
@@ -357,7 +357,7 @@ const CH7_POOL = [
   "answer": true,
   "explanation": "صحيح.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#methods",
+   "url": "chapters/chapter-7-lesson.html#methods", "page": 151,
    "label": "أساليب تنفيذ الملاحظة"
   }
  },
@@ -374,7 +374,7 @@ const CH7_POOL = [
   "answerIndex": 1,
   "explanation": "أثر مادي لسلوك سابق.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#methods",
+   "url": "chapters/chapter-7-lesson.html#methods", "page": 152,
    "label": "أساليب تنفيذ الملاحظة"
   }
  },
@@ -385,7 +385,7 @@ const CH7_POOL = [
   "answer": false,
   "explanation": "خطأ: لا يتواصل معها ولا يسألها.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#observation-def",
+   "url": "chapters/chapter-7-lesson.html#observation-def", "page": 142,
    "label": "مفهوم الملاحظة"
   }
  },
@@ -396,7 +396,7 @@ const CH7_POOL = [
   "answer": true,
   "explanation": "صحيح.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#observation-def",
+   "url": "chapters/chapter-7-lesson.html#observation-def", "page": 153,
    "label": "مفهوم الملاحظة"
   }
  },
@@ -413,7 +413,7 @@ const CH7_POOL = [
   "answerIndex": 2,
   "explanation": "وبياناتها تُعامل كفرضيات.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#structure-types",
+   "url": "chapters/chapter-7-lesson.html#structure-types", "page": 143,
    "label": "المنتظمة وغير المنتظمة"
   }
  },
@@ -424,7 +424,7 @@ const CH7_POOL = [
   "answer": true,
   "explanation": "صحيح.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#structure-types",
+   "url": "chapters/chapter-7-lesson.html#structure-types", "page": 143,
    "label": "المنتظمة وغير المنتظمة"
   }
  },
@@ -441,7 +441,7 @@ const CH7_POOL = [
   "answerIndex": 1,
   "explanation": "من مزاياها.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#obs-vs-survey",
+   "url": "chapters/chapter-7-lesson.html#obs-vs-survey", "page": 153,
    "label": "الملاحظة مقابل الاستقصاء"
   }
  },
@@ -473,7 +473,7 @@ const CH7_POOL = [
   ],
   "answerIndex": 1,
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#methods",
+   "url": "chapters/chapter-7-lesson.html#methods", "page": 148,
    "label": "أساليب تنفيذ الملاحظة"
   }
  }

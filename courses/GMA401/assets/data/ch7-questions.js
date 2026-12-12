@@ -8,7 +8,7 @@ const CH7_POOL = [
   "answer": true,
   "explanation": "<b>✅ الجواب الصحيح: صح</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step\">تعريف المقرر</div></div>",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#inv2",
+   "url": "chapters/chapter-7-lesson.html#inv2", "page": 113,
    "label": "مقلوب مصفوفة من المرتبة الثانية"
   }
  },
@@ -19,7 +19,7 @@ const CH7_POOL = [
   "answer": false,
   "explanation": "<b>✅ الجواب الصحيح: خطأ</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step\"><span class=\"sol-lbl\">المقلوب للمصفوفات <b>المربعة</b> بس، وبشرط معينها</span><div class=\"m\">\\(\\ne0\\)</div></div></div>",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#inv2",
+   "url": "chapters/chapter-7-lesson.html#inv2", "page": 113,
    "label": "مقلوب مصفوفة من المرتبة الثانية"
   }
  },
@@ -30,7 +30,7 @@ const CH7_POOL = [
   "answer": true,
   "explanation": "<b>✅ الجواب الصحيح: صح</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step\"><span class=\"sol-lbl\">شرط وجود المقلوب</span><div class=\"m\">\\(\\Delta\\ne0\\)</div></div></div>",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#inv2",
+   "url": "chapters/chapter-7-lesson.html#inv2", "page": 114,
    "label": "مقلوب مصفوفة من المرتبة الثانية"
   }
  },
@@ -48,7 +48,7 @@ const CH7_POOL = [
   "answerIndex": 0,
   "explanation": "<b>✅ الجواب الصحيح: \\(\\frac1\\Delta\\begin{bmatrix}a_{22}&-a_{12}\\\\-a_{21}&a_{11}\\end{bmatrix}\\)</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step\">المساعدة: نبدّل عنصري القطر الرئيسي ونضرب عنصري القطر الثانوي بـ\\(-1\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(A^{-1}=\\frac{Adj(A)}{\\Delta}\\)</div></div>",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#inv2",
+   "url": "chapters/chapter-7-lesson.html#inv2", "page": 113,
    "label": "مقلوب مصفوفة من المرتبة الثانية"
   }
  },
@@ -66,7 +66,7 @@ const CH7_POOL = [
   "answerIndex": 0,
   "explanation": "<b>✅ الجواب الصحيح: \\(\\begin{bmatrix}\\tfrac{5}{11} & \\tfrac{1}{11} \\\\ - \\tfrac{1}{11} & \\tfrac{2}{11}\\end{bmatrix}\\)</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step m\">\\(\\Delta=10-(-1)=11\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(Adj(A)=\\begin{bmatrix}5&1\\\\-1&2\\end{bmatrix}\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(A^{-1}=\\frac1{11}\\begin{bmatrix}5&1\\\\-1&2\\end{bmatrix}\\)</div></div><b>❌ انتبه:</b> لا تنسى تقسم على المعين.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#inv2",
+   "url": "chapters/chapter-7-lesson.html#inv2", "page": 113,
    "label": "مقلوب مصفوفة من المرتبة الثانية"
   }
  },
@@ -84,7 +84,7 @@ const CH7_POOL = [
   "answerIndex": 0,
   "explanation": "<b>✅ الجواب الصحيح: \\(\\begin{bmatrix}2 & -7 \\\\ -1 & 4\\end{bmatrix}\\)</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step m\">\\(\\Delta=8-7=1\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(A^{-1}=\\begin{bmatrix}2&-7\\\\-1&4\\end{bmatrix}\\)</div></div>",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#inv2",
+   "url": "chapters/chapter-7-lesson.html#inv2", "page": 114,
    "label": "مقلوب مصفوفة من المرتبة الثانية"
   }
  },
@@ -102,7 +102,7 @@ const CH7_POOL = [
   "answerIndex": 2,
   "explanation": "<b>✅ الجواب الصحيح: غير موجود لأن \\(\\Delta=0\\)</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step m\">\\(\\Delta=24-24=0\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step\">شاذة</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step\">ما إلها مقلوب</div></div>",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#inv2",
+   "url": "chapters/chapter-7-lesson.html#inv2", "page": 114,
    "label": "مقلوب مصفوفة من المرتبة الثانية"
   }
  },
@@ -120,7 +120,7 @@ const CH7_POOL = [
   "answerIndex": 0,
   "explanation": "<b>✅ الجواب الصحيح: \\(\\begin{bmatrix}0 & \\tfrac{1}{2} \\\\ - \\tfrac{1}{2} & 1\\end{bmatrix}\\)</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step m\">\\(\\Delta=0-(-4)=4\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(Adj=\\begin{bmatrix}0&2\\\\-2&4\\end{bmatrix}\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(A^{-1}=\\begin{bmatrix}0&\\frac12\\\\-\\frac12&1\\end{bmatrix}\\)</div></div>",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#inv2",
+   "url": "chapters/chapter-7-lesson.html#inv2", "page": 114,
    "label": "مقلوب مصفوفة من المرتبة الثانية"
   }
  },
@@ -138,7 +138,7 @@ const CH7_POOL = [
   "answerIndex": 0,
   "explanation": "<b>✅ الجواب الصحيح: \\(\\begin{bmatrix}0 & -1 \\\\ 1 & 0\\end{bmatrix}\\)</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step m\">\\(\\Delta=0-(-1)=1\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(A^{-1}=\\begin{bmatrix}0&-1\\\\1&0\\end{bmatrix}\\)</div></div>",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#inv2",
+   "url": "chapters/chapter-7-lesson.html#inv2", "page": 114,
    "label": "مقلوب مصفوفة من المرتبة الثانية"
   }
  },
@@ -149,7 +149,7 @@ const CH7_POOL = [
   "answer": true,
   "explanation": "<b>✅ الجواب الصحيح: صح</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step\">خطوات المقرر الأربعة</div></div>",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#inv3",
+   "url": "chapters/chapter-7-lesson.html#inv3", "page": 114,
    "label": "مقلوب مصفوفة من المرتبة الثالثة (المصغرات والمرافقات والمساعدة)"
   }
  },
@@ -160,7 +160,7 @@ const CH7_POOL = [
   "answer": false,
   "explanation": "<b>✅ الجواب الصحيح: خطأ</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step\"><span class=\"sol-lbl\">المساعدة هي <b>مدور</b> مصفوفة المرافقات</span><div class=\"m\">\\(Adj(A)=(A^c)^T\\)</div></div></div>",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#inv3",
+   "url": "chapters/chapter-7-lesson.html#inv3", "page": 114,
    "label": "مقلوب مصفوفة من المرتبة الثالثة (المصغرات والمرافقات والمساعدة)"
   }
  },
@@ -178,7 +178,7 @@ const CH7_POOL = [
   "answerIndex": 1,
   "explanation": "<b>✅ الجواب الصحيح: \\(1\\)</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step\">المصغّر \\(M(a_{31})\\): نحذف السطر 3 والعمود 1</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(\\begin{vmatrix}-1&1\\\\1&-2\\end{vmatrix}=2-1=1\\)</div></div>",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#inv3",
+   "url": "chapters/chapter-7-lesson.html#inv3", "page": 120,
    "label": "مقلوب مصفوفة من المرتبة الثالثة (المصغرات والمرافقات والمساعدة)"
   }
  },
@@ -196,7 +196,7 @@ const CH7_POOL = [
   "answerIndex": 2,
   "explanation": "<b>✅ الجواب الصحيح: \\(3\\)</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step m\">\\(M(a_{23})=\\begin{vmatrix}3&-1\\\\3&-2\\end{vmatrix}=-6+3=-3\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step\">\\(2+3\\) فردي</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step\"><span class=\"sol-lbl\">المرافق</span><div class=\"m\">\\(=-(-3)=3\\)</div></div></div>",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#inv3",
+   "url": "chapters/chapter-7-lesson.html#inv3", "page": 114,
    "label": "مقلوب مصفوفة من المرتبة الثالثة (المصغرات والمرافقات والمساعدة)"
   }
  },
@@ -214,7 +214,7 @@ const CH7_POOL = [
   "answerIndex": 4,
   "explanation": "<b>✅ الجواب الصحيح: غير ذلك — القيمة الصحيحة \\(2\\)</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step m\">\\(Adj=(A^c)^T\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step\">عنصر \\((1,2)\\) بالمساعدة = عنصر \\((2,1)\\) بالمرافقات</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(M(a_{21})=\\begin{vmatrix}-1&1\\\\-2&4\\end{vmatrix}=-4+2=-2\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step\">\\(2+1\\) فردي</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step\"><span class=\"sol-lbl\">المرافق</span><div class=\"m\">\\(=2\\)</div></div></div><b>❌ انتبه:</b> المساعدة مدور المرافقات: بدّل السطر بالعمود.<div class=\"sol-step\" style=\"margin-top:6px\">القيمة الصحيحة مو بين الخيارات الأربعة ← «غير ذلك»</div>",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#inv3",
+   "url": "chapters/chapter-7-lesson.html#inv3", "page": 114,
    "label": "مقلوب مصفوفة من المرتبة الثالثة (المصغرات والمرافقات والمساعدة)"
   }
  },
@@ -250,7 +250,7 @@ const CH7_POOL = [
   "answerIndex": 1,
   "explanation": "<b>✅ الجواب الصحيح: -1</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step m\">\\(\\Delta=5\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(X=A^{-1}B\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(x=1,\\ y=-1,\\ z=-1\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step\"><span class=\"sol-lbl\">تحقق بالمعادلة الأولى</span><div class=\"m\">\\(3+1-1=3\\) ✓</div></div></div>",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#sys",
+   "url": "chapters/chapter-7-lesson.html#sys", "page": 117,
    "label": "حل جملة معادلات خطية بمقلوب مصفوفة الأمثال"
   }
  },
@@ -340,7 +340,7 @@ const CH7_POOL = [
   "answerIndex": 4,
   "explanation": "<b>✅ الجواب الصحيح: غير ذلك — \\(x=\\frac{39}{12}=\\frac{13}{4}\\)</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step m\">\\(X=A^{-1}B=\\frac1{12}\\begin{bmatrix}8&-5&-7\\\\4&-7&-5\\\\4&-4&-8\\end{bmatrix}\\begin{bmatrix}1\\\\-2\\\\-3\\end{bmatrix}\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(x=\\frac{8+10+21}{12}=\\frac{39}{12}=\\frac{13}{4}\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step\">مو موجودة بالخيارات</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step\">«غير ذلك»</div></div>",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#sys",
+   "url": "chapters/chapter-7-lesson.html#sys", "page": 118,
    "label": "حل جملة معادلات خطية بمقلوب مصفوفة الأمثال"
   }
  },
@@ -358,7 +358,7 @@ const CH7_POOL = [
   "answerIndex": 0,
   "explanation": "<b>✅ الجواب الصحيح: \\(\\begin{bmatrix}\\tfrac{4}{5} & \\tfrac{1}{5} & - \\tfrac{2}{5} \\\\ \\tfrac{2}{5} & \\tfrac{3}{5} & - \\tfrac{1}{5} \\\\ - \\tfrac{7}{5} & - \\tfrac{3}{5} & \\tfrac{6}{5}\\end{bmatrix}\\)</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step m\">\\(\\Delta=3(4)-1-6=5\\ne0\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(A^c=\\begin{bmatrix}4&2&-7\\\\1&3&-3\\\\-2&-1&6\\end{bmatrix}\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(Adj=(A^c)^T\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(A^{-1}=\\frac15 Adj(A)\\)</div></div><b>❌ انتبه:</b> إذا ما أخدت المدور بتطلع \\(\\frac15A^c\\) وهي غلط.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#inv3",
+   "url": "chapters/chapter-7-lesson.html#inv3", "page": 114,
    "label": "مقلوب مصفوفة من المرتبة الثالثة (المصغرات والمرافقات والمساعدة)"
   }
  },
@@ -376,7 +376,7 @@ const CH7_POOL = [
   "answerIndex": 4,
   "explanation": "<b>✅ الجواب الصحيح: غير ذلك — القيمة الصحيحة شاذة (\\(\\Delta=0\\)) فليس لها مقلوب</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step\">العمود الأول = العمود التاني + العمود التالت</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step\">المعين صفر</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step\">ما إلها مقلوب</div></div><div class=\"sol-step\" style=\"margin-top:6px\">القيمة الصحيحة مو بين الخيارات الأربعة ← «غير ذلك»</div>",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#inv3",
+   "url": "chapters/chapter-7-lesson.html#inv3", "page": 114,
    "label": "مقلوب مصفوفة من المرتبة الثالثة (المصغرات والمرافقات والمساعدة)"
   }
  },
@@ -387,7 +387,7 @@ const CH7_POOL = [
   "answer": true,
   "explanation": "<b>✅ الجواب الصحيح: صح</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step m\">\\(\\begin{bmatrix}2&0\\\\0&5\\end{bmatrix}^{-1}=\\begin{bmatrix}\\frac12&0\\\\0&\\frac15\\end{bmatrix}\\)</div></div>",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#invp",
+   "url": "chapters/chapter-7-lesson.html#invp", "page": 116,
    "label": "خواص المقلوب"
   }
  },
@@ -398,7 +398,7 @@ const CH7_POOL = [
   "answer": true,
   "explanation": "<b>✅ الجواب الصحيح: صح</b>",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#invp",
+   "url": "chapters/chapter-7-lesson.html#invp", "page": 116,
    "label": "خواص المقلوب"
   }
  },
@@ -416,7 +416,7 @@ const CH7_POOL = [
   "answerIndex": 0,
   "explanation": "<b>✅ الجواب الصحيح: \\(B^{-1}\\cdot A^{-1}\\)</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step\">مقلوب الجداء = جداء المقلوبين بعد تبديل مواضعهما (متل المدور)</div></div>",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#invp",
+   "url": "chapters/chapter-7-lesson.html#invp", "page": 116,
    "label": "خواص المقلوب"
   }
  },
@@ -427,7 +427,7 @@ const CH7_POOL = [
   "answer": true,
   "explanation": "<b>✅ الجواب الصحيح: صح</b>",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#invp",
+   "url": "chapters/chapter-7-lesson.html#invp", "page": 116,
    "label": "خواص المقلوب"
   }
  },
@@ -445,7 +445,7 @@ const CH7_POOL = [
   "answerIndex": 0,
   "explanation": "<b>✅ الجواب الصحيح: \\(x=1,\\ y=-1\\)</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step m\">\\(\\Delta=\\begin{vmatrix}2&3\\\\1&-2\\end{vmatrix}=-7\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(A^{-1}=-\\frac17\\begin{bmatrix}-2&-3\\\\-1&2\\end{bmatrix}\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(\\begin{bmatrix}x\\\\y\\end{bmatrix}=-\\frac17\\begin{bmatrix}-2&-3\\\\-1&2\\end{bmatrix}\\begin{bmatrix}-1\\\\3\\end{bmatrix}=\\begin{bmatrix}1\\\\-1\\end{bmatrix}\\)</div></div>",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#sys",
+   "url": "chapters/chapter-7-lesson.html#sys", "page": 118,
    "label": "حل جملة معادلات خطية بمقلوب مصفوفة الأمثال"
   }
  },
@@ -463,7 +463,7 @@ const CH7_POOL = [
   "answerIndex": 0,
   "explanation": "<b>✅ الجواب الصحيح: \\(x=-\\frac27,\\ y=\\frac57\\)</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step m\">\\(\\Delta=-3-4=-7\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(x=\\frac{\\Delta_x}{\\Delta}=\\frac{\\begin{vmatrix}2&4\\\\-1&-1\\end{vmatrix}}{-7}=\\frac{2}{-7}\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(y=\\frac{\\Delta_y}{\\Delta}=\\frac{\\begin{vmatrix}3&2\\\\1&-1\\end{vmatrix}}{-7}=\\frac{-5}{-7}=\\frac57\\)</div></div>",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#sys",
+   "url": "chapters/chapter-7-lesson.html#sys", "page": 118,
    "label": "حل جملة معادلات خطية بمقلوب مصفوفة الأمثال"
   }
  },
@@ -474,7 +474,7 @@ const CH7_POOL = [
   "answer": true,
   "explanation": "<b>✅ الجواب الصحيح: صح</b>",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#sys",
+   "url": "chapters/chapter-7-lesson.html#sys", "page": 118,
    "label": "حل جملة معادلات خطية بمقلوب مصفوفة الأمثال"
   }
  },
@@ -485,7 +485,7 @@ const CH7_POOL = [
   "answer": false,
   "explanation": "<b>✅ الجواب الصحيح: خطأ</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step\">الترتيب مهم: \\(X=A^{-1}B\\) (المقلوب من <b>اليسار</b>)</div></div>",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#sys",
+   "url": "chapters/chapter-7-lesson.html#sys", "page": 118,
    "label": "حل جملة معادلات خطية بمقلوب مصفوفة الأمثال"
   }
  },
@@ -503,7 +503,7 @@ const CH7_POOL = [
   "answerIndex": 0,
   "explanation": "<b>✅ الجواب الصحيح: \\(x=\\frac{12}7,\\ y=\\frac{11}7,\\ z=-\\frac{13}7\\)</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step m\">\\(\\Delta=14\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(X=\\frac1{14}Adj(A)\\,B=\\frac1{14}\\begin{bmatrix}24\\\\22\\\\-26\\end{bmatrix}\\)</div></div>",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#sys",
+   "url": "chapters/chapter-7-lesson.html#sys", "page": 118,
    "label": "حل جملة معادلات خطية بمقلوب مصفوفة الأمثال"
   }
  },
@@ -521,7 +521,7 @@ const CH7_POOL = [
   "answerIndex": 1,
   "explanation": "<b>✅ الجواب الصحيح: مرتبة أكبر مصغّر (معين جزئي) غير معدوم فيها</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step\">\\(r(A)\\): أكبر \\(r\\) فيه مصغّر من المرتبة \\(r\\) لا يساوي الصفر</div></div>",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#rank",
+   "url": "chapters/chapter-7-lesson.html#rank", "page": 120,
    "label": "رتبة المصفوفة والتحويلات الأولية"
   }
  },
@@ -532,7 +532,7 @@ const CH7_POOL = [
   "answer": true,
   "explanation": "<b>✅ الجواب الصحيح: صح</b>",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#rank",
+   "url": "chapters/chapter-7-lesson.html#rank", "page": 121,
    "label": "رتبة المصفوفة والتحويلات الأولية"
   }
  },
@@ -543,7 +543,7 @@ const CH7_POOL = [
   "answer": true,
   "explanation": "<b>✅ الجواب الصحيح: صح</b>",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#rank",
+   "url": "chapters/chapter-7-lesson.html#rank", "page": 122,
    "label": "رتبة المصفوفة والتحويلات الأولية"
   }
  },
@@ -561,7 +561,7 @@ const CH7_POOL = [
   "answerIndex": 1,
   "explanation": "<b>✅ الجواب الصحيح: 2</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step m\">\\(|B|=0\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step\">الرتبة أقل من 3</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(\\begin{vmatrix}1&1\\\\2&1\\end{vmatrix}=-1\\ne0\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(r(B)=2\\)</div></div>",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#rank",
+   "url": "chapters/chapter-7-lesson.html#rank", "page": 121,
    "label": "رتبة المصفوفة والتحويلات الأولية"
   }
  },
@@ -579,7 +579,7 @@ const CH7_POOL = [
   "answerIndex": 0,
   "explanation": "<b>✅ الجواب الصحيح: 3</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step m\">\\(|A|\\ne0\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(r(A)=3\\)</div></div>",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#rank",
+   "url": "chapters/chapter-7-lesson.html#rank", "page": 120,
    "label": "رتبة المصفوفة والتحويلات الأولية"
   }
  },
@@ -597,7 +597,7 @@ const CH7_POOL = [
   "answerIndex": 1,
   "explanation": "<b>✅ الجواب الصحيح: 2</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step m\">\\(r\\le\\min(3,2)=2\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(\\begin{vmatrix}2&-1\\\\3&4\\end{vmatrix}=11\\ne0\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(r(C)=2\\)</div></div>",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#rank",
+   "url": "chapters/chapter-7-lesson.html#rank", "page": 120,
    "label": "رتبة المصفوفة والتحويلات الأولية"
   }
  },
@@ -608,7 +608,7 @@ const CH7_POOL = [
   "answer": true,
   "explanation": "<b>✅ الجواب الصحيح: صح</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step\">هي التحويلات الأولية</div></div>",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#rank",
+   "url": "chapters/chapter-7-lesson.html#rank", "page": 121,
    "label": "رتبة المصفوفة والتحويلات الأولية"
   }
  },
@@ -626,7 +626,7 @@ const CH7_POOL = [
   "answerIndex": 3,
   "explanation": "<b>✅ الجواب الصحيح: جميع ما سبق</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step m\">\\(R_{ij}\\) · \\(R_i(K)\\) · \\(R_i+KR_j\\)</div></div>",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#rank",
+   "url": "chapters/chapter-7-lesson.html#rank", "page": 122,
    "label": "رتبة المصفوفة والتحويلات الأولية"
   }
  },
@@ -637,7 +637,7 @@ const CH7_POOL = [
   "answer": true,
   "explanation": "<b>✅ الجواب الصحيح: صح</b>",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#rank",
+   "url": "chapters/chapter-7-lesson.html#rank", "page": 121,
    "label": "رتبة المصفوفة والتحويلات الأولية"
   }
  },
@@ -648,7 +648,7 @@ const CH7_POOL = [
   "answer": true,
   "explanation": "<b>✅ الجواب الصحيح: صح</b>",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#consist",
+   "url": "chapters/chapter-7-lesson.html#consist", "page": 128,
    "label": "توافق الجملة والحل بالتحويلات الأولية"
   }
  },
@@ -666,7 +666,7 @@ const CH7_POOL = [
   "answerIndex": 0,
   "explanation": "<b>✅ الجواب الصحيح: لها حل وحيد</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step\">متوافقة والرتبة = عدد المجاهيل</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step\">حل وحيد</div></div>",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#consist",
+   "url": "chapters/chapter-7-lesson.html#consist", "page": 128,
    "label": "توافق الجملة والحل بالتحويلات الأولية"
   }
  },
@@ -684,7 +684,7 @@ const CH7_POOL = [
   "answerIndex": 1,
   "explanation": "<b>✅ الجواب الصحيح: لها عدد لا نهائي من الحلول بدلالة \\(n-r\\) مجهول اختياري</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step\"><span class=\"sol-lbl\">مثال المقرر (17-7)</span><div class=\"m\">\\(r=2\\lt4\\)</div></div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step\">مجهولين اختياريين</div></div>",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#consist",
+   "url": "chapters/chapter-7-lesson.html#consist", "page": 128,
    "label": "توافق الجملة والحل بالتحويلات الأولية"
   }
  },
@@ -702,7 +702,7 @@ const CH7_POOL = [
   "answerIndex": 0,
   "explanation": "<b>✅ الجواب الصحيح: مستحيلة الحل</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step\">غير متوافقة</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step\">ما إلها حل</div></div>",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#consist",
+   "url": "chapters/chapter-7-lesson.html#consist", "page": 128,
    "label": "توافق الجملة والحل بالتحويلات الأولية"
   }
  },
@@ -720,7 +720,7 @@ const CH7_POOL = [
   "answerIndex": 1,
   "explanation": "<b>✅ الجواب الصحيح: لها عدد لا نهائي من الحلول</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step\"><span class=\"sol-lbl\">بالتحويلات الأولية</span><div class=\"m\">\\(r(A)=r(A|B)=2\\lt3\\)</div></div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step\">متوافقة بحلول لا نهائية بمجهول اختياري واحد</div></div>",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#consist",
+   "url": "chapters/chapter-7-lesson.html#consist", "page": 128,
    "label": "توافق الجملة والحل بالتحويلات الأولية"
   }
  },
@@ -738,7 +738,7 @@ const CH7_POOL = [
   "answerIndex": 0,
   "explanation": "<b>✅ الجواب الصحيح: \\(x_1=1,\\ x_2=2,\\ x_3=3\\)</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step m\">\\((A|I)\\sim(I|A^{-1})\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(A^{-1}=\\begin{bmatrix}\\frac35&\\frac25&0\\\\\\frac25&\\frac35&0\\\\0&0&\\frac15\\end{bmatrix}\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(X=A^{-1}B\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(1,\\ 2,\\ 3\\)</div></div>",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#consist",
+   "url": "chapters/chapter-7-lesson.html#consist", "page": 128,
    "label": "توافق الجملة والحل بالتحويلات الأولية"
   }
  }

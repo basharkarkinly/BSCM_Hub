@@ -14,7 +14,7 @@ const CH10_POOL = [
   "answerIndex": 1,
   "explanation": "المفهوم الموسع للسعر.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#concept",
+   "url": "chapters/chapter-10-lesson.html#concept", "page": 208,
    "label": "مفهوم السعر وأهميته"
   }
  },
@@ -30,7 +30,7 @@ const CH10_POOL = [
   "answerIndex": 3,
   "explanation": "هذا المفهوم التقليدي للسعر.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#concept",
+   "url": "chapters/chapter-10-lesson.html#concept", "page": 208,
    "label": "مفهوم السعر وأهميته"
   }
  },
@@ -47,7 +47,7 @@ const CH10_POOL = [
   "answerIndex": 3,
   "explanation": "الثلاثة معاً على إدراك السعر.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#concept",
+   "url": "chapters/chapter-10-lesson.html#concept", "page": 208,
    "label": "مفهوم السعر وأهميته"
   }
  },
@@ -64,7 +64,7 @@ const CH10_POOL = [
   "answerIndex": 0,
   "explanation": "نقطة التعادل وهامش الربح من طرق التسعير وفق التكلفة.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#cost",
+   "url": "chapters/chapter-10-lesson.html#cost", "page": 215,
    "label": "التسعير وفقاً للتكلفة"
   }
  },
@@ -80,7 +80,7 @@ const CH10_POOL = [
   "answerIndex": 1,
   "explanation": "السعر المرجعي Reference price.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#reference",
+   "url": "chapters/chapter-10-lesson.html#reference", "page": 211,
    "label": "السعر المرجعي والنهايات السعرية"
   }
  },
@@ -97,7 +97,7 @@ const CH10_POOL = [
   "answerIndex": 2,
   "explanation": "الرقم 9.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#reference",
+   "url": "chapters/chapter-10-lesson.html#reference", "page": 212,
    "label": "السعر المرجعي والنهايات السعرية"
   }
  },
@@ -114,7 +114,7 @@ const CH10_POOL = [
   "answerIndex": 1,
   "explanation": "الرقم 0 — شائع في المنتجات الفخمة.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#reference",
+   "url": "chapters/chapter-10-lesson.html#reference", "page": 212,
    "label": "السعر المرجعي والنهايات السعرية"
   }
  },
@@ -131,7 +131,7 @@ const CH10_POOL = [
   "answerIndex": 3,
   "explanation": "كلها مخزنة في الذاكرة.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#reference",
+   "url": "chapters/chapter-10-lesson.html#reference", "page": 211,
    "label": "السعر المرجعي والنهايات السعرية"
   }
  },
@@ -148,7 +148,7 @@ const CH10_POOL = [
   "answerIndex": 3,
   "explanation": "سعر السوق من الأسعار المرجعية الداخلية حسب المقرر.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#reference",
+   "url": "chapters/chapter-10-lesson.html#reference", "page": 211,
    "label": "السعر المرجعي والنهايات السعرية"
   }
  },
@@ -165,7 +165,7 @@ const CH10_POOL = [
   "answerIndex": 0,
   "explanation": "مخزن في ذاكرة المستهلك.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#reference",
+   "url": "chapters/chapter-10-lesson.html#reference", "page": 211,
    "label": "السعر المرجعي والنهايات السعرية"
   }
  },
@@ -182,7 +182,7 @@ const CH10_POOL = [
   "answerIndex": 2,
   "explanation": "لا ربح دون هذا السعر.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#cost",
+   "url": "chapters/chapter-10-lesson.html#cost", "page": 216,
    "label": "التسعير وفقاً للتكلفة"
   }
  },
@@ -199,7 +199,7 @@ const CH10_POOL = [
   "answerIndex": 0,
   "explanation": "لا طلب بعد هذا السعر.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#cost",
+   "url": "chapters/chapter-10-lesson.html#cost", "page": 217,
    "label": "التسعير وفقاً للتكلفة"
   }
  },
@@ -215,7 +215,7 @@ const CH10_POOL = [
   "answerIndex": 0,
   "explanation": "هامش الربح الثابت Markup pricing.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#cost",
+   "url": "chapters/chapter-10-lesson.html#cost", "page": 214,
    "label": "التسعير وفقاً للتكلفة"
   }
  },
@@ -232,7 +232,7 @@ const CH10_POOL = [
   "answerIndex": 0,
   "explanation": "وأقدمها.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#cost",
+   "url": "chapters/chapter-10-lesson.html#cost", "page": 214,
    "label": "التسعير وفقاً للتكلفة"
   }
  },
@@ -249,7 +249,7 @@ const CH10_POOL = [
   "answerIndex": 0,
   "explanation": "هامش الربح الثابت.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#cost",
+   "url": "chapters/chapter-10-lesson.html#cost", "page": 215,
    "label": "التسعير وفقاً للتكلفة"
   }
  },
@@ -266,7 +266,7 @@ const CH10_POOL = [
   "answerIndex": 1,
   "explanation": "نقطة التعادل والربح المستهدف.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#cost",
+   "url": "chapters/chapter-10-lesson.html#cost", "page": 215,
    "label": "التسعير وفقاً للتكلفة"
   }
  },
@@ -283,7 +283,7 @@ const CH10_POOL = [
   "answerIndex": 3,
   "explanation": "Good-Value pricing (IKEA).",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#customer",
+   "url": "chapters/chapter-10-lesson.html#customer", "page": 217,
    "label": "التسعير وفقاً للمستهلك"
   }
  },
@@ -300,7 +300,7 @@ const CH10_POOL = [
   "answerIndex": 1,
   "explanation": "التسعير وفق السوق.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#competition",
+   "url": "chapters/chapter-10-lesson.html#competition", "page": 218,
    "label": "التسعير وفقاً للمنافسة والمزادات"
   }
  },
@@ -317,7 +317,7 @@ const CH10_POOL = [
   "answerIndex": 1,
   "explanation": "لأن سعر السوق يُعتقد أنه ترجمة لحكمة الصناعة.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#competition",
+   "url": "chapters/chapter-10-lesson.html#competition", "page": 218,
    "label": "التسعير وفقاً للمنافسة والمزادات"
   }
  },
@@ -334,7 +334,7 @@ const CH10_POOL = [
   "answerIndex": 0,
   "explanation": "تسعير المزادات.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#competition",
+   "url": "chapters/chapter-10-lesson.html#competition", "page": 219,
    "label": "التسعير وفقاً للمنافسة والمزادات"
   }
  },
@@ -351,7 +351,7 @@ const CH10_POOL = [
   "answerIndex": 0,
   "explanation": "المزادات الإنكليزية (التقليدية/التصاعدية).",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#competition",
+   "url": "chapters/chapter-10-lesson.html#competition", "page": 219,
    "label": "التسعير وفقاً للمنافسة والمزادات"
   }
  },
@@ -368,7 +368,7 @@ const CH10_POOL = [
   "answerIndex": 1,
   "explanation": "المزادات الهولندية (التنازلية).",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#competition",
+   "url": "chapters/chapter-10-lesson.html#competition", "page": 219,
    "label": "التسعير وفقاً للمنافسة والمزادات"
   }
  },
@@ -385,7 +385,7 @@ const CH10_POOL = [
   "answerIndex": 1,
   "explanation": "المزاد الهولندي: البائع يحدد سعراً مرتفعاً ويخفضه تدريجياً.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#competition",
+   "url": "chapters/chapter-10-lesson.html#competition", "page": 219,
    "label": "التسعير وفقاً للمنافسة والمزادات"
   }
  },
@@ -402,7 +402,7 @@ const CH10_POOL = [
   "answerIndex": 2,
   "explanation": "المناقصات بالظرف المختوم — كل بائع يقدم عرضاً واحداً فقط.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#competition",
+   "url": "chapters/chapter-10-lesson.html#competition", "page": 219,
    "label": "التسعير وفقاً للمنافسة والمزادات"
   }
  },
@@ -418,7 +418,7 @@ const CH10_POOL = [
   "answerIndex": 0,
   "explanation": "تسعير القشط Skimming.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#new",
+   "url": "chapters/chapter-10-lesson.html#new", "page": 220,
    "label": "تسعير المنتجات الجديدة"
   }
  },
@@ -435,7 +435,7 @@ const CH10_POOL = [
   "answerIndex": 3,
   "explanation": "تسعير التغلغل Penetration.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#new",
+   "url": "chapters/chapter-10-lesson.html#new", "page": 221,
    "label": "تسعير المنتجات الجديدة"
   }
  },
@@ -452,7 +452,7 @@ const CH10_POOL = [
   "answerIndex": 3,
   "explanation": "الشروط الثلاثة حسب المقرر.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#new",
+   "url": "chapters/chapter-10-lesson.html#new", "page": 221,
    "label": "تسعير المنتجات الجديدة"
   }
  },
@@ -469,7 +469,7 @@ const CH10_POOL = [
   "answerIndex": 3,
   "explanation": "تسعير التغلغل.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#new",
+   "url": "chapters/chapter-10-lesson.html#new", "page": 221,
    "label": "تسعير المنتجات الجديدة"
   }
  },
@@ -486,7 +486,7 @@ const CH10_POOL = [
   "answerIndex": 3,
   "explanation": "الطلب غير المرن يناسب القشط.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#new",
+   "url": "chapters/chapter-10-lesson.html#new", "page": 221,
    "label": "تسعير المنتجات الجديدة"
   }
  },
@@ -503,7 +503,7 @@ const CH10_POOL = [
   "answerIndex": 3,
   "explanation": "الاستراتيجيات الثلاث.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#adjust",
+   "url": "chapters/chapter-10-lesson.html#adjust", "page": 222,
    "label": "استراتيجيات تعديل الأسعار"
   }
  },
@@ -520,7 +520,7 @@ const CH10_POOL = [
   "answerIndex": 2,
   "explanation": "سعر القائد Loss-Leader.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#adjust",
+   "url": "chapters/chapter-10-lesson.html#adjust", "page": 222,
    "label": "استراتيجيات تعديل الأسعار"
   }
  },
@@ -537,7 +537,7 @@ const CH10_POOL = [
   "answerIndex": 0,
   "explanation": "التسعير التمييزي Differentiated pricing.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#adjust",
+   "url": "chapters/chapter-10-lesson.html#adjust", "page": 223,
    "label": "استراتيجيات تعديل الأسعار"
   }
  },
@@ -554,7 +554,7 @@ const CH10_POOL = [
   "answerIndex": 0,
   "explanation": "الحسومات Discounts.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#adjust",
+   "url": "chapters/chapter-10-lesson.html#adjust", "page": 224,
    "label": "استراتيجيات تعديل الأسعار"
   }
  },
@@ -565,7 +565,7 @@ const CH10_POOL = [
   "answer": true,
   "explanation": "صح — بينما تشكل العناصر الأخرى مصادر صرف أو كلفة.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#concept",
+   "url": "chapters/chapter-10-lesson.html#concept", "page": 208,
    "label": "مفهوم السعر وأهميته"
   }
  },
@@ -576,7 +576,7 @@ const CH10_POOL = [
   "answer": false,
   "explanation": "خطأ — تكون أضعف في المنتجات ذات الشراء المتكرر.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#psych",
+   "url": "chapters/chapter-10-lesson.html#psych", "page": 210,
    "label": "الآثار النفسية للسعر"
   }
  },
@@ -593,7 +593,7 @@ const CH10_POOL = [
   "answerIndex": 1,
   "explanation": "نقطة التعادل = 300000 ÷ (20 − 10) = 30000 وحدة (مثال المقرر).",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#cost",
+   "url": "chapters/chapter-10-lesson.html#cost", "page": 215,
    "label": "التسعير وفقاً للتكلفة"
   }
  },
@@ -610,7 +610,7 @@ const CH10_POOL = [
   "answerIndex": 1,
   "explanation": "السعر = 16 ÷ (1 − 0.2) = 20$ (مثال المقرر).",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#cost",
+   "url": "chapters/chapter-10-lesson.html#cost", "page": 215,
    "label": "التسعير وفقاً للتكلفة"
   }
  },
@@ -627,7 +627,7 @@ const CH10_POOL = [
   "answerIndex": 0,
   "explanation": "التسعير وفقاً للقيمة المدركة من الزبون.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#customer",
+   "url": "chapters/chapter-10-lesson.html#customer", "page": 217,
    "label": "التسعير وفقاً للمستهلك"
   }
  },
@@ -644,7 +644,7 @@ const CH10_POOL = [
   "answerIndex": 1,
   "explanation": "المسموحات التجارية Trade-in allowances.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#adjust",
+   "url": "chapters/chapter-10-lesson.html#adjust", "page": 224,
    "label": "استراتيجيات تعديل الأسعار"
   }
  },
@@ -661,7 +661,7 @@ const CH10_POOL = [
   "answerIndex": 0,
   "explanation": "تقدم لتشجيع الشراء خارج المواسم المعتادة.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#adjust",
+   "url": "chapters/chapter-10-lesson.html#adjust", "page": 224,
    "label": "استراتيجيات تعديل الأسعار"
   }
  },
@@ -672,7 +672,7 @@ const CH10_POOL = [
   "answer": true,
   "explanation": "صح — Customer-segment pricing.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#adjust",
+   "url": "chapters/chapter-10-lesson.html#adjust", "page": 223,
    "label": "استراتيجيات تعديل الأسعار"
   }
  }

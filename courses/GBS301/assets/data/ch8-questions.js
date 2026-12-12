@@ -6,7 +6,7 @@ const CH8_POOL = [
   "answer": true,
   "explanation": "ميزة التتبع Tracking.",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#features",
+   "url": "chapters/chapter-8-lesson.html#features", "page": 156,
    "label": "ميزات نظام إدارة التعلم"
   }
  },
@@ -16,7 +16,7 @@ const CH8_POOL = [
   "answer": false,
   "explanation": "هي من ميزات <b>LMS</b>.",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#features",
+   "url": "chapters/chapter-8-lesson.html#features", "page": 156,
    "label": "ميزات نظام إدارة التعلم"
   }
  },
@@ -26,7 +26,7 @@ const CH8_POOL = [
   "answer": true,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#scorm",
+   "url": "chapters/chapter-8-lesson.html#scorm", "page": 161,
    "label": "معيرة المحتوى: SCORM وxAPI"
   }
  },
@@ -36,7 +36,7 @@ const CH8_POOL = [
   "answer": true,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#lcms",
+   "url": "chapters/chapter-8-lesson.html#lcms", "page": 163,
    "label": "LCMS والغرض التعليمي RLO"
   }
  },
@@ -52,7 +52,7 @@ const CH8_POOL = [
   "answerIndex": 3,
   "explanation": "تصميم المحتوى شغل أدوات التأليف وLCMS.",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#features",
+   "url": "chapters/chapter-8-lesson.html#features", "page": 155,
    "label": "ميزات نظام إدارة التعلم"
   }
  },
@@ -68,7 +68,7 @@ const CH8_POOL = [
   "answerIndex": 3,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#lcms",
+   "url": "chapters/chapter-8-lesson.html#lcms", "page": 163,
    "label": "LCMS والغرض التعليمي RLO"
   }
  },
@@ -85,7 +85,7 @@ const CH8_POOL = [
   "answerIndex": 0,
   "explanation": "LMS.",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#definition",
+   "url": "chapters/chapter-8-lesson.html#definition", "page": 153,
    "label": "تعريف نظام إدارة التعلم وأهميته"
   }
  },
@@ -102,7 +102,7 @@ const CH8_POOL = [
   "answerIndex": 3,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#definition",
+   "url": "chapters/chapter-8-lesson.html#definition", "page": 153,
    "label": "تعريف نظام إدارة التعلم وأهميته"
   }
  },
@@ -120,7 +120,7 @@ const CH8_POOL = [
   "answerIndex": 4,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#definition",
+   "url": "chapters/chapter-8-lesson.html#definition", "page": 153,
    "label": "تعريف نظام إدارة التعلم وأهميته"
   }
  },
@@ -137,7 +137,7 @@ const CH8_POOL = [
   "answerIndex": 3,
   "explanation": "الإمكانيات التلاتة.",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#capabilities",
+   "url": "chapters/chapter-8-lesson.html#capabilities", "page": 154,
    "label": "الإمكانيات الأساسية المطلوبة"
   }
  },
@@ -148,7 +148,7 @@ const CH8_POOL = [
   "answer": true,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#features",
+   "url": "chapters/chapter-8-lesson.html#features", "page": 155,
    "label": "ميزات نظام إدارة التعلم"
   }
  },
@@ -165,7 +165,7 @@ const CH8_POOL = [
   "answerIndex": 0,
   "explanation": "التاني xAPI، والتالت LCMS، والرابع LMS.",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#scorm",
+   "url": "chapters/chapter-8-lesson.html#scorm", "page": 161,
    "label": "معيرة المحتوى: SCORM وxAPI"
   }
  },
@@ -182,7 +182,7 @@ const CH8_POOL = [
   "answerIndex": 3,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#lcms",
+   "url": "chapters/chapter-8-lesson.html#lcms", "page": 163,
    "label": "LCMS والغرض التعليمي RLO"
   }
  },
@@ -199,7 +199,7 @@ const CH8_POOL = [
   "answerIndex": 0,
   "explanation": "الباقي من صفات LCMS.",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#lms-vs-lcms",
+   "url": "chapters/chapter-8-lesson.html#lms-vs-lcms", "page": 166,
    "label": "الفرق بين LMS وLCMS"
   }
  },
@@ -216,7 +216,7 @@ const CH8_POOL = [
   "answerIndex": 3,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#moodle",
+   "url": "chapters/chapter-8-lesson.html#moodle", "page": 166,
    "label": "مودل Moodle بالجامعة الافتراضية"
   }
  },
@@ -233,7 +233,7 @@ const CH8_POOL = [
   "answerIndex": 0,
   "explanation": "بتشمل كل شي حتى الإنسان.",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#future",
+   "url": "chapters/chapter-8-lesson.html#future", "page": 168,
    "label": "مستقبل أنظمة إدارة التعلم"
   }
  },
@@ -250,7 +250,7 @@ const CH8_POOL = [
   "answerIndex": 1,
   "explanation": "ربط أي جهاز بجهاز عبر الإنترنت.",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#future",
+   "url": "chapters/chapter-8-lesson.html#future", "page": 168,
    "label": "مستقبل أنظمة إدارة التعلم"
   }
  },
@@ -267,7 +267,7 @@ const CH8_POOL = [
   "answerIndex": 2,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#future",
+   "url": "chapters/chapter-8-lesson.html#future", "page": 168,
    "label": "مستقبل أنظمة إدارة التعلم"
   }
  },
@@ -278,7 +278,7 @@ const CH8_POOL = [
   "answer": true,
   "explanation": "متل الزمن والطرفية والصفحات الأكتر زيارة.",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#lms-vs-lcms",
+   "url": "chapters/chapter-8-lesson.html#lms-vs-lcms", "page": 166,
    "label": "الفرق بين LMS وLCMS"
   }
  },
@@ -289,7 +289,7 @@ const CH8_POOL = [
   "answer": true,
   "explanation": "LOs.",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#lcms",
+   "url": "chapters/chapter-8-lesson.html#lcms", "page": 163,
    "label": "LCMS والغرض التعليمي RLO"
   }
  },
@@ -300,7 +300,7 @@ const CH8_POOL = [
   "answer": false,
   "explanation": "TIN CAN هو اسم <b>xAPI</b>.",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#scorm",
+   "url": "chapters/chapter-8-lesson.html#scorm", "page": 162,
    "label": "معيرة المحتوى: SCORM وxAPI"
   }
  },
@@ -311,7 +311,7 @@ const CH8_POOL = [
   "answer": false,
   "explanation": "بـ<b>20 آب 2002</b>.",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#moodle",
+   "url": "chapters/chapter-8-lesson.html#moodle", "page": 167,
    "label": "مودل Moodle بالجامعة الافتراضية"
   }
  },
@@ -322,7 +322,7 @@ const CH8_POOL = [
   "answer": true,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#definition",
+   "url": "chapters/chapter-8-lesson.html#definition", "page": 153,
    "label": "تعريف نظام إدارة التعلم وأهميته"
   }
  },
@@ -333,7 +333,7 @@ const CH8_POOL = [
   "answer": false,
   "explanation": "هاد مبدأ <b>LMS</b>. الـLCMS للتصنيع والتعديل والتخزين.",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#lms-vs-lcms",
+   "url": "chapters/chapter-8-lesson.html#lms-vs-lcms", "page": 165,
    "label": "الفرق بين LMS وLCMS"
   }
  },
@@ -344,7 +344,7 @@ const CH8_POOL = [
   "answer": false,
   "explanation": "بتحقق <b>هدف تعليمي محدد</b>.",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#lcms",
+   "url": "chapters/chapter-8-lesson.html#lcms", "page": 163,
    "label": "LCMS والغرض التعليمي RLO"
   }
  },
@@ -355,7 +355,7 @@ const CH8_POOL = [
   "answer": true,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#moodle",
+   "url": "chapters/chapter-8-lesson.html#moodle", "page": 168,
    "label": "مودل Moodle بالجامعة الافتراضية"
   }
  },
@@ -366,7 +366,7 @@ const CH8_POOL = [
   "answer": true,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#moodle",
+   "url": "chapters/chapter-8-lesson.html#moodle", "page": 167,
    "label": "مودل Moodle بالجامعة الافتراضية"
   }
  },
@@ -377,7 +377,7 @@ const CH8_POOL = [
   "answer": true,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#moodle",
+   "url": "chapters/chapter-8-lesson.html#moodle", "page": 166,
    "label": "مودل Moodle بالجامعة الافتراضية"
   }
  },
@@ -388,7 +388,7 @@ const CH8_POOL = [
   "answer": true,
   "explanation": "لهيكلتو المعيارية وسهولة بنيتو وإعادة استخدامو.",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#lcms",
+   "url": "chapters/chapter-8-lesson.html#lcms", "page": 163,
    "label": "LCMS والغرض التعليمي RLO"
   }
  },
@@ -399,7 +399,7 @@ const CH8_POOL = [
   "answer": true,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#features",
+   "url": "chapters/chapter-8-lesson.html#features", "page": 155,
    "label": "ميزات نظام إدارة التعلم"
   }
  },
@@ -410,7 +410,7 @@ const CH8_POOL = [
   "answer": false,
   "explanation": "هي من الأدوات الإضافية المطلوبة للصف الافتراضي.",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#features",
+   "url": "chapters/chapter-8-lesson.html#features", "page": 156,
    "label": "ميزات نظام إدارة التعلم"
   }
  },
@@ -421,7 +421,7 @@ const CH8_POOL = [
   "answer": true,
   "explanation": "الإمكانية التانية.",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#capabilities",
+   "url": "chapters/chapter-8-lesson.html#capabilities", "page": 154,
    "label": "الإمكانيات الأساسية المطلوبة"
   }
  },
@@ -432,7 +432,7 @@ const CH8_POOL = [
   "answer": true,
   "explanation": "لأنها بتدير العملية التعليمية الإلكترونية.",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#definition",
+   "url": "chapters/chapter-8-lesson.html#definition", "page": 153,
    "label": "تعريف نظام إدارة التعلم وأهميته"
   }
  },
@@ -449,7 +449,7 @@ const CH8_POOL = [
   "answerIndex": 3,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#capabilities",
+   "url": "chapters/chapter-8-lesson.html#capabilities", "page": 154,
    "label": "الإمكانيات الأساسية المطلوبة"
   }
  },
@@ -466,7 +466,7 @@ const CH8_POOL = [
   "answerIndex": 0,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#features",
+   "url": "chapters/chapter-8-lesson.html#features", "page": 156,
    "label": "ميزات نظام إدارة التعلم"
   }
  },
@@ -477,7 +477,7 @@ const CH8_POOL = [
   "answer": true,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#features",
+   "url": "chapters/chapter-8-lesson.html#features", "page": 156,
    "label": "ميزات نظام إدارة التعلم"
   }
  },
@@ -494,7 +494,7 @@ const CH8_POOL = [
   "answerIndex": 0,
   "explanation": "ولجنتو ICICLE.",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#standards",
+   "url": "chapters/chapter-8-lesson.html#standards", "page": 157,
    "label": "معيرة أنظمة إدارة التعلم"
   }
  },
@@ -511,7 +511,7 @@ const CH8_POOL = [
   "answerIndex": 0,
   "explanation": "مبادرة التعلم الموزع المتقدم.",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#standards",
+   "url": "chapters/chapter-8-lesson.html#standards", "page": 158,
    "label": "معيرة أنظمة إدارة التعلم"
   }
  },
@@ -522,7 +522,7 @@ const CH8_POOL = [
   "answer": true,
   "explanation": "والمستخدمين بيحسّنوها وبيضيفوا plugins.",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#types",
+   "url": "chapters/chapter-8-lesson.html#types", "page": 158,
    "label": "أنماط أنظمة إدارة التعلم"
   }
  },
@@ -533,7 +533,7 @@ const CH8_POOL = [
   "answer": true,
   "explanation": "مع وجود استثناءات.",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#types",
+   "url": "chapters/chapter-8-lesson.html#types", "page": 158,
    "label": "أنماط أنظمة إدارة التعلم"
   }
  },
@@ -550,7 +550,7 @@ const CH8_POOL = [
   "answerIndex": 0,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#types",
+   "url": "chapters/chapter-8-lesson.html#types", "page": 158,
    "label": "أنماط أنظمة إدارة التعلم"
   }
  },
@@ -567,7 +567,7 @@ const CH8_POOL = [
   "answerIndex": 3,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#content-tools",
+   "url": "chapters/chapter-8-lesson.html#content-tools", "page": 160,
    "label": "أدوات إنشاء المحتوى"
   }
  },
@@ -584,7 +584,7 @@ const CH8_POOL = [
   "answerIndex": 0,
   "explanation": "ومعها Authorware وFlash.",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#content-tools",
+   "url": "chapters/chapter-8-lesson.html#content-tools", "page": 161,
    "label": "أدوات إنشاء المحتوى"
   }
  },
@@ -601,7 +601,7 @@ const CH8_POOL = [
   "answerIndex": 0,
   "explanation": "بصيغة XML.",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#scorm",
+   "url": "chapters/chapter-8-lesson.html#scorm", "page": 161,
    "label": "معيرة المحتوى: SCORM وxAPI"
   }
  },
@@ -618,7 +618,7 @@ const CH8_POOL = [
   "answerIndex": 3,
   "explanation": "ومعها تقارير أدق ودعم الموبايل.",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#scorm",
+   "url": "chapters/chapter-8-lesson.html#scorm", "page": 162,
    "label": "معيرة المحتوى: SCORM وxAPI"
   }
  },
@@ -629,7 +629,7 @@ const CH8_POOL = [
   "answer": true,
   "explanation": "هاد دور LCMS.",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#lcms",
+   "url": "chapters/chapter-8-lesson.html#lcms", "page": 162,
    "label": "LCMS والغرض التعليمي RLO"
   }
  },
@@ -646,7 +646,7 @@ const CH8_POOL = [
   "answerIndex": 0,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#lcms",
+   "url": "chapters/chapter-8-lesson.html#lcms", "page": 163,
    "label": "LCMS والغرض التعليمي RLO"
   }
  },
@@ -663,7 +663,7 @@ const CH8_POOL = [
   "answerIndex": 0,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#lcms",
+   "url": "chapters/chapter-8-lesson.html#lcms", "page": 164,
    "label": "LCMS والغرض التعليمي RLO"
   }
  },
@@ -680,7 +680,7 @@ const CH8_POOL = [
   "answerIndex": 0,
   "explanation": "لمساعدة المعلمين بإنشاء مقررات عبر الإنترنت.",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#moodle",
+   "url": "chapters/chapter-8-lesson.html#moodle", "page": 167,
    "label": "مودل Moodle بالجامعة الافتراضية"
   }
  },
@@ -695,7 +695,7 @@ const CH8_POOL = [
   ],
   "explanation": "منصة مفتوحة المصدر.",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#moodle",
+   "url": "chapters/chapter-8-lesson.html#moodle", "page": 166,
    "label": "مودل Moodle بالجامعة الافتراضية"
   }
  },
@@ -706,7 +706,7 @@ const CH8_POOL = [
   "answer": true,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#future",
+   "url": "chapters/chapter-8-lesson.html#future", "page": 168,
    "label": "مستقبل أنظمة إدارة التعلم"
   }
  }

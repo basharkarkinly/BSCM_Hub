@@ -8,7 +8,7 @@ const CH5_POOL = [
   "answer": false,
   "explanation": "خطأ — التراجع Undo موجود بـ<b>شريط أدوات الوصول السريع</b> Quick Access Toolbar.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#interface",
+   "url": "chapters/chapter-5-lesson.html#interface", "page": 107,
    "label": "واجهة برنامج Word 2016"
   }
  },
@@ -25,7 +25,7 @@ const CH5_POOL = [
   "answerIndex": 1,
   "explanation": "Quick Access Toolbar.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#interface",
+   "url": "chapters/chapter-5-lesson.html#interface", "page": 97,
    "label": "واجهة برنامج Word 2016"
   }
  },
@@ -41,7 +41,7 @@ const CH5_POOL = [
   "answerIndex": 1,
   "explanation": "Show Tabs = علامات التبويب بس.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#interface",
+   "url": "chapters/chapter-5-lesson.html#interface", "page": 97,
    "label": "واجهة برنامج Word 2016"
   }
  },
@@ -52,7 +52,7 @@ const CH5_POOL = [
   "answer": true,
   "explanation": "صح ✔️ — الشريط Ribbon = علامات تبويب ← مجموعات ← أوامر.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#interface",
+   "url": "chapters/chapter-5-lesson.html#interface", "page": 98,
    "label": "واجهة برنامج Word 2016"
   }
  },
@@ -69,7 +69,7 @@ const CH5_POOL = [
   "answerIndex": 0,
   "explanation": "المسطرة الأفقية والعمودية للهوامش والمسافات البادئة.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#interface",
+   "url": "chapters/chapter-5-lesson.html#interface", "page": 98,
    "label": "واجهة برنامج Word 2016"
   }
  },
@@ -84,7 +84,7 @@ const CH5_POOL = [
   ],
   "explanation": "نقطة الإدراج Insertion pointer.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#interface",
+   "url": "chapters/chapter-5-lesson.html#interface", "page": 98,
    "label": "واجهة برنامج Word 2016"
   }
  },
@@ -95,7 +95,7 @@ const CH5_POOL = [
   "answer": true,
   "explanation": "صح ✔️",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#documents",
+   "url": "chapters/chapter-5-lesson.html#documents", "page": 99,
    "label": "إنشاء المستندات والقوالب"
   }
  },
@@ -111,7 +111,7 @@ const CH5_POOL = [
   "answerIndex": 1,
   "explanation": "القالب Template في Word، متل قالب السيرة الذاتية Blue Grey Resume.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#documents",
+   "url": "chapters/chapter-5-lesson.html#documents", "page": 99,
    "label": "إنشاء المستندات والقوالب"
   }
  },
@@ -128,7 +128,7 @@ const CH5_POOL = [
   "answerIndex": 1,
   "explanation": "Ctrl + N = New.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#documents",
+   "url": "chapters/chapter-5-lesson.html#documents", "page": 99,
    "label": "إنشاء المستندات والقوالب"
   }
  },
@@ -139,7 +139,7 @@ const CH5_POOL = [
   "answer": true,
   "explanation": "صح ✔️",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#documents",
+   "url": "chapters/chapter-5-lesson.html#documents", "page": 100,
    "label": "إنشاء المستندات والقوالب"
   }
  },
@@ -150,7 +150,7 @@ const CH5_POOL = [
   "answer": false,
   "explanation": "خطأ — Save As بيحفظ نسخة جديدة <b>دون حذف الملف الأصلي</b>.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#save",
+   "url": "chapters/chapter-5-lesson.html#save", "page": 100,
    "label": "الحفظ وصيغ الملفات والإغلاق والفتح"
   }
  },
@@ -161,7 +161,7 @@ const CH5_POOL = [
   "answer": true,
   "explanation": "صح ✔️",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#save",
+   "url": "chapters/chapter-5-lesson.html#save", "page": 101,
    "label": "الحفظ وصيغ الملفات والإغلاق والفتح"
   }
  },
@@ -172,7 +172,7 @@ const CH5_POOL = [
   "answer": true,
   "explanation": "صح ✔️",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#save",
+   "url": "chapters/chapter-5-lesson.html#save", "page": 100,
    "label": "الحفظ وصيغ الملفات والإغلاق والفتح"
   }
  },
@@ -188,7 +188,7 @@ const CH5_POOL = [
   "answerIndex": 2,
   "explanation": "Plain text (txt).",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#save",
+   "url": "chapters/chapter-5-lesson.html#save", "page": 101,
    "label": "الحفظ وصيغ الملفات والإغلاق والفتح"
   }
  },
@@ -199,7 +199,7 @@ const CH5_POOL = [
   "answer": true,
   "explanation": "صح ✔️ — أو File ← Close. أما إغلاق البرنامج كله فـAlt + F4.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#save",
+   "url": "chapters/chapter-5-lesson.html#save", "page": 102,
    "label": "الحفظ وصيغ الملفات والإغلاق والفتح"
   }
  },
@@ -215,7 +215,7 @@ const CH5_POOL = [
   "answerIndex": 1,
   "explanation": "Ctrl + W يسكّر المستند بس.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#save",
+   "url": "chapters/chapter-5-lesson.html#save", "page": 101,
    "label": "الحفظ وصيغ الملفات والإغلاق والفتح"
   }
  },
@@ -231,7 +231,7 @@ const CH5_POOL = [
   "answerIndex": 0,
   "explanation": "O = Open.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#save",
+   "url": "chapters/chapter-5-lesson.html#save", "page": 102,
    "label": "الحفظ وصيغ الملفات والإغلاق والفتح"
   }
  },
@@ -248,7 +248,7 @@ const CH5_POOL = [
   "answerIndex": 0,
   "explanation": "doc بيضمن الفتح بكل الإصدارات وظهور التنسيقات صح.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#save",
+   "url": "chapters/chapter-5-lesson.html#save", "page": 100,
    "label": "الحفظ وصيغ الملفات والإغلاق والفتح"
   }
  },
@@ -265,7 +265,7 @@ const CH5_POOL = [
   "answerIndex": 1,
   "explanation": "Template = dotx.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#save",
+   "url": "chapters/chapter-5-lesson.html#save", "page": 101,
    "label": "الحفظ وصيغ الملفات والإغلاق والفتح"
   }
  },
@@ -282,7 +282,7 @@ const CH5_POOL = [
   "answerIndex": 0,
   "explanation": "RTF.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#save",
+   "url": "chapters/chapter-5-lesson.html#save", "page": 101,
    "label": "الحفظ وصيغ الملفات والإغلاق والفتح"
   }
  },
@@ -292,7 +292,7 @@ const CH5_POOL = [
   "answer": false,
   "explanation": "خطأ — Ctrl + W بيسكّر المستند بس. البرنامج كله بزر Close أو <b>Alt + F4</b>.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#save",
+   "url": "chapters/chapter-5-lesson.html#save", "page": 101,
    "label": "الحفظ وصيغ الملفات والإغلاق والفتح"
   }
  },
@@ -303,7 +303,7 @@ const CH5_POOL = [
   "answer": false,
   "explanation": "خطأ — <b>Alt + Shift</b> للتبديل بين اللغات المثبتة.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#typing",
+   "url": "chapters/chapter-5-lesson.html#typing", "page": 103,
    "label": "إدخال النص وأنماط الكتابة"
   }
  },
@@ -319,7 +319,7 @@ const CH5_POOL = [
   "answerIndex": 0,
   "explanation": "Alt + Shift.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#typing",
+   "url": "chapters/chapter-5-lesson.html#typing", "page": 103,
    "label": "إدخال النص وأنماط الكتابة"
   }
  },
@@ -334,7 +334,7 @@ const CH5_POOL = [
   "answerIndex": 1,
   "explanation": "Overtype بيحذف القديم. Insert هو الافتراضي وبيزيح النص بلا حذف.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#typing",
+   "url": "chapters/chapter-5-lesson.html#typing", "page": 104,
    "label": "إدخال النص وأنماط الكتابة"
   }
  },
@@ -345,7 +345,7 @@ const CH5_POOL = [
   "answer": true,
   "explanation": "صح ✔️",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#typing",
+   "url": "chapters/chapter-5-lesson.html#typing", "page": 104,
    "label": "إدخال النص وأنماط الكتابة"
   }
  },
@@ -362,7 +362,7 @@ const CH5_POOL = [
   "answerIndex": 1,
   "explanation": "Insert ← Symbols.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#typing",
+   "url": "chapters/chapter-5-lesson.html#typing", "page": 103,
    "label": "إدخال النص وأنماط الكتابة"
   }
  },
@@ -377,7 +377,7 @@ const CH5_POOL = [
   ],
   "explanation": "Enter = فقرة جديدة.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#typing",
+   "url": "chapters/chapter-5-lesson.html#typing", "page": 103,
    "label": "إدخال النص وأنماط الكتابة"
   }
  },
@@ -388,7 +388,7 @@ const CH5_POOL = [
   "answer": false,
   "explanation": "خطأ — الكلمة بـ<b>نقرة مزدوجة</b>. التلات نقرات للفقرة.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#select",
+   "url": "chapters/chapter-5-lesson.html#select", "page": 105,
    "label": "تحديد النصوص"
   }
  },
@@ -399,7 +399,7 @@ const CH5_POOL = [
   "answer": true,
   "explanation": "صح ✔️ — أو Home ← Editing ← Select ← Select All.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#select",
+   "url": "chapters/chapter-5-lesson.html#select", "page": 105,
    "label": "تحديد النصوص"
   }
  },
@@ -415,7 +415,7 @@ const CH5_POOL = [
   "answerIndex": 2,
   "explanation": "تلات نقرات، أو نقر مزدوج على الهامش الأيمن.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#select",
+   "url": "chapters/chapter-5-lesson.html#select", "page": 105,
    "label": "تحديد النصوص"
   }
  },
@@ -431,7 +431,7 @@ const CH5_POOL = [
   "answerIndex": 0,
   "explanation": "هاد تحديد الفقرة.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#select",
+   "url": "chapters/chapter-5-lesson.html#select", "page": 105,
    "label": "تحديد النصوص"
   }
  },
@@ -448,7 +448,7 @@ const CH5_POOL = [
   "answerIndex": 1,
   "explanation": "الجملة = Ctrl + نقرة.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#select",
+   "url": "chapters/chapter-5-lesson.html#select", "page": 105,
    "label": "تحديد النصوص"
   }
  },
@@ -465,7 +465,7 @@ const CH5_POOL = [
   "answerIndex": 1,
   "explanation": "من الهامش بالسهم الأبيض.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#select",
+   "url": "chapters/chapter-5-lesson.html#select", "page": 105,
    "label": "تحديد النصوص"
   }
  },
@@ -476,7 +476,7 @@ const CH5_POOL = [
   "answer": true,
   "explanation": "صح ✔️",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#edit",
+   "url": "chapters/chapter-5-lesson.html#edit", "page": 108,
    "label": "النسخ والتراجع والبحث والاستبدال والحذف"
   }
  },
@@ -487,7 +487,7 @@ const CH5_POOL = [
   "answer": true,
   "explanation": "صح ✔️ — حسب المقرر. (النماذج المحلولة كاتبة «لا يمكننا»، والمرجع هو المقرر.)",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#edit",
+   "url": "chapters/chapter-5-lesson.html#edit", "page": 109,
    "label": "النسخ والتراجع والبحث والاستبدال والحذف"
   }
  },
@@ -504,7 +504,7 @@ const CH5_POOL = [
   "answerIndex": 1,
   "explanation": "Delete للحرف بعد المؤشر، Backspace للحرف قبله.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#edit",
+   "url": "chapters/chapter-5-lesson.html#edit", "page": 109,
    "label": "النسخ والتراجع والبحث والاستبدال والحذف"
   }
  },
@@ -521,7 +521,7 @@ const CH5_POOL = [
   "answerIndex": 2,
   "explanation": "Ctrl + Backspace لبداية الكلمة، Ctrl + Delete لنهايتها.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#edit",
+   "url": "chapters/chapter-5-lesson.html#edit", "page": 109,
    "label": "النسخ والتراجع والبحث والاستبدال والحذف"
   }
  },
@@ -532,7 +532,7 @@ const CH5_POOL = [
   "answer": true,
   "explanation": "صح ✔️ — لأن Delete بيحذف اللي بعد المؤشر (علامة نهاية الفقرة).",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#edit",
+   "url": "chapters/chapter-5-lesson.html#edit", "page": 109,
    "label": "النسخ والتراجع والبحث والاستبدال والحذف"
   }
  },
@@ -549,7 +549,7 @@ const CH5_POOL = [
   "answerIndex": 1,
   "explanation": "Ctrl + Z تراجع، Ctrl + Y إعادة Redo.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#edit",
+   "url": "chapters/chapter-5-lesson.html#edit", "page": 106,
    "label": "النسخ والتراجع والبحث والاستبدال والحذف"
   }
  },
@@ -566,7 +566,7 @@ const CH5_POOL = [
   "answerIndex": 1,
   "explanation": "Ctrl + H استبدال، Ctrl + F بحث.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#edit",
+   "url": "chapters/chapter-5-lesson.html#edit", "page": 107,
    "label": "النسخ والتراجع والبحث والاستبدال والحذف"
   }
  },
@@ -580,7 +580,7 @@ const CH5_POOL = [
   ],
   "explanation": "Ctrl + Y.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#edit",
+   "url": "chapters/chapter-5-lesson.html#edit", "page": 106,
    "label": "النسخ والتراجع والبحث والاستبدال والحذف"
   }
  },
@@ -591,7 +591,7 @@ const CH5_POOL = [
   "answer": false,
   "explanation": "خطأ — النسخ بيعمل <b>نسخة تانية</b>. نقل النص نفسه هو القص Cut.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#edit",
+   "url": "chapters/chapter-5-lesson.html#edit", "page": 106,
    "label": "النسخ والتراجع والبحث والاستبدال والحذف"
   }
  },
@@ -607,7 +607,7 @@ const CH5_POOL = [
   "answerIndex": 2,
   "explanation": "المسودة Draft.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#views",
+   "url": "chapters/chapter-5-lesson.html#views", "page": 110,
    "label": "طرق عرض المستند والنوافذ"
   }
  },
@@ -618,7 +618,7 @@ const CH5_POOL = [
   "answer": true,
   "explanation": "صح ✔️",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#views",
+   "url": "chapters/chapter-5-lesson.html#views", "page": 111,
    "label": "طرق عرض المستند والنوافذ"
   }
  },
@@ -629,7 +629,7 @@ const CH5_POOL = [
   "answer": true,
   "explanation": "صح ✔️ — View ← Window ← Switch Windows.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#views",
+   "url": "chapters/chapter-5-lesson.html#views", "page": 112,
    "label": "طرق عرض المستند والنوافذ"
   }
  },
@@ -646,7 +646,7 @@ const CH5_POOL = [
   "answerIndex": 1,
   "explanation": "Print Layout = تخطيط الطباعة.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#views",
+   "url": "chapters/chapter-5-lesson.html#views", "page": 110,
    "label": "طرق عرض المستند والنوافذ"
   }
  },
@@ -663,7 +663,7 @@ const CH5_POOL = [
   "answerIndex": 1,
   "explanation": "Web Layout بيعرضه متل المتصفح.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#views",
+   "url": "chapters/chapter-5-lesson.html#views", "page": 110,
    "label": "طرق عرض المستند والنوافذ"
   }
  },
@@ -680,7 +680,7 @@ const CH5_POOL = [
   "answerIndex": 1,
   "explanation": "View ← Window ← Split، والإلغاء Remove Split.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#views",
+   "url": "chapters/chapter-5-lesson.html#views", "page": 111,
    "label": "طرق عرض المستند والنوافذ"
   }
  },
@@ -690,7 +690,7 @@ const CH5_POOL = [
   "explanation": "صح.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#views",
+   "url": "chapters/chapter-5-lesson.html#views", "page": 110,
    "label": "طرق عرض المستند"
   }
  },
@@ -700,7 +700,7 @@ const CH5_POOL = [
   "explanation": "خطأ: البحث Find (Ctrl + F) بيلاقي النص بس، أما الاستبدال Replace (Ctrl + H) فبيلاقيه وبيبدّله.",
   "answer": false,
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#edit",
+   "url": "chapters/chapter-5-lesson.html#edit", "page": 108,
    "label": "تحرير النصوص"
   }
  },
@@ -716,7 +716,7 @@ const CH5_POOL = [
   ],
   "answerIndex": 2,
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#views",
+   "url": "chapters/chapter-5-lesson.html#views", "page": 112,
    "label": "طرق عرض المستند"
   }
  },
@@ -731,7 +731,7 @@ const CH5_POOL = [
   ],
   "answerIndex": 1,
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#interface",
+   "url": "chapters/chapter-5-lesson.html#interface", "page": 98,
    "label": "بيئة عمل Word"
   }
  }

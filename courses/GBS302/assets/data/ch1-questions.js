@@ -8,7 +8,7 @@ const CH1_POOL = [
   "answer": true,
   "explanation": "صح ✔️ — الحاسوب = عتاد صلب (القطع الملموسة) + برمجيات (التعليمات اللي بتشغّلها).",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#types",
+   "url": "chapters/chapter-1-lesson.html#types", "page": 7,
    "label": "تعريف الحاسوب وأنواعه"
   }
  },
@@ -19,7 +19,7 @@ const CH1_POOL = [
   "answer": false,
   "explanation": "خطأ — بالعكس: الحاسوب بيعالج <b>البيانات</b> (المدخلات الخام) وبيحوّلها إلى <b>معلومات</b> مفيدة.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#types",
+   "url": "chapters/chapter-1-lesson.html#types", "page": 7,
    "label": "تعريف الحاسوب وأنواعه"
   }
  },
@@ -30,7 +30,7 @@ const CH1_POOL = [
   "answer": false,
   "explanation": "خطأ — هاد وصف <b>حاسوب محطة العمل</b>. المخدّم ميزته إنو بيتحمّل ظروف التشغيل المستمر لمدة طويلة.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#types",
+   "url": "chapters/chapter-1-lesson.html#types", "page": 9,
    "label": "تعريف الحاسوب وأنواعه"
   }
  },
@@ -41,7 +41,7 @@ const CH1_POOL = [
   "answer": false,
   "explanation": "خطأ — هاي ميزة <b>الحاسوب المخدّم</b>. محطة العمل بتشبه المكتبي بس بمواصفات عالية.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#types",
+   "url": "chapters/chapter-1-lesson.html#types", "page": 8,
    "label": "تعريف الحاسوب وأنواعه"
   }
  },
@@ -52,7 +52,7 @@ const CH1_POOL = [
   "answer": true,
   "explanation": "صح ✔️ — والحاسوب المصغّر بيشمل كمان الأجهزة القابلة للارتداء متل الساعة الذكية.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#types",
+   "url": "chapters/chapter-1-lesson.html#types", "page": 9,
    "label": "تعريف الحاسوب وأنواعه"
   }
  },
@@ -63,7 +63,7 @@ const CH1_POOL = [
   "answer": true,
   "explanation": "صح ✔️ — الهاتف الذكي جهاز محمول بيشتغل على نظام تشغيل، وأشهرها iOS و Android.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#types",
+   "url": "chapters/chapter-1-lesson.html#types", "page": 9,
    "label": "تعريف الحاسوب وأنواعه"
   }
  },
@@ -80,7 +80,7 @@ const CH1_POOL = [
   "answerIndex": 2,
   "explanation": "المخدّمات (الحاسوب المخدّم) نوع من أنواع الحواسيب. الباقي قطع أو وحدات <b>داخل</b> الحاسوب.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#types",
+   "url": "chapters/chapter-1-lesson.html#types", "page": 8,
    "label": "تعريف الحاسوب وأنواعه"
   }
  },
@@ -94,7 +94,7 @@ const CH1_POOL = [
   ],
   "explanation": "حاسوب محطة العمل = مكتبي بمواصفات عالية. لا تخلطو مع المخدّم (تشغيل مستمر لمدة طويلة).",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#types",
+   "url": "chapters/chapter-1-lesson.html#types", "page": 9,
    "label": "تعريف الحاسوب وأنواعه"
   }
  },
@@ -109,7 +109,7 @@ const CH1_POOL = [
   ],
   "explanation": "الحاسوب المصغّر بيشمل الهواتف والسيارات وأجهزة الفيديو والأجهزة القابلة للارتداء.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#types",
+   "url": "chapters/chapter-1-lesson.html#types", "page": 9,
    "label": "تعريف الحاسوب وأنواعه"
   }
  },
@@ -120,7 +120,7 @@ const CH1_POOL = [
   "answer": false,
   "explanation": "خطأ — المودم والشاشات اللمسية من وحدات <b>الإدخال والإخراج معاً</b>.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#io",
+   "url": "chapters/chapter-1-lesson.html#io", "page": 13,
    "label": "وحدات الإدخال والإخراج والطابعات"
   }
  },
@@ -131,7 +131,7 @@ const CH1_POOL = [
   "answer": true,
   "explanation": "صح ✔️ — وحدات الإدخال: لوحة المفاتيح، الفأرة، الماسح الضوئي، الميكروفون، الكاميرا الرقمية، قارئ الباركود.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#io",
+   "url": "chapters/chapter-1-lesson.html#io", "page": 13,
    "label": "وحدات الإدخال والإخراج والطابعات"
   }
  },
@@ -142,7 +142,7 @@ const CH1_POOL = [
   "answer": false,
   "explanation": "خطأ — الليزرية <b>سريعة</b> وبتعطي صور بجودة <b>عالية</b>.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#io",
+   "url": "chapters/chapter-1-lesson.html#io", "page": 14,
    "label": "وحدات الإدخال والإخراج والطابعات"
   }
  },
@@ -153,7 +153,7 @@ const CH1_POOL = [
   "answer": true,
   "explanation": "صح ✔️ — الشاشة العادية إخراج. بس الشاشة <b>الحساسة للمس</b> إدخال وإخراج معاً.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#io",
+   "url": "chapters/chapter-1-lesson.html#io", "page": 13,
    "label": "وحدات الإدخال والإخراج والطابعات"
   }
  },
@@ -169,7 +169,7 @@ const CH1_POOL = [
   "answerIndex": 1,
   "explanation": "النقطية بتطبع بأسنان صغيرة بتضغط على شريط الحبر.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#io",
+   "url": "chapters/chapter-1-lesson.html#io", "page": 14,
    "label": "وحدات الإدخال والإخراج والطابعات"
   }
  },
@@ -186,7 +186,7 @@ const CH1_POOL = [
   "answerIndex": 3,
   "explanation": "متعددة المهام = طابعة + ماسح ضوئي بجهاز واحد.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#io",
+   "url": "chapters/chapter-1-lesson.html#io", "page": 14,
    "label": "وحدات الإدخال والإخراج والطابعات"
   }
  },
@@ -202,7 +202,7 @@ const CH1_POOL = [
   "answerIndex": 1,
   "explanation": "الماسح الضوئي سطح حساس للضوء بيحوّل الورق لصورة رقمية.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#io",
+   "url": "chapters/chapter-1-lesson.html#io", "page": 14,
    "label": "وحدات الإدخال والإخراج والطابعات"
   }
  },
@@ -218,7 +218,7 @@ const CH1_POOL = [
   "answerIndex": 1,
   "explanation": "المودم هو الوسيط بين الحاسوب وخط الهاتف.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#io",
+   "url": "chapters/chapter-1-lesson.html#io", "page": 14,
    "label": "وحدات الإدخال والإخراج والطابعات"
   }
  },
@@ -235,7 +235,7 @@ const CH1_POOL = [
   "answerIndex": 3,
   "explanation": "المودم بيستقبل وبيرسل بيانات، فهو وحدة إدخال وإخراج معاً.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#io",
+   "url": "chapters/chapter-1-lesson.html#io", "page": 14,
    "label": "وحدات الإدخال والإخراج والطابعات"
   }
  },
@@ -252,7 +252,7 @@ const CH1_POOL = [
   "answerIndex": 3,
   "explanation": "الميكروفون إدخال، والمودم إدخال وإخراج معاً، فالاثنين بيعتبروا أجهزة إدخال. الشاشة العادية إخراج.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#io",
+   "url": "chapters/chapter-1-lesson.html#io", "page": 14,
    "label": "وحدات الإدخال والإخراج والطابعات"
   }
  },
@@ -268,7 +268,7 @@ const CH1_POOL = [
   "answerIndex": 2,
   "explanation": "اللمس إدخال، والعرض إخراج، فهي الاثنين معاً.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#io",
+   "url": "chapters/chapter-1-lesson.html#io", "page": 14,
    "label": "وحدات الإدخال والإخراج والطابعات"
   }
  },
@@ -279,7 +279,7 @@ const CH1_POOL = [
   "answer": true,
   "explanation": "صح ✔️ — حسب المقرر المودم بيحوّل الإشارات التماثلية لرقمية وبالعكس، ليتبادل الحاسوب البيانات عبر خطوط الهاتف.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#io",
+   "url": "chapters/chapter-1-lesson.html#io", "page": 14,
    "label": "وحدات الإدخال والإخراج والطابعات"
   }
  },
@@ -290,7 +290,7 @@ const CH1_POOL = [
   "answer": false,
   "explanation": "خطأ — النافثة <b>بتبخ</b> الحبر على الورق و<b>ما بتصدر ضجيج</b>. الضغط على الشريط هو للنقطية.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#io",
+   "url": "chapters/chapter-1-lesson.html#io", "page": 14,
    "label": "وحدات الإدخال والإخراج والطابعات"
   }
  },
@@ -307,7 +307,7 @@ const CH1_POOL = [
   "answerIndex": 1,
   "explanation": "الدقة = عدد النقاط بكل بوصة مربعة، وكل ما زادت النقاط زادت الدقة. السرعة بالأوراق بالدقيقة، والقدرة اللونية بعدد الألوان، والذاكرة بعدد طلبات الطباعة.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#io",
+   "url": "chapters/chapter-1-lesson.html#io", "page": 14,
    "label": "وحدات الإدخال والإخراج والطابعات"
   }
  },
@@ -323,7 +323,7 @@ const CH1_POOL = [
   ],
   "explanation": "السرعة = عدد الأوراق بالدقيقة.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#io",
+   "url": "chapters/chapter-1-lesson.html#io", "page": 14,
    "label": "وحدات الإدخال والإخراج والطابعات"
   }
  },
@@ -334,7 +334,7 @@ const CH1_POOL = [
   "answer": true,
   "explanation": "صح ✔️ — اللوحة الأم لوحة إلكترونية بترتبط فيها كل المكوّنات متل المعالج والذواكر.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#cpu",
+   "url": "chapters/chapter-1-lesson.html#cpu", "page": 16,
    "label": "اللوحة الأم والمعالج"
   }
  },
@@ -345,7 +345,7 @@ const CH1_POOL = [
   "answer": false,
   "explanation": "خطأ — المعالج مسؤول عن العمليات <b>الحسابية والمنطقية</b> معاً.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#cpu",
+   "url": "chapters/chapter-1-lesson.html#cpu", "page": 16,
    "label": "اللوحة الأم والمعالج"
   }
  },
@@ -356,7 +356,7 @@ const CH1_POOL = [
   "answer": false,
   "explanation": "خطأ — وحدة التحكم بتوجّه البيانات <b>ضمن</b> وحدة المعالجة المركزية.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#cpu",
+   "url": "chapters/chapter-1-lesson.html#cpu", "page": 17,
    "label": "اللوحة الأم والمعالج"
   }
  },
@@ -367,7 +367,7 @@ const CH1_POOL = [
   "answer": true,
   "explanation": "صح ✔️ — ALU = حساب + مقارنة (منطق).",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#cpu",
+   "url": "chapters/chapter-1-lesson.html#cpu", "page": 17,
    "label": "اللوحة الأم والمعالج"
   }
  },
@@ -378,7 +378,7 @@ const CH1_POOL = [
   "answer": true,
   "explanation": "صح ✔️ — حسب المقرر: ساعة المعالج CPU Clock (كريستال كوارتز) بتتحكم بتوقيت كل عمليات الحوسبة.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#cpu",
+   "url": "chapters/chapter-1-lesson.html#cpu", "page": 18,
    "label": "اللوحة الأم والمعالج"
   }
  },
@@ -394,7 +394,7 @@ const CH1_POOL = [
   "answerIndex": 0,
   "explanation": "المعالج (وحدة المعالجة المركزية) هو العقل المدبّر لأنه بينفّذ كل عمليات المعالجة.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#cpu",
+   "url": "chapters/chapter-1-lesson.html#cpu", "page": 16,
    "label": "اللوحة الأم والمعالج"
   }
  },
@@ -411,7 +411,7 @@ const CH1_POOL = [
   "answerIndex": 3,
   "explanation": "وحدة النظام فيها اللوحة الأم والمعالج والذاكرة والمنافذ ووحدات التخزين.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#cpu",
+   "url": "chapters/chapter-1-lesson.html#cpu", "page": 16,
    "label": "اللوحة الأم والمعالج"
   }
  },
@@ -427,7 +427,7 @@ const CH1_POOL = [
   "answerIndex": 2,
   "explanation": "وحدة التحكم = توجيه البيانات ضمن المعالج.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#cpu",
+   "url": "chapters/chapter-1-lesson.html#cpu", "page": 17,
    "label": "اللوحة الأم والمعالج"
   }
  },
@@ -444,7 +444,7 @@ const CH1_POOL = [
   "answerIndex": 2,
   "explanation": "أقسام المعالج: وحدة التحكم، وحدة الحساب والمنطق، والمسجّلات. الذاكرة والتخزين مو من أقسامه.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#cpu",
+   "url": "chapters/chapter-1-lesson.html#cpu", "page": 17,
    "label": "اللوحة الأم والمعالج"
   }
  },
@@ -455,7 +455,7 @@ const CH1_POOL = [
   "answer": true,
   "explanation": "صح ✔️",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#cpu",
+   "url": "chapters/chapter-1-lesson.html#cpu", "page": 16,
    "label": "اللوحة الأم والمعالج"
   }
  },
@@ -466,7 +466,7 @@ const CH1_POOL = [
   "answer": true,
   "explanation": "صح ✔️ — بطاقة الشاشة فيها معالج خاص بيخفّف العبء عن المعالج الرئيسي وبيحسّن الأداء.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#cpu",
+   "url": "chapters/chapter-1-lesson.html#cpu", "page": 17,
    "label": "اللوحة الأم والمعالج"
   }
  },
@@ -477,7 +477,7 @@ const CH1_POOL = [
   "answer": false,
   "explanation": "خطأ — سرعة الذاكرة بتأثر <b>بشكل مباشر</b> على سرعة المعالجة.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#memory",
+   "url": "chapters/chapter-1-lesson.html#memory", "page": 19,
    "label": "الذاكرة RAM و ROM"
   }
  },
@@ -488,7 +488,7 @@ const CH1_POOL = [
   "answer": false,
   "explanation": "خطأ — <b>العكس</b>: الوصول للذاكرة أسرع بكثير من القرص الصلب.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#memory",
+   "url": "chapters/chapter-1-lesson.html#memory", "page": 19,
    "label": "الذاكرة RAM و ROM"
   }
  },
@@ -499,7 +499,7 @@ const CH1_POOL = [
   "answer": true,
   "explanation": "صح ✔️",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#memory",
+   "url": "chapters/chapter-1-lesson.html#memory", "page": 19,
    "label": "الذاكرة RAM و ROM"
   }
  },
@@ -510,7 +510,7 @@ const CH1_POOL = [
   "answer": true,
   "explanation": "صح ✔️ — لهيك اسمها كمان الذاكرة المؤقتة.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#memory",
+   "url": "chapters/chapter-1-lesson.html#memory", "page": 19,
    "label": "الذاكرة RAM و ROM"
   }
  },
@@ -521,7 +521,7 @@ const CH1_POOL = [
   "answer": false,
   "explanation": "خطأ — الـROM بتخزّن <b>بشكل دائم</b> وما بيضيع محتواها بانقطاع الكهرباء.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#memory",
+   "url": "chapters/chapter-1-lesson.html#memory", "page": 19,
    "label": "الذاكرة RAM و ROM"
   }
  },
@@ -532,7 +532,7 @@ const CH1_POOL = [
   "answer": true,
   "explanation": "صح ✔️ — وبيقدر المستخدم يشغّل برمجيات أكبر.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#memory",
+   "url": "chapters/chapter-1-lesson.html#memory", "page": 20,
    "label": "الذاكرة RAM و ROM"
   }
  },
@@ -543,7 +543,7 @@ const CH1_POOL = [
   "answer": true,
   "explanation": "صح ✔️",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#memory",
+   "url": "chapters/chapter-1-lesson.html#memory", "page": 20,
    "label": "الذاكرة RAM و ROM"
   }
  },
@@ -554,7 +554,7 @@ const CH1_POOL = [
   "answer": true,
   "explanation": "صح ✔️",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#memory",
+   "url": "chapters/chapter-1-lesson.html#memory", "page": 19,
    "label": "الذاكرة RAM و ROM"
   }
  },
@@ -569,7 +569,7 @@ const CH1_POOL = [
   "answerIndex": 1,
   "explanation": "الـROM ما بيقدر المستخدم العادي يعدّل عليها، وفيها النظام الأساسي اللازم لتشغيل الحاسوب.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#memory",
+   "url": "chapters/chapter-1-lesson.html#memory", "page": 20,
    "label": "الذاكرة RAM و ROM"
   }
  },
@@ -585,7 +585,7 @@ const CH1_POOL = [
   "answerIndex": 2,
   "explanation": "تعريف الذاكرة: شريحة إلكترونية بتتصل باللوحة الأم أو بتكون جزء منها.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#memory",
+   "url": "chapters/chapter-1-lesson.html#memory", "page": 19,
    "label": "الذاكرة RAM و ROM"
   }
  },
@@ -602,7 +602,7 @@ const CH1_POOL = [
   "answerIndex": 3,
   "explanation": "نوعا الذاكرة: RAM و ROM. القرص الصلب وحدة تخزين مو ذاكرة.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#memory",
+   "url": "chapters/chapter-1-lesson.html#memory", "page": 19,
    "label": "الذاكرة RAM و ROM"
   }
  },
@@ -618,7 +618,7 @@ const CH1_POOL = [
   ],
   "explanation": "ROM = ذاكرة القراءة فقط، دائمة، وفيها النظام الأساسي للتشغيل.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#memory",
+   "url": "chapters/chapter-1-lesson.html#memory", "page": 20,
    "label": "الذاكرة RAM و ROM"
   }
  },
@@ -629,7 +629,7 @@ const CH1_POOL = [
   "answer": true,
   "explanation": "صح ✔️",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#memory",
+   "url": "chapters/chapter-1-lesson.html#memory", "page": 19,
    "label": "الذاكرة RAM و ROM"
   }
  },
@@ -640,7 +640,7 @@ const CH1_POOL = [
   "answer": false,
   "explanation": "خطأ — هاد وصف <b>المنفذ متعدد الوسائط HDMI</b>. الـUSB هو الأسرع بإرسال البيانات واستقبالها وتخزينها.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#storage",
+   "url": "chapters/chapter-1-lesson.html#storage", "page": 21,
    "label": "المنافذ ووحدات التخزين"
   }
  },
@@ -651,7 +651,7 @@ const CH1_POOL = [
   "answer": true,
   "explanation": "صح ✔️",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#storage",
+   "url": "chapters/chapter-1-lesson.html#storage", "page": 23,
    "label": "المنافذ ووحدات التخزين"
   }
  },
@@ -662,7 +662,7 @@ const CH1_POOL = [
   "answer": false,
   "explanation": "خطأ — حسب المقرر الـDVD بتوصل لـ<b>8.17 غيغابايت</b>. الـ128 غيغابايت لأقراص الليزر الأزرق Blu-ray.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#storage",
+   "url": "chapters/chapter-1-lesson.html#storage", "page": 23,
    "label": "المنافذ ووحدات التخزين"
   }
  },
@@ -673,7 +673,7 @@ const CH1_POOL = [
   "answer": true,
   "explanation": "صح ✔️",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#storage",
+   "url": "chapters/chapter-1-lesson.html#storage", "page": 22,
    "label": "المنافذ ووحدات التخزين"
   }
  },
@@ -684,7 +684,7 @@ const CH1_POOL = [
   "answer": false,
   "explanation": "خطأ — الـCD بتوصل سعته لـ<b>650 ميغابايت</b>. الـ8.17 غيغابايت للـDVD.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#storage",
+   "url": "chapters/chapter-1-lesson.html#storage", "page": 23,
    "label": "المنافذ ووحدات التخزين"
   }
  },
@@ -699,7 +699,7 @@ const CH1_POOL = [
   "answerIndex": 0,
   "explanation": "الـUSB هو الأسرع بالبيانات. الـHDMI للصورة والصوت.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#storage",
+   "url": "chapters/chapter-1-lesson.html#storage", "page": 21,
    "label": "المنافذ ووحدات التخزين"
   }
  },
@@ -716,7 +716,7 @@ const CH1_POOL = [
   "answerIndex": 3,
   "explanation": "بطاقة الذاكرة: طاقة أقل، حرارة أقل، وسرعة وصول ونقل أعلى.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#storage",
+   "url": "chapters/chapter-1-lesson.html#storage", "page": 22,
    "label": "المنافذ ووحدات التخزين"
   }
  },
@@ -732,7 +732,7 @@ const CH1_POOL = [
   "answerIndex": 2,
   "explanation": "Blu-ray توصل لـ128 غيغابايت، والـDVD لـ8.17 غيغابايت، والـCD لـ650 ميغابايت.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#storage",
+   "url": "chapters/chapter-1-lesson.html#storage", "page": 23,
    "label": "المنافذ ووحدات التخزين"
   }
  },
@@ -749,7 +749,7 @@ const CH1_POOL = [
   "answerIndex": 2,
   "explanation": "القرص الصلب Hard Disk هو وحدة التخزين الرئيسية والأكبر.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#storage",
+   "url": "chapters/chapter-1-lesson.html#storage", "page": 22,
    "label": "المنافذ ووحدات التخزين"
   }
  },
@@ -766,7 +766,7 @@ const CH1_POOL = [
   "answerIndex": 3,
   "explanation": "التلات أنواع موجودين.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#storage",
+   "url": "chapters/chapter-1-lesson.html#storage", "page": 23,
    "label": "المنافذ ووحدات التخزين"
   }
  },
@@ -777,7 +777,7 @@ const CH1_POOL = [
   "answer": true,
   "explanation": "صح ✔️",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#storage",
+   "url": "chapters/chapter-1-lesson.html#storage", "page": 24,
    "label": "المنافذ ووحدات التخزين"
   }
  },
@@ -793,7 +793,7 @@ const CH1_POOL = [
   ],
   "explanation": "HDMI = المنفذ متعدد الوسائط.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#storage",
+   "url": "chapters/chapter-1-lesson.html#storage", "page": 21,
    "label": "المنافذ ووحدات التخزين"
   }
  },
@@ -810,7 +810,7 @@ const CH1_POOL = [
   ],
   "explanation": "الـCD = 650 ميغابايت.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#storage",
+   "url": "chapters/chapter-1-lesson.html#storage", "page": 23,
    "label": "المنافذ ووحدات التخزين"
   }
  },
@@ -821,7 +821,7 @@ const CH1_POOL = [
   "answer": false,
   "explanation": "خطأ — العتاد الصلب <b>ما بيقدر</b> يشتغل بشكل منتظم ومتكامل بدون البرامج.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#software",
+   "url": "chapters/chapter-1-lesson.html#software", "page": 25,
    "label": "البرمجيات وأنواعها"
   }
  },
@@ -832,7 +832,7 @@ const CH1_POOL = [
   "answer": true,
   "explanation": "صح ✔️ — وبتنظّم العلاقة بين المستخدم والحاسوب وبتجدول مهامه وبتدير التخزين.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#software",
+   "url": "chapters/chapter-1-lesson.html#software", "page": 26,
    "label": "البرمجيات وأنواعها"
   }
  },
@@ -842,7 +842,7 @@ const CH1_POOL = [
   "answer": false,
   "explanation": "خطأ — DOS <b>نظام تشغيل</b> (برمجيات أنظمة)، بيعتمد على كتابة الأوامر بلوحة المفاتيح.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#software",
+   "url": "chapters/chapter-1-lesson.html#software", "page": 26,
    "label": "البرمجيات وأنواعها"
   }
  },
@@ -853,7 +853,7 @@ const CH1_POOL = [
   "answer": true,
   "explanation": "صح ✔️ — من البرامج التطبيقية.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#software",
+   "url": "chapters/chapter-1-lesson.html#software", "page": 27,
    "label": "البرمجيات وأنواعها"
   }
  },
@@ -870,7 +870,7 @@ const CH1_POOL = [
   "answerIndex": 3,
   "explanation": "البرامج التطبيقية: معالجة النصوص، الجداول، قواعد البيانات، العروض، البريد، النشر، تصفح الويب، الترفيه، والتصميم بالحاسوب.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#software",
+   "url": "chapters/chapter-1-lesson.html#software", "page": 27,
    "label": "البرمجيات وأنواعها"
   }
  },
@@ -886,7 +886,7 @@ const CH1_POOL = [
   "answerIndex": 2,
   "explanation": "قواعد البيانات = جداول مترابطة بهدف سهولة العرض. الجداول الإلكترونية للحسابات والمشاكل الإحصائية.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#software",
+   "url": "chapters/chapter-1-lesson.html#software", "page": 27,
    "label": "البرمجيات وأنواعها"
   }
  },
@@ -897,7 +897,7 @@ const CH1_POOL = [
   "answer": true,
   "explanation": "صح ✔️ — حسب المقرر بدأ ويندوز عام 1985.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#software",
+   "url": "chapters/chapter-1-lesson.html#software", "page": 26,
    "label": "البرمجيات وأنواعها"
   }
  },
@@ -908,7 +908,7 @@ const CH1_POOL = [
   "answer": false,
   "explanation": "خطأ — هالأنظمة <b>بتسمح</b> بتعدد المستخدمين، وبتستخدم واجهات رسومية GUI.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#software",
+   "url": "chapters/chapter-1-lesson.html#software", "page": 26,
    "label": "البرمجيات وأنواعها"
   }
  },
@@ -924,7 +924,7 @@ const CH1_POOL = [
   "answerIndex": 1,
   "explanation": "ميزات ويندوز: أكتر من تطبيق بنفس الوقت، القوائم والأشرطة والنوافذ والرسومات (واجهة المستخدم الرسومية)، واستخدام الفأرة.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#software",
+   "url": "chapters/chapter-1-lesson.html#software", "page": 26,
    "label": "البرمجيات وأنواعها"
   }
  },
@@ -938,7 +938,7 @@ const CH1_POOL = [
   ],
   "explanation": "GUI = واجهة المستخدم الرسومية.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#software",
+   "url": "chapters/chapter-1-lesson.html#software", "page": 26,
    "label": "البرمجيات وأنواعها"
   }
  },
@@ -955,7 +955,7 @@ const CH1_POOL = [
   "answerIndex": 1,
   "explanation": "التصميم المدعّم بالحاسوب (CAD) للرسم والتصميم.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#software",
+   "url": "chapters/chapter-1-lesson.html#software", "page": 27,
    "label": "البرمجيات وأنواعها"
   }
  },
@@ -972,7 +972,7 @@ const CH1_POOL = [
   "answerIndex": 2,
   "explanation": "سرعة المعالج بالـMHz أو GHz (الميغاهرتز = مليون دورة بالثانية). النانو ثانية لسرعة الوصول للذاكرة.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#cpu",
+   "url": "chapters/chapter-1-lesson.html#cpu", "page": 17,
    "label": "اللوحة الأم والمعالج"
   }
  },
@@ -983,7 +983,7 @@ const CH1_POOL = [
   "answer": true,
   "explanation": "صح ✔️ — والبايت هو السعة اللازمة لتخزين محرف واحد.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#memory",
+   "url": "chapters/chapter-1-lesson.html#memory", "page": 19,
    "label": "الذاكرة RAM و ROM"
   }
  },
@@ -994,7 +994,7 @@ const CH1_POOL = [
   "answer": false,
   "explanation": "خطأ — المسجّلات مساحات <b>صغيرة وسريعة جوّا المعالج</b> بتحتفظ بالبيانات والتعليمات مؤقتاً، وعرضها 32 أو 64 بت.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#cpu",
+   "url": "chapters/chapter-1-lesson.html#cpu", "page": 18,
    "label": "اللوحة الأم والمعالج"
   }
  },
@@ -1005,7 +1005,7 @@ const CH1_POOL = [
   "answer": true,
   "explanation": "صح ✔️",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#storage",
+   "url": "chapters/chapter-1-lesson.html#storage", "page": 21,
    "label": "المنافذ ووحدات التخزين"
   }
  },
@@ -1022,7 +1022,7 @@ const CH1_POOL = [
   "answerIndex": 3,
   "explanation": "الحاسوب المصغّر بيشمل: القابل للارتداء (الساعة الذكية)، الهاتف الذكي، والكاميرا الرقمية.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#types",
+   "url": "chapters/chapter-1-lesson.html#types", "page": 9,
    "label": "تعريف الحاسوب وأنواعه"
   }
  },
@@ -1039,7 +1039,7 @@ const CH1_POOL = [
   ],
   "explanation": "المجموعة Package متل Office، وبتعتبر من البرامج المكتبية.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#qn-1-77",
+   "url": "chapters/chapter-1-lesson.html#qn-1-77", "page": 27,
    "label": "البرمجيات وأنواعها"
   }
  },
@@ -1049,7 +1049,7 @@ const CH1_POOL = [
   "explanation": "صح: كل مكونات الحاسوب بتنربط باللوحة الأم (Motherboard).",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#cpu",
+   "url": "chapters/chapter-1-lesson.html#cpu", "page": 16,
    "label": "وحدة المعالجة واللوحة الأم"
   }
  },
@@ -1059,7 +1059,7 @@ const CH1_POOL = [
   "explanation": "خطأ: معالج النصوص (Word) برنامج تطبيقي، أما أنظمة التشغيل فمتل Windows وLINUX وMAC OS.",
   "answer": false,
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#software",
+   "url": "chapters/chapter-1-lesson.html#software", "page": 26,
    "label": "البرمجيات"
   }
  },
@@ -1069,7 +1069,7 @@ const CH1_POOL = [
   "explanation": "صح: لوحة المفاتيح من أجهزة الإدخال.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#io",
+   "url": "chapters/chapter-1-lesson.html#io", "page": 14,
    "label": "أجهزة الإدخال والإخراج"
   }
  },
@@ -1079,7 +1079,7 @@ const CH1_POOL = [
   "explanation": "صح: حاسوب محطة العمل (Workstation) من أنواع الحواسيب.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#types",
+   "url": "chapters/chapter-1-lesson.html#types", "page": 9,
    "label": "أنواع الحواسيب"
   }
  },
@@ -1095,7 +1095,7 @@ const CH1_POOL = [
   ],
   "answerIndex": 3,
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#software",
+   "url": "chapters/chapter-1-lesson.html#software", "page": 27,
    "label": "البرمجيات"
   }
  },
@@ -1111,7 +1111,7 @@ const CH1_POOL = [
   ],
   "answerIndex": 0,
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#software",
+   "url": "chapters/chapter-1-lesson.html#software", "page": 26,
    "label": "البرمجيات"
   }
  },
@@ -1126,7 +1126,7 @@ const CH1_POOL = [
   ],
   "answerIndex": 2,
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#io",
+   "url": "chapters/chapter-1-lesson.html#io", "page": 14,
    "label": "أجهزة الإدخال والإخراج"
   }
  }

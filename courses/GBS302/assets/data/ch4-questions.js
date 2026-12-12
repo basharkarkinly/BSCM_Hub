@@ -8,7 +8,7 @@ const CH4_POOL = [
   "answer": false,
   "explanation": "خطأ — <b>العكس</b>: الملفات بتنحفظ داخل المجلدات، والمجلد ممكن يحتوي مجلدات فرعية.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#intro",
+   "url": "chapters/chapter-4-lesson.html#intro", "page": 69,
    "label": "الملفات والمجلدات ووحدات التخزين"
   }
  },
@@ -25,7 +25,7 @@ const CH4_POOL = [
   "answerIndex": 1,
   "explanation": "القرص الصلب أهم وحدات التخزين.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#intro",
+   "url": "chapters/chapter-4-lesson.html#intro", "page": 69,
    "label": "الملفات والمجلدات ووحدات التخزين"
   }
  },
@@ -36,7 +36,7 @@ const CH4_POOL = [
   "answer": true,
   "explanation": "صح ✔️",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#intro",
+   "url": "chapters/chapter-4-lesson.html#intro", "page": 69,
    "label": "الملفات والمجلدات ووحدات التخزين"
   }
  },
@@ -47,7 +47,7 @@ const CH4_POOL = [
   "answer": true,
   "explanation": "صح ✔️ — وكمان بزر يمين ← New ← Folder، أو من Home ← New folder.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#create",
+   "url": "chapters/chapter-4-lesson.html#create", "page": 71,
    "label": "إنشاء المجلدات والملفات واللواحق"
   }
  },
@@ -58,7 +58,7 @@ const CH4_POOL = [
   "answer": false,
   "explanation": "خطأ — الاسم الافتراضي للمجلد <b>New folder</b>. (Document هو الاسم الافتراضي لملف برنامج الدفتر.)",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#create",
+   "url": "chapters/chapter-4-lesson.html#create", "page": 74,
    "label": "إنشاء المجلدات والملفات واللواحق"
   }
  },
@@ -75,7 +75,7 @@ const CH4_POOL = [
   "answerIndex": 1,
   "explanation": "docx للـWord، xlsx للـExcel، pptx للـPowerPoint، accdb للـAccess.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#create",
+   "url": "chapters/chapter-4-lesson.html#create", "page": 72,
    "label": "إنشاء المجلدات والملفات واللواحق"
   }
  },
@@ -92,7 +92,7 @@ const CH4_POOL = [
   "answerIndex": 2,
   "explanation": "exe = ملف تنفيذي. zip مضغوط، tmp مؤقت، wma صوتي.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#create",
+   "url": "chapters/chapter-4-lesson.html#create", "page": 72,
    "label": "إنشاء المجلدات والملفات واللواحق"
   }
  },
@@ -109,7 +109,7 @@ const CH4_POOL = [
   "answerIndex": 1,
   "explanation": "gif, bmp, jpeg, jpg صور.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#create",
+   "url": "chapters/chapter-4-lesson.html#create", "page": 72,
    "label": "إنشاء المجلدات والملفات واللواحق"
   }
  },
@@ -120,7 +120,7 @@ const CH4_POOL = [
   "answer": true,
   "explanation": "صح ✔️",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#create",
+   "url": "chapters/chapter-4-lesson.html#create", "page": 72,
    "label": "إنشاء المجلدات والملفات واللواحق"
   }
  },
@@ -134,7 +134,7 @@ const CH4_POOL = [
   ],
   "explanation": "txt = مستند نصي بسيط.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#create",
+   "url": "chapters/chapter-4-lesson.html#create", "page": 72,
    "label": "إنشاء المجلدات والملفات واللواحق"
   }
  },
@@ -145,7 +145,7 @@ const CH4_POOL = [
   "answer": false,
   "explanation": "خطأ — Read Only يعني <b>الاطلاع عليها فقط</b>. الحالة الافتراضية هي Read-Write.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#readonly",
+   "url": "chapters/chapter-4-lesson.html#readonly", "page": 74,
    "label": "الحفظ وحالة القراءة فقط وإعادة التسمية"
   }
  },
@@ -156,7 +156,7 @@ const CH4_POOL = [
   "answer": false,
   "explanation": "خطأ — <b>F2</b>.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#readonly",
+   "url": "chapters/chapter-4-lesson.html#readonly", "page": 76,
    "label": "الحفظ وحالة القراءة فقط وإعادة التسمية"
   }
  },
@@ -172,7 +172,7 @@ const CH4_POOL = [
   "answerIndex": 0,
   "explanation": "F2 = Rename.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#readonly",
+   "url": "chapters/chapter-4-lesson.html#readonly", "page": 76,
    "label": "الحفظ وحالة القراءة فقط وإعادة التسمية"
   }
  },
@@ -182,7 +182,7 @@ const CH4_POOL = [
   "answer": true,
   "explanation": "صح ✔️",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#readonly",
+   "url": "chapters/chapter-4-lesson.html#readonly", "page": 75,
    "label": "الحفظ وحالة القراءة فقط وإعادة التسمية"
   }
  },
@@ -199,7 +199,7 @@ const CH4_POOL = [
   "answerIndex": 1,
   "explanation": "Properties ← تفعيل Read-only ← OK.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#readonly",
+   "url": "chapters/chapter-4-lesson.html#readonly", "page": 75,
    "label": "الحفظ وحالة القراءة فقط وإعادة التسمية"
   }
  },
@@ -209,7 +209,7 @@ const CH4_POOL = [
   "answer": false,
   "explanation": "خطأ — الافتراضية <b>Read-Write</b> (قراءة وكتابة).",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#readonly",
+   "url": "chapters/chapter-4-lesson.html#readonly", "page": 75,
    "label": "الحفظ وحالة القراءة فقط وإعادة التسمية"
   }
  },
@@ -220,7 +220,7 @@ const CH4_POOL = [
   "answer": true,
   "explanation": "صح ✔️ — السحب بلا Ctrl بينقل، ومع Ctrl بينسخ.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#copymove",
+   "url": "chapters/chapter-4-lesson.html#copymove", "page": 79,
    "label": "نسخ ونقل العناصر"
   }
  },
@@ -231,7 +231,7 @@ const CH4_POOL = [
   "answer": false,
   "explanation": "خطأ — النقل بيغيّر <b>مكان العنصر نفسه</b> بلا ما يعمل نسخة. النسخ هو اللي بيعمل نسخة مكررة.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#copymove",
+   "url": "chapters/chapter-4-lesson.html#copymove", "page": 79,
    "label": "نسخ ونقل العناصر"
   }
  },
@@ -248,7 +248,7 @@ const CH4_POOL = [
   "answerIndex": 1,
   "explanation": "X للقص/النقل، C للنسخ، V للصق.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#copymove",
+   "url": "chapters/chapter-4-lesson.html#copymove", "page": 79,
    "label": "نسخ ونقل العناصر"
   }
  },
@@ -265,7 +265,7 @@ const CH4_POOL = [
   "answerIndex": 1,
   "explanation": "Move للنقل ثم Paste.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#copymove",
+   "url": "chapters/chapter-4-lesson.html#copymove", "page": 80,
    "label": "نسخ ونقل العناصر"
   }
  },
@@ -280,7 +280,7 @@ const CH4_POOL = [
   "answerIndex": 1,
   "explanation": "Shift + Delete = حذف نهائي.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#delete",
+   "url": "chapters/chapter-4-lesson.html#delete", "page": 84,
    "label": "الحذف والاستعادة وسلة المحذوفات"
   }
  },
@@ -291,7 +291,7 @@ const CH4_POOL = [
   "answer": true,
   "explanation": "صح ✔️",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#delete",
+   "url": "chapters/chapter-4-lesson.html#delete", "page": 64,
    "label": "الحذف والاستعادة وسلة المحذوفات"
   }
  },
@@ -302,7 +302,7 @@ const CH4_POOL = [
   "answer": true,
   "explanation": "صح ✔️ — بالأمر Restore.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#delete",
+   "url": "chapters/chapter-4-lesson.html#delete", "page": 82,
    "label": "الحذف والاستعادة وسلة المحذوفات"
   }
  },
@@ -319,7 +319,7 @@ const CH4_POOL = [
   "answerIndex": 1,
   "explanation": "Restore بيرجّعه لمكانه الأصلي.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#delete",
+   "url": "chapters/chapter-4-lesson.html#delete", "page": 85,
    "label": "الحذف والاستعادة وسلة المحذوفات"
   }
  },
@@ -329,7 +329,7 @@ const CH4_POOL = [
   "answer": true,
   "explanation": "صح ✔️ — سكّر البرنامج أو أعد التشغيل.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#delete",
+   "url": "chapters/chapter-4-lesson.html#delete", "page": 84,
    "label": "الحذف والاستعادة وسلة المحذوفات"
   }
  },
@@ -345,7 +345,7 @@ const CH4_POOL = [
   ],
   "explanation": "Empty Recycle Bin = إفراغ سلة المحذوفات.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#delete",
+   "url": "chapters/chapter-4-lesson.html#delete", "page": 85,
    "label": "الحذف والاستعادة وسلة المحذوفات"
   }
  },
@@ -356,7 +356,7 @@ const CH4_POOL = [
   "answer": false,
   "explanation": "خطأ — من <b>View</b> (زر يمين على مكان فارغ ← View).",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#sort",
+   "url": "chapters/chapter-4-lesson.html#sort", "page": 87,
    "label": "طرق العرض والترتيب"
   }
  },
@@ -366,7 +366,7 @@ const CH4_POOL = [
   "answer": false,
   "explanation": "خطأ — <b>المجلدات أولاً</b> ثم الملفات، والعكس بالتنازلي.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#sort",
+   "url": "chapters/chapter-4-lesson.html#sort", "page": 88,
    "label": "طرق العرض والترتيب"
   }
  },
@@ -377,7 +377,7 @@ const CH4_POOL = [
   "answer": true,
   "explanation": "صح ✔️",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#sort",
+   "url": "chapters/chapter-4-lesson.html#sort", "page": 88,
    "label": "طرق العرض والترتيب"
   }
  },
@@ -392,7 +392,7 @@ const CH4_POOL = [
   "answerIndex": 1,
   "explanation": "تصاعدي: أرقام ← إنكليزي ← عربي.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#sort",
+   "url": "chapters/chapter-4-lesson.html#sort", "page": 88,
    "label": "طرق العرض والترتيب"
   }
  },
@@ -408,7 +408,7 @@ const CH4_POOL = [
   "answerIndex": 0,
   "explanation": "تنازلي: عربي ← إنكليزي ← أرقام (عكس التصاعدي).",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#sort",
+   "url": "chapters/chapter-4-lesson.html#sort", "page": 88,
    "label": "طرق العرض والترتيب"
   }
  },
@@ -419,7 +419,7 @@ const CH4_POOL = [
   "answer": false,
   "explanation": "خطأ — بالتصاعدي بتجي <b>المرقّمة أولاً</b> ثم الإنكليزية ثم العربية.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#sort",
+   "url": "chapters/chapter-4-lesson.html#sort", "page": 88,
    "label": "طرق العرض والترتيب"
   }
  },
@@ -436,7 +436,7 @@ const CH4_POOL = [
   "answerIndex": 3,
   "explanation": "كلها طرق عرض.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#sort",
+   "url": "chapters/chapter-4-lesson.html#sort", "page": 87,
    "label": "طرق العرض والترتيب"
   }
  },
@@ -453,7 +453,7 @@ const CH4_POOL = [
   "answerIndex": 3,
   "explanation": "زر يمين ← Sort by.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#sort",
+   "url": "chapters/chapter-4-lesson.html#sort", "page": 88,
    "label": "طرق العرض والترتيب"
   }
  },
@@ -464,7 +464,7 @@ const CH4_POOL = [
   "answer": true,
   "explanation": "صح ✔️ — وبيقلل وقت إرسال الملفات كمرفقات بالبريد.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#search",
+   "url": "chapters/chapter-4-lesson.html#search", "page": 90,
    "label": "البحث وضغط الملفات"
   }
  },
@@ -481,7 +481,7 @@ const CH4_POOL = [
   "answerIndex": 2,
   "explanation": "This PC كامل الحاسوب، Current Folder الحالي بس، All subfolders الحالي + الفرعية.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#search",
+   "url": "chapters/chapter-4-lesson.html#search", "page": 89,
    "label": "البحث وضغط الملفات"
   }
  },
@@ -498,7 +498,7 @@ const CH4_POOL = [
   "answerIndex": 1,
   "explanation": "Compressed (zipped) folder.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#search",
+   "url": "chapters/chapter-4-lesson.html#search", "page": 91,
    "label": "البحث وضغط الملفات"
   }
  },
@@ -515,7 +515,7 @@ const CH4_POOL = [
   "answerIndex": 0,
   "explanation": "Extract files ثم نحدد المسار ← OK.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#search",
+   "url": "chapters/chapter-4-lesson.html#search", "page": 91,
    "label": "البحث وضغط الملفات"
   }
  },
@@ -530,7 +530,7 @@ const CH4_POOL = [
   ],
   "explanation": "WinRAR مثال بالمقرر.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#search",
+   "url": "chapters/chapter-4-lesson.html#search", "page": 91,
    "label": "البحث وضغط الملفات"
   }
  },
@@ -540,7 +540,7 @@ const CH4_POOL = [
   "explanation": "صح: المجلدات وسيلة لتنظيم الملفات.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#intro",
+   "url": "chapters/chapter-4-lesson.html#intro", "page": 70,
    "label": "الملفات والمجلدات"
   }
  },
@@ -550,7 +550,7 @@ const CH4_POOL = [
   "explanation": "خطأ: البيانات بتتخزن فعلياً بالملفات، والمجلد وعاء لتنظيم الملفات.",
   "answer": false,
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#intro",
+   "url": "chapters/chapter-4-lesson.html#intro", "page": 70,
    "label": "الملفات والمجلدات"
   }
  },
@@ -560,7 +560,7 @@ const CH4_POOL = [
   "explanation": "صح: Shift + Delete بيحذف نهائياً بدون ما يمر على سلة المحذوفات.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#delete",
+   "url": "chapters/chapter-4-lesson.html#delete", "page": 84,
    "label": "الحذف والاستعادة"
   }
  },
@@ -575,7 +575,7 @@ const CH4_POOL = [
   ],
   "answerIndex": 2,
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#copymove",
+   "url": "chapters/chapter-4-lesson.html#copymove", "page": 79,
    "label": "النسخ والنقل"
   }
  },
@@ -591,7 +591,7 @@ const CH4_POOL = [
   ],
   "answerIndex": 3,
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#delete",
+   "url": "chapters/chapter-4-lesson.html#delete", "page": 84,
    "label": "الحذف والاستعادة"
   }
  },
@@ -607,7 +607,7 @@ const CH4_POOL = [
   ],
   "answerIndex": 3,
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#search",
+   "url": "chapters/chapter-4-lesson.html#search", "page": 90,
    "label": "البحث وضغط الملفات"
   }
  }

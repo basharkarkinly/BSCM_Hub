@@ -13,7 +13,7 @@ const CH6_POOL = [
   "answerIndex": 2,
   "explanation": "اللي بيستلم السند (الدائن) عندو <b>ورقة قبض</b>.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#parties",
+   "url": "chapters/chapter-6-lesson.html#parties", "page": 379,
    "label": "أطراف الكمبيالة والسند"
   }
  },
@@ -31,7 +31,7 @@ const CH6_POOL = [
   "answerIndex": 3,
   "explanation": "<b>المسحوب عليه</b> (المدين).",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#parties",
+   "url": "chapters/chapter-6-lesson.html#parties", "page": 378,
    "label": "أطراف الكمبيالة والسند"
   }
  },
@@ -49,7 +49,7 @@ const CH6_POOL = [
   "answerIndex": 0,
   "explanation": "150,000 × 10% × 90/360 = <b>3,750</b>.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#maturity",
+   "url": "chapters/chapter-6-lesson.html#maturity", "page": 411,
    "label": "تاريخ الاستحقاق والفائدة"
   }
  },
@@ -66,7 +66,7 @@ const CH6_POOL = [
   "answerIndex": 3,
   "explanation": "<b>القيمة المستحقة</b>.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#maturity",
+   "url": "chapters/chapter-6-lesson.html#maturity", "page": 405,
    "label": "تاريخ الاستحقاق والفائدة"
   }
  },
@@ -83,7 +83,7 @@ const CH6_POOL = [
   "answerIndex": 1,
   "explanation": "الفائدة = 70 (إيراد اتحقق). الزبون مدين 7,070.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#dishonor",
+   "url": "chapters/chapter-6-lesson.html#dishonor", "page": 416,
    "label": "رفض السداد"
   }
  },
@@ -100,7 +100,7 @@ const CH6_POOL = [
   "answerIndex": 0,
   "explanation": "<b>بالقيمة الاسمية</b>.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#maturity",
+   "url": "chapters/chapter-6-lesson.html#maturity", "page": 416,
    "label": "تاريخ الاستحقاق والفائدة"
   }
  },
@@ -117,7 +117,7 @@ const CH6_POOL = [
   "answerIndex": 2,
   "explanation": "17 (نيسان) + 31 (أيار) + 30 (حزيران) = 78 ← الباقي 12 ← <b>12 تموز</b>.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#maturity",
+   "url": "chapters/chapter-6-lesson.html#maturity", "page": 421,
    "label": "تاريخ الاستحقاق والفائدة"
   }
  },
@@ -134,7 +134,7 @@ const CH6_POOL = [
   "answerIndex": 0,
   "explanation": "6,000 × 8% × 240/360 = <b>320</b>.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#maturity",
+   "url": "chapters/chapter-6-lesson.html#maturity", "page": 407,
    "label": "تاريخ الاستحقاق والفائدة"
   }
  },
@@ -151,7 +151,7 @@ const CH6_POOL = [
   "answerIndex": 3,
   "explanation": "منسجّلها <b>بالقيمة الاسمية</b>، والفائدة لسا ما تحققت.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#entries",
+   "url": "chapters/chapter-6-lesson.html#entries", "page": 417,
    "label": "قيود أوراق القبض والدفع"
   }
  },
@@ -168,7 +168,7 @@ const CH6_POOL = [
   "answerIndex": 1,
   "explanation": "شهر ونص (45 يوم): 30,000 × 10% × 45/360 = <b>375</b>.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#accrued-interest",
+   "url": "chapters/chapter-6-lesson.html#accrued-interest", "page": 417,
    "label": "الفائدة المستحقة آخر السنة"
   }
  },
@@ -185,7 +185,7 @@ const CH6_POOL = [
   "answerIndex": 1,
   "explanation": "من ح/ الفائدة المستحقة القبض إلى ح/ إيراد الفائدة.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#accrued-interest",
+   "url": "chapters/chapter-6-lesson.html#accrued-interest", "page": 418,
    "label": "الفائدة المستحقة آخر السنة"
   }
  },
@@ -202,7 +202,7 @@ const CH6_POOL = [
   "answerIndex": 3,
   "explanation": "بالسند الأذني <b>المدين هو الساحب</b> (هو اللي كتبو وتعهد)، والشركة هي المستفيد. ⚠️ مفتاح الكتاب كاتب (ب)، بس هاد بيعارض تعريف الكتاب للسند الأذني صفحة 373؛ اعتمدنا التعريف.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#parties",
+   "url": "chapters/chapter-6-lesson.html#parties", "page": 418,
    "label": "أطراف الكمبيالة والسند"
   }
  },
@@ -219,7 +219,7 @@ const CH6_POOL = [
   "answerIndex": 0,
   "explanation": "17 + 31 + 31 = 79 ← الباقي 11 ← <b>11/9</b>.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#maturity",
+   "url": "chapters/chapter-6-lesson.html#maturity", "page": 418,
    "label": "تاريخ الاستحقاق والفائدة"
   }
  },
@@ -236,7 +236,7 @@ const CH6_POOL = [
   "answerIndex": 1,
   "explanation": "1,500 × 15% × 4/12 = <b>75</b>.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#maturity",
+   "url": "chapters/chapter-6-lesson.html#maturity", "page": 419,
    "label": "تاريخ الاستحقاق والفائدة"
   }
  },
@@ -253,7 +253,7 @@ const CH6_POOL = [
   "answerIndex": 0,
   "explanation": "المدينين مدين بالمبلغ + الفائدة.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#dishonor",
+   "url": "chapters/chapter-6-lesson.html#dishonor", "page": 419,
    "label": "رفض السداد"
   }
  },
@@ -270,7 +270,7 @@ const CH6_POOL = [
   "answerIndex": 0,
   "explanation": "باقي شهرين للاستحقاق: 10,000 × 12% × 2/12 = 200 ← <b>9,800</b>.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#discount",
+   "url": "chapters/chapter-6-lesson.html#discount", "page": 419,
    "label": "خصم الكمبيالة"
   }
  },
@@ -287,7 +287,7 @@ const CH6_POOL = [
   "answerIndex": 3,
   "explanation": "الاسمية = المبلغ المكتوب <b>7,000</b> (7,140 هي المستحقة).",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#maturity",
+   "url": "chapters/chapter-6-lesson.html#maturity", "page": 420,
    "label": "تاريخ الاستحقاق والفائدة"
   }
  },
@@ -304,7 +304,7 @@ const CH6_POOL = [
   "answerIndex": 2,
   "explanation": "الفائدة = 9,000 × 10% × 4/12 = 300 ← <b>9,300</b>. (إجا بالدورات.)",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#maturity",
+   "url": "chapters/chapter-6-lesson.html#maturity", "page": 420,
    "label": "تاريخ الاستحقاق والفائدة"
   }
  },
@@ -321,7 +321,7 @@ const CH6_POOL = [
   "answerIndex": 1,
   "explanation": "16 + 31 + 31 = 78 ← الباقي 12 ← <b>12/9</b>.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#maturity",
+   "url": "chapters/chapter-6-lesson.html#maturity", "page": 420,
    "label": "تاريخ الاستحقاق والفائدة"
   }
  },
@@ -338,7 +338,7 @@ const CH6_POOL = [
   "answerIndex": 1,
   "explanation": "5,000 × 10% = <b>500</b>.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#maturity",
+   "url": "chapters/chapter-6-lesson.html#maturity", "page": 421,
    "label": "تاريخ الاستحقاق والفائدة"
   }
  },
@@ -355,7 +355,7 @@ const CH6_POOL = [
   "answerIndex": 1,
   "explanation": "17 + 31 = 48 ← الباقي 12 ← <b>12/8</b>.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#maturity",
+   "url": "chapters/chapter-6-lesson.html#maturity", "page": 421,
    "label": "تاريخ الاستحقاق والفائدة"
   }
  },
@@ -372,7 +372,7 @@ const CH6_POOL = [
   "answerIndex": 3,
   "explanation": "الفائدة = 90,000 × 10% × 60/360 = 1,500 ← <b>91,500</b>.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#maturity",
+   "url": "chapters/chapter-6-lesson.html#maturity", "page": 421,
    "label": "تاريخ الاستحقاق والفائدة"
   }
  },
@@ -389,7 +389,7 @@ const CH6_POOL = [
   "answerIndex": 1,
   "explanation": "الاستحقاق 1/4 ← باقي شهرين: 50,000 × 9% × 2/12 = 750 ← <b>49,250</b>.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#discount",
+   "url": "chapters/chapter-6-lesson.html#discount", "page": 422,
    "label": "خصم الكمبيالة"
   }
  },
@@ -406,7 +406,7 @@ const CH6_POOL = [
   "answerIndex": 2,
   "explanation": "50,000 − 500 = <b>49,500</b>.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#dealing",
+   "url": "chapters/chapter-6-lesson.html#dealing", "page": 422,
    "label": "طرق التصرف بورقة القبض"
   }
  },
@@ -423,7 +423,7 @@ const CH6_POOL = [
   "answerIndex": 0,
   "explanation": "حسب مفتاح الكتاب (أ).",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#renewal",
+   "url": "chapters/chapter-6-lesson.html#renewal", "page": 423,
    "label": "تجديد الكمبيالة"
   }
  },
@@ -440,7 +440,7 @@ const CH6_POOL = [
   "answerIndex": 0,
   "explanation": "60,000 + 300 = <b>60,300</b>.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#dishonor",
+   "url": "chapters/chapter-6-lesson.html#dishonor", "page": 423,
    "label": "رفض السداد"
   }
  },
@@ -457,7 +457,7 @@ const CH6_POOL = [
   "answerIndex": 0,
   "explanation": "50,000 × 9% × 2/12 = 750 + 200 = 950 ← <b>50,950</b>.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#renewal",
+   "url": "chapters/chapter-6-lesson.html#renewal", "page": 423,
    "label": "تجديد الكمبيالة"
   }
  },
@@ -474,7 +474,7 @@ const CH6_POOL = [
   "answerIndex": 0,
   "explanation": "الدين نقص (مدين) والورقة طلعت (دائن).",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#entries",
+   "url": "chapters/chapter-6-lesson.html#entries", "page": 381,
    "label": "قيود أوراق القبض والدفع"
   }
  },
@@ -491,7 +491,7 @@ const CH6_POOL = [
   "answerIndex": 3,
   "explanation": "المشتري مدين ← <b>أوراق دفع</b>.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#entries",
+   "url": "chapters/chapter-6-lesson.html#entries", "page": 375,
    "label": "قيود أوراق القبض والدفع"
   }
  },
@@ -508,7 +508,7 @@ const CH6_POOL = [
   "answerIndex": 0,
   "explanation": "البائع دائن ← <b>أوراق قبض</b>.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#entries",
+   "url": "chapters/chapter-6-lesson.html#entries", "page": 379,
    "label": "قيود أوراق القبض والدفع"
   }
  },
@@ -525,7 +525,7 @@ const CH6_POOL = [
   "answerIndex": 2,
   "explanation": "الأوراق <b>التجارية</b> = كمبيالات وسندات أذنية. (الأسهم والسندات المشتراة أوراق <b>مالية</b>.)",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#credit-tools",
+   "url": "chapters/chapter-6-lesson.html#credit-tools", "page": 378,
    "label": "الكمبيالة والسند الأذني"
   }
  },
@@ -536,7 +536,7 @@ const CH6_POOL = [
   "answer": true,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#credit-tools",
+   "url": "chapters/chapter-6-lesson.html#credit-tools", "page": 369,
    "label": "الكمبيالة والسند الأذني"
   }
  },
@@ -547,7 +547,7 @@ const CH6_POOL = [
   "answer": false,
   "explanation": "خطأ، ما بيحتاج قبول لأن الساحب نفسو بيتعهد.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#credit-tools",
+   "url": "chapters/chapter-6-lesson.html#credit-tools", "page": 375,
    "label": "الكمبيالة والسند الأذني"
   }
  },
@@ -558,7 +558,7 @@ const CH6_POOL = [
   "answer": true,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#credit-tools",
+   "url": "chapters/chapter-6-lesson.html#credit-tools", "page": 372,
    "label": "الكمبيالة والسند الأذني"
   }
  },
@@ -569,7 +569,7 @@ const CH6_POOL = [
   "answer": true,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#compare",
+   "url": "chapters/chapter-6-lesson.html#compare", "page": 375,
    "label": "الفرق بين الكمبيالة والسند وفوائدها"
   }
  },
@@ -580,7 +580,7 @@ const CH6_POOL = [
   "answer": true,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#compare",
+   "url": "chapters/chapter-6-lesson.html#compare", "page": 375,
    "label": "الفرق بين الكمبيالة والسند وفوائدها"
   }
  },
@@ -591,7 +591,7 @@ const CH6_POOL = [
   "answer": false,
   "explanation": "خطأ، العكس: أوراق القبض أصول وأوراق الدفع خصوم.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#qn-6-36",
+   "url": "chapters/chapter-6-lesson.html#qn-6-36", "page": 379,
    "label": "أطراف الكمبيالة والسند"
   }
  },
@@ -602,7 +602,7 @@ const CH6_POOL = [
   "answer": true,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#parties",
+   "url": "chapters/chapter-6-lesson.html#parties", "page": 372,
    "label": "أطراف الكمبيالة والسند"
   }
  },
@@ -613,7 +613,7 @@ const CH6_POOL = [
   "answer": true,
   "explanation": "صح، الملكية صارت للمصرف.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#discount",
+   "url": "chapters/chapter-6-lesson.html#discount", "page": 381,
    "label": "خصم الكمبيالة"
   }
  },
@@ -624,7 +624,7 @@ const CH6_POOL = [
   "answer": false,
   "explanation": "خطأ، الخصم والتظهير لأوراق <b>القبض</b> بس.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#entries",
+   "url": "chapters/chapter-6-lesson.html#entries", "page": 366,
    "label": "قيود أوراق القبض والدفع"
   }
  },
@@ -635,7 +635,7 @@ const CH6_POOL = [
   "answer": true,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#dealing",
+   "url": "chapters/chapter-6-lesson.html#dealing", "page": 377,
    "label": "طرق التصرف بورقة القبض"
   }
  },
@@ -646,7 +646,7 @@ const CH6_POOL = [
   "answer": true,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#renewal",
+   "url": "chapters/chapter-6-lesson.html#renewal", "page": 378,
    "label": "تجديد الكمبيالة"
   }
  },
@@ -657,7 +657,7 @@ const CH6_POOL = [
   "answer": true,
   "explanation": "صح، ومن فوايدها كمان سهولة التحويل بالتظهير.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#compare",
+   "url": "chapters/chapter-6-lesson.html#compare", "page": 376,
    "label": "الفرق بين الكمبيالة والسند وفوائدها"
   }
  },
@@ -674,7 +674,7 @@ const CH6_POOL = [
   "answerIndex": 0,
   "explanation": "لسا ما انحصّلت؛ صارت «برسم التحصيل».",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#entries",
+   "url": "chapters/chapter-6-lesson.html#entries", "page": 380,
    "label": "قيود أوراق القبض والدفع"
   }
  },
@@ -691,7 +691,7 @@ const CH6_POOL = [
   "answerIndex": 0,
   "explanation": "الدين المفتوح صار ورقة دفع.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#entries",
+   "url": "chapters/chapter-6-lesson.html#entries", "page": 396,
    "label": "قيود أوراق القبض والدفع"
   }
  },
@@ -708,7 +708,7 @@ const CH6_POOL = [
   "answerIndex": 0,
   "explanation": "20,000 × 12% × 3/12 = <b>600</b>.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#discount",
+   "url": "chapters/chapter-6-lesson.html#discount", "page": 422,
    "label": "خصم الكمبيالة"
   }
  },
@@ -725,7 +725,7 @@ const CH6_POOL = [
   "answerIndex": 0,
   "explanation": "10,000 × 6% × 1/12 = 50 ← <b>9,950</b>.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#retire",
+   "url": "chapters/chapter-6-lesson.html#retire", "page": 402,
    "label": "إنهاء الكمبيالة"
   }
  },
@@ -740,7 +740,7 @@ const CH6_POOL = [
   ],
   "explanation": "<b>التظهير</b>.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#dealing",
+   "url": "chapters/chapter-6-lesson.html#dealing", "page": 378,
    "label": "طرق التصرف بورقة القبض"
   }
  }

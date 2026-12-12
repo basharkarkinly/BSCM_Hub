@@ -6,7 +6,7 @@ const CH1_POOL = [
   "answer": false,
   "explanation": "هاد وصف <b>التعليم التقليدي</b>.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#traditional",
+   "url": "chapters/chapter-1-lesson.html#traditional", "page": 8,
    "label": "التعليم التقليدي"
   }
  },
@@ -16,7 +16,7 @@ const CH1_POOL = [
   "answer": true,
   "explanation": "صح، وبتعطيهم حس جماعي حتى لو متباعدين.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#el-cons",
+   "url": "chapters/chapter-1-lesson.html#el-cons", "page": 12,
    "label": "سلبيات التعلم الإلكتروني"
   }
  },
@@ -26,7 +26,7 @@ const CH1_POOL = [
   "answer": false,
   "explanation": "هاد وصف <b>المتزامن</b>. غير المتزامن بلا زمان محدد.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#el-types",
+   "url": "chapters/chapter-1-lesson.html#el-types", "page": 9,
    "label": "نوعا التعلم الإلكتروني"
   }
  },
@@ -36,7 +36,7 @@ const CH1_POOL = [
   "answer": true,
   "explanation": "لهيك التعلم الإلكتروني <b>بيراعي الفروق الفردية</b>.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#el-pros",
+   "url": "chapters/chapter-1-lesson.html#el-pros", "page": 10,
    "label": "ميزات التعلم الإلكتروني"
   }
  },
@@ -52,7 +52,7 @@ const CH1_POOL = [
   "answerIndex": 2,
   "explanation": "الحاسوب والإنترنت احتياجات <b>التعلم الإلكتروني</b>.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#traditional",
+   "url": "chapters/chapter-1-lesson.html#traditional", "page": 8,
    "label": "التعليم التقليدي"
   }
  },
@@ -68,7 +68,7 @@ const CH1_POOL = [
   "answerIndex": 0,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#elearning",
+   "url": "chapters/chapter-1-lesson.html#elearning", "page": 9,
    "label": "التعلم الإلكتروني"
   }
  },
@@ -84,7 +84,7 @@ const CH1_POOL = [
   "answerIndex": 3,
   "explanation": "كلهن، ومعهن PDF.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#el-pros",
+   "url": "chapters/chapter-1-lesson.html#el-pros", "page": 11,
    "label": "ميزات التعلم الإلكتروني"
   }
  },
@@ -95,7 +95,7 @@ const CH1_POOL = [
   "answerIndex": 3,
   "explanation": "أكثر متعة وبيحرّض التعلم الذاتي. المحدودية بالزمان والمكان من عيوب التقليدي، والإلكتروني أقل كلفة مو أكتر.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#el-pros",
+   "url": "chapters/chapter-1-lesson.html#el-pros", "page": 11,
    "label": "ميزات التعلم الإلكتروني"
   }
  },
@@ -111,7 +111,7 @@ const CH1_POOL = [
   "answerIndex": 3,
   "explanation": "التلاتة.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#el-cons",
+   "url": "chapters/chapter-1-lesson.html#el-cons", "page": 12,
    "label": "سلبيات التعلم الإلكتروني"
   }
  },
@@ -127,7 +127,7 @@ const CH1_POOL = [
   "answerIndex": 1,
   "explanation": "<b>غير المتزامن</b>.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#el-types",
+   "url": "chapters/chapter-1-lesson.html#el-types", "page": 9,
    "label": "نوعا التعلم الإلكتروني"
   }
  },
@@ -138,7 +138,7 @@ const CH1_POOL = [
   "answer": false,
   "explanation": "اعتمدت على <b>الحضور الجسدي</b>.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#traditional",
+   "url": "chapters/chapter-1-lesson.html#traditional", "page": 8,
    "label": "التعليم التقليدي"
   }
  },
@@ -155,7 +155,7 @@ const CH1_POOL = [
   "answerIndex": 3,
   "explanation": "الخيارين الأولين <b>معوقات المختلط</b>، والتالت <b>ميزة</b> للمختلط.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#traditional",
+   "url": "chapters/chapter-1-lesson.html#traditional", "page": 8,
    "label": "التعليم التقليدي"
   }
  },
@@ -172,7 +172,7 @@ const CH1_POOL = [
   "answerIndex": 3,
   "explanation": "كلهن.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#successful",
+   "url": "chapters/chapter-1-lesson.html#successful", "page": 22,
    "label": "خصائص المتعلمين الناجحين"
   }
  },
@@ -183,7 +183,7 @@ const CH1_POOL = [
   "answer": false,
   "explanation": "التعلم الإلكتروني <b>غير مقيّد</b> بالزمان.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#compare",
+   "url": "chapters/chapter-1-lesson.html#compare", "page": 22,
    "label": "مقارنة بين أنواع التعلم"
   }
  },
@@ -195,7 +195,7 @@ const CH1_POOL = [
   "answerIndex": 1,
   "explanation": "العزلة وتأمين الاحتياجات والمشاكل الصحية من سلبيات الإلكتروني. عدم تقبّل المتعلم من <b>معوقات المختلط</b>، والتقيّد بالزمان والمكان من عيوب التقليدي.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#el-cons",
+   "url": "chapters/chapter-1-lesson.html#el-cons", "page": 12,
    "label": "سلبيات التعلم الإلكتروني"
   }
  },
@@ -212,7 +212,7 @@ const CH1_POOL = [
   "answerIndex": 1,
   "explanation": "<b>البريد الإلكتروني</b>.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#el-types",
+   "url": "chapters/chapter-1-lesson.html#el-types", "page": 9,
    "label": "نوعا التعلم الإلكتروني"
   }
  },
@@ -229,7 +229,7 @@ const CH1_POOL = [
   "answerIndex": 3,
   "explanation": "كلهن.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#el-pros",
+   "url": "chapters/chapter-1-lesson.html#el-pros", "page": 10,
    "label": "ميزات التعلم الإلكتروني"
   }
  },
@@ -240,7 +240,7 @@ const CH1_POOL = [
   "answer": false,
   "explanation": "بيتم عن طريق <b>الحصول على رأي الطالب المباشر</b> بالعملية التعليمية والمحتوى.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#future",
+   "url": "chapters/chapter-1-lesson.html#future", "page": 26,
    "label": "مستقبل وتوجهات التعلم الإلكتروني"
   }
  },
@@ -251,7 +251,7 @@ const CH1_POOL = [
   "answer": false,
   "explanation": "سهولة التحديث للـ<b>إلكتروني</b>. التقليدي ثابت لسنين.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#compare",
+   "url": "chapters/chapter-1-lesson.html#compare", "page": 19,
    "label": "مقارنة بين أنواع التعلم"
   }
  },
@@ -262,7 +262,7 @@ const CH1_POOL = [
   "answer": false,
   "explanation": "هاد <b>Gamification</b>. الميكروي = خطوات صغيرة.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#future",
+   "url": "chapters/chapter-1-lesson.html#future", "page": 25,
    "label": "مستقبل وتوجهات التعلم الإلكتروني"
   }
  },
@@ -274,7 +274,7 @@ const CH1_POOL = [
   "answerIndex": 2,
   "explanation": "نوعا التعلم الإلكتروني: المتزامن وغير المتزامن.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#el-types",
+   "url": "chapters/chapter-1-lesson.html#el-types", "page": 9,
    "label": "نوعا التعلم الإلكتروني"
   }
  },
@@ -285,7 +285,7 @@ const CH1_POOL = [
   "answer": false,
   "explanation": "نفس الزمان = <b>المتزامن</b>.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#el-types",
+   "url": "chapters/chapter-1-lesson.html#el-types", "page": 9,
    "label": "نوعا التعلم الإلكتروني"
   }
  },
@@ -302,7 +302,7 @@ const CH1_POOL = [
   "answerIndex": 1,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#evolution",
+   "url": "chapters/chapter-1-lesson.html#evolution", "page": 14,
    "label": "تطور مفهوم التعلم الإلكتروني"
   }
  },
@@ -319,7 +319,7 @@ const CH1_POOL = [
   "answerIndex": 2,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#evolution",
+   "url": "chapters/chapter-1-lesson.html#evolution", "page": 14,
    "label": "تطور مفهوم التعلم الإلكتروني"
   }
  },
@@ -336,7 +336,7 @@ const CH1_POOL = [
   "answerIndex": 3,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#evolution",
+   "url": "chapters/chapter-1-lesson.html#evolution", "page": 14,
    "label": "تطور مفهوم التعلم الإلكتروني"
   }
  },
@@ -353,7 +353,7 @@ const CH1_POOL = [
   "answerIndex": 0,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#evolution",
+   "url": "chapters/chapter-1-lesson.html#evolution", "page": 14,
    "label": "تطور مفهوم التعلم الإلكتروني"
   }
  },
@@ -370,7 +370,7 @@ const CH1_POOL = [
   "answerIndex": 0,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#evolution",
+   "url": "chapters/chapter-1-lesson.html#evolution", "page": 15,
    "label": "تطور مفهوم التعلم الإلكتروني"
   }
  },
@@ -381,7 +381,7 @@ const CH1_POOL = [
   "answer": true,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#blended",
+   "url": "chapters/chapter-1-lesson.html#blended", "page": 16,
    "label": "التعلم المختلط"
   }
  },
@@ -398,7 +398,7 @@ const CH1_POOL = [
   "answerIndex": 0,
   "explanation": "الباقي من خصائص الإلكتروني.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#compare",
+   "url": "chapters/chapter-1-lesson.html#compare", "page": 19,
    "label": "مقارنة بين أنواع التعلم"
   }
  },
@@ -415,7 +415,7 @@ const CH1_POOL = [
   "answerIndex": 3,
   "explanation": "كلهن.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#compare",
+   "url": "chapters/chapter-1-lesson.html#compare", "page": 22,
    "label": "مقارنة بين أنواع التعلم"
   }
  },
@@ -426,7 +426,7 @@ const CH1_POOL = [
   "answer": false,
   "explanation": "هاد تعريف <b>التدريب</b>.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#learning-training",
+   "url": "chapters/chapter-1-lesson.html#learning-training", "page": 23,
    "label": "التعلم مقابل التدريب"
   }
  },
@@ -443,7 +443,7 @@ const CH1_POOL = [
   "answerIndex": 0,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#future",
+   "url": "chapters/chapter-1-lesson.html#future", "page": 25,
    "label": "مستقبل وتوجهات التعلم الإلكتروني"
   }
  },
@@ -460,7 +460,7 @@ const CH1_POOL = [
   "answerIndex": 3,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#future",
+   "url": "chapters/chapter-1-lesson.html#future", "page": 26,
    "label": "مستقبل وتوجهات التعلم الإلكتروني"
   }
  },
@@ -477,7 +477,7 @@ const CH1_POOL = [
   "answerIndex": 1,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#future",
+   "url": "chapters/chapter-1-lesson.html#future", "page": 25,
    "label": "مستقبل وتوجهات التعلم الإلكتروني"
   }
  },
@@ -494,7 +494,7 @@ const CH1_POOL = [
   "answerIndex": 2,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#future",
+   "url": "chapters/chapter-1-lesson.html#future", "page": 26,
    "label": "مستقبل وتوجهات التعلم الإلكتروني"
   }
  },
@@ -511,7 +511,7 @@ const CH1_POOL = [
   "answerIndex": 0,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#traditional",
+   "url": "chapters/chapter-1-lesson.html#traditional", "page": 8,
    "label": "التعليم التقليدي"
   }
  },
@@ -522,7 +522,7 @@ const CH1_POOL = [
   "answer": true,
   "explanation": "وهاد سبب <b>نفور</b> الطالب.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#traditional",
+   "url": "chapters/chapter-1-lesson.html#traditional", "page": 8,
    "label": "التعليم التقليدي"
   }
  },
@@ -533,7 +533,7 @@ const CH1_POOL = [
   "answer": false,
   "explanation": "بالعكس: من <b>مغلقة</b> لـ<b>مفتوحة ومرنة</b> وغنية بالمصادر.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#elearning",
+   "url": "chapters/chapter-1-lesson.html#elearning", "page": 9,
    "label": "التعلم الإلكتروني"
   }
  },
@@ -550,7 +550,7 @@ const CH1_POOL = [
   "answerIndex": 0,
   "explanation": "متل محاضرات الجامعة الافتراضية السورية.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#el-types",
+   "url": "chapters/chapter-1-lesson.html#el-types", "page": 9,
    "label": "نوعا التعلم الإلكتروني"
   }
  },
@@ -567,7 +567,7 @@ const CH1_POOL = [
   "answerIndex": 0,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#el-types",
+   "url": "chapters/chapter-1-lesson.html#el-types", "page": 9,
    "label": "نوعا التعلم الإلكتروني"
   }
  },
@@ -584,7 +584,7 @@ const CH1_POOL = [
   "answerIndex": 0,
   "explanation": "ومعها البريد الإلكتروني والبريد الصوتي ومجموعات النقاش.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#el-types",
+   "url": "chapters/chapter-1-lesson.html#el-types", "page": 9,
    "label": "نوعا التعلم الإلكتروني"
   }
  },
@@ -601,7 +601,7 @@ const CH1_POOL = [
   ],
   "explanation": "من مصادر المعلومات بالتعلم الإلكتروني.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#el-pros",
+   "url": "chapters/chapter-1-lesson.html#el-pros", "page": 10,
    "label": "ميزات التعلم الإلكتروني"
   }
  },
@@ -612,7 +612,7 @@ const CH1_POOL = [
   "answer": true,
   "explanation": "ويصير المتعلم <b>شريك</b>.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#el-pros",
+   "url": "chapters/chapter-1-lesson.html#el-pros", "page": 10,
    "label": "ميزات التعلم الإلكتروني"
   }
  },
@@ -623,7 +623,7 @@ const CH1_POOL = [
   "answer": false,
   "explanation": "بالعكس، بيسمحلو لأنو بيتغلّب على عوائق المكان والزمان.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#el-pros",
+   "url": "chapters/chapter-1-lesson.html#el-pros", "page": 10,
    "label": "ميزات التعلم الإلكتروني"
   }
  },
@@ -640,7 +640,7 @@ const CH1_POOL = [
   "answerIndex": 0,
   "explanation": "من ميزة <b>الاستغلال الأمثل للموارد</b>.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#el-pros",
+   "url": "chapters/chapter-1-lesson.html#el-pros", "page": 11,
    "label": "ميزات التعلم الإلكتروني"
   }
  },
@@ -657,7 +657,7 @@ const CH1_POOL = [
   "answerIndex": 3,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#el-cons",
+   "url": "chapters/chapter-1-lesson.html#el-cons", "page": 12,
    "label": "سلبيات التعلم الإلكتروني"
   }
  },
@@ -668,7 +668,7 @@ const CH1_POOL = [
   "answer": false,
   "explanation": "لازم <b>تدريب وتأهيل المعلمين</b>.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#el-cons",
+   "url": "chapters/chapter-1-lesson.html#el-cons", "page": 12,
    "label": "سلبيات التعلم الإلكتروني"
   }
  },
@@ -679,7 +679,7 @@ const CH1_POOL = [
   "answer": true,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#el-cons",
+   "url": "chapters/chapter-1-lesson.html#el-cons", "page": 13,
    "label": "سلبيات التعلم الإلكتروني"
   }
  },
@@ -696,7 +696,7 @@ const CH1_POOL = [
   "answerIndex": 0,
   "explanation": "عن بعد ← الحاسب ← الإنترنت ← E-Learning ← 2.0.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#evolution",
+   "url": "chapters/chapter-1-lesson.html#evolution", "page": 14,
    "label": "تطور مفهوم التعلم الإلكتروني"
   }
  },
@@ -713,7 +713,7 @@ const CH1_POOL = [
   "answerIndex": 0,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#evolution",
+   "url": "chapters/chapter-1-lesson.html#evolution", "page": 14,
    "label": "تطور مفهوم التعلم الإلكتروني"
   }
  },
@@ -724,7 +724,7 @@ const CH1_POOL = [
   "answer": false,
   "explanation": "<b>بدون</b> ما يتطلب اتصال بشبكة.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#evolution",
+   "url": "chapters/chapter-1-lesson.html#evolution", "page": 14,
    "label": "تطور مفهوم التعلم الإلكتروني"
   }
  },
@@ -741,7 +741,7 @@ const CH1_POOL = [
   "answerIndex": 0,
   "explanation": "وبلّش منتصف التسعينات.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#evolution",
+   "url": "chapters/chapter-1-lesson.html#evolution", "page": 14,
    "label": "تطور مفهوم التعلم الإلكتروني"
   }
  },
@@ -758,7 +758,7 @@ const CH1_POOL = [
   "answerIndex": 0,
   "explanation": "من معهد تقنية المعلومات بمركز الأبحاث الوطني بكندا.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#evolution",
+   "url": "chapters/chapter-1-lesson.html#evolution", "page": 15,
    "label": "تطور مفهوم التعلم الإلكتروني"
   }
  },
@@ -775,7 +775,7 @@ const CH1_POOL = [
   "answerIndex": 3,
   "explanation": "ومعهن الشبكات الاجتماعية.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#evolution",
+   "url": "chapters/chapter-1-lesson.html#evolution", "page": 15,
    "label": "تطور مفهوم التعلم الإلكتروني"
   }
  },
@@ -786,7 +786,7 @@ const CH1_POOL = [
   "answer": true,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#evolution",
+   "url": "chapters/chapter-1-lesson.html#evolution", "page": 14,
    "label": "تطور مفهوم التعلم الإلكتروني"
   }
  },
@@ -797,7 +797,7 @@ const CH1_POOL = [
   "answer": false,
   "explanation": "<b>بدون التخلّي</b> عن الصف المعتاد.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#blended",
+   "url": "chapters/chapter-1-lesson.html#blended", "page": 15,
    "label": "التعلم المختلط"
   }
  },
@@ -814,7 +814,7 @@ const CH1_POOL = [
   "answerIndex": 3,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#blended",
+   "url": "chapters/chapter-1-lesson.html#blended", "page": 16,
    "label": "التعلم المختلط"
   }
  },
@@ -831,7 +831,7 @@ const CH1_POOL = [
   "answerIndex": 0,
   "explanation": "الباقي ميزات.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#blended",
+   "url": "chapters/chapter-1-lesson.html#blended", "page": 17,
    "label": "التعلم المختلط"
   }
  },
@@ -842,7 +842,7 @@ const CH1_POOL = [
   "answer": true,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#virtual",
+   "url": "chapters/chapter-1-lesson.html#virtual", "page": 17,
    "label": "التعلم الافتراضي"
   }
  },
@@ -853,7 +853,7 @@ const CH1_POOL = [
   "answer": false,
   "explanation": "هو <b>متعلم حقيقي</b> بس ببيئة إلكترونية.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#virtual",
+   "url": "chapters/chapter-1-lesson.html#virtual", "page": 17,
    "label": "التعلم الافتراضي"
   }
  },
@@ -864,7 +864,7 @@ const CH1_POOL = [
   "answer": false,
   "explanation": "ما بتحتاج صفوف بين جدران ولا قدوم للتسجيل.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#virtual",
+   "url": "chapters/chapter-1-lesson.html#virtual", "page": 18,
    "label": "التعلم الافتراضي"
   }
  },
@@ -875,7 +875,7 @@ const CH1_POOL = [
   "answer": true,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#virtual",
+   "url": "chapters/chapter-1-lesson.html#virtual", "page": 18,
    "label": "التعلم الافتراضي"
   }
  },
@@ -892,7 +892,7 @@ const CH1_POOL = [
   "answerIndex": 0,
   "explanation": "والإلكتروني ثقافة <b>رقمية</b> والطالب محورها.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#compare",
+   "url": "chapters/chapter-1-lesson.html#compare", "page": 19,
    "label": "مقارنة بين أنواع التعلم"
   }
  },
@@ -909,7 +909,7 @@ const CH1_POOL = [
   "answerIndex": 0,
   "explanation": "والإلكتروني غير مقيّد، والمختلط بعدد دروس.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#compare",
+   "url": "chapters/chapter-1-lesson.html#compare", "page": 22,
    "label": "مقارنة بين أنواع التعلم"
   }
  },
@@ -926,7 +926,7 @@ const CH1_POOL = [
   "answerIndex": 0,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#compare",
+   "url": "chapters/chapter-1-lesson.html#compare", "page": 22,
    "label": "مقارنة بين أنواع التعلم"
   }
  },
@@ -943,7 +943,7 @@ const CH1_POOL = [
   "answerIndex": 0,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#compare",
+   "url": "chapters/chapter-1-lesson.html#compare", "page": 22,
    "label": "مقارنة بين أنواع التعلم"
   }
  },
@@ -954,7 +954,7 @@ const CH1_POOL = [
   "answer": true,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#compare",
+   "url": "chapters/chapter-1-lesson.html#compare", "page": 21,
    "label": "مقارنة بين أنواع التعلم"
   }
  },
@@ -965,7 +965,7 @@ const CH1_POOL = [
   "answer": true,
   "explanation": "والتقليدي ما إلها دور واضح فيه.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#compare",
+   "url": "chapters/chapter-1-lesson.html#compare", "page": 19,
    "label": "مقارنة بين أنواع التعلم"
   }
  },
@@ -982,7 +982,7 @@ const CH1_POOL = [
   "answerIndex": 2,
   "explanation": "الناجح عندو <b>قدرة على العمل باستقلالية</b>.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#successful",
+   "url": "chapters/chapter-1-lesson.html#successful", "page": 23,
    "label": "خصائص المتعلمين الناجحين"
   }
  },
@@ -993,7 +993,7 @@ const CH1_POOL = [
   "answer": true,
   "explanation": "لهيك دور المدرّب مهم جداً.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#learning-training",
+   "url": "chapters/chapter-1-lesson.html#learning-training", "page": 23,
    "label": "التعلم مقابل التدريب"
   }
  },
@@ -1004,7 +1004,7 @@ const CH1_POOL = [
   "answer": false,
   "explanation": "الهدف تعليم المتدرب كيف تجري الأمور ليعملها بنفسو. وتغيير السلوك من خصائص <b>التعلم</b>.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#learning-training",
+   "url": "chapters/chapter-1-lesson.html#learning-training", "page": 24,
    "label": "التعلم مقابل التدريب"
   }
  },
@@ -1021,7 +1021,7 @@ const CH1_POOL = [
   "answerIndex": 0,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#future",
+   "url": "chapters/chapter-1-lesson.html#future", "page": 25,
    "label": "مستقبل وتوجهات التعلم الإلكتروني"
   }
  }

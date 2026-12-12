@@ -6,7 +6,7 @@ const CH12_POOL = [
   "answer": true,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#accreditation",
+   "url": "chapters/chapter-12-lesson.html#accreditation", "page": 228,
    "label": "مفهوم الاعتماد الأكاديمي"
   }
  },
@@ -16,7 +16,7 @@ const CH12_POOL = [
   "answer": true,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#set",
+   "url": "chapters/chapter-12-lesson.html#set", "page": 225,
    "label": "شروط الجودة واستبيان SET"
   }
  },
@@ -26,7 +26,7 @@ const CH12_POOL = [
   "answer": true,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#webometrics",
+   "url": "chapters/chapter-12-lesson.html#webometrics", "page": 229,
    "label": "تصنيف ويبوميتريكس"
   }
  },
@@ -43,7 +43,7 @@ const CH12_POOL = [
   "answerIndex": 3,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#quality",
+   "url": "chapters/chapter-12-lesson.html#quality", "page": 227,
    "label": "مفهوم الجودة في التعلم"
   }
  },
@@ -54,7 +54,7 @@ const CH12_POOL = [
   "answer": false,
   "explanation": "التأكد إنها <b>حققت</b> الحد الأدنى.",
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#accreditation",
+   "url": "chapters/chapter-12-lesson.html#accreditation", "page": 228,
    "label": "مفهوم الاعتماد الأكاديمي"
   }
  },
@@ -65,7 +65,7 @@ const CH12_POOL = [
   "answer": true,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#quality",
+   "url": "chapters/chapter-12-lesson.html#quality", "page": 227,
    "label": "مفهوم الجودة في التعلم"
   }
  },
@@ -76,7 +76,7 @@ const CH12_POOL = [
   "answer": true,
   "explanation": "تثقيلو 5%.",
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#webometrics",
+   "url": "chapters/chapter-12-lesson.html#webometrics", "page": 229,
    "label": "تصنيف ويبوميتريكس"
   }
  },
@@ -93,7 +93,7 @@ const CH12_POOL = [
   "answerIndex": 0,
   "explanation": "والتعلم = المخرجات.",
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#quality",
+   "url": "chapters/chapter-12-lesson.html#quality", "page": 227,
    "label": "مفهوم الجودة في التعلم"
   }
  },
@@ -104,7 +104,7 @@ const CH12_POOL = [
   "answer": true,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#quality",
+   "url": "chapters/chapter-12-lesson.html#quality", "page": 227,
    "label": "مفهوم الجودة في التعلم"
   }
  },
@@ -121,7 +121,7 @@ const CH12_POOL = [
   "answerIndex": 0,
   "explanation": "والتقويم إصلاح الخلل.",
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#quality",
+   "url": "chapters/chapter-12-lesson.html#quality", "page": 227,
    "label": "مفهوم الجودة في التعلم"
   }
  },
@@ -138,7 +138,7 @@ const CH12_POOL = [
   "answerIndex": 0,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#quality",
+   "url": "chapters/chapter-12-lesson.html#quality", "page": 227,
    "label": "مفهوم الجودة في التعلم"
   }
  },
@@ -155,7 +155,7 @@ const CH12_POOL = [
   "answerIndex": 0,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#accreditation",
+   "url": "chapters/chapter-12-lesson.html#accreditation", "page": 228,
    "label": "مفهوم الاعتماد الأكاديمي"
   }
  },
@@ -172,7 +172,7 @@ const CH12_POOL = [
   "answerIndex": 3,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#accreditation",
+   "url": "chapters/chapter-12-lesson.html#accreditation", "page": 228,
    "label": "مفهوم الاعتماد الأكاديمي"
   }
  },
@@ -189,7 +189,7 @@ const CH12_POOL = [
   "answerIndex": 3,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#ranking",
+   "url": "chapters/chapter-12-lesson.html#ranking", "page": 228,
    "label": "التصنيف العالمي للجامعات"
   }
  },
@@ -200,7 +200,7 @@ const CH12_POOL = [
   "answer": false,
   "explanation": "<b>تنازلياً</b>، ولكل معيار <b>وزن</b>.",
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#ranking",
+   "url": "chapters/chapter-12-lesson.html#ranking", "page": 228,
    "label": "التصنيف العالمي للجامعات"
   }
  },
@@ -211,7 +211,7 @@ const CH12_POOL = [
   "answer": true,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#webometrics",
+   "url": "chapters/chapter-12-lesson.html#webometrics", "page": 229,
    "label": "تصنيف ويبوميتريكس"
   }
  },
@@ -222,7 +222,7 @@ const CH12_POOL = [
   "answer": true,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#webometrics",
+   "url": "chapters/chapter-12-lesson.html#webometrics", "page": 229,
    "label": "تصنيف ويبوميتريكس"
   }
  },
@@ -239,7 +239,7 @@ const CH12_POOL = [
   "answerIndex": 0,
   "explanation": "50%.",
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#webometrics",
+   "url": "chapters/chapter-12-lesson.html#webometrics", "page": 229,
    "label": "تصنيف ويبوميتريكس"
   }
  },
@@ -256,7 +256,7 @@ const CH12_POOL = [
   "answerIndex": 0,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#webometrics",
+   "url": "chapters/chapter-12-lesson.html#webometrics", "page": 229,
    "label": "تصنيف ويبوميتريكس"
   }
  },
@@ -273,7 +273,7 @@ const CH12_POOL = [
   "answerIndex": 0,
   "explanation": "وتثقيلو 35%.",
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#webometrics",
+   "url": "chapters/chapter-12-lesson.html#webometrics", "page": 230,
    "label": "تصنيف ويبوميتريكس"
   }
  },
@@ -290,7 +290,7 @@ const CH12_POOL = [
   "answerIndex": 0,
   "explanation": "لتسعة باحثين بعد استثناء الأول.",
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#webometrics",
+   "url": "chapters/chapter-12-lesson.html#webometrics", "page": 229,
    "label": "تصنيف ويبوميتريكس"
   }
  },
@@ -307,7 +307,7 @@ const CH12_POOL = [
   "answerIndex": 0,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#webometrics",
+   "url": "chapters/chapter-12-lesson.html#webometrics", "page": 230,
    "label": "تصنيف ويبوميتريكس"
   }
  },
@@ -324,7 +324,7 @@ const CH12_POOL = [
   "answerIndex": 0,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#svu-quality",
+   "url": "chapters/chapter-12-lesson.html#svu-quality", "page": 230,
    "label": "مرتكزات الجودة بالجامعة الافتراضية"
   }
  },
@@ -341,7 +341,7 @@ const CH12_POOL = [
   "answerIndex": 3,
   "explanation": "ومعها Quality Matters وAverroes.",
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#svu-quality",
+   "url": "chapters/chapter-12-lesson.html#svu-quality", "page": 225,
    "label": "مرتكزات الجودة بالجامعة الافتراضية"
   }
  },
@@ -369,7 +369,7 @@ const CH12_POOL = [
   "answer": true,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#svu-quality",
+   "url": "chapters/chapter-12-lesson.html#svu-quality", "page": 236,
    "label": "مرتكزات الجودة بالجامعة الافتراضية"
   }
  },
@@ -386,7 +386,7 @@ const CH12_POOL = [
   "answerIndex": 0,
   "explanation": "و40% حد أدنى من الوظيفة والامتحان.",
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#set",
+   "url": "chapters/chapter-12-lesson.html#set", "page": 236,
    "label": "شروط الجودة واستبيان SET"
   }
  },
@@ -408,7 +408,7 @@ const CH12_POOL = [
   "answer": true,
   "explanation": "ومعها نسبة النجاح والتزام المدرّس وتوضيح التصحيح.",
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#set",
+   "url": "chapters/chapter-12-lesson.html#set", "page": 236,
    "label": "شروط الجودة واستبيان SET"
   }
  },
@@ -419,7 +419,7 @@ const CH12_POOL = [
   "answer": true,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#quality-matters",
+   "url": "chapters/chapter-12-lesson.html#quality-matters", "page": 234,
    "label": "معايير Quality Matters"
   }
  },
@@ -436,7 +436,7 @@ const CH12_POOL = [
   "answerIndex": 0,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#quality-matters",
+   "url": "chapters/chapter-12-lesson.html#quality-matters", "page": 234,
    "label": "معايير Quality Matters"
   }
  },
@@ -447,7 +447,7 @@ const CH12_POOL = [
   "answer": true,
   "explanation": "ومعها المحتوى والوظائف وسلالم التصحيح…",
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#quality-matters",
+   "url": "chapters/chapter-12-lesson.html#quality-matters", "page": 235,
    "label": "معايير Quality Matters"
   }
  },
@@ -464,7 +464,7 @@ const CH12_POOL = [
   "answerIndex": 3,
   "explanation": "أربعة محاور.",
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#teaching-eval",
+   "url": "chapters/chapter-12-lesson.html#teaching-eval", "page": 236,
    "label": "تقييم العملية التدريسية"
   }
  },
@@ -475,7 +475,7 @@ const CH12_POOL = [
   "answer": false,
   "explanation": "<b>مرتين بكل فصل</b>: قبل وبعد الامتحان.",
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#teaching-eval",
+   "url": "chapters/chapter-12-lesson.html#teaching-eval", "page": 236,
    "label": "تقييم العملية التدريسية"
   }
  },
@@ -486,7 +486,7 @@ const CH12_POOL = [
   "answer": true,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#teaching-eval",
+   "url": "chapters/chapter-12-lesson.html#teaching-eval", "page": 236,
    "label": "تقييم العملية التدريسية"
   }
  },
@@ -497,7 +497,7 @@ const CH12_POOL = [
   "answer": true,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#student-role",
+   "url": "chapters/chapter-12-lesson.html#student-role", "page": 238,
    "label": "دور الطالب"
   }
  },
@@ -514,7 +514,7 @@ const CH12_POOL = [
   "answerIndex": 3,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#student-role",
+   "url": "chapters/chapter-12-lesson.html#student-role", "page": 238,
    "label": "دور الطالب"
   }
  },
@@ -528,7 +528,7 @@ const CH12_POOL = [
   ],
   "explanation": "username@svuonline.org.",
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#student-role",
+   "url": "chapters/chapter-12-lesson.html#student-role", "page": 238,
    "label": "دور الطالب"
   }
  }

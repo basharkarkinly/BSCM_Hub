@@ -15,7 +15,7 @@ const CH2_POOL = [
   "answerIndex": 3,
   "explanation": "✅ All of the above: التلاتة بالكتاب (ص 30).",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#culture",
+   "url": "chapters/chapter-2-lesson.html#culture", "page": 30,
    "label": "تعريف الثقافة"
   },
   "ar": {
@@ -41,7 +41,7 @@ const CH2_POOL = [
   "answerIndex": 0,
   "explanation": "✅ transmitted from generation to generation.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#culture",
+   "url": "chapters/chapter-2-lesson.html#culture", "page": 30,
    "label": "تعريف الثقافة"
   },
   "ar": {
@@ -61,7 +61,7 @@ const CH2_POOL = [
   "answer": true,
   "explanation": "✅ صح.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#culture-collective",
+   "url": "chapters/chapter-2-lesson.html#culture-collective", "page": 30,
    "label": "a culture"
   },
   "ar": {
@@ -81,7 +81,7 @@ const CH2_POOL = [
   "answerIndex": 0,
   "explanation": "✅ أولاً يدرس ويفهم ثقافة البلد، وتانياً يدخّل هالفهم بخطة التسويق.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#twofold",
+   "url": "chapters/chapter-2-lesson.html#twofold", "page": 30,
    "label": "مهمة المسوّق المزدوجة"
   },
   "ar": {
@@ -101,7 +101,7 @@ const CH2_POOL = [
   "answer": true,
   "explanation": "✅ صح.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#char-1",
+   "url": "chapters/chapter-2-lesson.html#char-1", "page": 30,
    "label": "Culture is prescriptive"
   },
   "ar": {
@@ -121,7 +121,7 @@ const CH2_POOL = [
   "answerIndex": 1,
   "explanation": "✅ Culture is prescriptive: بتحدد شو المقبول (مثال الكتاب نفسو).",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#char-1",
+   "url": "chapters/chapter-2-lesson.html#char-1", "page": 31,
    "label": "Culture is prescriptive"
   },
   "ar": {
@@ -147,7 +147,7 @@ const CH2_POOL = [
   "answerIndex": 3,
   "explanation": "✅ All of the above (من أصل 7).",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#char",
+   "url": "chapters/chapter-2-lesson.html#char", "page": 30,
    "label": "خصائص الثقافة"
   },
   "ar": {
@@ -167,7 +167,7 @@ const CH2_POOL = [
   "answer": true,
   "explanation": "✅ صح: Culture is socially shared.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#char-2",
+   "url": "chapters/chapter-2-lesson.html#char-2", "page": 31,
    "label": "Culture is socially shared"
   },
   "ar": {
@@ -187,7 +187,7 @@ const CH2_POOL = [
   "answerIndex": 1,
   "explanation": "✅ Chinese parents: مثال على Culture is socially shared.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#char-2",
+   "url": "chapters/chapter-2-lesson.html#char-2", "page": 31,
    "label": "Culture is socially shared"
   },
   "ar": {
@@ -207,7 +207,7 @@ const CH2_POOL = [
   "answer": false,
   "explanation": "❌ خطأ. الكتاب: Culture is <b>not</b> inherited genetically, it must be <b>learned</b> and acquired.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#char-4",
+   "url": "chapters/chapter-2-lesson.html#char-4", "page": 31,
    "label": "Culture is learned"
   },
   "ar": {
@@ -221,7 +221,7 @@ const CH2_POOL = [
   "answer": true,
   "explanation": "✅ صح: Culture is enduring.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#char-6",
+   "url": "chapters/chapter-2-lesson.html#char-6", "page": 31,
    "label": "Culture is enduring"
   },
   "ar": {
@@ -235,7 +235,7 @@ const CH2_POOL = [
   "answer": true,
   "explanation": "✅ صح: Culture facilitates communication (جوّا المجموعة بس).",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#char-3",
+   "url": "chapters/chapter-2-lesson.html#char-3", "page": 31,
    "label": "Culture facilitates communication"
   },
   "ar": {
@@ -249,7 +249,7 @@ const CH2_POOL = [
   "answer": true,
   "explanation": "✅ صح.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#char-7",
+   "url": "chapters/chapter-2-lesson.html#char-7", "page": 31,
    "label": "Culture is cumulative"
   },
   "ar": {
@@ -269,7 +269,7 @@ const CH2_POOL = [
   "answerIndex": 3,
   "explanation": "✅ All of the above.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#elements",
+   "url": "chapters/chapter-2-lesson.html#elements", "page": 35,
    "label": "عناصر الثقافة"
   },
   "ar": {
@@ -295,7 +295,7 @@ const CH2_POOL = [
   "answerIndex": 1,
   "explanation": "✅ Material culture.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#material",
+   "url": "chapters/chapter-2-lesson.html#material", "page": 32,
    "label": "Material culture"
   },
   "ar": {
@@ -321,7 +321,7 @@ const CH2_POOL = [
   "answerIndex": 0,
   "explanation": "✅ Material culture (مثال النقل المبرّد بأفريقيا).",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#material",
+   "url": "chapters/chapter-2-lesson.html#material", "page": 32,
    "label": "Material culture"
   },
   "ar": {
@@ -347,7 +347,7 @@ const CH2_POOL = [
   "answerIndex": 3,
   "explanation": "✅ attitude. (📖 سؤال الكتاب 1، ص 48؛ الجواب ص 33)",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#attitude",
+   "url": "chapters/chapter-2-lesson.html#attitude", "page": 33,
    "label": "Attitudes, Beliefs, Values"
   },
   "ar": {
@@ -368,7 +368,7 @@ const CH2_POOL = [
   "answer": true,
   "explanation": "✅ صح.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#attitude",
+   "url": "chapters/chapter-2-lesson.html#attitude", "page": 33,
    "label": "Attitudes, Beliefs, Values"
   },
   "ar": {
@@ -388,7 +388,7 @@ const CH2_POOL = [
   "answerIndex": 2,
   "explanation": "✅ belief.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#attitude",
+   "url": "chapters/chapter-2-lesson.html#attitude", "page": 33,
    "label": "Attitudes, Beliefs, Values"
   },
   "ar": {
@@ -414,7 +414,7 @@ const CH2_POOL = [
   "answerIndex": 3,
   "explanation": "✅ value، والقيم أعمق مستوى بالثقافة.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#attitude",
+   "url": "chapters/chapter-2-lesson.html#attitude", "page": 33,
    "label": "Attitudes, Beliefs, Values"
   },
   "ar": {
@@ -434,7 +434,7 @@ const CH2_POOL = [
   "answer": true,
   "explanation": "✅ صح.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#attitude",
+   "url": "chapters/chapter-2-lesson.html#attitude", "page": 33,
    "label": "Attitudes, Beliefs, Values"
   },
   "ar": {
@@ -454,7 +454,7 @@ const CH2_POOL = [
   "answerIndex": 2,
   "explanation": "✅ The Japanese (مثال القيم).",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#attitude",
+   "url": "chapters/chapter-2-lesson.html#attitude", "page": 33,
    "label": "Values — Japan"
   },
   "ar": {
@@ -480,7 +480,7 @@ const CH2_POOL = [
   "answerIndex": 0,
   "explanation": "✅ Poland.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#abv-time",
+   "url": "chapters/chapter-2-lesson.html#abv-time", "page": 33,
    "label": "Attitudes toward time"
   },
   "ar": {
@@ -506,7 +506,7 @@ const CH2_POOL = [
   "answerIndex": 3,
   "explanation": "✅ Kazakhstan.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#abv-time",
+   "url": "chapters/chapter-2-lesson.html#abv-time", "page": 33,
    "label": "Attitudes toward time"
   },
   "ar": {
@@ -532,7 +532,7 @@ const CH2_POOL = [
   "answerIndex": 0,
   "explanation": "✅ Romania.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#abv-time",
+   "url": "chapters/chapter-2-lesson.html#abv-time", "page": 33,
    "label": "Attitudes toward time"
   },
   "ar": {
@@ -552,7 +552,7 @@ const CH2_POOL = [
   "answer": true,
   "explanation": "✅ صح.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#abv-sub",
+   "url": "chapters/chapter-2-lesson.html#abv-sub", "page": 33,
    "label": "Subcultures"
   },
   "ar": {
@@ -572,7 +572,7 @@ const CH2_POOL = [
   "answerIndex": 3,
   "explanation": "✅ Religion.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#religion",
+   "url": "chapters/chapter-2-lesson.html#religion", "page": 33,
    "label": "Religion"
   },
   "ar": {
@@ -598,7 +598,7 @@ const CH2_POOL = [
   "answerIndex": 0,
   "explanation": "✅ Jews and Muslims. والهندوس ما بياكلوا بقر.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#rel-food",
+   "url": "chapters/chapter-2-lesson.html#rel-food", "page": 34,
    "label": "Religion & food"
   },
   "ar": {
@@ -624,7 +624,7 @@ const CH2_POOL = [
   "answerIndex": 2,
   "explanation": "✅ Hindus.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#rel-food",
+   "url": "chapters/chapter-2-lesson.html#rel-food", "page": 34,
    "label": "Religion & food"
   },
   "ar": {
@@ -650,7 +650,7 @@ const CH2_POOL = [
   "answerIndex": 0,
   "explanation": "✅ Islam and strict Protestants (حسب الكتاب).",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#rel-food",
+   "url": "chapters/chapter-2-lesson.html#rel-food", "page": 34,
    "label": "Religion & food"
   },
   "ar": {
@@ -676,7 +676,7 @@ const CH2_POOL = [
   "answerIndex": 0,
   "explanation": "✅ Saudi Arabian.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#rel-ads",
+   "url": "chapters/chapter-2-lesson.html#rel-ads", "page": 34,
    "label": "Religion & advertising"
   },
   "ar": {
@@ -702,7 +702,7 @@ const CH2_POOL = [
   "answerIndex": 0,
   "explanation": "✅ Malaysia.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#rel-ads",
+   "url": "chapters/chapter-2-lesson.html#rel-ads", "page": 34,
    "label": "Religion & advertising"
   },
   "ar": {
@@ -728,7 +728,7 @@ const CH2_POOL = [
   "answerIndex": 3,
   "explanation": "✅ boycott.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#rel-boycott",
+   "url": "chapters/chapter-2-lesson.html#rel-boycott", "page": 34,
    "label": "Boycott"
   },
   "ar": {
@@ -754,7 +754,7 @@ const CH2_POOL = [
   "answerIndex": 0,
   "explanation": "✅ Saudi Arabia.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#rel-women",
+   "url": "chapters/chapter-2-lesson.html#rel-women", "page": 34,
    "label": "Women & market research"
   },
   "ar": {
@@ -780,7 +780,7 @@ const CH2_POOL = [
   "answerIndex": 2,
   "explanation": "✅ Iran.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#rel-iran",
+   "url": "chapters/chapter-2-lesson.html#rel-iran", "page": 34,
    "label": "Iran — censors"
   },
   "ar": {
@@ -806,7 +806,7 @@ const CH2_POOL = [
   "answerIndex": 3,
   "explanation": "✅ Aesthetics.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#aesthetics",
+   "url": "chapters/chapter-2-lesson.html#aesthetics", "page": 35,
    "label": "Aesthetics"
   },
   "ar": {
@@ -832,7 +832,7 @@ const CH2_POOL = [
   "answerIndex": 2,
   "explanation": "✅ Black.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#colors",
+   "url": "chapters/chapter-2-lesson.html#colors", "page": 35,
    "label": "Colors"
   },
   "ar": {
@@ -858,7 +858,7 @@ const CH2_POOL = [
   "answerIndex": 2,
   "explanation": "✅ White.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#colors",
+   "url": "chapters/chapter-2-lesson.html#colors", "page": 35,
    "label": "Colors"
   },
   "ar": {
@@ -884,7 +884,7 @@ const CH2_POOL = [
   "answerIndex": 1,
   "explanation": "✅ red.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#colors",
+   "url": "chapters/chapter-2-lesson.html#colors", "page": 35,
    "label": "Colors"
   },
   "ar": {
@@ -910,7 +910,7 @@ const CH2_POOL = [
   "answerIndex": 1,
   "explanation": "✅ red، وحتى Pepsi عملت العلبة حمرا.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#colors",
+   "url": "chapters/chapter-2-lesson.html#colors", "page": 35,
    "label": "Colors"
   },
   "ar": {
@@ -930,7 +930,7 @@ const CH2_POOL = [
   "answer": false,
   "explanation": "❌ خطأ. الفكرة صح بس اللون حسب الكتاب <b>yellow</b> (أصفر) مو أبيض.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#caterpillar",
+   "url": "chapters/chapter-2-lesson.html#caterpillar", "page": 35,
    "label": "Caterpillar"
   },
   "ar": {
@@ -944,7 +944,7 @@ const CH2_POOL = [
   "answer": true,
   "explanation": "✅ صح.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#music",
+   "url": "chapters/chapter-2-lesson.html#music", "page": 35,
    "label": "Music"
   },
   "ar": {
@@ -964,7 +964,7 @@ const CH2_POOL = [
   "answerIndex": 3,
   "explanation": "✅ All of the above.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#education",
+   "url": "chapters/chapter-2-lesson.html#education", "page": 36,
    "label": "Education"
   },
   "ar": {
@@ -990,7 +990,7 @@ const CH2_POOL = [
   "answerIndex": 1,
   "explanation": "✅ Language.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#language",
+   "url": "chapters/chapter-2-lesson.html#language", "page": 36,
    "label": "Language"
   },
   "ar": {
@@ -1010,7 +1010,7 @@ const CH2_POOL = [
   "answer": true,
   "explanation": "✅ صح.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#language",
+   "url": "chapters/chapter-2-lesson.html#language", "page": 36,
    "label": "Language"
   },
   "ar": {
@@ -1024,7 +1024,7 @@ const CH2_POOL = [
   "answer": true,
   "explanation": "✅ صح (Sony وNokia وMatsushita).",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#english",
+   "url": "chapters/chapter-2-lesson.html#english", "page": 37,
    "label": "English"
   },
   "ar": {
@@ -1038,7 +1038,7 @@ const CH2_POOL = [
   "answer": true,
   "explanation": "✅ صح (flat/apartment، lift/elevator…).",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#translation",
+   "url": "chapters/chapter-2-lesson.html#translation", "page": 37,
    "label": "Translation"
   },
   "ar": {
@@ -1052,7 +1052,7 @@ const CH2_POOL = [
   "answer": true,
   "explanation": "✅ صح: اللغة بتمتد لفهم السياق.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#verbal",
+   "url": "chapters/chapter-2-lesson.html#verbal", "page": 37,
    "label": "Verbal language"
   },
   "ar": {
@@ -1072,7 +1072,7 @@ const CH2_POOL = [
   "answerIndex": 3,
   "explanation": "✅ Americans.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#nv-time",
+   "url": "chapters/chapter-2-lesson.html#nv-time", "page": 38,
    "label": "Language of time"
   },
   "ar": {
@@ -1092,7 +1092,7 @@ const CH2_POOL = [
   "answer": false,
   "explanation": "❌ خطأ. هاد <b>الأمريكان</b>. الروس صبورين وبياخدوا وقتهن.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#nv-time",
+   "url": "chapters/chapter-2-lesson.html#nv-time", "page": 38,
    "label": "Language of time"
   },
   "ar": {
@@ -1106,7 +1106,7 @@ const CH2_POOL = [
   "answer": true,
   "explanation": "✅ صح.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#nv-time",
+   "url": "chapters/chapter-2-lesson.html#nv-time", "page": 39,
    "label": "Language of time"
   },
   "ar": {
@@ -1120,7 +1120,7 @@ const CH2_POOL = [
   "answer": true,
   "explanation": "✅ صح.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#nv-friend",
+   "url": "chapters/chapter-2-lesson.html#nv-friend", "page": 40,
    "label": "Language of friendship"
   },
   "ar": {
@@ -1134,7 +1134,7 @@ const CH2_POOL = [
   "answer": true,
   "explanation": "✅ صح.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#nv-friend",
+   "url": "chapters/chapter-2-lesson.html#nv-friend", "page": 40,
    "label": "Language of friendship"
   },
   "ar": {
@@ -1148,7 +1148,7 @@ const CH2_POOL = [
   "answer": true,
   "explanation": "✅ صح.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#nv-friend",
+   "url": "chapters/chapter-2-lesson.html#nv-friend", "page": 40,
    "label": "Language of friendship"
   },
   "ar": {
@@ -1162,7 +1162,7 @@ const CH2_POOL = [
   "answer": true,
   "explanation": "✅ صح، أما باليابان النظر أقل والسكوت طبيعي.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#nv-nego",
+   "url": "chapters/chapter-2-lesson.html#nv-nego", "page": 40,
    "label": "Language of negotiation"
   },
   "ar": {
@@ -1176,7 +1176,7 @@ const CH2_POOL = [
   "answer": true,
   "explanation": "✅ صح.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#nv-nego",
+   "url": "chapters/chapter-2-lesson.html#nv-nego", "page": 40,
    "label": "Language of negotiation"
   },
   "ar": {
@@ -1196,7 +1196,7 @@ const CH2_POOL = [
   "answerIndex": 1,
   "explanation": "✅ Asians.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#nv-space",
+   "url": "chapters/chapter-2-lesson.html#nv-space", "page": 39,
    "label": "Language of space"
   },
   "ar": {
@@ -1222,7 +1222,7 @@ const CH2_POOL = [
   "answerIndex": 3,
   "explanation": "✅ low-context culture.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#context",
+   "url": "chapters/chapter-2-lesson.html#context", "page": 40,
    "label": "High vs Low context"
   },
   "ar": {
@@ -1248,7 +1248,7 @@ const CH2_POOL = [
   "answerIndex": 2,
   "explanation": "✅ Low-context.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#context",
+   "url": "chapters/chapter-2-lesson.html#context", "page": 41,
    "label": "High vs Low context"
   },
   "ar": {
@@ -1274,7 +1274,7 @@ const CH2_POOL = [
   "answerIndex": 0,
   "explanation": "✅ High-context. (📖 سؤال الكتاب 4، ص 48؛ الجواب ص 41)",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#context",
+   "url": "chapters/chapter-2-lesson.html#context", "page": 41,
    "label": "High vs Low context"
   },
   "ar": {
@@ -1295,7 +1295,7 @@ const CH2_POOL = [
   "answer": true,
   "explanation": "✅ صح.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#context",
+   "url": "chapters/chapter-2-lesson.html#context", "page": 41,
    "label": "High vs Low context"
   },
   "ar": {
@@ -1309,7 +1309,7 @@ const CH2_POOL = [
   "answer": false,
   "explanation": "❌ خطأ: هاد وصف Low context. بالـHigh context المحامين أقل أهمية وكلمة الشخص عهد.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#context-table",
+   "url": "chapters/chapter-2-lesson.html#context-table", "page": 41,
    "label": "جدول المقارنة"
   },
   "ar": {
@@ -1329,7 +1329,7 @@ const CH2_POOL = [
   "answerIndex": 3,
   "explanation": "✅ Individualism/collectivism.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#hof-ind",
+   "url": "chapters/chapter-2-lesson.html#hof-ind", "page": 41,
    "label": "Individualism"
   },
   "ar": {
@@ -1355,7 +1355,7 @@ const CH2_POOL = [
   "answerIndex": 1,
   "explanation": "✅ individualist cultures.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#hof-ind",
+   "url": "chapters/chapter-2-lesson.html#hof-ind", "page": 41,
    "label": "Individualism"
   },
   "ar": {
@@ -1381,7 +1381,7 @@ const CH2_POOL = [
   "answerIndex": 3,
   "explanation": "✅ collectivist cultures.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#hof-ind",
+   "url": "chapters/chapter-2-lesson.html#hof-ind", "page": 41,
    "label": "Individualism"
   },
   "ar": {
@@ -1407,7 +1407,7 @@ const CH2_POOL = [
   "answerIndex": 0,
   "explanation": "✅ Power distance. (📖 سؤال الكتاب 3، ص 48؛ الجواب ص 42؛ وطلع بالدورات)",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#hof-pd",
+   "url": "chapters/chapter-2-lesson.html#hof-pd", "page": 48,
    "label": "Power distance"
   },
   "ar": {
@@ -1428,7 +1428,7 @@ const CH2_POOL = [
   "answer": true,
   "explanation": "✅ صح.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#hof-pd",
+   "url": "chapters/chapter-2-lesson.html#hof-pd", "page": 42,
    "label": "Power distance"
   },
   "ar": {
@@ -1442,7 +1442,7 @@ const CH2_POOL = [
   "answer": true,
   "explanation": "✅ صح.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#hof-pd",
+   "url": "chapters/chapter-2-lesson.html#hof-pd", "page": 42,
    "label": "Power distance"
   },
   "ar": {
@@ -1462,7 +1462,7 @@ const CH2_POOL = [
   "answerIndex": 2,
   "explanation": "✅ China and Malaysia. أما بولندا وروسيا والأرجنتين فعالية.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#hof-ua",
+   "url": "chapters/chapter-2-lesson.html#hof-ua", "page": 43,
    "label": "Uncertainty avoidance"
   },
   "ar": {
@@ -1482,7 +1482,7 @@ const CH2_POOL = [
   "answer": true,
   "explanation": "✅ صح.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#hof-ua",
+   "url": "chapters/chapter-2-lesson.html#hof-ua", "page": 43,
    "label": "Uncertainty avoidance"
   },
   "ar": {
@@ -1496,7 +1496,7 @@ const CH2_POOL = [
   "answer": true,
   "explanation": "✅ صح (هنغاريا وأستراليا).",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#hof-mas",
+   "url": "chapters/chapter-2-lesson.html#hof-mas", "page": 43,
    "label": "Masculinity"
   },
   "ar": {
@@ -1516,7 +1516,7 @@ const CH2_POOL = [
   "answerIndex": 2,
   "explanation": "✅ Spain, Taiwan, the Netherlands and Scandinavia. وهنغاريا وأستراليا ذكورية.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#hof-mas",
+   "url": "chapters/chapter-2-lesson.html#hof-mas", "page": 43,
    "label": "Masculinity"
   },
   "ar": {
@@ -1542,7 +1542,7 @@ const CH2_POOL = [
   "answerIndex": 3,
   "explanation": "✅ long-term-oriented.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#hof-lto",
+   "url": "chapters/chapter-2-lesson.html#hof-lto", "page": 43,
    "label": "Long-term orientation"
   },
   "ar": {
@@ -1568,7 +1568,7 @@ const CH2_POOL = [
   "answerIndex": 0,
   "explanation": "✅ short-term-oriented.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#hof-lto",
+   "url": "chapters/chapter-2-lesson.html#hof-lto", "page": 43,
    "label": "Long-term orientation"
   },
   "ar": {
@@ -1588,7 +1588,7 @@ const CH2_POOL = [
   "answer": true,
   "explanation": "✅ صح.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#hof-lto",
+   "url": "chapters/chapter-2-lesson.html#hof-lto", "page": 43,
    "label": "Long-term orientation"
   },
   "ar": {
@@ -1602,7 +1602,7 @@ const CH2_POOL = [
   "answer": true,
   "explanation": "✅ صح.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#hofstede",
+   "url": "chapters/chapter-2-lesson.html#hofstede", "page": 41,
    "label": "Hofstede"
   },
   "ar": {
@@ -1616,7 +1616,7 @@ const CH2_POOL = [
   "answer": true,
   "explanation": "✅ صح.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#src",
+   "url": "chapters/chapter-2-lesson.html#src", "page": 43,
    "label": "SRC"
   },
   "ar": {
@@ -1636,7 +1636,7 @@ const CH2_POOL = [
   "answerIndex": 0,
   "explanation": "✅ SRC.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#src",
+   "url": "chapters/chapter-2-lesson.html#src", "page": 43,
    "label": "SRC"
   },
   "ar": {
@@ -1656,7 +1656,7 @@ const CH2_POOL = [
   "answer": true,
   "explanation": "✅ صح.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#src",
+   "url": "chapters/chapter-2-lesson.html#src", "page": 44,
    "label": "SRC"
   },
   "ar": {
@@ -1670,7 +1670,7 @@ const CH2_POOL = [
   "answer": false,
   "explanation": "❌ خطأ: الخطوة الأولى حسب ثقافة <b>البلد الأم</b> (home country)، والتانية حسب البلد المضيف.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#src",
+   "url": "chapters/chapter-2-lesson.html#src", "page": 44,
    "label": "SRC — Lee's 4 steps"
   },
   "ar": {
@@ -1690,7 +1690,7 @@ const CH2_POOL = [
   "answerIndex": 3,
   "explanation": "✅ the adoption process.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#adoption",
+   "url": "chapters/chapter-2-lesson.html#adoption", "page": 44,
    "label": "Adoption process"
   },
   "ar": {
@@ -1716,7 +1716,7 @@ const CH2_POOL = [
   "answerIndex": 3,
   "explanation": "✅ Awareness → Interest → Evaluation → Trial → Adoption.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#adoption",
+   "url": "chapters/chapter-2-lesson.html#adoption", "page": 44,
    "label": "Adoption process"
   },
   "ar": {
@@ -1742,7 +1742,7 @@ const CH2_POOL = [
   "answerIndex": 3,
   "explanation": "✅ All of the above (مع Divisibility وCommunicability).",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#innov-char",
+   "url": "chapters/chapter-2-lesson.html#innov-char", "page": 45,
    "label": "Characteristics of innovations"
   },
   "ar": {
@@ -1768,7 +1768,7 @@ const CH2_POOL = [
   "answerIndex": 0,
   "explanation": "✅ Divisibility.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#innov-char",
+   "url": "chapters/chapter-2-lesson.html#innov-char", "page": 45,
    "label": "Characteristics of innovations"
   },
   "ar": {
@@ -1794,7 +1794,7 @@ const CH2_POOL = [
   "answerIndex": 0,
   "explanation": "✅ Adopter categories.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#adopters",
+   "url": "chapters/chapter-2-lesson.html#adopters", "page": 45,
    "label": "Adopter categories"
   },
   "ar": {
@@ -1820,7 +1820,7 @@ const CH2_POOL = [
   "answerIndex": 0,
   "explanation": "✅ innovators. (📖 سؤال الكتاب 2، ص 48؛ الجواب ص 45)",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#adopters",
+   "url": "chapters/chapter-2-lesson.html#adopters", "page": 45,
    "label": "Adopter categories"
   },
   "ar": {
@@ -1847,7 +1847,7 @@ const CH2_POOL = [
   "answerIndex": 3,
   "explanation": "✅ early adopters.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#adopters",
+   "url": "chapters/chapter-2-lesson.html#adopters", "page": 45,
    "label": "Adopter categories"
   },
   "ar": {
@@ -1873,7 +1873,7 @@ const CH2_POOL = [
   "answerIndex": 0,
   "explanation": "✅ laggards.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#adopters",
+   "url": "chapters/chapter-2-lesson.html#adopters", "page": 48,
    "label": "Adopter categories"
   },
   "ar": {

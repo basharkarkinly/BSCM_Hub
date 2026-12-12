@@ -8,7 +8,7 @@ const CH11_POOL = [
   "answer": true,
   "explanation": "صح ✔️ — بس بيضفي جاذبية وبيسهّل القراءة.",
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#sheetfmt",
+   "url": "chapters/chapter-11-lesson.html#sheetfmt", "page": 248,
    "label": "تنسيق أوراق العمل (التفاف، محاذاة، دمج، حدود)"
   }
  },
@@ -19,7 +19,7 @@ const CH11_POOL = [
   "answer": true,
   "explanation": "صح ✔️",
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#sheetfmt",
+   "url": "chapters/chapter-11-lesson.html#sheetfmt", "page": 248,
    "label": "تنسيق أوراق العمل (التفاف، محاذاة، دمج، حدود)"
   }
  },
@@ -30,7 +30,7 @@ const CH11_POOL = [
   "answer": true,
   "explanation": "صح ✔️",
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#sheetfmt",
+   "url": "chapters/chapter-11-lesson.html#sheetfmt", "page": 247,
    "label": "تنسيق أوراق العمل (التفاف، محاذاة، دمج، حدود)"
   }
  },
@@ -41,7 +41,7 @@ const CH11_POOL = [
   "answer": false,
   "explanation": "خطأ — بتندمج خلايا متجاورة <b>أفقياً أو عمودياً</b>.",
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#sheetfmt",
+   "url": "chapters/chapter-11-lesson.html#sheetfmt", "page": 249,
    "label": "تنسيق أوراق العمل (التفاف، محاذاة، دمج، حدود)"
   }
  },
@@ -52,7 +52,7 @@ const CH11_POOL = [
   "answer": false,
   "explanation": "خطأ — التفاف النص حسب المقرر من تنسيقات <b>أوراق العمل</b>.",
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#sheetfmt",
+   "url": "chapters/chapter-11-lesson.html#sheetfmt", "page": 248,
    "label": "تنسيق أوراق العمل (التفاف، محاذاة، دمج، حدود)"
   }
  },
@@ -63,7 +63,7 @@ const CH11_POOL = [
   "answer": true,
   "explanation": "صح ✔️ — نفس الأيقونة للدمج والإلغاء.",
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#sheetfmt",
+   "url": "chapters/chapter-11-lesson.html#sheetfmt", "page": 249,
    "label": "تنسيق أوراق العمل (التفاف، محاذاة، دمج، حدود)"
   }
  },
@@ -73,7 +73,7 @@ const CH11_POOL = [
   "answer": false,
   "explanation": "خطأ — العلوية <b>اليسارية</b>.",
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#sheetfmt",
+   "url": "chapters/chapter-11-lesson.html#sheetfmt", "page": 249,
    "label": "تنسيق أوراق العمل (التفاف، محاذاة، دمج، حدود)"
   }
  },
@@ -84,7 +84,7 @@ const CH11_POOL = [
   "answer": false,
   "explanation": "خطأ — بتنطبع <b>بلا حدود</b>، ولازم تضيف Borders.",
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#sheetfmt",
+   "url": "chapters/chapter-11-lesson.html#sheetfmt", "page": 250,
    "label": "تنسيق أوراق العمل (التفاف، محاذاة، دمج، حدود)"
   }
  },
@@ -101,7 +101,7 @@ const CH11_POOL = [
   "answerIndex": 3,
   "explanation": "كلها، ومعها التفاف النص والمحاذاة.",
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#sheetfmt",
+   "url": "chapters/chapter-11-lesson.html#sheetfmt", "page": 248,
    "label": "تنسيق أوراق العمل (التفاف، محاذاة، دمج، حدود)"
   }
  },
@@ -118,7 +118,7 @@ const CH11_POOL = [
   "answerIndex": 1,
   "explanation": "Home ← Alignment ← Wrap Text.",
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#sheetfmt",
+   "url": "chapters/chapter-11-lesson.html#sheetfmt", "page": 248,
    "label": "تنسيق أوراق العمل (التفاف، محاذاة، دمج، حدود)"
   }
  },
@@ -135,7 +135,7 @@ const CH11_POOL = [
   "answerIndex": 1,
   "explanation": "Orientation.",
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#sheetfmt",
+   "url": "chapters/chapter-11-lesson.html#sheetfmt", "page": 249,
    "label": "تنسيق أوراق العمل (التفاف، محاذاة، دمج، حدود)"
   }
  },
@@ -149,7 +149,7 @@ const CH11_POOL = [
   ],
   "explanation": "عناوين الأعمدة.",
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#sheetfmt",
+   "url": "chapters/chapter-11-lesson.html#sheetfmt", "page": 249,
    "label": "تنسيق أوراق العمل (التفاف، محاذاة، دمج، حدود)"
   }
  },
@@ -160,7 +160,7 @@ const CH11_POOL = [
   "answer": true,
   "explanation": "صح ✔️ — أو Ctrl + B.",
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#cellfmt",
+   "url": "chapters/chapter-11-lesson.html#cellfmt", "page": 251,
    "label": "تنسيق محتوى الخلايا"
   }
  },
@@ -171,7 +171,7 @@ const CH11_POOL = [
   "answer": false,
   "explanation": "خطأ — التسطير <b>Ctrl + 4</b> أو Ctrl + U.",
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#cellfmt",
+   "url": "chapters/chapter-11-lesson.html#cellfmt", "page": 251,
    "label": "تنسيق محتوى الخلايا"
   }
  },
@@ -182,7 +182,7 @@ const CH11_POOL = [
   "answer": true,
   "explanation": "صح ✔️ — أو Ctrl + 3.",
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#cellfmt",
+   "url": "chapters/chapter-11-lesson.html#cellfmt", "page": 251,
    "label": "تنسيق محتوى الخلايا"
   }
  },
@@ -199,7 +199,7 @@ const CH11_POOL = [
   "answerIndex": 1,
   "explanation": "Fill Color لون التعبئة.",
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#cellfmt",
+   "url": "chapters/chapter-11-lesson.html#cellfmt", "page": 251,
    "label": "تنسيق محتوى الخلايا"
   }
  },
@@ -210,7 +210,7 @@ const CH11_POOL = [
   "answer": true,
   "explanation": "صح ✔️ — بناءً على محتوى الخلية.",
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#cond",
+   "url": "chapters/chapter-11-lesson.html#cond", "page": 252,
    "label": "التنسيق الشرطي"
   }
  },
@@ -221,7 +221,7 @@ const CH11_POOL = [
   "answer": true,
   "explanation": "صح ✔️",
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#cond",
+   "url": "chapters/chapter-11-lesson.html#cond", "page": 252,
    "label": "التنسيق الشرطي"
   }
  },
@@ -232,7 +232,7 @@ const CH11_POOL = [
   "answer": false,
   "explanation": "خطأ — بيتغيّر <b>تلقائياً بناءً على القيم الجديدة</b>.",
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#cond",
+   "url": "chapters/chapter-11-lesson.html#cond", "page": 252,
    "label": "التنسيق الشرطي"
   }
  },
@@ -243,7 +243,7 @@ const CH11_POOL = [
   "answer": true,
   "explanation": "صح ✔️",
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#cond",
+   "url": "chapters/chapter-11-lesson.html#cond", "page": 252,
    "label": "التنسيق الشرطي"
   }
  },
@@ -254,7 +254,7 @@ const CH11_POOL = [
   "answer": false,
   "explanation": "خطأ — هاد وصف <b>أشرطة البيانات Data Bars</b>. مقاييس الألوان لوحة ألوان ثنائية أو ثلاثية بتتدرج.",
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#cond",
+   "url": "chapters/chapter-11-lesson.html#cond", "page": 254,
    "label": "التنسيق الشرطي"
   }
  },
@@ -270,7 +270,7 @@ const CH11_POOL = [
   "answerIndex": 1,
   "explanation": "Highlight Cells Rules.",
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#cond",
+   "url": "chapters/chapter-11-lesson.html#cond", "page": 254,
    "label": "التنسيق الشرطي"
   }
  },
@@ -287,7 +287,7 @@ const CH11_POOL = [
   "answerIndex": 0,
   "explanation": "Top/Bottom Rules.",
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#cond",
+   "url": "chapters/chapter-11-lesson.html#cond", "page": 254,
    "label": "التنسيق الشرطي"
   }
  },
@@ -304,7 +304,7 @@ const CH11_POOL = [
   "answerIndex": 1,
   "explanation": "Data Bars.",
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#cond",
+   "url": "chapters/chapter-11-lesson.html#cond", "page": 254,
    "label": "التنسيق الشرطي"
   }
  },
@@ -321,7 +321,7 @@ const CH11_POOL = [
   "answerIndex": 1,
   "explanation": "Color Scales.",
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#cond",
+   "url": "chapters/chapter-11-lesson.html#cond", "page": 254,
    "label": "التنسيق الشرطي"
   }
  },
@@ -338,7 +338,7 @@ const CH11_POOL = [
   "answerIndex": 3,
   "explanation": "Icon Sets.",
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#cond",
+   "url": "chapters/chapter-11-lesson.html#cond", "page": 254,
    "label": "التنسيق الشرطي"
   }
  },
@@ -354,7 +354,7 @@ const CH11_POOL = [
   "answerIndex": 2,
   "explanation": "New Rule.",
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#cond",
+   "url": "chapters/chapter-11-lesson.html#cond", "page": 255,
    "label": "التنسيق الشرطي"
   }
  },
@@ -370,7 +370,7 @@ const CH11_POOL = [
   "answerIndex": 1,
   "explanation": "Manage Rules.",
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#cond",
+   "url": "chapters/chapter-11-lesson.html#cond", "page": 255,
    "label": "التنسيق الشرطي"
   }
  },
@@ -387,7 +387,7 @@ const CH11_POOL = [
   "answerIndex": 0,
   "explanation": "Home ← Style ← Conditional Formatting.",
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#cond",
+   "url": "chapters/chapter-11-lesson.html#cond", "page": 255,
    "label": "التنسيق الشرطي"
   }
  },
@@ -403,7 +403,7 @@ const CH11_POOL = [
   "answerIndex": 2,
   "explanation": "الأحمر للدنيا، الأصفر للوسطى، الأخضر للعليا.",
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#cond",
+   "url": "chapters/chapter-11-lesson.html#cond", "page": 254,
    "label": "التنسيق الشرطي"
   }
  },
@@ -414,7 +414,7 @@ const CH11_POOL = [
   "answer": false,
   "explanation": "خطأ — فيك تطبّق أكتر من تنسيق، متل Data Bars + Icon Sets على نفس النطاق.",
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#cond",
+   "url": "chapters/chapter-11-lesson.html#cond", "page": 254,
    "label": "التنسيق الشرطي"
   }
  },
@@ -424,7 +424,7 @@ const CH11_POOL = [
   "answer": false,
   "explanation": "خطأ — النص بينضاف <b>ضمن المنطقة الواقعة بين هوامش الصفحة</b>، مو جوّا الهوامش نفسها.",
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#setup",
+   "url": "chapters/chapter-11-lesson.html#setup", "page": 260,
    "label": "ضبط إعدادات ورقة العمل"
   }
  },
@@ -435,7 +435,7 @@ const CH11_POOL = [
   "answer": false,
   "explanation": "خطأ — العادية Normal من الهوامش <b>المعرّفة مسبقاً</b> (مع Wide و Narrow). المخصصة Custom Margins.",
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#setup",
+   "url": "chapters/chapter-11-lesson.html#setup", "page": 260,
    "label": "ضبط إعدادات ورقة العمل"
   }
  },
@@ -446,7 +446,7 @@ const CH11_POOL = [
   "answer": false,
   "explanation": "خطأ — <b>Landscape</b>. الـPortrait طولي.",
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#setup",
+   "url": "chapters/chapter-11-lesson.html#setup", "page": 261,
    "label": "ضبط إعدادات ورقة العمل"
   }
  },
@@ -456,7 +456,7 @@ const CH11_POOL = [
   "answer": false,
   "explanation": "خطأ — مناطق <b>ضمن</b> الهوامش العلوية والسفلية.",
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#setup",
+   "url": "chapters/chapter-11-lesson.html#setup", "page": 261,
    "label": "ضبط إعدادات ورقة العمل"
   }
  },
@@ -467,7 +467,7 @@ const CH11_POOL = [
   "answer": false,
   "explanation": "خطأ — <b>يمكن</b> إدراج نصوص أو رسومات بيانية.",
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#setup",
+   "url": "chapters/chapter-11-lesson.html#setup", "page": 261,
    "label": "ضبط إعدادات ورقة العمل"
   }
  },
@@ -478,7 +478,7 @@ const CH11_POOL = [
   "answer": true,
   "explanation": "صح ✔️",
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#setup",
+   "url": "chapters/chapter-11-lesson.html#setup", "page": 262,
    "label": "ضبط إعدادات ورقة العمل"
   }
  },
@@ -489,7 +489,7 @@ const CH11_POOL = [
   "answer": false,
   "explanation": "خطأ — الـPrint بيخفيها <b>أثناء طباعة ورقة العمل</b>. الـView للإخفاء أثناء العمل.",
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#setup",
+   "url": "chapters/chapter-11-lesson.html#setup", "page": 263,
    "label": "ضبط إعدادات ورقة العمل"
   }
  },
@@ -505,7 +505,7 @@ const CH11_POOL = [
   "answerIndex": 1,
   "explanation": "3 أماكن.",
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#setup",
+   "url": "chapters/chapter-11-lesson.html#setup", "page": 261,
    "label": "ضبط إعدادات ورقة العمل"
   }
  },
@@ -522,7 +522,7 @@ const CH11_POOL = [
   "answerIndex": 3,
   "explanation": "وكمان صورة.",
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#setup",
+   "url": "chapters/chapter-11-lesson.html#setup", "page": 262,
    "label": "ضبط إعدادات ورقة العمل"
   }
  },
@@ -536,7 +536,7 @@ const CH11_POOL = [
   ],
   "explanation": "Normal · Wide · Narrow.",
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#setup",
+   "url": "chapters/chapter-11-lesson.html#setup", "page": 260,
    "label": "ضبط إعدادات ورقة العمل"
   }
  },
@@ -553,7 +553,7 @@ const CH11_POOL = [
   "answerIndex": 2,
   "explanation": "Print Selection.",
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#print",
+   "url": "chapters/chapter-11-lesson.html#print", "page": 265,
    "label": "الطباعة"
   }
  },
@@ -570,7 +570,7 @@ const CH11_POOL = [
   "answerIndex": 1,
   "explanation": "Print Titles.",
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#print",
+   "url": "chapters/chapter-11-lesson.html#print", "page": 266,
    "label": "الطباعة"
   }
  },
@@ -581,7 +581,7 @@ const CH11_POOL = [
   "answer": true,
   "explanation": "صح ✔️",
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#print",
+   "url": "chapters/chapter-11-lesson.html#print", "page": 263,
    "label": "الطباعة"
   }
  },
@@ -597,7 +597,7 @@ const CH11_POOL = [
   "answerIndex": 1,
   "explanation": "Print Entire Workbook.",
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#print",
+   "url": "chapters/chapter-11-lesson.html#print", "page": 265,
    "label": "الطباعة"
   }
  },
@@ -607,7 +607,7 @@ const CH11_POOL = [
   "explanation": "صح: Wrap Text.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#cellfmt",
+   "url": "chapters/chapter-11-lesson.html#cellfmt", "page": 248,
    "label": "تنسيق الخلايا"
   }
  },
@@ -617,7 +617,7 @@ const CH11_POOL = [
   "explanation": "خطأ: خطوط الشبكة ظاهرة افتراضياً أثناء التحرير، وفيك تخفيها من خيار Gridlines.",
   "answer": false,
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#sheetfmt",
+   "url": "chapters/chapter-11-lesson.html#sheetfmt", "page": 262,
    "label": "تنسيق ورقة العمل"
   }
  },
@@ -633,7 +633,7 @@ const CH11_POOL = [
   ],
   "answerIndex": 3,
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#cond",
+   "url": "chapters/chapter-11-lesson.html#cond", "page": 254,
    "label": "التنسيق الشرطي"
   }
  },
@@ -649,7 +649,7 @@ const CH11_POOL = [
   ],
   "answerIndex": 1,
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#cellfmt",
+   "url": "chapters/chapter-11-lesson.html#cellfmt", "page": 251,
    "label": "تنسيق الخلايا"
   }
  }

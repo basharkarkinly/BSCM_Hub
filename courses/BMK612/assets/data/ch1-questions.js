@@ -15,7 +15,7 @@ const CH1_POOL = [
   "answerIndex": 1,
   "explanation": "✅ International marketing. هاد تعريف AMA حرفياً، وكلمة multinational هي المفتاح: النشاط بأكتر من بلد ومنسّق بيناتهن.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#definition",
+   "url": "chapters/chapter-1-lesson.html#definition", "page": 13,
    "label": "تعريف AMA"
   },
   "ar": {
@@ -35,7 +35,7 @@ const CH1_POOL = [
   "answer": true,
   "explanation": "✅ صح. هيك بيشرح الكتاب كلمة multinational بالتعريف.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#definition",
+   "url": "chapters/chapter-1-lesson.html#definition", "page": 13,
    "label": "تعريف AMA"
   },
   "ar": {
@@ -49,7 +49,7 @@ const CH1_POOL = [
   "answer": true,
   "explanation": "✅ صح. هاد التعريف التالت بالكتاب (ص 13).",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#def-3",
+   "url": "chapters/chapter-1-lesson.html#def-3", "page": 13,
    "label": "تعريف 3"
   },
   "ar": {
@@ -69,7 +69,7 @@ const CH1_POOL = [
   "answerIndex": 0,
   "explanation": "✅ No direct foreign marketing: «no active cultivation of customers… however, products may reach foreign markets».",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#stage-1",
+   "url": "chapters/chapter-1-lesson.html#stage-1", "page": 13,
    "label": "No Direct Foreign Marketing"
   },
   "ar": {
@@ -95,7 +95,7 @@ const CH1_POOL = [
   "answerIndex": 0,
   "explanation": "✅ No direct foreign marketing. هدول الطريقتين اللي بيوصل فيهن المنتج لبرّا بلا ما الشركة تعمل شي.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#stage-1",
+   "url": "chapters/chapter-1-lesson.html#stage-1", "page": 13,
    "label": "No Direct Foreign Marketing"
   },
   "ar": {
@@ -121,7 +121,7 @@ const CH1_POOL = [
   "answerIndex": 1,
   "explanation": "✅ Infrequent foreign marketing: الكلمة المفتاح temporary surpluses.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#stage-2",
+   "url": "chapters/chapter-1-lesson.html#stage-2", "page": 14,
    "label": "Infrequent Foreign Marketing"
   },
   "ar": {
@@ -147,7 +147,7 @@ const CH1_POOL = [
   "answerIndex": 2,
   "explanation": "✅ Infrequent foreign marketing. البيع لبرّا مؤقت، فالشركة ما بتغيّر لا تنظيمها ولا منتجاتها.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#stage-2",
+   "url": "chapters/chapter-1-lesson.html#stage-2", "page": 14,
    "label": "Infrequent Foreign Marketing"
   },
   "ar": {
@@ -167,7 +167,7 @@ const CH1_POOL = [
   "answer": false,
   "explanation": "❌ خطأ. الكتاب بيقول العكس: with <b>little or no intention</b> of maintaining continuous market representation، وأول ما يرجع الطلب المحلي يمتص الفائض بيوقف البيع لبرّا.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#stage-2",
+   "url": "chapters/chapter-1-lesson.html#stage-2", "page": 14,
    "label": "Infrequent Foreign Marketing"
   },
   "ar": {
@@ -187,7 +187,7 @@ const CH1_POOL = [
   "answerIndex": 3,
   "explanation": "✅ Regular foreign marketing: permanent productive capacity + continuing basis.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#stage-3",
+   "url": "chapters/chapter-1-lesson.html#stage-3", "page": 14,
    "label": "Regular Foreign Marketing"
   },
   "ar": {
@@ -213,7 +213,7 @@ const CH1_POOL = [
   "answerIndex": 1,
   "explanation": "✅ Regular foreign marketing. الكتاب حرفياً: Investments … are generally begun in this phase. (مو International.)",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#stage-3",
+   "url": "chapters/chapter-1-lesson.html#stage-3", "page": 14,
    "label": "Regular Foreign Marketing"
   },
   "ar": {
@@ -233,7 +233,7 @@ const CH1_POOL = [
   "answer": true,
   "explanation": "✅ صح. هيك بيقول الكتاب عن مرحلة Regular.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#stage-3",
+   "url": "chapters/chapter-1-lesson.html#stage-3", "page": 14,
    "label": "Regular Foreign Marketing"
   },
   "ar": {
@@ -253,7 +253,7 @@ const CH1_POOL = [
   "answerIndex": 0,
   "explanation": "✅ International marketing: fully committed and involved.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#stage-4",
+   "url": "chapters/chapter-1-lesson.html#stage-4", "page": 14,
    "label": "International Marketing (stage)"
   },
   "ar": {
@@ -279,7 +279,7 @@ const CH1_POOL = [
   "answerIndex": 2,
   "explanation": "✅ International marketing: dependent on foreign revenues.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#stage-4",
+   "url": "chapters/chapter-1-lesson.html#stage-4", "page": 14,
    "label": "International Marketing (stage)"
   },
   "ar": {
@@ -305,7 +305,7 @@ const CH1_POOL = [
   "answerIndex": 3,
   "explanation": "✅ Global marketing: the world including their home market as their market.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#stage-5",
+   "url": "chapters/chapter-1-lesson.html#stage-5", "page": 15,
    "label": "Global Marketing"
   },
   "ar": {
@@ -331,7 +331,7 @@ const CH1_POOL = [
   "answerIndex": 1,
   "explanation": "✅ Global marketing: overall strategy and image + commonalities + global standardization.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#stage-5",
+   "url": "chapters/chapter-1-lesson.html#stage-5", "page": 15,
    "label": "Global Marketing"
   },
   "ar": {
@@ -351,7 +351,7 @@ const CH1_POOL = [
   "answer": true,
   "explanation": "✅ صح. وهون الفرق: الشركة العالمية (global) بتشوف العالم كلو سوق واحد.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#stage-5",
+   "url": "chapters/chapter-1-lesson.html#stage-5", "page": 15,
    "label": "Global Marketing"
   },
   "ar": {
@@ -365,7 +365,7 @@ const CH1_POOL = [
   "answer": true,
   "explanation": "✅ صح. التوجهات الأربعة مجموعها اسمو EPRG framework.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#eprg",
+   "url": "chapters/chapter-1-lesson.html#eprg", "page": 15,
    "label": "إطار EPRG"
   },
   "ar": {
@@ -385,7 +385,7 @@ const CH1_POOL = [
   "answerIndex": 0,
   "explanation": "✅ Ethnocentric orientation. (📖 سؤال الكتاب 2، ص 27؛ الجواب ص 15)",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#ethno",
+   "url": "chapters/chapter-1-lesson.html#ethno", "page": 15,
    "label": "Ethnocentric"
   },
   "ar": {
@@ -412,7 +412,7 @@ const CH1_POOL = [
   "answerIndex": 3,
   "explanation": "✅ Ethnocentric: opportunities outside of the home country are routinely ignored (domestic companies).",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#ethno",
+   "url": "chapters/chapter-1-lesson.html#ethno", "page": 15,
    "label": "Ethnocentric"
   },
   "ar": {
@@ -438,7 +438,7 @@ const CH1_POOL = [
   "answerIndex": 2,
   "explanation": "✅ adaptation (تكييف). انتبه للفرق: adoption = تبنّي، adaptation = تكييف/تعديل.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#ethno-std",
+   "url": "chapters/chapter-1-lesson.html#ethno-std", "page": 16,
    "label": "Ethnocentric → Standardized"
   },
   "ar": {
@@ -464,7 +464,7 @@ const CH1_POOL = [
   "answerIndex": 1,
   "explanation": "✅ Ethnocentric.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#ethno-inferior",
+   "url": "chapters/chapter-1-lesson.html#ethno-inferior", "page": 16,
    "label": "Ethnocentric"
   },
   "ar": {
@@ -490,7 +490,7 @@ const CH1_POOL = [
   "answerIndex": 3,
   "explanation": "✅ Ethnocentric: dispose of surplus domestic production.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#ethno-surplus",
+   "url": "chapters/chapter-1-lesson.html#ethno-surplus", "page": 16,
    "label": "Ethnocentric"
   },
   "ar": {
@@ -510,7 +510,7 @@ const CH1_POOL = [
   "answer": false,
   "explanation": "❌ خطأ. الكتاب بيقول: ethnocentrism is one of the major internal <b>weaknesses</b> that must be overcome.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#ethno-weakness",
+   "url": "chapters/chapter-1-lesson.html#ethno-weakness", "page": 16,
    "label": "Ethnocentrism = weakness"
   },
   "ar": {
@@ -530,7 +530,7 @@ const CH1_POOL = [
   "answerIndex": 2,
   "explanation": "✅ Ethnocentric.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#ethno",
+   "url": "chapters/chapter-1-lesson.html#ethno", "page": 15,
    "label": "Ethnocentric"
   },
   "ar": {
@@ -550,7 +550,7 @@ const CH1_POOL = [
   "answer": true,
   "explanation": "✅ صح. وبتكون مقتنعة إنو المنتجات اللي نجحت ببلدها هي الأفضل.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#ethno-intl",
+   "url": "chapters/chapter-1-lesson.html#ethno-intl", "page": 15,
    "label": "Ethnocentric → international companies"
   },
   "ar": {
@@ -570,7 +570,7 @@ const CH1_POOL = [
   "answerIndex": 0,
   "explanation": "✅ Polycentric.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#poly",
+   "url": "chapters/chapter-1-lesson.html#poly", "page": 16,
    "label": "Polycentric"
   },
   "ar": {
@@ -596,7 +596,7 @@ const CH1_POOL = [
   "answerIndex": 3,
   "explanation": "✅ Polycentric.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#poly",
+   "url": "chapters/chapter-1-lesson.html#poly", "page": 16,
    "label": "Polycentric"
   },
   "ar": {
@@ -622,7 +622,7 @@ const CH1_POOL = [
   "answerIndex": 1,
   "explanation": "✅ Polycentric. (وما تخلط: Ethnocentric بالخارج = international، وGeocentric = global/transnational.)",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#poly-mnc",
+   "url": "chapters/chapter-1-lesson.html#poly-mnc", "page": 16,
    "label": "Polycentric → multinational"
   },
   "ar": {
@@ -648,7 +648,7 @@ const CH1_POOL = [
   "answerIndex": 2,
   "explanation": "✅ Polycentric. (📖 سؤال الكتاب 3، ص 27؛ الجواب ص 16)",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#poly",
+   "url": "chapters/chapter-1-lesson.html#poly", "page": 16,
    "label": "Polycentric"
   },
   "ar": {
@@ -675,7 +675,7 @@ const CH1_POOL = [
   "answerIndex": 1,
   "explanation": "✅ Polycentric: كل سوق إلو عبوة وتركيبة وإعلان.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#poly-unilever",
+   "url": "chapters/chapter-1-lesson.html#poly-unilever", "page": 16,
    "label": "Unilever Rexona"
   },
   "ar": {
@@ -701,7 +701,7 @@ const CH1_POOL = [
   "answerIndex": 0,
   "explanation": "✅ Regiocentric.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#regio",
+   "url": "chapters/chapter-1-lesson.html#regio", "page": 17,
    "label": "Regiocentric"
   },
   "ar": {
@@ -727,7 +727,7 @@ const CH1_POOL = [
   "answerIndex": 2,
   "explanation": "✅ NAFTA = the United States, Canada, and Mexico.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#regio-nafta",
+   "url": "chapters/chapter-1-lesson.html#regio-nafta", "page": 17,
    "label": "Regiocentric — NAFTA"
   },
   "ar": {
@@ -753,7 +753,7 @@ const CH1_POOL = [
   "answerIndex": 0,
   "explanation": "✅ Asia-Pacific and Europe (مثال الكتاب).",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#regio-gm",
+   "url": "chapters/chapter-1-lesson.html#regio-gm", "page": 17,
    "label": "Regiocentric — GM"
   },
   "ar": {
@@ -779,7 +779,7 @@ const CH1_POOL = [
   "answerIndex": 1,
   "explanation": "✅ Geocentric.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#geo",
+   "url": "chapters/chapter-1-lesson.html#geo", "page": 17,
    "label": "Geocentric"
   },
   "ar": {
@@ -805,7 +805,7 @@ const CH1_POOL = [
   "answerIndex": 3,
   "explanation": "✅ adopted (تبنّت). هون الكلمة adopted مو adaptation.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#geo-adopted",
+   "url": "chapters/chapter-1-lesson.html#geo-adopted", "page": 17,
    "label": "Geocentric → global/transnational"
   },
   "ar": {
@@ -831,7 +831,7 @@ const CH1_POOL = [
   "answerIndex": 2,
   "explanation": "✅ Geocentric.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#geo-serve",
+   "url": "chapters/chapter-1-lesson.html#geo-serve", "page": 17,
    "label": "Geocentric"
   },
   "ar": {
@@ -851,7 +851,7 @@ const CH1_POOL = [
   "answer": true,
   "explanation": "✅ صح. مثال الكتاب عن Geocentric.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#geo-hq",
+   "url": "chapters/chapter-1-lesson.html#geo-hq", "page": 17,
    "label": "Geocentric — Harley & Waterford"
   },
   "ar": {
@@ -871,7 +871,7 @@ const CH1_POOL = [
   "answerIndex": 3,
   "explanation": "✅ All of the above. التلاتة من القوى الدافعة الستة (مع الحاجات وثورة المعلومات، الاتصالات والنقل، والرافعة).",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#drivers",
+   "url": "chapters/chapter-1-lesson.html#drivers", "page": 17,
    "label": "القوى الدافعة"
   },
   "ar": {
@@ -891,7 +891,7 @@ const CH1_POOL = [
   "answer": false,
   "explanation": "❌ خطأ. الكتاب: have <b>fallen</b> tremendously over the past 100 years.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#d-comm",
+   "url": "chapters/chapter-1-lesson.html#d-comm", "page": 18,
    "label": "تحسّن الاتصالات والنقل"
   },
   "ar": {
@@ -905,7 +905,7 @@ const CH1_POOL = [
   "answer": true,
   "explanation": "✅ صح.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#d-trade",
+   "url": "chapters/chapter-1-lesson.html#d-trade", "page": 19,
    "label": "Multilateral Trade Agreements"
   },
   "ar": {
@@ -925,7 +925,7 @@ const CH1_POOL = [
   "answerIndex": 1,
   "explanation": "✅ the United States, Canada and Mexico.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#d-trade",
+   "url": "chapters/chapter-1-lesson.html#d-trade", "page": 19,
    "label": "Multilateral Trade Agreements"
   },
   "ar": {
@@ -945,7 +945,7 @@ const CH1_POOL = [
   "answer": false,
   "explanation": "❌ خطأ. الصح: major investments and <b>long</b> periods of development (متل الأدوية 6–10 سنين).",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#d-cost",
+   "url": "chapters/chapter-1-lesson.html#d-cost", "page": 19,
    "label": "كلفة تطوير المنتجات"
   },
   "ar": {
@@ -965,7 +965,7 @@ const CH1_POOL = [
   "answerIndex": 1,
   "explanation": "✅ $50 million to $100 million، ولا سوق وطني لحالو بيرجّعها، فلازم السوق العالمي.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#d-cost",
+   "url": "chapters/chapter-1-lesson.html#d-cost", "page": 19,
    "label": "كلفة تطوير المنتجات"
   },
   "ar": {
@@ -985,7 +985,7 @@ const CH1_POOL = [
   "answer": false,
   "explanation": "❌ خطأ. الكتاب: Most global markets do <b>not</b> exist in nature; marketing efforts must create them (مثال المشروبات الغازية).",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#d-needs",
+   "url": "chapters/chapter-1-lesson.html#d-needs", "page": 18,
    "label": "حاجات السوق وثورة المعلومات"
   },
   "ar": {
@@ -999,7 +999,7 @@ const CH1_POOL = [
   "answer": true,
   "explanation": "✅ صح. الشركات العالمية «raise the bar».",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#d-quality",
+   "url": "chapters/chapter-1-lesson.html#d-quality", "page": 19,
    "label": "الجودة"
   },
   "ar": {
@@ -1019,7 +1019,7 @@ const CH1_POOL = [
   "answerIndex": 3,
   "explanation": "✅ Leverage. (📖 سؤال الكتاب 4، ص 27؛ الجواب ص 19)",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#d-leverage",
+   "url": "chapters/chapter-1-lesson.html#d-leverage", "page": 27,
    "label": "Leverage"
   },
   "ar": {
@@ -1046,7 +1046,7 @@ const CH1_POOL = [
   "answerIndex": 0,
   "explanation": "✅ Experience transfers.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#lev-exp",
+   "url": "chapters/chapter-1-lesson.html#lev-exp", "page": 20,
    "label": "Experience Transfers"
   },
   "ar": {
@@ -1072,7 +1072,7 @@ const CH1_POOL = [
   "answerIndex": 1,
   "explanation": "✅ global strategy، المبنية على نظام معلومات بيمسح بيئة الأعمال العالمية.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#lev-strategy",
+   "url": "chapters/chapter-1-lesson.html#lev-strategy", "page": 19,
    "label": "Global Strategy"
   },
   "ar": {
@@ -1098,7 +1098,7 @@ const CH1_POOL = [
   "answerIndex": 3,
   "explanation": "✅ Global strategy. انتبه: Resource utilization كمان فيها «scan the world» بس لتلاقي ناس ومال ومواد خام، أما نظام المعلومات اللي بيلاقي الفرص والتهديدات فهو Global strategy.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#lev-strategy",
+   "url": "chapters/chapter-1-lesson.html#lev-strategy", "page": 20,
    "label": "Global Strategy"
   },
   "ar": {
@@ -1118,7 +1118,7 @@ const CH1_POOL = [
   "answer": true,
   "explanation": "✅ صح.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#lev-res",
+   "url": "chapters/chapter-1-lesson.html#lev-res", "page": 20,
    "label": "Resource Utilization"
   },
   "ar": {
@@ -1138,7 +1138,7 @@ const CH1_POOL = [
   "answerIndex": 3,
   "explanation": "✅ All of the above: myopia & organizational culture, national controls, opposition to globalization.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#restraining",
+   "url": "chapters/chapter-1-lesson.html#restraining", "page": 20,
    "label": "القوى المعيقة"
   },
   "ar": {
@@ -1164,7 +1164,7 @@ const CH1_POOL = [
   "answerIndex": 1,
   "explanation": "✅ Myopia (management myopia).",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#r-myopia",
+   "url": "chapters/chapter-1-lesson.html#r-myopia", "page": 21,
    "label": "Management Myopia"
   },
   "ar": {
@@ -1190,7 +1190,7 @@ const CH1_POOL = [
   "answerIndex": 3,
   "explanation": "✅ UK. وبعدين اشترتها Gillette.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#r-parker",
+   "url": "chapters/chapter-1-lesson.html#r-parker", "page": 21,
    "label": "Parker Pen"
   },
   "ar": {
@@ -1210,7 +1210,7 @@ const CH1_POOL = [
   "answer": true,
   "explanation": "✅ صح.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#r-controls",
+   "url": "chapters/chapter-1-lesson.html#r-controls", "page": 21,
    "label": "National Controls"
   },
   "ar": {
@@ -1224,7 +1224,7 @@ const CH1_POOL = [
   "answer": true,
   "explanation": "✅ صح.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#r-controls",
+   "url": "chapters/chapter-1-lesson.html#r-controls", "page": 21,
    "label": "National Controls"
   },
   "ar": {
@@ -1238,7 +1238,7 @@ const CH1_POOL = [
   "answer": true,
   "explanation": "✅ صح، لأنو بيقطع الرابط بين الحكومة والشركات.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#r-controls",
+   "url": "chapters/chapter-1-lesson.html#r-controls", "page": 21,
    "label": "National Controls"
   },
   "ar": {
@@ -1252,7 +1252,7 @@ const CH1_POOL = [
   "answer": true,
   "explanation": "✅ صح.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#r-opposition",
+   "url": "chapters/chapter-1-lesson.html#r-opposition", "page": 21,
    "label": "Opposition to Globalization"
   },
   "ar": {
@@ -1272,7 +1272,7 @@ const CH1_POOL = [
   "answerIndex": 3,
   "explanation": "✅ All of the above (ومعهن: مستوى المعيشة، التوظيف، ترويج المبيعات، التضخم).",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#benefits",
+   "url": "chapters/chapter-1-lesson.html#benefits", "page": 12,
    "label": "فوائد التسويق الدولي"
   },
   "ar": {
@@ -1298,7 +1298,7 @@ const CH1_POOL = [
   "answerIndex": 0,
   "explanation": "✅ the USA.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#b-survive",
+   "url": "chapters/chapter-1-lesson.html#b-survive", "page": 22,
    "label": "Survive and growth"
   },
   "ar": {
@@ -1324,7 +1324,7 @@ const CH1_POOL = [
   "answerIndex": 1,
   "explanation": "✅ foreign markets.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#b-survive",
+   "url": "chapters/chapter-1-lesson.html#b-survive", "page": 22,
    "label": "Survive and growth"
   },
   "ar": {
@@ -1344,7 +1344,7 @@ const CH1_POOL = [
   "answer": false,
   "explanation": "❌ خطأ. الصح: the <b>largest</b> single market (حوالي 25%)، ولهيك 75% من الإمكانات برّاها.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#b-sales",
+   "url": "chapters/chapter-1-lesson.html#b-sales", "page": 22,
    "label": "Sales and profits"
   },
   "ar": {
@@ -1364,7 +1364,7 @@ const CH1_POOL = [
   "answerIndex": 3,
   "explanation": "✅ Coca-Cola.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#b-sales",
+   "url": "chapters/chapter-1-lesson.html#b-sales", "page": 22,
    "label": "Sales and profits"
   },
   "ar": {
@@ -1390,7 +1390,7 @@ const CH1_POOL = [
   "answerIndex": 2,
   "explanation": "✅ diversifying (Diversification).",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#b-diversification",
+   "url": "chapters/chapter-1-lesson.html#b-diversification", "page": 22,
    "label": "Diversification"
   },
   "ar": {
@@ -1410,7 +1410,7 @@ const CH1_POOL = [
   "answer": true,
   "explanation": "✅ صح.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#b-inflation",
+   "url": "chapters/chapter-1-lesson.html#b-inflation", "page": 23,
    "label": "Inflation and WPI"
   },
   "ar": {
@@ -1424,7 +1424,7 @@ const CH1_POOL = [
   "answer": true,
   "explanation": "✅ صح.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#b-inflation",
+   "url": "chapters/chapter-1-lesson.html#b-inflation", "page": 23,
    "label": "Inflation and WPI"
   },
   "ar": {
@@ -1438,7 +1438,7 @@ const CH1_POOL = [
   "answer": true,
   "explanation": "✅ صح، والحواجز الجمركية ساهمت بكساد 1930.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#b-employ",
+   "url": "chapters/chapter-1-lesson.html#b-employ", "page": 23,
    "label": "Employment"
   },
   "ar": {
@@ -1452,7 +1452,7 @@ const CH1_POOL = [
   "answer": true,
   "explanation": "✅ صح (فائدة Sales promotion).",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#b-promotion",
+   "url": "chapters/chapter-1-lesson.html#b-promotion", "page": 23,
    "label": "Sales promotion"
   },
   "ar": {
@@ -1472,7 +1472,7 @@ const CH1_POOL = [
   "answerIndex": 2,
   "explanation": "✅ global village. (📖 سؤال الكتاب 1، ص 27؛ الجواب ص 25 بحالة McDonald's)",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#case-mcd",
+   "url": "chapters/chapter-1-lesson.html#case-mcd", "page": 25,
    "label": "Case 1-2 McDonald's"
   },
   "ar": {
@@ -1493,7 +1493,7 @@ const CH1_POOL = [
   "answer": true,
   "explanation": "✅ صح، يعني يحوّلها لـGeocentric.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#case-fiat",
+   "url": "chapters/chapter-1-lesson.html#case-fiat", "page": 24,
    "label": "Case 1-1 Fiat"
   },
   "ar": {

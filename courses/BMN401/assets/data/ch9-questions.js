@@ -8,7 +8,7 @@ const CH9_POOL = [
   "explanation": "صحيح، الرقابة وسيلة لا غاية.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#control-definition-goals",
+   "url": "chapters/chapter-9-lesson.html#control-definition-goals", "page": 192,
    "label": "تعريف الرقابة وأهدافها"
   }
  },
@@ -19,7 +19,7 @@ const CH9_POOL = [
   "explanation": "المفهوم الحديث يوضح أهمية الدور الواسع للرقابة، لا محدوديته.",
   "answer": false,
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#control-definition-goals",
+   "url": "chapters/chapter-9-lesson.html#control-definition-goals", "page": 192,
    "label": "تعريف الرقابة وأهدافها"
   }
  },
@@ -30,7 +30,7 @@ const CH9_POOL = [
   "explanation": "صحيح.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#control-definition-goals",
+   "url": "chapters/chapter-9-lesson.html#control-definition-goals", "page": 192,
    "label": "تعريف الرقابة وأهدافها"
   }
  },
@@ -52,7 +52,7 @@ const CH9_POOL = [
   "explanation": "تقييد السلطة من فوائد الرقابة، لا من سلبياتها.",
   "answer": false,
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#control-benefits",
+   "url": "chapters/chapter-9-lesson.html#control-benefits", "page": 194,
    "label": "فوائد الرقابة"
   }
  },
@@ -63,7 +63,7 @@ const CH9_POOL = [
   "explanation": "صحيح.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#control-benefits",
+   "url": "chapters/chapter-9-lesson.html#control-benefits", "page": 194,
    "label": "فوائد الرقابة"
   }
  },
@@ -74,7 +74,7 @@ const CH9_POOL = [
   "explanation": "هذا تعريف المعايير الكمية، لا النوعية.",
   "answer": false,
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#control-steps",
+   "url": "chapters/chapter-9-lesson.html#control-steps", "page": 195,
    "label": "خطوات العملية الرقابية"
   }
  },
@@ -85,7 +85,7 @@ const CH9_POOL = [
   "explanation": "صحيح.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#control-steps",
+   "url": "chapters/chapter-9-lesson.html#control-steps", "page": 196,
    "label": "خطوات العملية الرقابية"
   }
  },
@@ -96,7 +96,7 @@ const CH9_POOL = [
   "explanation": "الخطوة الأخيرة هي اتخاذ الإجراء التصحيحي، لا مجرد المقارنة.",
   "answer": false,
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#control-steps",
+   "url": "chapters/chapter-9-lesson.html#control-steps", "page": 196,
    "label": "خطوات العملية الرقابية"
   }
  },
@@ -118,7 +118,7 @@ const CH9_POOL = [
   "explanation": "صحيح.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#control-types-tools",
+   "url": "chapters/chapter-9-lesson.html#control-types-tools", "page": 198,
    "label": "أنواع وأدوات الرقابة"
   }
  },
@@ -129,7 +129,7 @@ const CH9_POOL = [
   "explanation": "صحيح.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#control-types-tools",
+   "url": "chapters/chapter-9-lesson.html#control-types-tools", "page": 202,
    "label": "أنواع وأدوات الرقابة"
   }
  },
@@ -140,7 +140,7 @@ const CH9_POOL = [
   "explanation": "التقارير الإدارية تُعد الأكثر رسمية، لا الأقل.",
   "answer": false,
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#control-types-tools",
+   "url": "chapters/chapter-9-lesson.html#control-types-tools", "page": 202,
    "label": "أنواع وأدوات الرقابة"
   }
  },
@@ -151,7 +151,7 @@ const CH9_POOL = [
   "explanation": "كلما تعقّد الهيكل احتاج نظامًا رقابيًا متكاملاً معه، لا بسيطًا.",
   "answer": false,
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#qn-9-13",
+   "url": "chapters/chapter-9-lesson.html#qn-9-13", "page": 194,
    "label": "أنواع وأدوات الرقابة"
   }
  },
@@ -168,7 +168,7 @@ const CH9_POOL = [
   ],
   "answerIndex": 1,
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#control-steps",
+   "url": "chapters/chapter-9-lesson.html#control-steps", "page": 195,
    "label": "خطوات العملية الرقابية"
   }
  },
@@ -185,7 +185,7 @@ const CH9_POOL = [
   ],
   "answerIndex": 0,
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#control-definition-goals",
+   "url": "chapters/chapter-9-lesson.html#control-definition-goals", "page": 199,
    "label": "تعريف الرقابة وأهدافها"
   }
  },
@@ -196,7 +196,7 @@ const CH9_POOL = [
   "answer": true,
   "explanation": "صحيح.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#control-definition-goals",
+   "url": "chapters/chapter-9-lesson.html#control-definition-goals", "page": 192,
    "label": "تعريف الرقابة وأهدافها"
   }
  },
@@ -207,7 +207,7 @@ const CH9_POOL = [
   "answer": true,
   "explanation": "صحيح.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#control-definition-goals",
+   "url": "chapters/chapter-9-lesson.html#control-definition-goals", "page": 192,
    "label": "تعريف الرقابة وأهدافها"
   }
  },
@@ -218,7 +218,7 @@ const CH9_POOL = [
   "answer": true,
   "explanation": "صحيح.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#control-definition-goals",
+   "url": "chapters/chapter-9-lesson.html#control-definition-goals", "page": 192,
    "label": "تعريف الرقابة وأهدافها"
   }
  },
@@ -229,7 +229,7 @@ const CH9_POOL = [
   "answer": true,
   "explanation": "صحيح.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#control-benefits",
+   "url": "chapters/chapter-9-lesson.html#control-benefits", "page": 194,
    "label": "فوائد الرقابة"
   }
  },
@@ -240,7 +240,7 @@ const CH9_POOL = [
   "answer": false,
   "explanation": "خطأ: الأولى تحديد المعايير، والأخيرة الإجراء التصحيحي.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#control-steps",
+   "url": "chapters/chapter-9-lesson.html#control-steps", "page": 196,
    "label": "خطوات العملية الرقابية"
   }
  },
@@ -251,7 +251,7 @@ const CH9_POOL = [
   "answer": true,
   "explanation": "صحيح.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#control-steps",
+   "url": "chapters/chapter-9-lesson.html#control-steps", "page": 195,
    "label": "خطوات العملية الرقابية"
   }
  },
@@ -262,7 +262,7 @@ const CH9_POOL = [
   "answer": true,
   "explanation": "صحيح.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#control-steps",
+   "url": "chapters/chapter-9-lesson.html#control-steps", "page": 196,
    "label": "خطوات العملية الرقابية"
   }
  },
@@ -273,7 +273,7 @@ const CH9_POOL = [
   "answer": true,
   "explanation": "صحيح.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#control-types-tools",
+   "url": "chapters/chapter-9-lesson.html#control-types-tools", "page": 204,
    "label": "أنواع وأدوات الرقابة"
   }
  },
@@ -290,7 +290,7 @@ const CH9_POOL = [
   "answerIndex": 0,
   "explanation": "الترتيب: معايير، قياس، مقارنة، إجراء تصحيحي.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#control-steps",
+   "url": "chapters/chapter-9-lesson.html#control-steps", "page": 196,
    "label": "خطوات العملية الرقابية"
   }
  },
@@ -307,7 +307,7 @@ const CH9_POOL = [
   "answerIndex": 2,
   "explanation": "تصنيفات المعايير.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#control-steps",
+   "url": "chapters/chapter-9-lesson.html#control-steps", "page": 195,
    "label": "خطوات العملية الرقابية"
   }
  },
@@ -318,7 +318,7 @@ const CH9_POOL = [
   "explanation": "خطأ: أربع مراحل بتبلش بتحديد الأهداف والمعايير وبتنتهي باتخاذ الإجراءات التصحيحية.",
   "answer": false,
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#control-steps",
+   "url": "chapters/chapter-9-lesson.html#control-steps", "page": 195,
    "label": "مراحل العملية الرقابية"
   }
  },
@@ -329,7 +329,7 @@ const CH9_POOL = [
   "explanation": "صحيح، وسيلة لتحسين مستوى أداء المنظمة.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#control-definition-goals",
+   "url": "chapters/chapter-9-lesson.html#control-definition-goals", "page": 192,
    "label": "تعريف الرقابة"
   }
  },
@@ -340,7 +340,7 @@ const CH9_POOL = [
   "explanation": "خطأ: بتنمارس من جهاز رقابي داخلي أو خارجي (شركات التدقيق، ديوان الرقابة المالية…).",
   "answer": false,
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#control-types-tools",
+   "url": "chapters/chapter-9-lesson.html#control-types-tools", "page": 201,
    "label": "أنواع الرقابة"
   }
  },
@@ -351,7 +351,7 @@ const CH9_POOL = [
   "explanation": "صحيح: وضع حدود لممارسة السلطة المفوضة بدون موافقة سلطة أعلى.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#control-benefits",
+   "url": "chapters/chapter-9-lesson.html#control-benefits", "page": 194,
    "label": "فوائد الرقابة"
   }
  },
@@ -368,7 +368,7 @@ const CH9_POOL = [
   ],
   "answerIndex": 2,
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#control-types-tools",
+   "url": "chapters/chapter-9-lesson.html#control-types-tools", "page": 202,
    "label": "وسائل الرقابة"
   }
  },
@@ -385,7 +385,7 @@ const CH9_POOL = [
   ],
   "answerIndex": 2,
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#control-steps",
+   "url": "chapters/chapter-9-lesson.html#control-steps", "page": 195,
    "label": "المعايير"
   }
  },
@@ -402,7 +402,7 @@ const CH9_POOL = [
   ],
   "answerIndex": 0,
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#control-types-tools",
+   "url": "chapters/chapter-9-lesson.html#control-types-tools", "page": 199,
    "label": "أنواع الرقابة حسب الموعد"
   }
  },
@@ -413,7 +413,7 @@ const CH9_POOL = [
   "explanation": "صحيح حسب المقرر.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#control-types-tools",
+   "url": "chapters/chapter-9-lesson.html#control-types-tools", "page": 198,
    "label": "أنواع الرقابة حسب الموعد"
   }
  },
@@ -424,7 +424,7 @@ const CH9_POOL = [
   "explanation": "خطأ: التوقيت ما بيعني السرعة، بل وصول المعلومة بالوقت المناسب وللجهة المستفيدة.",
   "answer": false,
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#control-types-tools",
+   "url": "chapters/chapter-9-lesson.html#control-types-tools", "page": 204,
    "label": "خصائص النظام الرقابي"
   }
  },
@@ -441,7 +441,7 @@ const CH9_POOL = [
   ],
   "answerIndex": 3,
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#control-definition-goals",
+   "url": "chapters/chapter-9-lesson.html#control-definition-goals", "page": 193,
    "label": "أغراض الرقابة"
   }
  },
@@ -452,7 +452,7 @@ const CH9_POOL = [
   "explanation": "صحيح، فلازم يتحلل الأمر بدقة.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#control-steps",
+   "url": "chapters/chapter-9-lesson.html#control-steps", "page": 196,
    "label": "مقارنة النتائج"
   }
  }

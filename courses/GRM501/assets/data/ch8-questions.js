@@ -14,7 +14,7 @@ const CH8_POOL = [
   ],
   "answerIndex": 1,
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#experimental-designs",
+   "url": "chapters/chapter-8-lesson.html#experimental-designs", "page": 176,
    "label": "أنواع التصاميم التجريبية"
   }
  },
@@ -31,7 +31,7 @@ const CH8_POOL = [
   ],
   "answerIndex": 2,
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#experimental-designs",
+   "url": "chapters/chapter-8-lesson.html#experimental-designs", "page": 176,
    "label": "أنواع التصاميم التجريبية"
   }
  },
@@ -48,7 +48,7 @@ const CH8_POOL = [
   ],
   "answerIndex": 1,
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#extraneous",
+   "url": "chapters/chapter-8-lesson.html#extraneous", "page": 166,
    "label": "المتغيرات الخارجية العامة"
   }
  },
@@ -65,7 +65,7 @@ const CH8_POOL = [
   ],
   "answerIndex": 3,
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#extraneous",
+   "url": "chapters/chapter-8-lesson.html#extraneous", "page": 167,
    "label": "المتغيرات الخارجية العامة"
   }
  },
@@ -76,7 +76,7 @@ const CH8_POOL = [
   "explanation": "صحيح — وهاد من أهم عقبات استخدام البحوث التجريبية.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#exp-vs-nonexp",
+   "url": "chapters/chapter-8-lesson.html#exp-vs-nonexp", "page": 179,
    "label": "عقبات التجارب"
   }
  },
@@ -93,7 +93,7 @@ const CH8_POOL = [
   ],
   "answerIndex": 0,
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#statistical-designs",
+   "url": "chapters/chapter-8-lesson.html#statistical-designs", "page": 173,
    "label": "التصاميم الإحصائية"
   }
  },
@@ -103,7 +103,7 @@ const CH8_POOL = [
   "answer": false,
   "explanation": "خطأ: تستخدم للاستدلال على العلاقات السببية.",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#causality",
+   "url": "chapters/chapter-8-lesson.html#causality", "page": 162,
    "label": "مفهوم السببية وشروطها"
   }
  },
@@ -113,7 +113,7 @@ const CH8_POOL = [
   "answer": false,
   "explanation": "خطأ: التجريبية تضبط المتغيرات وتحقق شروط السببية.",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#exp-vs-nonexp",
+   "url": "chapters/chapter-8-lesson.html#exp-vs-nonexp", "page": 179,
    "label": "التجريبي مقابل غير التجريبي"
   }
  },
@@ -123,7 +123,7 @@ const CH8_POOL = [
   "answer": false,
   "explanation": "خطأ: الباحث يتحكم بمستوياته.",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#basic-concepts",
+   "url": "chapters/chapter-8-lesson.html#basic-concepts", "page": 164,
    "label": "التعريفات الأساسية"
   }
  },
@@ -133,7 +133,7 @@ const CH8_POOL = [
   "answer": false,
   "explanation": "خطأ: متغير خارجي واحد فقط.",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#statistical-designs",
+   "url": "chapters/chapter-8-lesson.html#statistical-designs", "page": 173,
    "label": "التصاميم الإحصائية"
   }
  },
@@ -143,7 +143,7 @@ const CH8_POOL = [
   "answer": true,
   "explanation": "صحيح.",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#validity",
+   "url": "chapters/chapter-8-lesson.html#validity", "page": 164,
    "label": "صلاحية التجربة"
   }
  },
@@ -153,7 +153,7 @@ const CH8_POOL = [
   "answer": true,
   "explanation": "صحيح.",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#causality",
+   "url": "chapters/chapter-8-lesson.html#causality", "page": 161,
    "label": "مفهوم السببية وشروطها"
   }
  },
@@ -163,7 +163,7 @@ const CH8_POOL = [
   "answer": true,
   "explanation": "صحيح.",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#basic-concepts",
+   "url": "chapters/chapter-8-lesson.html#basic-concepts", "page": 164,
    "label": "التعريفات الأساسية"
   }
  },
@@ -173,7 +173,7 @@ const CH8_POOL = [
   "answer": false,
   "explanation": "خطأ: مكلفة ومن الصعب تنفيذها وتتطلب وقتاً.",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#exp-vs-nonexp",
+   "url": "chapters/chapter-8-lesson.html#exp-vs-nonexp", "page": 179,
    "label": "عقبات التجارب"
   }
  },
@@ -190,7 +190,7 @@ const CH8_POOL = [
   "answerIndex": 1,
   "explanation": "الشروط: تغير مترافق، ترتيب زمني، غياب عوامل أخرى، قابلية التكرار.",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#causality",
+   "url": "chapters/chapter-8-lesson.html#causality", "page": 162,
    "label": "مفهوم السببية وشروطها"
   }
  },
@@ -207,7 +207,7 @@ const CH8_POOL = [
   "answerIndex": 1,
   "explanation": "حسب المقرر قيود المربع اللاتيني: عدد متساوٍ من الصفوف والأعمدة والمستويات، وما بيسمح بأكتر من متغيرين خارجيين، وما بيفحص التفاعل بينهن. «يسيطر على متغير واحد فقط» قيد القطاعي العشوائي (اللاتيني بيسيطر على اتنين)، وتعدد السيناريوهات عيب العاملي.",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#statistical-designs",
+   "url": "chapters/chapter-8-lesson.html#statistical-designs", "page": 173,
    "label": "التصاميم الإحصائية"
   }
  },
@@ -224,7 +224,7 @@ const CH8_POOL = [
   "answerIndex": 3,
   "explanation": "غير المرتبط.",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#experimental-designs",
+   "url": "chapters/chapter-8-lesson.html#experimental-designs", "page": 175,
    "label": "أنواع التصاميم التجريبية"
   }
  },
@@ -241,7 +241,7 @@ const CH8_POOL = [
   "answerIndex": 3,
   "explanation": "هو المرتبط.",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#experimental-designs",
+   "url": "chapters/chapter-8-lesson.html#experimental-designs", "page": 176,
    "label": "أنواع التصاميم التجريبية"
   }
  },
@@ -258,7 +258,7 @@ const CH8_POOL = [
   "answerIndex": 2,
   "explanation": "لا يمكن تطبيق داخل الأفراد حينها.",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#experimental-designs",
+   "url": "chapters/chapter-8-lesson.html#experimental-designs", "page": 177,
    "label": "أنواع التصاميم التجريبية"
   }
  },
@@ -275,7 +275,7 @@ const CH8_POOL = [
   "answerIndex": 2,
   "explanation": "التعميم.",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#validity",
+   "url": "chapters/chapter-8-lesson.html#validity", "page": 165,
    "label": "صلاحية التجربة"
   }
  },
@@ -286,7 +286,7 @@ const CH8_POOL = [
   "answer": false,
   "explanation": "خطأ: الظروف الاصطناعية تعزز الداخلية وتقلل قابلية التعميم أي الخارجية.",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#validity",
+   "url": "chapters/chapter-8-lesson.html#validity", "page": 165,
    "label": "صلاحية التجربة"
   }
  },
@@ -303,7 +303,7 @@ const CH8_POOL = [
   "answerIndex": 3,
   "explanation": "التفاعلي: قياس مسبق يؤثر على استجابة الوحدات للمتحكَّم به.",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#extraneous",
+   "url": "chapters/chapter-8-lesson.html#extraneous", "page": 166,
    "label": "المتغيرات الخارجية العامة"
   }
  },
@@ -320,7 +320,7 @@ const CH8_POOL = [
   "answerIndex": 2,
   "explanation": "مثل رفض الوحدات الاستمرار.",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#extraneous",
+   "url": "chapters/chapter-8-lesson.html#extraneous", "page": 167,
    "label": "المتغيرات الخارجية العامة"
   }
  },
@@ -337,7 +337,7 @@ const CH8_POOL = [
   "answerIndex": 3,
   "explanation": "إهمال العوامل الديموغرافية والثقافية.",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#extraneous",
+   "url": "chapters/chapter-8-lesson.html#extraneous", "page": 167,
    "label": "المتغيرات الخارجية العامة"
   }
  },
@@ -354,7 +354,7 @@ const CH8_POOL = [
   "answerIndex": 3,
   "explanation": "التاريخ.",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#extraneous",
+   "url": "chapters/chapter-8-lesson.html#extraneous", "page": 165,
    "label": "المتغيرات الخارجية العامة"
   }
  },
@@ -365,7 +365,7 @@ const CH8_POOL = [
   "answer": true,
   "explanation": "صحيح.",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#extraneous",
+   "url": "chapters/chapter-8-lesson.html#extraneous", "page": 166,
    "label": "المتغيرات الخارجية العامة"
   }
  },
@@ -382,7 +382,7 @@ const CH8_POOL = [
   "answerIndex": 0,
   "explanation": "وهي أقل فعالية مع العينات الصغيرة.",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#control-methods",
+   "url": "chapters/chapter-8-lesson.html#control-methods", "page": 168,
    "label": "أساليب السيطرة"
   }
  },
@@ -393,7 +393,7 @@ const CH8_POOL = [
   "answer": true,
   "explanation": "صحيح.",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#control-methods",
+   "url": "chapters/chapter-8-lesson.html#control-methods", "page": 168,
    "label": "أساليب السيطرة"
   }
  },
@@ -410,7 +410,7 @@ const CH8_POOL = [
   "answerIndex": 3,
   "explanation": "قياس الخارجية وتعديل تأثيرها إحصائياً.",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#control-methods",
+   "url": "chapters/chapter-8-lesson.html#control-methods", "page": 169,
    "label": "أساليب السيطرة"
   }
  },
@@ -427,7 +427,7 @@ const CH8_POOL = [
   "answerIndex": 1,
   "explanation": "خلية لكل سيناريو.",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#statistical-designs",
+   "url": "chapters/chapter-8-lesson.html#statistical-designs", "page": 174,
    "label": "التصاميم الإحصائية"
   }
  },
@@ -438,7 +438,7 @@ const CH8_POOL = [
   "answer": true,
   "explanation": "صحيح.",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#experimental-designs",
+   "url": "chapters/chapter-8-lesson.html#experimental-designs", "page": 176,
    "label": "أنواع التصاميم التجريبية"
   }
  },
@@ -449,7 +449,7 @@ const CH8_POOL = [
   "answer": true,
   "explanation": "صحيح.",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#lab-field",
+   "url": "chapters/chapter-8-lesson.html#lab-field", "page": 178,
    "label": "المخبرية والميدانية"
   }
  },
@@ -460,7 +460,7 @@ const CH8_POOL = [
   "answer": false,
   "explanation": "خطأ: أصعب وأغلى.",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#lab-field",
+   "url": "chapters/chapter-8-lesson.html#lab-field", "page": 178,
    "label": "المخبرية والميدانية"
   }
  },
@@ -471,7 +471,7 @@ const CH8_POOL = [
   "answer": false,
   "explanation": "خطأ: التجارب تحققه بالتحكم بتوقيت إدخال المتغير.",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#exp-vs-nonexp",
+   "url": "chapters/chapter-8-lesson.html#exp-vs-nonexp", "page": 179,
    "label": "التجريبي مقابل غير التجريبي"
   }
  },
@@ -488,7 +488,7 @@ const CH8_POOL = [
   ],
   "answerIndex": 3,
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#statistical-designs",
+   "url": "chapters/chapter-8-lesson.html#statistical-designs", "page": 172,
    "label": "التصاميم الإحصائية"
   }
  },
@@ -505,7 +505,7 @@ const CH8_POOL = [
   ],
   "answerIndex": 0,
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#experimental-designs",
+   "url": "chapters/chapter-8-lesson.html#experimental-designs", "page": 183,
    "label": "التصاميم التجريبية"
   }
  },
@@ -522,7 +522,7 @@ const CH8_POOL = [
   ],
   "answerIndex": 1,
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#experimental-designs",
+   "url": "chapters/chapter-8-lesson.html#experimental-designs", "page": 176,
    "label": "التصاميم التجريبية"
   }
  }

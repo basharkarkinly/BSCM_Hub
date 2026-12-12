@@ -14,7 +14,7 @@ const CH1_POOL = [
   "answerIndex": 3,
   "explanation": "المفاهيم الأساسية الخمسة حسب المقرر: الحاجات والرغبات والطلبات، المنتج، القيمة المدركة، التبادل، والسوق.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#basics",
+   "url": "chapters/chapter-1-lesson.html#basics", "page": 10,
    "label": "المفاهيم الأساسية في التسويق"
   }
  },
@@ -31,7 +31,7 @@ const CH1_POOL = [
   "answerIndex": 1,
   "explanation": "هذا تعريف جمعية التسويق الأمريكية (AMA) للتسويق.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#concept",
+   "url": "chapters/chapter-1-lesson.html#concept", "page": 10,
    "label": "مفهوم التسويق ونشاطاته"
   }
  },
@@ -48,7 +48,7 @@ const CH1_POOL = [
   "answerIndex": 1,
   "explanation": "الطلب = رغبة + قدرة شرائية. كتار بيرغبوا بسيارة Mercedes بس قلال عندهم القدرة على شرائها.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#basics",
+   "url": "chapters/chapter-1-lesson.html#basics", "page": 11,
    "label": "المفاهيم الأساسية في التسويق"
   }
  },
@@ -65,7 +65,7 @@ const CH1_POOL = [
   "answerIndex": 3,
   "explanation": "هذا تعريف القيمة المدركة Perceived Value.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#basics",
+   "url": "chapters/chapter-1-lesson.html#basics", "page": 12,
    "label": "المفاهيم الأساسية في التسويق"
   }
  },
@@ -82,7 +82,7 @@ const CH1_POOL = [
   "answerIndex": 2,
   "explanation": "الحاجة حالة حرمان بتتولد مع الإنسان (طعام، ماء، هواء، مأوى).",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#basics",
+   "url": "chapters/chapter-1-lesson.html#basics", "page": 10,
    "label": "المفاهيم الأساسية في التسويق"
   }
  },
@@ -99,7 +99,7 @@ const CH1_POOL = [
   "answerIndex": 1,
   "explanation": "الرغبة = الحاجة بعد ما تنصقل بالشخصية والثقافة والمجتمع.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#basics",
+   "url": "chapters/chapter-1-lesson.html#basics", "page": 10,
    "label": "المفاهيم الأساسية في التسويق"
   }
  },
@@ -116,7 +116,7 @@ const CH1_POOL = [
   "answerIndex": 3,
   "explanation": "النشاطات الست: تحديد الحاجات، رسم سياسة السلع، هيكل الأسعار، الحملات الترويجية، الانتشار الجغرافي للتوزيع، التنبؤ بالحاجات المستقبلية.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#concept",
+   "url": "chapters/chapter-1-lesson.html#concept", "page": 9,
    "label": "مفهوم التسويق ونشاطاته"
   }
  },
@@ -133,7 +133,7 @@ const CH1_POOL = [
   "answerIndex": 0,
   "explanation": "عرض القيمة الفعال Customer value proposition = وعد بمنافع تلبي الاحتياجات.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#process",
+   "url": "chapters/chapter-1-lesson.html#process", "page": 16,
    "label": "مراحل عملية التسويق"
   }
  },
@@ -149,7 +149,7 @@ const CH1_POOL = [
   "answerIndex": 1,
   "explanation": "هذا تعريف الولاء Loyalty.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#process",
+   "url": "chapters/chapter-1-lesson.html#process", "page": 16,
    "label": "مراحل عملية التسويق"
   }
  },
@@ -166,7 +166,7 @@ const CH1_POOL = [
   "answerIndex": 2,
   "explanation": "الرضا Satisfaction = مقارنة الأداء المدرك بالتوقعات.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#process",
+   "url": "chapters/chapter-1-lesson.html#process", "page": 15,
    "label": "مراحل عملية التسويق"
   }
  },
@@ -183,7 +183,7 @@ const CH1_POOL = [
   "answerIndex": 0,
   "explanation": "الجوع حالة حرمان = حاجة. أما اختيار تفاحة أو قطعة حلوى لإشباعه فهو رغبة.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#basics",
+   "url": "chapters/chapter-1-lesson.html#basics", "page": 12,
    "label": "المفاهيم الأساسية في التسويق"
   }
  },
@@ -200,7 +200,7 @@ const CH1_POOL = [
   "answerIndex": 0,
   "explanation": "بناء مكانة ذهنية Positioning فريدة في عقول العملاء — مثال Volvo بالمقرر.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#process",
+   "url": "chapters/chapter-1-lesson.html#process", "page": 15,
    "label": "مراحل عملية التسويق"
   }
  },
@@ -217,7 +217,7 @@ const CH1_POOL = [
   "answerIndex": 0,
   "explanation": "هذا تعريف السوق Market.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#basics",
+   "url": "chapters/chapter-1-lesson.html#basics", "page": 13,
    "label": "المفاهيم الأساسية في التسويق"
   }
  },
@@ -234,7 +234,7 @@ const CH1_POOL = [
   "answerIndex": 1,
   "explanation": "العملية بتبلّش بفهم حاجات العملاء (عادة عن طريق البحوث التسويقية).",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#process",
+   "url": "chapters/chapter-1-lesson.html#process", "page": 14,
    "label": "مراحل عملية التسويق"
   }
  },
@@ -251,7 +251,7 @@ const CH1_POOL = [
   "answerIndex": 3,
   "explanation": "الترتيب: فهم الحاجات ← الاستراتيجية الموجهة بالعميل ← المزيج التسويقي ← الرضا والولاء.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#process",
+   "url": "chapters/chapter-1-lesson.html#process", "page": 14,
    "label": "مراحل عملية التسويق"
   }
  },
@@ -268,7 +268,7 @@ const CH1_POOL = [
   "answerIndex": 1,
   "explanation": "التوجه نحو المنتج: أفضل جودة أو أداء، والشركة بتسعى لتحسين جودة منتجاتها دايماً.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#orientations",
+   "url": "chapters/chapter-1-lesson.html#orientations", "page": 18,
    "label": "تطور التوجهات التسويقية"
   }
  },
@@ -284,7 +284,7 @@ const CH1_POOL = [
   "answerIndex": 0,
   "explanation": "التوجه نحو البيع — أمثلة المقرر: عقود التأمين، التبرع بالدم، فلاتر المياه، الموسوعات.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#orientations",
+   "url": "chapters/chapter-1-lesson.html#orientations", "page": 19,
    "label": "تطور التوجهات التسويقية"
   }
  },
@@ -301,7 +301,7 @@ const CH1_POOL = [
   "answerIndex": 0,
   "explanation": "هذا تعريف التوجه نحو البيع Selling Orientation.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#orientations",
+   "url": "chapters/chapter-1-lesson.html#orientations", "page": 19,
    "label": "تطور التوجهات التسويقية"
   }
  },
@@ -317,7 +317,7 @@ const CH1_POOL = [
   "answerIndex": 3,
   "explanation": "التوجه نحو التسويق (أواخر الخمسينات).",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#orientations",
+   "url": "chapters/chapter-1-lesson.html#orientations", "page": 20,
    "label": "تطور التوجهات التسويقية"
   }
  },
@@ -334,7 +334,7 @@ const CH1_POOL = [
   "answerIndex": 2,
   "explanation": "التوجه الإنتاجي بينطبق اليوم بحالتين: طلب كبير وغير غني مادياً، أو رغبة الشركة وقدرتها على تخفيض كبير بتكاليف الإنتاج لتوسيع السوق.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#orientations",
+   "url": "chapters/chapter-1-lesson.html#orientations", "page": 18,
    "label": "تطور التوجهات التسويقية"
   }
  },
@@ -351,7 +351,7 @@ const CH1_POOL = [
   "answerIndex": 2,
   "explanation": "هذا التوجه نحو الإنتاج.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#orientations",
+   "url": "chapters/chapter-1-lesson.html#orientations", "page": 17,
    "label": "تطور التوجهات التسويقية"
   }
  },
@@ -368,7 +368,7 @@ const CH1_POOL = [
   "answerIndex": 2,
   "explanation": "مثال المقرر على التوجه نحو الإنتاج.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#orientations",
+   "url": "chapters/chapter-1-lesson.html#orientations", "page": 18,
    "label": "تطور التوجهات التسويقية"
   }
  },
@@ -385,7 +385,7 @@ const CH1_POOL = [
   "answerIndex": 2,
   "explanation": "التسويق الموجه بالمجتمع Societal marketing — الأكثر تطوراً.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#societal",
+   "url": "chapters/chapter-1-lesson.html#societal", "page": 22,
    "label": "التسويق الموجه بالمجتمع"
   }
  },
@@ -402,7 +402,7 @@ const CH1_POOL = [
   "answerIndex": 2,
   "explanation": "مثال المقرر على التسويق الموجه بالمجتمع.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#societal",
+   "url": "chapters/chapter-1-lesson.html#societal", "page": 22,
    "label": "التسويق الموجه بالمجتمع"
   }
  },
@@ -419,7 +419,7 @@ const CH1_POOL = [
   "answerIndex": 3,
   "explanation": "حسب المقرر: التوجه الإنتاجي رغم فائدته قد يقود لخطر قصر النظر التسويقي لأن التركيز على الإنتاج بيخفي الهدف الحقيقي (إشباع الحاجات). ملاحظة: المقرر ذكر كمان إنو التوجه نحو المنتج ممكن يقود لقصر النظر لما الشركة \"تحب منتجها\"، لهيك شلنا خيار المنتج من هالسؤال.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#orientations",
+   "url": "chapters/chapter-1-lesson.html#orientations", "page": 18,
    "label": "تطور التوجهات التسويقية"
   }
  },
@@ -436,7 +436,7 @@ const CH1_POOL = [
   "answerIndex": 3,
   "explanation": "المزيج التسويقي 4Ps: المنتج، السعر، الترويج، المكان. السياسة عامل بيئي مو عنصر من المزيج.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#process",
+   "url": "chapters/chapter-1-lesson.html#process", "page": 15,
    "label": "مراحل عملية التسويق"
   }
  },
@@ -453,7 +453,7 @@ const CH1_POOL = [
   "answerIndex": 1,
   "explanation": "4Ps: Product, Price, Promotion, Place.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#process",
+   "url": "chapters/chapter-1-lesson.html#process", "page": 15,
    "label": "مراحل عملية التسويق"
   }
  },
@@ -469,7 +469,7 @@ const CH1_POOL = [
   "answerIndex": 2,
   "explanation": "الأداء = التوقع ← رضا. أقل ← عدم رضا. يفوق بشكل ملحوظ ← امتنان.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#process",
+   "url": "chapters/chapter-1-lesson.html#process", "page": 15,
    "label": "مراحل عملية التسويق"
   }
  },
@@ -480,7 +480,7 @@ const CH1_POOL = [
   "answer": true,
   "explanation": "صح — هذا تعريف المقرر للقيمة المدركة (سؤال دورة صح وخطأ).",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#basics",
+   "url": "chapters/chapter-1-lesson.html#basics", "page": 12,
    "label": "المفاهيم الأساسية في التسويق"
   }
  },
@@ -491,7 +491,7 @@ const CH1_POOL = [
   "answer": true,
   "explanation": "صح — هذا جزء من مرحلة تصميم الاستراتيجية التسويقية الموجهة بالعميل (سؤال دورة).",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#process",
+   "url": "chapters/chapter-1-lesson.html#process", "page": 14,
    "label": "مراحل عملية التسويق"
   }
  },
@@ -502,7 +502,7 @@ const CH1_POOL = [
   "answer": false,
   "explanation": "خطأ — الحاجة موجودة أصلاً والتسويق لا يخلقها، بل يخلق الرغبات ويؤثر فيها.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#basics",
+   "url": "chapters/chapter-1-lesson.html#basics", "page": 11,
    "label": "المفاهيم الأساسية في التسويق"
   }
  },
@@ -513,7 +513,7 @@ const CH1_POOL = [
   "answer": true,
   "explanation": "صح حسب المقرر.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#basics",
+   "url": "chapters/chapter-1-lesson.html#basics", "page": 11,
    "label": "المفاهيم الأساسية في التسويق"
   }
  },
@@ -524,7 +524,7 @@ const CH1_POOL = [
   "answer": false,
   "explanation": "خطأ — لازم وجود طرفين (فريقين) على الأقل، وكل طرف يمتلك شيئاً ذا قيمة للطرف الآخر.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#basics",
+   "url": "chapters/chapter-1-lesson.html#basics", "page": 13,
    "label": "المفاهيم الأساسية في التسويق"
   }
  },
@@ -535,7 +535,7 @@ const CH1_POOL = [
   "answer": true,
   "explanation": "صح — من شروط التبادل الخمسة.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#basics",
+   "url": "chapters/chapter-1-lesson.html#basics", "page": 13,
    "label": "المفاهيم الأساسية في التسويق"
   }
  },
@@ -552,7 +552,7 @@ const CH1_POOL = [
   "answerIndex": 1,
   "explanation": "المنتج هو كل ما يمكن طرحه بالسوق: سلع، خدمات، مناسبات، أشخاص، منظمات، أفكار، أماكن، أملاك، معلومات.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#basics",
+   "url": "chapters/chapter-1-lesson.html#basics", "page": 12,
    "label": "المفاهيم الأساسية في التسويق"
   }
  },
@@ -563,7 +563,7 @@ const CH1_POOL = [
   "answer": true,
   "explanation": "صح — أقل من التوقع: عدم رضا، يساويه: رضا، يفوقه بشكل ملحوظ: امتنان.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#process",
+   "url": "chapters/chapter-1-lesson.html#process", "page": 15,
    "label": "مراحل عملية التسويق"
   }
  },
@@ -580,7 +580,7 @@ const CH1_POOL = [
   "answerIndex": 0,
   "explanation": "هذا تعريف السوق المستهدفة Target market.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#process",
+   "url": "chapters/chapter-1-lesson.html#process", "page": 15,
    "label": "مراحل عملية التسويق"
   }
  },
@@ -597,7 +597,7 @@ const CH1_POOL = [
   "answerIndex": 1,
   "explanation": "هذا التمييز Differentiation.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#process",
+   "url": "chapters/chapter-1-lesson.html#process", "page": 15,
    "label": "مراحل عملية التسويق"
   }
  },
@@ -608,7 +608,7 @@ const CH1_POOL = [
   "answer": true,
   "explanation": "صح — كان الطلب يتجاوز العرض والسلع نادرة.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#orientations",
+   "url": "chapters/chapter-1-lesson.html#orientations", "page": 17,
    "label": "تطور التوجهات التسويقية"
   }
  },
@@ -619,7 +619,7 @@ const CH1_POOL = [
   "answer": true,
   "explanation": "صح حسب المقرر.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#orientations",
+   "url": "chapters/chapter-1-lesson.html#orientations", "page": 19,
    "label": "تطور التوجهات التسويقية"
   }
  },
@@ -636,7 +636,7 @@ const CH1_POOL = [
   "answerIndex": 0,
   "explanation": "التوجه نحو المنتج: المنتج الأعلى جودة ممكن ما يجذب الناس إذا أداؤه مو مجدي بنظرهم.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#orientations",
+   "url": "chapters/chapter-1-lesson.html#orientations", "page": 19,
    "label": "تطور التوجهات التسويقية"
   }
  },
@@ -647,7 +647,7 @@ const CH1_POOL = [
   "answer": false,
   "explanation": "خطأ — العكس: البيع يركز على حاجات البائع، والتسويق على حاجات المشتري.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#orientations",
+   "url": "chapters/chapter-1-lesson.html#orientations", "page": 20,
    "label": "تطور التوجهات التسويقية"
   }
  },
@@ -664,7 +664,7 @@ const CH1_POOL = [
   "answerIndex": 3,
   "explanation": "هذه الأسس الثلاثة حسب المقرر.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#orientations",
+   "url": "chapters/chapter-1-lesson.html#orientations", "page": 20,
    "label": "تطور التوجهات التسويقية"
   }
  },
@@ -681,7 +681,7 @@ const CH1_POOL = [
   "answerIndex": 1,
   "explanation": "الإنتاجي والبيعي: المصنع. التسويقي: السوق.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#compare",
+   "url": "chapters/chapter-1-lesson.html#compare", "page": 21,
    "label": "الفرق بين المفهوم الإنتاجي والبيعي والتسويقي"
   }
  },
@@ -698,7 +698,7 @@ const CH1_POOL = [
   "answerIndex": 1,
   "explanation": "فلسفة المفهوم البيعي حسب جدول المقرر.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#compare",
+   "url": "chapters/chapter-1-lesson.html#compare", "page": 21,
    "label": "الفرق بين المفهوم الإنتاجي والبيعي والتسويقي"
   }
  },
@@ -709,7 +709,7 @@ const CH1_POOL = [
   "answer": true,
   "explanation": "صح حسب جدول المقارنة بالمقرر.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#compare",
+   "url": "chapters/chapter-1-lesson.html#compare", "page": 21,
    "label": "الفرق بين المفهوم الإنتاجي والبيعي والتسويقي"
   }
  },
@@ -726,7 +726,7 @@ const CH1_POOL = [
   "answerIndex": 1,
   "explanation": "الإنتاجي: الإنتاج الكبير · البيعي: الأرباح عبر حجم المبيعات · التسويقي: الأرباح عبر رضا المستهلك.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#compare",
+   "url": "chapters/chapter-1-lesson.html#compare", "page": 21,
    "label": "الفرق بين المفهوم الإنتاجي والبيعي والتسويقي"
   }
  },
@@ -737,7 +737,7 @@ const CH1_POOL = [
   "answer": true,
   "explanation": "صح حسب المقرر، وهو الأكثر تطوراً بين التوجهات.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#orientations",
+   "url": "chapters/chapter-1-lesson.html#orientations", "page": 21,
    "label": "توجهات التسويق"
   }
  },
@@ -754,7 +754,7 @@ const CH1_POOL = [
   "answerIndex": 1,
   "explanation": "حسب المقرر: الهدف الأول للتسويق اكتشاف احتياجات العملاء المحتملين.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#concept",
+   "url": "chapters/chapter-1-lesson.html#concept", "page": 8,
    "label": "مفهوم التسويق ونشاطاته"
   }
  },
@@ -765,7 +765,7 @@ const CH1_POOL = [
   "answer": true,
   "explanation": "صح — هو النشاط السادس، والعملية بتبدأ وبتنتهي بحاجات المستهلك.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#concept",
+   "url": "chapters/chapter-1-lesson.html#concept", "page": 9,
    "label": "مفهوم التسويق ونشاطاته"
   }
  }

@@ -8,7 +8,7 @@ const CH2_POOL = [
   "explanation": "صحيح، هذا سبب ظهورها الأساسي.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#behavioral-intro",
+   "url": "chapters/chapter-2-lesson.html#behavioral-intro", "page": 31,
    "label": "مقدمة المدرسة السلوكية"
   }
  },
@@ -19,7 +19,7 @@ const CH2_POOL = [
   "explanation": "صحيح، الفرد هو المنطلق الأساسي لهذه المدرسة.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#behavioral-intro",
+   "url": "chapters/chapter-2-lesson.html#behavioral-intro", "page": 31,
    "label": "مقدمة المدرسة السلوكية"
   }
  },
@@ -30,7 +30,7 @@ const CH2_POOL = [
   "explanation": "الإنسان (الفرد) هو المنطلق الأساسي، لا المنظمة.",
   "answer": false,
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#behavioral-intro",
+   "url": "chapters/chapter-2-lesson.html#behavioral-intro", "page": 31,
    "label": "مقدمة المدرسة السلوكية"
   }
  },
@@ -41,7 +41,7 @@ const CH2_POOL = [
   "explanation": "صحيح، هذا جوهر تحوّل المدرسة السلوكية عن الكلاسيكية.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#behavioral-intro",
+   "url": "chapters/chapter-2-lesson.html#behavioral-intro", "page": 31,
    "label": "مقدمة المدرسة السلوكية"
   }
  },
@@ -52,7 +52,7 @@ const CH2_POOL = [
   "explanation": "صحيح.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#mayo-experiments",
+   "url": "chapters/chapter-2-lesson.html#mayo-experiments", "page": 31,
    "label": "إلتون مايو"
   }
  },
@@ -63,7 +63,7 @@ const CH2_POOL = [
   "explanation": "مايو هو الأب الروحي، لا فيبرتز.",
   "answer": false,
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#mayo-experiments",
+   "url": "chapters/chapter-2-lesson.html#mayo-experiments", "page": 31,
    "label": "إلتون مايو"
   }
  },
@@ -74,7 +74,7 @@ const CH2_POOL = [
   "explanation": "صحيح، هذا هدف المرحلتين الأولى والثانية من تجاربه.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#mayo-experiments",
+   "url": "chapters/chapter-2-lesson.html#mayo-experiments", "page": 32,
    "label": "تجارب مايو"
   }
  },
@@ -85,7 +85,7 @@ const CH2_POOL = [
   "explanation": "قسّمها إلى ثلاث مراحل: الإضاءة، التأثير المادي، العامل الإنساني.",
   "answer": false,
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#mayo-experiments",
+   "url": "chapters/chapter-2-lesson.html#mayo-experiments", "page": 32,
    "label": "تجارب مايو"
   }
  },
@@ -96,7 +96,7 @@ const CH2_POOL = [
   "explanation": "العكس: الروابط الإنسانية أقوى من الحوافز المادية في زيادة الإنتاج.",
   "answer": false,
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#mayo-experiments",
+   "url": "chapters/chapter-2-lesson.html#mayo-experiments", "page": 33,
    "label": "خلاصة تجارب هاوثورن"
   }
  },
@@ -107,7 +107,7 @@ const CH2_POOL = [
   "explanation": "صحيح.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#follett",
+   "url": "chapters/chapter-2-lesson.html#follett", "page": 33,
    "label": "ماري باركر فوليت"
   }
  },
@@ -118,7 +118,7 @@ const CH2_POOL = [
   "explanation": "فوليت تؤمن بـ«جماعية المسؤولية» لا بأنها تقع على شخص واحد.",
   "answer": false,
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#follett",
+   "url": "chapters/chapter-2-lesson.html#follett", "page": 33,
    "label": "ماري باركر فوليت"
   }
  },
@@ -129,7 +129,7 @@ const CH2_POOL = [
   "explanation": "قالت فوليت إن «التنسيق» هو القلب النابض للإدارة، لا التخطيط.",
   "answer": false,
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#follett",
+   "url": "chapters/chapter-2-lesson.html#follett", "page": 34,
    "label": "ماري باركر فوليت"
   }
  },
@@ -140,7 +140,7 @@ const CH2_POOL = [
   "explanation": "فوليت ركّزت على العنصر الإنساني، لا المادي.",
   "answer": false,
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#follett",
+   "url": "chapters/chapter-2-lesson.html#follett", "page": 33,
    "label": "ماري باركر فوليت"
   }
  },
@@ -151,7 +151,7 @@ const CH2_POOL = [
   "explanation": "صحيح.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#behavioral-intro",
+   "url": "chapters/chapter-2-lesson.html#behavioral-intro", "page": 34,
    "label": "مقدمة المدرسة السلوكية"
   }
  },
@@ -162,7 +162,7 @@ const CH2_POOL = [
   "explanation": "المدرسة السلوكية جاءت أساسًا رد فعل على هذه النظرة الكلاسيكية للإنسان كرجل اقتصادي بس.",
   "answer": false,
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#behavioral-intro",
+   "url": "chapters/chapter-2-lesson.html#behavioral-intro", "page": 34,
    "label": "مقدمة المدرسة السلوكية"
   }
  },
@@ -173,7 +173,7 @@ const CH2_POOL = [
   "explanation": "صحيح.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#key-researchers",
+   "url": "chapters/chapter-2-lesson.html#key-researchers", "page": 35,
    "label": "شيستر برنارد"
   }
  },
@@ -184,7 +184,7 @@ const CH2_POOL = [
   "explanation": "سايمون ركّز على مشكلة صنع القرار، لا العنصر البشري تحديدًا.",
   "answer": false,
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#key-researchers",
+   "url": "chapters/chapter-2-lesson.html#key-researchers", "page": 36,
    "label": "هربرت سايمون"
   }
  },
@@ -195,7 +195,7 @@ const CH2_POOL = [
   "explanation": "صحيح.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#key-researchers",
+   "url": "chapters/chapter-2-lesson.html#key-researchers", "page": 37,
    "label": "رنسيس ليكارت"
   }
  },
@@ -206,7 +206,7 @@ const CH2_POOL = [
   "explanation": "صحيح، عناصرها: المنظمة، الفرد، الادماج.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#key-researchers",
+   "url": "chapters/chapter-2-lesson.html#key-researchers", "page": 37,
    "label": "باكي وآرغيرس"
   }
  },
@@ -217,7 +217,7 @@ const CH2_POOL = [
   "explanation": "صحيح، هذا جوهر هرم ماسلو.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#maslow",
+   "url": "chapters/chapter-2-lesson.html#maslow", "page": 39,
    "label": "هرم ماسلو"
   }
  },
@@ -228,7 +228,7 @@ const CH2_POOL = [
   "explanation": "صحيح.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#maslow",
+   "url": "chapters/chapter-2-lesson.html#maslow", "page": 40,
    "label": "مساهمات المدرسة السلوكية"
   }
  },
@@ -245,7 +245,7 @@ const CH2_POOL = [
   ],
   "answerIndex": 3,
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#mayo-experiments",
+   "url": "chapters/chapter-2-lesson.html#mayo-experiments", "page": 31,
    "label": "خلاصة تجارب هاوثورن"
   }
  },
@@ -262,7 +262,7 @@ const CH2_POOL = [
   ],
   "answerIndex": 0,
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#follett",
+   "url": "chapters/chapter-2-lesson.html#follett", "page": 33,
    "label": "ماري باركر فوليت"
   }
  },
@@ -279,7 +279,7 @@ const CH2_POOL = [
   ],
   "answerIndex": 2,
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#key-researchers",
+   "url": "chapters/chapter-2-lesson.html#key-researchers", "page": 35,
    "label": "شيستر برنارد"
   }
  },
@@ -296,7 +296,7 @@ const CH2_POOL = [
   ],
   "answerIndex": 3,
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#key-researchers",
+   "url": "chapters/chapter-2-lesson.html#key-researchers", "page": 37,
    "label": "باكي وآرغيرس"
   }
  },
@@ -313,7 +313,7 @@ const CH2_POOL = [
   ],
   "answerIndex": 3,
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#maslow",
+   "url": "chapters/chapter-2-lesson.html#maslow", "page": 38,
    "label": "هرم ماسلو"
   }
  },
@@ -324,7 +324,7 @@ const CH2_POOL = [
   "explanation": "صحيح حسب المقرر.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#mayo-experiments",
+   "url": "chapters/chapter-2-lesson.html#mayo-experiments", "page": 31,
    "label": "إلتون مايو"
   }
  },
@@ -335,7 +335,7 @@ const CH2_POOL = [
   "explanation": "خطأ: برنارد بيؤمن بمبدأ المركزية بالسلطة متل كتير من باحثي المدرسة الكلاسيكية.",
   "answer": false,
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#key-researchers",
+   "url": "chapters/chapter-2-lesson.html#key-researchers", "page": 35,
    "label": "شيستر برنارد"
   }
  },
@@ -346,7 +346,7 @@ const CH2_POOL = [
   "explanation": "صحيح حسب المقرر.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#key-researchers",
+   "url": "chapters/chapter-2-lesson.html#key-researchers", "page": 36,
    "label": "هربرت سايمون"
   }
  },
@@ -363,7 +363,7 @@ const CH2_POOL = [
   ],
   "answerIndex": 2,
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#key-researchers",
+   "url": "chapters/chapter-2-lesson.html#key-researchers", "page": 37,
    "label": "رنسيس ليكارت"
   }
  },
@@ -381,7 +381,7 @@ const CH2_POOL = [
   ],
   "answerIndex": 4,
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#maslow",
+   "url": "chapters/chapter-2-lesson.html#maslow", "page": 40,
    "label": "نظرية X وY"
   }
  },
@@ -392,7 +392,7 @@ const CH2_POOL = [
   "explanation": "صحيح، هي فكرة التوازن التنظيمي، من أهم مساهمات برنارد.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#key-researchers",
+   "url": "chapters/chapter-2-lesson.html#key-researchers", "page": 36,
    "label": "التوازن التنظيمي"
   }
  },
@@ -403,7 +403,7 @@ const CH2_POOL = [
   "explanation": "خطأ: حسب فوليت السلطة مستمدة بالدرجة الأولى من الموقع اللي بيشغلو الفرد بالمنظمة.",
   "answer": false,
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#follett",
+   "url": "chapters/chapter-2-lesson.html#follett", "page": 34,
    "label": "ماري باركر فوليت"
   }
  },
@@ -420,7 +420,7 @@ const CH2_POOL = [
   ],
   "answerIndex": 3,
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#follett",
+   "url": "chapters/chapter-2-lesson.html#follett", "page": 34,
    "label": "ماري باركر فوليت"
   }
  },
@@ -431,7 +431,7 @@ const CH2_POOL = [
   "explanation": "خطأ: ما آمنوا لا بنظرية الرجل الاقتصادي لتايلور ولا بنظرية الرجل الاجتماعي لمايو.",
   "answer": false,
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#behavioral-intro",
+   "url": "chapters/chapter-2-lesson.html#behavioral-intro", "page": 34,
    "label": "مدخل العلوم السلوكية"
   }
  },
@@ -442,7 +442,7 @@ const CH2_POOL = [
   "explanation": "صحيح، من الافتراضات السبعة لماسلو.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#maslow",
+   "url": "chapters/chapter-2-lesson.html#maslow", "page": 39,
    "label": "افتراضات ماسلو"
   }
  },
@@ -453,7 +453,7 @@ const CH2_POOL = [
   "explanation": "خطأ: العكس، رفض X (اللي اعتمدت عليها النظريات التقليدية) وطوّر Y.",
   "answer": false,
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#maslow",
+   "url": "chapters/chapter-2-lesson.html#maslow", "page": 40,
    "label": "نظرية X وY"
   }
  },
@@ -464,7 +464,7 @@ const CH2_POOL = [
   "explanation": "صحيح، لأنو الإدارة بتنفذ السياسات والبرامج عن طريق الآخرين.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#maslow",
+   "url": "chapters/chapter-2-lesson.html#maslow", "page": 40,
    "label": "مساهمات المدرسة السلوكية"
   }
  },
@@ -475,7 +475,7 @@ const CH2_POOL = [
   "explanation": "صحيح، وهي من النتائج غير المتوقعة.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#mayo-experiments",
+   "url": "chapters/chapter-2-lesson.html#mayo-experiments", "page": 32,
    "label": "تجارب هاوثورن"
   }
  }

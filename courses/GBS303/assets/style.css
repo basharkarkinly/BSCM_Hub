@@ -394,6 +394,12 @@ table.cmp tr:nth-child(even) td{ background:#FAFBFD; }
 .feedback.ok .review-link{ color:#08865F; }
 .feedback.no .review-link{ color:#C22458; }
 .feedback .review-link:hover{ background:#fff; }
+.feedback .ref-row{ display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin-top:8px; }
+.feedback .ref-row .review-link{ margin-top:0; }
+.feedback .book-page{
+  display:inline-block; font-weight:700; font-size:.85rem; padding:6px 12px; border-radius:999px;
+  background:rgba(255,255,255,.7); border:1px dashed currentColor;
+}
 
 .check-btn{
   margin-top:16px;

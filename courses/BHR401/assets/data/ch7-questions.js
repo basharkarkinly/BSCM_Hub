@@ -30,7 +30,7 @@ const CH7_POOL = [
   "answer": true,
   "explanation": "صح — ما بيحس بانسجام مع العمل ولا براحة نفسية.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#concept",
+   "url": "chapters/chapter-7-lesson.html#concept", "page": 123,
    "label": "ماهية الاختيار والتعيين وأهميته"
   }
  },
@@ -41,7 +41,7 @@ const CH7_POOL = [
   "answer": false,
   "explanation": "خطأ — هذا أسلوب التنبؤ المتعدد. الحواجز المتعددة = سلسلة اختبارات لازم ينجح بكل وحدة.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#methods",
+   "url": "chapters/chapter-7-lesson.html#methods", "page": 130,
    "label": "أساليب الاختبارات"
   }
  },
@@ -52,7 +52,7 @@ const CH7_POOL = [
   "answer": false,
   "explanation": "خطأ — هذا اختبار الأداء. القدرات متل التذكر والتعبير والابتكار.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#tests",
+   "url": "chapters/chapter-7-lesson.html#tests", "page": 127,
    "label": "أنواع الاختبارات"
   }
  },
@@ -63,7 +63,7 @@ const CH7_POOL = [
   "answer": true,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#tests",
+   "url": "chapters/chapter-7-lesson.html#tests", "page": 128,
    "label": "أنواع الاختبارات"
   }
  },
@@ -80,7 +80,7 @@ const CH7_POOL = [
   "answerIndex": 1,
   "explanation": "هيك عرّف المقرر مقابلة الاختيار، وأنواعها: المخططة والموجهة وغير المخططة.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#steps",
+   "url": "chapters/chapter-7-lesson.html#steps", "page": 124,
    "label": "خطوات الاختيار والتعيين"
   }
  },
@@ -97,7 +97,7 @@ const CH7_POOL = [
   "answerIndex": 3,
   "explanation": "التلاتة معايير بالمقرر.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#criteria",
+   "url": "chapters/chapter-7-lesson.html#criteria", "page": 131,
    "label": "معايير تقييم إجراءات الاختيار واحتمالات القرارات"
   }
  },
@@ -131,7 +131,7 @@ const CH7_POOL = [
   "answerIndex": 3,
   "explanation": "التلاتة مقومات نجاح الاختبارات.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#tests",
+   "url": "chapters/chapter-7-lesson.html#tests", "page": 121,
    "label": "أنواع الاختبارات"
   }
  },
@@ -142,7 +142,7 @@ const CH7_POOL = [
   "answer": false,
   "explanation": "خطأ — الإجراء الأخير هو التثبيت بعد التعيين تحت الاختبار.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#steps",
+   "url": "chapters/chapter-7-lesson.html#steps", "page": 129,
    "label": "خطوات الاختيار والتعيين"
   }
  }

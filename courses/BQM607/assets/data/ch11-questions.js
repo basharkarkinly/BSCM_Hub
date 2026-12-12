@@ -13,7 +13,7 @@ const CH11_POOL = [
   "answerIndex": 3,
   "explanation": "ما في <b>بنية شعاعية</b>.",
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#intro",
+   "url": "chapters/chapter-11-lesson.html#intro", "page": 289,
    "label": "ليش بنية تنظيمية؟"
   }
  },
@@ -30,7 +30,7 @@ const CH11_POOL = [
   "answerIndex": 1,
   "explanation": "بالوظيفية المشروع <b>محصور بالقسم</b>؛ الفريق من عدة أقسام صفة المصفوفية.",
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#functional",
+   "url": "chapters/chapter-11-lesson.html#functional", "page": 289,
    "label": "البنية الوظيفية"
   }
  },
@@ -47,7 +47,7 @@ const CH11_POOL = [
   "answerIndex": 2,
   "explanation": "بالعكس: المحاسبة <b>محدودة أو معدومة</b>.",
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#functional",
+   "url": "chapters/chapter-11-lesson.html#functional", "page": 289,
    "label": "البنية الوظيفية"
   }
  },
@@ -64,7 +64,7 @@ const CH11_POOL = [
   "answerIndex": 3,
   "explanation": "تقييم المدير الوظيفي للفريق مو من خصائص البنية بالمشاريع.",
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#projectized",
+   "url": "chapters/chapter-11-lesson.html#projectized", "page": 290,
    "label": "البنية بالمشاريع"
   }
  },
@@ -81,7 +81,7 @@ const CH11_POOL = [
   "answerIndex": 1,
   "explanation": "الميزة إنو المعايير <b>مشتركة</b> لكل المشاريع، مو خاصة بكل مشروع.",
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#projectized",
+   "url": "chapters/chapter-11-lesson.html#projectized", "page": 290,
    "label": "البنية بالمشاريع"
   }
  },
@@ -98,7 +98,7 @@ const CH11_POOL = [
   "answerIndex": 0,
   "explanation": "مقلوبة: الضعيفة قريبة من <b>الوظيفية</b> والقوية من <b>بالمشاريع</b>، وإلها <b>تلات</b> أشكال.",
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#matrix",
+   "url": "chapters/chapter-11-lesson.html#matrix", "page": 290,
    "label": "البنية المصفوفية"
   }
  },
@@ -115,7 +115,7 @@ const CH11_POOL = [
   "answerIndex": 3,
   "explanation": "بالعكس: وقت <b>أقصر</b> وكلفة <b>أقل</b>.",
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#matrix",
+   "url": "chapters/chapter-11-lesson.html#matrix", "page": 291,
    "label": "البنية المصفوفية"
   }
  },
@@ -132,7 +132,7 @@ const CH11_POOL = [
   "answerIndex": 1,
   "explanation": "الصراع بين <b>مدير المشروع والمدير الوظيفي</b>.",
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#matrix",
+   "url": "chapters/chapter-11-lesson.html#matrix", "page": 291,
    "label": "البنية المصفوفية"
   }
  },
@@ -143,7 +143,7 @@ const CH11_POOL = [
   "answer": true,
   "explanation": "صح، وعلى توافر الموارد كمان.",
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#intro",
+   "url": "chapters/chapter-11-lesson.html#intro", "page": 280,
    "label": "ليش بنية تنظيمية؟"
   }
  },
@@ -154,7 +154,7 @@ const CH11_POOL = [
   "answer": false,
   "explanation": "كتير منظمات <b>ما بتملك</b> بنية رسمية.",
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#intro",
+   "url": "chapters/chapter-11-lesson.html#intro", "page": 280,
    "label": "ليش بنية تنظيمية؟"
   }
  },
@@ -171,7 +171,7 @@ const CH11_POOL = [
   "answerIndex": 0,
   "explanation": "وهي «الأسوأ» حسب الكتاب.",
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#intro",
+   "url": "chapters/chapter-11-lesson.html#intro", "page": 280,
    "label": "ليش بنية تنظيمية؟"
   }
  },
@@ -188,7 +188,7 @@ const CH11_POOL = [
   "answerIndex": 0,
   "explanation": "<b>الوظيفية</b>.",
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#functional",
+   "url": "chapters/chapter-11-lesson.html#functional", "page": 281,
    "label": "البنية الوظيفية"
   }
  },
@@ -199,7 +199,7 @@ const CH11_POOL = [
   "answer": true,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#functional",
+   "url": "chapters/chapter-11-lesson.html#functional", "page": 281,
    "label": "البنية الوظيفية"
   }
  },
@@ -216,7 +216,7 @@ const CH11_POOL = [
   "answerIndex": 0,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#functional",
+   "url": "chapters/chapter-11-lesson.html#functional", "page": 281,
    "label": "البنية الوظيفية"
   }
  },
@@ -227,7 +227,7 @@ const CH11_POOL = [
   "answer": true,
   "explanation": "صح، لأنو التمييز بين الأدوار غامض.",
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#functional",
+   "url": "chapters/chapter-11-lesson.html#functional", "page": 282,
    "label": "البنية الوظيفية"
   }
  },
@@ -244,7 +244,7 @@ const CH11_POOL = [
   "answerIndex": 0,
   "explanation": "<b>PMO</b>.",
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#projectized",
+   "url": "chapters/chapter-11-lesson.html#projectized", "page": 282,
    "label": "البنية بالمشاريع"
   }
  },
@@ -255,7 +255,7 @@ const CH11_POOL = [
   "answer": true,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#projectized",
+   "url": "chapters/chapter-11-lesson.html#projectized", "page": 282,
    "label": "البنية بالمشاريع"
   }
  },
@@ -272,7 +272,7 @@ const CH11_POOL = [
   "answerIndex": 0,
   "explanation": "<b>ندرة القادة المؤهلين فنياً</b>.",
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#projectized",
+   "url": "chapters/chapter-11-lesson.html#projectized", "page": 283,
    "label": "البنية بالمشاريع"
   }
  },
@@ -283,7 +283,7 @@ const CH11_POOL = [
   "answer": true,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#projectized",
+   "url": "chapters/chapter-11-lesson.html#projectized", "page": 283,
    "label": "البنية بالمشاريع"
   }
  },
@@ -294,7 +294,7 @@ const CH11_POOL = [
   "answer": true,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#projectized",
+   "url": "chapters/chapter-11-lesson.html#projectized", "page": 283,
    "label": "البنية بالمشاريع"
   }
  },
@@ -311,7 +311,7 @@ const CH11_POOL = [
   "answerIndex": 0,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#projectized",
+   "url": "chapters/chapter-11-lesson.html#projectized", "page": 284,
    "label": "البنية بالمشاريع"
   }
  },
@@ -328,7 +328,7 @@ const CH11_POOL = [
   "answerIndex": 0,
   "explanation": "<b>مزيج</b>.",
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#matrix",
+   "url": "chapters/chapter-11-lesson.html#matrix", "page": 284,
    "label": "البنية المصفوفية"
   }
  },
@@ -345,7 +345,7 @@ const CH11_POOL = [
   "answerIndex": 1,
   "explanation": "ضعيفة، متوسطة، قوية.",
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#matrix",
+   "url": "chapters/chapter-11-lesson.html#matrix", "page": 284,
    "label": "البنية المصفوفية"
   }
  },
@@ -362,7 +362,7 @@ const CH11_POOL = [
   "answerIndex": 0,
   "explanation": "صح، ومدير المشروع مفرّغ كلياً.",
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#matrix",
+   "url": "chapters/chapter-11-lesson.html#matrix", "page": 285,
    "label": "البنية المصفوفية"
   }
  },
@@ -379,7 +379,7 @@ const CH11_POOL = [
   "answerIndex": 0,
   "explanation": "<b>المدير الوظيفي</b>.",
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#matrix",
+   "url": "chapters/chapter-11-lesson.html#matrix", "page": 285,
    "label": "البنية المصفوفية"
   }
  },
@@ -396,7 +396,7 @@ const CH11_POOL = [
   "answerIndex": 0,
   "explanation": "والباقي للمدير الوظيفي.",
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#matrix",
+   "url": "chapters/chapter-11-lesson.html#matrix", "page": 285,
    "label": "البنية المصفوفية"
   }
  },
@@ -413,7 +413,7 @@ const CH11_POOL = [
   "answerIndex": 0,
   "explanation": "مدير المشروع بيوفّر مهارات إدارة المشاريع.",
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#matrix",
+   "url": "chapters/chapter-11-lesson.html#matrix", "page": 285,
    "label": "البنية المصفوفية"
   }
  },
@@ -424,7 +424,7 @@ const CH11_POOL = [
   "answer": true,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#matrix",
+   "url": "chapters/chapter-11-lesson.html#matrix", "page": 291,
    "label": "البنية المصفوفية"
   }
  },
@@ -435,7 +435,7 @@ const CH11_POOL = [
   "answer": false,
   "explanation": "بتجعلو <b>أصعب</b>.",
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#matrix",
+   "url": "chapters/chapter-11-lesson.html#matrix", "page": 291,
    "label": "البنية المصفوفية"
   }
  },
@@ -452,7 +452,7 @@ const CH11_POOL = [
   "answerIndex": 0,
   "explanation": "<b>بالمشاريع</b> (الشكل 11.4).",
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#compare",
+   "url": "chapters/chapter-11-lesson.html#compare", "page": 287,
    "label": "المقارنة وسلطة مدير المشروع"
   }
  },
@@ -469,7 +469,7 @@ const CH11_POOL = [
   "answerIndex": 0,
   "explanation": "<b>الوظيفية</b>.",
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#compare",
+   "url": "chapters/chapter-11-lesson.html#compare", "page": 281,
    "label": "المقارنة وسلطة مدير المشروع"
   }
  },
@@ -480,7 +480,7 @@ const CH11_POOL = [
   "answer": false,
   "explanation": "<b>ما بيُنصح</b> بالتعديل المتكرر.",
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#select",
+   "url": "chapters/chapter-11-lesson.html#select", "page": 287,
    "label": "اختيار البنية الصحيحة"
   }
  },
@@ -497,7 +497,7 @@ const CH11_POOL = [
   "answerIndex": 0,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#select",
+   "url": "chapters/chapter-11-lesson.html#select", "page": 287,
    "label": "اختيار البنية الصحيحة"
   }
  },
@@ -508,7 +508,7 @@ const CH11_POOL = [
   "answer": true,
   "explanation": "بياخد وقت ليرجع الناس يشتغلوا بكفاءة.",
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#select",
+   "url": "chapters/chapter-11-lesson.html#select", "page": 287,
    "label": "اختيار البنية الصحيحة"
   }
  },
@@ -525,7 +525,7 @@ const CH11_POOL = [
   "answerIndex": 0,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#select",
+   "url": "chapters/chapter-11-lesson.html#select", "page": 287,
    "label": "اختيار البنية الصحيحة"
   }
  }

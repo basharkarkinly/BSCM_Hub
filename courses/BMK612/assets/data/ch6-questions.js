@@ -15,7 +15,7 @@ const CH6_POOL = [
   "answerIndex": 1,
   "explanation": "✅ exporting.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#exp-sell",
+   "url": "chapters/chapter-6-lesson.html#exp-sell", "page": 109,
    "label": "Export activities"
   },
   "ar": {
@@ -35,7 +35,7 @@ const CH6_POOL = [
   "answer": true,
   "explanation": "✅ صح.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#exp-sell",
+   "url": "chapters/chapter-6-lesson.html#exp-sell", "page": 109,
    "label": "Export activities"
   },
   "ar": {
@@ -55,7 +55,7 @@ const CH6_POOL = [
   "answerIndex": 0,
   "explanation": "✅ Export selling. (📖 سؤال الكتاب 4، ص 122؛ الجواب ص 109؛ وطلع بالدورات)",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#exp-sell",
+   "url": "chapters/chapter-6-lesson.html#exp-sell", "page": 109,
    "label": "Export selling"
   },
   "ar": {
@@ -82,7 +82,7 @@ const CH6_POOL = [
   "answerIndex": 1,
   "explanation": "✅ Export marketing.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#exp-sell",
+   "url": "chapters/chapter-6-lesson.html#exp-sell", "page": 109,
    "label": "Export marketing"
   },
   "ar": {
@@ -102,7 +102,7 @@ const CH6_POOL = [
   "answer": true,
   "explanation": "✅ صح (سؤال دورات).",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#exp-sell",
+   "url": "chapters/chapter-6-lesson.html#exp-sell", "page": 109,
    "label": "Export marketing"
   },
   "ar": {
@@ -122,7 +122,7 @@ const CH6_POOL = [
   "answerIndex": 3,
   "explanation": "✅ All of the above.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#exp-sell",
+   "url": "chapters/chapter-6-lesson.html#exp-sell", "page": 109,
    "label": "Export marketing"
   },
   "ar": {
@@ -142,7 +142,7 @@ const CH6_POOL = [
   "answer": true,
   "explanation": "✅ صح (المرحلة 2).",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#exp-stages",
+   "url": "chapters/chapter-6-lesson.html#exp-stages", "page": 110,
    "label": "Export stages"
   },
   "ar": {
@@ -162,7 +162,7 @@ const CH6_POOL = [
   "answerIndex": 3,
   "explanation": "✅ All of the above.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#gov-support",
+   "url": "chapters/chapter-6-lesson.html#gov-support", "page": 110,
    "label": "Government support"
   },
   "ar": {
@@ -188,7 +188,7 @@ const CH6_POOL = [
   "answerIndex": 1,
   "explanation": "✅ FSC.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#gov-support",
+   "url": "chapters/chapter-6-lesson.html#gov-support", "page": 111,
    "label": "FSC"
   },
   "ar": {
@@ -214,7 +214,7 @@ const CH6_POOL = [
   "answerIndex": 1,
   "explanation": "✅ Subsidies.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#gov-support",
+   "url": "chapters/chapter-6-lesson.html#gov-support", "page": 111,
    "label": "Subsidies"
   },
   "ar": {
@@ -240,7 +240,7 @@ const CH6_POOL = [
   "answerIndex": 3,
   "explanation": "✅ governmental assistance.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#gov-support",
+   "url": "chapters/chapter-6-lesson.html#gov-support", "page": 111,
    "label": "Government assistance"
   },
   "ar": {
@@ -266,7 +266,7 @@ const CH6_POOL = [
   "answerIndex": 3,
   "explanation": "✅ FTZ / SEZ.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#gov-support",
+   "url": "chapters/chapter-6-lesson.html#gov-support", "page": 111,
    "label": "FTZ / SEZ"
   },
   "ar": {
@@ -292,7 +292,7 @@ const CH6_POOL = [
   "answerIndex": 3,
   "explanation": "✅ Tariffs.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#gov-discourage",
+   "url": "chapters/chapter-6-lesson.html#gov-discourage", "page": 111,
    "label": "Tariffs"
   },
   "ar": {
@@ -318,7 +318,7 @@ const CH6_POOL = [
   "answerIndex": 0,
   "explanation": "✅ Duties.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#gov-discourage",
+   "url": "chapters/chapter-6-lesson.html#gov-discourage", "page": 111,
    "label": "Duties"
   },
   "ar": {
@@ -344,7 +344,7 @@ const CH6_POOL = [
   "answerIndex": 0,
   "explanation": "✅ duties.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#gov-discourage",
+   "url": "chapters/chapter-6-lesson.html#gov-discourage", "page": 111,
    "label": "Duties"
   },
   "ar": {
@@ -370,7 +370,7 @@ const CH6_POOL = [
   "answerIndex": 2,
   "explanation": "✅ nontariff barrier (hidden trade barrier).",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#gov-discourage",
+   "url": "chapters/chapter-6-lesson.html#gov-discourage", "page": 111,
    "label": "NTB"
   },
   "ar": {
@@ -396,7 +396,7 @@ const CH6_POOL = [
   "answerIndex": 2,
   "explanation": "✅ quota (سؤال دورات).",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#gov-discourage",
+   "url": "chapters/chapter-6-lesson.html#gov-discourage", "page": 112,
    "label": "Quota"
   },
   "ar": {
@@ -416,7 +416,7 @@ const CH6_POOL = [
   "answer": true,
   "explanation": "✅ صح.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#gov-discourage",
+   "url": "chapters/chapter-6-lesson.html#gov-discourage", "page": 112,
    "label": "Quota"
   },
   "ar": {
@@ -436,7 +436,7 @@ const CH6_POOL = [
   "answerIndex": 3,
   "explanation": "✅ Discriminatory procurement policies.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#gov-discourage",
+   "url": "chapters/chapter-6-lesson.html#gov-discourage", "page": 112,
    "label": "NTB"
   },
   "ar": {
@@ -462,7 +462,7 @@ const CH6_POOL = [
   "answerIndex": 1,
   "explanation": "✅ Customs procedures (سؤال دورات).",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#gov-discourage",
+   "url": "chapters/chapter-6-lesson.html#gov-discourage", "page": 112,
    "label": "NTB"
   },
   "ar": {
@@ -488,7 +488,7 @@ const CH6_POOL = [
   "answerIndex": 1,
   "explanation": "✅ Discriminatory exchange rate.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#gov-discourage",
+   "url": "chapters/chapter-6-lesson.html#gov-discourage", "page": 112,
    "label": "NTB"
   },
   "ar": {
@@ -514,7 +514,7 @@ const CH6_POOL = [
   "answerIndex": 0,
   "explanation": "✅ Restrictive administrative and technical regulations.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#gov-discourage",
+   "url": "chapters/chapter-6-lesson.html#gov-discourage", "page": 112,
    "label": "NTB"
   },
   "ar": {
@@ -540,7 +540,7 @@ const CH6_POOL = [
   "answerIndex": 2,
   "explanation": "✅ indirect export.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#indirect",
+   "url": "chapters/chapter-6-lesson.html#indirect", "page": 112,
    "label": "Indirect exporting"
   },
   "ar": {
@@ -566,7 +566,7 @@ const CH6_POOL = [
   "answerIndex": 3,
   "explanation": "✅ All of the above (مع broker وMEA وcooperative exporter).",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#indirect",
+   "url": "chapters/chapter-6-lesson.html#indirect", "page": 112,
    "label": "Indirect exporting"
   },
   "ar": {
@@ -592,7 +592,7 @@ const CH6_POOL = [
   "answerIndex": 3,
   "explanation": "✅ Export merchants (والمصنّع بيخسر التحكم).",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#indirect",
+   "url": "chapters/chapter-6-lesson.html#indirect", "page": 113,
    "label": "Export merchants"
   },
   "ar": {
@@ -618,7 +618,7 @@ const CH6_POOL = [
   "answerIndex": 3,
   "explanation": "✅ ECH.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#indirect",
+   "url": "chapters/chapter-6-lesson.html#indirect", "page": 113,
    "label": "ECH"
   },
   "ar": {
@@ -638,7 +638,7 @@ const CH6_POOL = [
   "answer": true,
   "explanation": "✅ صح.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#indirect",
+   "url": "chapters/chapter-6-lesson.html#indirect", "page": 113,
    "label": "ECH"
   },
   "ar": {
@@ -658,7 +658,7 @@ const CH6_POOL = [
   "answerIndex": 0,
   "explanation": "✅ export/import broker (سؤال دورات).",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#indirect",
+   "url": "chapters/chapter-6-lesson.html#indirect", "page": 113,
    "label": "Broker"
   },
   "ar": {
@@ -678,7 +678,7 @@ const CH6_POOL = [
   "answer": true,
   "explanation": "✅ صح.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#indirect",
+   "url": "chapters/chapter-6-lesson.html#indirect", "page": 113,
    "label": "Broker"
   },
   "ar": {
@@ -698,7 +698,7 @@ const CH6_POOL = [
   "answerIndex": 0,
   "explanation": "✅ EMC.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#indirect",
+   "url": "chapters/chapter-6-lesson.html#indirect", "page": 113,
    "label": "EMC"
   },
   "ar": {
@@ -724,7 +724,7 @@ const CH6_POOL = [
   "answerIndex": 2,
   "explanation": "✅ EMC.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#indirect",
+   "url": "chapters/chapter-6-lesson.html#indirect", "page": 113,
    "label": "EMC"
   },
   "ar": {
@@ -750,7 +750,7 @@ const CH6_POOL = [
   "answerIndex": 1,
   "explanation": "✅ MEA. ⚠️ بملف الدورات التعليم الأصفر طالع على «The cooperative exporter» بنفس السطر، بس حسب الكتاب (ص 114) الجواب MEA.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#indirect",
+   "url": "chapters/chapter-6-lesson.html#indirect", "page": 114,
    "label": "MEA"
   },
   "ar": {
@@ -770,7 +770,7 @@ const CH6_POOL = [
   "answer": false,
   "explanation": "❌ خطأ: <b>does not</b> engage in buy-and-sell.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#indirect",
+   "url": "chapters/chapter-6-lesson.html#indirect", "page": 114,
    "label": "MEA"
   },
   "ar": {
@@ -790,7 +790,7 @@ const CH6_POOL = [
   "answerIndex": 3,
   "explanation": "✅ All of the above.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#indirect",
+   "url": "chapters/chapter-6-lesson.html#indirect", "page": 114,
    "label": "Cooperative exporter"
   },
   "ar": {
@@ -816,7 +816,7 @@ const CH6_POOL = [
   "answerIndex": 3,
   "explanation": "✅ cooperative exporter.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#indirect",
+   "url": "chapters/chapter-6-lesson.html#indirect", "page": 114,
    "label": "Cooperative exporter"
   },
   "ar": {
@@ -842,7 +842,7 @@ const CH6_POOL = [
   "answerIndex": 1,
   "explanation": "✅ Direct exporting.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#direct",
+   "url": "chapters/chapter-6-lesson.html#direct", "page": 114,
    "label": "Direct exporting"
   },
   "ar": {
@@ -862,7 +862,7 @@ const CH6_POOL = [
   "answer": true,
   "explanation": "✅ صح.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#direct",
+   "url": "chapters/chapter-6-lesson.html#direct", "page": 114,
    "label": "Direct exporting"
   },
   "ar": {
@@ -882,7 +882,7 @@ const CH6_POOL = [
   "answerIndex": 3,
   "explanation": "✅ Export department (سؤال دورات).",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#direct",
+   "url": "chapters/chapter-6-lesson.html#direct", "page": 114,
    "label": "Export department"
   },
   "ar": {
@@ -908,7 +908,7 @@ const CH6_POOL = [
   "answerIndex": 1,
   "explanation": "✅ export sales subsidiary (transfer pricing).",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#direct",
+   "url": "chapters/chapter-6-lesson.html#direct", "page": 115,
    "label": "Export sales subsidiary"
   },
   "ar": {
@@ -928,7 +928,7 @@ const CH6_POOL = [
   "answer": true,
   "explanation": "✅ صح.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#direct",
+   "url": "chapters/chapter-6-lesson.html#direct", "page": 115,
    "label": "Foreign sales branch"
   },
   "ar": {
@@ -948,7 +948,7 @@ const CH6_POOL = [
   "answerIndex": 3,
   "explanation": "✅ grey market. (📖 سؤال الكتاب 3، ص 122؛ الجواب ص 115)",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#gray",
+   "url": "chapters/chapter-6-lesson.html#gray", "page": 122,
    "label": "Gray market"
   },
   "ar": {
@@ -975,7 +975,7 @@ const CH6_POOL = [
   "answerIndex": 3,
   "explanation": "✅ All of the above (+ unanticipated legal liabilities).",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#gray",
+   "url": "chapters/chapter-6-lesson.html#gray", "page": 115,
    "label": "Gray market"
   },
   "ar": {
@@ -1001,7 +1001,7 @@ const CH6_POOL = [
   "answerIndex": 3,
   "explanation": "✅ letter of credit (سؤال دورات).",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#pay-lc",
+   "url": "chapters/chapter-6-lesson.html#pay-lc", "page": 116,
    "label": "Letter of credit"
   },
   "ar": {
@@ -1021,7 +1021,7 @@ const CH6_POOL = [
   "answer": true,
   "explanation": "✅ صح.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#pay-lc",
+   "url": "chapters/chapter-6-lesson.html#pay-lc", "page": 116,
    "label": "Letter of credit"
   },
   "ar": {
@@ -1041,7 +1041,7 @@ const CH6_POOL = [
   "answerIndex": 2,
   "explanation": "✅ A draft. (📖 سؤال الكتاب 2، ص 122؛ الجواب ص 116)",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#pay-dc",
+   "url": "chapters/chapter-6-lesson.html#pay-dc", "page": 116,
    "label": "Draft"
   },
   "ar": {
@@ -1068,7 +1068,7 @@ const CH6_POOL = [
   "answerIndex": 3,
   "explanation": "✅ bill of exchange.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#pay-dc",
+   "url": "chapters/chapter-6-lesson.html#pay-dc", "page": 116,
    "label": "Bill of exchange"
   },
   "ar": {
@@ -1088,7 +1088,7 @@ const CH6_POOL = [
   "answer": true,
   "explanation": "✅ صح.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#pay-dc",
+   "url": "chapters/chapter-6-lesson.html#pay-dc", "page": 117,
    "label": "Sight draft"
   },
   "ar": {
@@ -1108,7 +1108,7 @@ const CH6_POOL = [
   "answerIndex": 2,
   "explanation": "✅ arrival draft.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#pay-dc",
+   "url": "chapters/chapter-6-lesson.html#pay-dc", "page": 117,
    "label": "Arrival draft"
   },
   "ar": {
@@ -1134,7 +1134,7 @@ const CH6_POOL = [
   "answerIndex": 1,
   "explanation": "✅ date draft.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#pay-dc",
+   "url": "chapters/chapter-6-lesson.html#pay-dc", "page": 117,
    "label": "Date draft"
   },
   "ar": {
@@ -1160,7 +1160,7 @@ const CH6_POOL = [
   "answerIndex": 0,
   "explanation": "✅ cash in advance.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#pay-cash",
+   "url": "chapters/chapter-6-lesson.html#pay-cash", "page": 117,
    "label": "Cash in advance"
   },
   "ar": {
@@ -1186,7 +1186,7 @@ const CH6_POOL = [
   "answerIndex": 1,
   "explanation": "✅ Open accounts.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#pay-open",
+   "url": "chapters/chapter-6-lesson.html#pay-open", "page": 117,
    "label": "Open account"
   },
   "ar": {
@@ -1212,7 +1212,7 @@ const CH6_POOL = [
   "answerIndex": 0,
   "explanation": "✅ open-account sales.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#pay-open",
+   "url": "chapters/chapter-6-lesson.html#pay-open", "page": 117,
    "label": "Open account"
   },
   "ar": {
@@ -1238,7 +1238,7 @@ const CH6_POOL = [
   "answerIndex": 2,
   "explanation": "✅ sourcing decision.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#sourcing",
+   "url": "chapters/chapter-6-lesson.html#sourcing", "page": 118,
    "label": "Sourcing"
   },
   "ar": {
@@ -1264,7 +1264,7 @@ const CH6_POOL = [
   "answerIndex": 3,
   "explanation": "✅ Outsourcing. (📖 سؤال الكتاب 1، ص 122؛ الجواب ص 118)",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#sourcing",
+   "url": "chapters/chapter-6-lesson.html#sourcing", "page": 118,
    "label": "Outsourcing"
   },
   "ar": {
@@ -1291,7 +1291,7 @@ const CH6_POOL = [
   "answerIndex": 3,
   "explanation": "✅ All of the above (من أصل 7).",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#sourcing",
+   "url": "chapters/chapter-6-lesson.html#sourcing", "page": 118,
    "label": "Sourcing factors"
   },
   "ar": {
@@ -1317,7 +1317,7 @@ const CH6_POOL = [
   "answerIndex": 3,
   "explanation": "✅ Culture risk مو من العوامل السبعة (سؤال دورات).",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#sourcing",
+   "url": "chapters/chapter-6-lesson.html#sourcing", "page": 118,
    "label": "Sourcing factors"
   },
   "ar": {
@@ -1343,7 +1343,7 @@ const CH6_POOL = [
   "answerIndex": 1,
   "explanation": "✅ Factor costs and conditions.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#src-factor",
+   "url": "chapters/chapter-6-lesson.html#src-factor", "page": 118,
    "label": "Factor costs"
   },
   "ar": {
@@ -1363,7 +1363,7 @@ const CH6_POOL = [
   "answer": true,
   "explanation": "✅ صح: Logistics.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#src-logistics",
+   "url": "chapters/chapter-6-lesson.html#src-logistics", "page": 119,
    "label": "Logistics"
   },
   "ar": {
@@ -1377,7 +1377,7 @@ const CH6_POOL = [
   "answer": true,
   "explanation": "✅ صح: كل ما البلد أقل تطور، أصعب تتوقع.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#src-political",
+   "url": "chapters/chapter-6-lesson.html#src-political", "page": 119,
    "label": "Political factors"
   },
   "ar": {
@@ -1391,7 +1391,7 @@ const CH6_POOL = [
   "answer": false,
   "explanation": "❌ خطأ: الكتاب بيقول <b>quite limited</b> (سؤال دورات).",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#src-political",
+   "url": "chapters/chapter-6-lesson.html#src-political", "page": 119,
    "label": "Political factors"
   },
   "ar": {
@@ -1411,7 +1411,7 @@ const CH6_POOL = [
   "answerIndex": 0,
   "explanation": "✅ political risk.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#src-political",
+   "url": "chapters/chapter-6-lesson.html#src-political", "page": 119,
    "label": "Political factors"
   },
   "ar": {
@@ -1431,7 +1431,7 @@ const CH6_POOL = [
   "answer": true,
   "explanation": "✅ صح: Foreign exchange rates (سؤال دورات).",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#src-fx",
+   "url": "chapters/chapter-6-lesson.html#src-fx", "page": 120,
    "label": "Foreign exchange"
   },
   "ar": {
@@ -1445,7 +1445,7 @@ const CH6_POOL = [
   "answer": true,
   "explanation": "✅ صح: Customer needs.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#src-customer",
+   "url": "chapters/chapter-6-lesson.html#src-customer", "page": 119,
    "label": "Customer needs"
   },
   "ar": {

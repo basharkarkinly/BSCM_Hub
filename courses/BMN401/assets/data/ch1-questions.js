@@ -8,7 +8,7 @@ const CH1_POOL = [
   "explanation": "العكس صحيح: مستوى المعيشة مرتبط فعليًا بتقدّم الشعوب الإداري والمعرفي.",
   "answer": false,
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#intro",
+   "url": "chapters/chapter-1-lesson.html#intro", "page": 8,
    "label": "مقدمة الفصل"
   }
  },
@@ -19,7 +19,7 @@ const CH1_POOL = [
   "explanation": "صحيح: رواج ← كمية، منافسة ← نوعية، كساد ← تسويق.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#intro",
+   "url": "chapters/chapter-1-lesson.html#intro", "page": 9,
    "label": "مقدمة الفصل"
   }
  },
@@ -30,7 +30,7 @@ const CH1_POOL = [
   "explanation": "الإدارة أوسع من الربح فقط — هي علم وفن، وهدفها خلق الكفاءات وتسيير شؤون المنظمات.",
   "answer": false,
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#intro",
+   "url": "chapters/chapter-1-lesson.html#intro", "page": 9,
    "label": "مقدمة الفصل"
   }
  },
@@ -41,7 +41,7 @@ const CH1_POOL = [
   "explanation": "صحيح، هاد أحد أهم تعريفاتها الشاملة.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#intro",
+   "url": "chapters/chapter-1-lesson.html#intro", "page": 9,
    "label": "مقدمة الفصل"
   }
  },
@@ -52,7 +52,7 @@ const CH1_POOL = [
   "explanation": "الإدارة جهد جماعي منظم، والجهد الفردي وحده غير كافٍ لتحديد الطاقات الإنتاجية.",
   "answer": false,
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#intro",
+   "url": "chapters/chapter-1-lesson.html#intro", "page": 9,
    "label": "مقدمة الفصل"
   }
  },
@@ -63,7 +63,7 @@ const CH1_POOL = [
   "explanation": "صحيح — العلم معارف نظرية، والفن قدرة شخصية على تطبيقها.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#intro",
+   "url": "chapters/chapter-1-lesson.html#intro", "page": 10,
    "label": "مقدمة الفصل"
   }
  },
@@ -74,7 +74,7 @@ const CH1_POOL = [
   "explanation": "هذا تعريف «الفن»، أما العلم فهو المعارف النظرية المنظمة.",
   "answer": false,
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#intro",
+   "url": "chapters/chapter-1-lesson.html#intro", "page": 10,
    "label": "مقدمة الفصل"
   }
  },
@@ -85,7 +85,7 @@ const CH1_POOL = [
   "explanation": "الإدارة العامة احتكارية بطبيعتها، أما إدارة الأعمال فهي التنافسية.",
   "answer": false,
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#public-vs-business",
+   "url": "chapters/chapter-1-lesson.html#public-vs-business", "page": 11,
    "label": "الإدارة العامة مقابل إدارة الأعمال"
   }
  },
@@ -96,7 +96,7 @@ const CH1_POOL = [
   "explanation": "نجاح إدارة الأعمال يقاس بالربح المتحقق، أما رضى الجمهور فهو معيار الإدارة العامة.",
   "answer": false,
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#public-vs-business",
+   "url": "chapters/chapter-1-lesson.html#public-vs-business", "page": 11,
    "label": "الإدارة العامة مقابل إدارة الأعمال"
   }
  },
@@ -107,7 +107,7 @@ const CH1_POOL = [
   "explanation": "صحيح، بعكس إدارة الأعمال التي قد تكون إقليمية أو عالمية حسب حجم الشركة.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#public-vs-business",
+   "url": "chapters/chapter-1-lesson.html#public-vs-business", "page": 11,
    "label": "الإدارة العامة مقابل إدارة الأعمال"
   }
  },
@@ -118,7 +118,7 @@ const CH1_POOL = [
   "explanation": "هي ثلاث مدارس: العلمية (تايلور)، التنظيمية (فايول)، البيروقراطية (فيبر).",
   "answer": false,
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#classical-schools",
+   "url": "chapters/chapter-1-lesson.html#classical-schools", "page": 18,
    "label": "المدارس الكلاسيكية"
   }
  },
@@ -129,7 +129,7 @@ const CH1_POOL = [
   "explanation": "صحيح، هذا جوهر مساهمة تايلور.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#classical-schools",
+   "url": "chapters/chapter-1-lesson.html#classical-schools", "page": 11,
    "label": "الإدارة العلمية"
   }
  },
@@ -140,7 +140,7 @@ const CH1_POOL = [
   "explanation": "هدفه الأساسي كان رفع الكفاية الإنتاجية، مش تحقيق الأرباح مباشرة.",
   "answer": false,
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#classical-schools",
+   "url": "chapters/chapter-1-lesson.html#classical-schools", "page": 12,
    "label": "الإدارة العلمية"
   }
  },
@@ -151,7 +151,7 @@ const CH1_POOL = [
   "explanation": "صحيح، وهذا من أهم مرتكزات نظرية تايلور.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#classical-schools",
+   "url": "chapters/chapter-1-lesson.html#classical-schools", "page": 12,
    "label": "الإدارة العلمية"
   }
  },
@@ -162,7 +162,7 @@ const CH1_POOL = [
   "explanation": "هذا من محدودياتها (عيوبها) لا من محاسنها.",
   "answer": false,
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#classical-schools",
+   "url": "chapters/chapter-1-lesson.html#classical-schools", "page": 13,
    "label": "الإدارة العلمية"
   }
  },
@@ -173,7 +173,7 @@ const CH1_POOL = [
   "explanation": "أبحاث فايول ركزت على النشاطات الإدارية بالمستويات العليا، لا على الإنتاج التنفيذي.",
   "answer": false,
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#classical-schools",
+   "url": "chapters/chapter-1-lesson.html#classical-schools", "page": 14,
    "label": "الإدارة التنظيمية"
   }
  },
@@ -184,7 +184,7 @@ const CH1_POOL = [
   "explanation": "هذا تعريف «الكفاية الفنية»، أما الخبرة فتُكتسب من خلال الممارسة والملاحظة الدقيقة.",
   "answer": false,
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#classical-schools",
+   "url": "chapters/chapter-1-lesson.html#classical-schools", "page": 15,
    "label": "كفايات فايول"
   }
  },
@@ -195,7 +195,7 @@ const CH1_POOL = [
   "explanation": "صحيح، هذا تعريف فايول للسلطة.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#classical-schools",
+   "url": "chapters/chapter-1-lesson.html#classical-schools", "page": 16,
    "label": "كفايات فايول"
   }
  },
@@ -206,7 +206,7 @@ const CH1_POOL = [
   "explanation": "هذا تعريف «وحدة الرئاسة»، أما وحدة التوجيه فتعني تجانس الأهداف.",
   "answer": false,
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#classical-schools",
+   "url": "chapters/chapter-1-lesson.html#classical-schools", "page": 16,
    "label": "كفايات فايول"
   }
  },
@@ -217,7 +217,7 @@ const CH1_POOL = [
   "explanation": "صحيح، هذه الوظائف الخمس الأساسية عند فايول.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#classical-schools",
+   "url": "chapters/chapter-1-lesson.html#classical-schools", "page": 18,
    "label": "الإدارة التنظيمية"
   }
  },
@@ -228,7 +228,7 @@ const CH1_POOL = [
   "explanation": "صحيح، هذا محور مدرسة فايول.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#classical-schools",
+   "url": "chapters/chapter-1-lesson.html#classical-schools", "page": 18,
    "label": "الإدارة التنظيمية"
   }
  },
@@ -239,7 +239,7 @@ const CH1_POOL = [
   "explanation": "صحيح، هذا المعنى الحرفي للبيروقراطية عند فيبر.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#classical-schools",
+   "url": "chapters/chapter-1-lesson.html#classical-schools", "page": 18,
    "label": "الإدارة البيروقراطية"
   }
  },
@@ -250,7 +250,7 @@ const CH1_POOL = [
   "explanation": "صحيح.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#classical-schools",
+   "url": "chapters/chapter-1-lesson.html#classical-schools", "page": 19,
    "label": "الإدارة البيروقراطية"
   }
  },
@@ -261,7 +261,7 @@ const CH1_POOL = [
   "explanation": "صحيح.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#classical-schools",
+   "url": "chapters/chapter-1-lesson.html#classical-schools", "page": 19,
    "label": "الإدارة البيروقراطية"
   }
  },
@@ -272,7 +272,7 @@ const CH1_POOL = [
   "explanation": "لا يقتصر على المنظمات الصغيرة — هذا وصف عام غير صحيح.",
   "answer": false,
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#classical-schools",
+   "url": "chapters/chapter-1-lesson.html#classical-schools", "page": 19,
    "label": "الإدارة البيروقراطية"
   }
  },
@@ -283,7 +283,7 @@ const CH1_POOL = [
   "explanation": "صحيح، من أشهر الانتقادات للبيروقراطية.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#classical-schools",
+   "url": "chapters/chapter-1-lesson.html#classical-schools", "page": 21,
    "label": "الإدارة البيروقراطية"
   }
  },
@@ -300,7 +300,7 @@ const CH1_POOL = [
   ],
   "answerIndex": 3,
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#classical-schools",
+   "url": "chapters/chapter-1-lesson.html#classical-schools", "page": 18,
    "label": "الإدارة التنظيمية"
   }
  },
@@ -317,7 +317,7 @@ const CH1_POOL = [
   ],
   "answerIndex": 2,
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#books-authors",
+   "url": "chapters/chapter-1-lesson.html#books-authors", "page": 14,
    "label": "الكتب ومؤلفوها"
   }
  },
@@ -351,7 +351,7 @@ const CH1_POOL = [
   ],
   "answerIndex": 2,
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#classical-schools",
+   "url": "chapters/chapter-1-lesson.html#classical-schools", "page": 12,
    "label": "الإدارة العلمية"
   }
  },
@@ -368,7 +368,7 @@ const CH1_POOL = [
   ],
   "answerIndex": 2,
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#classical-schools",
+   "url": "chapters/chapter-1-lesson.html#classical-schools", "page": 18,
    "label": "الإدارة البيروقراطية"
   }
  },
@@ -379,7 +379,7 @@ const CH1_POOL = [
   "explanation": "خطأ: هاد انتقاد للإدارة العلمية (تايلور). الإدارة التنظيمية (فايول) ركّزت على النشاطات الإدارية بالمستويات العليا.",
   "answer": false,
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#taylor-details",
+   "url": "chapters/chapter-1-lesson.html#taylor-details", "page": 13,
    "label": "انتقادات الإدارة العلمية"
   }
  },
@@ -390,7 +390,7 @@ const CH1_POOL = [
   "explanation": "صحيح حسب المقرر: كساد ← تسويق.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#intro",
+   "url": "chapters/chapter-1-lesson.html#intro", "page": 9,
    "label": "تعريف الإدارة"
   }
  },
@@ -401,7 +401,7 @@ const CH1_POOL = [
   "explanation": "خطأ: فيبر رائد الإدارة البيروقراطية. رواد الإدارة العلمية: تايلور، فرانك وليليان جلبرت، غانت، إميرسون.",
   "answer": false,
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#weber-details",
+   "url": "chapters/chapter-1-lesson.html#weber-details", "page": 11,
    "label": "الإدارة البيروقراطية"
   }
  },
@@ -412,7 +412,7 @@ const CH1_POOL = [
   "explanation": "صحيح حسب المقرر.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#taylor-details",
+   "url": "chapters/chapter-1-lesson.html#taylor-details", "page": 11,
    "label": "الإدارة العلمية"
   }
  },
@@ -429,7 +429,7 @@ const CH1_POOL = [
   ],
   "answerIndex": 2,
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#intro",
+   "url": "chapters/chapter-1-lesson.html#intro", "page": 9,
    "label": "تعريف الإدارة"
   }
  },
@@ -440,7 +440,7 @@ const CH1_POOL = [
   "explanation": "صحيح حسب المقرر.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#taylor-details",
+   "url": "chapters/chapter-1-lesson.html#taylor-details", "page": 12,
    "label": "الإدارة العلمية"
   }
  },
@@ -457,7 +457,7 @@ const CH1_POOL = [
   ],
   "answerIndex": 1,
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#taylor-details",
+   "url": "chapters/chapter-1-lesson.html#taylor-details", "page": 13,
    "label": "نظرية الرجل الاقتصادي"
   }
  },
@@ -468,7 +468,7 @@ const CH1_POOL = [
   "explanation": "صحيح، لأنو بالتنظيم الوظيفي العامل بيتلقى أوامرو من 8 مديرين.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#fayol-details",
+   "url": "chapters/chapter-1-lesson.html#fayol-details", "page": 18,
    "label": "الإدارة التنظيمية"
   }
  },
@@ -479,7 +479,7 @@ const CH1_POOL = [
   "explanation": "خطأ: العكس. وحدة التوجيه متعلقة بالتنظيم الإداري، ووحدة القيادة والأمر متعلقة بالأفراد العاملين.",
   "answer": false,
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#fayol-details",
+   "url": "chapters/chapter-1-lesson.html#fayol-details", "page": 16,
    "label": "مبادئ فايول"
   }
  },
@@ -490,7 +490,7 @@ const CH1_POOL = [
   "explanation": "صحيح: السلطة والمسؤولية مترابطتان ولازم يمشوا إيد بإيد.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#fayol-details",
+   "url": "chapters/chapter-1-lesson.html#fayol-details", "page": 16,
    "label": "مبادئ فايول"
   }
  },
@@ -501,7 +501,7 @@ const CH1_POOL = [
   "explanation": "صحيح حسب المقرر.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#fayol-details",
+   "url": "chapters/chapter-1-lesson.html#fayol-details", "page": 18,
    "label": "الإدارة التنظيمية"
   }
  },
@@ -512,7 +512,7 @@ const CH1_POOL = [
   "explanation": "خطأ: على الأقدمية أولاً وبعدين الكفاءة.",
   "answer": false,
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#weber-details",
+   "url": "chapters/chapter-1-lesson.html#weber-details", "page": 20,
    "label": "خصائص البيروقراطية"
   }
  },
@@ -529,7 +529,7 @@ const CH1_POOL = [
   ],
   "answerIndex": 3,
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#weber-details",
+   "url": "chapters/chapter-1-lesson.html#weber-details", "page": 19,
    "label": "البيروقراطية"
   }
  },
@@ -546,7 +546,7 @@ const CH1_POOL = [
   ],
   "answerIndex": 3,
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#weber-details",
+   "url": "chapters/chapter-1-lesson.html#weber-details", "page": 21,
    "label": "البيروقراطية"
   }
  },
@@ -557,7 +557,7 @@ const CH1_POOL = [
   "explanation": "خطأ: هاد تعريف الفن. العلم معرفة منظمة بيتم الوصول إلها بالملاحظة والتجريب والاستقصاء.",
   "answer": false,
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#intro",
+   "url": "chapters/chapter-1-lesson.html#intro", "page": 10,
    "label": "الإدارة علم وفن"
   }
  },
@@ -568,7 +568,7 @@ const CH1_POOL = [
   "explanation": "صحيح حسب المقرر.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#intro",
+   "url": "chapters/chapter-1-lesson.html#intro", "page": 9,
    "label": "أهمية الإدارة"
   }
  }

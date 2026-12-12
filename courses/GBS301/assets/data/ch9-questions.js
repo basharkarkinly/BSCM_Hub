@@ -6,7 +6,7 @@ const CH9_POOL = [
   "answer": true,
   "explanation": "اسمها مجموعات المستخدمين.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#users-groups",
+   "url": "chapters/chapter-9-lesson.html#users-groups", "page": 177,
    "label": "المستخدمين والمجموعات والصلاحيات"
   }
  },
@@ -16,7 +16,7 @@ const CH9_POOL = [
   "answer": false,
   "explanation": "هدول <b>الخارجيين</b>.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#users-groups",
+   "url": "chapters/chapter-9-lesson.html#users-groups", "page": 177,
    "label": "المستخدمين والمجموعات والصلاحيات"
   }
  },
@@ -26,7 +26,7 @@ const CH9_POOL = [
   "answer": false,
   "explanation": "هي <b>الكلاسيكية</b>.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#schedule-reports",
+   "url": "chapters/chapter-9-lesson.html#schedule-reports", "page": 183,
    "label": "الجدولة والتقارير والمراقبة"
   }
  },
@@ -36,7 +36,7 @@ const CH9_POOL = [
   "answer": false,
   "explanation": "هي <b>الإحصائية</b>.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#schedule-reports",
+   "url": "chapters/chapter-9-lesson.html#schedule-reports", "page": 183,
    "label": "الجدولة والتقارير والمراقبة"
   }
  },
@@ -46,7 +46,7 @@ const CH9_POOL = [
   "answer": true,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#exam-types",
+   "url": "chapters/chapter-9-lesson.html#exam-types", "page": 185,
    "label": "أنواع الامتحانات"
   }
  },
@@ -78,7 +78,7 @@ const CH9_POOL = [
   "answerIndex": 3,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#services",
+   "url": "chapters/chapter-9-lesson.html#services", "page": 183,
    "label": "خدمات أنظمة إدارة الامتحانات"
   }
  },
@@ -94,7 +94,7 @@ const CH9_POOL = [
   "answerIndex": 1,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#subsystems",
+   "url": "chapters/chapter-9-lesson.html#subsystems", "page": 177,
    "label": "الأنظمة الجزئية لـAMS"
   }
  },
@@ -110,7 +110,7 @@ const CH9_POOL = [
   "answerIndex": 3,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#banks",
+   "url": "chapters/chapter-9-lesson.html#banks", "page": 166,
    "label": "بنية المناهج وبنك الأسئلة والامتحانات"
   }
  },
@@ -189,7 +189,7 @@ const CH9_POOL = [
   "answerIndex": 3,
   "explanation": "LMS نظام مستقل.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#subsystems",
+   "url": "chapters/chapter-9-lesson.html#subsystems", "page": 168,
    "label": "الأنظمة الجزئية لـAMS"
   }
  },
@@ -200,7 +200,7 @@ const CH9_POOL = [
   "answer": true,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#subsystems",
+   "url": "chapters/chapter-9-lesson.html#subsystems", "page": 177,
    "label": "الأنظمة الجزئية لـAMS"
   }
  },
@@ -217,7 +217,7 @@ const CH9_POOL = [
   "answerIndex": 3,
   "explanation": "وعرض معلوماتو.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#users-groups",
+   "url": "chapters/chapter-9-lesson.html#users-groups", "page": 177,
    "label": "المستخدمين والمجموعات والصلاحيات"
   }
  },
@@ -234,7 +234,7 @@ const CH9_POOL = [
   "answerIndex": 0,
   "explanation": "بينتموا للمؤسسة.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#users-groups",
+   "url": "chapters/chapter-9-lesson.html#users-groups", "page": 177,
    "label": "المستخدمين والمجموعات والصلاحيات"
   }
  },
@@ -251,7 +251,7 @@ const CH9_POOL = [
   "answerIndex": 1,
   "explanation": "ما بينتموا للمؤسسة.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#users-groups",
+   "url": "chapters/chapter-9-lesson.html#users-groups", "page": 177,
    "label": "المستخدمين والمجموعات والصلاحيات"
   }
  },
@@ -262,7 +262,7 @@ const CH9_POOL = [
   "answer": true,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#users-groups",
+   "url": "chapters/chapter-9-lesson.html#users-groups", "page": 177,
    "label": "المستخدمين والمجموعات والصلاحيات"
   }
  },
@@ -273,7 +273,7 @@ const CH9_POOL = [
   "answer": false,
   "explanation": "الفئتين: <b>مجموعات متعلمين</b> و<b>مجموعات مستخدمين</b>.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#users-groups",
+   "url": "chapters/chapter-9-lesson.html#users-groups", "page": 177,
    "label": "المستخدمين والمجموعات والصلاحيات"
   }
  },
@@ -284,7 +284,7 @@ const CH9_POOL = [
   "answer": true,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#users-groups",
+   "url": "chapters/chapter-9-lesson.html#users-groups", "page": 177,
    "label": "المستخدمين والمجموعات والصلاحيات"
   }
  },
@@ -295,7 +295,7 @@ const CH9_POOL = [
   "answer": true,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#users-groups",
+   "url": "chapters/chapter-9-lesson.html#users-groups", "page": 177,
    "label": "المستخدمين والمجموعات والصلاحيات"
   }
  },
@@ -317,7 +317,7 @@ const CH9_POOL = [
   "answer": false,
   "explanation": "هاد نظام إدارة <b>بنية المحتوى والمناهج</b>.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#banks",
+   "url": "chapters/chapter-9-lesson.html#banks", "page": 168,
    "label": "بنية المناهج وبنك الأسئلة والامتحانات"
   }
  },
@@ -339,7 +339,7 @@ const CH9_POOL = [
   "answer": true,
   "explanation": "صح حسب المقرر (عدد غير محدد من <b>الأجوبة</b> لكل سؤال).",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#banks",
+   "url": "chapters/chapter-9-lesson.html#banks", "page": 168,
    "label": "بنية المناهج وبنك الأسئلة والامتحانات"
   }
  },
@@ -362,7 +362,7 @@ const CH9_POOL = [
   "answer": false,
   "explanation": "هي الكلاسيكية.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#schedule-reports",
+   "url": "chapters/chapter-9-lesson.html#schedule-reports", "page": 183,
    "label": "الجدولة والتقارير والمراقبة"
   }
  },
@@ -373,7 +373,7 @@ const CH9_POOL = [
   "answer": true,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#schedule-reports",
+   "url": "chapters/chapter-9-lesson.html#schedule-reports", "page": 177,
    "label": "الجدولة والتقارير والمراقبة"
   }
  },
@@ -395,7 +395,7 @@ const CH9_POOL = [
   "answer": true,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#services",
+   "url": "chapters/chapter-9-lesson.html#services", "page": 177,
    "label": "خدمات أنظمة إدارة الامتحانات"
   }
  },
@@ -423,7 +423,7 @@ const CH9_POOL = [
   "answerIndex": 0,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#exam-types",
+   "url": "chapters/chapter-9-lesson.html#exam-types", "page": 185,
    "label": "أنواع الامتحانات"
   }
  },
@@ -440,7 +440,7 @@ const CH9_POOL = [
   "answerIndex": 1,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#exam-types",
+   "url": "chapters/chapter-9-lesson.html#exam-types", "page": 185,
    "label": "أنواع الامتحانات"
   }
  },
@@ -457,7 +457,7 @@ const CH9_POOL = [
   "answerIndex": 2,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#exam-types",
+   "url": "chapters/chapter-9-lesson.html#exam-types", "page": 185,
    "label": "أنواع الامتحانات"
   }
  },
@@ -474,7 +474,7 @@ const CH9_POOL = [
   "answerIndex": 2,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#exam-types",
+   "url": "chapters/chapter-9-lesson.html#exam-types", "page": 185,
    "label": "أنواع الامتحانات"
   }
  },
@@ -491,7 +491,7 @@ const CH9_POOL = [
   "answerIndex": 0,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#exam-types",
+   "url": "chapters/chapter-9-lesson.html#exam-types", "page": 185,
    "label": "أنواع الامتحانات"
   }
  },
@@ -502,7 +502,7 @@ const CH9_POOL = [
   "answer": true,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#exam-types",
+   "url": "chapters/chapter-9-lesson.html#exam-types", "page": 185,
    "label": "أنواع الامتحانات"
   }
  },
@@ -513,7 +513,7 @@ const CH9_POOL = [
   "answer": false,
   "explanation": "هاد هدف <b>التقويمية</b>. التكيفية بتتلاءم أسئلتها مع قدرات المتعلم.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#exam-types",
+   "url": "chapters/chapter-9-lesson.html#exam-types", "page": 185,
    "label": "أنواع الامتحانات"
   }
  },
@@ -524,7 +524,7 @@ const CH9_POOL = [
   "answer": false,
   "explanation": "من النمط <b>التجميعي</b>.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#exam-types",
+   "url": "chapters/chapter-9-lesson.html#exam-types", "page": 185,
    "label": "أنواع الامتحانات"
   }
  },
@@ -563,7 +563,7 @@ const CH9_POOL = [
   "answerIndex": 0,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#users-groups",
+   "url": "chapters/chapter-9-lesson.html#users-groups", "page": 177,
    "label": "المستخدمين والمجموعات والصلاحيات"
   }
  },
@@ -574,7 +574,7 @@ const CH9_POOL = [
   "answer": true,
   "explanation": "صلاحيتهم بس التقدّم للامتحان.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#users-groups",
+   "url": "chapters/chapter-9-lesson.html#users-groups", "page": 177,
    "label": "المستخدمين والمجموعات والصلاحيات"
   }
  },
@@ -588,7 +588,7 @@ const CH9_POOL = [
   ],
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#users-groups",
+   "url": "chapters/chapter-9-lesson.html#users-groups", "page": 177,
    "label": "المستخدمين والمجموعات والصلاحيات"
   }
  },
@@ -616,7 +616,7 @@ const CH9_POOL = [
   "answer": true,
   "explanation": "وما بيظهر بالتجريبية.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#banks",
+   "url": "chapters/chapter-9-lesson.html#banks", "page": 177,
    "label": "بنية المناهج وبنك الأسئلة والامتحانات"
   }
  },
@@ -650,7 +650,7 @@ const CH9_POOL = [
   "answerIndex": 0,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#schedule-reports",
+   "url": "chapters/chapter-9-lesson.html#schedule-reports", "page": 183,
    "label": "الجدولة والتقارير والمراقبة"
   }
  },
@@ -667,7 +667,7 @@ const CH9_POOL = [
   "answerIndex": 0,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#schedule-reports",
+   "url": "chapters/chapter-9-lesson.html#schedule-reports", "page": 183,
    "label": "الجدولة والتقارير والمراقبة"
   }
  },
@@ -678,7 +678,7 @@ const CH9_POOL = [
   "answer": true,
   "explanation": "عبر جداول المراقبة.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#schedule-reports",
+   "url": "chapters/chapter-9-lesson.html#schedule-reports", "page": 177,
    "label": "الجدولة والتقارير والمراقبة"
   }
  },

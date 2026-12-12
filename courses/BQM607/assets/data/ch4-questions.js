@@ -907,5 +907,22 @@ const CH4_POOL = [
    "url": "chapters/chapter-4-lesson.html#responsibility", "page": 110,
    "label": "مصفوفة المسؤوليات"
   }
+ },
+ {
+  "origin": "gen",
+  "type": "mcq",
+  "question": "فريق نسي حزمة «الترخيص» بالـWBS، فما انحسبت بالجدول ولا بالموازنة. القاعدة المكسورة:",
+  "options": [
+   "قاعدة 100%",
+   "قاعدة حزمة العمل",
+   "قاعدة OBS",
+   "قاعدة المسار الحرج"
+  ],
+  "answerIndex": 0,
+  "explanation": "قاعدة 100%: كل مستوى فرعي لازم يمثّل 100% من عمل العنصر الأعلى، لنضمن كل الأنشطة بالجدول وكل التكاليف بالموازنة.",
+  "ref": {
+   "url": "chapters/chapter-4-lesson.html#rule-100", "page": 105,
+   "label": "قاعدة 100%"
+  }
  }
 ];

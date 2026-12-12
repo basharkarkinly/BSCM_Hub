@@ -827,5 +827,22 @@ const CH9_POOL = [
    "url": "chapters/chapter-9-lesson.html#phases", "page": 246,
    "label": "المخاطر حسب المراحل"
   }
+ },
+ {
+  "origin": "gen",
+  "type": "mcq",
+  "question": "مشروع جاب مولّدة كهربا احتياطاً لانقطاع الكهربا يوم الافتتاح. نوع الاستجابة للخطر:",
+  "options": [
+   "تخفيف",
+   "تجنّب",
+   "نقل",
+   "قبول"
+  ],
+  "answerIndex": 0,
+  "explanation": "المولّدة بتقلّل أثر الخطر إذا صار، فهي تخفيف. النقل متل التأمين، والتجنّب تغيير الخطة لنشيل الخطر كلياً.",
+  "ref": {
+   "url": "chapters/chapter-9-lesson.html#process", "page": 247,
+   "label": "عملية إدارة المخاطر"
+  }
  }
 ];

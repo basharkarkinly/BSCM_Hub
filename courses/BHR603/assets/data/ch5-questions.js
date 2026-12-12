@@ -6,7 +6,7 @@ const CH5_POOL = [
   "answer": false,
   "explanation": "خطأ (سؤال من أسئلة المقرر). القائد الإداري الناجح لازم يتسم بصفات مميزة، وهاد يلي بيتضح بسمات غيتس (تركيز، ذاكرة، ذكاء، تنافس إيجابي)، مو الرغبة بالمال.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#ms-apply",
+   "url": "chapters/chapter-5-lesson.html#ms-apply", "page": 160,
    "label": "تطبيقات مايكروسوفت"
   },
   "book": 1
@@ -18,7 +18,7 @@ const CH5_POOL = [
   "answer": true,
   "explanation": "صح (سؤال من أسئلة المقرر). الشركة بتقوم على فكرة تقليل عدد كادر العاملين قدر الإمكان، بالاعتماد على النوعية والتدريب والابتعاد عن الكم.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#ms-apply",
+   "url": "chapters/chapter-5-lesson.html#ms-apply", "page": 160,
    "label": "تطبيقات مايكروسوفت"
   },
   "book": 2
@@ -30,7 +30,7 @@ const CH5_POOL = [
   "answer": false,
   "explanation": "خطأ (سؤال من أسئلة المقرر). نظامه قائم على برنامج المكافآت التنافسية التحفيزية: إكرامية سنوية 15% وأسهم من الشركة.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#ms-pay",
+   "url": "chapters/chapter-5-lesson.html#ms-pay", "page": 153,
    "label": "الأجور والحوافز عند غيتس"
   },
   "book": 3
@@ -42,7 +42,7 @@ const CH5_POOL = [
   "answer": true,
   "explanation": "صح (سؤال من أسئلة المقرر). هاد هو الاختيار المهني: الذكاء، الطموح، الخبرة، التحليل المنطقي.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#ms-apply",
+   "url": "chapters/chapter-5-lesson.html#ms-apply", "page": 160,
    "label": "تطبيقات مايكروسوفت"
   },
   "book": 4
@@ -60,7 +60,7 @@ const CH5_POOL = [
   "answerIndex": 3,
   "explanation": "سؤال من أسئلة المقرر: التلاتة صح. وحدات عمل صغيرة، وتدريب العاملين، والاعتماد على النوعية بدل الكم.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#ms-apply",
+   "url": "chapters/chapter-5-lesson.html#ms-apply", "page": 160,
    "label": "تطبيقات مايكروسوفت"
   },
   "book": 9
@@ -78,7 +78,7 @@ const CH5_POOL = [
   "answerIndex": 1,
   "explanation": "سؤال من أسئلة المقرر: الطموح والذكاء (ومعهن الخبرة الفنية والتحليل المنطقي). الأقدمية والشهادة والمظهر مو من معاييره، وأصلاً ما في قيود عالمظهر بمايكروسوفت.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#ms-hiring",
+   "url": "chapters/chapter-5-lesson.html#ms-hiring", "page": 152,
    "label": "الاختيار المهني"
   },
   "book": 10
@@ -90,7 +90,7 @@ const CH5_POOL = [
   "answer": true,
   "explanation": "صح، من صفاته: تركيز وذاكرة وذكاء مرتفع.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#ms-gates",
+   "url": "chapters/chapter-5-lesson.html#ms-gates", "page": 148,
    "label": "بيل غيتس"
   }
  },
@@ -107,7 +107,7 @@ const CH5_POOL = [
   "answerIndex": 1,
   "explanation": "منتصف 1975. 1973 دخول هارفرد، 1981 انتشار MS-DOS، 1985 بداية Windows.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#ms-history",
+   "url": "chapters/chapter-5-lesson.html#ms-history", "page": 149,
    "label": "محطات التأسيس"
   }
  },
@@ -124,7 +124,7 @@ const CH5_POOL = [
   "answerIndex": 3,
   "explanation": "99% من أجهزة IBM.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#ms-history",
+   "url": "chapters/chapter-5-lesson.html#ms-history", "page": 149,
    "label": "محطات التأسيس"
   }
  },
@@ -141,7 +141,7 @@ const CH5_POOL = [
   "answerIndex": 1,
   "explanation": "وحدات العمل الاستراتيجية، وهي أربع وحدات.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#ms-structure",
+   "url": "chapters/chapter-5-lesson.html#ms-structure", "page": 150,
    "label": "البناء التنظيمي"
   }
  },
@@ -158,7 +158,7 @@ const CH5_POOL = [
   "answerIndex": 3,
   "explanation": "الوحدات: المنتجات الأساسية، برامج التطبيقات، المبيعات والدعم، إدارة العمليات.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#ms-structure",
+   "url": "chapters/chapter-5-lesson.html#ms-structure", "page": 150,
    "label": "البناء التنظيمي"
   }
  },
@@ -169,7 +169,7 @@ const CH5_POOL = [
   "answer": false,
   "explanation": "خطأ. هي الأقل عدداً، وبالتالي الأكثر إنتاجية والأقدر على الابتكار.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#ms-small",
+   "url": "chapters/chapter-5-lesson.html#ms-small", "page": 151,
    "label": "صغيرة عن قصد"
   }
  },
@@ -186,7 +186,7 @@ const CH5_POOL = [
   "answerIndex": 2,
   "explanation": "60–80 ساعة بالأسبوع، ثقافة منحازة للعمل الجاد المتفاني.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#ms-culture",
+   "url": "chapters/chapter-5-lesson.html#ms-culture", "page": 151,
    "label": "الثقافة التنظيمية"
   }
  },
@@ -197,7 +197,7 @@ const CH5_POOL = [
   "answer": true,
   "explanation": "صح، النظام المحكم بالاختيار والطريقة البارعة بالتحفيز ورفع الرضا الوظيفي.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#ms-culture",
+   "url": "chapters/chapter-5-lesson.html#ms-culture", "page": 152,
    "label": "الثقافة التنظيمية"
   }
  },
@@ -214,7 +214,7 @@ const CH5_POOL = [
   "answerIndex": 0,
   "explanation": "حوالي 2–3%. أما 44% فهي نسبة الأسهم المملوكة للموظفين.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#ms-hiring",
+   "url": "chapters/chapter-5-lesson.html#ms-hiring", "page": 152,
    "label": "الاختيار المهني"
   }
  },
@@ -231,7 +231,7 @@ const CH5_POOL = [
   "answerIndex": 1,
   "explanation": "مستوى الذكاء هو الأهم من بين كل المعايير.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#ms-hiring",
+   "url": "chapters/chapter-5-lesson.html#ms-hiring", "page": 152,
    "label": "الاختيار المهني"
   }
  },
@@ -242,7 +242,7 @@ const CH5_POOL = [
   "answer": false,
   "explanation": "خطأ. الهدف معرفة طريقة تعامل الشخص مع السؤال، أي اكتشاف قدراته التحليلية.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#ms-hiring",
+   "url": "chapters/chapter-5-lesson.html#ms-hiring", "page": 153,
    "label": "الاختيار المهني"
   }
  },
@@ -259,7 +259,7 @@ const CH5_POOL = [
   "answerIndex": 1,
   "explanation": "المركز التاني. أما التامن فهو باستبيان Datamation 1995.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#ms-hiring",
+   "url": "chapters/chapter-5-lesson.html#ms-hiring", "page": 153,
    "label": "الاختيار المهني"
   }
  },
@@ -276,7 +276,7 @@ const CH5_POOL = [
   "answerIndex": 2,
   "explanation": "التامن، انتكاسة بعد ما كانت الأولى بالسنة يلي قبلها.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#ms-market",
+   "url": "chapters/chapter-5-lesson.html#ms-market", "page": 155,
    "label": "المنافسة وDatamation"
   }
  },
@@ -287,7 +287,7 @@ const CH5_POOL = [
   "answer": false,
   "explanation": "خطأ. ما بيؤمن بالرواتب العالية، بيفضّل المكافآت التنافسية التحفيزية.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#ms-pay",
+   "url": "chapters/chapter-5-lesson.html#ms-pay", "page": 153,
    "label": "الأجور والحوافز عند غيتس"
   }
  },
@@ -304,7 +304,7 @@ const CH5_POOL = [
   "answerIndex": 2,
   "explanation": "15% من مجموع الراتب السنوي، فوق الراتب.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#ms-pay",
+   "url": "chapters/chapter-5-lesson.html#ms-pay", "page": 153,
    "label": "الأجور والحوافز عند غيتس"
   }
  },
@@ -315,7 +315,7 @@ const CH5_POOL = [
   "answer": true,
   "explanation": "صح، بفضل برنامج المكافآت التنافسية التحفيزية.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#ms-pay",
+   "url": "chapters/chapter-5-lesson.html#ms-pay", "page": 153,
    "label": "الأجور والحوافز عند غيتس"
   }
  },
@@ -326,7 +326,7 @@ const CH5_POOL = [
   "answer": false,
   "explanation": "خطأ. بيتراجع عن رأيه إذا أقنعه مبرمج بأنه مخطئ، وهاد من طبيعته التنافسية الإيجابية.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#ms-style",
+   "url": "chapters/chapter-5-lesson.html#ms-style", "page": 153,
    "label": "أسلوب غيتس الإداري"
   }
  },
@@ -343,7 +343,7 @@ const CH5_POOL = [
   "answerIndex": 2,
   "explanation": "حوالي 44%، والمدراء التنفيذيين كمجموعة 39.4%.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#ms-hr",
+   "url": "chapters/chapter-5-lesson.html#ms-hr", "page": 157,
    "label": "الموارد البشرية"
   }
  },
@@ -354,7 +354,7 @@ const CH5_POOL = [
   "answer": true,
   "explanation": "صح، وهي متخوفة من المنافسة على الخبرات فربطت الموظفين بالأسهم.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#ms-hr",
+   "url": "chapters/chapter-5-lesson.html#ms-hr", "page": 157,
    "label": "الموارد البشرية"
   }
  },
@@ -371,7 +371,7 @@ const CH5_POOL = [
   "answerIndex": 0,
   "explanation": "النقطة 2: تقسيمات واضحة التصنيفات والتوصيفات الوظيفية وتحليل واضح للعمل.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#ms-apply",
+   "url": "chapters/chapter-5-lesson.html#ms-apply", "page": 160,
    "label": "تطبيقات مايكروسوفت"
   }
  },
@@ -388,7 +388,7 @@ const CH5_POOL = [
   "answerIndex": 1,
   "explanation": "النقطة 4: بيحافظ على استمرار الاستقرار الإداري لكادر العاملين.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#ms-apply",
+   "url": "chapters/chapter-5-lesson.html#ms-apply", "page": 160,
    "label": "تطبيقات مايكروسوفت"
   }
  },
@@ -399,7 +399,7 @@ const CH5_POOL = [
   "answer": true,
   "explanation": "صح، النقطة 6 من تطبيقات مايكروسوفت.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#ms-apply",
+   "url": "chapters/chapter-5-lesson.html#ms-apply", "page": 160,
    "label": "تطبيقات مايكروسوفت"
   }
  },
@@ -410,7 +410,7 @@ const CH5_POOL = [
   "answer": false,
   "explanation": "خطأ (سؤال من أسئلة المقرر). التوافق النفسي المهني عنده إنو يشعر العاملين بالمعاملة الطيبة والاحترام والموضوعية ومكافأة جهودهم.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#em-apply",
+   "url": "chapters/chapter-5-lesson.html#em-apply", "page": 168,
    "label": "تطبيقات إليكترو مكس"
   },
   "book": 5
@@ -422,7 +422,7 @@ const CH5_POOL = [
   "answer": false,
   "explanation": "خطأ (سؤال من أسئلة المقرر). الغداء الأسبوعي حافز معنوي مو مادي.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#em-apply",
+   "url": "chapters/chapter-5-lesson.html#em-apply", "page": 169,
    "label": "تطبيقات إليكترو مكس"
   },
   "book": 6
@@ -434,7 +434,7 @@ const CH5_POOL = [
   "answer": false,
   "explanation": "خطأ (سؤال من أسئلة المقرر). أكّد على التدريب على كافة المستويات العملية، وخصوصاً تدريب المدراء.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#em-apply",
+   "url": "chapters/chapter-5-lesson.html#em-apply", "page": 168,
    "label": "تطبيقات إليكترو مكس"
   },
   "book": 7
@@ -446,7 +446,7 @@ const CH5_POOL = [
   "answer": false,
   "explanation": "خطأ (سؤال من أسئلة المقرر). امتعض جيرالدو من تعنيف موظفي الصيانة قدام زملائهن، لأنها ممارسة غير مسموحة ومعيبة وبتضرّ الدافع النفسي.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#em-apply",
+   "url": "chapters/chapter-5-lesson.html#em-apply", "page": 169,
    "label": "تطبيقات إليكترو مكس"
   },
   "book": 8
@@ -464,7 +464,7 @@ const CH5_POOL = [
   "answerIndex": 1,
   "explanation": "سؤال من أسئلة المقرر: انخفاض الأجور، لهيك المهندسين راحوا عالأعمال الحرة. ومنها نقطة «تلاؤم الأجور مع العمل».",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#em-apply",
+   "url": "chapters/chapter-5-lesson.html#em-apply", "page": 168,
    "label": "تطبيقات إليكترو مكس"
   },
   "book": 11
@@ -482,7 +482,7 @@ const CH5_POOL = [
   "answerIndex": 3,
   "explanation": "سؤال من أسئلة المقرر: ولا وحدة منهن. الحافز المعنوي عنده هو حفل الغداء الأسبوعي والسؤال عن مشاكل العاملين.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#em-apply",
+   "url": "chapters/chapter-5-lesson.html#em-apply", "page": 169,
    "label": "تطبيقات إليكترو مكس"
   },
   "book": 12
@@ -500,7 +500,7 @@ const CH5_POOL = [
   "answerIndex": 0,
   "explanation": "تيجوانا، كانون التاني 1988. ردموند مقر مايكروسوفت.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#em-bg",
+   "url": "chapters/chapter-5-lesson.html#em-bg", "page": 162,
    "label": "ليش المكسيك"
   }
  },
@@ -517,7 +517,7 @@ const CH5_POOL = [
   "answerIndex": 0,
   "explanation": "1.2 دولار بالساعة مقابل حوالي 5 دولارات كحد أدنى.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#em-bg",
+   "url": "chapters/chapter-5-lesson.html#em-bg", "page": 161,
    "label": "ليش المكسيك"
   }
  },
@@ -528,7 +528,7 @@ const CH5_POOL = [
   "answer": false,
   "explanation": "خطأ. أمريكي من أصل بورتوريكي بيجيد الإسبانية إجادة تامة.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#em-bg",
+   "url": "chapters/chapter-5-lesson.html#em-bg", "page": 162,
    "label": "ليش المكسيك"
   }
  },
@@ -539,7 +539,7 @@ const CH5_POOL = [
   "answer": true,
   "explanation": "صح، بعد ما أشرف جيرالدو على بنائه بنفسه.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#em-bg",
+   "url": "chapters/chapter-5-lesson.html#em-bg", "page": 162,
    "label": "ليش المكسيك"
   }
  },
@@ -556,7 +556,7 @@ const CH5_POOL = [
   "answerIndex": 0,
   "explanation": "هاد كلامه بالحرف تقريباً، ومنه أخد المقرر نقطة التوافق النفسي المهني.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#em-culture",
+   "url": "chapters/chapter-5-lesson.html#em-culture", "page": 162,
    "label": "جيرالدو والثقافة التنظيمية"
   }
  },
@@ -573,7 +573,7 @@ const CH5_POOL = [
   "answerIndex": 1,
   "explanation": "ضعف الإنجليزية (100 إيميل يومياً من المقر) وصغر السن وقلة الخبرة. هنن بيحكوا إسباني، ومو كبار بالسن.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#em-managers",
+   "url": "chapters/chapter-5-lesson.html#em-managers", "page": 163,
    "label": "إعداد المدراء"
   }
  },
@@ -590,7 +590,7 @@ const CH5_POOL = [
   "answerIndex": 0,
   "explanation": "19 عاماً بس.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#em-managers",
+   "url": "chapters/chapter-5-lesson.html#em-managers", "page": 163,
    "label": "إعداد المدراء"
   }
  },
@@ -601,7 +601,7 @@ const CH5_POOL = [
   "answer": true,
   "explanation": "صح، لهيك أولى أهمية خاصة للبرامج التدريبية للمدراء.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#em-managers",
+   "url": "chapters/chapter-5-lesson.html#em-managers", "page": 163,
    "label": "إعداد المدراء"
   }
  },
@@ -618,7 +618,7 @@ const CH5_POOL = [
   "answerIndex": 3,
   "explanation": "الأيزو مشكلة قسم الرقابة على النوعية (نازاريو). مشاكل الإنتاج التلاتة هي الباقيين.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#em-production",
+   "url": "chapters/chapter-5-lesson.html#em-production", "page": 164,
    "label": "قسم الإنتاج"
   }
  },
@@ -635,7 +635,7 @@ const CH5_POOL = [
   "answerIndex": 0,
   "explanation": "بيع المنتجات بالأسواق الأوروبية بيتطلب الأيزو 9000.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#em-quality",
+   "url": "chapters/chapter-5-lesson.html#em-quality", "page": 165,
    "label": "الرقابة على النوعية"
   }
  },
@@ -652,7 +652,7 @@ const CH5_POOL = [
   "answerIndex": 0,
   "explanation": "الموردين والجمارك على الحدود والنقل، ومشاكل كمبيوتر بسبب الاعتماد على شبكات المقر.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#em-resources",
+   "url": "chapters/chapter-5-lesson.html#em-resources", "page": 165,
    "label": "إدارة الموارد"
   }
  },
@@ -669,7 +669,7 @@ const CH5_POOL = [
   "answerIndex": 1,
   "explanation": "راحوا عالأعمال الحرة (واحد صار يكسب 3 أضعاف كبائع ملابس متجول) بسبب انخفاض الأجور.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#em-eng",
+   "url": "chapters/chapter-5-lesson.html#em-eng", "page": 165,
    "label": "قسم الهندسة"
   }
  },
@@ -680,7 +680,7 @@ const CH5_POOL = [
   "answer": false,
   "explanation": "خطأ. بيرفض التفويض وبيعنّف موظفيه بقسوة قدام زملائهن.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#em-maint",
+   "url": "chapters/chapter-5-lesson.html#em-maint", "page": 166,
    "label": "قسم الصيانة"
   }
  },
@@ -697,7 +697,7 @@ const CH5_POOL = [
   "answerIndex": 1,
   "explanation": "قبض الراتب، بسبب الاغتراب عن الشركة والأسلوب الإداري غير الناجح لرامون.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#em-maint",
+   "url": "chapters/chapter-5-lesson.html#em-maint", "page": 166,
    "label": "قسم الصيانة"
   }
  },
@@ -714,7 +714,7 @@ const CH5_POOL = [
   "answerIndex": 1,
   "explanation": "أخطاؤه قليلة ومحترم، بس ما عنده مرونة ومتمسك بالأساليب اليدوية بدل المحوسبة.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#em-acc",
+   "url": "chapters/chapter-5-lesson.html#em-acc", "page": 166,
    "label": "قسم المحاسبة"
   }
  },
@@ -725,7 +725,7 @@ const CH5_POOL = [
   "answer": true,
   "explanation": "صح، بالإضافة للرواتب والتعيينات والنشاطات الاجتماعية ونشرة خاصة.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#em-hr",
+   "url": "chapters/chapter-5-lesson.html#em-hr", "page": 167,
    "label": "العلاقات البشرية"
   }
  },
@@ -742,7 +742,7 @@ const CH5_POOL = [
   "answerIndex": 0,
   "explanation": "سيطرة المقر الرئيسي على القرارات، يعني ما في ثقة بقدرتهم.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#em-hq",
+   "url": "chapters/chapter-5-lesson.html#em-hq", "page": 167,
    "label": "العلاقة مع المقر"
   }
  },
@@ -753,7 +753,7 @@ const CH5_POOL = [
   "answer": true,
   "explanation": "صح، بجو مرح بلا بروتوكولات رسمية، ليخفف الاحتقان من سيطرة المقر.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#em-hq",
+   "url": "chapters/chapter-5-lesson.html#em-hq", "page": 167,
    "label": "العلاقة مع المقر"
   }
  },
@@ -770,7 +770,7 @@ const CH5_POOL = [
   "answerIndex": 2,
   "explanation": "ماركوس تيليوس سيسيرو، المولود عام 106 ق.م.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#em-philo",
+   "url": "chapters/chapter-5-lesson.html#em-philo", "page": 168,
    "label": "فلسفة جيرالدو"
   }
  },
@@ -781,7 +781,7 @@ const CH5_POOL = [
   "answer": true,
   "explanation": "صح، والفصل بين النفع والأمانة خرق لقوانين الطبيعة.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#em-philo",
+   "url": "chapters/chapter-5-lesson.html#em-philo", "page": 168,
    "label": "فلسفة جيرالدو"
   }
  },
@@ -798,7 +798,7 @@ const CH5_POOL = [
   "answerIndex": 3,
   "explanation": "القدرات الأربع: تحليل ظروف العمل الصعبة، تحمّل مسؤوليات النمو بالعمل الجماعي، مواجهة المعضلات بقدرات إبداعية، والالتزام الواعي بالمواعيد.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#em-philo",
+   "url": "chapters/chapter-5-lesson.html#em-philo", "page": 168,
    "label": "فلسفة جيرالدو"
   }
  },
@@ -815,7 +815,7 @@ const CH5_POOL = [
   "answerIndex": 0,
   "explanation": "النقطة 3 من تطبيقات إليكترو مكس.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#em-apply",
+   "url": "chapters/chapter-5-lesson.html#em-apply", "page": 168,
    "label": "تطبيقات إليكترو مكس"
   }
  },
@@ -826,7 +826,7 @@ const CH5_POOL = [
   "answer": true,
   "explanation": "صح، النقطة 6 من تطبيقات إليكترو مكس.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#em-apply",
+   "url": "chapters/chapter-5-lesson.html#em-apply", "page": 169,
    "label": "تطبيقات إليكترو مكس"
   }
  },
@@ -843,7 +843,7 @@ const CH5_POOL = [
   "answerIndex": 0,
   "explanation": "دراية تامة بالموضوعات والوظائف، وتطبيقها ليقوم بدوره بالشكل الأمثل.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#em-close",
+   "url": "chapters/chapter-5-lesson.html#em-close", "page": 169,
    "label": "الخلاصة"
   }
  }

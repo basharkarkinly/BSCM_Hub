@@ -8,7 +8,7 @@ const CH7_POOL = [
   "explanation": "هذا تعريف التخطيط، لا التنظيم.",
   "answer": false,
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#organizing-definition",
+   "url": "chapters/chapter-7-lesson.html#organizing-definition", "page": 132,
    "label": "تعريف التنظيم"
   }
  },
@@ -19,7 +19,7 @@ const CH7_POOL = [
   "explanation": "صحيح.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#organizing-definition",
+   "url": "chapters/chapter-7-lesson.html#organizing-definition", "page": 132,
    "label": "تعريف التنظيم"
   }
  },
@@ -30,7 +30,7 @@ const CH7_POOL = [
   "explanation": "صحيح.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#organizing-elements-importance",
+   "url": "chapters/chapter-7-lesson.html#organizing-elements-importance", "page": 133,
    "label": "عناصر وفوائد التنظيم"
   }
  },
@@ -41,7 +41,7 @@ const CH7_POOL = [
   "explanation": "صحيح.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#organizing-elements-importance",
+   "url": "chapters/chapter-7-lesson.html#organizing-elements-importance", "page": 132,
    "label": "عناصر وفوائد التنظيم"
   }
  },
@@ -74,7 +74,7 @@ const CH7_POOL = [
   "explanation": "الهيكل وسيلة لتحقيق الأهداف، وليس غاية بحد ذاته.",
   "answer": false,
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#org-structure-forms",
+   "url": "chapters/chapter-7-lesson.html#org-structure-forms", "page": 133,
    "label": "أشكال الهياكل"
   }
  },
@@ -85,7 +85,7 @@ const CH7_POOL = [
   "explanation": "صحيح.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#org-structure-forms",
+   "url": "chapters/chapter-7-lesson.html#org-structure-forms", "page": 134,
    "label": "أشكال الهياكل"
   }
  },
@@ -96,7 +96,7 @@ const CH7_POOL = [
   "explanation": "هذا من سلبيات التنظيم الوظيفي، لا من مزاياه.",
   "answer": false,
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#org-structure-forms",
+   "url": "chapters/chapter-7-lesson.html#org-structure-forms", "page": 135,
    "label": "أشكال الهياكل"
   }
  },
@@ -107,7 +107,7 @@ const CH7_POOL = [
   "explanation": "صحيح.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#org-structure-forms",
+   "url": "chapters/chapter-7-lesson.html#org-structure-forms", "page": 135,
    "label": "أشكال الهياكل"
   }
  },
@@ -118,7 +118,7 @@ const CH7_POOL = [
   "explanation": "زيادة التكاليف من سلبيات التنظيم الجغرافي، لا مزاياه.",
   "answer": false,
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#org-structure-forms",
+   "url": "chapters/chapter-7-lesson.html#org-structure-forms", "page": 137,
    "label": "أشكال الهياكل"
   }
  },
@@ -129,7 +129,7 @@ const CH7_POOL = [
   "explanation": "صحيح.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#org-structure-forms",
+   "url": "chapters/chapter-7-lesson.html#org-structure-forms", "page": 138,
    "label": "أشكال الهياكل"
   }
  },
@@ -140,7 +140,7 @@ const CH7_POOL = [
   "explanation": "يجمع الهيكل المصفوفي بين النمط الوظيفي وهيكل الأقسام، لا الجغرافي.",
   "answer": false,
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#org-structure-forms",
+   "url": "chapters/chapter-7-lesson.html#org-structure-forms", "page": 139,
    "label": "أشكال الهياكل"
   }
  },
@@ -151,7 +151,7 @@ const CH7_POOL = [
   "explanation": "صحيح، سلطة رأسية وأفقية معًا.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#org-structure-forms",
+   "url": "chapters/chapter-7-lesson.html#org-structure-forms", "page": 139,
    "label": "أشكال الهياكل"
   }
  },
@@ -162,7 +162,7 @@ const CH7_POOL = [
   "explanation": "تحسين العلاقات الجانبية من مزايا هيكل الفريق، لا من عيوبه.",
   "answer": false,
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#org-structure-forms",
+   "url": "chapters/chapter-7-lesson.html#org-structure-forms", "page": 141,
    "label": "أشكال الهياكل"
   }
  },
@@ -173,7 +173,7 @@ const CH7_POOL = [
   "explanation": "صحيح.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#org-authority-levels",
+   "url": "chapters/chapter-7-lesson.html#org-authority-levels", "page": 143,
    "label": "مستويات السلطة والتفويض"
   }
  },
@@ -184,7 +184,7 @@ const CH7_POOL = [
   "explanation": "عرّفها فايول بأنها صلاحية إعطاء الأوامر.",
   "answer": false,
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#org-authority-levels",
+   "url": "chapters/chapter-7-lesson.html#org-authority-levels", "page": 143,
    "label": "مستويات السلطة والتفويض"
   }
  },
@@ -195,7 +195,7 @@ const CH7_POOL = [
   "explanation": "صحيح.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#org-authority-levels",
+   "url": "chapters/chapter-7-lesson.html#org-authority-levels", "page": 143,
    "label": "مستويات السلطة والتفويض"
   }
  },
@@ -206,7 +206,7 @@ const CH7_POOL = [
   "explanation": "لا يمكن تطبيق مركزية مطلقة بأي منظمة بشكل عام.",
   "answer": false,
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#centralization-decentralization",
+   "url": "chapters/chapter-7-lesson.html#centralization-decentralization", "page": 145,
    "label": "المركزية واللامركزية"
   }
  },
@@ -217,7 +217,7 @@ const CH7_POOL = [
   "explanation": "هذا تعريف المركزية، لا اللامركزية (التي توزّع السلطات).",
   "answer": false,
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#centralization-decentralization",
+   "url": "chapters/chapter-7-lesson.html#centralization-decentralization", "page": 143,
    "label": "المركزية واللامركزية"
   }
  },
@@ -228,7 +228,7 @@ const CH7_POOL = [
   "explanation": "كلما زاد حجم المنظمة زادت الحاجة للامركزية، لا المركزية.",
   "answer": false,
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#centralization-decentralization",
+   "url": "chapters/chapter-7-lesson.html#centralization-decentralization", "page": 145,
    "label": "المركزية واللامركزية"
   }
  },
@@ -239,7 +239,7 @@ const CH7_POOL = [
   "explanation": "صحيح.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#centralization-decentralization",
+   "url": "chapters/chapter-7-lesson.html#centralization-decentralization", "page": 144,
    "label": "المركزية واللامركزية"
   }
  },
@@ -250,7 +250,7 @@ const CH7_POOL = [
   "explanation": "صحيح.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#centralization-decentralization",
+   "url": "chapters/chapter-7-lesson.html#centralization-decentralization", "page": 145,
    "label": "المركزية واللامركزية"
   }
  },
@@ -267,7 +267,7 @@ const CH7_POOL = [
   ],
   "answerIndex": 3,
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#organizing-elements-importance",
+   "url": "chapters/chapter-7-lesson.html#organizing-elements-importance", "page": 133,
    "label": "عناصر وفوائد التنظيم"
   }
  },
@@ -284,7 +284,7 @@ const CH7_POOL = [
   ],
   "answerIndex": 2,
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#org-structure-forms",
+   "url": "chapters/chapter-7-lesson.html#org-structure-forms", "page": 135,
    "label": "أشكال الهياكل"
   }
  },
@@ -301,7 +301,7 @@ const CH7_POOL = [
   ],
   "answerIndex": 0,
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#org-structure-forms",
+   "url": "chapters/chapter-7-lesson.html#org-structure-forms", "page": 139,
    "label": "أشكال الهياكل"
   }
  },
@@ -312,7 +312,7 @@ const CH7_POOL = [
   "explanation": "خطأ: هاد التنظيم الرسمي. غير الرسمي شبكة علاقات اجتماعية بتنشأ بعفوية.",
   "answer": false,
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#org-types-formal-informal",
+   "url": "chapters/chapter-7-lesson.html#org-types-formal-informal", "page": 133,
    "label": "رسمي وغير رسمي"
   }
  },
@@ -323,7 +323,7 @@ const CH7_POOL = [
   "explanation": "صحيح، من فوائد التنظيم.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#organizing-elements-importance",
+   "url": "chapters/chapter-7-lesson.html#organizing-elements-importance", "page": 133,
    "label": "فوائد التنظيم"
   }
  },
@@ -334,7 +334,7 @@ const CH7_POOL = [
   "explanation": "خطأ: هاد التنظيم على أساس الإنتاج (المنتج). الوظيفي بيجمع الأعمال حسب الوظائف (إنتاج، تسويق، مالية).",
   "answer": false,
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#org-structure-forms",
+   "url": "chapters/chapter-7-lesson.html#org-structure-forms", "page": 135,
    "label": "أشكال الهياكل"
   }
  },
@@ -345,7 +345,7 @@ const CH7_POOL = [
   "explanation": "صحيح حسب المقرر.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#org-structure-forms",
+   "url": "chapters/chapter-7-lesson.html#org-structure-forms", "page": 139,
    "label": "الهيكل المصفوفي"
   }
  },
@@ -362,7 +362,7 @@ const CH7_POOL = [
   ],
   "answerIndex": 3,
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#org-structure-forms",
+   "url": "chapters/chapter-7-lesson.html#org-structure-forms", "page": 138,
    "label": "هيكل الأقسام"
   }
  },
@@ -379,7 +379,7 @@ const CH7_POOL = [
   ],
   "answerIndex": 3,
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#org-structure-forms",
+   "url": "chapters/chapter-7-lesson.html#org-structure-forms", "page": 141,
    "label": "هيكل الفريق"
   }
  },
@@ -396,7 +396,7 @@ const CH7_POOL = [
   ],
   "answerIndex": 1,
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#org-authority-levels",
+   "url": "chapters/chapter-7-lesson.html#org-authority-levels", "page": 143,
    "label": "السلطة"
   }
  },
@@ -413,7 +413,7 @@ const CH7_POOL = [
   ],
   "answerIndex": 2,
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#centralization-decentralization",
+   "url": "chapters/chapter-7-lesson.html#centralization-decentralization", "page": 145,
    "label": "محددات اللامركزية"
   }
  },
@@ -424,7 +424,7 @@ const CH7_POOL = [
   "explanation": "خطأ: الاستجابة ← اللامركزية (الفورية بالوقت والمكان). أما الموثوقية والكفاءة والاستمرارية ← المركزية.",
   "answer": false,
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#centralization-decentralization",
+   "url": "chapters/chapter-7-lesson.html#centralization-decentralization", "page": 147,
    "label": "المركزية واللامركزية"
   }
  },
@@ -435,7 +435,7 @@ const CH7_POOL = [
   "explanation": "صحيح، ومعها تفرغ المدير للمهام القيادية وسرعة القرارات.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#org-authority-levels",
+   "url": "chapters/chapter-7-lesson.html#org-authority-levels", "page": 143,
    "label": "التفويض"
   }
  },
@@ -446,7 +446,7 @@ const CH7_POOL = [
   "explanation": "صحيح حسب المقرر.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#centralization-decentralization",
+   "url": "chapters/chapter-7-lesson.html#centralization-decentralization", "page": 144,
    "label": "سلبيات اللامركزية"
   }
  },
@@ -457,7 +457,7 @@ const CH7_POOL = [
   "explanation": "خطأ: الهيكل وسيلة مش غاية، لمساعدة المنظمة على تحقيق أهدافها.",
   "answer": false,
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#organizing-elements-importance",
+   "url": "chapters/chapter-7-lesson.html#organizing-elements-importance", "page": 133,
    "label": "الهيكل التنظيمي"
   }
  }

@@ -14,7 +14,7 @@ const CH6_POOL = [
   "answerIndex": 0,
   "explanation": "هذا تعريف التسويق (الشراء) إلى منظمات الأعمال B2B.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#b2b",
+   "url": "chapters/chapter-6-lesson.html#b2b", "page": 122,
    "label": "الشراء الاستهلاكي والشراء في منظمات الأعمال"
   }
  },
@@ -30,7 +30,7 @@ const CH6_POOL = [
   "answerIndex": 0,
   "explanation": "الشراء الجديد لعدم وجود خبرة سابقة.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#situations",
+   "url": "chapters/chapter-6-lesson.html#situations", "page": 123,
    "label": "حالات الشراء لدى منظمات الأعمال"
   }
  },
@@ -47,7 +47,7 @@ const CH6_POOL = [
   "answerIndex": 1,
   "explanation": "إعادة الشراء المباشر — أبسط أنواع الشراء.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#situations",
+   "url": "chapters/chapter-6-lesson.html#situations", "page": 124,
    "label": "حالات الشراء لدى منظمات الأعمال"
   }
  },
@@ -64,7 +64,7 @@ const CH6_POOL = [
   "answerIndex": 1,
   "explanation": "إعادة الشراء المباشر Straight rebuy.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#situations",
+   "url": "chapters/chapter-6-lesson.html#situations", "page": 124,
    "label": "حالات الشراء لدى منظمات الأعمال"
   }
  },
@@ -80,7 +80,7 @@ const CH6_POOL = [
   "answerIndex": 2,
   "explanation": "إعادة الشراء المعدل Modified rebuy.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#situations",
+   "url": "chapters/chapter-6-lesson.html#situations", "page": 124,
    "label": "حالات الشراء لدى منظمات الأعمال"
   }
  },
@@ -97,7 +97,7 @@ const CH6_POOL = [
   "answerIndex": 2,
   "explanation": "إعادة الشراء المعدل.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#situations",
+   "url": "chapters/chapter-6-lesson.html#situations", "page": 125,
    "label": "حالات الشراء لدى منظمات الأعمال"
   }
  },
@@ -114,7 +114,7 @@ const CH6_POOL = [
   "answerIndex": 1,
   "explanation": "الطلب في أسواق الأعمال غير مرن نسبياً.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#features",
+   "url": "chapters/chapter-6-lesson.html#features", "page": 127,
    "label": "خصائص أسواق منظمات الأعمال"
   }
  },
@@ -131,7 +131,7 @@ const CH6_POOL = [
   "answerIndex": 3,
   "explanation": "وكمان أسواق المنظمات غير الربحية.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#markets",
+   "url": "chapters/chapter-6-lesson.html#markets", "page": 130,
    "label": "أسواق منظمات الأعمال"
   }
  },
@@ -148,7 +148,7 @@ const CH6_POOL = [
   "answerIndex": 3,
   "explanation": "أسواق المنظمات غير الربحية.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#markets",
+   "url": "chapters/chapter-6-lesson.html#markets", "page": 130,
    "label": "أسواق منظمات الأعمال"
   }
  },
@@ -165,7 +165,7 @@ const CH6_POOL = [
   "answerIndex": 2,
   "explanation": "الأسواق الحكومية.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#markets",
+   "url": "chapters/chapter-6-lesson.html#markets", "page": 131,
    "label": "أسواق منظمات الأعمال"
   }
  },
@@ -181,7 +181,7 @@ const CH6_POOL = [
   "answerIndex": 0,
   "explanation": "سوق المصنعين (المنتجين).",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#markets",
+   "url": "chapters/chapter-6-lesson.html#markets", "page": 129,
    "label": "أسواق منظمات الأعمال"
   }
  },
@@ -198,7 +198,7 @@ const CH6_POOL = [
   "answerIndex": 0,
   "explanation": "إدراك المشكلة/الحاجة.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#stages",
+   "url": "chapters/chapter-6-lesson.html#stages", "page": 132,
    "label": "مراحل اتخاذ قرار الشراء لدى منظمات الأعمال"
   }
  },
@@ -214,7 +214,7 @@ const CH6_POOL = [
   "answerIndex": 2,
   "explanation": "طلب العروض.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#stages",
+   "url": "chapters/chapter-6-lesson.html#stages", "page": 134,
    "label": "مراحل اتخاذ قرار الشراء لدى منظمات الأعمال"
   }
  },
@@ -231,7 +231,7 @@ const CH6_POOL = [
   "answerIndex": 0,
   "explanation": "تحديد تفاصيل الطلبية.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#stages",
+   "url": "chapters/chapter-6-lesson.html#stages", "page": 135,
    "label": "مراحل اتخاذ قرار الشراء لدى منظمات الأعمال"
   }
  },
@@ -248,7 +248,7 @@ const CH6_POOL = [
   "answerIndex": 1,
   "explanation": "مركز الشراء Buying center.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#center",
+   "url": "chapters/chapter-6-lesson.html#center", "page": 136,
    "label": "مركز الشراء"
   }
  },
@@ -265,7 +265,7 @@ const CH6_POOL = [
   "answerIndex": 1,
   "explanation": "الشاري Buyer.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#center",
+   "url": "chapters/chapter-6-lesson.html#center", "page": 137,
    "label": "مركز الشراء"
   }
  },
@@ -282,7 +282,7 @@ const CH6_POOL = [
   "answerIndex": 0,
   "explanation": "البواب Gatekeeper.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#center",
+   "url": "chapters/chapter-6-lesson.html#center", "page": 137,
    "label": "مركز الشراء"
   }
  },
@@ -299,7 +299,7 @@ const CH6_POOL = [
   "answerIndex": 0,
   "explanation": "المبادر Initiator.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#center",
+   "url": "chapters/chapter-6-lesson.html#center", "page": 137,
    "label": "مركز الشراء"
   }
  },
@@ -316,7 +316,7 @@ const CH6_POOL = [
   "answerIndex": 2,
   "explanation": "المؤثر Influencer.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#center",
+   "url": "chapters/chapter-6-lesson.html#center", "page": 137,
    "label": "مركز الشراء"
   }
  },
@@ -327,7 +327,7 @@ const CH6_POOL = [
   "answer": false,
   "explanation": "خطأ — الذي يميزه هو المستخدم النهائي للمنتج وليس المنتج نفسه.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#b2b",
+   "url": "chapters/chapter-6-lesson.html#b2b", "page": 122,
    "label": "الشراء الاستهلاكي والشراء في منظمات الأعمال"
   }
  },
@@ -338,7 +338,7 @@ const CH6_POOL = [
   "answer": true,
   "explanation": "صح حسب المقرر.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#situations",
+   "url": "chapters/chapter-6-lesson.html#situations", "page": 124,
    "label": "حالات الشراء لدى منظمات الأعمال"
   }
  },
@@ -349,7 +349,7 @@ const CH6_POOL = [
   "answer": true,
   "explanation": "صح — الطلب المشتق Derived demand.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#features",
+   "url": "chapters/chapter-6-lesson.html#features", "page": 126,
    "label": "خصائص أسواق منظمات الأعمال"
   }
  },
@@ -360,7 +360,7 @@ const CH6_POOL = [
   "answer": false,
   "explanation": "خطأ — الطلب أكثر تذبذباً (مبدأ التعجيل أو التسارع).",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#features",
+   "url": "chapters/chapter-6-lesson.html#features", "page": 127,
    "label": "خصائص أسواق منظمات الأعمال"
   }
  },
@@ -377,7 +377,7 @@ const CH6_POOL = [
   "answerIndex": 2,
   "explanation": "تذبذب الطلب — مبدأ التعجيل Accelerator principle.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#features",
+   "url": "chapters/chapter-6-lesson.html#features", "page": 127,
    "label": "خصائص أسواق منظمات الأعمال"
   }
  },
@@ -388,7 +388,7 @@ const CH6_POOL = [
   "answer": true,
   "explanation": "صح، وكذلك إذا لم يكن للجزء بديل.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#features",
+   "url": "chapters/chapter-6-lesson.html#features", "page": 127,
    "label": "خصائص أسواق منظمات الأعمال"
   }
  },
@@ -405,7 +405,7 @@ const CH6_POOL = [
   "answerIndex": 1,
   "explanation": "من خاصية \"اتصالات أكثر\".",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#features",
+   "url": "chapters/chapter-6-lesson.html#features", "page": 126,
    "label": "خصائص أسواق منظمات الأعمال"
   }
  },
@@ -416,7 +416,7 @@ const CH6_POOL = [
   "answer": false,
   "explanation": "خطأ — يميلون إلى الشراء المباشر من المصنعين خصوصاً للأجزاء المعقدة تقنياً أو المرتفعة الثمن.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#features",
+   "url": "chapters/chapter-6-lesson.html#features", "page": 128,
    "label": "خصائص أسواق منظمات الأعمال"
   }
  },
@@ -433,7 +433,7 @@ const CH6_POOL = [
   "answerIndex": 0,
   "explanation": "أسواق البائعين (إعادة البيع) Reseller Markets.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#markets",
+   "url": "chapters/chapter-6-lesson.html#markets", "page": 129,
    "label": "أسواق منظمات الأعمال"
   }
  },
@@ -450,7 +450,7 @@ const CH6_POOL = [
   "answerIndex": 1,
   "explanation": "المناقصات من خلال استدراج العروض.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#markets",
+   "url": "chapters/chapter-6-lesson.html#markets", "page": 131,
    "label": "أسواق منظمات الأعمال"
   }
  },
@@ -467,7 +467,7 @@ const CH6_POOL = [
   "answerIndex": 0,
   "explanation": "تحليل القيمة Value analysis.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#stages",
+   "url": "chapters/chapter-6-lesson.html#stages", "page": 133,
    "label": "مراحل اتخاذ قرار الشراء لدى منظمات الأعمال"
   }
  },
@@ -478,7 +478,7 @@ const CH6_POOL = [
   "answer": true,
   "explanation": "صح حسب المقرر.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#stages",
+   "url": "chapters/chapter-6-lesson.html#stages", "page": 131,
    "label": "مراحل اتخاذ قرار الشراء لدى منظمات الأعمال"
   }
  },
@@ -495,7 +495,7 @@ const CH6_POOL = [
   "answerIndex": 2,
   "explanation": "مراجعة الأداء Performance review.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#stages",
+   "url": "chapters/chapter-6-lesson.html#stages", "page": 135,
    "label": "مراحل اتخاذ قرار الشراء لدى منظمات الأعمال"
   }
  },
@@ -506,7 +506,7 @@ const CH6_POOL = [
   "answer": true,
   "explanation": "صح — ولمقارنة أسعار وأداء عدة موردين عبر الزمن.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#qn-6-32",
+   "url": "chapters/chapter-6-lesson.html#qn-6-32", "page": 135,
    "label": "مراحل اتخاذ قرار الشراء لدى منظمات الأعمال"
   }
  },
@@ -523,7 +523,7 @@ const CH6_POOL = [
   "answerIndex": 2,
   "explanation": "ستة: المبادر، المؤثر، المقرر، الشاري، المستخدم، البواب.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#center",
+   "url": "chapters/chapter-6-lesson.html#center", "page": 137,
    "label": "مركز الشراء"
   }
  },
@@ -534,7 +534,7 @@ const CH6_POOL = [
   "answer": false,
   "explanation": "خطأ — لا يتم تحديد أعضائه رسمياً، وتحديدهم من أكبر التحديات في B2B.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#center",
+   "url": "chapters/chapter-6-lesson.html#center", "page": 138,
    "label": "مركز الشراء"
   }
  }

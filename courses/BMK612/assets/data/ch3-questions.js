@@ -15,7 +15,7 @@ const CH3_POOL = [
   "answerIndex": 2,
   "explanation": "✅ Sovereignty.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#sovereignty",
+   "url": "chapters/chapter-3-lesson.html#sovereignty", "page": 51,
    "label": "Sovereignty"
   },
   "ar": {
@@ -41,7 +41,7 @@ const CH3_POOL = [
   "answerIndex": 0,
   "explanation": "✅ stage of development + political and economic system.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#sovereignty",
+   "url": "chapters/chapter-3-lesson.html#sovereignty", "page": 51,
    "label": "Sovereignty"
   },
   "ar": {
@@ -61,7 +61,7 @@ const CH3_POOL = [
   "answer": false,
   "explanation": "❌ خطأ: الكتاب بيقول <b>illegal</b>.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#sov-illegal",
+   "url": "chapters/chapter-3-lesson.html#sov-illegal", "page": 51,
    "label": "Sovereignty"
   },
   "ar": {
@@ -75,7 +75,7 @@ const CH3_POOL = [
   "answer": true,
   "explanation": "✅ صح.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#sov-illegal",
+   "url": "chapters/chapter-3-lesson.html#sov-illegal", "page": 51,
    "label": "Sovereignty"
   },
   "ar": {
@@ -89,7 +89,7 @@ const CH3_POOL = [
   "answer": true,
   "explanation": "✅ صح: مثال التنازل عن السيادة مقابل شي قيّم.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#sov-eu",
+   "url": "chapters/chapter-3-lesson.html#sov-eu", "page": 51,
    "label": "Sovereignty"
   },
   "ar": {
@@ -103,7 +103,7 @@ const CH3_POOL = [
   "answer": true,
   "explanation": "✅ صح.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#sovereignty",
+   "url": "chapters/chapter-3-lesson.html#sovereignty", "page": 51,
    "label": "Sovereignty"
   },
   "ar": {
@@ -123,7 +123,7 @@ const CH3_POOL = [
   "answerIndex": 3,
   "explanation": "✅ All of the above.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#political-risk",
+   "url": "chapters/chapter-3-lesson.html#political-risk", "page": 51,
    "label": "Political risk"
   },
   "ar": {
@@ -149,7 +149,7 @@ const CH3_POOL = [
   "answerIndex": 3,
   "explanation": "✅ Confiscation.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#pr-confiscation",
+   "url": "chapters/chapter-3-lesson.html#pr-confiscation", "page": 51,
    "label": "Confiscation"
   },
   "ar": {
@@ -175,7 +175,7 @@ const CH3_POOL = [
   "answerIndex": 2,
   "explanation": "✅ Confiscation.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#pr-confiscation",
+   "url": "chapters/chapter-3-lesson.html#pr-confiscation", "page": 52,
    "label": "Confiscation"
   },
   "ar": {
@@ -201,7 +201,7 @@ const CH3_POOL = [
   "answerIndex": 3,
   "explanation": "✅ Expropriation.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#pr-expropriation",
+   "url": "chapters/chapter-3-lesson.html#pr-expropriation", "page": 52,
    "label": "Expropriation"
   },
   "ar": {
@@ -227,7 +227,7 @@ const CH3_POOL = [
   "answerIndex": 0,
   "explanation": "✅ Expropriation.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#pr-expropriation",
+   "url": "chapters/chapter-3-lesson.html#pr-expropriation", "page": 52,
    "label": "Expropriation"
   },
   "ar": {
@@ -253,7 +253,7 @@ const CH3_POOL = [
   "answerIndex": 2,
   "explanation": "✅ Nationalization (وعادةً لصناعة كاملة).",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#pr-nationalization",
+   "url": "chapters/chapter-3-lesson.html#pr-nationalization", "page": 52,
    "label": "Nationalization"
   },
   "ar": {
@@ -273,7 +273,7 @@ const CH3_POOL = [
   "answer": false,
   "explanation": "❌ خطأ: generally affects a <b>whole industry</b>.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#pr-nationalization",
+   "url": "chapters/chapter-3-lesson.html#pr-nationalization", "page": 52,
    "label": "Nationalization"
   },
   "ar": {
@@ -293,7 +293,7 @@ const CH3_POOL = [
   "answerIndex": 3,
   "explanation": "✅ Domestication.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#pr-domestication",
+   "url": "chapters/chapter-3-lesson.html#pr-domestication", "page": 52,
    "label": "Domestication"
   },
   "ar": {
@@ -313,7 +313,7 @@ const CH3_POOL = [
   "answer": true,
   "explanation": "✅ صح.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#pr-voluntary",
+   "url": "chapters/chapter-3-lesson.html#pr-voluntary", "page": 52,
    "label": "Domestication"
   },
   "ar": {
@@ -333,7 +333,7 @@ const CH3_POOL = [
   "answerIndex": 3,
   "explanation": "✅ Turmoil.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#conflict",
+   "url": "chapters/chapter-3-lesson.html#conflict", "page": 57,
    "label": "Political conflict"
   },
   "ar": {
@@ -359,7 +359,7 @@ const CH3_POOL = [
   "answerIndex": 1,
   "explanation": "✅ Internal war.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#conflict",
+   "url": "chapters/chapter-3-lesson.html#conflict", "page": 57,
    "label": "Political conflict"
   },
   "ar": {
@@ -385,7 +385,7 @@ const CH3_POOL = [
   "answerIndex": 2,
   "explanation": "✅ Conspiracy.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#conflict",
+   "url": "chapters/chapter-3-lesson.html#conflict", "page": 57,
    "label": "Political conflict"
   },
   "ar": {
@@ -405,7 +405,7 @@ const CH3_POOL = [
   "answer": true,
   "explanation": "✅ صح.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#economic-risks",
+   "url": "chapters/chapter-3-lesson.html#economic-risks", "page": 58,
    "label": "Economic risks"
   },
   "ar": {
@@ -425,7 +425,7 @@ const CH3_POOL = [
   "answerIndex": 3,
   "explanation": "✅ All of the above (+ market, tax, price, labor control).",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#economic-risks",
+   "url": "chapters/chapter-3-lesson.html#economic-risks", "page": 60,
    "label": "Economic risks"
   },
   "ar": {
@@ -451,7 +451,7 @@ const CH3_POOL = [
   "answerIndex": 0,
   "explanation": "✅ Exchange controls.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#er-exchange",
+   "url": "chapters/chapter-3-lesson.html#er-exchange", "page": 58,
    "label": "Exchange controls"
   },
   "ar": {
@@ -477,7 +477,7 @@ const CH3_POOL = [
   "answerIndex": 3,
   "explanation": "✅ All of the above (سؤال دورات).",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#er-exchange",
+   "url": "chapters/chapter-3-lesson.html#er-exchange", "page": 58,
    "label": "Exchange controls"
   },
   "ar": {
@@ -503,7 +503,7 @@ const CH3_POOL = [
   "answerIndex": 0,
   "explanation": "✅ الأرباح ورأس المال + المواد والمكنات وقطع الغيار. التسريح من Labor control والأسعار من Price control.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#er-exchange",
+   "url": "chapters/chapter-3-lesson.html#er-exchange", "page": 58,
    "label": "Exchange controls"
   },
   "ar": {
@@ -529,7 +529,7 @@ const CH3_POOL = [
   "answerIndex": 2,
   "explanation": "✅ National security و nuclear nonproliferation (ومعهن foreign policy و short supply).",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#er-export",
+   "url": "chapters/chapter-3-lesson.html#er-export", "page": 58,
    "label": "Export control"
   },
   "ar": {
@@ -549,7 +549,7 @@ const CH3_POOL = [
   "answer": true,
   "explanation": "✅ صح.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#er-import",
+   "url": "chapters/chapter-3-lesson.html#er-import", "page": 59,
    "label": "Import restrictions"
   },
   "ar": {
@@ -569,7 +569,7 @@ const CH3_POOL = [
   "answerIndex": 2,
   "explanation": "✅ Tariffs.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#er-import",
+   "url": "chapters/chapter-3-lesson.html#er-import", "page": 59,
    "label": "Import restrictions"
   },
   "ar": {
@@ -595,7 +595,7 @@ const CH3_POOL = [
   "answerIndex": 1,
   "explanation": "✅ Voluntary restraint agreements.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#er-import",
+   "url": "chapters/chapter-3-lesson.html#er-import", "page": 59,
    "label": "Import restrictions"
   },
   "ar": {
@@ -621,7 +621,7 @@ const CH3_POOL = [
   "answerIndex": 2,
   "explanation": "✅ Quota systems. (📖 سؤال الكتاب 4، ص 69؛ الجواب ص 59)",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#er-import",
+   "url": "chapters/chapter-3-lesson.html#er-import", "page": 59,
    "label": "Import restrictions"
   },
   "ar": {
@@ -642,7 +642,7 @@ const CH3_POOL = [
   "answer": true,
   "explanation": "✅ صح: Market control.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#er-market",
+   "url": "chapters/chapter-3-lesson.html#er-market", "page": 59,
    "label": "Market control"
   },
   "ar": {
@@ -662,7 +662,7 @@ const CH3_POOL = [
   "answerIndex": 3,
   "explanation": "✅ market control.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#er-market",
+   "url": "chapters/chapter-3-lesson.html#er-market", "page": 59,
    "label": "Market control"
   },
   "ar": {
@@ -688,7 +688,7 @@ const CH3_POOL = [
   "answerIndex": 2,
   "explanation": "✅ political risk.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#er-tax",
+   "url": "chapters/chapter-3-lesson.html#er-tax", "page": 59,
    "label": "Tax control"
   },
   "ar": {
@@ -708,7 +708,7 @@ const CH3_POOL = [
   "answer": true,
   "explanation": "✅ صح (جملة الكتاب).",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#er-tax",
+   "url": "chapters/chapter-3-lesson.html#er-tax", "page": 60,
    "label": "Tax control"
   },
   "ar": {
@@ -728,7 +728,7 @@ const CH3_POOL = [
   "answerIndex": 3,
   "explanation": "✅ 90 percent (سؤال دورات).",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#er-tax",
+   "url": "chapters/chapter-3-lesson.html#er-tax", "page": 60,
    "label": "Tax control"
   },
   "ar": {
@@ -754,7 +754,7 @@ const CH3_POOL = [
   "answerIndex": 3,
   "explanation": "✅ All of the above (ومعهن السكر).",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#er-price",
+   "url": "chapters/chapter-3-lesson.html#er-price", "page": 60,
    "label": "Price control"
   },
   "ar": {
@@ -774,7 +774,7 @@ const CH3_POOL = [
   "answer": true,
   "explanation": "✅ صح: Labor control.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#er-labor",
+   "url": "chapters/chapter-3-lesson.html#er-labor", "page": 60,
    "label": "Labor control"
   },
   "ar": {
@@ -794,7 +794,7 @@ const CH3_POOL = [
   "answerIndex": 0,
   "explanation": "✅ Trade sanctions.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#sanctions",
+   "url": "chapters/chapter-3-lesson.html#sanctions", "page": 61,
    "label": "Sanctions"
   },
   "ar": {
@@ -820,7 +820,7 @@ const CH3_POOL = [
   "answerIndex": 1,
   "explanation": "✅ Cuba and Iran.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#sanctions",
+   "url": "chapters/chapter-3-lesson.html#sanctions", "page": 61,
    "label": "Sanctions"
   },
   "ar": {
@@ -846,7 +846,7 @@ const CH3_POOL = [
   "answerIndex": 3,
   "explanation": "✅ Iran.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#sanctions",
+   "url": "chapters/chapter-3-lesson.html#sanctions", "page": 61,
    "label": "Sanctions"
   },
   "ar": {
@@ -872,7 +872,7 @@ const CH3_POOL = [
   "answerIndex": 2,
   "explanation": "✅ ideology and political parties.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#government",
+   "url": "chapters/chapter-3-lesson.html#government", "page": 61,
    "label": "Structure of government"
   },
   "ar": {
@@ -898,7 +898,7 @@ const CH3_POOL = [
   "answerIndex": 2,
   "explanation": "✅ single-party (سؤال دورات).",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#gov-single",
+   "url": "chapters/chapter-3-lesson.html#gov-single", "page": 61,
    "label": "Political parties"
   },
   "ar": {
@@ -924,7 +924,7 @@ const CH3_POOL = [
   "answerIndex": 0,
   "explanation": "✅ lack of political stability and continuity بسبب حكومات الائتلاف.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#gov-multi",
+   "url": "chapters/chapter-3-lesson.html#gov-multi", "page": 62,
    "label": "Political parties"
   },
   "ar": {
@@ -944,7 +944,7 @@ const CH3_POOL = [
   "answer": true,
   "explanation": "✅ صح.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#gov-dual",
+   "url": "chapters/chapter-3-lesson.html#gov-dual", "page": 62,
    "label": "Political parties"
   },
   "ar": {
@@ -964,7 +964,7 @@ const CH3_POOL = [
   "answerIndex": 3,
   "explanation": "✅ International law.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#law-systems",
+   "url": "chapters/chapter-3-lesson.html#law-systems", "page": 62,
    "label": "International law"
   },
   "ar": {
@@ -990,7 +990,7 @@ const CH3_POOL = [
   "answerIndex": 1,
   "explanation": "✅ Private international law.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#law-systems",
+   "url": "chapters/chapter-3-lesson.html#law-systems", "page": 62,
    "label": "Private international law"
   },
   "ar": {
@@ -1016,7 +1016,7 @@ const CH3_POOL = [
   "answerIndex": 2,
   "explanation": "✅ civil-law.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#civil-law",
+   "url": "chapters/chapter-3-lesson.html#civil-law", "page": 62,
    "label": "Civil law"
   },
   "ar": {
@@ -1042,7 +1042,7 @@ const CH3_POOL = [
   "answerIndex": 0,
   "explanation": "✅ civil law (أغلب أوروبا واليابان؛ سؤال دورات).",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#civil-law",
+   "url": "chapters/chapter-3-lesson.html#civil-law", "page": 62,
    "label": "Civil law"
   },
   "ar": {
@@ -1062,7 +1062,7 @@ const CH3_POOL = [
   "answer": true,
   "explanation": "✅ صح.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#common-law",
+   "url": "chapters/chapter-3-lesson.html#common-law", "page": 63,
    "label": "Common law"
   },
   "ar": {
@@ -1076,7 +1076,7 @@ const CH3_POOL = [
   "answer": false,
   "explanation": "❌ خطأ: هاد <b>common-law</b>. القانون المدني كل شي فيه مكتوب ومفصّل.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#common-law",
+   "url": "chapters/chapter-3-lesson.html#common-law", "page": 63,
    "label": "Common law"
   },
   "ar": {
@@ -1096,7 +1096,7 @@ const CH3_POOL = [
   "answerIndex": 1,
   "explanation": "✅ US, UK, Canada, India.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#common-law",
+   "url": "chapters/chapter-3-lesson.html#common-law", "page": 63,
    "label": "Common law"
   },
   "ar": {
@@ -1122,7 +1122,7 @@ const CH3_POOL = [
   "answerIndex": 1,
   "explanation": "✅ Islamic law (مصادرها القرآن والحديث).",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#islamic-law",
+   "url": "chapters/chapter-3-lesson.html#islamic-law", "page": 63,
    "label": "Islamic law"
   },
   "ar": {
@@ -1148,7 +1148,7 @@ const CH3_POOL = [
   "answerIndex": 3,
   "explanation": "✅ Jurisdiction.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#jurisdiction",
+   "url": "chapters/chapter-3-lesson.html#jurisdiction", "page": 63,
    "label": "Jurisdiction"
   },
   "ar": {
@@ -1168,7 +1168,7 @@ const CH3_POOL = [
   "answer": true,
   "explanation": "✅ صح.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#jurisdiction",
+   "url": "chapters/chapter-3-lesson.html#jurisdiction", "page": 63,
    "label": "Jurisdiction"
   },
   "ar": {
@@ -1182,7 +1182,7 @@ const CH3_POOL = [
   "answer": true,
   "explanation": "✅ صح، فلازم تتسجّل بكل بلد.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#ip",
+   "url": "chapters/chapter-3-lesson.html#ip", "page": 63,
    "label": "Intellectual property"
   },
   "ar": {
@@ -1202,7 +1202,7 @@ const CH3_POOL = [
   "answerIndex": 3,
   "explanation": "✅ Patent (سؤال دورات).",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#ip",
+   "url": "chapters/chapter-3-lesson.html#ip", "page": 64,
    "label": "Patent"
   },
   "ar": {
@@ -1228,7 +1228,7 @@ const CH3_POOL = [
   "answerIndex": 2,
   "explanation": "✅ Trademark.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#ip",
+   "url": "chapters/chapter-3-lesson.html#ip", "page": 64,
    "label": "Trademark"
   },
   "ar": {
@@ -1254,7 +1254,7 @@ const CH3_POOL = [
   "answerIndex": 0,
   "explanation": "✅ Copyright (سؤال دورات).",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#ip",
+   "url": "chapters/chapter-3-lesson.html#ip", "page": 64,
    "label": "Copyright"
   },
   "ar": {
@@ -1280,7 +1280,7 @@ const CH3_POOL = [
   "answerIndex": 2,
   "explanation": "✅ Counterfeiting.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#ip",
+   "url": "chapters/chapter-3-lesson.html#ip", "page": 64,
    "label": "Counterfeiting"
   },
   "ar": {
@@ -1306,7 +1306,7 @@ const CH3_POOL = [
   "answerIndex": 3,
   "explanation": "✅ Infringement.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#ip",
+   "url": "chapters/chapter-3-lesson.html#ip", "page": 64,
    "label": "Infringement"
   },
   "ar": {
@@ -1332,7 +1332,7 @@ const CH3_POOL = [
   "answerIndex": 0,
   "explanation": "✅ Piracy. (📖 سؤال الكتاب 3، ص 69؛ الجواب ص 65)",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#ip",
+   "url": "chapters/chapter-3-lesson.html#ip", "page": 65,
    "label": "Piracy"
   },
   "ar": {
@@ -1353,7 +1353,7 @@ const CH3_POOL = [
   "answer": true,
   "explanation": "✅ صح.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#ip",
+   "url": "chapters/chapter-3-lesson.html#ip", "page": 64,
    "label": "Counterfeiting"
   },
   "ar": {
@@ -1373,7 +1373,7 @@ const CH3_POOL = [
   "answerIndex": 0,
   "explanation": "✅ antitrust laws. (📖 سؤال الكتاب 2، ص 69؛ الجواب ص 65)",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#antitrust",
+   "url": "chapters/chapter-3-lesson.html#antitrust", "page": 65,
    "label": "Antitrust"
   },
   "ar": {
@@ -1394,7 +1394,7 @@ const CH3_POOL = [
   "answer": true,
   "explanation": "✅ صح.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#antitrust",
+   "url": "chapters/chapter-3-lesson.html#antitrust", "page": 66,
    "label": "Antitrust"
   },
   "ar": {
@@ -1414,7 +1414,7 @@ const CH3_POOL = [
   "answerIndex": 0,
   "explanation": "✅ Dumping. (📖 سؤال الكتاب 1، ص 69؛ الجواب ص 66)",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#ethics",
+   "url": "chapters/chapter-3-lesson.html#ethics", "page": 66,
    "label": "Dumping"
   },
   "ar": {
@@ -1441,7 +1441,7 @@ const CH3_POOL = [
   "answerIndex": 2,
   "explanation": "✅ Gray market.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#ethics",
+   "url": "chapters/chapter-3-lesson.html#ethics", "page": 66,
    "label": "Gray market"
   },
   "ar": {
@@ -1461,7 +1461,7 @@ const CH3_POOL = [
   "answer": true,
   "explanation": "✅ صح.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#ethics",
+   "url": "chapters/chapter-3-lesson.html#ethics", "page": 66,
    "label": "Gray market"
   },
   "ar": {
@@ -1481,7 +1481,7 @@ const CH3_POOL = [
   "answerIndex": 3,
   "explanation": "✅ Bribery.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#ethics",
+   "url": "chapters/chapter-3-lesson.html#ethics", "page": 67,
    "label": "Bribery"
   },
   "ar": {
@@ -1501,7 +1501,7 @@ const CH3_POOL = [
   "answer": true,
   "explanation": "✅ صح.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#ethics",
+   "url": "chapters/chapter-3-lesson.html#ethics", "page": 67,
    "label": "Bribery — FCPA"
   },
   "ar": {

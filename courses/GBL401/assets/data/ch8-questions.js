@@ -14,7 +14,7 @@ const CH8_POOL = [
   "answerIndex": 0,
   "explanation": "الجواب: هي السبعة. الوفاة والإفلاس والانسحاب أسباب <b>خاصة</b> بشركات الأشخاص.",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#general",
+   "url": "chapters/chapter-8-lesson.html#general", "page": 235,
    "label": "الأسباب العامة لانحلال الشركات"
   }
  },
@@ -25,7 +25,7 @@ const CH8_POOL = [
   "answer": true,
   "explanation": "صح ✔️ (سؤال من أسئلة الفصل بالمقرر)",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#general",
+   "url": "chapters/chapter-8-lesson.html#general", "page": 238,
    "label": "الأسباب العامة لانحلال الشركات"
   }
  },
@@ -36,7 +36,7 @@ const CH8_POOL = [
   "answer": true,
   "explanation": "صح ✔️ — التمديد لازم يكون <b>قبل</b> انتهاء المدة حتى تضل نفس الشركة.",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#general",
+   "url": "chapters/chapter-8-lesson.html#general", "page": 238,
    "label": "الأسباب العامة لانحلال الشركات"
   }
  },
@@ -47,7 +47,7 @@ const CH8_POOL = [
   "answer": false,
   "explanation": "خطأ — بيمتد عقد الشركة <b>سنة بسنة</b> بنفس الشروط، مع وجوب معاملات الشهر.",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#general",
+   "url": "chapters/chapter-8-lesson.html#general", "page": 238,
    "label": "الأسباب العامة لانحلال الشركات"
   }
  },
@@ -64,7 +64,7 @@ const CH8_POOL = [
   "answerIndex": 0,
   "explanation": "الجواب: <b>إجماع أو الأغلبية بالعقد + الشركة موسرة</b>. ما بيعتد بالحل الإرادي إذا كانت الشركة معسرة.",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#general",
+   "url": "chapters/chapter-8-lesson.html#general", "page": 239,
    "label": "الأسباب العامة لانحلال الشركات"
   }
  },
@@ -81,7 +81,7 @@ const CH8_POOL = [
   "answerIndex": 0,
   "explanation": "الجواب: <b>لسبب مشروع</b>: عدم تقديم الحصة، عدم تنفيذ الالتزامات، خطأ جسيم، غش...",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#general",
+   "url": "chapters/chapter-8-lesson.html#general", "page": 240,
    "label": "الأسباب العامة لانحلال الشركات"
   }
  },
@@ -92,7 +92,7 @@ const CH8_POOL = [
   "answer": true,
   "explanation": "صح ✔️ — لأن تعدد الشركاء ركن لازم ابتداءً وبقاءً.",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#general",
+   "url": "chapters/chapter-8-lesson.html#general", "page": 242,
    "label": "الأسباب العامة لانحلال الشركات"
   }
  },
@@ -109,7 +109,7 @@ const CH8_POOL = [
   "answerIndex": 0,
   "explanation": "الجواب: <b>تنتج شركة جديدة</b>، والشركتين بينقضوا وبتزول شخصيتهم من تاريخ شهر الشركة الجديدة.",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#merger",
+   "url": "chapters/chapter-8-lesson.html#merger", "page": 241,
    "label": "اندماج الشركة في شركة أخرى"
   }
  },
@@ -126,7 +126,7 @@ const CH8_POOL = [
   "answerIndex": 0,
   "explanation": "الجواب: <b>بطريق الضم</b>. المزج = شركة جديدة وانقضاء الاتنين.",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#merger",
+   "url": "chapters/chapter-8-lesson.html#merger", "page": 241,
    "label": "اندماج الشركة في شركة أخرى"
   }
  },
@@ -137,7 +137,7 @@ const CH8_POOL = [
   "answer": false,
   "explanation": "خطأ — هاد <b>المزج</b>. بالضم بتنقضي <b>المندمجة</b> بس وبتضل <b>الدامجة</b>.",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#merger",
+   "url": "chapters/chapter-8-lesson.html#merger", "page": 241,
    "label": "اندماج الشركة في شركة أخرى"
   }
  },
@@ -148,7 +148,7 @@ const CH8_POOL = [
   "answer": true,
   "explanation": "صح ✔️",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#merger",
+   "url": "chapters/chapter-8-lesson.html#merger", "page": 241,
    "label": "اندماج الشركة في شركة أخرى"
   }
  },
@@ -165,7 +165,7 @@ const CH8_POOL = [
   "answerIndex": 1,
   "explanation": "الجواب: <b>شهر إفلاس الشركة</b>. انتهاء المدة والاندماج أسباب <b>إرادية</b>. (سؤال من أسئلة الفصل بالمقرر)",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#classify",
+   "url": "chapters/chapter-8-lesson.html#classify", "page": 237,
    "label": "الأسباب الإرادية وغير الإرادية"
   }
  },
@@ -182,7 +182,7 @@ const CH8_POOL = [
   "answerIndex": 0,
   "explanation": "الجواب: <b>الإفلاس، الحكم القضائي، نقص عدد الشركاء</b> عن الحد الأدنى.",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#classify",
+   "url": "chapters/chapter-8-lesson.html#classify", "page": 237,
    "label": "الأسباب الإرادية وغير الإرادية"
   }
  },
@@ -199,7 +199,7 @@ const CH8_POOL = [
   "answerIndex": 0,
   "explanation": "الجواب: هي الأربعة. (الإفلاس والحكم القضائي ونقص الشركاء غير إرادية)",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#classify",
+   "url": "chapters/chapter-8-lesson.html#classify", "page": 237,
    "label": "الأسباب الإرادية وغير الإرادية"
   }
  },
@@ -210,7 +210,7 @@ const CH8_POOL = [
   "answer": false,
   "explanation": "خطأ — انتهاء المدة سبب <b>إرادي</b> لأن الشركاء هني اللي حددوها وبيحقلهم يمددوها.",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#classify",
+   "url": "chapters/chapter-8-lesson.html#classify", "page": 237,
    "label": "الأسباب الإرادية وغير الإرادية"
   }
  },
@@ -227,7 +227,7 @@ const CH8_POOL = [
   "answerIndex": 3,
   "explanation": "الجواب: <b>إفلاس أحد المساهمين</b> — المساهمة بتقوم على الاعتبار المالي، فإفلاس مساهم ما بيأثر عليها. (سؤال من أسئلة الفصل بالمقرر)",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#classify",
+   "url": "chapters/chapter-8-lesson.html#classify", "page": 235,
    "label": "الأسباب الإرادية وغير الإرادية"
   }
  },
@@ -244,7 +244,7 @@ const CH8_POOL = [
   "answerIndex": 0,
   "explanation": "الجواب: <b>انتهاء المدة، إفلاس الشركة، الحكم القضائي</b> (من الأسباب العامة). الأسباب الشخصية ما بتنطبق عليها.",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#classify",
+   "url": "chapters/chapter-8-lesson.html#classify", "page": 235,
    "label": "الأسباب الإرادية وغير الإرادية"
   }
  },
@@ -255,7 +255,7 @@ const CH8_POOL = [
   "answer": true,
   "explanation": "صح ✔️ — لأنها قايمة على الاعتبار الشخصي.",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#special",
+   "url": "chapters/chapter-8-lesson.html#special", "page": 243,
    "label": "الأسباب الخاصة بشركات الأشخاص"
   }
  },
@@ -266,7 +266,7 @@ const CH8_POOL = [
   "answer": false,
   "explanation": "خطأ — شخصية الموصي ما بتأثر على حياة الشركة، فما بتنحل إلا إذا العقد نص على هيك. (سؤال من أسئلة الفصل بالمقرر)",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#special",
+   "url": "chapters/chapter-8-lesson.html#special", "page": 244,
    "label": "الأسباب الخاصة بشركات الأشخاص"
   }
  },
@@ -277,7 +277,7 @@ const CH8_POOL = [
   "answer": true,
   "explanation": "صح ✔️ — والوارث اللي بدو يدخل كشريك متضامن بدو موافقة الباقيين، والقاصر بينضم كموصي وبتتحول الشركة لتوصية.",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#special",
+   "url": "chapters/chapter-8-lesson.html#special", "page": 243,
    "label": "الأسباب الخاصة بشركات الأشخاص"
   }
  },
@@ -294,7 +294,7 @@ const CH8_POOL = [
   "answerIndex": 0,
   "explanation": "الجواب: <b>القاصر بيصير موصي</b> والشركة بتتحول <b>لتوصية</b>، وتركة المتوفى مسؤولة عن الديون لحد شهر التحويل.",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#special",
+   "url": "chapters/chapter-8-lesson.html#special", "page": 243,
    "label": "الأسباب الخاصة بشركات الأشخاص"
   }
  },
@@ -305,7 +305,7 @@ const CH8_POOL = [
   "answer": true,
   "explanation": "صح ✔️ — بشرط إجراء معاملة الشهر.",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#special",
+   "url": "chapters/chapter-8-lesson.html#special", "page": 244,
    "label": "الأسباب الخاصة بشركات الأشخاص"
   }
  },
@@ -316,7 +316,7 @@ const CH8_POOL = [
   "answer": true,
   "explanation": "صح ✔️",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#special",
+   "url": "chapters/chapter-8-lesson.html#special", "page": 245,
    "label": "الأسباب الخاصة بشركات الأشخاص"
   }
  },
@@ -327,7 +327,7 @@ const CH8_POOL = [
   "answer": true,
   "explanation": "صح ✔️",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#special",
+   "url": "chapters/chapter-8-lesson.html#special", "page": 245,
    "label": "الأسباب الخاصة بشركات الأشخاص"
   }
  }

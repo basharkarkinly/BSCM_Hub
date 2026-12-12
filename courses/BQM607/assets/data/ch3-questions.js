@@ -13,7 +13,7 @@ const CH3_POOL = [
   "answerIndex": 0,
   "explanation": "أهداف المشروع لازم تكون <b>SMARTE</b>.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#smarte",
+   "url": "chapters/chapter-3-lesson.html#smarte", "page": 67,
    "label": "أهداف SMARTE"
   }
  },
@@ -30,7 +30,7 @@ const CH3_POOL = [
   "answerIndex": 3,
   "explanation": "هاد تعريف <b>الواقعية</b> (Realistic).",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#smarte",
+   "url": "chapters/chapter-3-lesson.html#smarte", "page": 68,
    "label": "أهداف SMARTE"
   }
  },
@@ -47,7 +47,7 @@ const CH3_POOL = [
   "answerIndex": 2,
   "explanation": "<b>مصفوفة القرار المرجح</b>: المعايير مرجّحة.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#decision-matrix",
+   "url": "chapters/chapter-3-lesson.html#decision-matrix", "page": 69,
    "label": "مصفوفة القرار المرجح"
   }
  },
@@ -64,7 +64,7 @@ const CH3_POOL = [
   "answerIndex": 0,
   "explanation": "هاد تعريف <b>NPV</b>.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#npv",
+   "url": "chapters/chapter-3-lesson.html#npv", "page": 72,
    "label": "القيمة الحالية الصافية NPV"
   }
  },
@@ -81,7 +81,7 @@ const CH3_POOL = [
   "answerIndex": 1,
   "explanation": "<b>ميثاق المشروع</b>. (الكتاب بيقول إنو اسمو كمان «تعريف المشروع»، بس الجواب المعتمد بمفتاح الكتاب: ميثاق المشروع.)",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#charter",
+   "url": "chapters/chapter-3-lesson.html#charter", "page": 76,
    "label": "ميثاق المشروع"
   }
  },
@@ -98,7 +98,7 @@ const CH3_POOL = [
   "answerIndex": 3,
   "explanation": "تعريف <b>القيد</b> بميثاق المشروع.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#charter-parts",
+   "url": "chapters/chapter-3-lesson.html#charter-parts", "page": 80,
    "label": "مكونات ميثاق المشروع"
   }
  },
@@ -115,7 +115,7 @@ const CH3_POOL = [
   "answerIndex": 3,
   "explanation": "<b>NPV</b>: منخصم كل التدفقات بمعدل الخصم (العائد المطلوب)، وإذا النتيجة موجبة المشروع مجدي.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#npv",
+   "url": "chapters/chapter-3-lesson.html#npv", "page": 72,
    "label": "القيمة الحالية الصافية NPV"
   }
  },
@@ -132,7 +132,7 @@ const CH3_POOL = [
   "answerIndex": 1,
   "explanation": "<b>أخلاقية</b> (Ethical).",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#smarte",
+   "url": "chapters/chapter-3-lesson.html#smarte", "page": 68,
    "label": "أهداف SMARTE"
   }
  },
@@ -149,7 +149,7 @@ const CH3_POOL = [
   "answerIndex": 1,
   "explanation": "منقبل صاحب <b>NPV الأعلى</b> (والموجبة)، ومنرفض صاحب NPV السالبة.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#npv",
+   "url": "chapters/chapter-3-lesson.html#npv", "page": 73,
    "label": "القيمة الحالية الصافية NPV"
   }
  },
@@ -166,7 +166,7 @@ const CH3_POOL = [
   "answerIndex": 3,
   "explanation": "<b>كل ما قلّت فترة الاسترداد، المشروع أفضل</b> ← منقبل B.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#payback",
+   "url": "chapters/chapter-3-lesson.html#payback", "page": 73,
    "label": "فترة الاسترداد"
   }
  },
@@ -177,7 +177,7 @@ const CH3_POOL = [
   "answer": true,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#why-define",
+   "url": "chapters/chapter-3-lesson.html#why-define", "page": 65,
    "label": "ليش التعريف الواضح مهم؟"
   }
  },
@@ -188,7 +188,7 @@ const CH3_POOL = [
   "answer": true,
   "explanation": "الهدف الواضح بيكون إلو معنى واحد عند الكل.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#why-define",
+   "url": "chapters/chapter-3-lesson.html#why-define", "page": 67,
    "label": "ليش التعريف الواضح مهم؟"
   }
  },
@@ -199,7 +199,7 @@ const CH3_POOL = [
   "answer": false,
   "explanation": "لازم تتحدد <b>بشكل مشترك</b> بين المديرين واللي رح ينفّذوا الشغل، لأنهن بيعرفوا شو بيتطلّب، وهيك بيلتزم الطرفين.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#why-define",
+   "url": "chapters/chapter-3-lesson.html#why-define", "page": 67,
    "label": "ليش التعريف الواضح مهم؟"
   }
  },
@@ -216,7 +216,7 @@ const CH3_POOL = [
   "answerIndex": 0,
   "explanation": "ومع توضيح آلية قياس الإنجاز.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#why-define",
+   "url": "chapters/chapter-3-lesson.html#why-define", "page": 67,
    "label": "ليش التعريف الواضح مهم؟"
   }
  },
@@ -233,7 +233,7 @@ const CH3_POOL = [
   "answerIndex": 3,
   "explanation": "كلهن من مكونات دراسة الجدوى.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#feasibility",
+   "url": "chapters/chapter-3-lesson.html#feasibility", "page": 65,
    "label": "دراسة الجدوى وحالة العمل"
   }
  },
@@ -244,7 +244,7 @@ const CH3_POOL = [
   "answer": true,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#feasibility",
+   "url": "chapters/chapter-3-lesson.html#feasibility", "page": 66,
    "label": "دراسة الجدوى وحالة العمل"
   }
  },
@@ -255,7 +255,7 @@ const CH3_POOL = [
   "answer": true,
   "explanation": "صح، وما بينتقل للمرحلة الجاية.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#feasibility",
+   "url": "chapters/chapter-3-lesson.html#feasibility", "page": 66,
    "label": "دراسة الجدوى وحالة العمل"
   }
  },
@@ -272,7 +272,7 @@ const CH3_POOL = [
   "answerIndex": 1,
   "explanation": "الأمر متروك <b>للراعي</b>.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#feasibility",
+   "url": "chapters/chapter-3-lesson.html#feasibility", "page": 66,
    "label": "دراسة الجدوى وحالة العمل"
   }
  },
@@ -285,7 +285,7 @@ const CH3_POOL = [
   ],
   "explanation": "حالة العمل = مبررات المشروع.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#feasibility",
+   "url": "chapters/chapter-3-lesson.html#feasibility", "page": 66,
    "label": "دراسة الجدوى وحالة العمل"
   }
  },
@@ -296,7 +296,7 @@ const CH3_POOL = [
   "answer": false,
   "explanation": "بالعكس: بيخلّي الناس تقفز للحلول بدون فهم الحاجة، فبتزيد فرص <b>الهدر والأخطاء</b>.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#feasibility",
+   "url": "chapters/chapter-3-lesson.html#feasibility", "page": 66,
    "label": "دراسة الجدوى وحالة العمل"
   }
  },
@@ -313,7 +313,7 @@ const CH3_POOL = [
   "answerIndex": 0,
   "explanation": "Specific.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#smarte",
+   "url": "chapters/chapter-3-lesson.html#smarte", "page": 67,
    "label": "أهداف SMARTE"
   }
  },
@@ -330,7 +330,7 @@ const CH3_POOL = [
   "answerIndex": 1,
   "explanation": "Measurable.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#smarte",
+   "url": "chapters/chapter-3-lesson.html#smarte", "page": 67,
    "label": "أهداف SMARTE"
   }
  },
@@ -347,7 +347,7 @@ const CH3_POOL = [
   "answerIndex": 0,
   "explanation": "Agreed upon.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#smarte",
+   "url": "chapters/chapter-3-lesson.html#smarte", "page": 67,
    "label": "أهداف SMARTE"
   }
  },
@@ -364,7 +364,7 @@ const CH3_POOL = [
   "answerIndex": 0,
   "explanation": "التكاليف والوقت والنطاق.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#aspects",
+   "url": "chapters/chapter-3-lesson.html#aspects", "page": 68,
    "label": "الجوانب التلاتة للأهداف"
   }
  },
@@ -375,7 +375,7 @@ const CH3_POOL = [
   "answer": true,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#aspects",
+   "url": "chapters/chapter-3-lesson.html#aspects", "page": 68,
    "label": "الجوانب التلاتة للأهداف"
   }
  },
@@ -386,7 +386,7 @@ const CH3_POOL = [
   "answer": false,
   "explanation": "لازم توصف <b>شو رح يتنفّذ وشو لا</b>، وهيك بتعطي معايير لقياس النجاح.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#aspects",
+   "url": "chapters/chapter-3-lesson.html#aspects", "page": 68,
    "label": "الجوانب التلاتة للأهداف"
   }
  },
@@ -397,7 +397,7 @@ const CH3_POOL = [
   "answer": true,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#decision-matrix",
+   "url": "chapters/chapter-3-lesson.html#decision-matrix", "page": 69,
    "label": "مصفوفة القرار المرجح"
   }
  },
@@ -414,7 +414,7 @@ const CH3_POOL = [
   "answerIndex": 1,
   "explanation": "Σ (التقييم × الوزن).",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#decision-matrix",
+   "url": "chapters/chapter-3-lesson.html#decision-matrix", "page": 69,
    "label": "مصفوفة القرار المرجح"
   }
  },
@@ -431,7 +431,7 @@ const CH3_POOL = [
   "answerIndex": 3,
   "explanation": "كلهن من مزاياها.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#decision-matrix",
+   "url": "chapters/chapter-3-lesson.html#decision-matrix", "page": 69,
    "label": "مصفوفة القرار المرجح"
   }
  },
@@ -448,7 +448,7 @@ const CH3_POOL = [
   "answerIndex": 1,
   "explanation": "<b>تحليل الحساسية</b>.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#decision-matrix",
+   "url": "chapters/chapter-3-lesson.html#decision-matrix", "page": 69,
    "label": "مصفوفة القرار المرجح"
   }
  },
@@ -465,7 +465,7 @@ const CH3_POOL = [
   "answerIndex": 0,
   "explanation": "80×0.4 + 50×0.6 = 32 + 30 = <b>62</b>.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#decision-matrix",
+   "url": "chapters/chapter-3-lesson.html#decision-matrix", "page": 69,
    "label": "مصفوفة القرار المرجح"
   }
  },
@@ -482,7 +482,7 @@ const CH3_POOL = [
   "answerIndex": 0,
   "explanation": "منختار <b>أعلى نتيجة</b>: SJS.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#decision-matrix",
+   "url": "chapters/chapter-3-lesson.html#decision-matrix", "page": 69,
    "label": "مصفوفة القرار المرجح"
   }
  },
@@ -499,7 +499,7 @@ const CH3_POOL = [
   "answerIndex": 0,
   "explanation": "التلاتة المالية.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#financial",
+   "url": "chapters/chapter-3-lesson.html#financial", "page": 71,
    "label": "الاعتبارات المالية"
   }
  },
@@ -510,7 +510,7 @@ const CH3_POOL = [
   "answer": true,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#npv",
+   "url": "chapters/chapter-3-lesson.html#npv", "page": 72,
    "label": "القيمة الحالية الصافية NPV"
   }
  },
@@ -527,7 +527,7 @@ const CH3_POOL = [
   "answerIndex": 1,
   "explanation": "k = معدل الخصم.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#npv",
+   "url": "chapters/chapter-3-lesson.html#npv", "page": 72,
    "label": "القيمة الحالية الصافية NPV"
   }
  },
@@ -544,7 +544,7 @@ const CH3_POOL = [
   "answerIndex": 0,
   "explanation": "التدفقات النقدية ومعدل الخصم.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#npv",
+   "url": "chapters/chapter-3-lesson.html#npv", "page": 72,
    "label": "القيمة الحالية الصافية NPV"
   }
  },
@@ -555,7 +555,7 @@ const CH3_POOL = [
   "answer": false,
   "explanation": "NPV سالبة ← منخسر مقارنة بالاستثمار البديل، فالمشروع <b>مو مجدي</b>.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#npv",
+   "url": "chapters/chapter-3-lesson.html#npv", "page": 73,
    "label": "القيمة الحالية الصافية NPV"
   }
  },
@@ -566,7 +566,7 @@ const CH3_POOL = [
   "answer": true,
   "explanation": "لأنو ممكن ما يمثّل تكلفة الفرصة البديلة مقارنة باستثمارات تانية.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#npv",
+   "url": "chapters/chapter-3-lesson.html#npv", "page": 73,
    "label": "القيمة الحالية الصافية NPV"
   }
  },
@@ -583,7 +583,7 @@ const CH3_POOL = [
   "answerIndex": 2,
   "explanation": "100 ÷ 1.1 = <b>90.91</b>.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#npv",
+   "url": "chapters/chapter-3-lesson.html#npv", "page": 73,
    "label": "القيمة الحالية الصافية NPV"
   }
  },
@@ -600,7 +600,7 @@ const CH3_POOL = [
   "answerIndex": 0,
   "explanation": "100 ÷ 1.1² = 100 ÷ 1.21 = <b>82.64</b>.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#npv",
+   "url": "chapters/chapter-3-lesson.html#npv", "page": 73,
    "label": "القيمة الحالية الصافية NPV"
   }
  },
@@ -617,7 +617,7 @@ const CH3_POOL = [
   "answerIndex": 1,
   "explanation": "121 ÷ 1.1 = 110 ← NPV = −100 + 110 = <b>10</b>.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#npv",
+   "url": "chapters/chapter-3-lesson.html#npv", "page": 72,
    "label": "القيمة الحالية الصافية NPV"
   }
  },
@@ -634,7 +634,7 @@ const CH3_POOL = [
   "answerIndex": 1,
   "explanation": "1 ÷ 1.12 ≈ <b>0.89</b>، وبعد سنتين ≈ 0.80.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#npv",
+   "url": "chapters/chapter-3-lesson.html#npv", "page": 73,
    "label": "القيمة الحالية الصافية NPV"
   }
  },
@@ -645,7 +645,7 @@ const CH3_POOL = [
   "answer": true,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#npv",
+   "url": "chapters/chapter-3-lesson.html#npv", "page": 73,
    "label": "القيمة الحالية الصافية NPV"
   }
  },
@@ -662,7 +662,7 @@ const CH3_POOL = [
   "answerIndex": 0,
   "explanation": "ROI = (العوائد − التكاليف) ÷ التكاليف.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#roi",
+   "url": "chapters/chapter-3-lesson.html#roi", "page": 73,
    "label": "العائد على الاستثمار ROI"
   }
  },
@@ -679,7 +679,7 @@ const CH3_POOL = [
   "answerIndex": 0,
   "explanation": "(110 − 100) ÷ 100 = <b>10%</b>.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#roi",
+   "url": "chapters/chapter-3-lesson.html#roi", "page": 74,
    "label": "العائد على الاستثمار ROI"
   }
  },
@@ -696,7 +696,7 @@ const CH3_POOL = [
   "answerIndex": 0,
   "explanation": "(260 − 200) ÷ 200 = <b>30%</b>.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#roi",
+   "url": "chapters/chapter-3-lesson.html#roi", "page": 73,
    "label": "العائد على الاستثمار ROI"
   }
  },
@@ -707,7 +707,7 @@ const CH3_POOL = [
   "answer": true,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#roi",
+   "url": "chapters/chapter-3-lesson.html#roi", "page": 74,
    "label": "العائد على الاستثمار ROI"
   }
  },
@@ -718,7 +718,7 @@ const CH3_POOL = [
   "answer": true,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#payback",
+   "url": "chapters/chapter-3-lesson.html#payback", "page": 75,
    "label": "فترة الاسترداد"
   }
  },
@@ -735,7 +735,7 @@ const CH3_POOL = [
   "answerIndex": 0,
   "explanation": "رسم بياني للعوائد التراكمية والتكاليف.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#payback",
+   "url": "chapters/chapter-3-lesson.html#payback", "page": 75,
    "label": "فترة الاسترداد"
   }
  },
@@ -752,7 +752,7 @@ const CH3_POOL = [
   "answerIndex": 1,
   "explanation": "بعد 3 سنين التراكمي −100,000، والسنة الرابعة 200,000 ← 3 + 0.5 = <b>3.5 سنة</b>.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#payback",
+   "url": "chapters/chapter-3-lesson.html#payback", "page": 75,
    "label": "فترة الاسترداد"
   }
  },
@@ -769,7 +769,7 @@ const CH3_POOL = [
   "answerIndex": 1,
   "explanation": "600 ÷ 200 = <b>3 سنين</b>.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#payback",
+   "url": "chapters/chapter-3-lesson.html#payback", "page": 75,
    "label": "فترة الاسترداد"
   }
  },
@@ -780,7 +780,7 @@ const CH3_POOL = [
   "answer": false,
   "explanation": "بالعكس: <b>كل ما قلّت</b> فترة الاسترداد، المشروع أفضل.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#payback",
+   "url": "chapters/chapter-3-lesson.html#payback", "page": 75,
    "label": "فترة الاسترداد"
   }
  },
@@ -797,7 +797,7 @@ const CH3_POOL = [
   "answerIndex": 3,
   "explanation": "التلاتة.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#charter",
+   "url": "chapters/chapter-3-lesson.html#charter", "page": 76,
    "label": "ميثاق المشروع"
   }
  },
@@ -814,7 +814,7 @@ const CH3_POOL = [
   "answerIndex": 0,
   "explanation": "غالباً <b>الراعي</b>.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#charter",
+   "url": "chapters/chapter-3-lesson.html#charter", "page": 76,
    "label": "ميثاق المشروع"
   }
  },
@@ -831,7 +831,7 @@ const CH3_POOL = [
   "answerIndex": 0,
   "explanation": "<b>نقاط العلّام</b>.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#charter-parts",
+   "url": "chapters/chapter-3-lesson.html#charter-parts", "page": 78,
    "label": "مكونات ميثاق المشروع"
   }
  },
@@ -848,7 +848,7 @@ const CH3_POOL = [
   "answerIndex": 1,
   "explanation": "<b>الافتراض</b> (Assumption).",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#charter-parts",
+   "url": "chapters/chapter-3-lesson.html#charter-parts", "page": 79,
    "label": "مكونات ميثاق المشروع"
   }
  },
@@ -865,7 +865,7 @@ const CH3_POOL = [
   "answerIndex": 0,
   "explanation": "<b>المخاطرة</b> (Risk).",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#charter-parts",
+   "url": "chapters/chapter-3-lesson.html#charter-parts", "page": 81,
    "label": "مكونات ميثاق المشروع"
   }
  },
@@ -882,7 +882,7 @@ const CH3_POOL = [
   "answerIndex": 0,
   "explanation": "هدول عناصر قسم التعريف.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#charter-parts",
+   "url": "chapters/chapter-3-lesson.html#charter-parts", "page": 77,
    "label": "مكونات ميثاق المشروع"
   }
  },
@@ -893,7 +893,7 @@ const CH3_POOL = [
   "answer": true,
   "explanation": "صح، متل مثال الكتاب: «لا يشمل تصميم المتجر أو البناء».",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#charter-parts",
+   "url": "chapters/chapter-3-lesson.html#charter-parts", "page": 78,
    "label": "مكونات ميثاق المشروع"
   }
  },
@@ -904,7 +904,7 @@ const CH3_POOL = [
   "answer": true,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#charter-parts",
+   "url": "chapters/chapter-3-lesson.html#charter-parts", "page": 77,
    "label": "مكونات ميثاق المشروع"
   }
  },
@@ -921,7 +921,7 @@ const CH3_POOL = [
   "answerIndex": 0,
   "explanation": "بيحدّ من أساليب التنفيذ ← <b>قيد</b>.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#charter-parts",
+   "url": "chapters/chapter-3-lesson.html#charter-parts", "page": 80,
    "label": "مكونات ميثاق المشروع"
   }
  },
@@ -938,7 +938,7 @@ const CH3_POOL = [
   "answerIndex": 2,
   "explanation": "شي غير مؤكد ممكن يقلّل فرص النجاح ← <b>مخاطرة</b>.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#charter-parts",
+   "url": "chapters/chapter-3-lesson.html#charter-parts", "page": 81,
    "label": "مكونات ميثاق المشروع"
   }
  },
@@ -955,7 +955,7 @@ const CH3_POOL = [
   "answerIndex": 0,
   "explanation": "مذكور ضمن <b>الافتراضات</b>.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#charter-parts",
+   "url": "chapters/chapter-3-lesson.html#charter-parts", "page": 79,
    "label": "مكونات ميثاق المشروع"
   }
  },
@@ -966,7 +966,7 @@ const CH3_POOL = [
   "answer": true,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#charter-parts",
+   "url": "chapters/chapter-3-lesson.html#charter-parts", "page": 81,
    "label": "مكونات ميثاق المشروع"
   }
  }

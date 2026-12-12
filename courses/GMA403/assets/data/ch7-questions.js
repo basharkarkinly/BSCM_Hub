@@ -15,7 +15,7 @@ const CH7_POOL = [
   "answerIndex": 1,
   "explanation": "<b>✅ الجواب الصحيح: 6400</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step m\">\\(Q=0\\Rightarrow P=200\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(Q(40)=80\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(CS=\\frac{(200-40)\\times80}2\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(=6400\\)</div></div><b>❌ انتبه:</b> 12800 = نسيت تقسم على 2.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#surplus",
+   "url": "chapters/chapter-7-lesson.html#surplus", "page": 220,
    "label": "فائض المستهلك وفائض المنتج"
   }
  },
@@ -25,7 +25,7 @@ const CH7_POOL = [
   "answer": true,
   "explanation": "<b>✅ الجواب الصحيح: صح</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step m\">\\(Y'=y\\iff\\int y\\,dx=Y+c\\)</div></div>",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#antideriv",
+   "url": "chapters/chapter-7-lesson.html#antideriv", "page": 210,
    "label": "التابع الأصلي وقواعد التكامل"
   }
  },
@@ -35,7 +35,7 @@ const CH7_POOL = [
   "answer": true,
   "explanation": "<b>✅ الجواب الصحيح: صح</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step m\">\\((\\ln x)'=\\frac1x\\)</div></div>",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#antideriv",
+   "url": "chapters/chapter-7-lesson.html#antideriv", "page": 212,
    "label": "التابع الأصلي وقواعد التكامل"
   }
  },
@@ -45,7 +45,7 @@ const CH7_POOL = [
   "answer": false,
   "explanation": "<b>✅ الجواب الصحيح: خطأ</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step m\">\\(\\int2\\,dx=2x+c\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step\">تحقق: \\((2x)'=2\\)</div></div>",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#antideriv",
+   "url": "chapters/chapter-7-lesson.html#antideriv", "page": 212,
    "label": "التابع الأصلي وقواعد التكامل"
   }
  },
@@ -55,7 +55,7 @@ const CH7_POOL = [
   "answer": true,
   "explanation": "<b>✅ الجواب الصحيح: صح</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step m\">\\(\\frac{x^{1+1}}{1+1}=\\frac{x^2}2\\)</div></div>",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#antideriv",
+   "url": "chapters/chapter-7-lesson.html#antideriv", "page": 212,
    "label": "التابع الأصلي وقواعد التكامل"
   }
  },
@@ -75,7 +75,7 @@ const CH7_POOL = [
   "answer": true,
   "explanation": "<b>✅ الجواب الصحيح: صح</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step m\">\\(\\int MC\\,dQ=TC\\)</div></div>",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#totals",
+   "url": "chapters/chapter-7-lesson.html#totals", "page": 216,
    "label": "من التابع الحدي إلى التابع الكلي"
   }
  },
@@ -96,7 +96,7 @@ const CH7_POOL = [
   "answer": false,
   "explanation": "<b>✅ الجواب الصحيح: خطأ</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step m\">\\(\\int x^4dx=\\frac{x^5}5\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(F=\\frac15x^5+5x+c\\)</div></div>",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#antideriv",
+   "url": "chapters/chapter-7-lesson.html#antideriv", "page": 212,
    "label": "التابع الأصلي وقواعد التكامل"
   }
  },
@@ -106,7 +106,7 @@ const CH7_POOL = [
   "answer": true,
   "explanation": "<b>✅ الجواب الصحيح: صح</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step m\">\\(\\sqrt x=x^{0.5}\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(\\frac{x^{1.5}}{1.5}+c\\)</div></div>",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#antideriv",
+   "url": "chapters/chapter-7-lesson.html#antideriv", "page": 212,
    "label": "التابع الأصلي وقواعد التكامل"
   }
  },
@@ -124,7 +124,7 @@ const CH7_POOL = [
   "answerIndex": 1,
   "explanation": "<b>✅ الجواب الصحيح: \\(-\\frac1x+c\\)</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step m\">\\(\\frac1{x^2}=x^{-2}\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(\\frac{x^{-1}}{-1}=-\\frac1x\\)</div></div>",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#antideriv",
+   "url": "chapters/chapter-7-lesson.html#antideriv", "page": 212,
    "label": "التابع الأصلي وقواعد التكامل"
   }
  },
@@ -142,7 +142,7 @@ const CH7_POOL = [
   "answerIndex": 2,
   "explanation": "<b>✅ الجواب الصحيح: \\(\\frac12e^{2x}+c\\)</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step m\">\\(\\int e^{ax}dx=\\frac1ae^{ax}\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(=\\frac12e^{2x}+c\\)</div></div><b>❌ انتبه:</b> \\(2e^{2x}\\) هو <b>المشتق</b> مو التكامل.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#antideriv",
+   "url": "chapters/chapter-7-lesson.html#antideriv", "page": 212,
    "label": "التابع الأصلي وقواعد التكامل"
   }
  },
@@ -160,7 +160,7 @@ const CH7_POOL = [
   "answerIndex": 1,
   "explanation": "<b>✅ الجواب الصحيح: \\(10Q-\\frac12Q^2\\)</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step m\">\\(TR=\\int(10-Q)dQ\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(=10Q-\\frac{Q^2}2+c\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(TR(0)=0\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(c=0\\)</div></div>",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#totals",
+   "url": "chapters/chapter-7-lesson.html#totals", "page": 208,
    "label": "من التابع الحدي إلى التابع الكلي"
   }
  },
@@ -195,7 +195,7 @@ const CH7_POOL = [
   "answerIndex": 0,
   "explanation": "<b>✅ الجواب الصحيح: 7</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step m\">\\(\\big[x^3\\big]_1^2=8-1=7\\)</div></div>",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#definite",
+   "url": "chapters/chapter-7-lesson.html#definite", "page": 210,
    "label": "التكامل المحدود"
   }
  },
@@ -212,7 +212,7 @@ const CH7_POOL = [
   "answerIndex": 2,
   "explanation": "<b>✅ الجواب الصحيح: 6</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step m\">\\(\\big[\\frac{x^2}2+2x\\big]_0^2\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(=2+4=6\\)</div></div>",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#definite",
+   "url": "chapters/chapter-7-lesson.html#definite", "page": 210,
    "label": "التكامل المحدود"
   }
  },
@@ -229,7 +229,7 @@ const CH7_POOL = [
   "answerIndex": 0,
   "explanation": "<b>✅ الجواب الصحيح: 0</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step m\">\\(\\big[\\frac{x^4}4\\big]_{-2}^{2}\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(=4-4=0\\)</div></div>",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#definite",
+   "url": "chapters/chapter-7-lesson.html#definite", "page": 210,
    "label": "التكامل المحدود"
   }
  },
@@ -247,19 +247,19 @@ const CH7_POOL = [
   "answerIndex": 4,
   "explanation": "<b>✅ الجواب الصحيح: غير ذلك</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step m\">\\(S=0\\Rightarrow P=20\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(S(50)=150\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(\\frac{30\\times150}2=2250\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step\">2250 مو بالخيارات</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step\">غير ذلك</div></div><b>❌ انتبه:</b> 4500 = نسيت تقسم على 2، و3750 = أخدت القاعدة 50 بدل \\(50-20\\).",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#surplus",
+   "url": "chapters/chapter-7-lesson.html#surplus", "page": 221,
    "label": "فائض المستهلك وفائض المنتج"
   }
  },
   /* ===== أسئلة الكتاب (آخر الفصل) ===== */
-  {book:5, "origin": "bank", "type": "tf", "question": "تكامل مجموع تابعين يساوي مجموع تكاملي التابعين.", "answer": true, "explanation": "صح.", "ref": {"url": "chapters/chapter-7-lesson.html#antideriv", "label": "التكامل غير المحدود"}},
-  {book:6, "origin": "bank", "type": "tf", "question": "ليكن \\(u(x)\\) و \\(v(x)\\) تابعين قابلين للاشتقاق، فإن \\(\\int u\\,dv=u\\,v-\\int v\\,du\\).", "answer": true, "explanation": "صح: قاعدة التكامل بالتجزئة.", "ref": {"url": "chapters/chapter-7-lesson.html#antideriv", "label": "التكامل غير المحدود"}},
-  {book:8, "origin": "bank", "type": "tf", "question": "الصيغة \\(\\int\\sin x\\,dx=-\\cos x+c\\) صحيحة.", "answer": true, "explanation": "صح: مشتق \\(-\\cos x\\) هو \\(\\sin x\\).", "ref": {"url": "chapters/chapter-7-lesson.html#antideriv", "label": "التكامل غير المحدود"}},
-  {book:12, "origin": "bank", "type": "tf", "question": "التكامل المحدود لتابع \\(f(x)\\) بين القيمتين \\(a\\) و \\(b\\) هو الفرق بين قيمتي التابع الأصلي \\(F(x)\\) عند هاتين القيمتين.", "answer": true, "explanation": "صح: \\(F(b)-F(a)\\).", "ref": {"url": "chapters/chapter-7-lesson.html#definite", "label": "التكامل المحدود"}},
-  {book:13, "origin": "bank", "type": "tf", "question": "يمكن إيجاد رأس المال \\(K(t)\\) بتكامل تابع الاستثمار الصافي \\(I(t)\\).", "answer": true, "explanation": "صح: \\(I=\\frac{dK}{dt}\\).", "ref": {"url": "chapters/chapter-7-lesson.html#totals", "label": "التوابع الكلية من الحدية"}},
-  {book:14, "origin": "bank", "type": "tf", "question": "المبلغ الحالي \\(P\\) لمبلغ مستقبلي \\(A\\) بعد \\(t\\) سنة بمعدل تراكم سنوي مستمر \\(r\\) هو \\(P=A\\,e^{-rt}\\).", "answer": true, "explanation": "صح.", "ref": {"url": "chapters/chapter-7-lesson.html#totals", "label": "التوابع الكلية من الحدية"}},
-  {book:19, "origin": "bank", "type": "mcq", "question": "ليكن تابع التكاليف الهامشية \\(MC=aQ+b\\)، والتكاليف الثابتة تساوي الصفر، فإن تابع التكاليف الكلية \\(TC\\) يساوي:", "options": ["\\(TC=aQ+c\\)", "\\(TC=aQ^2+bQ^2\\)", "\\(TC=\\frac a2Q^2+bQ\\)", "جميع الأجوبة السابقة خاطئة"], "answerIndex": 2, "explanation": "\\(\\int(aQ+b)dQ=\\frac a2Q^2+bQ+FC\\) و \\(FC=0\\).", "ref": {"url": "chapters/chapter-7-lesson.html#totals", "label": "التوابع الكلية من الحدية"}},
-  {book:22, "origin": "bank", "type": "mcq", "question": "يُحسب فائض المستهلك \\(CS\\) لتابع الطلب \\(f(Q)\\) من أجل كمية \\(Q_0\\) كما يلي:", "options": ["\\(CS=F(Q_0)-F(0)\\)", "\\(CS=Q_0\\,F(Q_0)\\)", "\\(CS=\\int_0^{Q_0}f(Q)\\,dQ-Q_0P_0\\)", "جميع الأجوبة السابقة خاطئة"], "answerIndex": 2, "explanation": "المساحة تحت منحني الطلب ناقص المبلغ المدفوع فعلياً \\(Q_0P_0\\).", "ref": {"url": "chapters/chapter-7-lesson.html#surplus", "label": "فائض المستهلك والمنتج"}},
-  {book:23, "origin": "bank", "type": "mcq", "question": "يُعرّف الاستثمار الصافي \\(I(t)\\) كمعدل التغير في رأس المال \\(K\\) خلال الزمن كما يلي:", "options": ["\\(I=\\frac{dt}{dK}\\)", "\\(I=\\frac{dK}{dt}\\)", "\\(I=K(t)-K(0)\\)", "جميع الأجوبة السابقة خاطئة"], "answerIndex": 1, "explanation": "معدل التغير = المشتق بالنسبة للزمن.", "ref": {"url": "chapters/chapter-7-lesson.html#totals", "label": "التوابع الكلية من الحدية"}},
-  {book:7, "origin": "bank", "type": "tf", "question": "تكامل التابع \\(f(x)=a\\) (حيث \\(a\\) عدد ثابت) هو \\(F(x)=a+c\\).", "answer": false, "explanation": "خطأ: \\(\\int a\\,dx=a\\,x+c\\).", "ref": {"url": "chapters/chapter-7-lesson.html#antideriv", "label": "التكامل غير المحدود"}}
+  {book:5, "origin": "bank", "type": "tf", "question": "تكامل مجموع تابعين يساوي مجموع تكاملي التابعين.", "answer": true, "explanation": "صح.", "ref": {"url": "chapters/chapter-7-lesson.html#antideriv", "page": 225, "label": "التكامل غير المحدود"}},
+  {book:6, "origin": "bank", "type": "tf", "question": "ليكن \\(u(x)\\) و \\(v(x)\\) تابعين قابلين للاشتقاق، فإن \\(\\int u\\,dv=u\\,v-\\int v\\,du\\).", "answer": true, "explanation": "صح: قاعدة التكامل بالتجزئة.", "ref": {"url": "chapters/chapter-7-lesson.html#antideriv", "page": 216, "label": "التكامل غير المحدود"}},
+  {book:8, "origin": "bank", "type": "tf", "question": "الصيغة \\(\\int\\sin x\\,dx=-\\cos x+c\\) صحيحة.", "answer": true, "explanation": "صح: مشتق \\(-\\cos x\\) هو \\(\\sin x\\).", "ref": {"url": "chapters/chapter-7-lesson.html#antideriv", "page": 211, "label": "التكامل غير المحدود"}},
+  {book:12, "origin": "bank", "type": "tf", "question": "التكامل المحدود لتابع \\(f(x)\\) بين القيمتين \\(a\\) و \\(b\\) هو الفرق بين قيمتي التابع الأصلي \\(F(x)\\) عند هاتين القيمتين.", "answer": true, "explanation": "صح: \\(F(b)-F(a)\\).", "ref": {"url": "chapters/chapter-7-lesson.html#definite", "page": 217, "label": "التكامل المحدود"}},
+  {book:13, "origin": "bank", "type": "tf", "question": "يمكن إيجاد رأس المال \\(K(t)\\) بتكامل تابع الاستثمار الصافي \\(I(t)\\).", "answer": true, "explanation": "صح: \\(I=\\frac{dK}{dt}\\).", "ref": {"url": "chapters/chapter-7-lesson.html#totals", "page": 223, "label": "التوابع الكلية من الحدية"}},
+  {book:14, "origin": "bank", "type": "tf", "question": "المبلغ الحالي \\(P\\) لمبلغ مستقبلي \\(A\\) بعد \\(t\\) سنة بمعدل تراكم سنوي مستمر \\(r\\) هو \\(P=A\\,e^{-rt}\\).", "answer": true, "explanation": "صح.", "ref": {"url": "chapters/chapter-7-lesson.html#totals", "page": 224, "label": "التوابع الكلية من الحدية"}},
+  {book:19, "origin": "bank", "type": "mcq", "question": "ليكن تابع التكاليف الهامشية \\(MC=aQ+b\\)، والتكاليف الثابتة تساوي الصفر، فإن تابع التكاليف الكلية \\(TC\\) يساوي:", "options": ["\\(TC=aQ+c\\)", "\\(TC=aQ^2+bQ^2\\)", "\\(TC=\\frac a2Q^2+bQ\\)", "جميع الأجوبة السابقة خاطئة"], "answerIndex": 2, "explanation": "\\(\\int(aQ+b)dQ=\\frac a2Q^2+bQ+FC\\) و \\(FC=0\\).", "ref": {"url": "chapters/chapter-7-lesson.html#totals", "page": 185, "label": "التوابع الكلية من الحدية"}},
+  {book:22, "origin": "bank", "type": "mcq", "question": "يُحسب فائض المستهلك \\(CS\\) لتابع الطلب \\(f(Q)\\) من أجل كمية \\(Q_0\\) كما يلي:", "options": ["\\(CS=F(Q_0)-F(0)\\)", "\\(CS=Q_0\\,F(Q_0)\\)", "\\(CS=\\int_0^{Q_0}f(Q)\\,dQ-Q_0P_0\\)", "جميع الأجوبة السابقة خاطئة"], "answerIndex": 2, "explanation": "المساحة تحت منحني الطلب ناقص المبلغ المدفوع فعلياً \\(Q_0P_0\\).", "ref": {"url": "chapters/chapter-7-lesson.html#surplus", "page": 220, "label": "فائض المستهلك والمنتج"}},
+  {book:23, "origin": "bank", "type": "mcq", "question": "يُعرّف الاستثمار الصافي \\(I(t)\\) كمعدل التغير في رأس المال \\(K\\) خلال الزمن كما يلي:", "options": ["\\(I=\\frac{dt}{dK}\\)", "\\(I=\\frac{dK}{dt}\\)", "\\(I=K(t)-K(0)\\)", "جميع الأجوبة السابقة خاطئة"], "answerIndex": 1, "explanation": "معدل التغير = المشتق بالنسبة للزمن.", "ref": {"url": "chapters/chapter-7-lesson.html#totals", "page": 223, "label": "التوابع الكلية من الحدية"}},
+  {book:7, "origin": "bank", "type": "tf", "question": "تكامل التابع \\(f(x)=a\\) (حيث \\(a\\) عدد ثابت) هو \\(F(x)=a+c\\).", "answer": false, "explanation": "خطأ: \\(\\int a\\,dx=a\\,x+c\\).", "ref": {"url": "chapters/chapter-7-lesson.html#antideriv", "page": 212, "label": "التكامل غير المحدود"}}
 ];

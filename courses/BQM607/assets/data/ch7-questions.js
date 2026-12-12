@@ -13,7 +13,7 @@ const CH7_POOL = [
   "answerIndex": 2,
   "explanation": "الموارد الشحيحة منعطيها <b>للأنشطة الحرجة</b> أولاً، مو غير الحرجة.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#qn-7-0",
+   "url": "chapters/chapter-7-lesson.html#qn-7-0", "page": 193,
    "label": "إدارة الموارد والموارد البشرية"
   }
  },
@@ -30,7 +30,7 @@ const CH7_POOL = [
   "answerIndex": 1,
   "explanation": "<b>تسوية الموارد</b>.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#levelling",
+   "url": "chapters/chapter-7-lesson.html#levelling", "page": 193,
    "label": "تسوية الموارد"
   }
  },
@@ -47,7 +47,7 @@ const CH7_POOL = [
   "answerIndex": 0,
   "explanation": "<b>مقيدة الزمن</b>.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#time-constrained",
+   "url": "chapters/chapter-7-lesson.html#time-constrained", "page": 182,
    "label": "التسوية بقيد زمني"
   }
  },
@@ -64,7 +64,7 @@ const CH7_POOL = [
   "answerIndex": 3,
   "explanation": "بقيد زمني المشروع <b>ما بيتأخر أصلاً</b>؛ «تأخير المشروع بأقل قدر» بيخص قيد الموارد.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#qn-7-3",
+   "url": "chapters/chapter-7-lesson.html#qn-7-3", "page": 194,
    "label": "التسوية بقيد زمني"
   }
  },
@@ -81,7 +81,7 @@ const CH7_POOL = [
   "answerIndex": 2,
   "explanation": "<b>مقيدة الموارد</b>.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#resource-constrained",
+   "url": "chapters/chapter-7-lesson.html#resource-constrained", "page": 194,
    "label": "التسوية بقيد موارد"
   }
  },
@@ -98,7 +98,7 @@ const CH7_POOL = [
   "answerIndex": 2,
   "explanation": "أصغر عوم ← الأقل مدة ← <b>الأكبر</b> موارد ← أصغر رقم.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#resource-constrained",
+   "url": "chapters/chapter-7-lesson.html#resource-constrained", "page": 194,
    "label": "التسوية بقيد موارد"
   }
  },
@@ -115,7 +115,7 @@ const CH7_POOL = [
   "answerIndex": 0,
   "explanation": "التسوية <b>بتقلّل</b> الوقت الكلي لعمل المتعاقدين الخارجيين، مو بتزيدو.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#effects",
+   "url": "chapters/chapter-7-lesson.html#effects", "page": 195,
    "label": "آثار التسوية وفوائدها"
   }
  },
@@ -132,7 +132,7 @@ const CH7_POOL = [
   "answerIndex": 0,
   "explanation": "<b>قيد الموارد</b>: الموارد ثابتة والزمن مرن.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#constraints",
+   "url": "chapters/chapter-7-lesson.html#constraints", "page": 182,
    "label": "أنواع القيود بالتسوية"
   }
  },
@@ -143,7 +143,7 @@ const CH7_POOL = [
   "answer": true,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#resources",
+   "url": "chapters/chapter-7-lesson.html#resources", "page": 176,
    "label": "شو هي الموارد؟"
   }
  },
@@ -160,7 +160,7 @@ const CH7_POOL = [
   "answerIndex": 2,
   "explanation": "خمسة.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#estimating",
+   "url": "chapters/chapter-7-lesson.html#estimating", "page": 177,
    "label": "تقدير الموارد"
   }
  },
@@ -177,7 +177,7 @@ const CH7_POOL = [
   "answerIndex": 0,
   "explanation": "<b>التحليل البديل</b>.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#estimating",
+   "url": "chapters/chapter-7-lesson.html#estimating", "page": 176,
    "label": "تقدير الموارد"
   }
  },
@@ -194,7 +194,7 @@ const CH7_POOL = [
   "answerIndex": 0,
   "explanation": "<b>بيانات التقدير المنشورة</b>.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#estimating",
+   "url": "chapters/chapter-7-lesson.html#estimating", "page": 177,
    "label": "تقدير الموارد"
   }
  },
@@ -205,7 +205,7 @@ const CH7_POOL = [
   "answer": true,
   "explanation": "صح، وكل ما النشاط أصغر الدقة والكلفة بيزيدوا.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#estimating",
+   "url": "chapters/chapter-7-lesson.html#estimating", "page": 177,
    "label": "تقدير الموارد"
   }
  },
@@ -222,7 +222,7 @@ const CH7_POOL = [
   "answerIndex": 0,
   "explanation": "الأشخاص.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#management",
+   "url": "chapters/chapter-7-lesson.html#management", "page": 178,
    "label": "إدارة الموارد والموارد البشرية"
   }
  },
@@ -233,7 +233,7 @@ const CH7_POOL = [
   "answer": true,
   "explanation": "صح، خصوصاً لما المنظمة بتستضيف مشاريع متزامنة.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#management",
+   "url": "chapters/chapter-7-lesson.html#management", "page": 178,
    "label": "إدارة الموارد والموارد البشرية"
   }
  },
@@ -244,7 +244,7 @@ const CH7_POOL = [
   "answer": false,
   "explanation": "الهدف 100% بس <b>غير مرجّح كتير</b> بسبب القيود.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#management",
+   "url": "chapters/chapter-7-lesson.html#management", "page": 179,
    "label": "إدارة الموارد والموارد البشرية"
   }
  },
@@ -255,7 +255,7 @@ const CH7_POOL = [
   "answer": true,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#levelling",
+   "url": "chapters/chapter-7-lesson.html#levelling", "page": 179,
    "label": "تسوية الموارد"
   }
  },
@@ -266,7 +266,7 @@ const CH7_POOL = [
   "answer": true,
   "explanation": "صح، خصوصاً إذا الأنشطة المتأثرة حرجة.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#levelling",
+   "url": "chapters/chapter-7-lesson.html#levelling", "page": 179,
    "label": "تسوية الموارد"
   }
  },
@@ -277,7 +277,7 @@ const CH7_POOL = [
   "answer": true,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#levelling",
+   "url": "chapters/chapter-7-lesson.html#levelling", "page": 179,
    "label": "تسوية الموارد"
   }
  },
@@ -294,7 +294,7 @@ const CH7_POOL = [
   "answerIndex": 0,
   "explanation": "استخدام العوم لتمديد النشاط ← خيار <b>الأنشطة</b>.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#options",
+   "url": "chapters/chapter-7-lesson.html#options", "page": 180,
    "label": "خيارات تسوية العمل"
   }
  },
@@ -311,7 +311,7 @@ const CH7_POOL = [
   "answerIndex": 0,
   "explanation": "خيار <b>الموارد</b>.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#options",
+   "url": "chapters/chapter-7-lesson.html#options", "page": 180,
    "label": "خيارات تسوية العمل"
   }
  },
@@ -322,7 +322,7 @@ const CH7_POOL = [
   "answer": false,
   "explanation": "<b>غير خطية</b> لأنو العمال الزيادة بدهن وقت تنسيق.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#options",
+   "url": "chapters/chapter-7-lesson.html#options", "page": 180,
    "label": "خيارات تسوية العمل"
   }
  },
@@ -339,7 +339,7 @@ const CH7_POOL = [
   "answerIndex": 0,
   "explanation": "موظفين أكتر إذا <b>الوقت حاسم</b>، وأقل إذا الموارد حرجة.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#options",
+   "url": "chapters/chapter-7-lesson.html#options", "page": 180,
    "label": "خيارات تسوية العمل"
   }
  },
@@ -350,7 +350,7 @@ const CH7_POOL = [
   "answer": true,
   "explanation": "متل تنصيب بيئة تقنية جديدة: يومين بمهندس أو اتنين.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#options",
+   "url": "chapters/chapter-7-lesson.html#options", "page": 180,
    "label": "خيارات تسوية العمل"
   }
  },
@@ -367,7 +367,7 @@ const CH7_POOL = [
   "answerIndex": 0,
   "explanation": "غير الحرجة ضمن عومها.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#constraints",
+   "url": "chapters/chapter-7-lesson.html#constraints", "page": 181,
    "label": "أنواع القيود بالتسوية"
   }
  },
@@ -384,7 +384,7 @@ const CH7_POOL = [
   "answerIndex": 0,
   "explanation": "مشاريع صغيرة بمنظمة كبيرة.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#constraints",
+   "url": "chapters/chapter-7-lesson.html#constraints", "page": 181,
    "label": "أنواع القيود بالتسوية"
   }
  },
@@ -401,7 +401,7 @@ const CH7_POOL = [
   "answerIndex": 0,
   "explanation": "أعظمية: موارد غير محدودة ومدة متغيرة.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#constraints",
+   "url": "chapters/chapter-7-lesson.html#constraints", "page": 182,
    "label": "أنواع القيود بالتسوية"
   }
  },
@@ -418,7 +418,7 @@ const CH7_POOL = [
   "answerIndex": 0,
   "explanation": "عالكل، ومنبلّش بغير الحرجة.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#constraints",
+   "url": "chapters/chapter-7-lesson.html#constraints", "page": 181,
    "label": "أنواع القيود بالتسوية"
   }
  },
@@ -430,7 +430,7 @@ const CH7_POOL = [
   "answerIndex": 0,
   "explanation": "الفرضيتين سوا: ما منقسم النشاط، وما منغيّر مستوى موارده.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#constraints",
+   "url": "chapters/chapter-7-lesson.html#constraints", "page": 182,
    "label": "أنواع القيود بالتسوية"
   }
  },
@@ -447,7 +447,7 @@ const CH7_POOL = [
   "answerIndex": 0,
   "explanation": "24 يوم و4 عمال.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#time-constrained",
+   "url": "chapters/chapter-7-lesson.html#time-constrained", "page": 185,
    "label": "التسوية بقيد زمني"
   }
  },
@@ -464,7 +464,7 @@ const CH7_POOL = [
   "answerIndex": 0,
   "explanation": "E وF، عوم كل واحد 6 أيام.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#time-constrained",
+   "url": "chapters/chapter-7-lesson.html#time-constrained", "page": 185,
    "label": "التسوية بقيد زمني"
   }
  },
@@ -481,7 +481,7 @@ const CH7_POOL = [
   "answerIndex": 0,
   "explanation": "(4 − 3) ÷ 4 = <b>25%</b>.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#time-constrained",
+   "url": "chapters/chapter-7-lesson.html#time-constrained", "page": 185,
    "label": "التسوية بقيد زمني"
   }
  },
@@ -498,7 +498,7 @@ const CH7_POOL = [
   "answerIndex": 0,
   "explanation": "A–B–C–D–G = 1 + 3 + 6 + 6 + 8 = 24.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#time-constrained",
+   "url": "chapters/chapter-7-lesson.html#time-constrained", "page": 185,
    "label": "التسوية بقيد زمني"
   }
  },
@@ -515,7 +515,7 @@ const CH7_POOL = [
   "answerIndex": 3,
   "explanation": "التلاتة.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#time-constrained",
+   "url": "chapters/chapter-7-lesson.html#time-constrained", "page": 185,
    "label": "التسوية بقيد زمني"
   }
  },
@@ -526,7 +526,7 @@ const CH7_POOL = [
   "answer": true,
   "explanation": "صح، مع إنو في عوامل مخاطرة تانية ما بيعتبرها هالمنطق.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#time-constrained",
+   "url": "chapters/chapter-7-lesson.html#time-constrained", "page": 186,
    "label": "التسوية بقيد زمني"
   }
  },
@@ -537,7 +537,7 @@ const CH7_POOL = [
   "answer": false,
   "explanation": "<b>مو دايماً</b>، بس بيعطي جدول «جيد».",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#resource-constrained",
+   "url": "chapters/chapter-7-lesson.html#resource-constrained", "page": 186,
    "label": "التسوية بقيد موارد"
   }
  },
@@ -548,7 +548,7 @@ const CH7_POOL = [
   "answer": true,
   "explanation": "احتراماً لفرضية عدم التقسيم.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#resource-constrained",
+   "url": "chapters/chapter-7-lesson.html#resource-constrained", "page": 187,
    "label": "التسوية بقيد موارد"
   }
  },
@@ -565,7 +565,7 @@ const CH7_POOL = [
   "answerIndex": 0,
   "explanation": "تأخر يومين: 14 بدل 12.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#resource-constrained",
+   "url": "chapters/chapter-7-lesson.html#resource-constrained", "page": 191,
    "label": "التسوية بقيد موارد"
   }
  },
@@ -582,7 +582,7 @@ const CH7_POOL = [
   "answerIndex": 0,
   "explanation": "أول قاعدة: <b>أصغر عوم</b> ← C، وبعدين D بعامل واحد لأنو B بدو 2.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#resource-constrained",
+   "url": "chapters/chapter-7-lesson.html#resource-constrained", "page": 189,
    "label": "التسوية بقيد موارد"
   }
  },
@@ -599,7 +599,7 @@ const CH7_POOL = [
   "answerIndex": 3,
   "explanation": "كلهن.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#effects",
+   "url": "chapters/chapter-7-lesson.html#effects", "page": 192,
    "label": "آثار التسوية وفوائدها"
   }
  },
@@ -610,7 +610,7 @@ const CH7_POOL = [
   "answer": true,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#effects",
+   "url": "chapters/chapter-7-lesson.html#effects", "page": 192,
    "label": "آثار التسوية وفوائدها"
   }
  }

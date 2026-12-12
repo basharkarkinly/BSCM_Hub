@@ -13,7 +13,7 @@ const CH2_POOL = [
   "answerIndex": 2,
   "explanation": "تغيّر السعر بيعطي حركة على المنحنى، أما التكلفة فبتزيح العرض.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#supply-det",
+   "url": "chapters/chapter-2-lesson.html#supply-det", "page": 59,
    "label": "محددات العرض"
   }
  },
@@ -30,7 +30,7 @@ const CH2_POOL = [
   "answerIndex": 2,
   "explanation": "فوق التوازن: المعروض أكبر من المطلوب.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#equilibrium",
+   "url": "chapters/chapter-2-lesson.html#equilibrium", "page": 59,
    "label": "توازن السوق"
   }
  },
@@ -47,7 +47,7 @@ const CH2_POOL = [
   "answerIndex": 3,
   "explanation": "حسب حل التمارين.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#other-det",
+   "url": "chapters/chapter-2-lesson.html#other-det", "page": 59,
    "label": "السكان والتوقعات والأذواق"
   }
  },
@@ -64,7 +64,7 @@ const CH2_POOL = [
   "answerIndex": 1,
   "explanation": "السلعة العادية علاقتها طردية مع الدخل.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#income",
+   "url": "chapters/chapter-2-lesson.html#income", "page": 59,
    "label": "الدخل: السلع العادية والدنيا"
   }
  },
@@ -81,7 +81,7 @@ const CH2_POOL = [
   "answerIndex": 2,
   "explanation": "البديلة علاقتها طردية: سعرها نزل ← الطلب على منتجنا نزل.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#related",
+   "url": "chapters/chapter-2-lesson.html#related", "page": 60,
    "label": "البدائل والمكملات"
   }
  },
@@ -98,7 +98,7 @@ const CH2_POOL = [
   "answerIndex": 3,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#related",
+   "url": "chapters/chapter-2-lesson.html#related", "page": 60,
    "label": "البدائل والمكملات"
   }
  },
@@ -115,7 +115,7 @@ const CH2_POOL = [
   "answerIndex": 1,
   "explanation": "هاد عامل إنتاج مو عامل طلب.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#other-det",
+   "url": "chapters/chapter-2-lesson.html#other-det", "page": 60,
    "label": "السكان والتوقعات والأذواق"
   }
  },
@@ -132,7 +132,7 @@ const CH2_POOL = [
   "answerIndex": 1,
   "explanation": "تخفيض الضريبة = زيادة الدخل المتاح.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#income",
+   "url": "chapters/chapter-2-lesson.html#income", "page": 59,
    "label": "الدخل: السلع العادية والدنيا"
   }
  },
@@ -149,7 +149,7 @@ const CH2_POOL = [
   "answerIndex": 3,
   "explanation": "الشاي بديل: علاقة طردية.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#related",
+   "url": "chapters/chapter-2-lesson.html#related", "page": 47,
    "label": "البدائل والمكملات"
   }
  },
@@ -166,7 +166,7 @@ const CH2_POOL = [
   "answerIndex": 3,
   "explanation": "مو موضوع جودة.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#income",
+   "url": "chapters/chapter-2-lesson.html#income", "page": 61,
    "label": "الدخل: السلع العادية والدنيا"
   }
  },
@@ -183,7 +183,7 @@ const CH2_POOL = [
   "answerIndex": 3,
   "explanation": "المزهريات مكمّلة للأزهار.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#related",
+   "url": "chapters/chapter-2-lesson.html#related", "page": 61,
    "label": "البدائل والمكملات"
   }
  },
@@ -200,7 +200,7 @@ const CH2_POOL = [
   "answerIndex": 1,
   "explanation": "الميكروباص بديل للتاكسي.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#related",
+   "url": "chapters/chapter-2-lesson.html#related", "page": 61,
    "label": "البدائل والمكملات"
   }
  },
@@ -217,7 +217,7 @@ const CH2_POOL = [
   "answerIndex": 2,
   "explanation": "(1) حركة على المنحنى، و(3) بتزيحو لليمين.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#other-det",
+   "url": "chapters/chapter-2-lesson.html#other-det", "page": 62,
    "label": "السكان والتوقعات والأذواق"
   }
  },
@@ -234,7 +234,7 @@ const CH2_POOL = [
   "answerIndex": 2,
   "explanation": "تغير السعر = حركة على المنحنى.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#change",
+   "url": "chapters/chapter-2-lesson.html#change", "page": 62,
    "label": "التغير في الطلب والتغير في الكمية المطلوبة"
   }
  },
@@ -251,7 +251,7 @@ const CH2_POOL = [
   "answerIndex": 0,
   "explanation": "سلع مكمّلة.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#related",
+   "url": "chapters/chapter-2-lesson.html#related", "page": 47,
    "label": "البدائل والمكملات"
   }
  },
@@ -268,7 +268,7 @@ const CH2_POOL = [
   "answerIndex": 1,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#other-det",
+   "url": "chapters/chapter-2-lesson.html#other-det", "page": 48,
    "label": "السكان والتوقعات والأذواق"
   }
  },
@@ -285,7 +285,7 @@ const CH2_POOL = [
   "answerIndex": 0,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#income",
+   "url": "chapters/chapter-2-lesson.html#income", "page": 45,
    "label": "الدخل: السلع العادية والدنيا"
   }
  },
@@ -302,7 +302,7 @@ const CH2_POOL = [
   "answerIndex": 0,
   "explanation": "تغيّر السعر بيغيّر <b>الكمية</b> المطلوبة مو الطلب.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#change",
+   "url": "chapters/chapter-2-lesson.html#change", "page": 55,
    "label": "التغير في الطلب والتغير في الكمية المطلوبة"
   }
  },
@@ -319,7 +319,7 @@ const CH2_POOL = [
   "answerIndex": 1,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#other-det",
+   "url": "chapters/chapter-2-lesson.html#other-det", "page": 60,
    "label": "السكان والتوقعات والأذواق"
   }
  },
@@ -336,7 +336,7 @@ const CH2_POOL = [
   "answerIndex": 2,
   "explanation": "فوق التوازن في فائض مو عجز.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#equilibrium",
+   "url": "chapters/chapter-2-lesson.html#equilibrium", "page": 55,
    "label": "توازن السوق"
   }
  },
@@ -353,7 +353,7 @@ const CH2_POOL = [
   "answerIndex": 0,
   "explanation": "انخفاض التكلفة ← العرض لليمين.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#supply-det",
+   "url": "chapters/chapter-2-lesson.html#supply-det", "page": 51,
    "label": "محددات العرض"
   }
  },
@@ -370,7 +370,7 @@ const CH2_POOL = [
   "answerIndex": 1,
   "explanation": "علاقة طردية.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#related",
+   "url": "chapters/chapter-2-lesson.html#related", "page": 47,
    "label": "البدائل والمكملات"
   }
  },
@@ -404,7 +404,7 @@ const CH2_POOL = [
   "answerIndex": 0,
   "explanation": "التكلفة بتأثّر عالعرض.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#shifts",
+   "url": "chapters/chapter-2-lesson.html#shifts", "page": 51,
    "label": "انتقال التوازن وفجوات العرض والطلب"
   }
  },
@@ -438,7 +438,7 @@ const CH2_POOL = [
   "answerIndex": 0,
   "explanation": "انزياح العرض أكبر من انزياح الطلب.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#shifts",
+   "url": "chapters/chapter-2-lesson.html#shifts", "page": 57,
    "label": "انتقال التوازن وفجوات العرض والطلب"
   }
  },
@@ -455,7 +455,7 @@ const CH2_POOL = [
   "answerIndex": 0,
   "explanation": "الرغبة لحالها ما بتكفي.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#demand",
+   "url": "chapters/chapter-2-lesson.html#demand", "page": 40,
    "label": "الطلب وجدول الطلب"
   }
  },
@@ -472,7 +472,7 @@ const CH2_POOL = [
   "answerIndex": 0,
   "explanation": "بدائل.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#related",
+   "url": "chapters/chapter-2-lesson.html#related", "page": 47,
    "label": "البدائل والمكملات"
   }
  },
@@ -489,7 +489,7 @@ const CH2_POOL = [
   "answerIndex": 0,
   "explanation": "تغيّر السعر = حركة على المنحنى.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#change",
+   "url": "chapters/chapter-2-lesson.html#change", "page": 47,
    "label": "التغير في الطلب والتغير في الكمية المطلوبة"
   }
  },
@@ -506,7 +506,7 @@ const CH2_POOL = [
   "answerIndex": 0,
   "explanation": "علاقة عكسية.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#related",
+   "url": "chapters/chapter-2-lesson.html#related", "page": 47,
    "label": "البدائل والمكملات"
   }
  },
@@ -523,7 +523,7 @@ const CH2_POOL = [
   "answerIndex": 0,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#law-of-demand",
+   "url": "chapters/chapter-2-lesson.html#law-of-demand", "page": 43,
    "label": "قانون الطلب"
   }
  },
@@ -540,7 +540,7 @@ const CH2_POOL = [
   "answerIndex": 2,
   "explanation": "علاقة عكسية بالاتجاهين.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#related",
+   "url": "chapters/chapter-2-lesson.html#related", "page": 47,
    "label": "البدائل والمكملات"
   }
  },
@@ -557,7 +557,7 @@ const CH2_POOL = [
   "answerIndex": 1,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#related",
+   "url": "chapters/chapter-2-lesson.html#related", "page": 47,
    "label": "البدائل والمكملات"
   }
  },
@@ -574,7 +574,7 @@ const CH2_POOL = [
   "answerIndex": 1,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#related",
+   "url": "chapters/chapter-2-lesson.html#related", "page": 47,
    "label": "البدائل والمكملات"
   }
  },
@@ -591,7 +591,7 @@ const CH2_POOL = [
   "answerIndex": 2,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#shifts",
+   "url": "chapters/chapter-2-lesson.html#shifts", "page": 45,
    "label": "انتقال التوازن وفجوات العرض والطلب"
   }
  },
@@ -608,7 +608,7 @@ const CH2_POOL = [
   "answerIndex": 0,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#shifts",
+   "url": "chapters/chapter-2-lesson.html#shifts", "page": 45,
    "label": "انتقال التوازن وفجوات العرض والطلب"
   }
  },
@@ -619,7 +619,7 @@ const CH2_POOL = [
   "answer": false,
   "explanation": "منحنى العرض <b>صاعد</b> (قانون العرض)، والطلب هو الهابط.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#supply",
+   "url": "chapters/chapter-2-lesson.html#supply", "page": 43,
    "label": "منحنى العرض وقانون العرض"
   }
  },
@@ -630,7 +630,7 @@ const CH2_POOL = [
   "answer": true,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#income",
+   "url": "chapters/chapter-2-lesson.html#income", "page": 46,
    "label": "الدخل: السلع العادية والدنيا"
   }
  },
@@ -641,7 +641,7 @@ const CH2_POOL = [
   "answer": true,
   "explanation": "وبتزيد الكمية كمان.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#shifts",
+   "url": "chapters/chapter-2-lesson.html#shifts", "page": 59,
    "label": "انتقال التوازن وفجوات العرض والطلب"
   }
  },
@@ -652,7 +652,7 @@ const CH2_POOL = [
   "answer": false,
   "explanation": "إلى <b>اليمين</b>.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#supply-det",
+   "url": "chapters/chapter-2-lesson.html#supply-det", "page": 51,
    "label": "محددات العرض"
   }
  },
@@ -663,7 +663,7 @@ const CH2_POOL = [
   "answer": false,
   "explanation": "تكلفة الإنتاج <b>ما بتأثّر بالطلب</b>.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#supply-det",
+   "url": "chapters/chapter-2-lesson.html#supply-det", "page": 51,
    "label": "محددات العرض"
   }
  },
@@ -674,7 +674,7 @@ const CH2_POOL = [
   "answer": true,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#supply-det",
+   "url": "chapters/chapter-2-lesson.html#supply-det", "page": 51,
    "label": "محددات العرض"
   }
  },
@@ -691,7 +691,7 @@ const CH2_POOL = [
   "answerIndex": 3,
   "explanation": "قانون العرض = علاقة <b>طردية بين السعر والكمية المعروضة</b>، وما في ولا خيار بيقول هيك.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#supply",
+   "url": "chapters/chapter-2-lesson.html#supply", "page": 51,
    "label": "منحنى العرض وقانون العرض"
   }
  },
@@ -708,7 +708,7 @@ const CH2_POOL = [
   "answerIndex": 2,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#related",
+   "url": "chapters/chapter-2-lesson.html#related", "page": 47,
    "label": "البدائل والمكملات"
   }
  },
@@ -719,7 +719,7 @@ const CH2_POOL = [
   "answer": true,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#demand",
+   "url": "chapters/chapter-2-lesson.html#demand", "page": 40,
    "label": "الطلب وجدول الطلب"
   }
  },
@@ -730,7 +730,7 @@ const CH2_POOL = [
   "answer": true,
   "explanation": "ومنحنى الطلب تمثيلو البياني.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#demand",
+   "url": "chapters/chapter-2-lesson.html#demand", "page": 41,
    "label": "الطلب وجدول الطلب"
   }
  },
@@ -741,7 +741,7 @@ const CH2_POOL = [
   "answer": false,
   "explanation": "<b>ما بتخرقو</b>؛ المستهلك بيشتري السمعة مو السعر.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#law-of-demand",
+   "url": "chapters/chapter-2-lesson.html#law-of-demand", "page": 43,
    "label": "قانون الطلب"
   }
  },
@@ -752,7 +752,7 @@ const CH2_POOL = [
   "answer": false,
   "explanation": "بـ<b>انزياح</b> المنحنى. الحركة على المنحنى = تغيّر بالكمية المطلوبة.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#change",
+   "url": "chapters/chapter-2-lesson.html#change", "page": 56,
    "label": "التغير في الطلب والتغير في الكمية المطلوبة"
   }
  },
@@ -763,7 +763,7 @@ const CH2_POOL = [
   "answer": false,
   "explanation": "الكتاب بيعتبرها تسمية <b>خاطئة</b>؛ هي أدنى نسبياً بنظر شريحة من المستهلكين.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#income",
+   "url": "chapters/chapter-2-lesson.html#income", "page": 46,
    "label": "الدخل: السلع العادية والدنيا"
   }
  },
@@ -780,7 +780,7 @@ const CH2_POOL = [
   "answerIndex": 0,
   "explanation": "وبالنسبة للأقل حظاً بتكون عادية.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#income",
+   "url": "chapters/chapter-2-lesson.html#income", "page": 46,
    "label": "الدخل: السلع العادية والدنيا"
   }
  },
@@ -791,7 +791,7 @@ const CH2_POOL = [
   "answer": false,
   "explanation": "مو شرط؛ المهم إنو ارتفاع سعر وحدة يرفع الطلب على التانية (اللابتوب والموبايل).",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#related",
+   "url": "chapters/chapter-2-lesson.html#related", "page": 47,
    "label": "البدائل والمكملات"
   }
  },
@@ -808,7 +808,7 @@ const CH2_POOL = [
   "answerIndex": 0,
   "explanation": "إلا بموجات الهجرة المفاجئة.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#other-det",
+   "url": "chapters/chapter-2-lesson.html#other-det", "page": 48,
    "label": "السكان والتوقعات والأذواق"
   }
  },
@@ -819,7 +819,7 @@ const CH2_POOL = [
   "answer": true,
   "explanation": "بيندفعوا للتموين.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#other-det",
+   "url": "chapters/chapter-2-lesson.html#other-det", "page": 48,
    "label": "السكان والتوقعات والأذواق"
   }
  },
@@ -830,7 +830,7 @@ const CH2_POOL = [
   "answer": true,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#supply",
+   "url": "chapters/chapter-2-lesson.html#supply", "page": 51,
    "label": "منحنى العرض وقانون العرض"
   }
  },
@@ -847,7 +847,7 @@ const CH2_POOL = [
   "answerIndex": 0,
   "explanation": "ظروف طبيعية.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#supply-det",
+   "url": "chapters/chapter-2-lesson.html#supply-det", "page": 52,
    "label": "محددات العرض"
   }
  },
@@ -858,7 +858,7 @@ const CH2_POOL = [
   "answer": true,
   "explanation": "التغير التكنولوجي.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#supply-det",
+   "url": "chapters/chapter-2-lesson.html#supply-det", "page": 52,
    "label": "محددات العرض"
   }
  },
@@ -875,7 +875,7 @@ const CH2_POOL = [
   "answerIndex": 0,
   "explanation": "المطلوب 22 والمعروض 16؛ والكمية المتبادلة 16 بس.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#equilibrium",
+   "url": "chapters/chapter-2-lesson.html#equilibrium", "page": 53,
    "label": "توازن السوق"
   }
  },
@@ -886,7 +886,7 @@ const CH2_POOL = [
   "answer": true,
   "explanation": "والتوازن نفسو حالة استقرار ما بيميل فيها السعر للتغيّر.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#equilibrium",
+   "url": "chapters/chapter-2-lesson.html#equilibrium", "page": 55,
    "label": "توازن السوق"
   }
  },
@@ -897,7 +897,7 @@ const CH2_POOL = [
   "answer": false,
   "explanation": "باتجاه <b>الأعلى</b>.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#shifts",
+   "url": "chapters/chapter-2-lesson.html#shifts", "page": 58,
    "label": "انتقال التوازن وفجوات العرض والطلب"
   }
  },
@@ -914,7 +914,7 @@ const CH2_POOL = [
   "answerIndex": 0,
   "explanation": "متل الحلويات بالعيد.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#shifts",
+   "url": "chapters/chapter-2-lesson.html#shifts", "page": 57,
    "label": "انتقال التوازن وفجوات العرض والطلب"
   }
  },
@@ -931,7 +931,7 @@ const CH2_POOL = [
   "answerIndex": 0,
   "explanation": "تغيّر بالسعر حصراً.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#shifts",
+   "url": "chapters/chapter-2-lesson.html#shifts", "page": 56,
    "label": "انتقال التوازن وفجوات العرض والطلب"
   }
  }

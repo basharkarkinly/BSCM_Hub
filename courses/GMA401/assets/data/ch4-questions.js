@@ -8,7 +8,7 @@ const CH4_POOL = [
   "answer": true,
   "explanation": "<b>✅ الجواب الصحيح: صح</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step\">\\(\\mathbb{N}^*=\\{1,2,3,\\dots\\}\\) لأن الترتيب بيبلّش من 1</div></div>",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#def",
+   "url": "chapters/chapter-4-lesson.html#def", "page": 64,
    "label": "تعريف المتتالية"
   }
  },
@@ -19,7 +19,7 @@ const CH4_POOL = [
   "answer": false,
   "explanation": "<b>✅ الجواب الصحيح: خطأ</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step\">هاد تعريف <b>الهندسية</b></div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step\"><span class=\"sol-lbl\">بالحسابية منضيف عدد ثابت \\(r\\)</span><div class=\"m\">\\(a_n=a_{n-1}+r\\)</div></div></div>",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#def",
+   "url": "chapters/chapter-4-lesson.html#def", "page": 64,
    "label": "تعريف المتتالية"
   }
  },
@@ -37,7 +37,7 @@ const CH4_POOL = [
   "answerIndex": 0,
   "explanation": "<b>✅ الجواب الصحيح: \\(a_n=a_1+(n-1)r\\)</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step m\">\\(a_2=a_1+r\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(a_3=a_1+2r\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step\">…</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(a_n=a_1+(n-1)r\\)</div></div><b>❌ انتبه:</b> \\(a_1\\cdot r^{n-1}\\) للهندسية.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#arith",
+   "url": "chapters/chapter-4-lesson.html#arith", "page": 64,
    "label": "المتتالية الحسابية: الحد العام وخواصها"
   }
  },
@@ -55,7 +55,7 @@ const CH4_POOL = [
   "answerIndex": 0,
   "explanation": "<b>✅ الجواب الصحيح: 29</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step m\">\\(a_{10}=a_1+(10-1)r\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(=2+9\\times3=29\\)</div></div><b>❌ انتبه:</b> \\((n-1)\\) مو \\(n\\): \\(2+10\\times3=32\\) غلط.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#arith",
+   "url": "chapters/chapter-4-lesson.html#arith", "page": 65,
    "label": "المتتالية الحسابية: الحد العام وخواصها"
   }
  },
@@ -73,7 +73,7 @@ const CH4_POOL = [
   "answerIndex": 0,
   "explanation": "<b>✅ الجواب الصحيح: 0</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step m\">\\(27=a_1+9\\times3\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(a_1=27-27=0\\)</div></div>",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#arith",
+   "url": "chapters/chapter-4-lesson.html#arith", "page": 65,
    "label": "المتتالية الحسابية: الحد العام وخواصها"
   }
  },
@@ -91,7 +91,7 @@ const CH4_POOL = [
   "answerIndex": 4,
   "explanation": "<b>✅ الجواب الصحيح: غير ذلك — القيمة الصحيحة 209</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step m\">\\(a=13,\\ r=2,\\ n=99\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(a_{99}=13+98\\times2=209\\)</div></div><div class=\"sol-step\" style=\"margin-top:6px\">القيمة الصحيحة مو بين الخيارات الأربعة ← «غير ذلك»</div>",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#arith",
+   "url": "chapters/chapter-4-lesson.html#arith", "page": 65,
    "label": "المتتالية الحسابية: الحد العام وخواصها"
   }
  },
@@ -109,7 +109,7 @@ const CH4_POOL = [
   "answerIndex": 0,
   "explanation": "<b>✅ الجواب الصحيح: 5</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step\"><span class=\"sol-lbl\">صار عندنا 7 حدود</span><div class=\"m\">\\(a_1=-2,\\ a_7=28\\)</div></div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(28=-2+6r\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(r=5\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step\"><span class=\"sol-lbl\">الحدود</span><div class=\"m\">\\(-2,3,8,13,18,23,28\\)</div></div></div><b>❌ انتبه:</b> 5 أعداد بين طرفين = 7 حدود، فـ\\(n-1=6\\).",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#arith",
+   "url": "chapters/chapter-4-lesson.html#arith", "page": 78,
    "label": "المتتالية الحسابية: الحد العام وخواصها"
   }
  },
@@ -127,7 +127,7 @@ const CH4_POOL = [
   "answerIndex": 1,
   "explanation": "<b>✅ الجواب الصحيح: 50</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step m\">\\(99=1+(n-1)\\times2\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(n-1=49\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(n=50\\)</div></div>",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#arith",
+   "url": "chapters/chapter-4-lesson.html#arith", "page": 81,
    "label": "المتتالية الحسابية: الحد العام وخواصها"
   }
  },
@@ -138,7 +138,7 @@ const CH4_POOL = [
   "answer": true,
   "explanation": "<b>✅ الجواب الصحيح: صح</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step\"><span class=\"sol-lbl\">مثال</span><div class=\"m\">\\(3+25=5+23=7+21\\)</div></div></div>",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#arith",
+   "url": "chapters/chapter-4-lesson.html#arith", "page": 65,
    "label": "المتتالية الحسابية: الحد العام وخواصها"
   }
  },
@@ -149,7 +149,7 @@ const CH4_POOL = [
   "answer": true,
   "explanation": "<b>✅ الجواب الصحيح: صح</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step\">\\(a_k=\\frac{a_{k-1}+a_{k+1}}{2}\\)، مثلاً \\(7=\\frac{5+9}{2}\\)</div></div>",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#arith",
+   "url": "chapters/chapter-4-lesson.html#arith", "page": 66,
    "label": "المتتالية الحسابية: الحد العام وخواصها"
   }
  },
@@ -160,7 +160,7 @@ const CH4_POOL = [
   "answer": true,
   "explanation": "<b>✅ الجواب الصحيح: صح</b>",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#arith",
+   "url": "chapters/chapter-4-lesson.html#arith", "page": 66,
    "label": "المتتالية الحسابية: الحد العام وخواصها"
   }
  },
@@ -171,7 +171,7 @@ const CH4_POOL = [
   "answer": false,
   "explanation": "<b>✅ الجواب الصحيح: خطأ</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step\"><span class=\"sol-lbl\">بتضل حسابية، بس أساسها بينضرب بنفس العدد</span><div class=\"m\">\\(3,5,7,\\dots\\) × 2</div></div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step\">\\(6,10,14,\\dots\\) أساسها 4</div></div>",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#arith",
+   "url": "chapters/chapter-4-lesson.html#arith", "page": 66,
    "label": "المتتالية الحسابية: الحد العام وخواصها"
   }
  },
@@ -189,7 +189,7 @@ const CH4_POOL = [
   "answerIndex": 1,
   "explanation": "<b>✅ الجواب الصحيح: متناقصة أساسها \\(-2\\)</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step m\">\\(r=-5-(-3)=-2\\lt0\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step\">متناقصة</div></div>",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#arith",
+   "url": "chapters/chapter-4-lesson.html#arith", "page": 78,
    "label": "المتتالية الحسابية: الحد العام وخواصها"
   }
  },
@@ -207,7 +207,7 @@ const CH4_POOL = [
   "answerIndex": 0,
   "explanation": "<b>✅ الجواب الصحيح: \\(r=\\frac{a_n-a_1}{n-1}\\)</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step m\">\\(a_n=a_1+(n-1)r\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(r=\\frac{a_n-a_1}{n-1}\\)</div></div>",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#arith",
+   "url": "chapters/chapter-4-lesson.html#arith", "page": 67,
    "label": "المتتالية الحسابية: الحد العام وخواصها"
   }
  },
@@ -225,7 +225,7 @@ const CH4_POOL = [
   "answerIndex": 0,
   "explanation": "<b>✅ الجواب الصحيح: \\(S_n=\\frac n2\\,[a_1+a_n]\\)</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step m\">\\(S_n=\\frac n2[a_1+a_n]=\\frac n2[2a_1+(n-1)r]\\)</div></div>",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#asum",
+   "url": "chapters/chapter-4-lesson.html#asum", "page": 65,
    "label": "مجموع حدود المتتالية الحسابية"
   }
  },
@@ -243,7 +243,7 @@ const CH4_POOL = [
   "answerIndex": 0,
   "explanation": "<b>✅ الجواب الصحيح: 84</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step m\">\\(n=7\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(S_7=\\frac72[-3+27]=\\frac72\\times24=84\\)</div></div>",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#asum",
+   "url": "chapters/chapter-4-lesson.html#asum", "page": 78,
    "label": "مجموع حدود المتتالية الحسابية"
   }
  },
@@ -261,7 +261,7 @@ const CH4_POOL = [
   "answerIndex": 0,
   "explanation": "<b>✅ الجواب الصحيح: 2540</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step m\">\\(S_n=\\frac n2[a_1+a_n]\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(=\\frac{40}{2}[5+122]=20\\times127=2540\\)</div></div>",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#asum",
+   "url": "chapters/chapter-4-lesson.html#asum", "page": 65,
    "label": "مجموع حدود المتتالية الحسابية"
   }
  },
@@ -279,7 +279,7 @@ const CH4_POOL = [
   "answerIndex": 0,
   "explanation": "<b>✅ الجواب الصحيح: 5</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step m\">\\(2325=\\frac{30}{2}[a_1+150]\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(a_1=5\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(150=5+29r\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(r=\\frac{145}{29}=5\\)</div></div>",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#asum",
+   "url": "chapters/chapter-4-lesson.html#asum", "page": 68,
    "label": "مجموع حدود المتتالية الحسابية"
   }
  },
@@ -297,7 +297,7 @@ const CH4_POOL = [
   "answerIndex": 0,
   "explanation": "<b>✅ الجواب الصحيح: 5050</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step m\">\\(a=1,\\ r=1,\\ n=100\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(S_{100}=\\frac{100}{2}(1+100)=50\\times101=5050\\)</div></div>",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#asum",
+   "url": "chapters/chapter-4-lesson.html#asum", "page": 78,
    "label": "مجموع حدود المتتالية الحسابية"
   }
  },
@@ -315,7 +315,7 @@ const CH4_POOL = [
   "answerIndex": 4,
   "explanation": "<b>✅ الجواب الصحيح: غير ذلك — القيمة الصحيحة 820</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step m\">\\(a=3,\\ r=4,\\ n=20\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(S_{20}=\\frac{20}{2}[2(3)+19\\times4]\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(=10\\times82=820\\)</div></div><div class=\"sol-step\" style=\"margin-top:6px\">القيمة الصحيحة مو بين الخيارات الأربعة ← «غير ذلك»</div>",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#asum",
+   "url": "chapters/chapter-4-lesson.html#asum", "page": 80,
    "label": "مجموع حدود المتتالية الحسابية"
   }
  },
@@ -333,7 +333,7 @@ const CH4_POOL = [
   "answerIndex": 0,
   "explanation": "<b>✅ الجواب الصحيح: 32500</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step\"><span class=\"sol-lbl\">متتالية حسابية</span><div class=\"m\">\\(a=1000,\\ r=500,\\ n=10\\)</div></div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(S_{10}=\\frac{10}{2}[2000+9\\times500]\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(=5\\times6500=32500\\)</div></div>",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#asum",
+   "url": "chapters/chapter-4-lesson.html#asum", "page": 81,
    "label": "مجموع حدود المتتالية الحسابية"
   }
  },
@@ -351,7 +351,7 @@ const CH4_POOL = [
   "answerIndex": 1,
   "explanation": "<b>✅ الجواب الصحيح: 20</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step m\">\\(88000=50000+(n-1)2000\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(n-1=19\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(n=20\\)</div></div><b>❌ انتبه:</b> لا تنسى الـ\\(+1\\) بعد ما تحسب \\(n-1\\).",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#asum",
+   "url": "chapters/chapter-4-lesson.html#asum", "page": 67,
    "label": "مجموع حدود المتتالية الحسابية"
   }
  },
@@ -369,7 +369,7 @@ const CH4_POOL = [
   "answerIndex": 0,
   "explanation": "<b>✅ الجواب الصحيح: 6863994</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step m\">\\(a_1=1086,\\ a_n=5350,\\ r=2\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(5350=1086+(n-1)2\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(n=2133\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(S=\\frac{2133}{2}(1086+5350)=2133\\times3218=6863994\\)</div></div>",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#asum",
+   "url": "chapters/chapter-4-lesson.html#asum", "page": 80,
    "label": "مجموع حدود المتتالية الحسابية"
   }
  },
@@ -387,7 +387,7 @@ const CH4_POOL = [
   "answerIndex": 3,
   "explanation": "<b>✅ الجواب الصحيح: 1</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step m\">\\(a+1=(a+2r)+(a+5r)\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(a+7r=1\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(a+6r+43=(a+2r)+(a+4r)\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(a=43\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(43+7r=1\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(r=-6\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(a_8=a+7r=1\\)</div></div>",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#aprob",
+   "url": "chapters/chapter-4-lesson.html#aprob", "page": 83,
    "label": "مسائل على المتتالية الحسابية"
   }
  },
@@ -405,7 +405,7 @@ const CH4_POOL = [
   "answerIndex": 0,
   "explanation": "<b>✅ الجواب الصحيح: 189</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step m\">\\((a+3r)+(a+6r)=(a+9r)+7\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(a=7\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(a+5r=a+7r-26\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(r=13\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(a_{15}=a+14r=7+182=189\\)</div></div>",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#aprob",
+   "url": "chapters/chapter-4-lesson.html#aprob", "page": 84,
    "label": "مسائل على المتتالية الحسابية"
   }
  },
@@ -423,7 +423,7 @@ const CH4_POOL = [
   "answerIndex": 0,
   "explanation": "<b>✅ الجواب الصحيح: 155</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step m\">\\(a+7r=a+84\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(r=12\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(a+5r=2(a+r)+49\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(a+60=2a+73\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(a=-13\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(a_{15}=-13+14\\times12=155\\)</div></div>",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#aprob",
+   "url": "chapters/chapter-4-lesson.html#aprob", "page": 70,
    "label": "مسائل على المتتالية الحسابية"
   }
  },
@@ -441,7 +441,7 @@ const CH4_POOL = [
   "answerIndex": 4,
   "explanation": "<b>✅ الجواب الصحيح: غير ذلك — القيمة الصحيحة 56</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step\"><span class=\"sol-lbl\">الحدود</span><div class=\"m\">\\(5,\\ 5+b,\\ 5+2b,\\ 5+3b\\)</div></div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(5(5+3b)+72=(5+b)(5+2b)\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(b^2=36\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(b=6\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(S=\\frac42[2\\times5+3\\times6]=56\\)</div></div><div class=\"sol-step\" style=\"margin-top:6px\">القيمة الصحيحة مو بين الخيارات الأربعة ← «غير ذلك»</div>",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#aprob",
+   "url": "chapters/chapter-4-lesson.html#aprob", "page": 68,
    "label": "مسائل على المتتالية الحسابية"
   }
  },
@@ -459,7 +459,7 @@ const CH4_POOL = [
   "answerIndex": 0,
   "explanation": "<b>✅ الجواب الصحيح: \\(9,\\ 12,\\ 15\\)</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step\"><span class=\"sol-lbl\">نفرض</span><div class=\"m\">\\(a-b,\\ a,\\ a+b\\)</div></div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(3a=36\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(a=12\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\((12-b)^2+144+(12+b)^2=450\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(2b^2=18\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(b=\\pm3\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step\">الأعداد \\(9,12,15\\) (أو بالعكس)</div></div>",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#aprob",
+   "url": "chapters/chapter-4-lesson.html#aprob", "page": 69,
    "label": "مسائل على المتتالية الحسابية"
   }
  },
@@ -477,7 +477,7 @@ const CH4_POOL = [
   "answerIndex": 0,
   "explanation": "<b>✅ الجواب الصحيح: 3</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step m\">\\(a+(a+2r)=16\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(a+r=8\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\((a+r)+(a+3r)=22\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(a+2r=11\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step\"><span class=\"sol-lbl\">بالطرح</span><div class=\"m\">\\(r=3\\)</div></div></div>",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#aprob",
+   "url": "chapters/chapter-4-lesson.html#aprob", "page": 81,
    "label": "مسائل على المتتالية الحسابية"
   }
  },
@@ -488,7 +488,7 @@ const CH4_POOL = [
   "answer": true,
   "explanation": "<b>✅ الجواب الصحيح: صح</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step\">هي طريقة كل أمثلة المقرر</div></div>",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#aprob",
+   "url": "chapters/chapter-4-lesson.html#aprob", "page": 81,
    "label": "مسائل على المتتالية الحسابية"
   }
  },
@@ -506,7 +506,7 @@ const CH4_POOL = [
   "answerIndex": 0,
   "explanation": "<b>✅ الجواب الصحيح: \\(a_n=a_1\\cdot r^{n-1}\\)</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step m\">\\(a,\\ ar,\\ ar^2,\\dots,\\ ar^{n-1}\\)</div></div>",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#geo",
+   "url": "chapters/chapter-4-lesson.html#geo", "page": 71,
    "label": "المتتالية الهندسية: أنواعها والحد النوني"
   }
  },
@@ -524,7 +524,7 @@ const CH4_POOL = [
   "answerIndex": 2,
   "explanation": "<b>✅ الجواب الصحيح: متناوبة الإشارة</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step m\">\\(r=\\frac{-2}{1}=-2\\lt0\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step\">متناوبة الإشارة</div></div>",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#geo",
+   "url": "chapters/chapter-4-lesson.html#geo", "page": 71,
    "label": "المتتالية الهندسية: أنواعها والحد النوني"
   }
  },
@@ -542,7 +542,7 @@ const CH4_POOL = [
   "answerIndex": 1,
   "explanation": "<b>✅ الجواب الصحيح: متناقصة أساسها \\(\\frac12\\)</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step m\">\\(r=\\frac{1/2}{1}=\\frac12\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(0\\lt r\\lt1\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step\">متناقصة</div></div>",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#geo",
+   "url": "chapters/chapter-4-lesson.html#geo", "page": 78,
    "label": "المتتالية الهندسية: أنواعها والحد النوني"
   }
  },
@@ -553,7 +553,7 @@ const CH4_POOL = [
   "answer": true,
   "explanation": "<b>✅ الجواب الصحيح: صح</b>",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#geo",
+   "url": "chapters/chapter-4-lesson.html#geo", "page": 71,
    "label": "المتتالية الهندسية: أنواعها والحد النوني"
   }
  },
@@ -564,7 +564,7 @@ const CH4_POOL = [
   "answer": true,
   "explanation": "<b>✅ الجواب الصحيح: صح</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step m\">\\(\\ln a,\\ \\ln a+\\ln r,\\ \\ln a+2\\ln r,\\dots\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step\"><span class=\"sol-lbl\">حسابية أساسها</span><div class=\"m\">\\(\\ln r\\)</div></div></div>",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#geo",
+   "url": "chapters/chapter-4-lesson.html#geo", "page": 73,
    "label": "المتتالية الهندسية: أنواعها والحد النوني"
   }
  },
@@ -575,7 +575,7 @@ const CH4_POOL = [
   "answer": true,
   "explanation": "<b>✅ الجواب الصحيح: صح</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step\">\\(ar=\\sqrt{a\\times ar^2}\\)، مثلاً \\(4=\\sqrt{2\\times8}\\)</div></div>",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#geo",
+   "url": "chapters/chapter-4-lesson.html#geo", "page": 73,
    "label": "المتتالية الهندسية: أنواعها والحد النوني"
   }
  },
@@ -593,7 +593,7 @@ const CH4_POOL = [
   "answerIndex": 0,
   "explanation": "<b>✅ الجواب الصحيح: \\(3^{26}\\)</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step m\">\\(a=1,\\ r=3\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(a_{27}=1\\cdot3^{26}\\)</div></div><b>❌ انتبه:</b> الأس \\(n-1=26\\) مو 27.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#geo",
+   "url": "chapters/chapter-4-lesson.html#geo", "page": 72,
    "label": "المتتالية الهندسية: أنواعها والحد النوني"
   }
  },
@@ -611,7 +611,7 @@ const CH4_POOL = [
   "answerIndex": 1,
   "explanation": "<b>✅ الجواب الصحيح: 21</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step m\">\\(3486784401=3^{n-1}\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(n-1=\\log_3 3486784401=20\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(n=21\\)</div></div>",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#geo",
+   "url": "chapters/chapter-4-lesson.html#geo", "page": 64,
    "label": "المتتالية الهندسية: أنواعها والحد النوني"
   }
  },
@@ -629,7 +629,7 @@ const CH4_POOL = [
   "answerIndex": 1,
   "explanation": "<b>✅ الجواب الصحيح: -4</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step m\">\\(r=\\frac{2}{-1}=-2\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(x=2\\times(-2)=-4\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step\"><span class=\"sol-lbl\">تحقق</span><div class=\"m\">\\(-4\\times(-2)=8\\) ✓</div></div></div><b>❌ انتبه:</b> \\(x^2=16\\) بيعطي \\(\\pm4\\)، بس \\(+4\\) بيخرّب الأساس.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#geo",
+   "url": "chapters/chapter-4-lesson.html#geo", "page": 71,
    "label": "المتتالية الهندسية: أنواعها والحد النوني"
   }
  },
@@ -647,7 +647,7 @@ const CH4_POOL = [
   "answerIndex": 0,
   "explanation": "<b>✅ الجواب الصحيح: \\(S_n=a\\frac{r^n-1}{r-1}\\)</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step\">وللـ\\(0\\lt r\\lt1\\): \\(S_n=a\\frac{1-r^n}{1-r}\\) — هي نفس الصيغة</div></div>",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#gsum",
+   "url": "chapters/chapter-4-lesson.html#gsum", "page": 76,
    "label": "مجموع حدود المتتالية الهندسية"
   }
  },
@@ -665,7 +665,7 @@ const CH4_POOL = [
   "answerIndex": 0,
   "explanation": "<b>✅ الجواب الصحيح: \\(\\frac{a_1}{1-r}\\)</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step m\">\\(r^n\\to0\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(S_{\\infty}=\\frac{a_1}{1-r}\\)</div></div>",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#gsum",
+   "url": "chapters/chapter-4-lesson.html#gsum", "page": 78,
    "label": "مجموع حدود المتتالية الهندسية"
   }
  },
@@ -683,7 +683,7 @@ const CH4_POOL = [
   "answerIndex": 0,
   "explanation": "<b>✅ الجواب الصحيح: 4</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step m\">\\(r=\\frac{12}{3}=4\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(255=3\\cdot\\frac{4^n-1}{4-1}=4^n-1\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(4^n=256\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(n=4\\)</div></div>",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#gsum",
+   "url": "chapters/chapter-4-lesson.html#gsum", "page": 78,
    "label": "مجموع حدود المتتالية الهندسية"
   }
  },
@@ -701,7 +701,7 @@ const CH4_POOL = [
   "answerIndex": 0,
   "explanation": "<b>✅ الجواب الصحيح: \\(\\frac{37}{99}\\)</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step m\">\\(\\frac{37}{100}+\\frac{37}{100^2}+\\dots\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step\"><span class=\"sol-lbl\">هندسية</span><div class=\"m\">\\(a=\\frac{37}{100},\\ r=\\frac1{100}\\)</div></div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(S_\\infty=\\frac{0.37}{1-0.01}=\\frac{37}{99}\\)</div></div>",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#gsum",
+   "url": "chapters/chapter-4-lesson.html#gsum", "page": 76,
    "label": "مجموع حدود المتتالية الهندسية"
   }
  },
@@ -719,7 +719,7 @@ const CH4_POOL = [
   "answerIndex": 4,
   "explanation": "<b>✅ الجواب الصحيح: غير ذلك — القيمة الصحيحة \\(\\frac{2496}{9900}\\)</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step m\">\\(0.25+\\frac1{100}(0.\\overline{21})\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(0.\\overline{21}=\\frac{21}{99}\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(\\frac{25}{100}+\\frac{21}{9900}=\\frac{2475+21}{9900}=\\frac{2496}{9900}\\)</div></div><div class=\"sol-step\" style=\"margin-top:6px\">القيمة الصحيحة مو بين الخيارات الأربعة ← «غير ذلك»</div>",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#gsum",
+   "url": "chapters/chapter-4-lesson.html#gsum", "page": 76,
    "label": "مجموع حدود المتتالية الهندسية"
   }
  },
@@ -737,7 +737,7 @@ const CH4_POOL = [
   "answerIndex": 0,
   "explanation": "<b>✅ الجواب الصحيح: 2048</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step m\">\\(2730=a\\cdot\\frac{1-(1/4)^6}{1-1/4}=a\\cdot\\frac{4095}{3072}\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(a=\\frac{2730\\times3072}{4095}=2048\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step\"><span class=\"sol-lbl\">والأخير</span><div class=\"m\">\\(a_6=2048\\times(\\frac14)^5=2\\)</div></div></div><b>❌ انتبه:</b> الحل المكتوب بالملفات طالع 204.8 (غلطة فاصلة عشرية) — الصحيح 2048.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#gsum",
+   "url": "chapters/chapter-4-lesson.html#gsum", "page": 84,
    "label": "مجموع حدود المتتالية الهندسية"
   }
  },
@@ -755,7 +755,7 @@ const CH4_POOL = [
   "answerIndex": 0,
   "explanation": "<b>✅ الجواب الصحيح: \\(a=15,\\ r=\\frac14\\)</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step m\">\\(\\frac{a}{1-r}=20\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(1-r=\\frac a{20}\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(a(1-r)=11.25\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(\\frac{a^2}{20}=11.25\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(a^2=225\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(a=15\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step\">\\(r=\\frac14\\) ✓ (\\(a=-15\\) بيعطي \\(r\\gt1\\) مرفوض)</div></div>",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#gsum",
+   "url": "chapters/chapter-4-lesson.html#gsum", "page": 84,
    "label": "مجموع حدود المتتالية الهندسية"
   }
  },
@@ -773,7 +773,7 @@ const CH4_POOL = [
   "answerIndex": 0,
   "explanation": "<b>✅ الجواب الصحيح: \\(\\frac{32}{3}\\)</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step m\">\\(a=8,\\ r=\\frac14\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(S_\\infty=\\frac{8}{1-\\frac14}=\\frac{8}{3/4}=\\frac{32}{3}\\)</div></div>",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#gsum",
+   "url": "chapters/chapter-4-lesson.html#gsum", "page": 78,
    "label": "مجموع حدود المتتالية الهندسية"
   }
  },
@@ -791,7 +791,7 @@ const CH4_POOL = [
   "answerIndex": 0,
   "explanation": "<b>✅ الجواب الصحيح: \\(a=2,\\ r=5\\)</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step\">\\(a(1+r+r^2)=62\\) و \\(ar(1+r+r^2)=310\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step\"><span class=\"sol-lbl\">بالقسمة</span><div class=\"m\">\\(r=\\frac{310}{62}=5\\)</div></div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(a=\\frac{62}{1+5+25}=2\\)</div></div>",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#gprob",
+   "url": "chapters/chapter-4-lesson.html#gprob", "page": 78,
    "label": "مسائل على المتتالية الهندسية"
   }
  },
@@ -809,7 +809,7 @@ const CH4_POOL = [
   "answerIndex": 0,
   "explanation": "<b>✅ الجواب الصحيح: \\(5,\\ 20,\\ 80\\)</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step\">\\(a(r-1)=15\\) و \\(a(r^2-1)=75\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step\"><span class=\"sol-lbl\">بالقسمة</span><div class=\"m\">\\(r+1=5\\)</div></div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step\">\\(r=4\\) (و\\(r=1\\) مرفوض)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(a=5\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(5,20,80\\)</div></div>",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#gprob",
+   "url": "chapters/chapter-4-lesson.html#gprob", "page": 75,
    "label": "مسائل على المتتالية الهندسية"
   }
  },
@@ -827,7 +827,7 @@ const CH4_POOL = [
   "answerIndex": 0,
   "explanation": "<b>✅ الجواب الصحيح: 384</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step m\">\\(ar^4+2ar^5=10ar^3\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(r(1+2r)=10\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(r=2\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(ar^8=1536\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(a=\\frac{1536}{256}=6\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(a_7=6\\times2^6=384\\)</div></div>",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#gprob",
+   "url": "chapters/chapter-4-lesson.html#gprob", "page": 75,
    "label": "مسائل على المتتالية الهندسية"
   }
  },
@@ -845,7 +845,7 @@ const CH4_POOL = [
   "answerIndex": 0,
   "explanation": "<b>✅ الجواب الصحيح: \\(a=2,\\ r=3\\)</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step m\">\\(a(1+r^2)=20\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(ar^2(1+r^2)=5a^2r^2\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(1+r^2=5a\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(a\\cdot5a=20\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step\">\\(a=2\\) (موجبة)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(r=3\\)</div></div>",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#gprob",
+   "url": "chapters/chapter-4-lesson.html#gprob", "page": 85,
    "label": "مسائل على المتتالية الهندسية"
   }
  },
@@ -863,7 +863,7 @@ const CH4_POOL = [
   "answerIndex": 0,
   "explanation": "<b>✅ الجواب الصحيح: \\(20,\\ 10,\\ 5\\)</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step m\">\\(3a=-33\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(a=-11\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step\"><span class=\"sol-lbl\">الهندسية</span><div class=\"m\">\\(10-r,\\ 10,\\ 15+r\\)</div></div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(100=(10-r)(15+r)\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step\">\\(r=-10\\) أو \\(r=5\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step\">المتناقصة</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(r=-10\\): \\(20,\\ 10,\\ 5\\)</div></div>",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#gprob",
+   "url": "chapters/chapter-4-lesson.html#gprob", "page": 78,
    "label": "مسائل على المتتالية الهندسية"
   }
  },
@@ -881,7 +881,7 @@ const CH4_POOL = [
   "answerIndex": 0,
   "explanation": "<b>✅ الجواب الصحيح: 6</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step m\">\\(\\frac{ar^6}{8}=ar^3\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(r^3=8\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(r=2\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(ar^5=192\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(a=\\frac{192}{32}=6\\)</div></div>",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#gprob",
+   "url": "chapters/chapter-4-lesson.html#gprob", "page": 86,
    "label": "مسائل على المتتالية الهندسية"
   }
  },
@@ -899,7 +899,7 @@ const CH4_POOL = [
   "answerIndex": 0,
   "explanation": "<b>✅ الجواب الصحيح: \\(10,\\ 20,\\ 40\\)</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step m\">\\(a+ar+ar^2=70\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step\"><span class=\"sol-lbl\">وسط حسابي</span><div class=\"m\">\\(5ar=\\frac{4a+4ar^2}{2}\\)</div></div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(2r^2-5r+2=0\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step\">\\(r=2\\) أو \\(\\frac12\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(r=2\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step\">\\(a=10\\): \\(10,20,40\\) (أو بالعكس \\(40,20,10\\))</div></div>",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#gprob",
+   "url": "chapters/chapter-4-lesson.html#gprob", "page": 78,
    "label": "مسائل على المتتالية الهندسية"
   }
  }

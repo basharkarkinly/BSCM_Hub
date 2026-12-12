@@ -8,7 +8,7 @@ const CH14_POOL = [
   "answer": false,
   "explanation": "خطأ — هاي تحديات البيئة الاجتماعية. الفيزيائية = الطقس والمناخ.",
   "ref": {
-   "url": "chapters/chapter-14-lesson.html#challenges",
+   "url": "chapters/chapter-14-lesson.html#challenges", "page": 257,
    "label": "التحديات اللي بتواجه المدير الأجنبي"
   }
  },
@@ -19,7 +19,7 @@ const CH14_POOL = [
   "answer": true,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-14-lesson.html#traits",
+   "url": "chapters/chapter-14-lesson.html#traits", "page": 253,
    "label": "الخصائص المطلوبة بالمدير الدولي"
   }
  },
@@ -30,7 +30,7 @@ const CH14_POOL = [
   "answer": false,
   "explanation": "خطأ — بتختلف (بدلات تأمين، علاوات، تكلفة معيشة…).",
   "ref": {
-   "url": "chapters/chapter-14-lesson.html#rewards",
+   "url": "chapters/chapter-14-lesson.html#rewards", "page": 260,
    "label": "المكافآت المالية والتكيف الثقافي"
   }
  },
@@ -47,7 +47,7 @@ const CH14_POOL = [
   "answerIndex": 3,
   "explanation": "الأهمية من اتساع (مو قلة) الرقعة واختلاف (مو تشابه) الأنظمة ومخاطر الاستثمار والتنوع الثقافي.",
   "ref": {
-   "url": "chapters/chapter-14-lesson.html#importance",
+   "url": "chapters/chapter-14-lesson.html#importance", "page": 252,
    "label": "مفهوم وأهمية إدارة الموارد البشرية الدولية"
   }
  },
@@ -64,7 +64,7 @@ const CH14_POOL = [
   "answerIndex": 2,
   "explanation": "الخيارات التانية مزايا مدير البلد الأم.",
   "ref": {
-   "url": "chapters/chapter-14-lesson.html#sources",
+   "url": "chapters/chapter-14-lesson.html#sources", "page": 254,
    "label": "مصادر الحصول على المديرين الدوليين"
   }
  },
@@ -81,7 +81,7 @@ const CH14_POOL = [
   "answerIndex": 3,
   "explanation": "التلاتة من وظائف HR بالشركات العالمية.",
   "ref": {
-   "url": "chapters/chapter-14-lesson.html#duties",
+   "url": "chapters/chapter-14-lesson.html#duties", "page": 269,
    "label": "واجبات إدارة الموارد البشرية بالشركة الدولية"
   }
  },
@@ -98,7 +98,7 @@ const CH14_POOL = [
   "answerIndex": 1,
   "explanation": "سهولة الاتصال لأن الطرفين من خلفية ثقافية واحدة. الباقي مزايا مدير البلد المضيف.",
   "ref": {
-   "url": "chapters/chapter-14-lesson.html#sources",
+   "url": "chapters/chapter-14-lesson.html#sources", "page": 254,
    "label": "مصادر الحصول على المديرين الدوليين"
   }
  },
@@ -109,7 +109,7 @@ const CH14_POOL = [
   "answer": true,
   "explanation": "صح — لهيك القدرة على التكيف الثقافي عامل رئيسي عند الاختيار.",
   "ref": {
-   "url": "chapters/chapter-14-lesson.html#rewards",
+   "url": "chapters/chapter-14-lesson.html#rewards", "page": 262,
    "label": "المكافآت المالية والتكيف الثقافي"
   }
  },
@@ -126,7 +126,7 @@ const CH14_POOL = [
   "answerIndex": 3,
   "explanation": "التلاتة أغراض بالمقرر.",
   "ref": {
-   "url": "chapters/chapter-14-lesson.html#rewards",
+   "url": "chapters/chapter-14-lesson.html#rewards", "page": 261,
    "label": "المكافآت المالية والتكيف الثقافي"
   }
  },
@@ -143,7 +143,7 @@ const CH14_POOL = [
   "answerIndex": 1,
   "explanation": "الفيزيائية = الطقس والمناخ.",
   "ref": {
-   "url": "chapters/chapter-14-lesson.html#challenges",
+   "url": "chapters/chapter-14-lesson.html#challenges", "page": 258,
    "label": "التحديات اللي بتواجه المدير الأجنبي"
   }
  },
@@ -160,7 +160,7 @@ const CH14_POOL = [
   "answerIndex": 3,
   "explanation": "أهم تلات نواحي حسب المقرر.",
   "ref": {
-   "url": "chapters/chapter-14-lesson.html#rewards",
+   "url": "chapters/chapter-14-lesson.html#rewards", "page": 262,
    "label": "المكافآت المالية والتكيف الثقافي"
   }
  }

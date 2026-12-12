@@ -8,7 +8,7 @@ const CH11_POOL = [
   "answer": true,
   "explanation": "صح — تعريف أرمسترونغ وفارون.",
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#eval",
+   "url": "chapters/chapter-11-lesson.html#eval", "page": 202,
    "label": "تقييم الوظائف وأغراضه"
   }
  },
@@ -19,7 +19,7 @@ const CH11_POOL = [
   "answer": false,
   "explanation": "خطأ — هاد التعويض المباشر. غير المباشر بصورة خدمات (إجازات، تأمين، سكن…).",
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#comp",
+   "url": "chapters/chapter-11-lesson.html#comp", "page": 200,
    "label": "التعويضات والمزايا"
   }
  },
@@ -30,7 +30,7 @@ const CH11_POOL = [
   "answer": true,
   "explanation": "صح — من أغراض تقييم الوظائف.",
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#eval",
+   "url": "chapters/chapter-11-lesson.html#eval", "page": 202,
    "label": "تقييم الوظائف وأغراضه"
   }
  },
@@ -47,7 +47,7 @@ const CH11_POOL = [
   "answerIndex": 3,
   "explanation": "تقييم الوظائف للوظيفة مو لشاغلها، وتحديد أجر كل شاغل مو من خطوات الإدارة.",
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#steps",
+   "url": "chapters/chapter-11-lesson.html#steps", "page": 204,
    "label": "دور الإدارة وخطوات تقويم الوظيفة"
   }
  },
@@ -64,7 +64,7 @@ const CH11_POOL = [
   "answerIndex": 0,
   "explanation": "الخيار التاني تعريف التعويضات عمومًا، والتالت مفهوم التعويضات المباشرة.",
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#comp",
+   "url": "chapters/chapter-11-lesson.html#comp", "page": 201,
    "label": "التعويضات والمزايا"
   }
  },
@@ -81,7 +81,7 @@ const CH11_POOL = [
   "answerIndex": 1,
   "explanation": "بيتوسّع مع الانتعاش (مو الانكماش)، وصاحبه بيأثر على ربحية الشركة.",
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#salaries",
+   "url": "chapters/chapter-11-lesson.html#salaries", "page": 213,
    "label": "الرواتب"
   }
  },
@@ -92,7 +92,7 @@ const CH11_POOL = [
   "answer": false,
   "explanation": "خطأ — التقييم وسيلة لوضع هيكل الأجور، مو لتقييم أداء الشاغلين.",
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#eval",
+   "url": "chapters/chapter-11-lesson.html#eval", "page": 202,
    "label": "تقييم الوظائف وأغراضه"
   }
  },
@@ -109,7 +109,7 @@ const CH11_POOL = [
   "answerIndex": 0,
   "explanation": "طريقة المراتب: غير كمية، بتخضع للتقييم الشخصي، وبتثير خلافات بالشركات الكبيرة.",
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#methods",
+   "url": "chapters/chapter-11-lesson.html#methods", "page": 204,
    "label": "طرق تقييم الوظائف"
   }
  },
@@ -126,7 +126,7 @@ const CH11_POOL = [
   "answerIndex": 1,
   "explanation": "طريقة النقاط الأكثر استخدامًا. التدرج والمراتب غير كمية.",
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#methods",
+   "url": "chapters/chapter-11-lesson.html#methods", "page": 206,
    "label": "طرق تقييم الوظائف"
   }
  },
@@ -143,7 +143,7 @@ const CH11_POOL = [
   "answerIndex": 1,
   "explanation": "النطاق الزمني لحرية التصرف: الأجر بيتعادل مع الفترة اللي بيتصرف فيها الشاغل بدون مراجعة.",
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#methods",
+   "url": "chapters/chapter-11-lesson.html#methods", "page": 206,
    "label": "طرق تقييم الوظائف"
   }
  },
@@ -154,7 +154,7 @@ const CH11_POOL = [
   "answer": true,
   "explanation": "صح — وهون الفرق عن التعويضات اللي بتشمل كل المكافآت مقابل الإنجاز.",
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#comp",
+   "url": "chapters/chapter-11-lesson.html#comp", "page": 201,
    "label": "التعويضات والمزايا"
   }
  }

@@ -8,7 +8,7 @@ const CH12_POOL = [
   "answer": true,
   "explanation": "صح — أول هدف من أهداف الصحة والسلامة المهنية.",
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#goals",
+   "url": "chapters/chapter-12-lesson.html#goals", "page": 220,
    "label": "أهداف ومقومات الصحة والسلامة المهنية"
   }
  },
@@ -19,7 +19,7 @@ const CH12_POOL = [
   "answer": false,
   "explanation": "خطأ — هاي مهمة الخدمات الصحية الجسمية.",
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#health",
+   "url": "chapters/chapter-12-lesson.html#health", "page": 222,
    "label": "برامج الخدمات الصحية: الجسمية والنفسية"
   }
  },
@@ -30,7 +30,7 @@ const CH12_POOL = [
   "answer": false,
   "explanation": "خطأ — كمان للآلات والمعدات والأبنية.",
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#accidents",
+   "url": "chapters/chapter-12-lesson.html#accidents", "page": 224,
    "label": "الحوادث الصناعية: أسبابها وخطورتها والتنبؤ بها"
   }
  },
@@ -41,7 +41,7 @@ const CH12_POOL = [
   "answer": true,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#accidents",
+   "url": "chapters/chapter-12-lesson.html#accidents", "page": 225,
    "label": "الحوادث الصناعية: أسبابها وخطورتها والتنبؤ بها"
   }
  },
@@ -52,7 +52,7 @@ const CH12_POOL = [
   "answer": false,
   "explanation": "خطأ حسب مفتاح المقرر — هاد تعريف الأمن الصناعي.",
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#concept",
+   "url": "chapters/chapter-12-lesson.html#concept", "page": 220,
    "label": "مفهوم الصحة والسلامة المهنية والأمن الصناعي"
   }
  },
@@ -69,7 +69,7 @@ const CH12_POOL = [
   "answerIndex": 0,
   "explanation": "بالدرجة الأساسية القلق والتوتر، إلى جانب الظروف الاجتماعية.",
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#health",
+   "url": "chapters/chapter-12-lesson.html#health", "page": 223,
    "label": "برامج الخدمات الصحية: الجسمية والنفسية"
   }
  },
@@ -86,7 +86,7 @@ const CH12_POOL = [
   "answerIndex": 2,
   "explanation": "الأول والتاني من العاملين، والرابع من العمل نفسه.",
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#accidents",
+   "url": "chapters/chapter-12-lesson.html#accidents", "page": 224,
    "label": "الحوادث الصناعية: أسبابها وخطورتها والتنبؤ بها"
   }
  },
@@ -97,7 +97,7 @@ const CH12_POOL = [
   "answer": false,
   "explanation": "خطأ — حسب المقرر الأعمال اليدوية حوادثها أقل من الميكانيكية.",
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#accidents",
+   "url": "chapters/chapter-12-lesson.html#accidents", "page": 224,
    "label": "الحوادث الصناعية: أسبابها وخطورتها والتنبؤ بها"
   }
  },
@@ -114,7 +114,7 @@ const CH12_POOL = [
   "answerIndex": 1,
   "explanation": "الشخص الإداري الإضافي بيكون بالمنظمة الصغيرة.",
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#program",
+   "url": "chapters/chapter-12-lesson.html#program", "page": 226,
    "label": "عناصر برنامج الأمن الصناعي وتحليل الحوادث"
   }
  },
@@ -131,7 +131,7 @@ const CH12_POOL = [
   "answerIndex": 3,
   "explanation": "العناصر: دعم الإدارة العليا، تحديد المسؤولية، هندسة العمل، التعليم والتدريب، توثيق الحوادث.",
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#program",
+   "url": "chapters/chapter-12-lesson.html#program", "page": 227,
    "label": "عناصر برنامج الأمن الصناعي وتحليل الحوادث"
   }
  },
@@ -142,7 +142,7 @@ const CH12_POOL = [
   "answer": true,
   "explanation": "صح — تعريف المقرر.",
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#concept",
+   "url": "chapters/chapter-12-lesson.html#concept", "page": 221,
    "label": "مفهوم الصحة والسلامة المهنية والأمن الصناعي"
   }
  }

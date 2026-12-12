@@ -7,7 +7,7 @@ const CH8_POOL = [
   "answer": false,
   "explanation": "ما بيشترط يكون منحنيا العرض والطلب متناظرين، لأنو لكل منهما خصائصو.",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#producer-surplus",
+   "url": "chapters/chapter-8-lesson.html#producer-surplus", "page": 190,
    "label": "فائض المنتج"
   }
  },
@@ -18,7 +18,7 @@ const CH8_POOL = [
   "answer": false,
   "explanation": "هيك اسمو <b>ادخار</b> مو فائض. الفائض بيتحقق لما يشتري المستهلك بسعر أقل مما هو مستعد يدفع.",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#consumer-surplus",
+   "url": "chapters/chapter-8-lesson.html#consumer-surplus", "page": 186,
    "label": "فائض المستهلك"
   }
  },
@@ -29,7 +29,7 @@ const CH8_POOL = [
   "answer": true,
   "explanation": "الضريبة بتشوّه السعر وبتخلّي الإنتاج والاستهلاك أقل جذباً.",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#tax-welfare",
+   "url": "chapters/chapter-8-lesson.html#tax-welfare", "page": 191,
    "label": "تطبيق: ضريبة البنزين والخسارة الاجتماعية"
   }
  },
@@ -40,7 +40,7 @@ const CH8_POOL = [
   "answer": false,
   "explanation": "العبارة بتهمل <b>الخسارة الاجتماعية</b>: الإنتاج بيتراجع، فالعائدات أقل من مجموع الخسائر.",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#tax-welfare",
+   "url": "chapters/chapter-8-lesson.html#tax-welfare", "page": 190,
    "label": "تطبيق: ضريبة البنزين والخسارة الاجتماعية"
   }
  },
@@ -51,7 +51,7 @@ const CH8_POOL = [
   "answer": true,
   "explanation": "منحنى العرض هو منحنى تكلفة حدية، والفائض = الفرق بين أقل سعر بتقبلو المنشأة والسعر اللي بتقبضو.",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#producer-surplus",
+   "url": "chapters/chapter-8-lesson.html#producer-surplus", "page": 189,
    "label": "فائض المنتج"
   }
  },
@@ -62,7 +62,7 @@ const CH8_POOL = [
   "answer": false,
   "explanation": "<b>أقصى</b> مبلغ.",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#mwtp",
+   "url": "chapters/chapter-8-lesson.html#mwtp", "page": 182,
    "label": "الرغبة الحدية بالدفع"
   }
  },
@@ -73,7 +73,7 @@ const CH8_POOL = [
   "answer": false,
   "explanation": "بين منحنى <b>الطلب</b> وخط السعر؛ ما إلو علاقة بالعرض.",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#consumer-surplus",
+   "url": "chapters/chapter-8-lesson.html#consumer-surplus", "page": 186,
    "label": "فائض المستهلك"
   }
  },
@@ -84,7 +84,7 @@ const CH8_POOL = [
   "answer": true,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#producer-surplus",
+   "url": "chapters/chapter-8-lesson.html#producer-surplus", "page": 189,
    "label": "فائض المنتج"
   }
  },
@@ -101,7 +101,7 @@ const CH8_POOL = [
   "answerIndex": 0,
   "explanation": "مرونات ضعيفة ← الكمية بتتراجع شوي ← مثلث الخسارة أصغر.",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#tax-welfare",
+   "url": "chapters/chapter-8-lesson.html#tax-welfare", "page": 191,
    "label": "تطبيق: ضريبة البنزين والخسارة الاجتماعية"
   }
  },
@@ -112,7 +112,7 @@ const CH8_POOL = [
   "answer": false,
   "explanation": "عن إنتاج <b>أكثر أو أقل</b> مما يجب.",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#tax-welfare",
+   "url": "chapters/chapter-8-lesson.html#tax-welfare", "page": 191,
    "label": "تطبيق: ضريبة البنزين والخسارة الاجتماعية"
   }
  },
@@ -123,7 +123,7 @@ const CH8_POOL = [
   "answer": true,
   "explanation": "تسميتين لمسمّى واحد.",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#mwtp",
+   "url": "chapters/chapter-8-lesson.html#mwtp", "page": 185,
    "label": "الرغبة الحدية بالدفع"
   }
  },
@@ -134,7 +134,7 @@ const CH8_POOL = [
   "answer": false,
   "explanation": "انخفاض السعر بيقلّل فائض المنتج (وبيزيد فائض المستهلك).",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#cs-change",
+   "url": "chapters/chapter-8-lesson.html#cs-change", "page": 194,
    "label": "تغيّر فائض المستهلك مع السعر"
   }
  },
@@ -151,7 +151,7 @@ const CH8_POOL = [
   "answerIndex": 0,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#mwtp",
+   "url": "chapters/chapter-8-lesson.html#mwtp", "page": 182,
    "label": "الرغبة الحدية بالدفع"
   }
  },
@@ -162,7 +162,7 @@ const CH8_POOL = [
   "answer": true,
   "explanation": "قانون تناقص الرغبة الحدية بالدفع.",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#mwtp",
+   "url": "chapters/chapter-8-lesson.html#mwtp", "page": 184,
    "label": "الرغبة الحدية بالدفع"
   }
  },
@@ -173,7 +173,7 @@ const CH8_POOL = [
   "answer": false,
   "explanation": "بيعتمد كمان على <b>الكمية اللي بيملكها</b> لحظة التفكير بالشراء.",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#mwtp",
+   "url": "chapters/chapter-8-lesson.html#mwtp", "page": 183,
    "label": "الرغبة الحدية بالدفع"
   }
  },
@@ -190,7 +190,7 @@ const CH8_POOL = [
   "answerIndex": 0,
   "explanation": "بيشتري طالما الرغبة ≥ السعر؛ الخامس رغبتو 20 أقل من 30.",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#mwtp",
+   "url": "chapters/chapter-8-lesson.html#mwtp", "page": 183,
    "label": "الرغبة الحدية بالدفع"
   }
  },
@@ -207,7 +207,7 @@ const CH8_POOL = [
   "answerIndex": 0,
   "explanation": "<bdi dir=\"ltr\">30 + 20 + 10 + 0 = 60</bdi>.",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#consumer-surplus",
+   "url": "chapters/chapter-8-lesson.html#consumer-surplus", "page": 188,
    "label": "فائض المستهلك"
   }
  },
@@ -224,7 +224,7 @@ const CH8_POOL = [
   "answerIndex": 0,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#mwtp",
+   "url": "chapters/chapter-8-lesson.html#mwtp", "page": 185,
    "label": "الرغبة الحدية بالدفع"
   }
  },
@@ -235,7 +235,7 @@ const CH8_POOL = [
   "answer": true,
   "explanation": "المساحة بين السعر ومنحنى الطلب.",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#consumer-surplus",
+   "url": "chapters/chapter-8-lesson.html#consumer-surplus", "page": 186,
    "label": "فائض المستهلك"
   }
  },
@@ -246,7 +246,7 @@ const CH8_POOL = [
   "answer": false,
   "explanation": "إلو <b>عدة أنواع</b> و<b>صعب قياسو</b> عالواقع، فالدراسات بتلجأ لمقاييس قريبة منو.",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#consumer-surplus",
+   "url": "chapters/chapter-8-lesson.html#consumer-surplus", "page": 186,
    "label": "فائض المستهلك"
   }
  },
@@ -263,7 +263,7 @@ const CH8_POOL = [
   "answerIndex": 0,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#cs-change",
+   "url": "chapters/chapter-8-lesson.html#cs-change", "page": 187,
    "label": "تغيّر فائض المستهلك مع السعر"
   }
  },
@@ -280,7 +280,7 @@ const CH8_POOL = [
   "answerIndex": 0,
   "explanation": "<bdi dir=\"ltr\">20 + 10 + 0 = 30</bdi> ألف.",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#producer-surplus",
+   "url": "chapters/chapter-8-lesson.html#producer-surplus", "page": 188,
    "label": "فائض المنتج"
   }
  },
@@ -291,7 +291,7 @@ const CH8_POOL = [
   "answer": true,
   "explanation": "وعند تساويهم بتوصل لنقطة التعادل.",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#producer-surplus",
+   "url": "chapters/chapter-8-lesson.html#producer-surplus", "page": 188,
    "label": "فائض المنتج"
   }
  },
@@ -302,7 +302,7 @@ const CH8_POOL = [
   "answer": true,
   "explanation": "والثابتة بتطلع من الحساب لما منهتم بالتغيّر.",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#producer-surplus",
+   "url": "chapters/chapter-8-lesson.html#producer-surplus", "page": 189,
    "label": "فائض المنتج"
   }
  },
@@ -319,7 +319,7 @@ const CH8_POOL = [
   "answerIndex": 0,
   "explanation": "<bdi dir=\"ltr\">20 × 16,000 = 320</bdi> مليون/شهر.",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#tax-welfare",
+   "url": "chapters/chapter-8-lesson.html#tax-welfare", "page": 190,
    "label": "تطبيق: ضريبة البنزين والخسارة الاجتماعية"
   }
  },
@@ -336,7 +336,7 @@ const CH8_POOL = [
   "answerIndex": 0,
   "explanation": "<bdi dir=\"ltr\">180 + 180 − 320 = 40</bdi>.",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#tax-welfare",
+   "url": "chapters/chapter-8-lesson.html#tax-welfare", "page": 191,
    "label": "تطبيق: ضريبة البنزين والخسارة الاجتماعية"
   }
  },
@@ -353,7 +353,7 @@ const CH8_POOL = [
   "answerIndex": 0,
   "explanation": "Excess burden وallocative inefficiency.",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#tax-welfare",
+   "url": "chapters/chapter-8-lesson.html#tax-welfare", "page": 191,
    "label": "تطبيق: ضريبة البنزين والخسارة الاجتماعية"
   }
  },
@@ -364,7 +364,7 @@ const CH8_POOL = [
   "answer": false,
   "explanation": "<b>أقل</b> بالضرورة، والفرق هو الخسارة الاجتماعية.",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#tax-welfare",
+   "url": "chapters/chapter-8-lesson.html#tax-welfare", "page": 190,
    "label": "تطبيق: ضريبة البنزين والخسارة الاجتماعية"
   }
  },
@@ -375,7 +375,7 @@ const CH8_POOL = [
   "answer": false,
   "explanation": "لازم النفع <b>يفوق</b> الليرة ليغطي الخسارة الاجتماعية.",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#why-tax",
+   "url": "chapters/chapter-8-lesson.html#why-tax", "page": 192,
    "label": "ليش منفرض الضرائب؟"
   }
  },
@@ -386,7 +386,7 @@ const CH8_POOL = [
   "answer": true,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#welfare",
+   "url": "chapters/chapter-8-lesson.html#welfare", "page": 181,
    "label": "ليش منقيس المكاسب والخسائر نقدياً؟"
   }
  }

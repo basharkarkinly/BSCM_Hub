@@ -7,7 +7,7 @@ const CH10_POOL = [
   "answer": false,
   "explanation": "المنتج <b>غير متجانس</b> (ماركات).",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#conditions",
+   "url": "chapters/chapter-10-lesson.html#conditions", "page": 244,
    "label": "شروط المنافسة التامة"
   }
  },
@@ -18,7 +18,7 @@ const CH10_POOL = [
   "answer": false,
   "explanation": "السيارات غير متجانسة وسوقها مو منافسة تامة.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#conditions",
+   "url": "chapters/chapter-10-lesson.html#conditions", "page": 244,
    "label": "شروط المنافسة التامة"
   }
  },
@@ -29,7 +29,7 @@ const CH10_POOL = [
   "answer": true,
   "explanation": "ما في منشآت جديدة تدخل وتنزّل السعر.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#stage2",
+   "url": "chapters/chapter-10-lesson.html#stage2", "page": 244,
    "label": "حرية الدخول والخروج"
   }
  },
@@ -40,7 +40,7 @@ const CH10_POOL = [
   "answer": false,
   "explanation": "إذا المنافسة تامة <b>لازم</b> المنتج يكون متجانس.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#conditions",
+   "url": "chapters/chapter-10-lesson.html#conditions", "page": 244,
    "label": "شروط المنافسة التامة"
   }
  },
@@ -51,7 +51,7 @@ const CH10_POOL = [
   "answer": false,
   "explanation": "بتواجه خط <b>أفقي</b> عند سعر السوق.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#firm-demand",
+   "url": "chapters/chapter-10-lesson.html#firm-demand", "page": 244,
    "label": "منحنى الطلب الذي تواجهه المنشأة"
   }
  },
@@ -62,7 +62,7 @@ const CH10_POOL = [
   "answer": false,
   "explanation": "العبرة بحصص سوق ضئيلة بحيث المنشأة <b>صغيرة</b> لدرجة ما بتأثّر عالسعر.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#conditions",
+   "url": "chapters/chapter-10-lesson.html#conditions", "page": 244,
    "label": "شروط المنافسة التامة"
   }
  },
@@ -73,7 +73,7 @@ const CH10_POOL = [
   "answer": true,
   "explanation": "المنتج غير متجانس.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#conditions",
+   "url": "chapters/chapter-10-lesson.html#conditions", "page": 244,
    "label": "شروط المنافسة التامة"
   }
  },
@@ -84,7 +84,7 @@ const CH10_POOL = [
   "answer": true,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#conditions",
+   "url": "chapters/chapter-10-lesson.html#conditions", "page": 244,
    "label": "شروط المنافسة التامة"
   }
  },
@@ -95,7 +95,7 @@ const CH10_POOL = [
   "answer": false,
   "explanation": "منحنى طلب <b>المنشأة</b> هو الأفقي؛ طلب السوق هابط.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#firm-demand",
+   "url": "chapters/chapter-10-lesson.html#firm-demand", "page": 244,
    "label": "منحنى الطلب الذي تواجهه المنشأة"
   }
  },
@@ -106,7 +106,7 @@ const CH10_POOL = [
   "answer": true,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#conditions",
+   "url": "chapters/chapter-10-lesson.html#conditions", "page": 232,
    "label": "شروط المنافسة التامة"
   }
  },
@@ -117,7 +117,7 @@ const CH10_POOL = [
   "answer": false,
   "explanation": "المنشأة <b>متلقية</b> للسعر.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#firm-demand",
+   "url": "chapters/chapter-10-lesson.html#firm-demand", "page": 230,
    "label": "منحنى الطلب الذي تواجهه المنشأة"
   }
  },
@@ -128,7 +128,7 @@ const CH10_POOL = [
   "answer": true,
   "explanation": "ضمن إمكانياتها: الطريقة التالتة للنظر لمنحنى الطلب الأفقي.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#firm-demand",
+   "url": "chapters/chapter-10-lesson.html#firm-demand", "page": 234,
    "label": "منحنى الطلب الذي تواجهه المنشأة"
   }
  },
@@ -139,7 +139,7 @@ const CH10_POOL = [
   "answer": true,
   "explanation": "كل وحدة إضافية بتنباع بنفس السعر.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#firm-demand",
+   "url": "chapters/chapter-10-lesson.html#firm-demand", "page": 239,
    "label": "منحنى الطلب الذي تواجهه المنشأة"
   }
  },
@@ -150,7 +150,7 @@ const CH10_POOL = [
   "answer": true,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#output",
+   "url": "chapters/chapter-10-lesson.html#output", "page": 235,
    "label": "قرار الإنتاج: السعر = التكلفة الحدية"
   }
  },
@@ -167,7 +167,7 @@ const CH10_POOL = [
   "answerIndex": 3,
   "explanation": "خط أفقي.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#firm-demand",
+   "url": "chapters/chapter-10-lesson.html#firm-demand", "page": 234,
    "label": "منحنى الطلب الذي تواجهه المنشأة"
   }
  },
@@ -184,7 +184,7 @@ const CH10_POOL = [
   "answerIndex": 3,
   "explanation": "تلات شروط ناقصة.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#conditions",
+   "url": "chapters/chapter-10-lesson.html#conditions", "page": 232,
    "label": "شروط المنافسة التامة"
   }
  },
@@ -201,7 +201,7 @@ const CH10_POOL = [
   "answerIndex": 3,
   "explanation": "الجواب المعتمد «غير ذلك» = <b>تجانس المنتج</b>: أي منشأة بترفع سعرها فوق السوق بتخسر كل زباينها لأنو المنتج متطابق.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#firm-demand",
+   "url": "chapters/chapter-10-lesson.html#firm-demand", "page": 250,
    "label": "منحنى الطلب الذي تواجهه المنشأة"
   }
  },
@@ -218,7 +218,7 @@ const CH10_POOL = [
   "answerIndex": 0,
   "explanation": "الجمع الأفقي لمنحنيات العرض (MC): <bdi dir=\"ltr\">S = ΣMC</bdi>. جمع الأسعار عديم المعنى.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#supply",
+   "url": "chapters/chapter-10-lesson.html#supply", "page": 237,
    "label": "منحنى عرض المنشأة وعرض السوق"
   }
  },
@@ -229,7 +229,7 @@ const CH10_POOL = [
   "answer": true,
   "explanation": "تعويض رائد الأعمال العادي.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#stage2",
+   "url": "chapters/chapter-10-lesson.html#stage2", "page": 243,
    "label": "حرية الدخول والخروج"
   }
  },
@@ -246,7 +246,7 @@ const CH10_POOL = [
   "answerIndex": 2,
   "explanation": "<bdi dir=\"ltr\">P = MC</bdi>.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#output",
+   "url": "chapters/chapter-10-lesson.html#output", "page": 235,
    "label": "قرار الإنتاج: السعر = التكلفة الحدية"
   }
  },
@@ -263,7 +263,7 @@ const CH10_POOL = [
   "answerIndex": 0,
   "explanation": "السعر فوق تكلفة الوحدة.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#profit-cases",
+   "url": "chapters/chapter-10-lesson.html#profit-cases", "page": 241,
    "label": "الربح والخسارة على الأمد القصير"
   }
  },
@@ -280,7 +280,7 @@ const CH10_POOL = [
   "answerIndex": 2,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#firm-demand",
+   "url": "chapters/chapter-10-lesson.html#firm-demand", "page": 234,
    "label": "منحنى الطلب الذي تواجهه المنشأة"
   }
  },
@@ -297,7 +297,7 @@ const CH10_POOL = [
   "answerIndex": 3,
   "explanation": "حسب موقع AC من السعر.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#profit-cases",
+   "url": "chapters/chapter-10-lesson.html#profit-cases", "page": 241,
    "label": "الربح والخسارة على الأمد القصير"
   }
  },
@@ -308,7 +308,7 @@ const CH10_POOL = [
   "answer": true,
   "explanation": "«المعجزة» اللي بتتحدث عنها النظرية.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#idea",
+   "url": "chapters/chapter-10-lesson.html#idea", "page": 231,
    "label": "فكرة المنافسة بالاقتصاد"
   }
  },
@@ -319,7 +319,7 @@ const CH10_POOL = [
   "answer": false,
   "explanation": "يعني إنو المنشأة <b>بتستعيد</b> تكاليف الدخول لما تطلع (بتبيع الأراضي والمعدات).",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#conditions",
+   "url": "chapters/chapter-10-lesson.html#conditions", "page": 233,
    "label": "شروط المنافسة التامة"
   }
  },
@@ -330,7 +330,7 @@ const CH10_POOL = [
   "answer": false,
   "explanation": "ما في أسرار للمهنة والكل عندو نفس المعلومات.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#conditions",
+   "url": "chapters/chapter-10-lesson.html#conditions", "page": 233,
    "label": "شروط المنافسة التامة"
   }
  },
@@ -347,7 +347,7 @@ const CH10_POOL = [
   "answerIndex": 0,
   "explanation": "نفس القدرة عالوصول للمدخلات بنفس الأسعار.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#conditions",
+   "url": "chapters/chapter-10-lesson.html#conditions", "page": 233,
    "label": "شروط المنافسة التامة"
   }
  },
@@ -358,7 +358,7 @@ const CH10_POOL = [
   "answer": false,
   "explanation": "خطأ لأنو بيوحي إنها بتسعّر، وهي <b>متلقية</b> للسعر. الصح: بتختار الناتج اللي فيه MC = سعر السوق.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#output",
+   "url": "chapters/chapter-10-lesson.html#output", "page": 235,
    "label": "قرار الإنتاج: السعر = التكلفة الحدية"
   }
  },
@@ -369,7 +369,7 @@ const CH10_POOL = [
   "answer": false,
   "explanation": "ما في حاجة ولا حافز لهالشي، والمنتجين ممكن يكونوا أصدقاء.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#output",
+   "url": "chapters/chapter-10-lesson.html#output", "page": 235,
    "label": "قرار الإنتاج: السعر = التكلفة الحدية"
   }
  },
@@ -386,7 +386,7 @@ const CH10_POOL = [
   "answerIndex": 0,
   "explanation": "وبتوقف عند P = MC.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#output",
+   "url": "chapters/chapter-10-lesson.html#output", "page": 234,
    "label": "قرار الإنتاج: السعر = التكلفة الحدية"
   }
  },
@@ -403,7 +403,7 @@ const CH10_POOL = [
   "answerIndex": 0,
   "explanation": "عند كل سعر بتختار الكمية اللي فيها P = MC.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#supply",
+   "url": "chapters/chapter-10-lesson.html#supply", "page": 236,
    "label": "منحنى عرض المنشأة وعرض السوق"
   }
  },
@@ -420,7 +420,7 @@ const CH10_POOL = [
   "answerIndex": 0,
   "explanation": "<bdi dir=\"ltr\">Q = N·q = 50 × 4 = 200</bdi>.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#supply",
+   "url": "chapters/chapter-10-lesson.html#supply", "page": 240,
    "label": "منحنى عرض المنشأة وعرض السوق"
   }
  },
@@ -437,7 +437,7 @@ const CH10_POOL = [
   "answerIndex": 0,
   "explanation": "وبالتوازن التنافسي P = MC، والطلب = MWTP.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#stage1",
+   "url": "chapters/chapter-10-lesson.html#stage1", "page": 238,
    "label": "التوازن بدون دخول وخروج والأمثلية الاجتماعية"
   }
  },
@@ -448,7 +448,7 @@ const CH10_POOL = [
   "answer": true,
   "explanation": "الطلب من تفضيلات المستهلكين، وMC من التكنولوجيا وأسعار المدخلات المتاحة للكل.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#stage1",
+   "url": "chapters/chapter-10-lesson.html#stage1", "page": 237,
    "label": "التوازن بدون دخول وخروج والأمثلية الاجتماعية"
   }
  },
@@ -459,7 +459,7 @@ const CH10_POOL = [
   "answer": false,
   "explanation": "كل واحد بيسعى لمصلحتو الذاتية بس، والأمثلية بتتحقق بدون قصد.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#stage1",
+   "url": "chapters/chapter-10-lesson.html#stage1", "page": 238,
    "label": "التوازن بدون دخول وخروج والأمثلية الاجتماعية"
   }
  },
@@ -476,7 +476,7 @@ const CH10_POOL = [
   "answerIndex": 0,
   "explanation": "تكلفة الوحدة أعلى من سعرها.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#profit-cases",
+   "url": "chapters/chapter-10-lesson.html#profit-cases", "page": 241,
    "label": "الربح والخسارة على الأمد القصير"
   }
  },
@@ -493,7 +493,7 @@ const CH10_POOL = [
   "answerIndex": 0,
   "explanation": "ربح عادي فقط.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#profit-cases",
+   "url": "chapters/chapter-10-lesson.html#profit-cases", "page": 241,
    "label": "الربح والخسارة على الأمد القصير"
   }
  },
@@ -504,7 +504,7 @@ const CH10_POOL = [
   "answer": false,
   "explanation": "لليمين (لتحت): <bdi dir=\"ltr\">ΣMC</bdi> بيكبر.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#stage2",
+   "url": "chapters/chapter-10-lesson.html#stage2", "page": 243,
    "label": "حرية الدخول والخروج"
   }
  },
@@ -515,7 +515,7 @@ const CH10_POOL = [
   "answer": true,
   "explanation": "السعر بينزل فبتتحرك لتحت على منحنى MC.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#stage2",
+   "url": "chapters/chapter-10-lesson.html#stage2", "page": 242,
    "label": "حرية الدخول والخروج"
   }
  },
@@ -532,7 +532,7 @@ const CH10_POOL = [
   "answerIndex": 0,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#stage2",
+   "url": "chapters/chapter-10-lesson.html#stage2", "page": 249,
    "label": "حرية الدخول والخروج"
   }
  },
@@ -549,7 +549,7 @@ const CH10_POOL = [
   "answerIndex": 0,
   "explanation": "<bdi dir=\"ltr\">N = Q ÷ q</bdi>.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#stage2",
+   "url": "chapters/chapter-10-lesson.html#stage2", "page": 243,
    "label": "حرية الدخول والخروج"
   }
  },
@@ -560,7 +560,7 @@ const CH10_POOL = [
   "answer": false,
   "explanation": "مبني على <b>السعر السائد</b>.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#stage2",
+   "url": "chapters/chapter-10-lesson.html#stage2", "page": 243,
    "label": "حرية الدخول والخروج"
   }
  }

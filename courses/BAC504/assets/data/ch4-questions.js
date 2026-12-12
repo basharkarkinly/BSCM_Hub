@@ -13,7 +13,7 @@ const CH4_POOL = [
   "answerIndex": 3,
   "explanation": "نصيب الشريك من <b>الخسائر</b> يظهر في الجانب <b>المدين</b> (عليه)، وليس الدائن. الثلاثة الباقية كلها لمصلحة الشريك (له).",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#current",
+   "url": "chapters/chapter-4-lesson.html#current", "page": 119,
    "label": "حساب جاري الشريك"
   }
  },
@@ -30,7 +30,7 @@ const CH4_POOL = [
   "answerIndex": 3,
   "explanation": "فوائد القروض <b>الممنوحة من الشريك</b> للشركة هي حق له، فتظهر بالجانب <b>الدائن</b> (له)، وليس المدين.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#current",
+   "url": "chapters/chapter-4-lesson.html#current", "page": 119,
    "label": "حساب جاري الشريك"
   }
  },
@@ -41,7 +41,7 @@ const CH4_POOL = [
   "answer": true,
   "explanation": "صحيح: رصيد دائن يعني الشركة مدينة للشريك، وله الحق بسحب هذا المبلغ.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#current",
+   "url": "chapters/chapter-4-lesson.html#current", "page": 120,
    "label": "قراءة رصيد جاري الشريك"
   }
  },
@@ -52,7 +52,7 @@ const CH4_POOL = [
   "answer": true,
   "explanation": "صحيح: رصيد مدين يعني الشريك مدين للشركة (يجب عليه السداد)، فيظهر بطرف الأصول.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#current",
+   "url": "chapters/chapter-4-lesson.html#current", "page": 120,
    "label": "قراءة رصيد جاري الشريك"
   }
  },
@@ -69,7 +69,7 @@ const CH4_POOL = [
   "answerIndex": 1,
   "explanation": "المسحوبات العينية بضاعة ممكن تُثبَت بطريقتين: بثمن الشراء (تخفيضاً من المشتريات) أو بسعر البيع (باعتبارها مبيعات). باختيار سعر البيع: <b>من ح/ مسحوبات الشركاء ← إلى ح/ المبيعات</b>.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#drawings",
+   "url": "chapters/chapter-4-lesson.html#drawings", "page": 123,
    "label": "المسحوبات العينية"
   }
  },
@@ -80,7 +80,7 @@ const CH4_POOL = [
   "answer": true,
   "explanation": "صحيح: من ح/ جاري الشريك ← إلى ح/ مسحوبات الشركاء لكل شريك.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#drawings",
+   "url": "chapters/chapter-4-lesson.html#drawings", "page": 123,
    "label": "إقفال المسحوبات"
   }
  },
@@ -91,7 +91,7 @@ const CH4_POOL = [
   "answer": true,
   "explanation": "صحيح: فائدة المسحوبات تُحسب كتعويض للشركة عن استخدام الشريك لأموالها، وتُخصم من مستحقاته.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#drawings",
+   "url": "chapters/chapter-4-lesson.html#drawings", "page": 124,
    "label": "فائدة المسحوبات"
   }
  },
@@ -108,7 +108,7 @@ const CH4_POOL = [
   "answerIndex": 0,
   "explanation": "فائدة المسحوبات (كل الشركاء) تُقفَل بحساب <b>توزيع الأرباح والخسائر</b> (تُضاف لصافي الربح قبل التوزيع، لأنها عائد اكتسبته الشركة).",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#drawings",
+   "url": "chapters/chapter-4-lesson.html#drawings", "page": 125,
    "label": "إقفال فائدة المسحوبات"
   }
  },
@@ -125,7 +125,7 @@ const CH4_POOL = [
   "answerIndex": 1,
   "explanation": "القرض المقدَّم من الشريك للشركة <b>التزام على الشركة</b>، فيظهر ضمن الالتزامات (دين مستحق للشريك).",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#loans",
+   "url": "chapters/chapter-4-lesson.html#loans", "page": 128,
    "label": "قرض الشريك الدائن"
   }
  },
@@ -142,7 +142,7 @@ const CH4_POOL = [
   "answerIndex": 0,
   "explanation": "القرض المقدَّم من الشركة للشريك (قرض مدين) يمثّل حقاً للشركة على الشريك، فيظهر ضمن <b>الأصول</b>.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#loans",
+   "url": "chapters/chapter-4-lesson.html#loans", "page": 129,
    "label": "قرض الشريك المدين"
   }
  },
@@ -159,7 +159,7 @@ const CH4_POOL = [
   "answerIndex": 1,
   "explanation": "الفائدة = 400,000 × 6% × 4/12 = <b>8,000</b> ل.س.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#loans",
+   "url": "chapters/chapter-4-lesson.html#loans", "page": 128,
    "label": "حساب فائدة القرض"
   }
  },
@@ -170,7 +170,7 @@ const CH4_POOL = [
   "answer": true,
   "explanation": "صحيح: فائدة القرض الدائن مصروف على الشركة، فتُقفَل بملخص الدخل أو حساب توزيع الأرباح والخسائر.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#loans",
+   "url": "chapters/chapter-4-lesson.html#loans", "page": 134,
    "label": "إقفال فائدة القرض"
   }
  },
@@ -187,7 +187,7 @@ const CH4_POOL = [
   "answerIndex": 0,
   "explanation": "الراتب والمكافأة يُعتبران <b>توزيعاً للربح</b> وليس عبئاً على حساب الأرباح والخسائر (ح/ أ. خ)، أي أنهما جزء من كيفية توزيع الربح على الشركاء وليس مصروفاً يُخصم قبله.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#salary",
+   "url": "chapters/chapter-4-lesson.html#salary", "page": 130,
    "label": "طبيعة الراتب والمكافأة"
   }
  },
@@ -204,7 +204,7 @@ const CH4_POOL = [
   "answerIndex": 1,
   "explanation": "الراتب السنوي = 50,000 × 12 = <b>600,000</b> ل.س (ويُضاف لحسابه الجاري بالكامل لأنه لم يسحب شيئاً).",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#salary",
+   "url": "chapters/chapter-4-lesson.html#salary", "page": 132,
    "label": "حساب الراتب السنوي"
   }
  },
@@ -221,7 +221,7 @@ const CH4_POOL = [
   "answerIndex": 0,
   "explanation": "الصيغة الأولى (الأبسط): <b>المكافأة = صافي الربح × نسبة المكافأة</b> مباشرة، أي كنسبة مئوية من صافي الربح <b>قبل</b> خصم المكافأة نفسها.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#bonus",
+   "url": "chapters/chapter-4-lesson.html#bonus", "page": 131,
    "label": "صيغة المكافأة الأولى"
   }
  },
@@ -238,7 +238,7 @@ const CH4_POOL = [
   "answerIndex": 0,
   "explanation": "لما تكون المكافأة نسبة من الربح <b>بعد خصمها</b>، لازم معادلة جبرية: <b>المكافأة = صافي الربح × نسبة المكافأة ÷ (100 + نسبة المكافأة)</b>.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#bonus",
+   "url": "chapters/chapter-4-lesson.html#bonus", "page": 131,
    "label": "صيغة المكافأة الثانية"
   }
  },
@@ -255,7 +255,7 @@ const CH4_POOL = [
   "answerIndex": 1,
   "explanation": "المكافأة = 10,500,000 × 5/105 = <b>500,000</b> ل.س. (تحقق: 10,500,000 − 500,000 = 10,000,000؛ و500,000/10,000,000 = 5% بالضبط).",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#bonus",
+   "url": "chapters/chapter-4-lesson.html#bonus", "page": 137,
    "label": "تطبيق صيغة المكافأة الثانية"
   }
  },
@@ -266,7 +266,7 @@ const CH4_POOL = [
   "answer": true,
   "explanation": "صحيح: الترتيب هو صافي الربح، يُطرح منه الراتب والمكافأة (وفائدة رأس المال)، والباقي يُوزَّع بنسبة الأرباح والخسائر.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#waterfall",
+   "url": "chapters/chapter-4-lesson.html#waterfall", "page": 137,
    "label": "ترتيب حساب توزيع الأرباح والخسائر"
   }
  },
@@ -283,7 +283,7 @@ const CH4_POOL = [
   "answerIndex": 1,
   "explanation": "فائدة رأس المال <b>توزيع للربح وليست عبئاً</b>: إذا كانت الشركة خاسرة فلا تُحتسب فائدة على رأس المال أصلاً، إلا إذا اتفق الشركاء صراحةً على غير ذلك.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#interest-capital",
+   "url": "chapters/chapter-4-lesson.html#interest-capital", "page": 134,
    "label": "طبيعة فائدة رأس المال"
   }
  },
@@ -300,7 +300,7 @@ const CH4_POOL = [
   "answerIndex": 0,
   "explanation": "الفائدة = 5,000,000 × 8% = <b>400,000</b> ل.س.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#interest-capital",
+   "url": "chapters/chapter-4-lesson.html#interest-capital", "page": 125,
    "label": "حساب فائدة رأس المال"
   }
  },
@@ -311,7 +311,7 @@ const CH4_POOL = [
   "answer": true,
   "explanation": "صحيح، المعدل نفسه للجميع (ما لم ينص العقد على معدلات مختلفة)، والفرق بيكون بمقدار رأس مال كل شريك.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#interest-capital",
+   "url": "chapters/chapter-4-lesson.html#interest-capital", "page": 125,
    "label": "معدل الفائدة"
   }
  },
@@ -328,7 +328,7 @@ const CH4_POOL = [
   "answerIndex": 0,
   "explanation": "الجانب الدائن يبدأ بصافي الربح (أو الخسارة) المرحَّل من ح/ أ.خ (أو ملخص الدخل)، ويُضاف إليه فوائد المسحوبات (عائد للشركة).",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#waterfall",
+   "url": "chapters/chapter-4-lesson.html#waterfall", "page": 134,
    "label": "بنية حساب توزيع الأرباح والخسائر"
   }
  },
@@ -345,7 +345,7 @@ const CH4_POOL = [
   "answerIndex": 1,
   "explanation": "الترتيب الفعلي يعتمد على ما ينص عليه <b>عقد الشركة</b>. المبدأ العام: أي عنصر متفق عليه (فائدة، راتب، مكافأة) يُخصم أولاً، والباقي يُوزَّع بنسبة الأرباح والخسائر.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#waterfall",
+   "url": "chapters/chapter-4-lesson.html#waterfall", "page": 137,
    "label": "الترتيب حسب العقد"
   }
  },
@@ -362,7 +362,7 @@ const CH4_POOL = [
   "answerIndex": 2,
   "explanation": "الباقي = صافي الربح − كل الاستقطاعات = 6,000,000 − 2,400,000 = <b>3,600,000</b> يُوزَّع بنسبة الأرباح والخسائر.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#waterfall",
+   "url": "chapters/chapter-4-lesson.html#waterfall", "page": 143,
    "label": "حساب الباقي للتوزيع"
   }
  },
@@ -379,7 +379,7 @@ const CH4_POOL = [
   "answerIndex": 1,
   "explanation": "نصيب الشريك الثاني = 3,600,000 × 3/6 = <b>1,800,000</b>.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#waterfall",
+   "url": "chapters/chapter-4-lesson.html#waterfall", "page": 119,
    "label": "توزيع الباقي بالنسبة"
   }
  },
@@ -396,7 +396,7 @@ const CH4_POOL = [
   "answerIndex": 0,
   "explanation": "الرصيد النهائي (نصيب كل شريك الكامل: راتب + مكافأة + فائدة + حصة الباقي) يُقفَل بحساب <b>جاري الشريك</b> الخاص بكل شريك.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#waterfall",
+   "url": "chapters/chapter-4-lesson.html#waterfall", "page": 134,
    "label": "إقفال حساب التوزيع"
   }
  },
@@ -407,7 +407,7 @@ const CH4_POOL = [
   "answer": true,
   "explanation": "صحيح: فائدة رأس المال والمكافأة توزيع للربح، وبغياب الربح لا أساس لتوزيعها إلا بنص صريح بالعقد.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#waterfall",
+   "url": "chapters/chapter-4-lesson.html#waterfall", "page": 137,
    "label": "حالة الخسارة"
   }
  },
@@ -424,7 +424,7 @@ const CH4_POOL = [
   "answerIndex": 1,
   "explanation": "الراتب عادة مبلغ محدد سلفاً (شهري أو سنوي) بصرف النظر عن نتيجة الأعمال، بينما المكافأة مرتبطة بنسبة من صافي الربح المحقق، ولذلك تحتاج معادلة خاصة أحياناً.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#bonus",
+   "url": "chapters/chapter-4-lesson.html#bonus", "page": 137,
    "label": "الفرق بين الراتب والمكافأة"
   }
  },
@@ -435,7 +435,7 @@ const CH4_POOL = [
   "answer": true,
   "explanation": "صحيح، وهذا القيد الأساسي لإثبات أي مسحوبات نقدية يقوم بها شريك.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#drawings",
+   "url": "chapters/chapter-4-lesson.html#drawings", "page": 123,
    "label": "قيد المسحوبات النقدية"
   }
  },
@@ -446,27 +446,27 @@ const CH4_POOL = [
   "answer": true,
   "explanation": "صحيح: تخفض من حساب المشتريات لأن البضاعة خرجت من مخزون الشركة لغرض شخصي لا تجاري.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#drawings",
+   "url": "chapters/chapter-4-lesson.html#drawings", "page": 123,
    "label": "المسحوبات العينية بثمن الشراء"
   }
  },
   /* ===== أسئلة الكتاب (آخر الفصل) ===== */
-  {book:1, "origin": "bank", "type": "tf", "question": "عند تسجيل حقوق الشريك تجاه الشركة، يُجعل حساب جاري الشريك مديناً.", "answer": false, "explanation": "خطأ: حقوق الشريك بتنسجل بالجانب الدائن من حسابه الجاري.", "ref": {"url": "chapters/chapter-4-lesson.html#current", "label": "الحسابات الجارية"}},
-  {book:2, "origin": "bank", "type": "tf", "question": "عند تسجيل التزامات الشريك تجاه الشركة، يُجعل حساب جاري الشريك مديناً.", "answer": true, "explanation": "صح.", "ref": {"url": "chapters/chapter-4-lesson.html#current", "label": "الحسابات الجارية"}},
-  {book:3, "origin": "bank", "type": "tf", "question": "إن مسحوبات الشركاء خلال العام تقفل في نهاية العام في حساب توزيع الأرباح والخسائر.", "answer": false, "explanation": "خطأ: المسحوبات بتنقفل بالحسابات الجارية للشركاء.", "ref": {"url": "chapters/chapter-4-lesson.html#drawings", "label": "المسحوبات"}},
-  {book:4, "origin": "bank", "type": "tf", "question": "إن فوائد مسحوبات الشركاء تقفل في نهاية العام في حساب توزيع الأرباح والخسائر.", "answer": true, "explanation": "صح: فائدة المسحوبات إيراد للشركة بيتقفل بحساب التوزيع.", "ref": {"url": "chapters/chapter-4-lesson.html#drawings", "label": "المسحوبات"}},
-  {book:5, "origin": "bank", "type": "tf", "question": "إن فوائد مسحوبات الشركاء تُعالج كفوائد مدينة.", "answer": false, "explanation": "خطأ: هي فوائد دائنة (إيراد) بالنسبة للشركة.", "ref": {"url": "chapters/chapter-4-lesson.html#drawings", "label": "المسحوبات"}},
-  {book:6, "origin": "bank", "type": "tf", "question": "عند اقتراض شركة التضامن من أحد الشركاء، فإن فوائد قرض الشريك تعتبر مصروفاً على الشركة وتقفل في حساب الأرباح والخسائر.", "answer": true, "explanation": "صح: عبء على الشركة قبل الوصول لصافي الربح.", "ref": {"url": "chapters/chapter-4-lesson.html#loans", "label": "قروض الشركاء"}},
-  {book:7, "origin": "bank", "type": "tf", "question": "عند اقتراض أحد الشركاء من شركة التضامن، فإن فوائد القرض الممنوح للشريك تعتبر إيراداً للشركة وتقفل في حساب توزيع الأرباح والخسائر.", "answer": false, "explanation": "خطأ: هي إيراد فعلاً، بس بتنقفل بحساب الأرباح والخسائر (أ.خ) مو بحساب التوزيع.", "ref": {"url": "chapters/chapter-4-lesson.html#loans", "label": "قروض الشركاء"}},
-  {book:8, "origin": "bank", "type": "tf", "question": "عندما يتقاضى أحد الشركاء راتباً من الشركة، يحول الجزء المستحق وغير المقبوض من راتبه إلى حسابه الجاري.", "answer": true, "explanation": "صح: من ح/ راتب الشريك إلى ح/ جاري الشريك.", "ref": {"url": "chapters/chapter-4-lesson.html#salary", "label": "رواتب الشركاء"}},
-  {book:9, "origin": "bank", "type": "tf", "question": "عندما يتقاضى أحد الشركاء راتباً من الشركة، يقفل إجمالي راتبه عن العام في حساب الأرباح والخسائر.", "answer": false, "explanation": "خطأ حسب المقرر: راتب الشريك بيتقفل بحساب توزيع الأرباح والخسائر.", "ref": {"url": "chapters/chapter-4-lesson.html#salary", "label": "رواتب الشركاء"}},
-  {book:10, "origin": "bank", "type": "tf", "question": "إذا لم يحدد عقد شركة التضامن كيفية توزيع الأرباح والخسائر بين الشركاء، فيتم توزيعها بنسبة حصصهم في رأس المال.", "answer": true, "explanation": "صح.", "ref": {"url": "chapters/chapter-4-lesson.html#waterfall", "label": "توزيع الأرباح"}},
-  {book:11, "origin": "bank", "type": "mcq", "question": "عند إقفال مسحوبات الشركاء نسجل القيد التالي:", "options": ["من ح/ مسحوبات الشركاء إلى ح/ جاري الشركاء", "من ح/ مسحوبات الشركاء إلى ح/ ت.أ.خ", "من ح/ ت.أ.خ إلى ح/ مسحوبات الشركاء", "كل ما سبق غير صحيح"], "answerIndex": 3, "explanation": "المسحوبات رصيدها مدين وبتنقفل بالحساب الجاري: من ح/ جاري الشركاء إلى ح/ مسحوبات الشركاء — مو موجود بالخيارات.", "ref": {"url": "chapters/chapter-4-lesson.html#drawings", "label": "المسحوبات"}},
-  {book:12, "origin": "bank", "type": "mcq", "question": "عند إثبات فائدة مسحوبات الشركاء نسجل القيد التالي:", "options": ["من ح/ فائدة مسحوبات الشركاء إلى ح/ جاري الشركاء", "من ح/ فائدة مسحوبات الشركاء إلى ح/ ت.أ.خ", "من ح/ جاري الشركاء إلى ح/ فائدة مسحوبات الشركاء", "كل ما سبق غير صحيح"], "answerIndex": 2, "explanation": "الفائدة على الشريك: جاري الشريك مدين وفائدة المسحوبات دائنة.", "ref": {"url": "chapters/chapter-4-lesson.html#drawings", "label": "المسحوبات"}},
-  {book:13, "origin": "bank", "type": "mcq", "question": "عند إقفال فائدة مسحوبات الشركاء نسجل القيد التالي:", "options": ["من ح/ فائدة مسحوبات الشركاء إلى ح/ أ.خ", "من ح/ فائدة مسحوبات الشركاء إلى ح/ ت.أ.خ", "من ح/ ت.أ.خ إلى ح/ فائدة مسحوبات الشركاء", "كل ما سبق غير صحيح"], "answerIndex": 1, "explanation": "إيراد بيتقفل بحساب توزيع الأرباح والخسائر.", "ref": {"url": "chapters/chapter-4-lesson.html#drawings", "label": "المسحوبات"}},
-  {book:14, "origin": "bank", "type": "mcq", "question": "إذا اقترضت الشركة من أحد الشركاء، فعند إقفال فائدة قرض الشريك نسجل:", "options": ["من ح/ أ.خ إلى ح/ فائدة قرض الشريك", "من ح/ فائدة قرض الشريك إلى ح/ أ.خ", "من ح/ ت.أ.خ إلى ح/ فائدة قرض الشريك", "كل ما سبق غير صحيح"], "answerIndex": 0, "explanation": "فائدة قرض الشريك مصروف بيتقفل بحساب الأرباح والخسائر (أ.خ مدين).", "ref": {"url": "chapters/chapter-4-lesson.html#loans", "label": "قروض الشركاء"}},
-  {book:15, "origin": "bank", "type": "mcq", "question": "إذا أقرضت الشركة أحد الشركاء، فعند إقفال فائدة القرض الممنوح للشريك نسجل:", "options": ["من ح/ أ.خ إلى ح/ فائدة القرض الممنوح للشريك", "من ح/ فائدة القرض الممنوح للشريك إلى ح/ أ.خ", "من ح/ ت.أ.خ إلى ح/ فائدة القرض الممنوح للشريك", "كل ما سبق غير صحيح"], "answerIndex": 1, "explanation": "إيراد بيتقفل بحساب أ.خ (أ.خ دائن).", "ref": {"url": "chapters/chapter-4-lesson.html#loans", "label": "قروض الشركاء"}},
-  {book:16, "origin": "bank", "type": "mcq", "question": "عند إثبات فائدة رأس مال الشركاء نسجل القيد التالي:", "options": ["من ح/ فائدة رأس مال الشركاء إلى ح/ جاري الشركاء", "من ح/ جاري الشركاء إلى ح/ فائدة رأس مال الشركاء", "من ح/ ت.أ.خ إلى ح/ فائدة رأس مال الشركاء", "كل ما سبق غير صحيح"], "answerIndex": 0, "explanation": "فائدة رأس المال حق للشريك: بتنضاف للجانب الدائن من حسابه الجاري.", "ref": {"url": "chapters/chapter-4-lesson.html#interest-capital", "label": "فائدة رأس المال"}},
-  {book:17, "origin": "bank", "type": "mcq", "question": "عند إقفال فائدة رأس مال الشركاء نسجل القيد التالي:", "options": ["من ح/ فائدة رأس مال الشركاء إلى ح/ ت.أ.خ", "من ح/ أ.خ إلى ح/ فائدة رأس مال الشركاء", "من ح/ ت.أ.خ إلى ح/ فائدة رأس مال الشركاء", "كل ما سبق غير صحيح"], "answerIndex": 2, "explanation": "فائدة رأس المال توزيع للربح، بتنقفل بحساب توزيع الأرباح والخسائر (ت.أ.خ مدين).", "ref": {"url": "chapters/chapter-4-lesson.html#interest-capital", "label": "فائدة رأس المال"}},
-  {book:18, "origin": "bank", "type": "mcq", "question": "إذا كانت الفائدة على رؤوس أموال الشركاء 180,000 ل.س، والفائدة على مسحوباتهم 50,000 ل.س، والراتب السنوي لأحد الشركاء 80,000 ل.س، والأرباح الباقية للتوزيع بعد كل ذلك 220,000 ل.س، فإن صافي الربح الذي حققته الشركة يبلغ:", "options": ["530,000 ل.س", "170,000 ل.س", "430,000 ل.س", "كل ما سبق غير صحيح"], "answerIndex": 2, "explanation": "صافي الربح + فائدة المسحوبات − فائدة رأس المال − الراتب = الباقي ← صافي الربح = 220,000 + 180,000 + 80,000 − 50,000 = 430,000.", "ref": {"url": "chapters/chapter-4-lesson.html#waterfall", "label": "توزيع الأرباح"}}
+  {book:1, "origin": "bank", "type": "tf", "question": "عند تسجيل حقوق الشريك تجاه الشركة، يُجعل حساب جاري الشريك مديناً.", "answer": false, "explanation": "خطأ: حقوق الشريك بتنسجل بالجانب الدائن من حسابه الجاري.", "ref": {"url": "chapters/chapter-4-lesson.html#current", "page": 119, "label": "الحسابات الجارية"}},
+  {book:2, "origin": "bank", "type": "tf", "question": "عند تسجيل التزامات الشريك تجاه الشركة، يُجعل حساب جاري الشريك مديناً.", "answer": true, "explanation": "صح.", "ref": {"url": "chapters/chapter-4-lesson.html#current", "page": 122, "label": "الحسابات الجارية"}},
+  {book:3, "origin": "bank", "type": "tf", "question": "إن مسحوبات الشركاء خلال العام تقفل في نهاية العام في حساب توزيع الأرباح والخسائر.", "answer": false, "explanation": "خطأ: المسحوبات بتنقفل بالحسابات الجارية للشركاء.", "ref": {"url": "chapters/chapter-4-lesson.html#drawings", "page": 125, "label": "المسحوبات"}},
+  {book:4, "origin": "bank", "type": "tf", "question": "إن فوائد مسحوبات الشركاء تقفل في نهاية العام في حساب توزيع الأرباح والخسائر.", "answer": true, "explanation": "صح: فائدة المسحوبات إيراد للشركة بيتقفل بحساب التوزيع.", "ref": {"url": "chapters/chapter-4-lesson.html#drawings", "page": 125, "label": "المسحوبات"}},
+  {book:5, "origin": "bank", "type": "tf", "question": "إن فوائد مسحوبات الشركاء تُعالج كفوائد مدينة.", "answer": false, "explanation": "خطأ: هي فوائد دائنة (إيراد) بالنسبة للشركة.", "ref": {"url": "chapters/chapter-4-lesson.html#drawings", "page": 127, "label": "المسحوبات"}},
+  {book:6, "origin": "bank", "type": "tf", "question": "عند اقتراض شركة التضامن من أحد الشركاء، فإن فوائد قرض الشريك تعتبر مصروفاً على الشركة وتقفل في حساب الأرباح والخسائر.", "answer": true, "explanation": "صح: عبء على الشركة قبل الوصول لصافي الربح.", "ref": {"url": "chapters/chapter-4-lesson.html#loans", "page": 127, "label": "قروض الشركاء"}},
+  {book:7, "origin": "bank", "type": "tf", "question": "عند اقتراض أحد الشركاء من شركة التضامن، فإن فوائد القرض الممنوح للشريك تعتبر إيراداً للشركة وتقفل في حساب توزيع الأرباح والخسائر.", "answer": false, "explanation": "خطأ: هي إيراد فعلاً، بس بتنقفل بحساب الأرباح والخسائر (أ.خ) مو بحساب التوزيع.", "ref": {"url": "chapters/chapter-4-lesson.html#loans", "page": 127, "label": "قروض الشركاء"}},
+  {book:8, "origin": "bank", "type": "tf", "question": "عندما يتقاضى أحد الشركاء راتباً من الشركة، يحول الجزء المستحق وغير المقبوض من راتبه إلى حسابه الجاري.", "answer": true, "explanation": "صح: من ح/ راتب الشريك إلى ح/ جاري الشريك.", "ref": {"url": "chapters/chapter-4-lesson.html#salary", "page": 132, "label": "رواتب الشركاء"}},
+  {book:9, "origin": "bank", "type": "tf", "question": "عندما يتقاضى أحد الشركاء راتباً من الشركة، يقفل إجمالي راتبه عن العام في حساب الأرباح والخسائر.", "answer": false, "explanation": "خطأ حسب المقرر: راتب الشريك بيتقفل بحساب توزيع الأرباح والخسائر.", "ref": {"url": "chapters/chapter-4-lesson.html#salary", "page": 132, "label": "رواتب الشركاء"}},
+  {book:10, "origin": "bank", "type": "tf", "question": "إذا لم يحدد عقد شركة التضامن كيفية توزيع الأرباح والخسائر بين الشركاء، فيتم توزيعها بنسبة حصصهم في رأس المال.", "answer": true, "explanation": "صح.", "ref": {"url": "chapters/chapter-4-lesson.html#waterfall", "page": 137, "label": "توزيع الأرباح"}},
+  {book:11, "origin": "bank", "type": "mcq", "question": "عند إقفال مسحوبات الشركاء نسجل القيد التالي:", "options": ["من ح/ مسحوبات الشركاء إلى ح/ جاري الشركاء", "من ح/ مسحوبات الشركاء إلى ح/ ت.أ.خ", "من ح/ ت.أ.خ إلى ح/ مسحوبات الشركاء", "كل ما سبق غير صحيح"], "answerIndex": 3, "explanation": "المسحوبات رصيدها مدين وبتنقفل بالحساب الجاري: من ح/ جاري الشركاء إلى ح/ مسحوبات الشركاء — مو موجود بالخيارات.", "ref": {"url": "chapters/chapter-4-lesson.html#drawings", "page": 125, "label": "المسحوبات"}},
+  {book:12, "origin": "bank", "type": "mcq", "question": "عند إثبات فائدة مسحوبات الشركاء نسجل القيد التالي:", "options": ["من ح/ فائدة مسحوبات الشركاء إلى ح/ جاري الشركاء", "من ح/ فائدة مسحوبات الشركاء إلى ح/ ت.أ.خ", "من ح/ جاري الشركاء إلى ح/ فائدة مسحوبات الشركاء", "كل ما سبق غير صحيح"], "answerIndex": 2, "explanation": "الفائدة على الشريك: جاري الشريك مدين وفائدة المسحوبات دائنة.", "ref": {"url": "chapters/chapter-4-lesson.html#drawings", "page": 125, "label": "المسحوبات"}},
+  {book:13, "origin": "bank", "type": "mcq", "question": "عند إقفال فائدة مسحوبات الشركاء نسجل القيد التالي:", "options": ["من ح/ فائدة مسحوبات الشركاء إلى ح/ أ.خ", "من ح/ فائدة مسحوبات الشركاء إلى ح/ ت.أ.خ", "من ح/ ت.أ.خ إلى ح/ فائدة مسحوبات الشركاء", "كل ما سبق غير صحيح"], "answerIndex": 1, "explanation": "إيراد بيتقفل بحساب توزيع الأرباح والخسائر.", "ref": {"url": "chapters/chapter-4-lesson.html#drawings", "page": 125, "label": "المسحوبات"}},
+  {book:14, "origin": "bank", "type": "mcq", "question": "إذا اقترضت الشركة من أحد الشركاء، فعند إقفال فائدة قرض الشريك نسجل:", "options": ["من ح/ أ.خ إلى ح/ فائدة قرض الشريك", "من ح/ فائدة قرض الشريك إلى ح/ أ.خ", "من ح/ ت.أ.خ إلى ح/ فائدة قرض الشريك", "كل ما سبق غير صحيح"], "answerIndex": 0, "explanation": "فائدة قرض الشريك مصروف بيتقفل بحساب الأرباح والخسائر (أ.خ مدين).", "ref": {"url": "chapters/chapter-4-lesson.html#loans", "page": 128, "label": "قروض الشركاء"}},
+  {book:15, "origin": "bank", "type": "mcq", "question": "إذا أقرضت الشركة أحد الشركاء، فعند إقفال فائدة القرض الممنوح للشريك نسجل:", "options": ["من ح/ أ.خ إلى ح/ فائدة القرض الممنوح للشريك", "من ح/ فائدة القرض الممنوح للشريك إلى ح/ أ.خ", "من ح/ ت.أ.خ إلى ح/ فائدة القرض الممنوح للشريك", "كل ما سبق غير صحيح"], "answerIndex": 1, "explanation": "إيراد بيتقفل بحساب أ.خ (أ.خ دائن).", "ref": {"url": "chapters/chapter-4-lesson.html#loans", "page": 127, "label": "قروض الشركاء"}},
+  {book:16, "origin": "bank", "type": "mcq", "question": "عند إثبات فائدة رأس مال الشركاء نسجل القيد التالي:", "options": ["من ح/ فائدة رأس مال الشركاء إلى ح/ جاري الشركاء", "من ح/ جاري الشركاء إلى ح/ فائدة رأس مال الشركاء", "من ح/ ت.أ.خ إلى ح/ فائدة رأس مال الشركاء", "كل ما سبق غير صحيح"], "answerIndex": 0, "explanation": "فائدة رأس المال حق للشريك: بتنضاف للجانب الدائن من حسابه الجاري.", "ref": {"url": "chapters/chapter-4-lesson.html#interest-capital", "page": 119, "label": "فائدة رأس المال"}},
+  {book:17, "origin": "bank", "type": "mcq", "question": "عند إقفال فائدة رأس مال الشركاء نسجل القيد التالي:", "options": ["من ح/ فائدة رأس مال الشركاء إلى ح/ ت.أ.خ", "من ح/ أ.خ إلى ح/ فائدة رأس مال الشركاء", "من ح/ ت.أ.خ إلى ح/ فائدة رأس مال الشركاء", "كل ما سبق غير صحيح"], "answerIndex": 2, "explanation": "فائدة رأس المال توزيع للربح، بتنقفل بحساب توزيع الأرباح والخسائر (ت.أ.خ مدين).", "ref": {"url": "chapters/chapter-4-lesson.html#interest-capital", "page": 134, "label": "فائدة رأس المال"}},
+  {book:18, "origin": "bank", "type": "mcq", "question": "إذا كانت الفائدة على رؤوس أموال الشركاء 180,000 ل.س، والفائدة على مسحوباتهم 50,000 ل.س، والراتب السنوي لأحد الشركاء 80,000 ل.س، والأرباح الباقية للتوزيع بعد كل ذلك 220,000 ل.س، فإن صافي الربح الذي حققته الشركة يبلغ:", "options": ["530,000 ل.س", "170,000 ل.س", "430,000 ل.س", "كل ما سبق غير صحيح"], "answerIndex": 2, "explanation": "صافي الربح + فائدة المسحوبات − فائدة رأس المال − الراتب = الباقي ← صافي الربح = 220,000 + 180,000 + 80,000 − 50,000 = 430,000.", "ref": {"url": "chapters/chapter-4-lesson.html#waterfall", "page": 143, "label": "توزيع الأرباح"}}
 ];

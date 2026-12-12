@@ -8,7 +8,7 @@ const CH5_POOL = [
   "answer": false,
   "explanation": "خطأ — العكس: الاستقطاب والاختيار والتعيين من نتائج تخطيط الموارد البشرية.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#concept",
+   "url": "chapters/chapter-5-lesson.html#concept", "page": 103,
    "label": "مفهوم وأهمية تخطيط الموارد البشرية"
   }
  },
@@ -19,7 +19,7 @@ const CH5_POOL = [
   "answer": false,
   "explanation": "خطأ حسب مفتاح المقرر (بعض الملخصات بتحطها صح) — هالوصف أقرب لتحليل العمل. التخطيط = مقارنة الطلب والعرض من القوى العاملة.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#concept",
+   "url": "chapters/chapter-5-lesson.html#concept", "page": 89,
    "label": "مفهوم وأهمية تخطيط الموارد البشرية"
   }
  },
@@ -30,7 +30,7 @@ const CH5_POOL = [
   "answer": false,
   "explanation": "خطأ — التخطيط نشاط بتمارسه إدارة الأفراد بالتعاون مع باقي المستويات.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#concept",
+   "url": "chapters/chapter-5-lesson.html#concept", "page": 88,
    "label": "مفهوم وأهمية تخطيط الموارد البشرية"
   }
  },
@@ -47,7 +47,7 @@ const CH5_POOL = [
   "answerIndex": 3,
   "explanation": "كلها مبنية على نتائج التخطيط.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#results",
+   "url": "chapters/chapter-5-lesson.html#results", "page": 87,
    "label": "معالجة نتائج تخطيط الموارد البشرية"
   }
  },
@@ -64,7 +64,7 @@ const CH5_POOL = [
   "answerIndex": 3,
   "explanation": "التسريح والتقاعد المبكر وتخفيض الساعات معالجات للفائض. النقص بيتعالج بالتوظيف الجديد (الاستقطاب).",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#results",
+   "url": "chapters/chapter-5-lesson.html#results", "page": 99,
    "label": "معالجة نتائج تخطيط الموارد البشرية"
   }
  },
@@ -81,7 +81,7 @@ const CH5_POOL = [
   "answerIndex": 2,
   "explanation": "التعديلات على الهيكل التنظيمي متغير داخلي.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#stages",
+   "url": "chapters/chapter-5-lesson.html#stages", "page": 94,
    "label": "مراحل التخطيط: المتغيرات الخارجية والداخلية"
   }
  },
@@ -92,7 +92,7 @@ const CH5_POOL = [
   "answer": true,
   "explanation": "صح — تعريف أرمسترونغ.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#concept",
+   "url": "chapters/chapter-5-lesson.html#concept", "page": 88,
    "label": "مفهوم وأهمية تخطيط الموارد البشرية"
   }
  },
@@ -103,7 +103,7 @@ const CH5_POOL = [
   "answer": false,
   "explanation": "خطأ — بيدرس الاحتياجات الحالية والمستقبلية.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#supply",
+   "url": "chapters/chapter-5-lesson.html#supply", "page": 89,
    "label": "العرض والطلب على العمالة"
   }
  },
@@ -114,7 +114,7 @@ const CH5_POOL = [
   "answer": true,
   "explanation": "صح — ارتفاعه مؤشر للحاجة لموارد بتغطي الخسارة البشرية.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#stages",
+   "url": "chapters/chapter-5-lesson.html#stages", "page": 94,
    "label": "مراحل التخطيط: المتغيرات الخارجية والداخلية"
   }
  },
@@ -131,7 +131,7 @@ const CH5_POOL = [
   "answerIndex": 2,
   "explanation": "هي من خطوات النهج على المستوى الوطني، مع نمو القطاعات ومعدل الاستنزاف وعدد تاركي المدارس.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#levels",
+   "url": "chapters/chapter-5-lesson.html#levels", "page": 91,
    "label": "مستويات تخطيط الموارد البشرية"
   }
  },
@@ -148,7 +148,7 @@ const CH5_POOL = [
   "answerIndex": 0,
   "explanation": "تحليل عبء العمل = كمية العمل المطلوبة من كل وظيفة، والناتج الحجم النظري للعمالة.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#demand",
+   "url": "chapters/chapter-5-lesson.html#demand", "page": 95,
    "label": "تقدير حجم ونوعية الطلب المتوقع"
   }
  }

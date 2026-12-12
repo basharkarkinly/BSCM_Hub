@@ -8,7 +8,7 @@ const CH6_POOL = [
   "explanation": "يساهم باستغلال كل الموارد: مالية وبشرية ومادية.",
   "answer": false,
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#planning-tools",
+   "url": "chapters/chapter-6-lesson.html#planning-tools", "page": 108,
    "label": "أدوات التخطيط"
   }
  },
@@ -19,7 +19,7 @@ const CH6_POOL = [
   "explanation": "التخطيط يخفض العمل غير المنتج، لا المنتج.",
   "answer": false,
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#planning-tools",
+   "url": "chapters/chapter-6-lesson.html#planning-tools", "page": 109,
    "label": "أدوات التخطيط"
   }
  },
@@ -30,7 +30,7 @@ const CH6_POOL = [
   "explanation": "صحيح.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#individual-difficulties",
+   "url": "chapters/chapter-6-lesson.html#individual-difficulties", "page": 115,
    "label": "الصعوبات الناشئة عن الأفراد"
   }
  },
@@ -41,7 +41,7 @@ const CH6_POOL = [
   "explanation": "صحيح.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#individual-difficulties",
+   "url": "chapters/chapter-6-lesson.html#individual-difficulties", "page": 115,
    "label": "الصعوبات الناشئة عن الأفراد"
   }
  },
@@ -52,7 +52,7 @@ const CH6_POOL = [
   "explanation": "صحيح.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#planning-effectiveness",
+   "url": "chapters/chapter-6-lesson.html#planning-effectiveness", "page": 115,
    "label": "زيادة فعالية التخطيط"
   }
  },
@@ -63,7 +63,7 @@ const CH6_POOL = [
   "explanation": "الظروف المحيطة متغيرة باستمرار، لا ثابتة.",
   "answer": false,
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#planning-difficulties",
+   "url": "chapters/chapter-6-lesson.html#planning-difficulties", "page": 115,
    "label": "صعوبات التخطيط"
   }
  },
@@ -74,7 +74,7 @@ const CH6_POOL = [
   "explanation": "يجب أن تتميز بالبساطة والوضوح والسهولة.",
   "answer": false,
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#planning-effectiveness",
+   "url": "chapters/chapter-6-lesson.html#planning-effectiveness", "page": 116,
    "label": "زيادة فعالية التخطيط"
   }
  },
@@ -85,7 +85,7 @@ const CH6_POOL = [
   "explanation": "صحيح.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#planning-difficulties",
+   "url": "chapters/chapter-6-lesson.html#planning-difficulties", "page": 115,
    "label": "صعوبات التخطيط"
   }
  },
@@ -96,7 +96,7 @@ const CH6_POOL = [
   "explanation": "صحيح.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#planning-tools",
+   "url": "chapters/chapter-6-lesson.html#planning-tools", "page": 116,
    "label": "أدوات التخطيط"
   }
  },
@@ -107,7 +107,7 @@ const CH6_POOL = [
   "explanation": "التخطيط بالسيناريو يأخذ بعين الاعتبار أحداثًا بعيدة المدى، لا خيارات حالية.",
   "answer": false,
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#planning-tools",
+   "url": "chapters/chapter-6-lesson.html#planning-tools", "page": 117,
    "label": "أدوات التخطيط"
   }
  },
@@ -118,7 +118,7 @@ const CH6_POOL = [
   "explanation": "صحيح.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#planning-tools",
+   "url": "chapters/chapter-6-lesson.html#planning-tools", "page": 117,
    "label": "أدوات التخطيط"
   }
  },
@@ -135,7 +135,7 @@ const CH6_POOL = [
   ],
   "answerIndex": 3,
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#planning-tools",
+   "url": "chapters/chapter-6-lesson.html#planning-tools", "page": 116,
    "label": "أدوات التخطيط"
   }
  },
@@ -152,7 +152,7 @@ const CH6_POOL = [
   ],
   "answerIndex": 3,
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#individual-difficulties",
+   "url": "chapters/chapter-6-lesson.html#individual-difficulties", "page": 115,
    "label": "الصعوبات الناشئة عن الأفراد"
   }
  },
@@ -163,7 +163,7 @@ const CH6_POOL = [
   "answer": true,
   "explanation": "صحيح.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#planning-difficulties",
+   "url": "chapters/chapter-6-lesson.html#planning-difficulties", "page": 115,
    "label": "أهم صعوبات التخطيط"
   }
  },
@@ -174,7 +174,7 @@ const CH6_POOL = [
   "answer": true,
   "explanation": "صحيح.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#planning-difficulties",
+   "url": "chapters/chapter-6-lesson.html#planning-difficulties", "page": 115,
    "label": "أهم صعوبات التخطيط"
   }
  },
@@ -185,7 +185,7 @@ const CH6_POOL = [
   "answer": true,
   "explanation": "صحيح.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#planning-difficulties",
+   "url": "chapters/chapter-6-lesson.html#planning-difficulties", "page": 115,
    "label": "أهم صعوبات التخطيط"
   }
  },
@@ -196,7 +196,7 @@ const CH6_POOL = [
   "answer": true,
   "explanation": "صحيح.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#individual-difficulties",
+   "url": "chapters/chapter-6-lesson.html#individual-difficulties", "page": 115,
    "label": "الصعوبات الناشئة عن الأفراد"
   }
  },
@@ -207,7 +207,7 @@ const CH6_POOL = [
   "answer": true,
   "explanation": "صحيح.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#individual-difficulties",
+   "url": "chapters/chapter-6-lesson.html#individual-difficulties", "page": 115,
    "label": "الصعوبات الناشئة عن الأفراد"
   }
  },
@@ -218,7 +218,7 @@ const CH6_POOL = [
   "answer": true,
   "explanation": "صحيح.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#planning-effectiveness",
+   "url": "chapters/chapter-6-lesson.html#planning-effectiveness", "page": 115,
    "label": "لزيادة فعالية التخطيط"
   }
  },
@@ -229,7 +229,7 @@ const CH6_POOL = [
   "answer": false,
   "explanation": "خطأ: تزيد حماسهم واقتناعهم.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#planning-effectiveness",
+   "url": "chapters/chapter-6-lesson.html#planning-effectiveness", "page": 115,
    "label": "لزيادة فعالية التخطيط"
   }
  },
@@ -240,7 +240,7 @@ const CH6_POOL = [
   "answer": true,
   "explanation": "صحيح: وليس التعقيد.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#planning-effectiveness",
+   "url": "chapters/chapter-6-lesson.html#planning-effectiveness", "page": 116,
    "label": "لزيادة فعالية التخطيط"
   }
  },
@@ -251,7 +251,7 @@ const CH6_POOL = [
   "answer": true,
   "explanation": "صحيح.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#planning-tools",
+   "url": "chapters/chapter-6-lesson.html#planning-tools", "page": 117,
    "label": "أدوات وأساليب التخطيط"
   }
  },
@@ -262,7 +262,7 @@ const CH6_POOL = [
   "answer": false,
   "explanation": "خطأ: تعني خططاً متعددة تتلاءم مع كل سيناريو.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#planning-tools",
+   "url": "chapters/chapter-6-lesson.html#planning-tools", "page": 117,
    "label": "أدوات وأساليب التخطيط"
   }
  },
@@ -279,7 +279,7 @@ const CH6_POOL = [
   "answerIndex": 2,
   "explanation": "المقارنة المرجعية (Benchmarking).",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#planning-tools",
+   "url": "chapters/chapter-6-lesson.html#planning-tools", "page": 117,
    "label": "أدوات وأساليب التخطيط"
   }
  },
@@ -296,7 +296,7 @@ const CH6_POOL = [
   "answerIndex": 3,
   "explanation": "من أدوات وأساليب التخطيط.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#planning-tools",
+   "url": "chapters/chapter-6-lesson.html#planning-tools", "page": 116,
    "label": "أدوات وأساليب التخطيط"
   }
  },
@@ -307,7 +307,7 @@ const CH6_POOL = [
   "explanation": "خطأ: بتتأثر بمؤثرات داخلية (حجم الموارد) وخارجية (الفرص والمخاطر).",
   "answer": false,
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#planning-factors",
+   "url": "chapters/chapter-6-lesson.html#planning-factors", "page": 116,
    "label": "العوامل المؤثرة بالتخطيط"
   }
  },
@@ -318,7 +318,7 @@ const CH6_POOL = [
   "explanation": "صحيح حسب المقرر.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#planning-difficulties",
+   "url": "chapters/chapter-6-lesson.html#planning-difficulties", "page": 115,
    "label": "صعوبات التخطيط"
   }
  },
@@ -329,7 +329,7 @@ const CH6_POOL = [
   "explanation": "خطأ: على أساس مؤشرات أفضل أداء.",
   "answer": false,
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#planning-tools",
+   "url": "chapters/chapter-6-lesson.html#planning-tools", "page": 117,
    "label": "أدوات التخطيط"
   }
  },
@@ -340,7 +340,7 @@ const CH6_POOL = [
   "explanation": "صحيح حسب المقرر.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#planning-tools",
+   "url": "chapters/chapter-6-lesson.html#planning-tools", "page": 118,
    "label": "أدوات التخطيط"
   }
  },
@@ -357,7 +357,7 @@ const CH6_POOL = [
   ],
   "answerIndex": 3,
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#planning-difficulties",
+   "url": "chapters/chapter-6-lesson.html#planning-difficulties", "page": 115,
    "label": "صعوبات التخطيط"
   }
  },
@@ -374,7 +374,7 @@ const CH6_POOL = [
   ],
   "answerIndex": 3,
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#planning-effectiveness",
+   "url": "chapters/chapter-6-lesson.html#planning-effectiveness", "page": 115,
    "label": "زيادة فعالية التخطيط"
   }
  },
@@ -385,7 +385,7 @@ const CH6_POOL = [
   "explanation": "صحيح حسب المقرر.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#planning-factors",
+   "url": "chapters/chapter-6-lesson.html#planning-factors", "page": 116,
    "label": "العوامل المؤثرة بالتخطيط"
   }
  },
@@ -402,7 +402,7 @@ const CH6_POOL = [
   ],
   "answerIndex": 1,
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#planning-tools",
+   "url": "chapters/chapter-6-lesson.html#planning-tools", "page": 117,
    "label": "التنبؤ"
   }
  },
@@ -413,7 +413,7 @@ const CH6_POOL = [
   "explanation": "صحيح، ولهيك لازم يشتغلوا بشكل مشترك وباتصال مستمر.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#planning-tools",
+   "url": "chapters/chapter-6-lesson.html#planning-tools", "page": 117,
    "label": "الكوادر التخطيطية"
   }
  },
@@ -424,7 +424,7 @@ const CH6_POOL = [
   "explanation": "صحيح حسب المقرر.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#planning-discovery",
+   "url": "chapters/chapter-6-lesson.html#planning-discovery", "page": 120,
    "label": "التخطيط المدفوع بالاكتشاف"
   }
  }

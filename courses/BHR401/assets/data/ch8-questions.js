@@ -8,7 +8,7 @@ const CH8_POOL = [
   "answer": false,
   "explanation": "خطأ — التدريب بيركز على الأعمال الحالية، والتطوير على المسار المستقبلي.",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#concept",
+   "url": "chapters/chapter-8-lesson.html#concept", "page": 135,
    "label": "مفهوم التدريب وأهدافه"
   }
  },
@@ -19,7 +19,7 @@ const CH8_POOL = [
   "answer": false,
   "explanation": "خطأ — كمان المعلومات، ومواجهة التغيرات، وترقية السلوك والاتجاهات.",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#concept",
+   "url": "chapters/chapter-8-lesson.html#concept", "page": 137,
    "label": "مفهوم التدريب وأهدافه"
   }
  },
@@ -30,7 +30,7 @@ const CH8_POOL = [
   "answer": false,
   "explanation": "خطأ حسب مفتاح المقرر — التقييم (حسب قاعدة كيرك باتريك) بيعتمد على ردة فعل المشاركين وتعلّمهم وسلوكهم ونتائج الشركة، مو حكر على المختصين بالتدريب.",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#evaluation",
+   "url": "chapters/chapter-8-lesson.html#evaluation", "page": 142,
    "label": "تقييم البرنامج التدريبي"
   }
  },
@@ -47,7 +47,7 @@ const CH8_POOL = [
   "answerIndex": 3,
   "explanation": "كل هالأسئلة بتنعرف بعد التنفيذ مو قبله — لهيك الجواب «كل ما سبق خاطئ».",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#evaluation",
+   "url": "chapters/chapter-8-lesson.html#evaluation", "page": 141,
    "label": "تقييم البرنامج التدريبي"
   }
  },
@@ -64,7 +64,7 @@ const CH8_POOL = [
   "answerIndex": 1,
   "explanation": "الأول المدخل الشامل، التالت تحليل الأحداث الحرجة، الرابع التحليل الذاتي.",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#needs",
+   "url": "chapters/chapter-8-lesson.html#needs", "page": 138,
    "label": "مداخل التعرف على الاحتياجات التدريبية"
   }
  },
@@ -81,7 +81,7 @@ const CH8_POOL = [
   "answerIndex": 3,
   "explanation": "من مبادئ التعلم: التغذية المرتجعة، التعزيز، التركيز على مسار البرنامج، الممارسة.",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#principles",
+   "url": "chapters/chapter-8-lesson.html#principles", "page": 139,
    "label": "مبادئ التعلّم ومبادئ التدريب"
   }
  },
@@ -92,7 +92,7 @@ const CH8_POOL = [
   "answer": false,
   "explanation": "خطأ — الممارسة وتكرارها بتزيد التعلم.",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#principles",
+   "url": "chapters/chapter-8-lesson.html#principles", "page": 139,
    "label": "مبادئ التعلّم ومبادئ التدريب"
   }
  },
@@ -103,7 +103,7 @@ const CH8_POOL = [
   "answer": false,
   "explanation": "خطأ — المشرفين والاختصاصيين والفنيين لبرامج الإدارة الوسطى. العليا للمديرين وكبار الأخصائيين.",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#types",
+   "url": "chapters/chapter-8-lesson.html#types", "page": 139,
    "label": "أنواع التدريب ومستويات البرامج"
   }
  },
@@ -120,7 +120,7 @@ const CH8_POOL = [
   "answerIndex": 3,
   "explanation": "كلها من خطوات تحديد العائد.",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#roi",
+   "url": "chapters/chapter-8-lesson.html#roi", "page": 144,
    "label": "العائد على الاستثمار في التدريب"
   }
  },
@@ -137,7 +137,7 @@ const CH8_POOL = [
   "answerIndex": 2,
   "explanation": "الأول التفاعل، الثاني التعلم، الثالث إمكانية التطبيق، الرابع نتائج التطبيق، الخامس العائد.",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#roi",
+   "url": "chapters/chapter-8-lesson.html#roi", "page": 148,
    "label": "العائد على الاستثمار في التدريب"
   }
  },
@@ -154,7 +154,7 @@ const CH8_POOL = [
   "answerIndex": 3,
   "explanation": "التلاتة من صعوبات القياس.",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#roi",
+   "url": "chapters/chapter-8-lesson.html#roi", "page": 152,
    "label": "العائد على الاستثمار في التدريب"
   }
  }

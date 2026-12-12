@@ -13,7 +13,7 @@ const CH1_POOL = [
   "answerIndex": 1,
   "explanation": "التكلفة البديلة = البدائل اللي ضحّينا فيها، مو النقود المدفوعة.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#opportunity",
+   "url": "chapters/chapter-1-lesson.html#opportunity", "page": 33,
    "label": "الخيار والفرصة البديلة"
   }
  },
@@ -30,7 +30,7 @@ const CH1_POOL = [
   "answerIndex": 2,
   "explanation": "باقتصاد السوق المستهلكين بيقرروا بإنفاقهم وين تروح الموارد (سيادة المستهلك).",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#systems",
+   "url": "chapters/chapter-1-lesson.html#systems", "page": 33,
    "label": "الأنظمة الاقتصادية"
   }
  },
@@ -47,7 +47,7 @@ const CH1_POOL = [
   "answerIndex": 2,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#opportunity",
+   "url": "chapters/chapter-1-lesson.html#opportunity", "page": 33,
    "label": "الخيار والفرصة البديلة"
   }
  },
@@ -64,7 +64,7 @@ const CH1_POOL = [
   "answerIndex": 1,
   "explanation": "التوزيع «حسب الحاجة» شعار النظام المخطط مركزياً.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#systems",
+   "url": "chapters/chapter-1-lesson.html#systems", "page": 33,
    "label": "الأنظمة الاقتصادية"
   }
  },
@@ -81,7 +81,7 @@ const CH1_POOL = [
   "answerIndex": 0,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#scarcity",
+   "url": "chapters/chapter-1-lesson.html#scarcity", "page": 34,
    "label": "الندرة"
   }
  },
@@ -98,7 +98,7 @@ const CH1_POOL = [
   "answerIndex": 3,
   "explanation": "حجم الشركات مالو علاقة بتعريف الاقتصاد المختلط.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#systems",
+   "url": "chapters/chapter-1-lesson.html#systems", "page": 34,
    "label": "الأنظمة الاقتصادية"
   }
  },
@@ -115,7 +115,7 @@ const CH1_POOL = [
   "answerIndex": 3,
   "explanation": "الرغبات <b>مو محدودة</b>؛ الحاجات متزايدة والموارد هي المحدودة.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#scarcity",
+   "url": "chapters/chapter-1-lesson.html#scarcity", "page": 34,
    "label": "الندرة"
   }
  },
@@ -132,7 +132,7 @@ const CH1_POOL = [
   "answerIndex": 1,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#opportunity",
+   "url": "chapters/chapter-1-lesson.html#opportunity", "page": 34,
    "label": "الخيار والفرصة البديلة"
   }
  },
@@ -149,7 +149,7 @@ const CH1_POOL = [
   "answerIndex": 3,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#systems",
+   "url": "chapters/chapter-1-lesson.html#systems", "page": 35,
    "label": "الأنظمة الاقتصادية"
   }
  },
@@ -166,7 +166,7 @@ const CH1_POOL = [
   "answerIndex": 3,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#scarcity",
+   "url": "chapters/chapter-1-lesson.html#scarcity", "page": 11,
    "label": "الندرة"
   }
  },
@@ -183,7 +183,7 @@ const CH1_POOL = [
   "answerIndex": 0,
   "explanation": "الحكومة المركزية بتقرر.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#systems",
+   "url": "chapters/chapter-1-lesson.html#systems", "page": 35,
    "label": "الأنظمة الاقتصادية"
   }
  },
@@ -200,7 +200,7 @@ const CH1_POOL = [
   "answerIndex": 1,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#systems",
+   "url": "chapters/chapter-1-lesson.html#systems", "page": 35,
    "label": "الأنظمة الاقتصادية"
   }
  },
@@ -217,7 +217,7 @@ const CH1_POOL = [
   "answerIndex": 3,
   "explanation": "تكلفة الوحدة الإضافية اسمها التكلفة الحدية.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#opportunity",
+   "url": "chapters/chapter-1-lesson.html#opportunity", "page": 36,
    "label": "الخيار والفرصة البديلة"
   }
  },
@@ -234,7 +234,7 @@ const CH1_POOL = [
   "answerIndex": 3,
   "explanation": "البديل المضحّى فيه.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#opportunity",
+   "url": "chapters/chapter-1-lesson.html#opportunity", "page": 36,
    "label": "الخيار والفرصة البديلة"
   }
  },
@@ -251,7 +251,7 @@ const CH1_POOL = [
   "answerIndex": 1,
   "explanation": "ملكية الدولة لكل وسائل الإنتاج = نظام مخطط مركزياً.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#systems",
+   "url": "chapters/chapter-1-lesson.html#systems", "page": 36,
    "label": "الأنظمة الاقتصادية"
   }
  },
@@ -268,7 +268,7 @@ const CH1_POOL = [
   "answerIndex": 0,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#systems",
+   "url": "chapters/chapter-1-lesson.html#systems", "page": 37,
    "label": "الأنظمة الاقتصادية"
   }
  },
@@ -285,7 +285,7 @@ const CH1_POOL = [
   "answerIndex": 1,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#systems",
+   "url": "chapters/chapter-1-lesson.html#systems", "page": 37,
    "label": "الأنظمة الاقتصادية"
   }
  },
@@ -302,7 +302,7 @@ const CH1_POOL = [
   "answerIndex": 1,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#scarcity",
+   "url": "chapters/chapter-1-lesson.html#scarcity", "page": 11,
    "label": "الندرة"
   }
  },
@@ -319,7 +319,7 @@ const CH1_POOL = [
   "answerIndex": 3,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#scarcity",
+   "url": "chapters/chapter-1-lesson.html#scarcity", "page": 11,
    "label": "الندرة"
   }
  },
@@ -336,7 +336,7 @@ const CH1_POOL = [
   "answerIndex": 0,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#opportunity",
+   "url": "chapters/chapter-1-lesson.html#opportunity", "page": 12,
    "label": "الخيار والفرصة البديلة"
   }
  },
@@ -353,7 +353,7 @@ const CH1_POOL = [
   "answerIndex": 2,
   "explanation": "الفرق مو بالحجم.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#micro-macro",
+   "url": "chapters/chapter-1-lesson.html#micro-macro", "page": 11,
    "label": "الاقتصاد الجزئي والكلي"
   }
  },
@@ -370,7 +370,7 @@ const CH1_POOL = [
   "answerIndex": 2,
   "explanation": "يعني تكنولوجيا الإنتاج (بالآلات أم بالأيدي).",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#systems",
+   "url": "chapters/chapter-1-lesson.html#systems", "page": 14,
    "label": "الأنظمة الاقتصادية"
   }
  },
@@ -387,7 +387,7 @@ const CH1_POOL = [
   "answerIndex": 0,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#scarcity",
+   "url": "chapters/chapter-1-lesson.html#scarcity", "page": 11,
    "label": "الندرة"
   }
  },
@@ -404,7 +404,7 @@ const CH1_POOL = [
   "answerIndex": 1,
   "explanation": "الندرة نسبية للحاجات، ومو مجرد قلّة.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#scarcity",
+   "url": "chapters/chapter-1-lesson.html#scarcity", "page": 11,
    "label": "الندرة"
   }
  },
@@ -421,7 +421,7 @@ const CH1_POOL = [
   "answerIndex": 3,
   "explanation": "بكل الحالات القدرة الشرائية زادت.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#terms",
+   "url": "chapters/chapter-1-lesson.html#terms", "page": 25,
    "label": "مصطلحات يكثر الخلط بينها"
   }
  },
@@ -438,7 +438,7 @@ const CH1_POOL = [
   "answerIndex": 2,
   "explanation": "المنفعة = إشباع حاجة.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#incentives",
+   "url": "chapters/chapter-1-lesson.html#incentives", "page": 15,
    "label": "الحوافز: المنفعة والربح"
   }
  },
@@ -449,7 +449,7 @@ const CH1_POOL = [
   "answer": true,
   "explanation": "تعني إنو الموارد ما بتكفي الحاجات.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#scarcity",
+   "url": "chapters/chapter-1-lesson.html#scarcity", "page": 11,
    "label": "الندرة"
   }
  },
@@ -466,7 +466,7 @@ const CH1_POOL = [
   "answerIndex": 0,
   "explanation": "التاني الدخل الحقيقي، والتالت الثروة، والرابع السعر النسبي.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#terms",
+   "url": "chapters/chapter-1-lesson.html#terms", "page": 25,
    "label": "مصطلحات يكثر الخلط بينها"
   }
  },
@@ -483,7 +483,7 @@ const CH1_POOL = [
   "answerIndex": 0,
   "explanation": "قوى السوق والقوة الشرائية.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#systems",
+   "url": "chapters/chapter-1-lesson.html#systems", "page": 14,
    "label": "الأنظمة الاقتصادية"
   }
  },
@@ -494,7 +494,7 @@ const CH1_POOL = [
   "answer": false,
   "explanation": "بالعكس: الدخل <b>تدفق</b> والثروة <b>مخزون</b>.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#terms",
+   "url": "chapters/chapter-1-lesson.html#terms", "page": 25,
    "label": "مصطلحات يكثر الخلط بينها"
   }
  },
@@ -505,7 +505,7 @@ const CH1_POOL = [
   "answer": false,
   "explanation": "هاد <b>الموضوعي</b>. المعياري بيحط سياسة وبيقول «يجب أن».",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#positive",
+   "url": "chapters/chapter-1-lesson.html#positive", "page": 10,
    "label": "الاقتصاد الموضوعي والمعياري"
   }
  },
@@ -522,7 +522,7 @@ const CH1_POOL = [
   "answerIndex": 0,
   "explanation": "حلّل الرأسمالية وتنبأ بزوالها بلا ما يقول «يجب».",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#positive",
+   "url": "chapters/chapter-1-lesson.html#positive", "page": 10,
    "label": "الاقتصاد الموضوعي والمعياري"
   }
  },
@@ -533,7 +533,7 @@ const CH1_POOL = [
   "answer": true,
   "explanation": "رأي وسياسة.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#positive",
+   "url": "chapters/chapter-1-lesson.html#positive", "page": 10,
    "label": "الاقتصاد الموضوعي والمعياري"
   }
  },
@@ -544,7 +544,7 @@ const CH1_POOL = [
   "answer": false,
   "explanation": "الفرق <b>بنوع المنظار</b> مو بالحجم.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#micro-macro",
+   "url": "chapters/chapter-1-lesson.html#micro-macro", "page": 11,
    "label": "الاقتصاد الجزئي والكلي"
   }
  },
@@ -555,7 +555,7 @@ const CH1_POOL = [
   "answer": true,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#scarcity",
+   "url": "chapters/chapter-1-lesson.html#scarcity", "page": 11,
    "label": "الندرة"
   }
  },
@@ -566,7 +566,7 @@ const CH1_POOL = [
   "answer": false,
   "explanation": "هو علم <b>صناعة القرار في ظل ندرة الموارد</b>.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#scarcity",
+   "url": "chapters/chapter-1-lesson.html#scarcity", "page": 11,
    "label": "الندرة"
   }
  },
@@ -577,7 +577,7 @@ const CH1_POOL = [
   "answer": true,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#systems",
+   "url": "chapters/chapter-1-lesson.html#systems", "page": 13,
    "label": "الأنظمة الاقتصادية"
   }
  },
@@ -594,7 +594,7 @@ const CH1_POOL = [
   "answerIndex": 0,
   "explanation": "العائلات وحدات استهلاكية والمنشآت وحدات إنتاجية.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#systems",
+   "url": "chapters/chapter-1-lesson.html#systems", "page": 15,
    "label": "الأنظمة الاقتصادية"
   }
  },
@@ -605,7 +605,7 @@ const CH1_POOL = [
   "answer": true,
   "explanation": "الرشد الاقتصادي = تحقيق المصلحة الذاتية.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#incentives",
+   "url": "chapters/chapter-1-lesson.html#incentives", "page": 15,
    "label": "الحوافز: المنفعة والربح"
   }
  },
@@ -622,7 +622,7 @@ const CH1_POOL = [
   "answerIndex": 0,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#incentives",
+   "url": "chapters/chapter-1-lesson.html#incentives", "page": 16,
    "label": "الحوافز: المنفعة والربح"
   }
  },
@@ -633,7 +633,7 @@ const CH1_POOL = [
   "answer": false,
   "explanation": "ما بتنعدّ منشآت لأنو أرباحها حق لعموم الأمة.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#incentives",
+   "url": "chapters/chapter-1-lesson.html#incentives", "page": 16,
    "label": "الحوافز: المنفعة والربح"
   }
  },
@@ -644,7 +644,7 @@ const CH1_POOL = [
   "answer": true,
   "explanation": "بلاها ما فينا ندرس سلوك المنشآت علمياً.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#incentives",
+   "url": "chapters/chapter-1-lesson.html#incentives", "page": 17,
    "label": "الحوافز: المنفعة والربح"
   }
  },
@@ -661,7 +661,7 @@ const CH1_POOL = [
   "answerIndex": 0,
   "explanation": "والتاني هو الربح المحاسبي.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#profit",
+   "url": "chapters/chapter-1-lesson.html#profit", "page": 18,
    "label": "طبيعة الربح ودوره"
   }
  },
@@ -672,7 +672,7 @@ const CH1_POOL = [
   "answer": true,
   "explanation": "لأنها بتضم التكلفة الضمنية.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#profit",
+   "url": "chapters/chapter-1-lesson.html#profit", "page": 18,
    "label": "طبيعة الربح ودوره"
   }
  },
@@ -689,7 +689,7 @@ const CH1_POOL = [
   "answerIndex": 0,
   "explanation": "3 − 1 − 0.6 − 1 = 0.4 مليون، مثال الكتاب.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#profit",
+   "url": "chapters/chapter-1-lesson.html#profit", "page": 18,
    "label": "طبيعة الربح ودوره"
   }
  },
@@ -700,7 +700,7 @@ const CH1_POOL = [
   "answer": true,
   "explanation": "متل الموقف لو أجرة الأرض صارت الضعف.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#profit",
+   "url": "chapters/chapter-1-lesson.html#profit", "page": 19,
    "label": "طبيعة الربح ودوره"
   }
  },
@@ -711,7 +711,7 @@ const CH1_POOL = [
   "answer": true,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#profit",
+   "url": "chapters/chapter-1-lesson.html#profit", "page": 19,
    "label": "طبيعة الربح ودوره"
   }
  },
@@ -728,7 +728,7 @@ const CH1_POOL = [
   "answerIndex": 0,
   "explanation": "consumer’s sovereignty.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#profit",
+   "url": "chapters/chapter-1-lesson.html#profit", "page": 20,
    "label": "طبيعة الربح ودوره"
   }
  },
@@ -739,7 +739,7 @@ const CH1_POOL = [
   "answer": false,
   "explanation": "قال إنو السعي للمصلحة الذاتية بيفيد الجماعة <b>بشكل غير مقصود</b>.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#profit",
+   "url": "chapters/chapter-1-lesson.html#profit", "page": 21,
    "label": "طبيعة الربح ودوره"
   }
  },
@@ -756,7 +756,7 @@ const CH1_POOL = [
   "answerIndex": 0,
   "explanation": "ندرة المستهلكين بتولّد منافسة بين المنتجين والعكس.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#markets",
+   "url": "chapters/chapter-1-lesson.html#markets", "page": 21,
    "label": "فهم الأسواق"
   }
  },
@@ -773,7 +773,7 @@ const CH1_POOL = [
   "answerIndex": 0,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#markets",
+   "url": "chapters/chapter-1-lesson.html#markets", "page": 21,
    "label": "فهم الأسواق"
   }
  },
@@ -784,7 +784,7 @@ const CH1_POOL = [
   "answer": true,
   "explanation": "وبالتحليل العملي لازم نرصد كل العوامل.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#ceteris",
+   "url": "chapters/chapter-1-lesson.html#ceteris", "page": 22,
    "label": "بقاء العوامل الأخرى ثابتة"
   }
  },
@@ -795,7 +795,7 @@ const CH1_POOL = [
   "answer": false,
   "explanation": "منثبّتها <b>بالمحاكمة العقلية</b> بس.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#ceteris",
+   "url": "chapters/chapter-1-lesson.html#ceteris", "page": 22,
    "label": "بقاء العوامل الأخرى ثابتة"
   }
  },
@@ -812,7 +812,7 @@ const CH1_POOL = [
   "answerIndex": 0,
   "explanation": "منعتمد على المقادير <b>الحدية</b>.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#marginal",
+   "url": "chapters/chapter-1-lesson.html#marginal", "page": 23,
    "label": "المبدأ الحدي ومسألة الأمثلية"
   }
  },
@@ -829,7 +829,7 @@ const CH1_POOL = [
   "answerIndex": 0,
   "explanation": "وبيوقف عند تساويهما.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#marginal",
+   "url": "chapters/chapter-1-lesson.html#marginal", "page": 23,
    "label": "المبدأ الحدي ومسألة الأمثلية"
   }
  },
@@ -846,7 +846,7 @@ const CH1_POOL = [
   "answerIndex": 0,
   "explanation": "وهي المشتق الأول للتكلفة الكلية.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#marginal",
+   "url": "chapters/chapter-1-lesson.html#marginal", "page": 23,
    "label": "المبدأ الحدي ومسألة الأمثلية"
   }
  },
@@ -863,7 +863,7 @@ const CH1_POOL = [
   "answerIndex": 0,
   "explanation": "تابع هدف + قيد.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#marginal",
+   "url": "chapters/chapter-1-lesson.html#marginal", "page": 24,
    "label": "المبدأ الحدي ومسألة الأمثلية"
   }
  },
@@ -874,7 +874,7 @@ const CH1_POOL = [
   "answer": true,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#terms",
+   "url": "chapters/chapter-1-lesson.html#terms", "page": 25,
    "label": "مصطلحات يكثر الخلط بينها"
   }
  },
@@ -891,7 +891,7 @@ const CH1_POOL = [
   "answerIndex": 0,
   "explanation": "السعر النسبي بوحدات سلعة تانية؛ 500 هو السعر الاسمي.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#terms",
+   "url": "chapters/chapter-1-lesson.html#terms", "page": 25,
    "label": "مصطلحات يكثر الخلط بينها"
   }
  },
@@ -902,7 +902,7 @@ const CH1_POOL = [
   "answer": true,
   "explanation": "والدخل لشراء السلع اليومية.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#terms",
+   "url": "chapters/chapter-1-lesson.html#terms", "page": 25,
    "label": "مصطلحات يكثر الخلط بينها"
   }
  },
@@ -919,7 +919,7 @@ const CH1_POOL = [
   "answerIndex": 0,
   "explanation": "اختار المحل، فأفضل خيار <b>تركو</b> هو الدرس بـ 8 آلاف. التكلفة هي <b>ثاني أفضل بديل</b> بس، مو مجموع كل البدائل، ومو قيمة الخيار يلي اختارو.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#opportunity",
+   "url": "chapters/chapter-1-lesson.html#opportunity", "page": 12,
    "label": "الخيار والفرصة البديلة"
   }
  },
@@ -930,7 +930,7 @@ const CH1_POOL = [
   "answer": false,
   "explanation": "غلط: هي قيمة <b>أفضل</b> بديل مضحّى فيه (ثاني أفضل خيار) بس، لأنو بكل الأحوال ما كنت رح تقدر تعمل كل البدائل مع بعض.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#opportunity",
+   "url": "chapters/chapter-1-lesson.html#opportunity", "page": 18,
    "label": "الخيار والفرصة البديلة"
   }
  }

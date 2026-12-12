@@ -8,7 +8,7 @@ const CH1_POOL = [
   "answer": true,
   "explanation": "صحيح: لازم تعكس السيرة إنك منظم وعندك مهارات تقديم وتواصل قوية من أول نظرة.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#what",
+   "url": "chapters/chapter-1-lesson.html#what", "page": 5,
    "label": "ما هي السيرة الذاتية"
   }
  },
@@ -19,7 +19,7 @@ const CH1_POOL = [
   "answer": true,
   "explanation": "صحيح: لأنو لو ما كان مماثلاً للمطلوب، ممكن صاحب العمل ما يطلع على باقي السيرة.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#objective",
+   "url": "chapters/chapter-1-lesson.html#objective", "page": 7,
    "label": "الهدف الوظيفي"
   }
  },
@@ -30,7 +30,7 @@ const CH1_POOL = [
   "answer": true,
   "explanation": "صحيح، ويُفضّل توصيف الوظائف على شكل إنجازات.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#experience",
+   "url": "chapters/chapter-1-lesson.html#experience", "page": 8,
    "label": "الخبرة العملية"
   }
  },
@@ -41,7 +41,7 @@ const CH1_POOL = [
   "answer": true,
   "explanation": "صحيح: الدورات المرتبطة مباشرة بالوظيفة بتتقدم حتى لو خالفت الترتيب الزمني.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#skills-courses",
+   "url": "chapters/chapter-1-lesson.html#skills-courses", "page": 10,
    "label": "المهارات والدورات"
   }
  },
@@ -52,7 +52,7 @@ const CH1_POOL = [
   "answer": true,
   "explanation": "صحيح، علماً إنو من الشائع كمان وضعها بالقسم الأول.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#personal",
+   "url": "chapters/chapter-1-lesson.html#personal", "page": 14,
    "label": "المعلومات الشخصية"
   }
  },
@@ -63,7 +63,7 @@ const CH1_POOL = [
   "answer": true,
   "explanation": "صحيح، وهي كمان مناسبة لمن يغيّر وظيفته وخبرته قليلة.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#types",
+   "url": "chapters/chapter-1-lesson.html#types", "page": 17,
    "label": "أنواع السيرة الذاتية"
   }
  },
@@ -74,7 +74,7 @@ const CH1_POOL = [
   "answer": true,
   "explanation": "صحيح: قالب أوروبي موحد بتسلسل وترقيم ثابتين.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#types",
+   "url": "chapters/chapter-1-lesson.html#types", "page": 19,
    "label": "أنواع السيرة الذاتية"
   }
  },
@@ -85,7 +85,7 @@ const CH1_POOL = [
   "answer": false,
   "explanation": "خطأ: السيرة لازم تكون منظمة وبسيطة، والألوان والزخارف ما بتنطبع غالباً عند أصحاب العمل.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#format",
+   "url": "chapters/chapter-1-lesson.html#format", "page": 6,
    "label": "الشكل العام للسيرة"
   }
  },
@@ -96,7 +96,7 @@ const CH1_POOL = [
   "answer": false,
   "explanation": "خطأ: الهوامش بتتحط فيها المعلومات المهمة متل المسمى الوظيفي والدرجات والمهارات.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#format",
+   "url": "chapters/chapter-1-lesson.html#format", "page": 6,
    "label": "الشكل العام للسيرة"
   }
  },
@@ -107,7 +107,7 @@ const CH1_POOL = [
   "answer": false,
   "explanation": "خطأ: لا تخلّيها تبدو كنص تاريخي؛ استخدم الترقيم والخط العريض والمائل لإبراز الكلمات المفتاحية.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#format",
+   "url": "chapters/chapter-1-lesson.html#format", "page": 6,
    "label": "الشكل العام للسيرة"
   }
  },
@@ -118,7 +118,7 @@ const CH1_POOL = [
   "answer": true,
   "explanation": "صحيح.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#education",
+   "url": "chapters/chapter-1-lesson.html#education", "page": 8,
    "label": "السيرة العلمية"
   }
  },
@@ -129,7 +129,7 @@ const CH1_POOL = [
   "answer": true,
   "explanation": "صحيح: هي نقطة الفقرة الافتتاحية (الطعم). انتبه: الفقرة الختامية مخصصة لطلب فعل من صاحب العمل.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#opening",
+   "url": "chapters/chapter-1-lesson.html#opening", "page": 21,
    "label": "الفقرة الافتتاحية"
   }
  },
@@ -140,7 +140,7 @@ const CH1_POOL = [
   "answer": false,
   "explanation": "خطأ: لكل هدف وظيفي سيرة مستقلة، إلا إذا كانت الأهداف مرتبطة ببعضها.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#wording",
+   "url": "chapters/chapter-1-lesson.html#wording", "page": 15,
    "label": "صياغة السيرة الذاتية"
   }
  },
@@ -151,7 +151,7 @@ const CH1_POOL = [
   "answer": false,
   "explanation": "خطأ: لا تستخدم ألواناً بالخطوط لأنو طابعات أصحاب العمل غالباً بتطبع أبيض وأسود فقط.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#format",
+   "url": "chapters/chapter-1-lesson.html#format", "page": 6,
    "label": "الشكل العام للسيرة"
   }
  },
@@ -162,7 +162,7 @@ const CH1_POOL = [
   "answer": false,
   "explanation": "خطأ: المعتمد ورقة A4 بجودة جيدة بلون أبيض أو رمادي فاتح أو بيج.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#format",
+   "url": "chapters/chapter-1-lesson.html#format", "page": 5,
    "label": "الشكل العام للسيرة"
   }
  },
@@ -179,7 +179,7 @@ const CH1_POOL = [
   "answerIndex": 0,
   "explanation": "السيرة الزمنية هي التقليدية الأكثر انتشاراً، فأصحاب العمل معتادون عليها. أما الخيار الثاني فهو ميزة الوظيفية، والثالث هو الجامعة، والرابع الأوروبية.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#types",
+   "url": "chapters/chapter-1-lesson.html#types", "page": 16,
    "label": "أنواع السيرة الذاتية"
   }
  },
@@ -196,7 +196,7 @@ const CH1_POOL = [
   "answerIndex": 3,
   "explanation": "هذا هو تحديداً مجال استخدامها. ومن مساوئها أن أرباب العمل قلّما يقرؤونها.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#types",
+   "url": "chapters/chapter-1-lesson.html#types", "page": 17,
    "label": "أنواع السيرة الذاتية"
   }
  },
@@ -213,7 +213,7 @@ const CH1_POOL = [
   "answerIndex": 0,
   "explanation": "الجامعة (Hybrid) تجمع قائمة مهارات العمل ثم المنظمات بتسلسل زمني.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#types",
+   "url": "chapters/chapter-1-lesson.html#types", "page": 18,
    "label": "أنواع السيرة الذاتية"
   }
  },
@@ -230,7 +230,7 @@ const CH1_POOL = [
   "answerIndex": 0,
   "explanation": "نصيحة الصياغة: سيرة مستقلة لكل هدف، إلا إذا كانت الأهداف مرتبطة ببعضها.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#wording",
+   "url": "chapters/chapter-1-lesson.html#wording", "page": 15,
    "label": "صياغة السيرة الذاتية"
   }
  },
@@ -258,7 +258,7 @@ const CH1_POOL = [
   "answer": true,
   "explanation": "صحيح، وغالباً يعقبها مقابلة أو أكثر.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#what",
+   "url": "chapters/chapter-1-lesson.html#what", "page": 5,
    "label": "ما هي السيرة الذاتية"
   }
  },
@@ -269,7 +269,7 @@ const CH1_POOL = [
   "answer": true,
   "explanation": "صحيح.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#what",
+   "url": "chapters/chapter-1-lesson.html#what", "page": 5,
    "label": "ما هي السيرة الذاتية"
   }
  },
@@ -280,7 +280,7 @@ const CH1_POOL = [
   "answer": false,
   "explanation": "خطأ: الترقيم الرقمي ممنوع؛ استخدم النقاط والشرطات والنجوم.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#format",
+   "url": "chapters/chapter-1-lesson.html#format", "page": 6,
    "label": "الشكل العام للسيرة"
   }
  },
@@ -291,7 +291,7 @@ const CH1_POOL = [
   "answer": true,
   "explanation": "صحيح: الأكثر استخداماً عالمياً.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#format",
+   "url": "chapters/chapter-1-lesson.html#format", "page": 5,
    "label": "الشكل العام للسيرة"
   }
  },
@@ -302,7 +302,7 @@ const CH1_POOL = [
   "answer": true,
   "explanation": "صحيح، وكذلك عند التقدم لوظيفة أكاديمية.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#education",
+   "url": "chapters/chapter-1-lesson.html#education", "page": 8,
    "label": "السيرة العلمية"
   }
  },
@@ -313,7 +313,7 @@ const CH1_POOL = [
   "answer": false,
   "explanation": "خطأ: يُضاف فقط في السير المقدمة لمناصب أكاديمية.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#others",
+   "url": "chapters/chapter-1-lesson.html#others", "page": 12,
    "label": "بقية الأقسام"
   }
  },
@@ -324,7 +324,7 @@ const CH1_POOL = [
   "answer": false,
   "explanation": "خطأ: لا تكتبهم إلا عند طلب أصحاب العمل.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#others",
+   "url": "chapters/chapter-1-lesson.html#others", "page": 13,
    "label": "بقية الأقسام"
   }
  },
@@ -335,7 +335,7 @@ const CH1_POOL = [
   "answer": false,
   "explanation": "خطأ: لا يُنصح بصورة إلا إذا طُلبت أو كانت نقطة تسويقية، وبتكون محافظة ومحترفة.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#wording",
+   "url": "chapters/chapter-1-lesson.html#wording", "page": 16,
    "label": "صياغة السيرة الذاتية"
   }
  },
@@ -346,7 +346,7 @@ const CH1_POOL = [
   "answer": false,
   "explanation": "خطأ: لا تذكر سلبياتك؛ لا مكان للشفافية السلبية بالسيرة.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#wording",
+   "url": "chapters/chapter-1-lesson.html#wording", "page": 15,
    "label": "صياغة السيرة الذاتية"
   }
  },
@@ -357,7 +357,7 @@ const CH1_POOL = [
   "answer": true,
   "explanation": "صحيح.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#others",
+   "url": "chapters/chapter-1-lesson.html#others", "page": 15,
    "label": "بقية الأقسام"
   }
  },
@@ -368,7 +368,7 @@ const CH1_POOL = [
   "answer": true,
   "explanation": "صحيح.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#wording",
+   "url": "chapters/chapter-1-lesson.html#wording", "page": 16,
    "label": "صياغة السيرة الذاتية"
   }
  },
@@ -379,7 +379,7 @@ const CH1_POOL = [
   "answer": false,
   "explanation": "خطأ: إذا كانت سيرتك المهنية ضعيفة، فكّر في نوع آخر من السير.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#types",
+   "url": "chapters/chapter-1-lesson.html#types", "page": 16,
    "label": "أنواع السيرة الذاتية"
   }
  },
@@ -390,7 +390,7 @@ const CH1_POOL = [
   "answer": true,
   "explanation": "صحيح.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#cover",
+   "url": "chapters/chapter-1-lesson.html#cover", "page": 21,
    "label": "خطاب المقدمة"
   }
  },
@@ -401,7 +401,7 @@ const CH1_POOL = [
   "answer": true,
   "explanation": "صحيح: تحفّز صاحب العمل لقراءة المزيد.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#opening",
+   "url": "chapters/chapter-1-lesson.html#opening", "page": 21,
    "label": "الفقرة الافتتاحية"
   }
  },
@@ -412,7 +412,7 @@ const CH1_POOL = [
   "answer": true,
   "explanation": "صحيح.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#closing",
+   "url": "chapters/chapter-1-lesson.html#closing", "page": 23,
    "label": "الفقرة الختامية"
   }
  },
@@ -429,7 +429,7 @@ const CH1_POOL = [
   "answerIndex": 0,
   "explanation": "الهدف الوظيفي هو الأهم.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#objective",
+   "url": "chapters/chapter-1-lesson.html#objective", "page": 8,
    "label": "الهدف الوظيفي"
   }
  },
@@ -446,7 +446,7 @@ const CH1_POOL = [
   "answerIndex": 3,
   "explanation": "أقسامه ثلاثة: الافتتاحية، الرئيسية، الختامية.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#cover",
+   "url": "chapters/chapter-1-lesson.html#cover", "page": 22,
    "label": "خطاب المقدمة"
   }
  },
@@ -463,7 +463,7 @@ const CH1_POOL = [
   "answerIndex": 3,
   "explanation": "تذكر إنجازاتك ومهاراتك وتاريخ عملك المرتبط مع تفاصيل.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#letter-body",
+   "url": "chapters/chapter-1-lesson.html#letter-body", "page": 22,
    "label": "الفقرة الرئيسية"
   }
  },
@@ -480,7 +480,7 @@ const CH1_POOL = [
   "answerIndex": 1,
   "explanation": "لأنه ما عنده خبرة عملية بعد.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#education",
+   "url": "chapters/chapter-1-lesson.html#education", "page": 8,
    "label": "السيرة العلمية"
   }
  },
@@ -497,7 +497,7 @@ const CH1_POOL = [
   "answerIndex": 3,
   "explanation": "لا تكتبهم إلا عند الطلب.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#others",
+   "url": "chapters/chapter-1-lesson.html#others", "page": 13,
    "label": "بقية الأقسام"
   }
  },
@@ -514,7 +514,7 @@ const CH1_POOL = [
   "answerIndex": 3,
   "explanation": "قائمة التدقيق تبدأ بالاسم البارز والعنوان الكامل وأرقام الاتصال.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#checklist",
+   "url": "chapters/chapter-1-lesson.html#checklist", "page": 6,
    "label": "تدقيق السيرة الذاتية"
   }
  },
@@ -525,7 +525,7 @@ const CH1_POOL = [
   "answer": false,
   "explanation": "خطأ: الترتيب زمني عكسي، من الأحدث إلى الأقدم.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#experience",
+   "url": "chapters/chapter-1-lesson.html#experience", "page": 8,
    "label": "الخبرة العملية"
   }
  },
@@ -536,7 +536,7 @@ const CH1_POOL = [
   "answer": false,
   "explanation": "خطأ: هي قالب موحّد للتقديم في أي دولة من الاتحاد (27 دولة).",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#types",
+   "url": "chapters/chapter-1-lesson.html#types", "page": 19,
    "label": "أنواع السيرة الذاتية"
   }
  },
@@ -547,7 +547,7 @@ const CH1_POOL = [
   "answer": false,
   "explanation": "خطأ: هذه نقطة الفقرة الافتتاحية. الفقرة الختامية تطلب فعلاً وتحدد موعد التواصل.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#closing",
+   "url": "chapters/chapter-1-lesson.html#closing", "page": 22,
    "label": "الفقرة الختامية"
   }
  },
@@ -558,7 +558,7 @@ const CH1_POOL = [
   "answer": false,
   "explanation": "خطأ: هذه صفات السيرة المرتبة زمنياً. أرباب العمل قلّما يقرؤون الوظيفية.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#types",
+   "url": "chapters/chapter-1-lesson.html#types", "page": 16,
    "label": "أنواع السيرة الذاتية"
   }
  },
@@ -569,7 +569,7 @@ const CH1_POOL = [
   "answer": false,
   "explanation": "خطأ: يمكن إرسالها كملف Word أو PDF أو عبر قالب موقع التوظيف.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#types",
+   "url": "chapters/chapter-1-lesson.html#types", "page": 18,
    "label": "أنواع السيرة الذاتية"
   }
  },
@@ -580,7 +580,7 @@ const CH1_POOL = [
   "explanation": "صحيح حسب المقرر: الهدف هو أداة الفلترة الأولى، فاجعله محدداً وذا معنى.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#contact",
+   "url": "chapters/chapter-1-lesson.html#contact", "page": 7,
    "label": "نصائح الهدف الوظيفي"
   }
  },
@@ -591,7 +591,7 @@ const CH1_POOL = [
   "explanation": "صحيح، مع إضافة المهارات المرتبطة بصلب العمل.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#contact",
+   "url": "chapters/chapter-1-lesson.html#contact", "page": 7,
    "label": "نصائح الهدف الوظيفي"
   }
  },
@@ -602,7 +602,7 @@ const CH1_POOL = [
   "explanation": "صحيح حسب المقرر: الأرقام لغة يفهمها أصحاب العمل.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#experience",
+   "url": "chapters/chapter-1-lesson.html#experience", "page": 8,
    "label": "نصائح الخبرة والتعليم"
   }
  },
@@ -613,7 +613,7 @@ const CH1_POOL = [
   "explanation": "خطأ: لا تُذكر إلا إذا كانت مدرسة متميزة ولها سجل مميز.",
   "answer": false,
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#experience",
+   "url": "chapters/chapter-1-lesson.html#experience", "page": 9,
    "label": "نصائح الخبرة والتعليم"
   }
  },
@@ -624,7 +624,7 @@ const CH1_POOL = [
   "explanation": "صحيح حسب المقرر.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#experience",
+   "url": "chapters/chapter-1-lesson.html#experience", "page": 8,
    "label": "نصائح الخبرة والتعليم"
   }
  },
@@ -641,7 +641,7 @@ const CH1_POOL = [
   ],
   "answerIndex": 1,
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#skills-courses",
+   "url": "chapters/chapter-1-lesson.html#skills-courses", "page": 9,
    "label": "المهارات والدورات"
   }
  },
@@ -652,7 +652,7 @@ const CH1_POOL = [
   "explanation": "صحيح؛ أغلب أصحاب العمل لا يهمهم أنك تحب السباحة أو الشطرنج.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#others",
+   "url": "chapters/chapter-1-lesson.html#others", "page": 13,
    "label": "تفاصيل بقية الأقسام"
   }
  },
@@ -663,21 +663,21 @@ const CH1_POOL = [
   "explanation": "خطأ: يُضاف فقط في السير الأكاديمية وللمناصب الأكاديمية.",
   "answer": false,
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#others",
+   "url": "chapters/chapter-1-lesson.html#others", "page": 12,
    "label": "تفاصيل بقية الأقسام"
   }
  },
   /* ===== أسئلة الكتاب (آخر الفصل) ===== */
-  {book:1, "origin": "bank", "type": "tf", "question": "السيرة الذاتية وثيقة تتضمن موجزاً أو قائمةً بالوظائف ذات الصلة بالخبرة والتعليم والمهارات والمقدرات الخاصة بصاحبها.", "answer": true, "explanation": "صح.", "ref": {"url": "chapters/chapter-1-lesson.html#what", "label": "مفهوم السيرة الذاتية"}},
-  {book:2, "origin": "bank", "type": "tf", "question": "أفضل أنواع السير الذاتية هي تلك المحافظة التي تمتلئ بالرسومات والزخرفات.", "answer": false, "explanation": "خطأ: السيرة لازم تكون واضحة ومرتبة بدون زخرفة زايدة.", "ref": {"url": "chapters/chapter-1-lesson.html#format", "label": "تنسيق السيرة الذاتية"}},
-  {book:4, "origin": "bank", "type": "tf", "question": "في قسم الخبرة العملية نقوم بذكر الخبرات العملية بترتيب تصاعدي من الأقدم إلى الأحدث.", "answer": false, "explanation": "خطأ: بترتيب زمني عكسي، من الأحدث للأقدم.", "ref": {"url": "chapters/chapter-1-lesson.html#experience", "label": "الخبرة العملية"}},
-  {book:5, "origin": "bank", "type": "tf", "question": "في قسم التعليم أدرج شهاداتك العلمية بترتيب تنازلي عكسي من الأحدث إلى الأقدم.", "answer": true, "explanation": "صح.", "ref": {"url": "chapters/chapter-1-lesson.html#sections", "label": "أقسام السيرة الذاتية"}},
-  {book:6, "origin": "bank", "type": "tf", "question": "إذا كنت تبحث عن وظائف مختلفة إلى حد ما مع شركات مختلفة، يجب عليك صياغة سير ذاتية مختلفة لكل منها هدف وظيفي وتوضح بها مهاراتك المناسبة لتلك الوظيفة.", "answer": true, "explanation": "صح.", "ref": {"url": "chapters/chapter-1-lesson.html#wording", "label": "صياغة السيرة الذاتية"}},
-  {book:7, "origin": "bank", "type": "tf", "question": "تعمل السيرة الذاتية المرتبة وظيفياً بشكل جيد للذين يسعون إلى تغيير وظائفهم ويوجد تنوع في التاريخ الوظيفي وقليل من الخبرة في العمل.", "answer": true, "explanation": "صح: هاي من مزايا السيرة الوظيفية.", "ref": {"url": "chapters/chapter-1-lesson.html#types", "label": "أنواع السيرة الذاتية"}},
-  {book:8, "origin": "bank", "type": "tf", "question": "إن السيرة الذاتية المرتبة زمنياً تعمل بشكل جيد لمن كانت سيرته المهنية/العملية ضعيفة وفيها فوارق زمنية بين عمل وآخر.", "answer": false, "explanation": "خطأ: هاد بيناسب السيرة الوظيفية، أما الزمنية فبتكشف الفجوات.", "ref": {"url": "chapters/chapter-1-lesson.html#types", "label": "أنواع السيرة الذاتية"}},
-  {book:9, "origin": "bank", "type": "tf", "question": "في الفقرة الرئيسة من خطاب/رسالة المقدمة، قدّم نفسك كمرشح قوي، واذكر باختصار إنجازاتك العملية والأكاديمية ومهاراتك وتاريخ عملك ذا الصلة بالفرصة التي تتقدم إليها.", "answer": true, "explanation": "صح.", "ref": {"url": "chapters/chapter-1-lesson.html#cover", "label": "خطاب المقدمة"}},
-  {book:10, "origin": "bank", "type": "tf", "question": "في الفقرة الختامية من خطاب/رسالة المقدمة يجب أن تذكر شيئاً مثيراً للاهتمام عن الشركة وليس مجرد شيء موجود عبر الإنترنت ويعلمه الجميع.", "answer": false, "explanation": "خطأ: هاي نقطة الفقرة الافتتاحية. الختامية بدها طلب فعل بثقة وموعد للتواصل.", "ref": {"url": "chapters/chapter-1-lesson.html#cover", "label": "خطاب المقدمة"}},
-  {book:11, "origin": "bank", "type": "mcq", "question": "في حال كان لديك عدة أهداف وظيفية يجب أن:", "options": ["تقوم بصياغة سير ذاتية مختلفة لكل منها هدف وظيفي", "تقوم بصياغة سيرة ذاتية واحدة لكل تلك الأهداف الوظيفية", "تجمع الأهداف غير المرتبطة مع بعضها البعض بسيرة ذاتية واحدة", "تقوم بصياغة رسالة مقدمة تحتوي على كل تلك الأهداف الوظيفية المختلفة"], "answerIndex": 0, "explanation": "لكل هدف وظيفي سيرة خاصة فيه.", "ref": {"url": "chapters/chapter-1-lesson.html#wording", "label": "صياغة السيرة الذاتية"}},
-  {book:13, "origin": "bank", "type": "mcq", "question": "من مساوئ السيرة الذاتية المرتبة وظيفياً:", "options": ["تستخدم للسيرة المهنية الضعيفة ذات الفوارق الزمنية بين عمل وآخر", "تعمل بشكل جيد للذين يسعون إلى تغيير وظائفهم", "تستخدم للوظائف التي تتطلب مهارات محددة جداً بغض النظر عن عامل الزمن", "أرباب العمل يرون القليل منها وقد يزعج البعض منهم قراءتها"], "answerIndex": 3, "explanation": "التلاتة الأولى مزايا، والعيب إنو أصحاب العمل ما متعودين عليها.", "ref": {"url": "chapters/chapter-1-lesson.html#types", "label": "أنواع السيرة الذاتية"}},
-  {book:15, "origin": "bank", "type": "mcq", "question": "في الفقرة الافتتاحية من رسالة/خطاب المقدمة:", "options": ["لا يجب عليك أن تقول بشكل مباشر سبب اهتمامك بالعمل لدى هذه المنظمة", "يجب أن تذكر شيئاً مثيراً للاهتمام عن الشركة يدل على أنك مهتم بالشركة والعمل فيها عن قناعة", "لا يجب عليك أن تحدد كيف تعرفت على الوظيفة", "اذكر أنك ستتواصل مع صاحب العمل في غضون عشرة أيام إلى ثلاثة أسابيع"], "answerIndex": 1, "explanation": "الافتتاحية «طعم» بيحفّز صاحب العمل. (التواصل خلال 10 أيام لـ 3 أسابيع من الختامية.)", "ref": {"url": "chapters/chapter-1-lesson.html#cover", "label": "خطاب المقدمة"}}
+  {book:1, "origin": "bank", "type": "tf", "question": "السيرة الذاتية وثيقة تتضمن موجزاً أو قائمةً بالوظائف ذات الصلة بالخبرة والتعليم والمهارات والمقدرات الخاصة بصاحبها.", "answer": true, "explanation": "صح.", "ref": {"url": "chapters/chapter-1-lesson.html#what", "page": 5, "label": "مفهوم السيرة الذاتية"}},
+  {book:2, "origin": "bank", "type": "tf", "question": "أفضل أنواع السير الذاتية هي تلك المحافظة التي تمتلئ بالرسومات والزخرفات.", "answer": false, "explanation": "خطأ: السيرة لازم تكون واضحة ومرتبة بدون زخرفة زايدة.", "ref": {"url": "chapters/chapter-1-lesson.html#format", "page": 5, "label": "تنسيق السيرة الذاتية"}},
+  {book:4, "origin": "bank", "type": "tf", "question": "في قسم الخبرة العملية نقوم بذكر الخبرات العملية بترتيب تصاعدي من الأقدم إلى الأحدث.", "answer": false, "explanation": "خطأ: بترتيب زمني عكسي، من الأحدث للأقدم.", "ref": {"url": "chapters/chapter-1-lesson.html#experience", "page": 8, "label": "الخبرة العملية"}},
+  {book:5, "origin": "bank", "type": "tf", "question": "في قسم التعليم أدرج شهاداتك العلمية بترتيب تنازلي عكسي من الأحدث إلى الأقدم.", "answer": true, "explanation": "صح.", "ref": {"url": "chapters/chapter-1-lesson.html#sections", "page": 8, "label": "أقسام السيرة الذاتية"}},
+  {book:6, "origin": "bank", "type": "tf", "question": "إذا كنت تبحث عن وظائف مختلفة إلى حد ما مع شركات مختلفة، يجب عليك صياغة سير ذاتية مختلفة لكل منها هدف وظيفي وتوضح بها مهاراتك المناسبة لتلك الوظيفة.", "answer": true, "explanation": "صح.", "ref": {"url": "chapters/chapter-1-lesson.html#wording", "page": 15, "label": "صياغة السيرة الذاتية"}},
+  {book:7, "origin": "bank", "type": "tf", "question": "تعمل السيرة الذاتية المرتبة وظيفياً بشكل جيد للذين يسعون إلى تغيير وظائفهم ويوجد تنوع في التاريخ الوظيفي وقليل من الخبرة في العمل.", "answer": true, "explanation": "صح: هاي من مزايا السيرة الوظيفية.", "ref": {"url": "chapters/chapter-1-lesson.html#types", "page": 17, "label": "أنواع السيرة الذاتية"}},
+  {book:8, "origin": "bank", "type": "tf", "question": "إن السيرة الذاتية المرتبة زمنياً تعمل بشكل جيد لمن كانت سيرته المهنية/العملية ضعيفة وفيها فوارق زمنية بين عمل وآخر.", "answer": false, "explanation": "خطأ: هاد بيناسب السيرة الوظيفية، أما الزمنية فبتكشف الفجوات.", "ref": {"url": "chapters/chapter-1-lesson.html#types", "page": 17, "label": "أنواع السيرة الذاتية"}},
+  {book:9, "origin": "bank", "type": "tf", "question": "في الفقرة الرئيسة من خطاب/رسالة المقدمة، قدّم نفسك كمرشح قوي، واذكر باختصار إنجازاتك العملية والأكاديمية ومهاراتك وتاريخ عملك ذا الصلة بالفرصة التي تتقدم إليها.", "answer": true, "explanation": "صح.", "ref": {"url": "chapters/chapter-1-lesson.html#cover", "page": 22, "label": "خطاب المقدمة"}},
+  {book:10, "origin": "bank", "type": "tf", "question": "في الفقرة الختامية من خطاب/رسالة المقدمة يجب أن تذكر شيئاً مثيراً للاهتمام عن الشركة وليس مجرد شيء موجود عبر الإنترنت ويعلمه الجميع.", "answer": false, "explanation": "خطأ: هاي نقطة الفقرة الافتتاحية. الختامية بدها طلب فعل بثقة وموعد للتواصل.", "ref": {"url": "chapters/chapter-1-lesson.html#cover", "page": 21, "label": "خطاب المقدمة"}},
+  {book:11, "origin": "bank", "type": "mcq", "question": "في حال كان لديك عدة أهداف وظيفية يجب أن:", "options": ["تقوم بصياغة سير ذاتية مختلفة لكل منها هدف وظيفي", "تقوم بصياغة سيرة ذاتية واحدة لكل تلك الأهداف الوظيفية", "تجمع الأهداف غير المرتبطة مع بعضها البعض بسيرة ذاتية واحدة", "تقوم بصياغة رسالة مقدمة تحتوي على كل تلك الأهداف الوظيفية المختلفة"], "answerIndex": 0, "explanation": "لكل هدف وظيفي سيرة خاصة فيه.", "ref": {"url": "chapters/chapter-1-lesson.html#wording", "page": 15, "label": "صياغة السيرة الذاتية"}},
+  {book:13, "origin": "bank", "type": "mcq", "question": "من مساوئ السيرة الذاتية المرتبة وظيفياً:", "options": ["تستخدم للسيرة المهنية الضعيفة ذات الفوارق الزمنية بين عمل وآخر", "تعمل بشكل جيد للذين يسعون إلى تغيير وظائفهم", "تستخدم للوظائف التي تتطلب مهارات محددة جداً بغض النظر عن عامل الزمن", "أرباب العمل يرون القليل منها وقد يزعج البعض منهم قراءتها"], "answerIndex": 3, "explanation": "التلاتة الأولى مزايا، والعيب إنو أصحاب العمل ما متعودين عليها.", "ref": {"url": "chapters/chapter-1-lesson.html#types", "page": 17, "label": "أنواع السيرة الذاتية"}},
+  {book:15, "origin": "bank", "type": "mcq", "question": "في الفقرة الافتتاحية من رسالة/خطاب المقدمة:", "options": ["لا يجب عليك أن تقول بشكل مباشر سبب اهتمامك بالعمل لدى هذه المنظمة", "يجب أن تذكر شيئاً مثيراً للاهتمام عن الشركة يدل على أنك مهتم بالشركة والعمل فيها عن قناعة", "لا يجب عليك أن تحدد كيف تعرفت على الوظيفة", "اذكر أنك ستتواصل مع صاحب العمل في غضون عشرة أيام إلى ثلاثة أسابيع"], "answerIndex": 1, "explanation": "الافتتاحية «طعم» بيحفّز صاحب العمل. (التواصل خلال 10 أيام لـ 3 أسابيع من الختامية.)", "ref": {"url": "chapters/chapter-1-lesson.html#cover", "page": 21, "label": "خطاب المقدمة"}}
 ];

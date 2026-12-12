@@ -14,7 +14,7 @@ const CH8_POOL = [
   "answerIndex": 1,
   "explanation": "Name Box.",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#interface",
+   "url": "chapters/chapter-8-lesson.html#interface", "page": 174,
    "label": "واجهة Excel 2016"
   }
  },
@@ -31,7 +31,7 @@ const CH8_POOL = [
   "answerIndex": 0,
   "explanation": "Formula Bar.",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#interface",
+   "url": "chapters/chapter-8-lesson.html#interface", "page": 174,
    "label": "واجهة Excel 2016"
   }
  },
@@ -46,7 +46,7 @@ const CH8_POOL = [
   ],
   "explanation": "Insert Function (fx).",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#interface",
+   "url": "chapters/chapter-8-lesson.html#interface", "page": 174,
    "label": "واجهة Excel 2016"
   }
  },
@@ -57,7 +57,7 @@ const CH8_POOL = [
   "answer": true,
   "explanation": "صح ✔️ — Workbook = مجموعة Worksheets.",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#workbook",
+   "url": "chapters/chapter-8-lesson.html#workbook", "page": 175,
    "label": "المصنفات"
   }
  },
@@ -74,7 +74,7 @@ const CH8_POOL = [
   "answerIndex": 1,
   "explanation": "Ctrl + N.",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#workbook",
+   "url": "chapters/chapter-8-lesson.html#workbook", "page": 175,
    "label": "المصنفات"
   }
  },
@@ -84,7 +84,7 @@ const CH8_POOL = [
   "answer": true,
   "explanation": "صح ✔️ — حسب المقرر.",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#workbook",
+   "url": "chapters/chapter-8-lesson.html#workbook", "page": 177,
    "label": "المصنفات"
   }
  },
@@ -101,7 +101,7 @@ const CH8_POOL = [
   "answerIndex": 1,
   "explanation": "القالب Template.",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#workbook",
+   "url": "chapters/chapter-8-lesson.html#workbook", "page": 176,
    "label": "المصنفات"
   }
  },
@@ -112,7 +112,7 @@ const CH8_POOL = [
   "answer": true,
   "explanation": "صح ✔️",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#sheets",
+   "url": "chapters/chapter-8-lesson.html#sheets", "page": 177,
    "label": "أوراق العمل"
   }
  },
@@ -123,7 +123,7 @@ const CH8_POOL = [
   "answer": false,
   "explanation": "خطأ — للمتباعدة <b>Ctrl</b>، والـShift للمتجاورة.",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#sheets",
+   "url": "chapters/chapter-8-lesson.html#sheets", "page": 179,
    "label": "أوراق العمل"
   }
  },
@@ -134,7 +134,7 @@ const CH8_POOL = [
   "answer": false,
   "explanation": "خطأ — للمتجاورة <b>Shift</b> (الأولى + الأخيرة).",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#sheets",
+   "url": "chapters/chapter-8-lesson.html#sheets", "page": 179,
    "label": "أوراق العمل"
   }
  },
@@ -145,7 +145,7 @@ const CH8_POOL = [
   "answer": false,
   "explanation": "خطأ — <b>يجب</b>؛ لما تنقر على اسم الورقة بتصير نشطة.",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#sheets",
+   "url": "chapters/chapter-8-lesson.html#sheets", "page": 179,
    "label": "أوراق العمل"
   }
  },
@@ -155,7 +155,7 @@ const CH8_POOL = [
   "answer": true,
   "explanation": "صح ✔️",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#sheets",
+   "url": "chapters/chapter-8-lesson.html#sheets", "page": 180,
    "label": "أوراق العمل"
   }
  },
@@ -166,7 +166,7 @@ const CH8_POOL = [
   "answer": false,
   "explanation": "خطأ — <b>لا يمكن</b>؛ لازم تضل ورقة وحدة عالأقل.",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#sheets",
+   "url": "chapters/chapter-8-lesson.html#sheets", "page": 180,
    "label": "أوراق العمل"
   }
  },
@@ -177,7 +177,7 @@ const CH8_POOL = [
   "answer": true,
   "explanation": "صح ✔️ — حسب المقرر: مع Ctrl = نسخ، وبلا Ctrl = نقل.",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#sheets",
+   "url": "chapters/chapter-8-lesson.html#sheets", "page": 181,
    "label": "أوراق العمل"
   }
  },
@@ -188,7 +188,7 @@ const CH8_POOL = [
   "answer": true,
   "explanation": "صح ✔️ — Move or Copy Sheet، وفعّل Create a copy للنسخ.",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#sheets",
+   "url": "chapters/chapter-8-lesson.html#sheets", "page": 180,
    "label": "أوراق العمل"
   }
  },
@@ -198,7 +198,7 @@ const CH8_POOL = [
   "answer": true,
   "explanation": "صح ✔️ — و Ctrl مع السهم الأيسر لأول ورقة.",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#sheets",
+   "url": "chapters/chapter-8-lesson.html#sheets", "page": 179,
    "label": "أوراق العمل"
   }
  },
@@ -215,7 +215,7 @@ const CH8_POOL = [
   "answerIndex": 1,
   "explanation": "كلمة Sheet + رقم.",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#sheets",
+   "url": "chapters/chapter-8-lesson.html#sheets", "page": 178,
    "label": "أوراق العمل"
   }
  },
@@ -231,7 +231,7 @@ const CH8_POOL = [
   "answerIndex": 2,
   "explanation": "الاثنين صح، وبعدين Enter.",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#sheets",
+   "url": "chapters/chapter-8-lesson.html#sheets", "page": 178,
    "label": "أوراق العمل"
   }
  },
@@ -246,7 +246,7 @@ const CH8_POOL = [
   ],
   "explanation": "Create a copy.",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#sheets",
+   "url": "chapters/chapter-8-lesson.html#sheets", "page": 180,
    "label": "أوراق العمل"
   }
  },
@@ -257,7 +257,7 @@ const CH8_POOL = [
   "answer": true,
   "explanation": "صح ✔️ — الصفوف بالأرقام، والأعمدة بالأحرف، والخلية تقاطعهم.",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#rowscols",
+   "url": "chapters/chapter-8-lesson.html#rowscols", "page": 186,
    "label": "الأعمدة والصفوف والتجميد"
   }
  },
@@ -268,7 +268,7 @@ const CH8_POOL = [
   "answer": false,
   "explanation": "خطأ — <b>قبل</b> العمود المحدد.",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#rowscols",
+   "url": "chapters/chapter-8-lesson.html#rowscols", "page": 182,
    "label": "الأعمدة والصفوف والتجميد"
   }
  },
@@ -279,7 +279,7 @@ const CH8_POOL = [
   "answer": true,
   "explanation": "صح ✔️ — بدك 4 أعمدة؟ حدد 4.",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#rowscols",
+   "url": "chapters/chapter-8-lesson.html#rowscols", "page": 182,
    "label": "الأعمدة والصفوف والتجميد"
   }
  },
@@ -290,7 +290,7 @@ const CH8_POOL = [
   "answer": false,
   "explanation": "خطأ — <b>يمكن</b> (الخطوط اللي بين رؤوس الأعمدة والصفوف).",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#rowscols",
+   "url": "chapters/chapter-8-lesson.html#rowscols", "page": 184,
    "label": "الأعمدة والصفوف والتجميد"
   }
  },
@@ -301,7 +301,7 @@ const CH8_POOL = [
   "answer": false,
   "explanation": "خطأ — منحدد السطر <b>الرابع</b> (اللي بعدهم مباشرة).",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#rowscols",
+   "url": "chapters/chapter-8-lesson.html#rowscols", "page": 185,
    "label": "الأعمدة والصفوف والتجميد"
   }
  },
@@ -318,7 +318,7 @@ const CH8_POOL = [
   "answerIndex": 1,
   "explanation": "AutoFit Column Width.",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#rowscols",
+   "url": "chapters/chapter-8-lesson.html#rowscols", "page": 183,
    "label": "الأعمدة والصفوف والتجميد"
   }
  },
@@ -335,7 +335,7 @@ const CH8_POOL = [
   "answerIndex": 2,
   "explanation": "View ← Window ← Freeze Panes.",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#rowscols",
+   "url": "chapters/chapter-8-lesson.html#rowscols", "page": 184,
    "label": "الأعمدة والصفوف والتجميد"
   }
  },
@@ -352,7 +352,7 @@ const CH8_POOL = [
   "answerIndex": 1,
   "explanation": "العمود اللي بعدهم مباشرة.",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#rowscols",
+   "url": "chapters/chapter-8-lesson.html#rowscols", "page": 185,
    "label": "الأعمدة والصفوف والتجميد"
   }
  },
@@ -366,7 +366,7 @@ const CH8_POOL = [
   ],
   "explanation": "Unfreeze Panes.",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#rowscols",
+   "url": "chapters/chapter-8-lesson.html#rowscols", "page": 185,
    "label": "الأعمدة والصفوف والتجميد"
   }
  },
@@ -377,7 +377,7 @@ const CH8_POOL = [
   "answer": false,
   "explanation": "خطأ — الأعمدة <b>16,384</b>، والسطور 1,048,576.",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#cells",
+   "url": "chapters/chapter-8-lesson.html#cells", "page": 186,
    "label": "الخلايا والنطاقات والتنقل"
   }
  },
@@ -388,7 +388,7 @@ const CH8_POOL = [
   "answer": false,
   "explanation": "خطأ — السطور <b>1,048,576</b>.",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#cells",
+   "url": "chapters/chapter-8-lesson.html#cells", "page": 186,
    "label": "الخلايا والنطاقات والتنقل"
   }
  },
@@ -399,7 +399,7 @@ const CH8_POOL = [
   "answer": true,
   "explanation": "صح ✔️ — Range، وبيتكتب بنقطتين: A1:D1.",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#cells",
+   "url": "chapters/chapter-8-lesson.html#cells", "page": 186,
    "label": "الخلايا والنطاقات والتنقل"
   }
  },
@@ -410,7 +410,7 @@ const CH8_POOL = [
   "answer": false,
   "explanation": "خطأ — <b>أفقي</b> (نفس السطر).",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#cells",
+   "url": "chapters/chapter-8-lesson.html#cells", "page": 186,
    "label": "الخلايا والنطاقات والتنقل"
   }
  },
@@ -421,7 +421,7 @@ const CH8_POOL = [
   "answer": false,
   "explanation": "خطأ — <b>عمودي</b> (نفس العمود).",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#cells",
+   "url": "chapters/chapter-8-lesson.html#cells", "page": 186,
    "label": "الخلايا والنطاقات والتنقل"
   }
  },
@@ -432,7 +432,7 @@ const CH8_POOL = [
   "answer": false,
   "explanation": "خطأ — <b>Enter</b>.",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#cells",
+   "url": "chapters/chapter-8-lesson.html#cells", "page": 187,
    "label": "الخلايا والنطاقات والتنقل"
   }
  },
@@ -443,7 +443,7 @@ const CH8_POOL = [
   "answer": false,
   "explanation": "خطأ — <b>Shift + Enter</b>.",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#cells",
+   "url": "chapters/chapter-8-lesson.html#cells", "page": 187,
    "label": "الخلايا والنطاقات والتنقل"
   }
  },
@@ -454,7 +454,7 @@ const CH8_POOL = [
   "answer": true,
   "explanation": "صح ✔️ — و Shift + Tab للسابقة.",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#cells",
+   "url": "chapters/chapter-8-lesson.html#cells", "page": 187,
    "label": "الخلايا والنطاقات والتنقل"
   }
  },
@@ -465,7 +465,7 @@ const CH8_POOL = [
   "answer": true,
   "explanation": "صح ✔️",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#cells",
+   "url": "chapters/chapter-8-lesson.html#cells", "page": 187,
    "label": "الخلايا والنطاقات والتنقل"
   }
  },
@@ -476,7 +476,7 @@ const CH8_POOL = [
   "answer": false,
   "explanation": "خطأ — <b>Ctrl + Home</b> (الخلية A1).",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#cells",
+   "url": "chapters/chapter-8-lesson.html#cells", "page": 187,
    "label": "الخلايا والنطاقات والتنقل"
   }
  },
@@ -487,7 +487,7 @@ const CH8_POOL = [
   "answer": true,
   "explanation": "صح ✔️",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#cells",
+   "url": "chapters/chapter-8-lesson.html#cells", "page": 187,
    "label": "الخلايا والنطاقات والتنقل"
   }
  },
@@ -498,7 +498,7 @@ const CH8_POOL = [
   "answer": true,
   "explanation": "صح ✔️ — النقرة الوحدة والكتابة بتمسح القديم.",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#cells",
+   "url": "chapters/chapter-8-lesson.html#cells", "page": 187,
    "label": "الخلايا والنطاقات والتنقل"
   }
  },
@@ -514,7 +514,7 @@ const CH8_POOL = [
   "answerIndex": 1,
   "explanation": "حرف العمود + رقم السطر.",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#cells",
+   "url": "chapters/chapter-8-lesson.html#cells", "page": 186,
    "label": "الخلايا والنطاقات والتنقل"
   }
  },
@@ -530,7 +530,7 @@ const CH8_POOL = [
   "answerIndex": 2,
   "explanation": "الاثنين.",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#cells",
+   "url": "chapters/chapter-8-lesson.html#cells", "page": 187,
    "label": "الخلايا والنطاقات والتنقل"
   }
  },
@@ -541,7 +541,7 @@ const CH8_POOL = [
   "answer": false,
   "explanation": "خطأ — الاستبدال <b>Ctrl + H</b>، و Ctrl + F للبحث.",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#find",
+   "url": "chapters/chapter-8-lesson.html#find", "page": 189,
    "label": "البحث والاستبدال والفرز"
   }
  },
@@ -551,7 +551,7 @@ const CH8_POOL = [
   "answer": true,
   "explanation": "صح ✔️",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#find",
+   "url": "chapters/chapter-8-lesson.html#find", "page": 189,
    "label": "البحث والاستبدال والفرز"
   }
  },
@@ -568,7 +568,7 @@ const CH8_POOL = [
   "answerIndex": 0,
   "explanation": "Add Level ← Then By.",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#find",
+   "url": "chapters/chapter-8-lesson.html#find", "page": 190,
    "label": "البحث والاستبدال والفرز"
   }
  },
@@ -585,7 +585,7 @@ const CH8_POOL = [
   "answerIndex": 0,
   "explanation": "Sort & Filter.",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#find",
+   "url": "chapters/chapter-8-lesson.html#find", "page": 190,
    "label": "البحث والاستبدال والفرز"
   }
  },
@@ -600,7 +600,7 @@ const CH8_POOL = [
   "answerIndex": 1,
   "explanation": "التعبئة Fill: باقتراح، أو بالسلاسل، أو بمقبض التعبئة.",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#fill",
+   "url": "chapters/chapter-8-lesson.html#fill", "page": 191,
    "label": "التعبئة"
   }
  },
@@ -611,7 +611,7 @@ const CH8_POOL = [
   "answer": true,
   "explanation": "صح ✔️ — بتسحبه لتعبّي أرقام، تواريخ، أيام، أشهر، أو تطبّق معادلة.",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#fill",
+   "url": "chapters/chapter-8-lesson.html#fill", "page": 192,
    "label": "التعبئة"
   }
  },
@@ -628,7 +628,7 @@ const CH8_POOL = [
   "answerIndex": 0,
   "explanation": "بتزيد 5 وبتوقف عند 10.",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#fill",
+   "url": "chapters/chapter-8-lesson.html#fill", "page": 192,
    "label": "التعبئة"
   }
  },
@@ -642,7 +642,7 @@ const CH8_POOL = [
   ],
   "explanation": "Stop Value، و Step Value مقدار الخطوة.",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#fill",
+   "url": "chapters/chapter-8-lesson.html#fill", "page": 192,
    "label": "التعبئة"
   }
  },
@@ -652,7 +652,7 @@ const CH8_POOL = [
   "explanation": "خطأ: Alt + F4 بيسكّر البرنامج كله. لإغلاق المصنف بس: Ctrl + W أو Ctrl + F4.",
   "answer": false,
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#workbook",
+   "url": "chapters/chapter-8-lesson.html#workbook", "page": 177,
    "label": "المصنفات"
   }
  },
@@ -662,7 +662,7 @@ const CH8_POOL = [
   "explanation": "صح: متل B3.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#cells",
+   "url": "chapters/chapter-8-lesson.html#cells", "page": 177,
    "label": "الخلايا"
   }
  },
@@ -672,7 +672,7 @@ const CH8_POOL = [
   "explanation": "خطأ: Ctrl + Home بيروح على A1، وCtrl + End بيروح لآخر خلية فيها بيانات.",
   "answer": false,
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#cells",
+   "url": "chapters/chapter-8-lesson.html#cells", "page": 187,
    "label": "الخلايا"
   }
  },
@@ -688,7 +688,7 @@ const CH8_POOL = [
   ],
   "answerIndex": 2,
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#cells",
+   "url": "chapters/chapter-8-lesson.html#cells", "page": 187,
    "label": "الخلايا"
   }
  },
@@ -704,7 +704,7 @@ const CH8_POOL = [
   ],
   "answerIndex": 0,
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#cells",
+   "url": "chapters/chapter-8-lesson.html#cells", "page": 179,
    "label": "الخلايا"
   }
  },
@@ -720,7 +720,7 @@ const CH8_POOL = [
   ],
   "answerIndex": 1,
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#sheets",
+   "url": "chapters/chapter-8-lesson.html#sheets", "page": 179,
    "label": "أوراق العمل"
   }
  }

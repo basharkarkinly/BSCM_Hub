@@ -8,7 +8,7 @@ const CH9_POOL = [
   "answer": true,
   "explanation": "صح ✔️ — بتتكون من معاملات وعلامات عمليات حسابية.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#formulas",
+   "url": "chapters/chapter-9-lesson.html#formulas", "page": 197,
    "label": "الصيغ وأولويات العمليات"
   }
  },
@@ -19,7 +19,7 @@ const CH9_POOL = [
   "answer": true,
   "explanation": "صح ✔️",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#formulas",
+   "url": "chapters/chapter-9-lesson.html#formulas", "page": 197,
    "label": "الصيغ وأولويات العمليات"
   }
  },
@@ -30,7 +30,7 @@ const CH9_POOL = [
   "answer": false,
   "explanation": "خطأ — بينفذها <b>حسب أولوية العمليات</b> بقواعد الرياضيات: الأس، ثم الضرب والقسمة، ثم الجمع والطرح.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#formulas",
+   "url": "chapters/chapter-9-lesson.html#formulas", "page": 197,
    "label": "الصيغ وأولويات العمليات"
   }
  },
@@ -41,7 +41,7 @@ const CH9_POOL = [
   "answer": true,
   "explanation": "صح ✔️",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#formulas",
+   "url": "chapters/chapter-9-lesson.html#formulas", "page": 198,
    "label": "الصيغ وأولويات العمليات"
   }
  },
@@ -58,7 +58,7 @@ const CH9_POOL = [
   "answerIndex": 0,
   "explanation": "4×6=24 ← ÷3=8 ← 2+8=10 ← 10−1=9.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#formulas",
+   "url": "chapters/chapter-9-lesson.html#formulas", "page": 197,
    "label": "الصيغ وأولويات العمليات"
   }
  },
@@ -75,7 +75,7 @@ const CH9_POOL = [
   "answerIndex": 1,
   "explanation": "(6)×6=36 ← ÷(2)=18.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#formulas",
+   "url": "chapters/chapter-9-lesson.html#formulas", "page": 197,
    "label": "الصيغ وأولويات العمليات"
   }
  },
@@ -92,7 +92,7 @@ const CH9_POOL = [
   "answerIndex": 2,
   "explanation": "الأس أولاً، ثم الضرب والقسمة، ثم الجمع والطرح.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#formulas",
+   "url": "chapters/chapter-9-lesson.html#formulas", "page": 198,
    "label": "الصيغ وأولويات العمليات"
   }
  },
@@ -103,7 +103,7 @@ const CH9_POOL = [
   "answer": true,
   "explanation": "صح ✔️",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#formulas",
+   "url": "chapters/chapter-9-lesson.html#formulas", "page": 199,
    "label": "الصيغ وأولويات العمليات"
   }
  },
@@ -114,7 +114,7 @@ const CH9_POOL = [
   "answer": false,
   "explanation": "خطأ — #DIV/0! خطأ <b>القسمة على صفر</b>.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#errors",
+   "url": "chapters/chapter-9-lesson.html#errors", "page": 199,
    "label": "رسائل الخطأ في الصيغ"
   }
  },
@@ -125,7 +125,7 @@ const CH9_POOL = [
   "answer": false,
   "explanation": "خطأ — #NAME? خطأ <b>الكتابة في الصيغة</b> (أسماء خلايا خاطئة).",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#errors",
+   "url": "chapters/chapter-9-lesson.html#errors", "page": 199,
    "label": "رسائل الخطأ في الصيغ"
   }
  },
@@ -136,7 +136,7 @@ const CH9_POOL = [
   "answer": true,
   "explanation": "صح ✔️ — حسب المقرر: بيحدث عند كتابة تعبير ما بينحسب.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#errors",
+   "url": "chapters/chapter-9-lesson.html#errors", "page": 199,
    "label": "رسائل الخطأ في الصيغ"
   }
  },
@@ -147,7 +147,7 @@ const CH9_POOL = [
   "answer": true,
   "explanation": "صح ✔️",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#errors",
+   "url": "chapters/chapter-9-lesson.html#errors", "page": 199,
    "label": "رسائل الخطأ في الصيغ"
   }
  },
@@ -164,7 +164,7 @@ const CH9_POOL = [
   "answerIndex": 3,
   "explanation": "#VALUE! — متل تمرير أحرف بدل أرقام لعملية جمع.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#errors",
+   "url": "chapters/chapter-9-lesson.html#errors", "page": 199,
    "label": "رسائل الخطأ في الصيغ"
   }
  },
@@ -181,7 +181,7 @@ const CH9_POOL = [
   "answerIndex": 2,
   "explanation": "بالمقرر: #NULL! «خطأ مرجع الخلايا»، و #REF! «خطأ مرجع على خلايا محذوفة».",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#errors",
+   "url": "chapters/chapter-9-lesson.html#errors", "page": 199,
    "label": "رسائل الخطأ في الصيغ"
   }
  },
@@ -197,7 +197,7 @@ const CH9_POOL = [
   "answerIndex": 0,
   "explanation": "#DIV/0!.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#errors",
+   "url": "chapters/chapter-9-lesson.html#errors", "page": 199,
    "label": "رسائل الخطأ في الصيغ"
   }
  },
@@ -213,7 +213,7 @@ const CH9_POOL = [
   "answerIndex": 1,
   "explanation": "#NAME?.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#errors",
+   "url": "chapters/chapter-9-lesson.html#errors", "page": 199,
    "label": "رسائل الخطأ في الصيغ"
   }
  },
@@ -230,7 +230,7 @@ const CH9_POOL = [
   "answerIndex": 3,
   "explanation": "#REF!.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#errors",
+   "url": "chapters/chapter-9-lesson.html#errors", "page": 199,
    "label": "رسائل الخطأ في الصيغ"
   }
  },
@@ -241,7 +241,7 @@ const CH9_POOL = [
   "answer": false,
   "explanation": "خطأ — الافتراضي <b>المرجع النسبي</b>.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#refs",
+   "url": "chapters/chapter-9-lesson.html#refs", "page": 200,
    "label": "المرجع النسبي والمطلق"
   }
  },
@@ -252,7 +252,7 @@ const CH9_POOL = [
   "answer": false,
   "explanation": "خطأ — المطلق <b>ما بيتغيّر</b> عند السحب (منحط $).",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#refs",
+   "url": "chapters/chapter-9-lesson.html#refs", "page": 200,
    "label": "المرجع النسبي والمطلق"
   }
  },
@@ -263,7 +263,7 @@ const CH9_POOL = [
   "answer": true,
   "explanation": "صح ✔️",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#refs",
+   "url": "chapters/chapter-9-lesson.html#refs", "page": 200,
    "label": "المرجع النسبي والمطلق"
   }
  },
@@ -280,7 +280,7 @@ const CH9_POOL = [
   "answerIndex": 3,
   "explanation": "$ قبل حرف العمود وقبل رقم الصف.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#refs",
+   "url": "chapters/chapter-9-lesson.html#refs", "page": 200,
    "label": "المرجع النسبي والمطلق"
   }
  },
@@ -295,7 +295,7 @@ const CH9_POOL = [
   ],
   "explanation": "$H$2.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#refs",
+   "url": "chapters/chapter-9-lesson.html#refs", "page": 200,
    "label": "المرجع النسبي والمطلق"
   }
  },
@@ -306,7 +306,7 @@ const CH9_POOL = [
   "answer": true,
   "explanation": "صح ✔️ — من SUM البسيطة للوغاريتمية.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#math",
+   "url": "chapters/chapter-9-lesson.html#math", "page": 201,
    "label": "الدوال الرياضية والتقريب"
   }
  },
@@ -322,7 +322,7 @@ const CH9_POOL = [
   "answerIndex": 0,
   "explanation": "EVEN رياضية (تقريب)، PMT مالية.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#math",
+   "url": "chapters/chapter-9-lesson.html#math", "page": 203,
    "label": "الدوال الرياضية والتقريب"
   }
  },
@@ -338,7 +338,7 @@ const CH9_POOL = [
   "answerIndex": 1,
   "explanation": "ROUNDUP.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#math",
+   "url": "chapters/chapter-9-lesson.html#math", "page": 203,
    "label": "الدوال الرياضية والتقريب"
   }
  },
@@ -349,7 +349,7 @@ const CH9_POOL = [
   "answer": true,
   "explanation": "صح ✔️ — وبتدوّر آخر خانة لأقرب رقم للأدنى.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#math",
+   "url": "chapters/chapter-9-lesson.html#math", "page": 203,
    "label": "الدوال الرياضية والتقريب"
   }
  },
@@ -366,7 +366,7 @@ const CH9_POOL = [
   "answerIndex": 1,
   "explanation": "EVEN.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#math",
+   "url": "chapters/chapter-9-lesson.html#math", "page": 203,
    "label": "الدوال الرياضية والتقريب"
   }
  },
@@ -383,7 +383,7 @@ const CH9_POOL = [
   "answerIndex": 0,
   "explanation": "ODD.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#math",
+   "url": "chapters/chapter-9-lesson.html#math", "page": 203,
    "label": "الدوال الرياضية والتقريب"
   }
  },
@@ -400,7 +400,7 @@ const CH9_POOL = [
   "answerIndex": 1,
   "explanation": "≥5 للأعلى، و <5 للأدنى.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#math",
+   "url": "chapters/chapter-9-lesson.html#math", "page": 202,
    "label": "الدوال الرياضية والتقريب"
   }
  },
@@ -417,7 +417,7 @@ const CH9_POOL = [
   "answerIndex": 1,
   "explanation": "SUMIF(range, criteria, [sum_range]).",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#math",
+   "url": "chapters/chapter-9-lesson.html#math", "page": 202,
    "label": "الدوال الرياضية والتقريب"
   }
  },
@@ -434,7 +434,7 @@ const CH9_POOL = [
   "answerIndex": 1,
   "explanation": "PRODUCT.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#math",
+   "url": "chapters/chapter-9-lesson.html#math", "page": 201,
    "label": "الدوال الرياضية والتقريب"
   }
  },
@@ -448,7 +448,7 @@ const CH9_POOL = [
   ],
   "explanation": "آخر خانة 7 ≥ 5 فبتدوّر للأعلى: 3.5.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#math",
+   "url": "chapters/chapter-9-lesson.html#math", "page": 202,
    "label": "الدوال الرياضية والتقريب"
   }
  },
@@ -464,7 +464,7 @@ const CH9_POOL = [
   "answerIndex": 1,
   "explanation": "AVERAGE إحصائية.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#stats",
+   "url": "chapters/chapter-9-lesson.html#stats", "page": 204,
    "label": "الدوال الإحصائية ودوال العد"
   }
  },
@@ -482,7 +482,7 @@ const CH9_POOL = [
   "answerIndex": 4,
   "explanation": "الأربعة دوال عد.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#stats",
+   "url": "chapters/chapter-9-lesson.html#stats", "page": 205,
    "label": "الدوال الإحصائية ودوال العد"
   }
  },
@@ -499,7 +499,7 @@ const CH9_POOL = [
   "answerIndex": 2,
   "explanation": "COUNTA (نصوص وأرقام وتواريخ وصيغ وأخطاء).",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#stats",
+   "url": "chapters/chapter-9-lesson.html#stats", "page": 205,
    "label": "الدوال الإحصائية ودوال العد"
   }
  },
@@ -516,7 +516,7 @@ const CH9_POOL = [
   "answerIndex": 0,
   "explanation": "COUNT.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#stats",
+   "url": "chapters/chapter-9-lesson.html#stats", "page": 205,
    "label": "الدوال الإحصائية ودوال العد"
   }
  },
@@ -531,7 +531,7 @@ const CH9_POOL = [
   "answerIndex": 1,
   "explanation": "LARGE(array, k).",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#stats",
+   "url": "chapters/chapter-9-lesson.html#stats", "page": 206,
    "label": "الدوال الإحصائية ودوال العد"
   }
  },
@@ -546,7 +546,7 @@ const CH9_POOL = [
   "answerIndex": 0,
   "explanation": "MAX أعلى قيمة.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#stats",
+   "url": "chapters/chapter-9-lesson.html#stats", "page": 205,
    "label": "الدوال الإحصائية ودوال العد"
   }
  },
@@ -561,7 +561,7 @@ const CH9_POOL = [
   "answerIndex": 0,
   "explanation": "MEDIAN إحصائية، MID نصية.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#stats",
+   "url": "chapters/chapter-9-lesson.html#stats", "page": 206,
    "label": "الدوال الإحصائية ودوال العد"
   }
  },
@@ -578,7 +578,7 @@ const CH9_POOL = [
   "answerIndex": 1,
   "explanation": "SMALL(array, 3).",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#stats",
+   "url": "chapters/chapter-9-lesson.html#stats", "page": 206,
    "label": "الدوال الإحصائية ودوال العد"
   }
  },
@@ -592,7 +592,7 @@ const CH9_POOL = [
   ],
   "explanation": "AVERAGEIF(range, criteria, [average_range]).",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#stats",
+   "url": "chapters/chapter-9-lesson.html#stats", "page": 204,
    "label": "الدوال الإحصائية ودوال العد"
   }
  },
@@ -603,7 +603,7 @@ const CH9_POOL = [
   "answer": true,
   "explanation": "صح ✔️ — Present Value.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#finance",
+   "url": "chapters/chapter-9-lesson.html#finance", "page": 208,
    "label": "الدوال المالية"
   }
  },
@@ -619,7 +619,7 @@ const CH9_POOL = [
   "answerIndex": 0,
   "explanation": "PMT = Payment.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#finance",
+   "url": "chapters/chapter-9-lesson.html#finance", "page": 208,
    "label": "الدوال المالية"
   }
  },
@@ -636,7 +636,7 @@ const CH9_POOL = [
   "answerIndex": 1,
   "explanation": "FV = Future Value.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#finance",
+   "url": "chapters/chapter-9-lesson.html#finance", "page": 209,
    "label": "الدوال المالية"
   }
  },
@@ -653,7 +653,7 @@ const CH9_POOL = [
   "answerIndex": 1,
   "explanation": "rate الفائدة، nper عدد الدفعات، pv المبلغ.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#finance",
+   "url": "chapters/chapter-9-lesson.html#finance", "page": 208,
    "label": "الدوال المالية"
   }
  },
@@ -664,7 +664,7 @@ const CH9_POOL = [
   "answer": true,
   "explanation": "صح ✔️ — لتحويل القيم من سنوية لشهرية.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#finance",
+   "url": "chapters/chapter-9-lesson.html#finance", "page": 208,
    "label": "الدوال المالية"
   }
  },
@@ -679,7 +679,7 @@ const CH9_POOL = [
   "answerIndex": 1,
   "explanation": "NOW التاريخ والوقت الحاليين. MID نصية.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#text",
+   "url": "chapters/chapter-9-lesson.html#text", "page": 212,
    "label": "الدوال النصية ودوال التاريخ"
   }
  },
@@ -696,7 +696,7 @@ const CH9_POOL = [
   "answerIndex": 2,
   "explanation": "PROPER.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#text",
+   "url": "chapters/chapter-9-lesson.html#text", "page": 210,
    "label": "الدوال النصية ودوال التاريخ"
   }
  },
@@ -713,7 +713,7 @@ const CH9_POOL = [
   "answerIndex": 2,
   "explanation": "MID(text, start_num, num_chars).",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#text",
+   "url": "chapters/chapter-9-lesson.html#text", "page": 211,
    "label": "الدوال النصية ودوال التاريخ"
   }
  },
@@ -730,7 +730,7 @@ const CH9_POOL = [
   "answerIndex": 0,
   "explanation": "CONCATENATE.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#text",
+   "url": "chapters/chapter-9-lesson.html#text", "page": 211,
    "label": "الدوال النصية ودوال التاريخ"
   }
  },
@@ -747,7 +747,7 @@ const CH9_POOL = [
   "answerIndex": 1,
   "explanation": "MONTH.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#text",
+   "url": "chapters/chapter-9-lesson.html#text", "page": 212,
    "label": "الدوال النصية ودوال التاريخ"
   }
  },
@@ -769,7 +769,7 @@ const CH9_POOL = [
   "answer": true,
   "explanation": "صح ✔️ — True إذا تحقق شرط واحد عالأقل.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#lookup",
+   "url": "chapters/chapter-9-lesson.html#lookup", "page": 202,
    "label": "دوال البحث والدوال المنطقية ودوال المعلومات"
   }
  },
@@ -780,7 +780,7 @@ const CH9_POOL = [
   "answer": false,
   "explanation": "خطأ — AND بتعطي True إذا <b>تحققت كل الشروط</b>.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#lookup",
+   "url": "chapters/chapter-9-lesson.html#lookup", "page": 205,
    "label": "دوال البحث والدوال المنطقية ودوال المعلومات"
   }
  },
@@ -791,7 +791,7 @@ const CH9_POOL = [
   "answer": false,
   "explanation": "خطأ — ISODD للرقم <b>الفردي</b>، و ISEVEN للزوجي.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#lookup",
+   "url": "chapters/chapter-9-lesson.html#lookup", "page": 203,
    "label": "دوال البحث والدوال المنطقية ودوال المعلومات"
   }
  },
@@ -808,7 +808,7 @@ const CH9_POOL = [
   "answerIndex": 1,
   "explanation": "False مطابقة تامة، True (الافتراضي) تقريبية.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#lookup",
+   "url": "chapters/chapter-9-lesson.html#lookup", "page": 202,
    "label": "دوال البحث والدوال المنطقية ودوال المعلومات"
   }
  },
@@ -842,7 +842,7 @@ const CH9_POOL = [
   "answerIndex": 2,
   "explanation": "ISBLANK (دوال المعلومات).",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#lookup",
+   "url": "chapters/chapter-9-lesson.html#lookup", "page": 205,
    "label": "دوال البحث والدوال المنطقية ودوال المعلومات"
   }
  }

@@ -8,7 +8,7 @@ const CH1_POOL = [
   "explanation": "صحيح، هذا تعريف ستيفن روبنز.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#definition",
+   "url": "chapters/chapter-1-lesson.html#definition", "page": 8,
    "label": "الفصل 1"
   }
  },
@@ -25,7 +25,7 @@ const CH1_POOL = [
   ],
   "answerIndex": 3,
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#definition",
+   "url": "chapters/chapter-1-lesson.html#definition", "page": 8,
    "label": "الفصل 1"
   }
  },
@@ -42,7 +42,7 @@ const CH1_POOL = [
   ],
   "answerIndex": 3,
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#components-causes",
+   "url": "chapters/chapter-1-lesson.html#components-causes", "page": 10,
    "label": "الفصل 1"
   },
   "book": 5
@@ -60,7 +60,7 @@ const CH1_POOL = [
   ],
   "answerIndex": 3,
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#types-challenges",
+   "url": "chapters/chapter-1-lesson.html#types-challenges", "page": 7,
    "label": "الفصل 1"
   }
  },
@@ -71,7 +71,7 @@ const CH1_POOL = [
   "explanation": "المعرِّف هو ستيفن روبنز مو جون بوتر.",
   "answer": false,
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#definition",
+   "url": "chapters/chapter-1-lesson.html#definition", "page": 8,
    "label": "الفصل 1"
   }
  },
@@ -82,7 +82,7 @@ const CH1_POOL = [
   "explanation": "هذا وصف سمة «المشاركة» مو «الأهداف».",
   "answer": false,
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#definition",
+   "url": "chapters/chapter-1-lesson.html#definition", "page": 8,
    "label": "الفصل 1"
   }
  },
@@ -93,7 +93,7 @@ const CH1_POOL = [
   "explanation": "التأثير يكون على البيئة الخارجية مو الداخلية.",
   "answer": false,
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#role",
+   "url": "chapters/chapter-1-lesson.html#role", "page": 9,
    "label": "الفصل 1"
   }
  },
@@ -104,7 +104,7 @@ const CH1_POOL = [
   "explanation": "الارتباط يكون على أساس دائم نسبيًا، مش مؤقت.",
   "answer": false,
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#definition",
+   "url": "chapters/chapter-1-lesson.html#definition", "page": 9,
    "label": "الفصل 1"
   }
  },
@@ -115,7 +115,7 @@ const CH1_POOL = [
   "explanation": "هاي من عناصر عمليات التحويل مش المدخلات.",
   "answer": false,
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#definition",
+   "url": "chapters/chapter-1-lesson.html#definition", "page": 9,
    "label": "الفصل 1"
   }
  },
@@ -126,7 +126,7 @@ const CH1_POOL = [
   "explanation": "هذا من فوائد نظرية المنظمة، مش من مسببات التكوين.",
   "answer": false,
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#theory",
+   "url": "chapters/chapter-1-lesson.html#theory", "page": 11,
    "label": "الفصل 1"
   }
  },
@@ -137,7 +137,7 @@ const CH1_POOL = [
   "explanation": "هذا تعريف التعاونيات؛ المؤسسات العامة أوجدتها الدولة لمنع احتكار الموارد.",
   "answer": false,
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#types-challenges",
+   "url": "chapters/chapter-1-lesson.html#types-challenges", "page": 12,
    "label": "الفصل 1"
   }
  },
@@ -148,7 +148,7 @@ const CH1_POOL = [
   "explanation": "هذا تحدٍ داخلي مش خارجي.",
   "answer": false,
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#types-challenges",
+   "url": "chapters/chapter-1-lesson.html#types-challenges", "page": 14,
    "label": "الفصل 1"
   }
  },
@@ -165,7 +165,7 @@ const CH1_POOL = [
   ],
   "answerIndex": 3,
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#types-challenges",
+   "url": "chapters/chapter-1-lesson.html#types-challenges", "page": 12,
    "label": "الفصل 1"
   }
  },
@@ -182,7 +182,7 @@ const CH1_POOL = [
   ],
   "answerIndex": 3,
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#theory",
+   "url": "chapters/chapter-1-lesson.html#theory", "page": 11,
    "label": "الفصل 1"
   }
  },
@@ -193,7 +193,7 @@ const CH1_POOL = [
   "explanation": "صحيح، هذا تعريف روبنز حرفيًا.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#definition",
+   "url": "chapters/chapter-1-lesson.html#definition", "page": 8,
    "label": "شو هي المنظمة"
   }
  },
@@ -204,7 +204,7 @@ const CH1_POOL = [
   "explanation": "هاي عناصر «عمليات التحويل» مو المدخلات؛ المدخلات هي الموارد الأولية والأموال والمواد البشرية والمعلوماتية قبل التحويل.",
   "answer": false,
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#definition",
+   "url": "chapters/chapter-1-lesson.html#definition", "page": 9,
    "label": "شو هي المنظمة"
   }
  },
@@ -215,7 +215,7 @@ const CH1_POOL = [
   "explanation": "هاي من «فوائد نظرية المنظمة» مو من مسببات تكوين المنظمة.",
   "answer": false,
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#components-causes",
+   "url": "chapters/chapter-1-lesson.html#components-causes", "page": 11,
    "label": "مكوّنات ومسببات"
   }
  },
@@ -226,7 +226,7 @@ const CH1_POOL = [
   "explanation": "هذا تعريف «التعاونيات»؛ المؤسسات العامة أوجدتها الدولة لمنع احتكار الموارد واستثمارها.",
   "answer": false,
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#types-challenges",
+   "url": "chapters/chapter-1-lesson.html#types-challenges", "page": 12,
    "label": "أنواع المنظمات"
   }
  },
@@ -237,7 +237,7 @@ const CH1_POOL = [
   "explanation": "هو من تحديات البيئة الداخلية.",
   "answer": false,
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#types-challenges",
+   "url": "chapters/chapter-1-lesson.html#types-challenges", "page": 14,
    "label": "التحديات"
   }
  },
@@ -248,7 +248,7 @@ const CH1_POOL = [
   "explanation": "صحيح، هذا سمة «استمرارية الارتباط».",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#definition",
+   "url": "chapters/chapter-1-lesson.html#definition", "page": 9,
    "label": "سمات المنظمة"
   }
  },
@@ -259,7 +259,7 @@ const CH1_POOL = [
   "explanation": "صحيح، هذا وصف الطابع البنائي للمنظمة.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#definition",
+   "url": "chapters/chapter-1-lesson.html#definition", "page": 9,
    "label": "سمات المنظمة"
   }
  },
@@ -276,7 +276,7 @@ const CH1_POOL = [
   ],
   "answerIndex": 1,
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#definition",
+   "url": "chapters/chapter-1-lesson.html#definition", "page": 8,
    "label": "سمات المنظمة"
   }
  },
@@ -293,7 +293,7 @@ const CH1_POOL = [
   ],
   "answerIndex": 2,
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#types-challenges",
+   "url": "chapters/chapter-1-lesson.html#types-challenges", "page": 12,
    "label": "أنواع المنظمات"
   }
  },
@@ -327,7 +327,7 @@ const CH1_POOL = [
   ],
   "answerIndex": 1,
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#definition",
+   "url": "chapters/chapter-1-lesson.html#definition", "page": 9,
    "label": "سمات المنظمة"
   }
  },
@@ -341,7 +341,7 @@ const CH1_POOL = [
    "دولية"
   ],
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#types-challenges",
+   "url": "chapters/chapter-1-lesson.html#types-challenges", "page": 12,
    "label": "أنواع المنظمات"
   }
  },
@@ -372,7 +372,7 @@ const CH1_POOL = [
   ],
   "answerIndex": 1,
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#types-challenges",
+   "url": "chapters/chapter-1-lesson.html#types-challenges", "page": 14,
    "label": "التحديات"
   }
  },
@@ -383,7 +383,7 @@ const CH1_POOL = [
   "explanation": "خطأ: حسب المقرر المنظمة بتتكون من موارد (مالية ومادية ومعلوماتية وبشرية)، وكمان إطار بيشتغل فيه الأفراد وفرق العمل، وأهداف ومهام محددة، وتصميم بيشكل الإطار العام لحركتها.",
   "answer": false,
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#components-causes",
+   "url": "chapters/chapter-1-lesson.html#components-causes", "page": 9,
    "label": "مكوّنات المنظمة"
   },
   "book": 1
@@ -395,7 +395,7 @@ const CH1_POOL = [
   "explanation": "صحيح، هي من المسببات الست لتكوين المنظمة.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#components-causes",
+   "url": "chapters/chapter-1-lesson.html#components-causes", "page": 10,
    "label": "مسببات تكوين المنظمة"
   },
   "book": 2
@@ -407,7 +407,7 @@ const CH1_POOL = [
   "explanation": "خطأ: هاد تعريف تحديات البيئة الخارجية. تحديات البيئة الداخلية مرتبطة بالتطورات والحراك الداخلي بمكونات المنظمة وعملياتها.",
   "answer": false,
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#types-challenges",
+   "url": "chapters/chapter-1-lesson.html#types-challenges", "page": 13,
    "label": "التحديات"
   },
   "book": 3
@@ -419,7 +419,7 @@ const CH1_POOL = [
   "explanation": "صحيح، هي من الجوانب الأربعة للمعرفة اللي بتهيئها نظرية المنظمة.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#theory",
+   "url": "chapters/chapter-1-lesson.html#theory", "page": 11,
    "label": "معنى نظرية المنظمة"
   },
   "book": 4
@@ -437,7 +437,7 @@ const CH1_POOL = [
   ],
   "answerIndex": 2,
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#types-challenges",
+   "url": "chapters/chapter-1-lesson.html#types-challenges", "page": 14,
    "label": "التحديات"
   },
   "book": 6

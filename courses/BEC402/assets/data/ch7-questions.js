@@ -81,7 +81,7 @@ const CH7_POOL = [
   "answerIndex": 0,
   "explanation": "الاستهلاك 15←13، المحلي 6←10، الاستيراد 9←3.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#floor",
+   "url": "chapters/chapter-7-lesson.html#floor", "page": 171,
    "label": "تطبيقات: الحد الأدنى وضريبة الاستيراد"
   }
  },
@@ -98,7 +98,7 @@ const CH7_POOL = [
   "answerIndex": 0,
   "explanation": "عند 36 المطلوب = المعروض = 12.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#floor",
+   "url": "chapters/chapter-7-lesson.html#floor", "page": 174,
    "label": "تطبيقات: الحد الأدنى وضريبة الاستيراد"
   }
  },
@@ -115,7 +115,7 @@ const CH7_POOL = [
   "answerIndex": 0,
   "explanation": "السقف أدنى من التوازن (36): المطلوب 13 والمعروض 10 ← فائض طلب 3، وهالشي بيدفع لصفقات غير قانونية.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#ceiling",
+   "url": "chapters/chapter-7-lesson.html#ceiling", "page": 167,
    "label": "السقف السعري على إيجار الشقق"
   }
  },
@@ -126,7 +126,7 @@ const CH7_POOL = [
   "answer": false,
   "explanation": "بيحددها <b>العرض</b>: ما فيك تشتري أكتر من المعروض.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#ceiling",
+   "url": "chapters/chapter-7-lesson.html#ceiling", "page": 167,
    "label": "السقف السعري على إيجار الشقق"
   }
  },
@@ -137,7 +137,7 @@ const CH7_POOL = [
   "answer": false,
   "explanation": "المطلوب <b>تخفيض الطلب</b>، يعني إزاحتو <b>لليسار</b>.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#drugs",
+   "url": "chapters/chapter-7-lesson.html#drugs", "page": 175,
    "label": "الحرب على المخدرات"
   }
  },
@@ -148,7 +148,7 @@ const CH7_POOL = [
   "answer": false,
   "explanation": "بيزيح منحنى <b>العرض</b> لفوق (لليسار)، لأنها تكلفة إضافية عالمنتج.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#tax",
+   "url": "chapters/chapter-7-lesson.html#tax", "page": 171,
    "label": "الضريبة النوعية على البنزين"
   }
  },
@@ -165,7 +165,7 @@ const CH7_POOL = [
   "answerIndex": 3,
   "explanation": "حسب الكتاب لازم <b>العرض والطلب كلاهما ضعيفي المرونة</b> نسبياً، وهالخيار مو موجود.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#ceiling-elasticity",
+   "url": "chapters/chapter-7-lesson.html#ceiling-elasticity", "page": 170,
    "label": "متى يكون السقف مقبولاً؟"
   }
  },
@@ -182,7 +182,7 @@ const CH7_POOL = [
   "answerIndex": 0,
   "explanation": "العرض لليسار ← السعر بيرتفع والكمية بتنقص <b>قليلاً</b> (طلب ضعيف المرونة) ← قيمة التجارة <b>بتزيد</b>.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#drugs",
+   "url": "chapters/chapter-7-lesson.html#drugs", "page": 174,
    "label": "الحرب على المخدرات"
   }
  },
@@ -193,7 +193,7 @@ const CH7_POOL = [
   "answer": true,
   "explanation": "نتائج التدخل محكومة بالمرونات.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#intro",
+   "url": "chapters/chapter-7-lesson.html#intro", "page": 166,
    "label": "تمهيد: الاقتصاديون والتدخل بالسوق"
   }
  },
@@ -204,7 +204,7 @@ const CH7_POOL = [
   "answer": false,
   "explanation": "السعر اللي بيدفعو المستهلك <b>بيرتفع</b> (إلا إذا الطلب لانهائي المرونة فبيضل ثابت).",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#tax",
+   "url": "chapters/chapter-7-lesson.html#tax", "page": 171,
    "label": "الضريبة النوعية على البنزين"
   }
  },
@@ -221,7 +221,7 @@ const CH7_POOL = [
   "answerIndex": 0,
   "explanation": "الطرف الأقل مرونة بيتحمّل الجزء الأكبر، بغض النظر عن المكلف القانوني.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#burden",
+   "url": "chapters/chapter-7-lesson.html#burden", "page": 173,
    "label": "توزيع العبء الضريبي والمرونة"
   }
  },
@@ -238,7 +238,7 @@ const CH7_POOL = [
   "answerIndex": 0,
   "explanation": "مثلاً 60 أو 70 بدل 55.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#tax",
+   "url": "chapters/chapter-7-lesson.html#tax", "page": 171,
    "label": "الضريبة النوعية على البنزين"
   }
  },
@@ -249,7 +249,7 @@ const CH7_POOL = [
   "answer": true,
   "explanation": "وضد التدخل عموماً إلا بحالات الأزمات.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#intro",
+   "url": "chapters/chapter-7-lesson.html#intro", "page": 166,
    "label": "تمهيد: الاقتصاديون والتدخل بالسوق"
   }
  },
@@ -260,7 +260,7 @@ const CH7_POOL = [
   "answer": false,
   "explanation": "بيحافظ على <b>المسار الإيجابي</b> (الموضوعي).",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#intro",
+   "url": "chapters/chapter-7-lesson.html#intro", "page": 166,
    "label": "تمهيد: الاقتصاديون والتدخل بالسوق"
   }
  },
@@ -271,7 +271,7 @@ const CH7_POOL = [
   "answer": false,
   "explanation": "الكتاب بيأكد إنها <b>ما بتعني</b> هالشي، وأحياناً ثمن عدم التدخل أكبر.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#intro",
+   "url": "chapters/chapter-7-lesson.html#intro", "page": 171,
    "label": "تمهيد: الاقتصاديون والتدخل بالسوق"
   }
  },
@@ -288,7 +288,7 @@ const CH7_POOL = [
   "answerIndex": 0,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#ceiling",
+   "url": "chapters/chapter-7-lesson.html#ceiling", "page": 167,
    "label": "السقف السعري على إيجار الشقق"
   }
  },
@@ -305,7 +305,7 @@ const CH7_POOL = [
   "answerIndex": 0,
   "explanation": "بعض المالكين بيعزفوا عن الإيجار، والطلب بيزيد عند السعر الأدنى.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#ceiling",
+   "url": "chapters/chapter-7-lesson.html#ceiling", "page": 167,
    "label": "السقف السعري على إيجار الشقق"
   }
  },
@@ -316,7 +316,7 @@ const CH7_POOL = [
   "answer": false,
   "explanation": "بتؤدي <b>لتقليل</b> فرص السكن، فبتفاقم المشكلة بدل ما تحلّها.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#ceiling",
+   "url": "chapters/chapter-7-lesson.html#ceiling", "page": 167,
    "label": "السقف السعري على إيجار الشقق"
   }
  },
@@ -327,7 +327,7 @@ const CH7_POOL = [
   "answer": true,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#allocation",
+   "url": "chapters/chapter-7-lesson.html#allocation", "page": 169,
    "label": "مشاكل السقف: فائض الطلب والتخصيص"
   }
  },
@@ -344,7 +344,7 @@ const CH7_POOL = [
   "answerIndex": 0,
   "explanation": "«من يرغب يستأجر ومن لا يرغب لن يجبره أحد».",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#allocation",
+   "url": "chapters/chapter-7-lesson.html#allocation", "page": 169,
    "label": "مشاكل السقف: فائض الطلب والتخصيص"
   }
  },
@@ -361,7 +361,7 @@ const CH7_POOL = [
   "answerIndex": 0,
   "explanation": "ممولة مثلاً من زيادة الضرائب على رأس المال.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#allocation",
+   "url": "chapters/chapter-7-lesson.html#allocation", "page": 170,
    "label": "مشاكل السقف: فائض الطلب والتخصيص"
   }
  },
@@ -372,7 +372,7 @@ const CH7_POOL = [
   "answer": false,
   "explanation": "بيكون شديد الانحدار إذا السوق <b>مشبعة</b> ومافي أرض للتوسع؛ بالأماكن القابلة للإعمار <b>أقل انحداراً</b>.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#ceiling-elasticity",
+   "url": "chapters/chapter-7-lesson.html#ceiling-elasticity", "page": 170,
    "label": "متى يكون السقف مقبولاً؟"
   }
  },
@@ -389,7 +389,7 @@ const CH7_POOL = [
   "answerIndex": 0,
   "explanation": "المستهلك +5، والمنتج بيقبض <bdi dir=\"ltr\">60 − 20 = 40</bdi> يعني أقل بـ 15.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#burden",
+   "url": "chapters/chapter-7-lesson.html#burden", "page": 172,
    "label": "توزيع العبء الضريبي والمرونة"
   }
  },
@@ -406,7 +406,7 @@ const CH7_POOL = [
   "answerIndex": 0,
   "explanation": "المنتج بيقبض 50، أقل بـ 5 بس.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#burden",
+   "url": "chapters/chapter-7-lesson.html#burden", "page": 172,
    "label": "توزيع العبء الضريبي والمرونة"
   }
  },
@@ -417,7 +417,7 @@ const CH7_POOL = [
   "answer": true,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#burden",
+   "url": "chapters/chapter-7-lesson.html#burden", "page": 173,
    "label": "توزيع العبء الضريبي والمرونة"
   }
  },
@@ -428,7 +428,7 @@ const CH7_POOL = [
   "answer": true,
   "explanation": "منحنى الطلب شاقولي.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#burden",
+   "url": "chapters/chapter-7-lesson.html#burden", "page": 173,
    "label": "توزيع العبء الضريبي والمرونة"
   }
  },
@@ -439,7 +439,7 @@ const CH7_POOL = [
   "answer": false,
   "explanation": "المكلف الفعلي بيتحدد <b>بالمرونات</b>؛ البائع بيعكس الضريبة عالمستهلك إذا قدر.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#tax",
+   "url": "chapters/chapter-7-lesson.html#tax", "page": 171,
    "label": "الضريبة النوعية على البنزين"
   }
  },
@@ -450,7 +450,7 @@ const CH7_POOL = [
   "answer": true,
   "explanation": "طلب ضعيف المرونة ← الكمية ما بتنقص كتير.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#burden",
+   "url": "chapters/chapter-7-lesson.html#burden", "page": 173,
    "label": "توزيع العبء الضريبي والمرونة"
   }
  },
@@ -467,7 +467,7 @@ const CH7_POOL = [
   "answerIndex": 0,
   "explanation": "ارتفاع التكلفة بمقدار ثابت للوحدة.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#tax",
+   "url": "chapters/chapter-7-lesson.html#tax", "page": 171,
    "label": "الضريبة النوعية على البنزين"
   }
  },
@@ -484,7 +484,7 @@ const CH7_POOL = [
   "answerIndex": 0,
   "explanation": "والثلث الباقي لتخفيض الطلب (العلاج بشكل رئيسي).",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#drugs",
+   "url": "chapters/chapter-7-lesson.html#drugs", "page": 173,
    "label": "الحرب على المخدرات"
   }
  },
@@ -501,7 +501,7 @@ const CH7_POOL = [
   "answerIndex": 0,
   "explanation": "الطلب لليسار ← السعر بينخفض ← الإنتاج أقل جاذبية.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#drugs",
+   "url": "chapters/chapter-7-lesson.html#drugs", "page": 175,
    "label": "الحرب على المخدرات"
   }
  },
@@ -512,7 +512,7 @@ const CH7_POOL = [
   "answer": true,
   "explanation": "بينما أنصارها بيشوفوا السعر المرتفع أساس الجريمة.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#drugs",
+   "url": "chapters/chapter-7-lesson.html#drugs", "page": 176,
    "label": "الحرب على المخدرات"
   }
  },
@@ -523,7 +523,7 @@ const CH7_POOL = [
   "answer": false,
   "explanation": "بالعكس: بترتبط <b>بالسقف</b> (السعر القانوني الأعلى).",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#floor",
+   "url": "chapters/chapter-7-lesson.html#floor", "page": 171,
    "label": "تطبيقات: الحد الأدنى وضريبة الاستيراد"
   }
  }

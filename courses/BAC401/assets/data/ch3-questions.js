@@ -13,7 +13,7 @@ const CH3_POOL = [
   "answerIndex": 2,
   "explanation": "15,000 × 10% = <b>1,500</b>.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#depreciation",
+   "url": "chapters/chapter-3-lesson.html#depreciation", "page": 205,
    "label": "الاهتلاك ومجمع الاهتلاك"
   }
  },
@@ -30,7 +30,7 @@ const CH3_POOL = [
   "answerIndex": 2,
   "explanation": "2,000 − 1,000 = <b>1,000</b>.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#supplies",
+   "url": "chapters/chapter-3-lesson.html#supplies", "page": 208,
    "label": "تسوية القرطاسية"
   }
  },
@@ -47,7 +47,7 @@ const CH3_POOL = [
   "answerIndex": 1,
   "explanation": "10,000 − 5,000 = <b>5,000</b>.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#unearned",
+   "url": "chapters/chapter-3-lesson.html#unearned", "page": 208,
    "label": "الإيرادات المقبوضة مقدماً"
   }
  },
@@ -64,7 +64,7 @@ const CH3_POOL = [
   "answerIndex": 0,
   "explanation": "25,000 + 2,000 = <b>27,000</b>.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#accrued-revenue",
+   "url": "chapters/chapter-3-lesson.html#accrued-revenue", "page": 208,
    "label": "الإيرادات المستحقة القبض"
   }
  },
@@ -81,7 +81,7 @@ const CH3_POOL = [
   "answerIndex": 1,
   "explanation": "5,000 − 1,000 = <b>4,000</b>.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#insurance",
+   "url": "chapters/chapter-3-lesson.html#insurance", "page": 208,
    "label": "تسوية التأمين والإيجار المدفوع مقدماً"
   }
  },
@@ -98,7 +98,7 @@ const CH3_POOL = [
   "answerIndex": 2,
   "explanation": "3,000 + 2,000 = <b>5,000</b>.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#accrued-expenses",
+   "url": "chapters/chapter-3-lesson.html#accrued-expenses", "page": 208,
    "label": "المصاريف المستحقة الدفع"
   }
  },
@@ -115,7 +115,7 @@ const CH3_POOL = [
   "answerIndex": 0,
   "explanation": "50,000 + 5,000 + 2,000 = <b>57,000</b>.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#adj-calc",
+   "url": "chapters/chapter-3-lesson.html#adj-calc", "page": 203,
    "label": "حسابات التسويات بالامتحان"
   }
  },
@@ -132,7 +132,7 @@ const CH3_POOL = [
   "answerIndex": 3,
   "explanation": "الفئات الأربع: مصاريف مدفوعة مقدماً، إيرادات مقبوضة مقدماً، إيرادات مستحقة، مصاريف مستحقة. «الإيرادات المتحققة» مو منها.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#types",
+   "url": "chapters/chapter-3-lesson.html#types", "page": 209,
    "label": "أنواع قيود التسويات"
   }
  },
@@ -149,7 +149,7 @@ const CH3_POOL = [
   "answerIndex": 2,
   "explanation": "من ح/ المصروف إلى ح/ الأصل المدفوع مقدماً ← <b>الأصول بتنقص والمصاريف بتزيد</b>.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#types",
+   "url": "chapters/chapter-3-lesson.html#types", "page": 171,
    "label": "أنواع قيود التسويات"
   }
  },
@@ -166,7 +166,7 @@ const CH3_POOL = [
   "answerIndex": 0,
   "explanation": "<b>حساب مقابل</b> للأصل (Contra)، رصيدو دائن وبينطرح من تكلفة الأصل.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#depreciation",
+   "url": "chapters/chapter-3-lesson.html#depreciation", "page": 169,
    "label": "الاهتلاك ومجمع الاهتلاك"
   }
  },
@@ -183,7 +183,7 @@ const CH3_POOL = [
   "answerIndex": 3,
   "explanation": "من ح/ الإيراد المقبوض مقدماً (التزام بينقص) إلى ح/ الإيراد (بيزيد).",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#unearned",
+   "url": "chapters/chapter-3-lesson.html#unearned", "page": 171,
    "label": "الإيرادات المقبوضة مقدماً"
   }
  },
@@ -200,7 +200,7 @@ const CH3_POOL = [
   "answerIndex": 1,
   "explanation": "من ح/ المدينين (أصل) إلى ح/ الإيراد ← ارتباط <b>الأصول بالإيرادات</b>.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#accrued-revenue",
+   "url": "chapters/chapter-3-lesson.html#accrued-revenue", "page": 173,
    "label": "الإيرادات المستحقة القبض"
   }
  },
@@ -217,7 +217,7 @@ const CH3_POOL = [
   "answerIndex": 2,
   "explanation": "<b>إيراد مستحق القبض</b>.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#accrued-revenue",
+   "url": "chapters/chapter-3-lesson.html#accrued-revenue", "page": 211,
    "label": "الإيرادات المستحقة القبض"
   }
  },
@@ -234,7 +234,7 @@ const CH3_POOL = [
   "answerIndex": 1,
   "explanation": "الالتزام بينقص (مدين) والإيراد بيتحقق (دائن). والنقدية ما إلها علاقة.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#unearned",
+   "url": "chapters/chapter-3-lesson.html#unearned", "page": 211,
    "label": "الإيرادات المقبوضة مقدماً"
   }
  },
@@ -251,7 +251,7 @@ const CH3_POOL = [
   "answerIndex": 3,
   "explanation": "خدمة انقدّمت وانقبضت بنفس الوقت ← من ح/ النقدية إلى ح/ إيراد الخدمات.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#recognition",
+   "url": "chapters/chapter-3-lesson.html#recognition", "page": 211,
    "label": "مبدأ تحقق الإيراد والمصروف"
   }
  },
@@ -268,7 +268,7 @@ const CH3_POOL = [
   "answerIndex": 1,
   "explanation": "مبدأ المقابلة: <b>المصاريف مع الإيرادات</b> بنفس الفترة.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#recognition",
+   "url": "chapters/chapter-3-lesson.html#recognition", "page": 161,
    "label": "مبدأ تحقق الإيراد والمصروف"
   }
  },
@@ -285,7 +285,7 @@ const CH3_POOL = [
   "answerIndex": 0,
   "explanation": "الإيراد 19,000 − المصاريف 7,250 = <b>11,750</b>. المدينين والدائنون والقرطاسية حسابات ميزانية.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#basis",
+   "url": "chapters/chapter-3-lesson.html#basis", "page": 212,
    "label": "أساس الاستحقاق والأساس النقدي"
   }
  },
@@ -302,7 +302,7 @@ const CH3_POOL = [
   "answerIndex": 3,
   "explanation": "الأساس النقدي = الداخل نقداً − الطالع نقداً = 4,000 − 2,650 − 500 = <b>850</b>. (الـ9,000 ما انقبضت.)",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#basis",
+   "url": "chapters/chapter-3-lesson.html#basis", "page": 213,
    "label": "أساس الاستحقاق والأساس النقدي"
   }
  },
@@ -319,7 +319,7 @@ const CH3_POOL = [
   "answerIndex": 3,
   "explanation": "<b>ميزان المراجعة المعدّل</b> لأنو بيعكس الأرصدة الحقيقية.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#adjusted-tb",
+   "url": "chapters/chapter-3-lesson.html#adjusted-tb", "page": 213,
    "label": "ميزان المراجعة المعدّل والقوائم"
   }
  },
@@ -336,7 +336,7 @@ const CH3_POOL = [
   "answerIndex": 3,
   "explanation": "<b>توزيعات الأرباح</b> (متل المسحوبات) حساب مؤقت بينقفل آخر الفترة. الباقي حسابات ميزانية دائمة.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#qn-3-19",
+   "url": "chapters/chapter-3-lesson.html#qn-3-19", "page": 156,
    "label": "ميزان المراجعة المعدّل والقوائم"
   }
  },
@@ -353,7 +353,7 @@ const CH3_POOL = [
   "answerIndex": 2,
   "explanation": "شهر واحد = 24,000 ÷ 6 = 4,000 ← من ح/ مصروف الإيجار إلى ح/ الإيجار المدفوع مقدماً. (بالكتاب الخيارين ج ود مكتوبين نفس الشي، فغيّرنا (د) لخيار غلط واضح.)",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#insurance",
+   "url": "chapters/chapter-3-lesson.html#insurance", "page": 214,
    "label": "تسوية التأمين والإيجار المدفوع مقدماً"
   }
  },
@@ -370,7 +370,7 @@ const CH3_POOL = [
   "answerIndex": 0,
   "explanation": "سنة كاملة ← <b>3,000</b> (250 كانت لشهر واحد).",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#depreciation",
+   "url": "chapters/chapter-3-lesson.html#depreciation", "page": 214,
    "label": "الاهتلاك ومجمع الاهتلاك"
   }
  },
@@ -387,7 +387,7 @@ const CH3_POOL = [
   "answerIndex": 2,
   "explanation": "الالتزام ما نقص ← <b>الخصوم أكبر</b>، والإيراد ما انسجل ← <b>الإيرادات أقل</b>.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#no-adjust",
+   "url": "chapters/chapter-3-lesson.html#no-adjust", "page": 215,
    "label": "أثر عدم إجراء التسوية"
   }
  },
@@ -404,7 +404,7 @@ const CH3_POOL = [
   "answerIndex": 3,
   "explanation": "القاعدة الذهبية: حساب دخل + حساب ميزانية.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#why",
+   "url": "chapters/chapter-3-lesson.html#why", "page": 215,
    "label": "ليش منعمل قيود التسويات"
   }
  },
@@ -421,7 +421,7 @@ const CH3_POOL = [
   "answerIndex": 3,
   "explanation": "كلها صح.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#why",
+   "url": "chapters/chapter-3-lesson.html#why", "page": 165,
    "label": "ليش منعمل قيود التسويات"
   }
  },
@@ -438,7 +438,7 @@ const CH3_POOL = [
   "answerIndex": 3,
   "explanation": "من 1/9 لـ 31/12 = 4 أشهر × 100 = <b>400</b>، والمصروف مدين.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#insurance",
+   "url": "chapters/chapter-3-lesson.html#insurance", "page": 215,
    "label": "تسوية التأمين والإيجار المدفوع مقدماً"
   }
  },
@@ -455,7 +455,7 @@ const CH3_POOL = [
   "answerIndex": 0,
   "explanation": "المصروف = 1,500 − 400 = <b>1,100</b> ← من ح/ مصروف القرطاسية إلى ح/ القرطاسية.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#supplies",
+   "url": "chapters/chapter-3-lesson.html#supplies", "page": 216,
    "label": "تسوية القرطاسية"
   }
  },
@@ -472,7 +472,7 @@ const CH3_POOL = [
   "answerIndex": 3,
   "explanation": "الأساس النقدي = عند <b>القبض والدفع</b>.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#basis",
+   "url": "chapters/chapter-3-lesson.html#basis", "page": 217,
    "label": "أساس الاستحقاق والأساس النقدي"
   }
  },
@@ -489,7 +489,7 @@ const CH3_POOL = [
   "answerIndex": 3,
   "explanation": "التعريف الكامل هو (د). (ب) صحيح جزئياً، بس مفتاح الكتاب بيعتمد (د) لأنو التعريف.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#basis",
+   "url": "chapters/chapter-3-lesson.html#basis", "page": 217,
    "label": "أساس الاستحقاق والأساس النقدي"
   }
  },
@@ -506,7 +506,7 @@ const CH3_POOL = [
   "answerIndex": 0,
   "explanation": "رواتب السنة 36,000 − المسجّل 34,000 = <b>2,000</b> مستحقة ← المصروف مدين والالتزام دائن.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#accrued-expenses",
+   "url": "chapters/chapter-3-lesson.html#accrued-expenses", "page": 188,
    "label": "المصاريف المستحقة الدفع"
   }
  },
@@ -523,7 +523,7 @@ const CH3_POOL = [
   "answerIndex": 0,
   "explanation": "1,000 بالشهر × 12 شهر = <b>12,000</b>، ويضل 3,000 أصل.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#insurance",
+   "url": "chapters/chapter-3-lesson.html#insurance", "page": 164,
    "label": "تسوية التأمين والإيجار المدفوع مقدماً"
   }
  },
@@ -540,7 +540,7 @@ const CH3_POOL = [
   "answerIndex": 1,
   "explanation": "إيراد مستحق: المدينين (أصل) مدين، والإيراد دائن.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#accrued-revenue",
+   "url": "chapters/chapter-3-lesson.html#accrued-revenue", "page": 173,
    "label": "الإيرادات المستحقة القبض"
   }
  },
@@ -551,7 +551,7 @@ const CH3_POOL = [
   "answer": true,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#period",
+   "url": "chapters/chapter-3-lesson.html#period", "page": 159,
    "label": "الفترة الزمنية والسنة المالية"
   }
  },
@@ -562,7 +562,7 @@ const CH3_POOL = [
   "answer": true,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#basis",
+   "url": "chapters/chapter-3-lesson.html#basis", "page": 160,
    "label": "أساس الاستحقاق والأساس النقدي"
   }
  },
@@ -573,7 +573,7 @@ const CH3_POOL = [
   "answer": false,
   "explanation": "خطأ، الأساس النقدي بيعطي <b>قوائم مضلّلة</b>.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#basis",
+   "url": "chapters/chapter-3-lesson.html#basis", "page": 160,
    "label": "أساس الاستحقاق والأساس النقدي"
   }
  },
@@ -584,7 +584,7 @@ const CH3_POOL = [
   "answer": false,
   "explanation": "خطأ، بيتسجّل <b>2017</b> سنة تقديم الخدمة.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#recognition",
+   "url": "chapters/chapter-3-lesson.html#recognition", "page": 161,
    "label": "مبدأ تحقق الإيراد والمصروف"
   }
  },
@@ -595,7 +595,7 @@ const CH3_POOL = [
   "answer": true,
   "explanation": "صح، وهاد مبدأ المقابلة.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#recognition",
+   "url": "chapters/chapter-3-lesson.html#recognition", "page": 161,
    "label": "مبدأ تحقق الإيراد والمصروف"
   }
  },
@@ -606,7 +606,7 @@ const CH3_POOL = [
   "answer": false,
   "explanation": "خطأ، قيود التسويات ما بيدخل فيها النقدية.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#why",
+   "url": "chapters/chapter-3-lesson.html#why", "page": 162,
    "label": "ليش منعمل قيود التسويات"
   }
  },
@@ -617,7 +617,7 @@ const CH3_POOL = [
   "answer": true,
   "explanation": "صح، ومنسوّيها آخر الفترة بالجرد.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#why",
+   "url": "chapters/chapter-3-lesson.html#why", "page": 162,
    "label": "ليش منعمل قيود التسويات"
   }
  },
@@ -628,7 +628,7 @@ const CH3_POOL = [
   "answer": true,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#types",
+   "url": "chapters/chapter-3-lesson.html#types", "page": 166,
    "label": "أنواع قيود التسويات"
   }
  },
@@ -639,7 +639,7 @@ const CH3_POOL = [
   "answer": false,
   "explanation": "خطأ، المصروف بيطلع أقل فـ<b>صافي الربح أكبر</b>.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#supplies",
+   "url": "chapters/chapter-3-lesson.html#supplies", "page": 168,
    "label": "تسوية القرطاسية"
   }
  },
@@ -650,7 +650,7 @@ const CH3_POOL = [
   "answer": true,
   "explanation": "صح، بيوزّع التكلفة وما بيعكس سعر السوق.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#depreciation",
+   "url": "chapters/chapter-3-lesson.html#depreciation", "page": 169,
    "label": "الاهتلاك ومجمع الاهتلاك"
   }
  },
@@ -661,7 +661,7 @@ const CH3_POOL = [
   "answer": false,
   "explanation": "خطأ، رصيدو <b>دائن</b> لأنو حساب مقابل للأصل.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#depreciation",
+   "url": "chapters/chapter-3-lesson.html#depreciation", "page": 169,
    "label": "الاهتلاك ومجمع الاهتلاك"
   }
  },
@@ -672,7 +672,7 @@ const CH3_POOL = [
   "answer": true,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#depreciation",
+   "url": "chapters/chapter-3-lesson.html#depreciation", "page": 170,
    "label": "الاهتلاك ومجمع الاهتلاك"
   }
  },
@@ -683,7 +683,7 @@ const CH3_POOL = [
   "answer": true,
   "explanation": "صح، المشروع ملتزم يقدّم الخدمة.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#unearned",
+   "url": "chapters/chapter-3-lesson.html#unearned", "page": 171,
    "label": "الإيرادات المقبوضة مقدماً"
   }
  },
@@ -694,7 +694,7 @@ const CH3_POOL = [
   "answer": true,
   "explanation": "صح، هما وجهين لنفس العملية.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#unearned",
+   "url": "chapters/chapter-3-lesson.html#unearned", "page": 171,
    "label": "الإيرادات المقبوضة مقدماً"
   }
  },
@@ -705,7 +705,7 @@ const CH3_POOL = [
   "answer": true,
   "explanation": "صح، لأنها ما انسجلت.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#accrued-revenue",
+   "url": "chapters/chapter-3-lesson.html#accrued-revenue", "page": 173,
    "label": "الإيرادات المستحقة القبض"
   }
  },
@@ -716,7 +716,7 @@ const CH3_POOL = [
   "answer": false,
   "explanation": "خطأ، منسجّل التزام منفصل: <b>الفائدة مستحقة الدفع</b>.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#accrued-expenses",
+   "url": "chapters/chapter-3-lesson.html#accrued-expenses", "page": 175,
    "label": "المصاريف المستحقة الدفع"
   }
  },
@@ -727,7 +727,7 @@ const CH3_POOL = [
   "answer": true,
   "explanation": "صح، وصافي الربح بيطلع أكبر.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#no-adjust",
+   "url": "chapters/chapter-3-lesson.html#no-adjust", "page": 168,
    "label": "أثر عدم إجراء التسوية"
   }
  },
@@ -744,7 +744,7 @@ const CH3_POOL = [
   "answerIndex": 0,
   "explanation": "5,000 × 12% × 1/12 = <b>50</b>.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#accrued-expenses",
+   "url": "chapters/chapter-3-lesson.html#accrued-expenses", "page": 175,
    "label": "المصاريف المستحقة الدفع"
   }
  },
@@ -761,7 +761,7 @@ const CH3_POOL = [
   "answerIndex": 0,
   "explanation": "2,000 ÷ 5 = 400 باليوم × 3 = <b>1,200</b>.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#accrued-expenses",
+   "url": "chapters/chapter-3-lesson.html#accrued-expenses", "page": 175,
    "label": "المصاريف المستحقة الدفع"
   }
  },
@@ -778,7 +778,7 @@ const CH3_POOL = [
   "answerIndex": 0,
   "explanation": "5,000 − 40 = <b>4,960</b>.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#depreciation",
+   "url": "chapters/chapter-3-lesson.html#depreciation", "page": 170,
    "label": "الاهتلاك ومجمع الاهتلاك"
   }
  },
@@ -795,7 +795,7 @@ const CH3_POOL = [
   "answerIndex": 0,
   "explanation": "الالتزام بينقص والإيراد بيزيد.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#unearned",
+   "url": "chapters/chapter-3-lesson.html#unearned", "page": 171,
    "label": "الإيرادات المقبوضة مقدماً"
   }
  },
@@ -812,7 +812,7 @@ const CH3_POOL = [
   "answerIndex": 0,
   "explanation": "التعريف من الكتاب.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#types",
+   "url": "chapters/chapter-3-lesson.html#types", "page": 163,
    "label": "أنواع قيود التسويات"
   }
  },
@@ -829,7 +829,7 @@ const CH3_POOL = [
   "answerIndex": 0,
   "explanation": "قبضنا قبل ما نقدّم ← التزام.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#types",
+   "url": "chapters/chapter-3-lesson.html#types", "page": 163,
    "label": "أنواع قيود التسويات"
   }
  },
@@ -846,7 +846,7 @@ const CH3_POOL = [
   "answerIndex": 0,
   "explanation": "المصروف ما انسجل ← الربح أكبر، ومجمع الاهتلاك ما زاد ← الأصول وحقوق الملكية أكبر.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#no-adjust",
+   "url": "chapters/chapter-3-lesson.html#no-adjust", "page": 172,
    "label": "أثر عدم إجراء التسوية"
   }
  },
@@ -863,7 +863,7 @@ const CH3_POOL = [
   "answerIndex": 0,
   "explanation": "1,200 − 400 = <b>800</b>.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#unearned",
+   "url": "chapters/chapter-3-lesson.html#unearned", "page": 171,
    "label": "الإيرادات المقبوضة مقدماً"
   }
  },
@@ -880,7 +880,7 @@ const CH3_POOL = [
   "answerIndex": 0,
   "explanation": "10,000 + 400 + 200 = <b>10,600</b>.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#adjusted-tb",
+   "url": "chapters/chapter-3-lesson.html#adjusted-tb", "page": 211,
    "label": "ميزان المراجعة المعدّل والقوائم"
   }
  },
@@ -894,7 +894,7 @@ const CH3_POOL = [
   ],
   "explanation": "القيمة <b>الدفترية</b>.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#depreciation",
+   "url": "chapters/chapter-3-lesson.html#depreciation", "page": 170,
    "label": "الاهتلاك ومجمع الاهتلاك"
   }
  },
@@ -910,7 +910,7 @@ const CH3_POOL = [
   ],
   "explanation": "− القرطاسية <b>الباقية</b> بالجرد.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#supplies",
+   "url": "chapters/chapter-3-lesson.html#supplies", "page": 166,
    "label": "تسوية القرطاسية"
   }
  }

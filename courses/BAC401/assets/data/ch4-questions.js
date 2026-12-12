@@ -13,7 +13,7 @@ const CH4_POOL = [
   "answerIndex": 2,
   "explanation": "حسب شرح الكتاب (الخطوة الخامسة): صافي الربح بينكتب بـ<b>العمود المدين من قائمة الدخل</b> وبـ<b>العمود الدائن من الميزانية</b> لأنو بيزيد حقوق الملكية. ⚠️ مفتاح أجوبة الكتاب كاتب (د)، بس هاد بيعارض شرح الكتاب نفسو صفحة 234، فاعتمدنا الشرح.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#worksheet",
+   "url": "chapters/chapter-4-lesson.html#worksheet", "page": 234,
    "label": "ورقة العمل"
   }
  },
@@ -30,7 +30,7 @@ const CH4_POOL = [
   "answerIndex": 0,
   "explanation": "<b>إيراد الخدمات</b> حساب مؤقت. الباقي دائمة.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#closing",
+   "url": "chapters/chapter-4-lesson.html#closing", "page": 244,
    "label": "إقفال الحسابات"
   }
  },
@@ -47,7 +47,7 @@ const CH4_POOL = [
   "answerIndex": 1,
   "explanation": "الخسارة بتنقص رأس المال ← <b>رأس المال مدين، وملخص الدخل دائن</b>.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#closing-entries",
+   "url": "chapters/chapter-4-lesson.html#closing-entries", "page": 243,
    "label": "قيود الإقفال الأربعة"
   }
  },
@@ -64,7 +64,7 @@ const CH4_POOL = [
   "answerIndex": 2,
   "explanation": "الإيرادات (3) ← المصاريف (1) ← ملخص الدخل (4) ← المسحوبات (2).",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#closing-entries",
+   "url": "chapters/chapter-4-lesson.html#closing-entries", "page": 243,
    "label": "قيود الإقفال الأربعة"
   }
  },
@@ -81,7 +81,7 @@ const CH4_POOL = [
   "answerIndex": 0,
   "explanation": "المؤقتة صارت صفر، فبيضل <b>الدائمة</b>.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#post-closing",
+   "url": "chapters/chapter-4-lesson.html#post-closing", "page": 277,
    "label": "ميزان المراجعة بعد الإقفال"
   }
  },
@@ -98,7 +98,7 @@ const CH4_POOL = [
   "answerIndex": 3,
   "explanation": "ورقة العمل <b>اختيارية</b>.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#cycle",
+   "url": "chapters/chapter-4-lesson.html#cycle", "page": 252,
    "label": "خطوات الدورة المحاسبية"
   }
  },
@@ -115,7 +115,7 @@ const CH4_POOL = [
   "answerIndex": 3,
   "explanation": "(د) بالترتيب الصح ومكمّلة لحد القوائم.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#cycle",
+   "url": "chapters/chapter-4-lesson.html#cycle", "page": 277,
    "label": "خطوات الدورة المحاسبية"
   }
  },
@@ -132,7 +132,7 @@ const CH4_POOL = [
   "answerIndex": 2,
   "explanation": "حسب خطوات الدورة بالكتاب (صفحة 251): الخطوة التاسعة والأخيرة <b>إعداد ميزان المراجعة بعد قيود الإقفال</b>. ⚠️ مفتاح الكتاب كاتب (ب) القوائم المالية، بس القوائم هي الخطوة السابعة؛ اعتمدنا ترتيب الكتاب.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#cycle",
+   "url": "chapters/chapter-4-lesson.html#cycle", "page": 223,
    "label": "خطوات الدورة المحاسبية"
   }
  },
@@ -149,7 +149,7 @@ const CH4_POOL = [
   "answerIndex": 1,
   "explanation": "ربح ← <b>من ح/ ملخص الدخل 52,000</b> إلى ح/ رأس المال.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#closing-entries",
+   "url": "chapters/chapter-4-lesson.html#closing-entries", "page": 243,
    "label": "قيود الإقفال الأربعة"
   }
  },
@@ -166,7 +166,7 @@ const CH4_POOL = [
   "answerIndex": 2,
   "explanation": "من ح/ <b>الإيرادات 70,000</b> (مدين) إلى ح/ ملخص الدخل.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#closing-entries",
+   "url": "chapters/chapter-4-lesson.html#closing-entries", "page": 243,
    "label": "قيود الإقفال الأربعة"
   }
  },
@@ -183,7 +183,7 @@ const CH4_POOL = [
   "answerIndex": 2,
   "explanation": "من ح/ <b>ملخص الدخل 73,500</b> إلى المذكورين.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#closing-entries",
+   "url": "chapters/chapter-4-lesson.html#closing-entries", "page": 243,
    "label": "قيود الإقفال الأربعة"
   }
  },
@@ -200,7 +200,7 @@ const CH4_POOL = [
   "answerIndex": 1,
   "explanation": "دائن 70,000 − مدين 73,500 ← <b>مدين 3,500</b> (خسارة).",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#closing-entries",
+   "url": "chapters/chapter-4-lesson.html#closing-entries", "page": 243,
    "label": "قيود الإقفال الأربعة"
   }
  },
@@ -217,7 +217,7 @@ const CH4_POOL = [
   "answerIndex": 2,
   "explanation": "خسارة ← من ح/ رأس المال إلى ح/ <b>ملخص الدخل (دائن) 3,500</b>.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#closing-entries",
+   "url": "chapters/chapter-4-lesson.html#closing-entries", "page": 243,
    "label": "قيود الإقفال الأربعة"
   }
  },
@@ -234,7 +234,7 @@ const CH4_POOL = [
   "answerIndex": 2,
   "explanation": "المصاريف (مدين 58,000) أكبر من الإيرادات (دائن 48,000) ← <b>خسارة 10,000</b>.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#worksheet",
+   "url": "chapters/chapter-4-lesson.html#worksheet", "page": 281,
    "label": "ورقة العمل"
   }
  },
@@ -251,7 +251,7 @@ const CH4_POOL = [
   "answerIndex": 1,
   "explanation": "رأس المال بعد الإقفال = حقوق الملكية آخر المدة بالميزانية.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#post-closing",
+   "url": "chapters/chapter-4-lesson.html#post-closing", "page": 281,
    "label": "ميزان المراجعة بعد الإقفال"
   }
  },
@@ -268,7 +268,7 @@ const CH4_POOL = [
   "answerIndex": 1,
   "explanation": "ما منحذف القيود أبداً.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#errors",
+   "url": "chapters/chapter-4-lesson.html#errors", "page": 281,
    "label": "تصحيح الأخطاء المحاسبية"
   }
  },
@@ -285,7 +285,7 @@ const CH4_POOL = [
   "answerIndex": 1,
   "explanation": "<b>أداة اختيارية</b>.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#worksheet",
+   "url": "chapters/chapter-4-lesson.html#worksheet", "page": 282,
    "label": "ورقة العمل"
   }
  },
@@ -302,7 +302,7 @@ const CH4_POOL = [
   "answerIndex": 2,
   "explanation": "<b>تحليل العمليات</b>.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#cycle",
+   "url": "chapters/chapter-4-lesson.html#cycle", "page": 282,
    "label": "خطوات الدورة المحاسبية"
   }
  },
@@ -319,7 +319,7 @@ const CH4_POOL = [
   "answerIndex": 2,
   "explanation": "التكلفة − مجمع الاهتلاك.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#classified",
+   "url": "chapters/chapter-4-lesson.html#classified", "page": 282,
    "label": "الميزانية المبوّبة"
   }
  },
@@ -336,7 +336,7 @@ const CH4_POOL = [
   "answerIndex": 0,
   "explanation": "مصدر <b>القوائم المالية</b>.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#worksheet",
+   "url": "chapters/chapter-4-lesson.html#worksheet", "page": 224,
    "label": "ورقة العمل"
   }
  },
@@ -353,7 +353,7 @@ const CH4_POOL = [
   "answerIndex": 1,
   "explanation": "<b>بعد</b> القوائم المالية.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#closing",
+   "url": "chapters/chapter-4-lesson.html#closing", "page": 283,
    "label": "إقفال الحسابات"
   }
  },
@@ -370,7 +370,7 @@ const CH4_POOL = [
   "answerIndex": 2,
   "explanation": "بتصفّر الحسابات المؤقتة.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#closing",
+   "url": "chapters/chapter-4-lesson.html#closing", "page": 283,
    "label": "إقفال الحسابات"
   }
  },
@@ -387,7 +387,7 @@ const CH4_POOL = [
   "answerIndex": 0,
   "explanation": "<b>ميزان المراجعة المعدّل</b>.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#worksheet",
+   "url": "chapters/chapter-4-lesson.html#worksheet", "page": 283,
    "label": "ورقة العمل"
   }
  },
@@ -404,7 +404,7 @@ const CH4_POOL = [
   "answerIndex": 3,
   "explanation": "<b>5 خطوات</b>.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#worksheet",
+   "url": "chapters/chapter-4-lesson.html#worksheet", "page": 284,
    "label": "ورقة العمل"
   }
  },
@@ -421,7 +421,7 @@ const CH4_POOL = [
   "answerIndex": 3,
   "explanation": "المعدات ترجع 800 (دائن)، والدائنون يزيدوا 80 (دائن)، والقرطاسية مدين 880.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#errors",
+   "url": "chapters/chapter-4-lesson.html#errors", "page": 284,
    "label": "تصحيح الأخطاء المحاسبية"
   }
  },
@@ -438,7 +438,7 @@ const CH4_POOL = [
   "answerIndex": 0,
   "explanation": "ما إلو وجود مادي بس <b>إلو قيمة</b>.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#classified",
+   "url": "chapters/chapter-4-lesson.html#classified", "page": 285,
    "label": "الميزانية المبوّبة"
   }
  },
@@ -455,7 +455,7 @@ const CH4_POOL = [
   "answerIndex": 1,
   "explanation": "<b>السيولة</b>.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#classified",
+   "url": "chapters/chapter-4-lesson.html#classified", "page": 285,
    "label": "الميزانية المبوّبة"
   }
  },
@@ -472,7 +472,7 @@ const CH4_POOL = [
   "answerIndex": 2,
   "explanation": "القرطاسية أصل ← بتنوزّع على أعمدة <b>الميزانية</b> (مفتاح الكتاب). بتظهر كمان بالميزانين، بس السؤال عن مكان توزيعها.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#worksheet",
+   "url": "chapters/chapter-4-lesson.html#worksheet", "page": 281,
    "label": "ورقة العمل"
   }
  },
@@ -489,7 +489,7 @@ const CH4_POOL = [
   "answerIndex": 1,
   "explanation": "من <b>عمود التسويات</b> بورقة العمل (مع الأحرف المرجعية).",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#worksheet",
+   "url": "chapters/chapter-4-lesson.html#worksheet", "page": 226,
    "label": "ورقة العمل"
   }
  },
@@ -506,7 +506,7 @@ const CH4_POOL = [
   "answerIndex": 2,
   "explanation": "الفرق بين <b>عمودي قائمة الدخل</b>.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#worksheet",
+   "url": "chapters/chapter-4-lesson.html#worksheet", "page": 286,
    "label": "ورقة العمل"
   }
  },
@@ -523,7 +523,7 @@ const CH4_POOL = [
   "answerIndex": 0,
   "explanation": "400,000 × 10% = <b>40,000</b> ← مصروف مدين ومجمع دائن.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#worksheet",
+   "url": "chapters/chapter-4-lesson.html#worksheet", "page": 262,
    "label": "ورقة العمل"
   }
  },
@@ -534,7 +534,7 @@ const CH4_POOL = [
   "answer": false,
   "explanation": "خطأ، مو سجل محاسبي ولا منرحّل منها.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#worksheet",
+   "url": "chapters/chapter-4-lesson.html#worksheet", "page": 282,
    "label": "ورقة العمل"
   }
  },
@@ -545,7 +545,7 @@ const CH4_POOL = [
   "answer": true,
   "explanation": "صح، أداة داخلية للمحاسب.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#worksheet",
+   "url": "chapters/chapter-4-lesson.html#worksheet", "page": 239,
    "label": "ورقة العمل"
   }
  },
@@ -556,7 +556,7 @@ const CH4_POOL = [
   "answer": true,
   "explanation": "صح، لأنو حساب مقابل لأصل برصيد دائن.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#worksheet",
+   "url": "chapters/chapter-4-lesson.html#worksheet", "page": 231,
    "label": "ورقة العمل"
   }
  },
@@ -567,7 +567,7 @@ const CH4_POOL = [
   "answer": true,
   "explanation": "صح، جزء من حقوق الملكية برصيد مدين.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#worksheet",
+   "url": "chapters/chapter-4-lesson.html#worksheet", "page": 231,
    "label": "ورقة العمل"
   }
  },
@@ -578,7 +578,7 @@ const CH4_POOL = [
   "answer": true,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#closing",
+   "url": "chapters/chapter-4-lesson.html#closing", "page": 240,
    "label": "إقفال الحسابات"
   }
  },
@@ -589,7 +589,7 @@ const CH4_POOL = [
   "answer": false,
   "explanation": "خطأ، رأس المال <b>دائم</b> وبيتدوّر.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#closing",
+   "url": "chapters/chapter-4-lesson.html#closing", "page": 241,
    "label": "إقفال الحسابات"
   }
  },
@@ -600,7 +600,7 @@ const CH4_POOL = [
   "answer": false,
   "explanation": "خطأ، منستعملو <b>بس للإقفال</b>.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#closing-entries",
+   "url": "chapters/chapter-4-lesson.html#closing-entries", "page": 244,
    "label": "قيود الإقفال الأربعة"
   }
  },
@@ -611,7 +611,7 @@ const CH4_POOL = [
   "answer": false,
   "explanation": "خطأ، بتنقفل مباشرة <b>برأس المال</b>.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#closing-entries",
+   "url": "chapters/chapter-4-lesson.html#closing-entries", "page": 244,
    "label": "قيود الإقفال الأربعة"
   }
  },
@@ -622,7 +622,7 @@ const CH4_POOL = [
   "answer": false,
   "explanation": "خطأ، بيضل متوازن حتى لو في عمليات ما انسجلت.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#post-closing",
+   "url": "chapters/chapter-4-lesson.html#post-closing", "page": 247,
    "label": "ميزان المراجعة بعد الإقفال"
   }
  },
@@ -633,7 +633,7 @@ const CH4_POOL = [
   "answer": false,
   "explanation": "خطأ، اختيارية.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#cycle",
+   "url": "chapters/chapter-4-lesson.html#cycle", "page": 252,
    "label": "خطوات الدورة المحاسبية"
   }
  },
@@ -644,7 +644,7 @@ const CH4_POOL = [
   "answer": true,
   "explanation": "صح، وهو عكس قيد التسوية تماماً.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#cycle",
+   "url": "chapters/chapter-4-lesson.html#cycle", "page": 252,
    "label": "خطوات الدورة المحاسبية"
   }
  },
@@ -655,7 +655,7 @@ const CH4_POOL = [
   "answer": true,
   "explanation": "صح (تحليل، تسجيل، ترحيل).",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#cycle",
+   "url": "chapters/chapter-4-lesson.html#cycle", "page": 252,
    "label": "خطوات الدورة المحاسبية"
   }
  },
@@ -666,7 +666,7 @@ const CH4_POOL = [
   "answer": false,
   "explanation": "خطأ، <b>قبل</b> قيود الإقفال.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#errors",
+   "url": "chapters/chapter-4-lesson.html#errors", "page": 253,
    "label": "تصحيح الأخطاء المحاسبية"
   }
  },
@@ -677,7 +677,7 @@ const CH4_POOL = [
   "answer": true,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#errors",
+   "url": "chapters/chapter-4-lesson.html#errors", "page": 252,
    "label": "تصحيح الأخطاء المحاسبية"
   }
  },
@@ -688,7 +688,7 @@ const CH4_POOL = [
   "answer": true,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#classified",
+   "url": "chapters/chapter-4-lesson.html#classified", "page": 259,
    "label": "الميزانية المبوّبة"
   }
  },
@@ -699,7 +699,7 @@ const CH4_POOL = [
   "answer": true,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#classified",
+   "url": "chapters/chapter-4-lesson.html#classified", "page": 259,
    "label": "الميزانية المبوّبة"
   }
  },
@@ -710,7 +710,7 @@ const CH4_POOL = [
   "answer": false,
   "explanation": "خطأ، من <b>الخصوم الجارية</b>.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#classified",
+   "url": "chapters/chapter-4-lesson.html#classified", "page": 256,
    "label": "الميزانية المبوّبة"
   }
  },
@@ -721,7 +721,7 @@ const CH4_POOL = [
   "answer": true,
   "explanation": "صح، وبتنعرض تحت «حقوق المساهمين».",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#classified",
+   "url": "chapters/chapter-4-lesson.html#classified", "page": 261,
    "label": "الميزانية المبوّبة"
   }
  },
@@ -738,7 +738,7 @@ const CH4_POOL = [
   "answerIndex": 0,
   "explanation": "النقدية صح؛ الإيراد لازم يرجع (مدين) والمدينين ينقصوا (دائن).",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#errors",
+   "url": "chapters/chapter-4-lesson.html#errors", "page": 253,
    "label": "تصحيح الأخطاء المحاسبية"
   }
  },
@@ -755,7 +755,7 @@ const CH4_POOL = [
   "answerIndex": 0,
   "explanation": "الناقص 4,500 − 450 = <b>4,050</b>.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#errors",
+   "url": "chapters/chapter-4-lesson.html#errors", "page": 254,
    "label": "تصحيح الأخطاء المحاسبية"
   }
  },
@@ -772,7 +772,7 @@ const CH4_POOL = [
   "answerIndex": 0,
   "explanation": "الأثاث صح؛ نرجّع الصندوق (مدين) ونزيد الدائنون (دائن).",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#errors",
+   "url": "chapters/chapter-4-lesson.html#errors", "page": 254,
    "label": "تصحيح الأخطاء المحاسبية"
   }
  },
@@ -789,7 +789,7 @@ const CH4_POOL = [
   "answerIndex": 0,
   "explanation": "المصروف مؤقت.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#closing",
+   "url": "chapters/chapter-4-lesson.html#closing", "page": 242,
    "label": "إقفال الحسابات"
   }
  },
@@ -806,7 +806,7 @@ const CH4_POOL = [
   "answerIndex": 0,
   "explanation": "منستعملو بس بـ<b>قيود الإقفال</b>.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#closing-entries",
+   "url": "chapters/chapter-4-lesson.html#closing-entries", "page": 243,
    "label": "قيود الإقفال الأربعة"
   }
  },
@@ -823,7 +823,7 @@ const CH4_POOL = [
   "answerIndex": 0,
   "explanation": "10,000 + 2,860 − 500 = <b>12,360</b>.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#closing-entries",
+   "url": "chapters/chapter-4-lesson.html#closing-entries", "page": 244,
    "label": "قيود الإقفال الأربعة"
   }
  },
@@ -840,7 +840,7 @@ const CH4_POOL = [
   "answerIndex": 0,
   "explanation": "بتنستهلك خلال سنة ← جارية.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#classified",
+   "url": "chapters/chapter-4-lesson.html#classified", "page": 258,
    "label": "الميزانية المبوّبة"
   }
  },
@@ -857,7 +857,7 @@ const CH4_POOL = [
   "answerIndex": 0,
   "explanation": "بينسدّ بعد أكتر من سنة.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#classified",
+   "url": "chapters/chapter-4-lesson.html#classified", "page": 257,
    "label": "الميزانية المبوّبة"
   }
  },
@@ -874,7 +874,7 @@ const CH4_POOL = [
   "answerIndex": 0,
   "explanation": "<b>ورقة العمل والقيود العكسية</b>.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#cycle",
+   "url": "chapters/chapter-4-lesson.html#cycle", "page": 252,
    "label": "خطوات الدورة المحاسبية"
   }
  },
@@ -889,7 +889,7 @@ const CH4_POOL = [
   ],
   "explanation": "<b>ملخص الدخل</b>.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#closing-entries",
+   "url": "chapters/chapter-4-lesson.html#closing-entries", "page": 242,
    "label": "قيود الإقفال الأربعة"
   }
  },

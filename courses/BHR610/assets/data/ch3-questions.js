@@ -8,7 +8,7 @@ const CH3_POOL = [
   "answer": false,
   "explanation": "خطأ: أعضاؤها من نفس الوحدة الوظيفية أو القسم.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#functional",
+   "url": "chapters/chapter-3-lesson.html#functional", "page": 92,
    "label": "فرق العمل الوظيفية"
   }
  },
@@ -19,7 +19,7 @@ const CH3_POOL = [
   "answer": true,
   "explanation": "صحيح.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#virtual",
+   "url": "chapters/chapter-3-lesson.html#virtual", "page": 92,
    "label": "فرق العمل الافتراضية"
   }
  },
@@ -30,7 +30,7 @@ const CH3_POOL = [
   "answer": true,
   "explanation": "صحيح.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#problem-solving",
+   "url": "chapters/chapter-3-lesson.html#problem-solving", "page": 107,
    "label": "فرق حل المشكلات"
   }
  },
@@ -41,7 +41,7 @@ const CH3_POOL = [
   "answer": false,
   "explanation": "خطأ حسب مفتاح أسئلة الفصل بالمقرر (ص135): هذه الفرق هي أنواع من «فرق المشاريع» — المقرر: «تكون فرق تطوير المنتج، فرق الأبحاث وفرق تطوير المشروعات نوعاً لهذه الفرق» أي فرق المشاريع.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#project-teams",
+   "url": "chapters/chapter-3-lesson.html#project-teams", "page": 117,
    "label": "فرق المشاريع"
   }
  },
@@ -52,7 +52,7 @@ const CH3_POOL = [
   "answer": true,
   "explanation": "صحيح.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#self-managed",
+   "url": "chapters/chapter-3-lesson.html#self-managed", "page": 118,
    "label": "الفرق المدارة ذاتياً"
   }
  },
@@ -63,7 +63,7 @@ const CH3_POOL = [
   "answer": false,
   "explanation": "خطأ حسب تعريف المقرر (ص122): «هي فرق عمل صغيرة، محددة الأهداف ويسيطر عليها هاجس الإبداع والتميز والابتكار». ⚠️ انتبه: مفتاح أسئلة الفصل بالمقرر (ص135) معلَّم عليه «صح» لهالعبارة، وهذا يتعارض مع التعريف نفسه — اعتمدنا نص التعريف، بس لو إجا السؤال حرفياً بالامتحان خليك منتبه للتعريف «صغيرة محددة الأهداف».",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#hot-teams",
+   "url": "chapters/chapter-3-lesson.html#hot-teams", "page": 122,
    "label": "فرق العمل الساخنة"
   }
  },
@@ -74,7 +74,7 @@ const CH3_POOL = [
   "answer": false,
   "explanation": "خطأ: هناك فروق، لذا تحتاج الدولية اهتماماً أكبر بمرحلة التشكيل.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#international",
+   "url": "chapters/chapter-3-lesson.html#international", "page": 126,
    "label": "فرق العمل الدولية"
   }
  },
@@ -85,7 +85,7 @@ const CH3_POOL = [
   "answer": true,
   "explanation": "صحيح.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#intl-competencies",
+   "url": "chapters/chapter-3-lesson.html#intl-competencies", "page": 131,
    "label": "كفاءات قادة الفرق الدولية"
   }
  },
@@ -96,7 +96,7 @@ const CH3_POOL = [
   "answer": true,
   "explanation": "صحيح.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#functional",
+   "url": "chapters/chapter-3-lesson.html#functional", "page": 92,
    "label": "فرق العمل الوظيفية"
   }
  },
@@ -107,7 +107,7 @@ const CH3_POOL = [
   "answer": false,
   "explanation": "خطأ: التمكين الكبير من سمات الفرق المدارة ذاتياً.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#functional",
+   "url": "chapters/chapter-3-lesson.html#functional", "page": 92,
    "label": "فرق العمل الوظيفية"
   }
  },
@@ -118,7 +118,7 @@ const CH3_POOL = [
   "answer": false,
   "explanation": "خطأ: هذا دور المنسّق. الميسّر (المسهّل) يُختار من خارج الشركة (الخبير).",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#circle-structure",
+   "url": "chapters/chapter-3-lesson.html#circle-structure", "page": 112,
    "label": "هيكل حلقات الجودة"
   }
  },
@@ -129,7 +129,7 @@ const CH3_POOL = [
   "answer": true,
   "explanation": "صحيح.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#international",
+   "url": "chapters/chapter-3-lesson.html#international", "page": 126,
    "label": "فرق العمل الدولية"
   }
  },
@@ -146,7 +146,7 @@ const CH3_POOL = [
   "answerIndex": 0,
   "explanation": "أعضاؤها من نفس الوحدة أو القسم ويزودون الرئيس بتقارير مباشرة.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#functional",
+   "url": "chapters/chapter-3-lesson.html#functional", "page": 92,
    "label": "فرق العمل الوظيفية"
   }
  },
@@ -163,7 +163,7 @@ const CH3_POOL = [
   "answerIndex": 3,
   "explanation": "كلها من سلبيات العضوية.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#hot-pros-cons",
+   "url": "chapters/chapter-3-lesson.html#hot-pros-cons", "page": 125,
    "label": "إيجابيات وسلبيات العضوية"
   }
  },
@@ -180,7 +180,7 @@ const CH3_POOL = [
   "answerIndex": 0,
   "explanation": "حسب مفتاح المقرر (ص136): «اختيار الأعضاء الجدد» — من مجالات حرية القرار بالفرق المدارة ذاتياً: تحديد مستويات الأداء، وضع جداول العمل، تحديد الموازنات، حل المشكلات، تدريب العاملين على المهارات، اختيار الأعضاء الجدد، الرقابة على الجودة. أما الهدف فيحدده المدير الأعلى.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#self-managed",
+   "url": "chapters/chapter-3-lesson.html#self-managed", "page": 119,
    "label": "الفرق المدارة ذاتياً"
   }
  },
@@ -197,7 +197,7 @@ const CH3_POOL = [
   "answerIndex": 3,
   "explanation": "كلها من عيوب حلقات الجودة.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#quality-circles",
+   "url": "chapters/chapter-3-lesson.html#quality-circles", "page": 115,
    "label": "حلقات الجودة"
   }
  },
@@ -214,7 +214,7 @@ const CH3_POOL = [
   "answerIndex": 1,
   "explanation": "المعارِضة: تنوع عالٍ وسلامة منخفضة. المتحدة: تنوع منخفض وسلامة عالية. الدفاعية: منخفضة بالاثنين.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#diversity",
+   "url": "chapters/chapter-3-lesson.html#diversity", "page": 108,
    "label": "التنوع المعرفي والسلامة النفسية"
   }
  },
@@ -231,7 +231,7 @@ const CH3_POOL = [
   "answerIndex": 3,
   "explanation": "ستة عناصر.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#circle-structure",
+   "url": "chapters/chapter-3-lesson.html#circle-structure", "page": 112,
    "label": "هيكل حلقات الجودة"
   }
  },
@@ -248,7 +248,7 @@ const CH3_POOL = [
   "answerIndex": 3,
   "explanation": "إضافة إلى زيادة كفاءة عملية التوظيف وتعزيز القدرة على التنافس.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#remote-reasons",
+   "url": "chapters/chapter-3-lesson.html#remote-reasons", "page": 94,
    "label": "أسباب العمل عن بُعد"
   }
  },
@@ -265,7 +265,7 @@ const CH3_POOL = [
   "answerIndex": 3,
   "explanation": "إضافة لعدم وضوح أدوار الأعضاء.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#virtual-failure",
+   "url": "chapters/chapter-3-lesson.html#virtual-failure", "page": 102,
    "label": "أسباب فشل الفرق الافتراضية"
   }
  },
@@ -282,7 +282,7 @@ const CH3_POOL = [
   "answerIndex": 3,
   "explanation": "إضافة لتنمية روح التعاون.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#project-goals",
+   "url": "chapters/chapter-3-lesson.html#project-goals", "page": 118,
    "label": "أهداف تطوير فريق المشروع"
   }
  },
@@ -293,7 +293,7 @@ const CH3_POOL = [
   "answer": true,
   "explanation": "صحيح.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#virtual",
+   "url": "chapters/chapter-3-lesson.html#virtual", "page": 93,
    "label": "فرق العمل الافتراضية"
   }
  },
@@ -304,7 +304,7 @@ const CH3_POOL = [
   "answer": true,
   "explanation": "صحيح.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#virtual-setup",
+   "url": "chapters/chapter-3-lesson.html#virtual-setup", "page": 98,
    "label": "تأسيس الفرق الافتراضية"
   }
  },
@@ -315,7 +315,7 @@ const CH3_POOL = [
   "answer": true,
   "explanation": "صحيح.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#diversity",
+   "url": "chapters/chapter-3-lesson.html#diversity", "page": 108,
    "label": "السلامة النفسية"
   }
  },
@@ -326,7 +326,7 @@ const CH3_POOL = [
   "answer": true,
   "explanation": "صحيح.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#quality-circles",
+   "url": "chapters/chapter-3-lesson.html#quality-circles", "page": 110,
    "label": "حلقات الجودة"
   }
  },
@@ -337,7 +337,7 @@ const CH3_POOL = [
   "answer": false,
   "explanation": "خطأ: عضويتها طوعية وليست ضمن الهيكل التنظيمي؛ الإجبارية صفة فريق العمل.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#circle-vs-team",
+   "url": "chapters/chapter-3-lesson.html#circle-vs-team", "page": 115,
    "label": "حلقة الجودة وفريق العمل"
   }
  },
@@ -348,7 +348,7 @@ const CH3_POOL = [
   "answer": true,
   "explanation": "صحيح.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#circle-vs-team",
+   "url": "chapters/chapter-3-lesson.html#circle-vs-team", "page": 115,
    "label": "حلقة الجودة وفريق العمل"
   }
  },
@@ -359,7 +359,7 @@ const CH3_POOL = [
   "answer": true,
   "explanation": "صحيح.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#quality-circles",
+   "url": "chapters/chapter-3-lesson.html#quality-circles", "page": 110,
    "label": "حلقات الجودة"
   }
  },
@@ -370,7 +370,7 @@ const CH3_POOL = [
   "answer": true,
   "explanation": "صحيح.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#project-teams",
+   "url": "chapters/chapter-3-lesson.html#project-teams", "page": 117,
    "label": "فرق المشاريع"
   }
  },
@@ -381,7 +381,7 @@ const CH3_POOL = [
   "answer": true,
   "explanation": "صحيح.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#self-managed",
+   "url": "chapters/chapter-3-lesson.html#self-managed", "page": 118,
    "label": "الفرق المدارة ذاتياً"
   }
  },
@@ -392,7 +392,7 @@ const CH3_POOL = [
   "answer": true,
   "explanation": "صحيح، ومنها ألا تعلم المنظمة بوجودها أو أن تُظهر مؤشرات نجاح كبيرة.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#hot-teams",
+   "url": "chapters/chapter-3-lesson.html#hot-teams", "page": 123,
    "label": "فرق العمل الساخنة"
   }
  },
@@ -403,7 +403,7 @@ const CH3_POOL = [
   "answer": true,
   "explanation": "صحيح: المديرون والرعاة والمشعل المضيء.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#hot-teams",
+   "url": "chapters/chapter-3-lesson.html#hot-teams", "page": 124,
    "label": "قيادة الفرق الساخنة"
   }
  },
@@ -414,7 +414,7 @@ const CH3_POOL = [
   "answer": true,
   "explanation": "صحيح: هو الحل المقترح لهذه المشكلة.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#inequalities",
+   "url": "chapters/chapter-3-lesson.html#inequalities", "page": 127,
    "label": "أنواع عدم المساواة"
   }
  },
@@ -425,7 +425,7 @@ const CH3_POOL = [
   "answer": true,
   "explanation": "صحيح.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#intl-competencies",
+   "url": "chapters/chapter-3-lesson.html#intl-competencies", "page": 131,
    "label": "كفاءات قادة الفرق الدولية"
   }
  },
@@ -442,7 +442,7 @@ const CH3_POOL = [
   "answerIndex": 2,
   "explanation": "لأن سلطتها وحدود إدارتها واضحة وبسيطة.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#functional",
+   "url": "chapters/chapter-3-lesson.html#functional", "page": 92,
    "label": "فرق العمل الوظيفية"
   }
  },
@@ -459,7 +459,7 @@ const CH3_POOL = [
   "answerIndex": 1,
   "explanation": "المنسّق هو الداعم للبرنامج، والقائد هو المشرف على العمل.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#circle-structure",
+   "url": "chapters/chapter-3-lesson.html#circle-structure", "page": 112,
    "label": "هيكل حلقات الجودة"
   }
  },
@@ -476,7 +476,7 @@ const CH3_POOL = [
   "answerIndex": 2,
   "explanation": "قادة الفرق الساخنة.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#hot-teams",
+   "url": "chapters/chapter-3-lesson.html#hot-teams", "page": 124,
    "label": "قيادة الفرق الساخنة"
   }
  },
@@ -493,7 +493,7 @@ const CH3_POOL = [
   "answerIndex": 1,
   "explanation": "النوع الثالث هو الأكثر صعوبة.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#inequalities",
+   "url": "chapters/chapter-3-lesson.html#inequalities", "page": 127,
    "label": "أنواع عدم المساواة"
   }
  },
@@ -510,7 +510,7 @@ const CH3_POOL = [
   "answerIndex": 1,
   "explanation": "إضافة لتكامل الأنظمة الاجتماعية والتقنية.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#self-managed",
+   "url": "chapters/chapter-3-lesson.html#self-managed", "page": 121,
    "label": "الفرق المدارة ذاتياً"
   }
  },
@@ -521,7 +521,7 @@ const CH3_POOL = [
   "answer": false,
   "explanation": "خطأ: الذي يُختار من خارج الشركة هو المسهّل (الخبير).",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#circle-structure",
+   "url": "chapters/chapter-3-lesson.html#circle-structure", "page": 112,
    "label": "هيكل حلقات الجودة"
   }
  },
@@ -532,7 +532,7 @@ const CH3_POOL = [
   "answer": false,
   "explanation": "خطأ: العكس: فريق العمل دائم والحلقة مؤقتة.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#circle-vs-team",
+   "url": "chapters/chapter-3-lesson.html#circle-vs-team", "page": 115,
    "label": "حلقة الجودة وفريق العمل"
   }
  },
@@ -543,7 +543,7 @@ const CH3_POOL = [
   "answer": false,
   "explanation": "خطأ: لديها تعقيدات إضافية (لغة، ثقافة، قوالب نمطية).",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#international",
+   "url": "chapters/chapter-3-lesson.html#international", "page": 126,
    "label": "فرق العمل الدولية"
   }
  },
@@ -554,7 +554,7 @@ const CH3_POOL = [
   "answer": false,
   "explanation": "خطأ: لا تعيش طويلاً، تتوهج ثم تخبو بسرعة.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#hot-teams",
+   "url": "chapters/chapter-3-lesson.html#hot-teams", "page": 122,
    "label": "فرق العمل الساخنة"
   }
  },
@@ -565,7 +565,7 @@ const CH3_POOL = [
   "answer": false,
   "explanation": "خطأ: حسب المقرر يتألف الهيكل من: لجنة التوجيه، الإدارة، المسهّل، القائد، الأعضاء، والمنسّق.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#circle-structure",
+   "url": "chapters/chapter-3-lesson.html#circle-structure", "page": 112,
    "label": "هيكل حلقات الجودة"
   }
  }

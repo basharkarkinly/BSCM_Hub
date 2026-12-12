@@ -13,7 +13,7 @@ const CH2_POOL = [
   "answerIndex": 2,
   "explanation": "<b>التنظيم</b> مو من المراحل.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#phases",
+   "url": "chapters/chapter-2-lesson.html#phases", "page": 59,
    "label": "المراحل الخمسة"
   }
  },
@@ -30,7 +30,7 @@ const CH2_POOL = [
   "answerIndex": 1,
   "explanation": "هاد وصف <b>الإغلاق</b>.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#closing",
+   "url": "chapters/chapter-2-lesson.html#closing", "page": 43,
    "label": "مرحلة الإغلاق"
   }
  },
@@ -47,7 +47,7 @@ const CH2_POOL = [
   "answerIndex": 0,
   "explanation": "هاد وصف <b>التعريف</b>.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#phases",
+   "url": "chapters/chapter-2-lesson.html#phases", "page": 43,
    "label": "المراحل الخمسة"
   }
  },
@@ -64,7 +64,7 @@ const CH2_POOL = [
   "answerIndex": 1,
   "explanation": "هاد وصف <b>التخطيط</b>.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#phases",
+   "url": "chapters/chapter-2-lesson.html#phases", "page": 43,
    "label": "المراحل الخمسة"
   }
  },
@@ -81,7 +81,7 @@ const CH2_POOL = [
   "answerIndex": 2,
   "explanation": "هاد وصف <b>التنفيذ</b>.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#phases",
+   "url": "chapters/chapter-2-lesson.html#phases", "page": 43,
    "label": "المراحل الخمسة"
   }
  },
@@ -98,7 +98,7 @@ const CH2_POOL = [
   "answerIndex": 2,
   "explanation": "<b>إدارة الاتصالات</b>.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#knowledge-areas",
+   "url": "chapters/chapter-2-lesson.html#knowledge-areas", "page": 60,
    "label": "المجالات المعرفية العشرة"
   }
  },
@@ -115,7 +115,7 @@ const CH2_POOL = [
   "answerIndex": 1,
   "explanation": "<b>إدارة النطاق</b>.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#knowledge-areas",
+   "url": "chapters/chapter-2-lesson.html#knowledge-areas", "page": 60,
    "label": "المجالات المعرفية العشرة"
   }
  },
@@ -132,7 +132,7 @@ const CH2_POOL = [
   "answerIndex": 0,
   "explanation": "<b>إدارة المشتريات</b>.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#knowledge-areas",
+   "url": "chapters/chapter-2-lesson.html#knowledge-areas", "page": 61,
    "label": "المجالات المعرفية العشرة"
   }
  },
@@ -149,7 +149,7 @@ const CH2_POOL = [
   "answerIndex": 0,
   "explanation": "حسب الكتاب: بالإغلاق التركيز على تسليم النواتج و<b>توثيق المشروع</b> وإنهاء العقود وتحرير الموارد.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#closing",
+   "url": "chapters/chapter-2-lesson.html#closing", "page": 46,
    "label": "مرحلة الإغلاق"
   }
  },
@@ -166,7 +166,7 @@ const CH2_POOL = [
   "answerIndex": 2,
   "explanation": "<b>إدارة المخاطر</b>.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#knowledge-areas",
+   "url": "chapters/chapter-2-lesson.html#knowledge-areas", "page": 56,
    "label": "المجالات المعرفية العشرة"
   }
  },
@@ -183,7 +183,7 @@ const CH2_POOL = [
   "answerIndex": 0,
   "explanation": "<b>إدارة التكامل</b>.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#knowledge-areas",
+   "url": "chapters/chapter-2-lesson.html#knowledge-areas", "page": 53,
    "label": "المجالات المعرفية العشرة"
   }
  },
@@ -200,7 +200,7 @@ const CH2_POOL = [
   "answerIndex": 1,
   "explanation": "<b>إدارة أصحاب المصلحة</b>.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#knowledge-areas",
+   "url": "chapters/chapter-2-lesson.html#knowledge-areas", "page": 58,
    "label": "المجالات المعرفية العشرة"
   }
  },
@@ -217,7 +217,7 @@ const CH2_POOL = [
   "answerIndex": 3,
   "explanation": "PMP = <b>محترف إدارة المشاريع</b>: شهادة مهنية من PMI. أما الدليل المعرفي فهو PMBOK.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#profession",
+   "url": "chapters/chapter-2-lesson.html#profession", "page": 53,
    "label": "مهنة إدارة المشاريع وPMI"
   }
  },
@@ -234,7 +234,7 @@ const CH2_POOL = [
   "answerIndex": 0,
   "explanation": "<b>PMI</b> معهد إدارة المشاريع.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#profession",
+   "url": "chapters/chapter-2-lesson.html#profession", "page": 52,
    "label": "مهنة إدارة المشاريع وPMI"
   }
  },
@@ -251,7 +251,7 @@ const CH2_POOL = [
   "answerIndex": 0,
   "explanation": "بعد الموافقة على الحل، بمرحلة <b>البدء</b> بيتعيّن المدير وبتتحدد النواتج الرئيسية وبيتشكّل الفريق.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#initiation",
+   "url": "chapters/chapter-2-lesson.html#initiation", "page": 44,
    "label": "مرحلة البدء (التعريف)"
   }
  },
@@ -268,7 +268,7 @@ const CH2_POOL = [
   "answerIndex": 2,
   "explanation": "حسب الكتاب، بمرحلة <b>التنفيذ</b> لازم نحافظ على المراقبة والتحكم: التقدم بيتراقب باستمرار والتعديلات بتتسجّل كانحرافات.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#execution",
+   "url": "chapters/chapter-2-lesson.html#execution", "page": 45,
    "label": "مرحلة التنفيذ"
   }
  },
@@ -279,7 +279,7 @@ const CH2_POOL = [
   "answer": true,
   "explanation": "صح، وهاد سبب اعتبارها حجر الزاوية.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#life-cycle",
+   "url": "chapters/chapter-2-lesson.html#life-cycle", "page": 42,
    "label": "مفهوم دورة حياة المشروع"
   }
  },
@@ -290,7 +290,7 @@ const CH2_POOL = [
   "answer": true,
   "explanation": "صح، والكتاب بيفصّلها لخمسة بإضافة الضبط والسيطرة.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#life-cycle",
+   "url": "chapters/chapter-2-lesson.html#life-cycle", "page": 42,
    "label": "مفهوم دورة حياة المشروع"
   }
  },
@@ -301,7 +301,7 @@ const CH2_POOL = [
   "answer": false,
   "explanation": "في نماذج عامة ونماذج خاصة بصناعة أو نوع مشروع (متل البرمجيات).",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#life-cycle",
+   "url": "chapters/chapter-2-lesson.html#life-cycle", "page": 42,
    "label": "مفهوم دورة حياة المشروع"
   }
  },
@@ -313,7 +313,7 @@ const CH2_POOL = [
   "answerIndex": 2,
   "explanation": "الكتاب بيذكر السببين: تحسين الإدارة والمراقبة، وتوفير وصلات للعمليات الجارية.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#life-cycle",
+   "url": "chapters/chapter-2-lesson.html#life-cycle", "page": 42,
    "label": "مفهوم دورة حياة المشروع"
   }
  },
@@ -330,7 +330,7 @@ const CH2_POOL = [
   "answerIndex": 1,
   "explanation": "هاد وصف <b>الضبط والسيطرة</b>.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#phases",
+   "url": "chapters/chapter-2-lesson.html#phases", "page": 43,
    "label": "المراحل الخمسة"
   }
  },
@@ -341,7 +341,7 @@ const CH2_POOL = [
   "answer": true,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#initiation",
+   "url": "chapters/chapter-2-lesson.html#initiation", "page": 43,
    "label": "مرحلة البدء (التعريف)"
   }
  },
@@ -358,7 +358,7 @@ const CH2_POOL = [
   "answerIndex": 1,
   "explanation": "سؤالين دراسة الجدوى.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#initiation",
+   "url": "chapters/chapter-2-lesson.html#initiation", "page": 43,
    "label": "مرحلة البدء (التعريف)"
   }
  },
@@ -372,7 +372,7 @@ const CH2_POOL = [
   ],
   "explanation": "دراسة الجدوى.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#initiation",
+   "url": "chapters/chapter-2-lesson.html#initiation", "page": 43,
    "label": "مرحلة البدء (التعريف)"
   }
  },
@@ -383,7 +383,7 @@ const CH2_POOL = [
   "answer": true,
   "explanation": "صح، مع تحديد النواتج الرئيسية وتشكيل الفريق.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#initiation",
+   "url": "chapters/chapter-2-lesson.html#initiation", "page": 44,
    "label": "مرحلة البدء (التعريف)"
   }
  },
@@ -394,7 +394,7 @@ const CH2_POOL = [
   "answer": true,
   "explanation": "هيك بيقول الكتاب بمرحلة التخطيط.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#planning",
+   "url": "chapters/chapter-2-lesson.html#planning", "page": 44,
    "label": "مرحلة التخطيط"
   }
  },
@@ -411,7 +411,7 @@ const CH2_POOL = [
   "answerIndex": 1,
   "explanation": "هدول المكونات التلاتة الأساسية للتخطيط.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#planning",
+   "url": "chapters/chapter-2-lesson.html#planning", "page": 44,
    "label": "مرحلة التخطيط"
   }
  },
@@ -423,7 +423,7 @@ const CH2_POOL = [
   "answerIndex": 1,
   "explanation": "يا منقلّل الاحتمال، يا منقلّل الأثر. التجاهل أو التأجيل مو إدارة مخاطر.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#planning",
+   "url": "chapters/chapter-2-lesson.html#planning", "page": 44,
    "label": "مرحلة التخطيط"
   }
  },
@@ -434,7 +434,7 @@ const CH2_POOL = [
   "answer": true,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#planning",
+   "url": "chapters/chapter-2-lesson.html#planning", "page": 45,
    "label": "مرحلة التخطيط"
   }
  },
@@ -445,7 +445,7 @@ const CH2_POOL = [
   "answer": true,
   "explanation": "صح، وإذا ما زبط منسجّل الاختلافات ومنعدّل الخطة.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#execution",
+   "url": "chapters/chapter-2-lesson.html#execution", "page": 45,
    "label": "مرحلة التنفيذ"
   }
  },
@@ -456,7 +456,7 @@ const CH2_POOL = [
   "answer": true,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#execution",
+   "url": "chapters/chapter-2-lesson.html#execution", "page": 45,
    "label": "مرحلة التنفيذ"
   }
  },
@@ -467,7 +467,7 @@ const CH2_POOL = [
   "answer": false,
   "explanation": "بيصير جاهز للإغلاق لما <b>تخلص كل النواتج المرحلية ويقبل الزبون الحل النهائي</b>.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#execution",
+   "url": "chapters/chapter-2-lesson.html#execution", "page": 45,
    "label": "مرحلة التنفيذ"
   }
  },
@@ -484,7 +484,7 @@ const CH2_POOL = [
   "answerIndex": 3,
   "explanation": "كلهن من الإغلاق.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#closing",
+   "url": "chapters/chapter-2-lesson.html#closing", "page": 42,
    "label": "مرحلة الإغلاق"
   }
  },
@@ -501,7 +501,7 @@ const CH2_POOL = [
   "answerIndex": 1,
   "explanation": "آخر خطوة: الدروس المستفادة لتنتقل المعرفة للمنظمة.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#closing",
+   "url": "chapters/chapter-2-lesson.html#closing", "page": 46,
    "label": "مرحلة الإغلاق"
   }
  },
@@ -512,7 +512,7 @@ const CH2_POOL = [
   "answer": false,
   "explanation": "بالعكس: بيبلّش <b>ببطء</b>، بيتصاعد للذروة، وبعدين بينحدر لحد التسليم.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#characteristics",
+   "url": "chapters/chapter-2-lesson.html#characteristics", "page": 46,
    "label": "خصائص مراحل المشروع"
   }
  },
@@ -523,7 +523,7 @@ const CH2_POOL = [
   "answer": false,
   "explanation": "المراحل <b>متداخلة</b>: ممكن تنفّذ جزء وتخطّط لجزء تاني بنفس الوقت.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#characteristics",
+   "url": "chapters/chapter-2-lesson.html#characteristics", "page": 47,
    "label": "خصائص مراحل المشروع"
   }
  },
@@ -540,7 +540,7 @@ const CH2_POOL = [
   "answerIndex": 1,
   "explanation": "<b>مخارج المراحل</b>.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#characteristics",
+   "url": "chapters/chapter-2-lesson.html#characteristics", "page": 47,
    "label": "خصائص مراحل المشروع"
   }
  },
@@ -557,7 +557,7 @@ const CH2_POOL = [
   "answerIndex": 1,
   "explanation": "<b>التتبع السريع</b> = تداخل المراحل.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#characteristics",
+   "url": "chapters/chapter-2-lesson.html#characteristics", "page": 48,
    "label": "خصائص مراحل المشروع"
   }
  },
@@ -570,7 +570,7 @@ const CH2_POOL = [
   ],
   "explanation": "النواتج أشياء ملموسة.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#characteristics",
+   "url": "chapters/chapter-2-lesson.html#characteristics", "page": 47,
    "label": "خصائص مراحل المشروع"
   }
  },
@@ -581,7 +581,7 @@ const CH2_POOL = [
   "answer": true,
   "explanation": "هيك بيقول الكتاب بالخصائص المشتركة.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#characteristics",
+   "url": "chapters/chapter-2-lesson.html#characteristics", "page": 49,
    "label": "خصائص مراحل المشروع"
   }
  },
@@ -592,7 +592,7 @@ const CH2_POOL = [
   "answer": false,
   "explanation": "بالعكس: <b>متدنّي بالبداية</b> بسبب ارتفاع المخاطرة، وبيزيد مع التقدم.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#characteristics",
+   "url": "chapters/chapter-2-lesson.html#characteristics", "page": 49,
    "label": "خصائص مراحل المشروع"
   }
  },
@@ -609,7 +609,7 @@ const CH2_POOL = [
   "answerIndex": 0,
   "explanation": "والسبب الرئيسي: ازدياد الكلفة مع كل تغيير.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#characteristics",
+   "url": "chapters/chapter-2-lesson.html#characteristics", "page": 49,
    "label": "خصائص مراحل المشروع"
   }
  },
@@ -626,7 +626,7 @@ const CH2_POOL = [
   "answerIndex": 0,
   "explanation": "كل ما تقدّمنا، التغيير بيكلّف أكتر.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#characteristics",
+   "url": "chapters/chapter-2-lesson.html#characteristics", "page": 49,
    "label": "خصائص مراحل المشروع"
   }
  },
@@ -637,7 +637,7 @@ const CH2_POOL = [
   "answer": true,
   "explanation": "مشان هيك لازم نفرّق بين دورة حياة المشروع ودورة حياة المنتج.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#characteristics",
+   "url": "chapters/chapter-2-lesson.html#characteristics", "page": 49,
    "label": "خصائص مراحل المشروع"
   }
  },
@@ -651,7 +651,7 @@ const CH2_POOL = [
   ],
   "explanation": "اسمها منهجيات إدارة المشاريع.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#characteristics",
+   "url": "chapters/chapter-2-lesson.html#characteristics", "page": 49,
    "label": "خصائص مراحل المشروع"
   }
  },
@@ -662,7 +662,7 @@ const CH2_POOL = [
   "answer": true,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#characteristics",
+   "url": "chapters/chapter-2-lesson.html#characteristics", "page": 49,
    "label": "خصائص مراحل المشروع"
   }
  },
@@ -673,7 +673,7 @@ const CH2_POOL = [
   "answer": false,
   "explanation": "<b>مو خطية</b>: في رجعة لورا (مثلاً للتخطيط لما تكون الانحرافات كبيرة).",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#process",
+   "url": "chapters/chapter-2-lesson.html#process", "page": 50,
    "label": "عملية إدارة المشاريع"
   }
  },
@@ -690,7 +690,7 @@ const CH2_POOL = [
   "answerIndex": 1,
   "explanation": "منرجع للتخطيط ومنضيف زمن وموارد كافية.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#process",
+   "url": "chapters/chapter-2-lesson.html#process", "page": 50,
    "label": "عملية إدارة المشاريع"
   }
  },
@@ -701,7 +701,7 @@ const CH2_POOL = [
   "answer": true,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#process",
+   "url": "chapters/chapter-2-lesson.html#process", "page": 51,
    "label": "عملية إدارة المشاريع"
   }
  },
@@ -718,7 +718,7 @@ const CH2_POOL = [
   "answerIndex": 0,
   "explanation": "1969 بيد خمسة متطوعين.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#profession",
+   "url": "chapters/chapter-2-lesson.html#profession", "page": 52,
    "label": "مهنة إدارة المشاريع وPMI"
   }
  },
@@ -735,7 +735,7 @@ const CH2_POOL = [
   "answerIndex": 2,
   "explanation": "1987.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#profession",
+   "url": "chapters/chapter-2-lesson.html#profession", "page": 53,
    "label": "مهنة إدارة المشاريع وPMI"
   }
  },
@@ -752,7 +752,7 @@ const CH2_POOL = [
   "answerIndex": 1,
   "explanation": "1984.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#profession",
+   "url": "chapters/chapter-2-lesson.html#profession", "page": 53,
    "label": "مهنة إدارة المشاريع وPMI"
   }
  },
@@ -769,7 +769,7 @@ const CH2_POOL = [
   "answerIndex": 1,
   "explanation": "IPMA بسويسرا، وPMI بأمريكا.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#profession",
+   "url": "chapters/chapter-2-lesson.html#profession", "page": 52,
    "label": "مهنة إدارة المشاريع وPMI"
   }
  },
@@ -780,7 +780,7 @@ const CH2_POOL = [
   "answer": true,
   "explanation": "من البرمجيات للبناء.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#profession",
+   "url": "chapters/chapter-2-lesson.html#profession", "page": 52,
    "label": "مهنة إدارة المشاريع وPMI"
   }
  },
@@ -797,7 +797,7 @@ const CH2_POOL = [
   "answerIndex": 2,
   "explanation": "10 مجالات.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#knowledge-areas",
+   "url": "chapters/chapter-2-lesson.html#knowledge-areas", "page": 53,
    "label": "المجالات المعرفية العشرة"
   }
  },
@@ -814,7 +814,7 @@ const CH2_POOL = [
   "answerIndex": 2,
   "explanation": "التسويق مو منها.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#knowledge-areas",
+   "url": "chapters/chapter-2-lesson.html#knowledge-areas", "page": 41,
    "label": "المجالات المعرفية العشرة"
   }
  },
@@ -831,7 +831,7 @@ const CH2_POOL = [
   "answerIndex": 0,
   "explanation": "إدارة الزمن.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#knowledge-areas",
+   "url": "chapters/chapter-2-lesson.html#knowledge-areas", "page": 60,
    "label": "المجالات المعرفية العشرة"
   }
  },
@@ -848,7 +848,7 @@ const CH2_POOL = [
   "answerIndex": 0,
   "explanation": "إدارة التكاليف.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#knowledge-areas",
+   "url": "chapters/chapter-2-lesson.html#knowledge-areas", "page": 55,
    "label": "المجالات المعرفية العشرة"
   }
  },
@@ -865,7 +865,7 @@ const CH2_POOL = [
   "answerIndex": 1,
   "explanation": "إدارة الجودة.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#knowledge-areas",
+   "url": "chapters/chapter-2-lesson.html#knowledge-areas", "page": 55,
    "label": "المجالات المعرفية العشرة"
   }
  },
@@ -882,7 +882,7 @@ const CH2_POOL = [
   "answerIndex": 1,
   "explanation": "إدارة الموارد البشرية.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#knowledge-areas",
+   "url": "chapters/chapter-2-lesson.html#knowledge-areas", "page": 55,
    "label": "المجالات المعرفية العشرة"
   }
  },
@@ -893,7 +893,7 @@ const CH2_POOL = [
   "answer": true,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#knowledge-areas",
+   "url": "chapters/chapter-2-lesson.html#knowledge-areas", "page": 53,
    "label": "المجالات المعرفية العشرة"
   }
  },
@@ -904,7 +904,7 @@ const CH2_POOL = [
   "answer": false,
   "explanation": "من وجهة نظر <b>المشتري</b>.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#knowledge-areas",
+   "url": "chapters/chapter-2-lesson.html#knowledge-areas", "page": 57,
    "label": "المجالات المعرفية العشرة"
   }
  },
@@ -915,7 +915,7 @@ const CH2_POOL = [
   "answer": true,
   "explanation": "هيك بيختم الكتاب إدارة أصحاب المصلحة.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#knowledge-areas",
+   "url": "chapters/chapter-2-lesson.html#knowledge-areas", "page": 58,
    "label": "المجالات المعرفية العشرة"
   }
  },
@@ -932,7 +932,7 @@ const CH2_POOL = [
   "answerIndex": 0,
   "explanation": "نطاق المشروع مع <b>الخطة</b>، ونطاق المنتج مع متطلبات المنتج.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#knowledge-areas",
+   "url": "chapters/chapter-2-lesson.html#knowledge-areas", "page": 54,
    "label": "المجالات المعرفية العشرة"
   }
  }

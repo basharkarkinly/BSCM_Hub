@@ -15,7 +15,7 @@ const CH8_POOL = [
   "answerIndex": 1,
   "explanation": "✅ product or service.",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#components",
+   "url": "chapters/chapter-8-lesson.html#components", "page": 142,
    "label": "Product components"
   },
   "ar": {
@@ -41,7 +41,7 @@ const CH8_POOL = [
   "answerIndex": 2,
   "explanation": "✅ core component.",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#components",
+   "url": "chapters/chapter-8-lesson.html#components", "page": 142,
    "label": "Core component"
   },
   "ar": {
@@ -67,7 +67,7 @@ const CH8_POOL = [
   "answerIndex": 3,
   "explanation": "✅ product attributes (مثال Apple باليابان).",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#attr",
+   "url": "chapters/chapter-8-lesson.html#attr", "page": 143,
    "label": "Product attributes"
   },
   "ar": {
@@ -93,7 +93,7 @@ const CH8_POOL = [
   "answerIndex": 0,
   "explanation": "✅ support services.",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#support",
+   "url": "chapters/chapter-8-lesson.html#support", "page": 144,
    "label": "Support services"
   },
   "ar": {
@@ -119,7 +119,7 @@ const CH8_POOL = [
   "answerIndex": 2,
   "explanation": "✅ consumer packaged goods (سؤال دورات).",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#packaging",
+   "url": "chapters/chapter-8-lesson.html#packaging", "page": 143,
    "label": "Consumer packaged goods"
   },
   "ar": {
@@ -145,7 +145,7 @@ const CH8_POOL = [
   "answerIndex": 2,
   "explanation": "✅ Eco-packaging.",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#packaging",
+   "url": "chapters/chapter-8-lesson.html#packaging", "page": 143,
    "label": "Eco-packaging"
   },
   "ar": {
@@ -165,7 +165,7 @@ const CH8_POOL = [
   "answer": true,
   "explanation": "✅ صح (Diet Coke بالبرازيل).",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#labeling",
+   "url": "chapters/chapter-8-lesson.html#labeling", "page": 144,
    "label": "Labeling"
   },
   "ar": {
@@ -185,7 +185,7 @@ const CH8_POOL = [
   "answerIndex": 1,
   "explanation": "✅ multi-language labeling.",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#labeling",
+   "url": "chapters/chapter-8-lesson.html#labeling", "page": 144,
    "label": "Labeling"
   },
   "ar": {
@@ -211,7 +211,7 @@ const CH8_POOL = [
   "answerIndex": 3,
   "explanation": "✅ All of the above.",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#labeling",
+   "url": "chapters/chapter-8-lesson.html#labeling", "page": 144,
    "label": "Labeling"
   },
   "ar": {
@@ -231,7 +231,7 @@ const CH8_POOL = [
   "answer": true,
   "explanation": "✅ صح (Support services).",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#support",
+   "url": "chapters/chapter-8-lesson.html#support", "page": 145,
    "label": "Support services"
   },
   "ar": {
@@ -251,7 +251,7 @@ const CH8_POOL = [
   "answerIndex": 1,
   "explanation": "✅ standardization. (📖 سؤال الكتاب 2، ص 161؛ الجواب ص 145)",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#std-adapt",
+   "url": "chapters/chapter-8-lesson.html#std-adapt", "page": 145,
    "label": "Standardization"
   },
   "ar": {
@@ -278,7 +278,7 @@ const CH8_POOL = [
   "answerIndex": 1,
   "explanation": "✅ Adaptation.",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#std-adapt",
+   "url": "chapters/chapter-8-lesson.html#std-adapt", "page": 145,
    "label": "Adaptation"
   },
   "ar": {
@@ -304,7 +304,7 @@ const CH8_POOL = [
   "answerIndex": 3,
   "explanation": "✅ All of the above (+ loyalty, easier control).",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#std-factors",
+   "url": "chapters/chapter-8-lesson.html#std-factors", "page": 146,
    "label": "Standardization factors"
   },
   "ar": {
@@ -324,7 +324,7 @@ const CH8_POOL = [
   "answer": false,
   "explanation": "❌ خطأ: <b>durable</b> أسهل من non-durable، والأكل أصعب شي.",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#std-factors",
+   "url": "chapters/chapter-8-lesson.html#std-factors", "page": 146,
    "label": "Standardization factors"
   },
   "ar": {
@@ -338,7 +338,7 @@ const CH8_POOL = [
   "answer": true,
   "explanation": "✅ صح.",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#std-factors",
+   "url": "chapters/chapter-8-lesson.html#std-factors", "page": 146,
    "label": "Standardization"
   },
   "ar": {
@@ -358,7 +358,7 @@ const CH8_POOL = [
   "answerIndex": 2,
   "explanation": "✅ Strengthening consumer loyalty: عامل تنميط.",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#adapt-factors",
+   "url": "chapters/chapter-8-lesson.html#adapt-factors", "page": 146,
    "label": "Adaptation factors"
   },
   "ar": {
@@ -384,7 +384,7 @@ const CH8_POOL = [
   "answerIndex": 2,
   "explanation": "✅ Differing usage conditions.",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#adapt-factors",
+   "url": "chapters/chapter-8-lesson.html#adapt-factors", "page": 146,
    "label": "Adaptation factors"
   },
   "ar": {
@@ -410,7 +410,7 @@ const CH8_POOL = [
   "answerIndex": 3,
   "explanation": "✅ General market factors.",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#adapt-factors",
+   "url": "chapters/chapter-8-lesson.html#adapt-factors", "page": 146,
    "label": "Adaptation factors"
   },
   "ar": {
@@ -436,7 +436,7 @@ const CH8_POOL = [
   "answerIndex": 3,
   "explanation": "✅ History.",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#adapt-factors",
+   "url": "chapters/chapter-8-lesson.html#adapt-factors", "page": 147,
    "label": "Adaptation factors"
   },
   "ar": {
@@ -456,7 +456,7 @@ const CH8_POOL = [
   "answer": true,
   "explanation": "✅ صح: Pressure (سؤال دورات).",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#adapt-factors",
+   "url": "chapters/chapter-8-lesson.html#adapt-factors", "page": 147,
    "label": "Pressure"
   },
   "ar": {
@@ -476,7 +476,7 @@ const CH8_POOL = [
   "answerIndex": 1,
   "explanation": "✅ market-driven individualization.",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#adapt-strategy",
+   "url": "chapters/chapter-8-lesson.html#adapt-strategy", "page": 147,
    "label": "Market-driven"
   },
   "ar": {
@@ -502,7 +502,7 @@ const CH8_POOL = [
   "answerIndex": 1,
   "explanation": "✅ voluntary individualization.",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#adapt-strategy",
+   "url": "chapters/chapter-8-lesson.html#adapt-strategy", "page": 147,
    "label": "Voluntary"
   },
   "ar": {
@@ -528,7 +528,7 @@ const CH8_POOL = [
   "answerIndex": 3,
   "explanation": "✅ All of the above.",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#adapt-elements",
+   "url": "chapters/chapter-8-lesson.html#adapt-elements", "page": 148,
    "label": "Adaptation elements"
   },
   "ar": {
@@ -554,7 +554,7 @@ const CH8_POOL = [
   "answerIndex": 2,
   "explanation": "✅ Packaging.",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#adapt-elements",
+   "url": "chapters/chapter-8-lesson.html#adapt-elements", "page": 148,
    "label": "Packaging"
   },
   "ar": {
@@ -580,7 +580,7 @@ const CH8_POOL = [
   "answerIndex": 2,
   "explanation": "✅ Size.",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#adapt-elements",
+   "url": "chapters/chapter-8-lesson.html#adapt-elements", "page": 148,
    "label": "Size"
   },
   "ar": {
@@ -606,7 +606,7 @@ const CH8_POOL = [
   "answerIndex": 0,
   "explanation": "✅ Colour.",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#colour8",
+   "url": "chapters/chapter-8-lesson.html#colour8", "page": 148,
    "label": "Colour"
   },
   "ar": {
@@ -632,7 +632,7 @@ const CH8_POOL = [
   "answerIndex": 0,
   "explanation": "✅ South-Eastern Asia (سؤال دورات).",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#colour8",
+   "url": "chapters/chapter-8-lesson.html#colour8", "page": 148,
    "label": "Colour"
   },
   "ar": {
@@ -652,7 +652,7 @@ const CH8_POOL = [
   "answer": true,
   "explanation": "✅ صح حسب ص 148 (سؤال دورات). بالفصل 2 الكتاب حدّد أمريكا وأوروبا، وهون عمّم.",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#colour8",
+   "url": "chapters/chapter-8-lesson.html#colour8", "page": 148,
    "label": "Colour"
   },
   "ar": {
@@ -672,7 +672,7 @@ const CH8_POOL = [
   "answerIndex": 1,
   "explanation": "✅ dual extension. (📖 سؤال الكتاب 4، ص 161؛ الجواب ص 149)",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#s1",
+   "url": "chapters/chapter-8-lesson.html#s1", "page": 149,
    "label": "Dual extension"
   },
   "ar": {
@@ -699,7 +699,7 @@ const CH8_POOL = [
   "answerIndex": 2,
   "explanation": "✅ Product Extension / Communication Adaptation.",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#s2",
+   "url": "chapters/chapter-8-lesson.html#s2", "page": 149,
    "label": "Strategy 2"
   },
   "ar": {
@@ -725,7 +725,7 @@ const CH8_POOL = [
   "answerIndex": 0,
   "explanation": "✅ Product Extension / Communication Adaptation.",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#s2",
+   "url": "chapters/chapter-8-lesson.html#s2", "page": 150,
    "label": "LUX"
   },
   "ar": {
@@ -745,7 +745,7 @@ const CH8_POOL = [
   "answer": true,
   "explanation": "✅ صح (سؤال دورات).",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#s2",
+   "url": "chapters/chapter-8-lesson.html#s2", "page": 150,
    "label": "LUX"
   },
   "ar": {
@@ -765,7 +765,7 @@ const CH8_POOL = [
   "answerIndex": 1,
   "explanation": "✅ Product Adaptation / Communication Extension.",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#s3",
+   "url": "chapters/chapter-8-lesson.html#s3", "page": 151,
    "label": "Strategy 3"
   },
   "ar": {
@@ -791,7 +791,7 @@ const CH8_POOL = [
   "answerIndex": 0,
   "explanation": "✅ Dual adaptation.",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#s4",
+   "url": "chapters/chapter-8-lesson.html#s4", "page": 151,
    "label": "Dual adaptation"
   },
   "ar": {
@@ -817,7 +817,7 @@ const CH8_POOL = [
   "answerIndex": 0,
   "explanation": "✅ Innovation.",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#s5",
+   "url": "chapters/chapter-8-lesson.html#s5", "page": 151,
    "label": "Innovation"
   },
   "ar": {
@@ -837,7 +837,7 @@ const CH8_POOL = [
   "answer": true,
   "explanation": "✅ صح.",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#brand-basics",
+   "url": "chapters/chapter-8-lesson.html#brand-basics", "page": 151,
    "label": "Brand"
   },
   "ar": {
@@ -857,7 +857,7 @@ const CH8_POOL = [
   "answerIndex": 3,
   "explanation": "✅ All of the above.",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#brand-basics",
+   "url": "chapters/chapter-8-lesson.html#brand-basics", "page": 152,
    "label": "Brand functions"
   },
   "ar": {
@@ -877,7 +877,7 @@ const CH8_POOL = [
   "answer": true,
   "explanation": "✅ صح.",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#brand-basics",
+   "url": "chapters/chapter-8-lesson.html#brand-basics", "page": 152,
    "label": "Brand image"
   },
   "ar": {
@@ -897,7 +897,7 @@ const CH8_POOL = [
   "answerIndex": 2,
   "explanation": "✅ Brand image (سؤال دورات).",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#brand-basics",
+   "url": "chapters/chapter-8-lesson.html#brand-basics", "page": 152,
    "label": "Brand image"
   },
   "ar": {
@@ -923,7 +923,7 @@ const CH8_POOL = [
   "answerIndex": 2,
   "explanation": "✅ brand equity. (📖 سؤال الكتاب 1، ص 161؛ الجواب ص 152)",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#brand-basics",
+   "url": "chapters/chapter-8-lesson.html#brand-basics", "page": 161,
    "label": "Brand equity"
   },
   "ar": {
@@ -950,7 +950,7 @@ const CH8_POOL = [
   "answerIndex": 0,
   "explanation": "✅ Weak loyalty (سؤال دورات).",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#equity-benefits",
+   "url": "chapters/chapter-8-lesson.html#equity-benefits", "page": 156,
    "label": "Brand equity benefits"
   },
   "ar": {
@@ -976,7 +976,7 @@ const CH8_POOL = [
   "answerIndex": 3,
   "explanation": "✅ All of the above.",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#equity-benefits",
+   "url": "chapters/chapter-8-lesson.html#equity-benefits", "page": 152,
    "label": "Brand equity benefits"
   },
   "ar": {
@@ -1002,7 +1002,7 @@ const CH8_POOL = [
   "answerIndex": 3,
   "explanation": "✅ Apple (سؤال دورات).",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#top-brands",
+   "url": "chapters/chapter-8-lesson.html#top-brands", "page": 153,
    "label": "Top brands"
   },
   "ar": {
@@ -1028,7 +1028,7 @@ const CH8_POOL = [
   "answerIndex": 0,
   "explanation": "✅ unbranded products (Brand vs no brand).",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#no-brand",
+   "url": "chapters/chapter-8-lesson.html#no-brand", "page": 154,
    "label": "Brand vs no brand"
   },
   "ar": {
@@ -1054,7 +1054,7 @@ const CH8_POOL = [
   "answerIndex": 1,
   "explanation": "✅ private label (سؤال دورات).",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#private-label",
+   "url": "chapters/chapter-8-lesson.html#private-label", "page": 154,
    "label": "Private label"
   },
   "ar": {
@@ -1074,7 +1074,7 @@ const CH8_POOL = [
   "answer": true,
   "explanation": "✅ صح (Marks & Spencer، Sainsbury's).",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#private-label",
+   "url": "chapters/chapter-8-lesson.html#private-label", "page": 154,
    "label": "Private label"
   },
   "ar": {
@@ -1094,7 +1094,7 @@ const CH8_POOL = [
   "answerIndex": 2,
   "explanation": "✅ UK (سؤال دورات).",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#private-label",
+   "url": "chapters/chapter-8-lesson.html#private-label", "page": 155,
    "label": "Private label"
   },
   "ar": {
@@ -1120,7 +1120,7 @@ const CH8_POOL = [
   "answerIndex": 3,
   "explanation": "✅ هامش أحسن + صورة أقوى. التانيين عيوب للمصنّع.",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#private-label",
+   "url": "chapters/chapter-8-lesson.html#private-label", "page": 155,
    "label": "Retailer's perspective"
   },
   "ar": {
@@ -1140,7 +1140,7 @@ const CH8_POOL = [
   "answer": true,
   "explanation": "✅ صح.",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#private-label",
+   "url": "chapters/chapter-8-lesson.html#private-label", "page": 155,
    "label": "Manufacturer's perspective"
   },
   "ar": {
@@ -1160,7 +1160,7 @@ const CH8_POOL = [
   "answerIndex": 3,
   "explanation": "✅ All of the above.",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#private-label",
+   "url": "chapters/chapter-8-lesson.html#private-label", "page": 154,
    "label": "Manufacturer's perspective"
   },
   "ar": {
@@ -1186,7 +1186,7 @@ const CH8_POOL = [
   "answerIndex": 1,
   "explanation": "✅ co-branding (سؤال دورات).",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#co-branding",
+   "url": "chapters/chapter-8-lesson.html#co-branding", "page": 156,
    "label": "Co-branding"
   },
   "ar": {
@@ -1206,7 +1206,7 @@ const CH8_POOL = [
   "answer": true,
   "explanation": "✅ صح (Intel Inside).",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#co-branding",
+   "url": "chapters/chapter-8-lesson.html#co-branding", "page": 156,
    "label": "Co-branding"
   },
   "ar": {
@@ -1226,7 +1226,7 @@ const CH8_POOL = [
   "answerIndex": 1,
   "explanation": "✅ single brand.",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#single-multi",
+   "url": "chapters/chapter-8-lesson.html#single-multi", "page": 157,
    "label": "Single brand"
   },
   "ar": {
@@ -1252,7 +1252,7 @@ const CH8_POOL = [
   "answerIndex": 3,
   "explanation": "✅ watch industry (Bulova، Accutron، Caravelle؛ سؤال دورات).",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#single-multi",
+   "url": "chapters/chapter-8-lesson.html#single-multi", "page": 157,
    "label": "Multiple brands"
   },
   "ar": {
@@ -1272,7 +1272,7 @@ const CH8_POOL = [
   "answer": true,
   "explanation": "✅ صح.",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#local-global",
+   "url": "chapters/chapter-8-lesson.html#local-global", "page": 157,
    "label": "Local vs global"
   },
   "ar": {
@@ -1292,7 +1292,7 @@ const CH8_POOL = [
   "answerIndex": 2,
   "explanation": "✅ global brand (حسب الكتاب ص 157).",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#local-global",
+   "url": "chapters/chapter-8-lesson.html#local-global", "page": 157,
    "label": "Global brand"
   },
   "ar": {
@@ -1318,7 +1318,7 @@ const CH8_POOL = [
   "answerIndex": 3,
   "explanation": "✅ brand extensions.",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#local-global",
+   "url": "chapters/chapter-8-lesson.html#local-global", "page": 158,
    "label": "Brand extensions"
   },
   "ar": {
@@ -1344,7 +1344,7 @@ const CH8_POOL = [
   "answerIndex": 3,
   "explanation": "✅ country-of-origin effect.",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#coo",
+   "url": "chapters/chapter-8-lesson.html#coo", "page": 158,
    "label": "Country of origin"
   },
   "ar": {
@@ -1370,7 +1370,7 @@ const CH8_POOL = [
   "answerIndex": 3,
   "explanation": "✅ engineering – style – chic. (📖 سؤال الكتاب 3، ص 161؛ الجواب ص 158؛ وطلع بالدورات)",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#coo",
+   "url": "chapters/chapter-8-lesson.html#coo", "page": 158,
    "label": "Country of origin"
   },
   "ar": {
@@ -1391,7 +1391,7 @@ const CH8_POOL = [
   "answer": true,
   "explanation": "✅ صح (البيرة الأجنبية).",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#coo",
+   "url": "chapters/chapter-8-lesson.html#coo", "page": 159,
    "label": "Country of origin"
   },
   "ar": {

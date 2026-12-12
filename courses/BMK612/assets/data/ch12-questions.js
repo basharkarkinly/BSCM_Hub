@@ -15,7 +15,7 @@ const CH12_POOL = [
   "answerIndex": 0,
   "explanation": "✅ catalog. (📖 سؤال الكتاب 1، ص 234؛ الجواب ص 230)",
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#catalogs",
+   "url": "chapters/chapter-12-lesson.html#catalogs", "page": 230,
    "label": "Catalog"
   },
   "ar": {
@@ -42,7 +42,7 @@ const CH12_POOL = [
   "answerIndex": 0,
   "explanation": "✅ personal selling. (📖 سؤال الكتاب 2، ص 234؛ الجواب ص 224)",
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#ps",
+   "url": "chapters/chapter-12-lesson.html#ps", "page": 224,
    "label": "Personal selling"
   },
   "ar": {
@@ -69,7 +69,7 @@ const CH12_POOL = [
   "answerIndex": 1,
   "explanation": "✅ sales promotions. (📖 سؤال الكتاب 3، ص 234؛ الجواب ص 221)",
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#sp",
+   "url": "chapters/chapter-12-lesson.html#sp", "page": 221,
    "label": "Sales promotion"
   },
   "ar": {
@@ -96,7 +96,7 @@ const CH12_POOL = [
   "answerIndex": 0,
   "explanation": "✅ coupon. (📖 سؤال الكتاب 4، ص 234؛ الجواب ص 223)",
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#couponing",
+   "url": "chapters/chapter-12-lesson.html#couponing", "page": 234,
    "label": "Coupon"
   },
   "ar": {
@@ -123,7 +123,7 @@ const CH12_POOL = [
   "answerIndex": 3,
   "explanation": "✅ All of the above.",
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#sp-nature",
+   "url": "chapters/chapter-12-lesson.html#sp-nature", "page": 221,
    "label": "Price promotion"
   },
   "ar": {
@@ -149,7 +149,7 @@ const CH12_POOL = [
   "answerIndex": 1,
   "explanation": "✅ Free samples (+ premiums، BOGOF، sweepstakes، contests).",
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#sp-nature",
+   "url": "chapters/chapter-12-lesson.html#sp-nature", "page": 221,
    "label": "Non-price promotion"
   },
   "ar": {
@@ -169,7 +169,7 @@ const CH12_POOL = [
   "answer": true,
   "explanation": "✅ صح.",
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#sp-nature",
+   "url": "chapters/chapter-12-lesson.html#sp-nature", "page": 221,
    "label": "Non-price promotion"
   },
   "ar": {
@@ -183,7 +183,7 @@ const CH12_POOL = [
   "answer": false,
   "explanation": "❌ خطأ: <b>short-term</b> efforts.",
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#sp-objectives",
+   "url": "chapters/chapter-12-lesson.html#sp-objectives", "page": 221,
    "label": "Short-term"
   },
   "ar": {
@@ -203,7 +203,7 @@ const CH12_POOL = [
   "answerIndex": 3,
   "explanation": "✅ All of the above.",
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#sp-objectives",
+   "url": "chapters/chapter-12-lesson.html#sp-objectives", "page": 221,
    "label": "Objectives"
   },
   "ar": {
@@ -223,7 +223,7 @@ const CH12_POOL = [
   "answer": true,
   "explanation": "✅ صح.",
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#sp-popular",
+   "url": "chapters/chapter-12-lesson.html#sp-popular", "page": 221,
    "label": "Popularity"
   },
   "ar": {
@@ -237,7 +237,7 @@ const CH12_POOL = [
   "answer": true,
   "explanation": "✅ صح.",
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#sp-popular",
+   "url": "chapters/chapter-12-lesson.html#sp-popular", "page": 222,
    "label": "Less developed countries"
   },
   "ar": {
@@ -257,7 +257,7 @@ const CH12_POOL = [
   "answerIndex": 2,
   "explanation": "✅ Product sampling.",
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#sp-popular",
+   "url": "chapters/chapter-12-lesson.html#sp-popular", "page": 222,
    "label": "Sampling"
   },
   "ar": {
@@ -283,7 +283,7 @@ const CH12_POOL = [
   "answerIndex": 3,
   "explanation": "✅ Northern European countries.",
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#sp-regulations",
+   "url": "chapters/chapter-12-lesson.html#sp-regulations", "page": 222,
    "label": "Regulations"
   },
   "ar": {
@@ -309,7 +309,7 @@ const CH12_POOL = [
   "answerIndex": 0,
   "explanation": "✅ 4%.",
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#sp-regulations",
+   "url": "chapters/chapter-12-lesson.html#sp-regulations", "page": 222,
    "label": "France"
   },
   "ar": {
@@ -329,7 +329,7 @@ const CH12_POOL = [
   "answer": false,
   "explanation": "❌ خطأ: <b>ما بتسمح</b>.",
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#sp-regulations",
+   "url": "chapters/chapter-12-lesson.html#sp-regulations", "page": 222,
    "label": "USA"
   },
   "ar": {
@@ -343,7 +343,7 @@ const CH12_POOL = [
   "answer": true,
   "explanation": "✅ صح، بينما بروسيا شركات الدخان بتوزّع ببلاش.",
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#sp-regulations",
+   "url": "chapters/chapter-12-lesson.html#sp-regulations", "page": 222,
    "label": "Philip Morris"
   },
   "ar": {
@@ -363,7 +363,7 @@ const CH12_POOL = [
   "answerIndex": 0,
   "explanation": "✅ Germany.",
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#sp-regulations",
+   "url": "chapters/chapter-12-lesson.html#sp-regulations", "page": 222,
    "label": "Germany"
   },
   "ar": {
@@ -389,7 +389,7 @@ const CH12_POOL = [
   "answerIndex": 3,
   "explanation": "✅ All of the above (+ local perceptions).",
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#sp-local",
+   "url": "chapters/chapter-12-lesson.html#sp-local", "page": 223,
    "label": "Localized promotion"
   },
   "ar": {
@@ -409,7 +409,7 @@ const CH12_POOL = [
   "answer": false,
   "explanation": "❌ خطأ: بالعكس، العينات والكوبونات <b>للأسواق النامية (growing)</b>، والناضجة بدها trade allowances أو loyalty.",
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#sp-local",
+   "url": "chapters/chapter-12-lesson.html#sp-local", "page": 223,
    "label": "Market maturity"
   },
   "ar": {
@@ -423,7 +423,7 @@ const CH12_POOL = [
   "answer": true,
   "explanation": "✅ صح.",
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#sp-local",
+   "url": "chapters/chapter-12-lesson.html#sp-local", "page": 223,
    "label": "Economic development"
   },
   "ar": {
@@ -443,7 +443,7 @@ const CH12_POOL = [
   "answerIndex": 3,
   "explanation": "✅ Sampling.",
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#sampling",
+   "url": "chapters/chapter-12-lesson.html#sampling", "page": 223,
    "label": "Sampling"
   },
   "ar": {
@@ -469,7 +469,7 @@ const CH12_POOL = [
   "answerIndex": 2,
   "explanation": "✅ Cost + difficulty assessing contribution.",
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#sampling",
+   "url": "chapters/chapter-12-lesson.html#sampling", "page": 223,
    "label": "Sampling disadvantages"
   },
   "ar": {
@@ -489,7 +489,7 @@ const CH12_POOL = [
   "answer": true,
   "explanation": "✅ صح.",
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#sampling",
+   "url": "chapters/chapter-12-lesson.html#sampling", "page": 223,
    "label": "Sampling"
   },
   "ar": {
@@ -509,7 +509,7 @@ const CH12_POOL = [
   "answerIndex": 3,
   "explanation": "✅ FSI، وأغلبها بجرايد يوم الأحد.",
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#couponing",
+   "url": "chapters/chapter-12-lesson.html#couponing", "page": 224,
    "label": "FSI"
   },
   "ar": {
@@ -535,7 +535,7 @@ const CH12_POOL = [
   "answerIndex": 3,
   "explanation": "✅ On-pack coupons.",
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#couponing",
+   "url": "chapters/chapter-12-lesson.html#couponing", "page": 224,
    "label": "On-pack"
   },
   "ar": {
@@ -561,7 +561,7 @@ const CH12_POOL = [
   "answerIndex": 2,
   "explanation": "✅ Cross coupons.",
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#couponing",
+   "url": "chapters/chapter-12-lesson.html#couponing", "page": 224,
    "label": "Cross coupons"
   },
   "ar": {
@@ -581,7 +581,7 @@ const CH12_POOL = [
   "answer": true,
   "explanation": "✅ صح.",
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#couponing",
+   "url": "chapters/chapter-12-lesson.html#couponing", "page": 224,
    "label": "Social couponing"
   },
   "ar": {
@@ -595,7 +595,7 @@ const CH12_POOL = [
   "answer": false,
   "explanation": "❌ خطأ: مفضلة لشركات <b>السلع الاستهلاكية المعبأة (consumer packaged goods)</b>.",
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#couponing",
+   "url": "chapters/chapter-12-lesson.html#couponing", "page": 224,
    "label": "Coupons"
   },
   "ar": {
@@ -615,7 +615,7 @@ const CH12_POOL = [
   "answerIndex": 3,
   "explanation": "✅ All of the above: 3 مهام.",
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#ps",
+   "url": "chapters/chapter-12-lesson.html#ps", "page": 224,
    "label": "Personal selling tasks"
   },
   "ar": {
@@ -641,7 +641,7 @@ const CH12_POOL = [
   "answerIndex": 0,
   "explanation": "✅ Expatriate.",
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#salesforce",
+   "url": "chapters/chapter-12-lesson.html#salesforce", "page": 225,
    "label": "Expatriate"
   },
   "ar": {
@@ -667,7 +667,7 @@ const CH12_POOL = [
   "answerIndex": 1,
   "explanation": "✅ Host-country national.",
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#salesforce",
+   "url": "chapters/chapter-12-lesson.html#salesforce", "page": 225,
    "label": "Host-country national"
   },
   "ar": {
@@ -693,7 +693,7 @@ const CH12_POOL = [
   "answerIndex": 1,
   "explanation": "✅ Third-country national.",
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#salesforce",
+   "url": "chapters/chapter-12-lesson.html#salesforce", "page": 225,
    "label": "Third-country national"
   },
   "ar": {
@@ -719,7 +719,7 @@ const CH12_POOL = [
   "answerIndex": 3,
   "explanation": "✅ والعيوب: غاليين كتير، دوران عالي، وتدريب لغة وثقافة مكلف.",
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#salesforce",
+   "url": "chapters/chapter-12-lesson.html#salesforce", "page": 225,
    "label": "Expatriate advantages"
   },
   "ar": {
@@ -739,7 +739,7 @@ const CH12_POOL = [
   "answer": true,
   "explanation": "✅ صح.",
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#salesforce",
+   "url": "chapters/chapter-12-lesson.html#salesforce", "page": 225,
    "label": "Expatriate disadvantages"
   },
   "ar": {
@@ -753,7 +753,7 @@ const CH12_POOL = [
   "answer": true,
   "explanation": "✅ صح.",
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#salesforce",
+   "url": "chapters/chapter-12-lesson.html#salesforce", "page": 225,
    "label": "Host-country nationals"
   },
   "ar": {
@@ -773,7 +773,7 @@ const CH12_POOL = [
   "answerIndex": 1,
   "explanation": "✅ Needs product training, low esteem, loyalty hard to ensure.",
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#salesforce",
+   "url": "chapters/chapter-12-lesson.html#salesforce", "page": 225,
    "label": "Host-country disadvantages"
   },
   "ar": {
@@ -799,7 +799,7 @@ const CH12_POOL = [
   "answerIndex": 1,
   "explanation": "✅ Third-country nationals.",
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#salesforce",
+   "url": "chapters/chapter-12-lesson.html#salesforce", "page": 225,
    "label": "Third-country advantages"
   },
   "ar": {
@@ -819,7 +819,7 @@ const CH12_POOL = [
   "answer": false,
   "explanation": "❌ خطأ: من عيوب <b>third-country nationals</b>.",
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#salesforce",
+   "url": "chapters/chapter-12-lesson.html#salesforce", "page": 226,
    "label": "Third-country disadvantages"
   },
   "ar": {
@@ -839,7 +839,7 @@ const CH12_POOL = [
   "answerIndex": 2,
   "explanation": "✅ Maturity.",
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#personnel",
+   "url": "chapters/chapter-12-lesson.html#personnel", "page": 226,
    "label": "Maturity"
   },
   "ar": {
@@ -865,7 +865,7 @@ const CH12_POOL = [
   "answerIndex": 3,
   "explanation": "✅ All of the above (7 صفات).",
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#personnel",
+   "url": "chapters/chapter-12-lesson.html#personnel", "page": 226,
    "label": "Characteristics"
   },
   "ar": {
@@ -885,7 +885,7 @@ const CH12_POOL = [
   "answer": true,
   "explanation": "✅ صح (energetic and enjoy travel).",
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#personnel",
+   "url": "chapters/chapter-12-lesson.html#personnel", "page": 227,
    "label": "Travel"
   },
   "ar": {
@@ -905,7 +905,7 @@ const CH12_POOL = [
   "answerIndex": 0,
   "explanation": "✅ 5 خطوات × 3 توجيهات (checklist).",
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#model",
+   "url": "chapters/chapter-12-lesson.html#model", "page": 227,
    "label": "Consultative model"
   },
   "ar": {
@@ -931,7 +931,7 @@ const CH12_POOL = [
   "answerIndex": 2,
   "explanation": "✅ Personal selling philosophy.",
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#model",
+   "url": "chapters/chapter-12-lesson.html#model", "page": 227,
    "label": "Philosophy"
   },
   "ar": {
@@ -951,7 +951,7 @@ const CH12_POOL = [
   "answer": true,
   "explanation": "✅ صح.",
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#model",
+   "url": "chapters/chapter-12-lesson.html#model", "page": 228,
    "label": "Relationship strategy"
   },
   "ar": {
@@ -971,7 +971,7 @@ const CH12_POOL = [
   "answerIndex": 0,
   "explanation": "✅ Qualified lead (ضمن customer strategy).",
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#model",
+   "url": "chapters/chapter-12-lesson.html#model", "page": 228,
    "label": "Qualified lead"
   },
   "ar": {
@@ -997,7 +997,7 @@ const CH12_POOL = [
   "answerIndex": 0,
   "explanation": "✅ Servicing the sale.",
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#model",
+   "url": "chapters/chapter-12-lesson.html#model", "page": 228,
    "label": "Presentation plan"
   },
   "ar": {
@@ -1023,7 +1023,7 @@ const CH12_POOL = [
   "answerIndex": 3,
   "explanation": "✅ Direct marketing (Direct Marketing Association).",
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#dm",
+   "url": "chapters/chapter-12-lesson.html#dm", "page": 229,
    "label": "Direct marketing"
   },
   "ar": {
@@ -1049,7 +1049,7 @@ const CH12_POOL = [
   "answerIndex": 3,
   "explanation": "✅ Treating different customers differently.",
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#one2one",
+   "url": "chapters/chapter-12-lesson.html#one2one", "page": 229,
    "label": "One-to-one"
   },
   "ar": {
@@ -1075,7 +1075,7 @@ const CH12_POOL = [
   "answerIndex": 1,
   "explanation": "✅ Identify · Differentiate · Interact · Customize.",
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#one2one",
+   "url": "chapters/chapter-12-lesson.html#one2one", "page": 229,
    "label": "Four steps"
   },
   "ar": {
@@ -1095,7 +1095,7 @@ const CH12_POOL = [
   "answer": true,
   "explanation": "✅ صح.",
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#one2one",
+   "url": "chapters/chapter-12-lesson.html#one2one", "page": 229,
    "label": "Differentiate"
   },
   "ar": {
@@ -1115,7 +1115,7 @@ const CH12_POOL = [
   "answerIndex": 3,
   "explanation": "✅ All of the above.",
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#dm-growth",
+   "url": "chapters/chapter-12-lesson.html#dm-growth", "page": 230,
    "label": "Popularity"
   },
   "ar": {
@@ -1135,7 +1135,7 @@ const CH12_POOL = [
   "answer": true,
   "explanation": "✅ صح.",
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#hengst",
+   "url": "chapters/chapter-12-lesson.html#hengst", "page": 230,
    "label": "Hengst guidelines"
   },
   "ar": {
@@ -1149,7 +1149,7 @@ const CH12_POOL = [
   "answer": true,
   "explanation": "✅ صح.",
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#mail",
+   "url": "chapters/chapter-12-lesson.html#mail", "page": 230,
    "label": "Direct mail"
   },
   "ar": {
@@ -1163,7 +1163,7 @@ const CH12_POOL = [
   "answer": false,
   "explanation": "❌ خطأ: <b>much more limited</b>.",
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#mail",
+   "url": "chapters/chapter-12-lesson.html#mail", "page": 230,
    "label": "Mailing lists"
   },
   "ar": {
@@ -1177,7 +1177,7 @@ const CH12_POOL = [
   "answer": true,
   "explanation": "✅ صح، وقبلها كانت الـVAT عائق للكتالوجات.",
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#catalogs",
+   "url": "chapters/chapter-12-lesson.html#catalogs", "page": 231,
    "label": "Catalogs in Europe"
   },
   "ar": {
@@ -1197,7 +1197,7 @@ const CH12_POOL = [
   "answerIndex": 3,
   "explanation": "✅ All of the above.",
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#catalogs",
+   "url": "chapters/chapter-12-lesson.html#catalogs", "page": 231,
    "label": "Asia"
   },
   "ar": {
@@ -1223,7 +1223,7 @@ const CH12_POOL = [
   "answerIndex": 1,
   "explanation": "✅ Infomercial.",
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#infomercials",
+   "url": "chapters/chapter-12-lesson.html#infomercials", "page": 231,
    "label": "Infomercial"
   },
   "ar": {
@@ -1249,7 +1249,7 @@ const CH12_POOL = [
   "answerIndex": 0,
   "explanation": "✅ Teleshopping.",
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#infomercials",
+   "url": "chapters/chapter-12-lesson.html#infomercials", "page": 232,
    "label": "Teleshopping"
   },
   "ar": {
@@ -1275,7 +1275,7 @@ const CH12_POOL = [
   "answerIndex": 0,
   "explanation": "✅ Social media.",
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#social",
+   "url": "chapters/chapter-12-lesson.html#social", "page": 232,
    "label": "Social media"
   },
   "ar": {
@@ -1295,7 +1295,7 @@ const CH12_POOL = [
   "answer": false,
   "explanation": "❌ خطأ: عم <b>تخسر</b> جمهور، والسبب تسويق العلامات نفسها عالسوشيال ميديا.",
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#social",
+   "url": "chapters/chapter-12-lesson.html#social", "page": 232,
    "label": "Brand websites"
   },
   "ar": {

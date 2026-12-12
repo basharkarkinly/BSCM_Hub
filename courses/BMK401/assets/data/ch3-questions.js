@@ -14,7 +14,7 @@ const CH3_POOL = [
   "answerIndex": 0,
   "explanation": "هذا تعريف البيئة التسويقية Marketing Environment.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#concept",
+   "url": "chapters/chapter-3-lesson.html#concept", "page": 54,
    "label": "مفهوم البيئة التسويقية"
   }
  },
@@ -31,7 +31,7 @@ const CH3_POOL = [
   "answerIndex": 0,
   "explanation": "البيئة الديمغرافية Demographic environment.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#demographic",
+   "url": "chapters/chapter-3-lesson.html#demographic", "page": 57,
    "label": "البيئة الديمغرافية"
   }
  },
@@ -48,7 +48,7 @@ const CH3_POOL = [
   "answerIndex": 0,
   "explanation": "الازدهار = فترة نمو اقتصادي وتوسيع برامج التسويق.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#economic",
+   "url": "chapters/chapter-3-lesson.html#economic", "page": 58,
    "label": "البيئة الاقتصادية"
   }
  },
@@ -65,7 +65,7 @@ const CH3_POOL = [
   "answerIndex": 3,
   "explanation": "الانتعاش.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#economic",
+   "url": "chapters/chapter-3-lesson.html#economic", "page": 58,
    "label": "البيئة الاقتصادية"
   }
  },
@@ -82,7 +82,7 @@ const CH3_POOL = [
   "answerIndex": 0,
   "explanation": "عدد السكان مؤشر لحجم السوق المحتمل للسلع الضرورية ولبعض المنتجات الرخيصة.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#demographic",
+   "url": "chapters/chapter-3-lesson.html#demographic", "page": 57,
    "label": "البيئة الديمغرافية"
   }
  },
@@ -99,7 +99,7 @@ const CH3_POOL = [
   "answerIndex": 2,
   "explanation": "معدلات الفائدة عامل اقتصادي خارجي، وأحياناً يقدّم المسوقون فائدة أقل من السوق كشكل من أشكال تخفيض الأسعار.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#economic",
+   "url": "chapters/chapter-3-lesson.html#economic", "page": 59,
    "label": "البيئة الاقتصادية"
   }
  },
@@ -115,7 +115,7 @@ const CH3_POOL = [
   "answerIndex": 2,
   "explanation": "العوامل الاقتصادية: الدورة الاقتصادية، التضخم، معدلات الفائدة. عدد السكان ومعدل نموهم عوامل ديمغرافية.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#economic",
+   "url": "chapters/chapter-3-lesson.html#economic", "page": 57,
    "label": "البيئة الاقتصادية"
   }
  },
@@ -132,7 +132,7 @@ const CH3_POOL = [
   "answerIndex": 3,
   "explanation": "الميزة التنافسية Competitive advantage.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#competitive",
+   "url": "chapters/chapter-3-lesson.html#competitive", "page": 60,
    "label": "البيئة التنافسية"
   }
  },
@@ -149,7 +149,7 @@ const CH3_POOL = [
   "answerIndex": 3,
   "explanation": "البيئة الكلية: ديمغرافية، اقتصادية، تنافسية، ثقافية واجتماعية، سياسية وقانونية، تكنولوجية.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#macro",
+   "url": "chapters/chapter-3-lesson.html#macro", "page": 55,
    "label": "البيئة الخارجية الكلية وصفاتها"
   }
  },
@@ -165,7 +165,7 @@ const CH3_POOL = [
   "answerIndex": 2,
   "explanation": "البيئة الجزئية حسب المقرر: السوق والموردون والوسطاء. المنافسة من قوى البيئة الكلية.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#micro",
+   "url": "chapters/chapter-3-lesson.html#micro", "page": 63,
    "label": "البيئة الخارجية الجزئية"
   }
  },
@@ -182,7 +182,7 @@ const CH3_POOL = [
   "answerIndex": 1,
   "explanation": "الوسطاء الوكلاء.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#micro",
+   "url": "chapters/chapter-3-lesson.html#micro", "page": 64,
    "label": "البيئة الخارجية الجزئية"
   }
  },
@@ -199,7 +199,7 @@ const CH3_POOL = [
   "answerIndex": 2,
   "explanation": "الوسطاء التجار.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#micro",
+   "url": "chapters/chapter-3-lesson.html#micro", "page": 64,
    "label": "البيئة الخارجية الجزئية"
   }
  },
@@ -216,7 +216,7 @@ const CH3_POOL = [
   "answerIndex": 1,
   "explanation": "البيئة الداخلية = موارد المنظمة وإمكانياتها (مالية، إنتاجية، بشرية) — والموظفون من الموارد البشرية. المستهلكون والمنافسون خارجيون.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#internal",
+   "url": "chapters/chapter-3-lesson.html#internal", "page": 65,
    "label": "البيئة الداخلية"
   }
  },
@@ -233,7 +233,7 @@ const CH3_POOL = [
   "answerIndex": 3,
   "explanation": "الصفات الثلاث حسب المقرر.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#internal",
+   "url": "chapters/chapter-3-lesson.html#internal", "page": 65,
    "label": "البيئة الداخلية"
   }
  },
@@ -249,7 +249,7 @@ const CH3_POOL = [
   "answerIndex": 1,
   "explanation": "البيئة الكلية لا يمكن التحكم بها ويجب التكيف معها.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#macro",
+   "url": "chapters/chapter-3-lesson.html#macro", "page": 55,
    "label": "البيئة الخارجية الكلية وصفاتها"
   }
  },
@@ -265,7 +265,7 @@ const CH3_POOL = [
   "answerIndex": 0,
   "explanation": "تاجر الجملة يمتلك المنتج ويعيد بيعه (تاجر). السمسار ووكيل البيع وسطاء وكلاء.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#micro",
+   "url": "chapters/chapter-3-lesson.html#micro", "page": 64,
    "label": "البيئة الخارجية الجزئية"
   }
  },
@@ -276,7 +276,7 @@ const CH3_POOL = [
   "answer": true,
   "explanation": "صح — البيئة الداخلية يمكن التحكم بها إلى حد كبير (سؤال دورة).",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#internal",
+   "url": "chapters/chapter-3-lesson.html#internal", "page": 65,
    "label": "البيئة الداخلية"
   }
  },
@@ -287,7 +287,7 @@ const CH3_POOL = [
   "answer": true,
   "explanation": "صح حسب المقرر.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#concept",
+   "url": "chapters/chapter-3-lesson.html#concept", "page": 54,
    "label": "مفهوم البيئة التسويقية"
   }
  },
@@ -298,7 +298,7 @@ const CH3_POOL = [
   "answer": false,
   "explanation": "خطأ — قد تكون الشركة قادرة على التأثير فيها إلى حد ما (مثل تحالف Coca-Cola وNestle).",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#macro",
+   "url": "chapters/chapter-3-lesson.html#macro", "page": 55,
    "label": "البيئة الخارجية الكلية وصفاتها"
   }
  },
@@ -309,7 +309,7 @@ const CH3_POOL = [
   "answer": true,
   "explanation": "صح — هناك علاقة ارتباط بين هذه البيئات وهي ديناميكية.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#macro",
+   "url": "chapters/chapter-3-lesson.html#macro", "page": 55,
    "label": "البيئة الخارجية الكلية وصفاتها"
   }
  },
@@ -326,7 +326,7 @@ const CH3_POOL = [
   "answerIndex": 0,
   "explanation": "دورة الأعمال أربع مراحل: الازدهار والركود والكساد والانتعاش.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#economic",
+   "url": "chapters/chapter-3-lesson.html#economic", "page": 58,
    "label": "البيئة الاقتصادية"
   }
  },
@@ -343,7 +343,7 @@ const CH3_POOL = [
   "answerIndex": 1,
   "explanation": "الركود: فترة انخفاض وتقليل بالنسبة للمستهلكين والأعمال.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#economic",
+   "url": "chapters/chapter-3-lesson.html#economic", "page": 58,
    "label": "البيئة الاقتصادية"
   }
  },
@@ -354,7 +354,7 @@ const CH3_POOL = [
   "answer": true,
   "explanation": "صح — هذا أثر التضخم.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#economic",
+   "url": "chapters/chapter-3-lesson.html#economic", "page": 58,
    "label": "البيئة الاقتصادية"
   }
  },
@@ -365,7 +365,7 @@ const CH3_POOL = [
   "answer": false,
   "explanation": "خطأ — العكس: لا يميلون إلى الشراء طويل المدى عند ارتفاع الفائدة.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#economic",
+   "url": "chapters/chapter-3-lesson.html#economic", "page": 59,
    "label": "البيئة الاقتصادية"
   }
  },
@@ -382,7 +382,7 @@ const CH3_POOL = [
   "answerIndex": 1,
   "explanation": "منافسة المنتجات البديلة.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#competitive",
+   "url": "chapters/chapter-3-lesson.html#competitive", "page": 60,
    "label": "البيئة التنافسية"
   }
  },
@@ -399,7 +399,7 @@ const CH3_POOL = [
   "answerIndex": 0,
   "explanation": "منافسة بين منظمات تنتج منتجات متشابهة.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#competitive",
+   "url": "chapters/chapter-3-lesson.html#competitive", "page": 60,
    "label": "البيئة التنافسية"
   }
  },
@@ -410,7 +410,7 @@ const CH3_POOL = [
   "answer": true,
   "explanation": "صح — مثل شراء السيارات الهجينة Toyota Prius والكهربائية Nissan Leaf.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#cultural",
+   "url": "chapters/chapter-3-lesson.html#cultural", "page": 61,
    "label": "البيئة الثقافية والاجتماعية"
   }
  },
@@ -427,7 +427,7 @@ const CH3_POOL = [
   "answerIndex": 1,
   "explanation": "من فئات العوامل السياسية والقانونية: العلاقات الحكومية مع الصناعات.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#political",
+   "url": "chapters/chapter-3-lesson.html#political", "page": 62,
    "label": "البيئة السياسية والقانونية"
   }
  },
@@ -444,7 +444,7 @@ const CH3_POOL = [
   "answerIndex": 0,
   "explanation": "التشريعات المتعلقة بالتسويق.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#political",
+   "url": "chapters/chapter-3-lesson.html#political", "page": 62,
    "label": "البيئة السياسية والقانونية"
   }
  },
@@ -461,7 +461,7 @@ const CH3_POOL = [
   "answerIndex": 1,
   "explanation": "الحاسبات حلت محل الآلات الكاتبة.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#tech",
+   "url": "chapters/chapter-3-lesson.html#tech", "page": 62,
    "label": "البيئة التكنولوجية"
   }
  },
@@ -478,7 +478,7 @@ const CH3_POOL = [
   "answerIndex": 0,
   "explanation": "من أمثلة المقرر على ظهور صناعات جديدة تماماً.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#tech",
+   "url": "chapters/chapter-3-lesson.html#tech", "page": 62,
    "label": "البيئة التكنولوجية"
   }
  },
@@ -489,7 +489,7 @@ const CH3_POOL = [
   "answer": true,
   "explanation": "صح — مثلاً بالضغط على الموردين أو الوسطاء من خلال جهود ترويجية.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#micro",
+   "url": "chapters/chapter-3-lesson.html#micro", "page": 63,
    "label": "البيئة الخارجية الجزئية"
   }
  },
@@ -506,7 +506,7 @@ const CH3_POOL = [
   "answerIndex": 2,
   "explanation": "تقدم خدمات مساعدة كالنقل والتمويل والتخزين.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#micro",
+   "url": "chapters/chapter-3-lesson.html#micro", "page": 64,
    "label": "البيئة الخارجية الجزئية"
   }
  },
@@ -523,7 +523,7 @@ const CH3_POOL = [
   "answerIndex": 3,
   "explanation": "منشآت تسهل الترويج وتعمل بين المنتج وسوقه المستهدف.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#micro",
+   "url": "chapters/chapter-3-lesson.html#micro", "page": 64,
    "label": "البيئة الخارجية الجزئية"
   }
  },
@@ -534,7 +534,7 @@ const CH3_POOL = [
   "answer": true,
   "explanation": "صح حسب المقرر.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#micro",
+   "url": "chapters/chapter-3-lesson.html#micro", "page": 63,
    "label": "البيئة الخارجية الجزئية"
   }
  }

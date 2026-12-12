@@ -7,7 +7,7 @@ const CH9_POOL = [
   "answer": true,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#short-run",
+   "url": "chapters/chapter-9-lesson.html#short-run", "page": 204,
    "label": "الأمد القصير والأمد الطويل"
   }
  },
@@ -18,7 +18,7 @@ const CH9_POOL = [
   "answer": true,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#production",
+   "url": "chapters/chapter-9-lesson.html#production", "page": 201,
    "label": "تابع الإنتاج والعوائد الحدية المتناقصة"
   }
  },
@@ -29,7 +29,7 @@ const CH9_POOL = [
   "answer": true,
   "explanation": "هاد هو المبدأ الحدي بلغة الربح.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#marginal",
+   "url": "chapters/chapter-9-lesson.html#marginal", "page": 218,
    "label": "المبدأ الحدي: متغير قرار منقطع"
   }
  },
@@ -46,7 +46,7 @@ const CH9_POOL = [
   "answerIndex": 0,
   "explanation": "مشاكل بتزيد لما الشركة تكبر كتير وما تنْدار بفعالية.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#long-run",
+   "url": "chapters/chapter-9-lesson.html#long-run", "page": 213,
    "label": "التكلفة على الأمد الطويل والحجم الأمثل"
   }
  },
@@ -63,7 +63,7 @@ const CH9_POOL = [
   "answerIndex": 2,
   "explanation": "متوسط التكاليف الثابتة <b>بيرتفع</b> لما الإنتاج يهبط (بيتناقص بس مع تزايد الإنتاج).",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#average-cost",
+   "url": "chapters/chapter-9-lesson.html#average-cost", "page": 227,
    "label": "التكاليف الوسطية والحدية"
   }
  },
@@ -80,7 +80,7 @@ const CH9_POOL = [
   "answerIndex": 3,
   "explanation": "الإنتاجية بتزيد مع التخصص وتقسيم العمل. اقتصاديات الحجم بتنشأ <b>بالمدى الطويل</b>.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#long-run",
+   "url": "chapters/chapter-9-lesson.html#long-run", "page": 227,
    "label": "التكلفة على الأمد الطويل والحجم الأمثل"
   }
  },
@@ -97,7 +97,7 @@ const CH9_POOL = [
   "answerIndex": 2,
   "explanation": "متوسط التكاليف الثابتة بيستمر بالهبوط مع تزايد المخرجات، وهي حقيقة حسابية.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#average-cost",
+   "url": "chapters/chapter-9-lesson.html#average-cost", "page": 227,
    "label": "التكاليف الوسطية والحدية"
   }
  },
@@ -114,7 +114,7 @@ const CH9_POOL = [
   "answerIndex": 0,
   "explanation": "<bdi dir=\"ltr\">31 × 5.50 = 170.50</bdi> و <bdi dir=\"ltr\">30 × 5 = 150</bdi> ← الفرق 20.50.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#average-cost",
+   "url": "chapters/chapter-9-lesson.html#average-cost", "page": 227,
    "label": "التكاليف الوسطية والحدية"
   }
  },
@@ -131,7 +131,7 @@ const CH9_POOL = [
   "answerIndex": 2,
   "explanation": "ولا شي من عوامل الإنتاج ثابت بالمدى الطويل.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#short-run",
+   "url": "chapters/chapter-9-lesson.html#short-run", "page": 228,
    "label": "الأمد القصير والأمد الطويل"
   }
  },
@@ -142,7 +142,7 @@ const CH9_POOL = [
   "answer": false,
   "explanation": "60 هي التكلفة <b>الوسطية</b> (TC ÷ Q)، مو الحدية.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#average-cost",
+   "url": "chapters/chapter-9-lesson.html#average-cost", "page": 211,
    "label": "التكاليف الوسطية والحدية"
   }
  },
@@ -153,7 +153,7 @@ const CH9_POOL = [
   "answer": false,
   "explanation": "<b>ما بتنستعاد</b> بعد إنفاقها، ومنها اسمها.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#sunk",
+   "url": "chapters/chapter-9-lesson.html#sunk", "page": 211,
    "label": "التكاليف الغارقة"
   }
  },
@@ -170,7 +170,7 @@ const CH9_POOL = [
   "answerIndex": 3,
   "explanation": "<bdi dir=\"ltr\">100 ÷ 4 = 25</bdi>.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#production",
+   "url": "chapters/chapter-9-lesson.html#production", "page": 199,
    "label": "تابع الإنتاج والعوائد الحدية المتناقصة"
   }
  },
@@ -181,7 +181,7 @@ const CH9_POOL = [
   "answer": false,
   "explanation": "<b>متزايدة</b> مع الإنتاج (المتغيرة بتزيد والثابتة ثابتة).",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#fixed-variable",
+   "url": "chapters/chapter-9-lesson.html#fixed-variable", "page": 202,
    "label": "التكاليف الثابتة والمتغيرة والكلية"
   }
  },
@@ -198,7 +198,7 @@ const CH9_POOL = [
   "answerIndex": 0,
   "explanation": "شكل U.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#average-cost",
+   "url": "chapters/chapter-9-lesson.html#average-cost", "page": 213,
    "label": "التكاليف الوسطية والحدية"
   }
  },
@@ -209,7 +209,7 @@ const CH9_POOL = [
   "answer": false,
   "explanation": "عند تساوي <b>النفع (الإيراد) الحدي</b> مع <b>التكلفة الحدية</b>.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#marginal",
+   "url": "chapters/chapter-9-lesson.html#marginal", "page": 217,
    "label": "المبدأ الحدي: متغير قرار منقطع"
   }
  },
@@ -220,7 +220,7 @@ const CH9_POOL = [
   "answer": false,
   "explanation": "الحدي لما ينزل <b>تحت</b> المتوسط بيخلّي المتوسط <b>يتناقص</b>.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#production",
+   "url": "chapters/chapter-9-lesson.html#production", "page": 201,
    "label": "تابع الإنتاج والعوائد الحدية المتناقصة"
   }
  },
@@ -237,7 +237,7 @@ const CH9_POOL = [
   "answerIndex": 3,
   "explanation": "التكلفة الكلية = <b>الثابتة + المتغيرة</b>، وهالخيار مو موجود.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#fixed-variable",
+   "url": "chapters/chapter-9-lesson.html#fixed-variable", "page": 202,
    "label": "التكاليف الثابتة والمتغيرة والكلية"
   }
  },
@@ -254,7 +254,7 @@ const CH9_POOL = [
   "answerIndex": 2,
   "explanation": "FC ثابت مقسوم على Q عم يكبر.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#average-cost",
+   "url": "chapters/chapter-9-lesson.html#average-cost", "page": 206,
    "label": "التكاليف الوسطية والحدية"
   }
  },
@@ -271,7 +271,7 @@ const CH9_POOL = [
   "answerIndex": 0,
   "explanation": "قانون العوائد الحدية المتناقصة.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#production",
+   "url": "chapters/chapter-9-lesson.html#production", "page": 200,
    "label": "تابع الإنتاج والعوائد الحدية المتناقصة"
   }
  },
@@ -288,7 +288,7 @@ const CH9_POOL = [
   "answerIndex": 0,
   "explanation": "الحدي بيقطع المتوسط بقمّتو.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#production",
+   "url": "chapters/chapter-9-lesson.html#production", "page": 201,
    "label": "تابع الإنتاج والعوائد الحدية المتناقصة"
   }
  },
@@ -305,7 +305,7 @@ const CH9_POOL = [
   "answerIndex": 2,
   "explanation": "الخيار الأول هو الناتج المتوسط.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#production",
+   "url": "chapters/chapter-9-lesson.html#production", "page": 200,
    "label": "تابع الإنتاج والعوائد الحدية المتناقصة"
   }
  },
@@ -322,7 +322,7 @@ const CH9_POOL = [
   "answerIndex": 0,
   "explanation": "<bdi dir=\"ltr\">(55 − 40) ÷ (5 − 4) = 15</bdi>.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#production",
+   "url": "chapters/chapter-9-lesson.html#production", "page": 200,
    "label": "تابع الإنتاج والعوائد الحدية المتناقصة"
   }
  },
@@ -339,7 +339,7 @@ const CH9_POOL = [
   "answerIndex": 0,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#production",
+   "url": "chapters/chapter-9-lesson.html#production", "page": 201,
    "label": "تابع الإنتاج والعوائد الحدية المتناقصة"
   }
  },
@@ -356,7 +356,7 @@ const CH9_POOL = [
   "answerIndex": 1,
   "explanation": "الحدية فوق الوسطية بتشدّها لفوق.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#average-cost",
+   "url": "chapters/chapter-9-lesson.html#average-cost", "page": 213,
    "label": "التكاليف الوسطية والحدية"
   }
  },
@@ -373,7 +373,7 @@ const CH9_POOL = [
   "answerIndex": 0,
   "explanation": "<bdi dir=\"ltr\">(600 − 500) ÷ 1 = 100</bdi>. (600 ÷ 4 = 150 هي الوسطية.)",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#average-cost",
+   "url": "chapters/chapter-9-lesson.html#average-cost", "page": 209,
    "label": "التكاليف الوسطية والحدية"
   }
  },
@@ -390,7 +390,7 @@ const CH9_POOL = [
   "answerIndex": 3,
   "explanation": "التكاليف الثابتة نفسها لكل مستويات الإنتاج (شكل الكتاب 3.9 أ). المنحنى الهابط هو <b>متوسط</b> التكاليف الثابتة.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#fixed-variable",
+   "url": "chapters/chapter-9-lesson.html#fixed-variable", "page": 202,
    "label": "التكاليف الثابتة والمتغيرة والكلية"
   }
  },
@@ -407,7 +407,7 @@ const CH9_POOL = [
   "answerIndex": 1,
   "explanation": "بيتناقص دوماً (شكل الكتاب 3.9 ب).",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#average-cost",
+   "url": "chapters/chapter-9-lesson.html#average-cost", "page": 189,
    "label": "التكاليف الوسطية والحدية"
   }
  },
@@ -424,7 +424,7 @@ const CH9_POOL = [
   "answerIndex": 0,
   "explanation": "عند إنتاج صفر ما في تكاليف متغيرة، فـ TC = FC.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#fixed-variable",
+   "url": "chapters/chapter-9-lesson.html#fixed-variable", "page": 202,
    "label": "التكاليف الثابتة والمتغيرة والكلية"
   }
  },
@@ -441,7 +441,7 @@ const CH9_POOL = [
   "answerIndex": 1,
   "explanation": "كل وحدة إضافية بتزيد الربح طالما MR &gt; MC.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#marginal",
+   "url": "chapters/chapter-9-lesson.html#marginal", "page": 217,
    "label": "المبدأ الحدي: متغير قرار منقطع"
   }
  },
@@ -458,7 +458,7 @@ const CH9_POOL = [
   "answerIndex": 1,
   "explanation": "الثابتة ما بتتغيّر مع الإنتاج بالأمد القصير.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#fixed-variable",
+   "url": "chapters/chapter-9-lesson.html#fixed-variable", "page": 204,
    "label": "التكاليف الثابتة والمتغيرة والكلية"
   }
  },
@@ -475,7 +475,7 @@ const CH9_POOL = [
   "answerIndex": 2,
   "explanation": "عامل إضافي بيضيف كمية سالبة.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#production",
+   "url": "chapters/chapter-9-lesson.html#production", "page": 199,
    "label": "تابع الإنتاج والعوائد الحدية المتناقصة"
   }
  },
@@ -492,7 +492,7 @@ const CH9_POOL = [
   "answerIndex": 2,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#production",
+   "url": "chapters/chapter-9-lesson.html#production", "page": 221,
    "label": "تابع الإنتاج والعوائد الحدية المتناقصة"
   }
  },
@@ -509,7 +509,7 @@ const CH9_POOL = [
   "answerIndex": 0,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#long-run",
+   "url": "chapters/chapter-9-lesson.html#long-run", "page": 213,
    "label": "التكلفة على الأمد الطويل والحجم الأمثل"
   }
  },
@@ -526,7 +526,7 @@ const CH9_POOL = [
   "answerIndex": 1,
   "explanation": "الناتج الحدي عم يزيد (التخصص وتقسيم العمل).",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#production",
+   "url": "chapters/chapter-9-lesson.html#production", "page": 201,
    "label": "تابع الإنتاج والعوائد الحدية المتناقصة"
   }
  },
@@ -543,7 +543,7 @@ const CH9_POOL = [
   "answerIndex": 0,
   "explanation": "الحدية هي ميل TC، وأدنى ميل = نقطة انعطاف.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#average-cost",
+   "url": "chapters/chapter-9-lesson.html#average-cost", "page": 221,
    "label": "التكاليف الوسطية والحدية"
   }
  },
@@ -560,7 +560,7 @@ const CH9_POOL = [
   "answerIndex": 0,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#short-run",
+   "url": "chapters/chapter-9-lesson.html#short-run", "page": 204,
    "label": "الأمد القصير والأمد الطويل"
   }
  },
@@ -577,7 +577,7 @@ const CH9_POOL = [
   "answerIndex": 2,
   "explanation": "ما بتتغيّر مع حجم الإنتاج.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#fixed-variable",
+   "url": "chapters/chapter-9-lesson.html#fixed-variable", "page": 202,
    "label": "التكاليف الثابتة والمتغيرة والكلية"
   }
  },
@@ -594,7 +594,7 @@ const CH9_POOL = [
   "answerIndex": 0,
   "explanation": "متل الإيجار.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#fixed-variable",
+   "url": "chapters/chapter-9-lesson.html#fixed-variable", "page": 202,
    "label": "التكاليف الثابتة والمتغيرة والكلية"
   }
  },
@@ -605,7 +605,7 @@ const CH9_POOL = [
   "answer": false,
   "explanation": "بيزيد ثم بيتناقص (بجدول الكتاب أعلى قيمة 55 عند العامل التاني).",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#production",
+   "url": "chapters/chapter-9-lesson.html#production", "page": 201,
    "label": "تابع الإنتاج والعوائد الحدية المتناقصة"
   }
  },
@@ -616,7 +616,7 @@ const CH9_POOL = [
   "answer": true,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#average-cost",
+   "url": "chapters/chapter-9-lesson.html#average-cost", "page": 209,
    "label": "التكاليف الوسطية والحدية"
   }
  },
@@ -638,7 +638,7 @@ const CH9_POOL = [
   "answer": false,
   "explanation": "بيتفقوا عالصريحة؛ الضمنية <b>الاقتصاديون</b> بس بيدرجوها.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#profit",
+   "url": "chapters/chapter-9-lesson.html#profit", "page": 198,
    "label": "التكاليف والربح الاقتصادي"
   }
  },
@@ -649,7 +649,7 @@ const CH9_POOL = [
   "answer": true,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#profit",
+   "url": "chapters/chapter-9-lesson.html#profit", "page": 198,
    "label": "التكاليف والربح الاقتصادي"
   }
  },
@@ -666,7 +666,7 @@ const CH9_POOL = [
   "answerIndex": 0,
   "explanation": "التاني هو الربح المحاسبي.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#profit",
+   "url": "chapters/chapter-9-lesson.html#profit", "page": 198,
    "label": "التكاليف والربح الاقتصادي"
   }
  },
@@ -677,7 +677,7 @@ const CH9_POOL = [
   "answer": false,
   "explanation": "يعني إنها بتحقق <b>ربح عادي فقط</b>.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#profit",
+   "url": "chapters/chapter-9-lesson.html#profit", "page": 198,
    "label": "التكاليف والربح الاقتصادي"
   }
  },
@@ -688,7 +688,7 @@ const CH9_POOL = [
   "answer": false,
   "explanation": "السهم صك ملكية بيحوّل حصة موجودة أصلاً من حامل لحامل، وما بيضيف طاقة إنتاجية.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#production",
+   "url": "chapters/chapter-9-lesson.html#production", "page": 199,
    "label": "تابع الإنتاج والعوائد الحدية المتناقصة"
   }
  },
@@ -705,7 +705,7 @@ const CH9_POOL = [
   "answerIndex": 0,
   "explanation": "<bdi dir=\"ltr\">110 ÷ 2 = 55</bdi>.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#production",
+   "url": "chapters/chapter-9-lesson.html#production", "page": 200,
    "label": "تابع الإنتاج والعوائد الحدية المتناقصة"
   }
  },
@@ -716,7 +716,7 @@ const CH9_POOL = [
   "answer": false,
   "explanation": "حسب طبيعة النشاط: حوالي 3 سنين لمصنع إسمنت و3 أشهر لمخبز آلي.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#short-run",
+   "url": "chapters/chapter-9-lesson.html#short-run", "page": 204,
    "label": "الأمد القصير والأمد الطويل"
   }
  },
@@ -727,7 +727,7 @@ const CH9_POOL = [
   "answer": true,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#fixed-variable",
+   "url": "chapters/chapter-9-lesson.html#fixed-variable", "page": 208,
    "label": "التكاليف الثابتة والمتغيرة والكلية"
   }
  },
@@ -738,7 +738,7 @@ const CH9_POOL = [
   "answer": false,
   "explanation": "عند مستوى <b>أكبر</b> (Q = 9 مقابل Q = 6)، لأنو AFC بيضل ينخفض.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#average-cost",
+   "url": "chapters/chapter-9-lesson.html#average-cost", "page": 209,
    "label": "التكاليف الوسطية والحدية"
   }
  },
@@ -755,7 +755,7 @@ const CH9_POOL = [
   "answerIndex": 0,
   "explanation": "أحداث الماضي ما لازم تأثّر على قرارات المستقبل.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#sunk",
+   "url": "chapters/chapter-9-lesson.html#sunk", "page": 211,
    "label": "التكاليف الغارقة"
   }
  },
@@ -766,7 +766,7 @@ const CH9_POOL = [
   "answer": true,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#sunk",
+   "url": "chapters/chapter-9-lesson.html#sunk", "page": 211,
    "label": "التكاليف الغارقة"
   }
  },
@@ -783,7 +783,7 @@ const CH9_POOL = [
   "answerIndex": 0,
   "explanation": "المحل الهندسي للحدود الدنيا من التكلفة الوسطية.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#long-run",
+   "url": "chapters/chapter-9-lesson.html#long-run", "page": 213,
    "label": "التكلفة على الأمد الطويل والحجم الأمثل"
   }
  },
@@ -794,7 +794,7 @@ const CH9_POOL = [
   "answer": true,
   "explanation": "أي حجم أكبر أو أصغر تكلفتو الوسطية أعلى.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#long-run",
+   "url": "chapters/chapter-9-lesson.html#long-run", "page": 213,
    "label": "التكلفة على الأمد الطويل والحجم الأمثل"
   }
  },
@@ -811,7 +811,7 @@ const CH9_POOL = [
   "answerIndex": 0,
   "explanation": "عند Q = 6 والنفع الصافي الحدي صفر.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#marginal",
+   "url": "chapters/chapter-9-lesson.html#marginal", "page": 218,
    "label": "المبدأ الحدي: متغير قرار منقطع"
   }
  },
@@ -822,7 +822,7 @@ const CH9_POOL = [
   "answer": false,
   "explanation": "بيتجاهل الزيادات الحادة بالتكاليف؛ الهدف هو تعظيم النفع <b>الصافي</b>.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#marginal",
+   "url": "chapters/chapter-9-lesson.html#marginal", "page": 217,
    "label": "المبدأ الحدي: متغير قرار منقطع"
   }
  },
@@ -839,7 +839,7 @@ const CH9_POOL = [
   "answerIndex": 0,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#marginal",
+   "url": "chapters/chapter-9-lesson.html#marginal", "page": 216,
    "label": "المبدأ الحدي: متغير قرار منقطع"
   }
  },
@@ -856,7 +856,7 @@ const CH9_POOL = [
   "answerIndex": 0,
   "explanation": "<bdi dir=\"ltr\">MB = 300 − 12Q = MC = 8Q</bdi> ← <bdi dir=\"ltr\">Q = 15</bdi>.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#continuous",
+   "url": "chapters/chapter-9-lesson.html#continuous", "page": 213,
    "label": "متغير القرار المستمر"
   }
  },
@@ -873,7 +873,7 @@ const CH9_POOL = [
   "answerIndex": 0,
   "explanation": "<bdi dir=\"ltr\">MB = dB/dQ = 200 − 8Q</bdi> و <bdi dir=\"ltr\">MC = dC/dQ = 16Q</bdi>.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#continuous",
+   "url": "chapters/chapter-9-lesson.html#continuous", "page": 221,
    "label": "متغير القرار المستمر"
   }
  },
@@ -884,7 +884,7 @@ const CH9_POOL = [
   "answer": true,
   "explanation": "المنحنى بيصير أفقي بقمّتو، يعني MNB = 0.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#continuous",
+   "url": "chapters/chapter-9-lesson.html#continuous", "page": 221,
    "label": "متغير القرار المستمر"
   }
  },
@@ -901,7 +901,7 @@ const CH9_POOL = [
   "answerIndex": 0,
   "explanation": "من الشروط الأولى K = 4L ← <bdi dir=\"ltr\">40L = 320</bdi> ← L = 8 و K = 32 و Q = 4.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#continuous",
+   "url": "chapters/chapter-9-lesson.html#continuous", "page": 223,
    "label": "متغير القرار المستمر"
   }
  }

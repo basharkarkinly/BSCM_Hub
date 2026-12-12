@@ -7,7 +7,7 @@ const CH9_POOL = [
   "explanation": "صحيح — هيك بالضبط تعريف صلاحية المحتوى.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#validity-types",
+   "url": "chapters/chapter-9-lesson.html#validity-types", "page": 212,
    "label": "أنواع الصلاحية"
   }
  },
@@ -24,7 +24,7 @@ const CH9_POOL = [
   ],
   "answerIndex": 1,
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#measurement",
+   "url": "chapters/chapter-9-lesson.html#measurement", "page": 188,
    "label": "مفهوم القياس"
   }
  },
@@ -41,7 +41,7 @@ const CH9_POOL = [
   ],
   "answerIndex": 1,
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#scale-types",
+   "url": "chapters/chapter-9-lesson.html#scale-types", "page": 193,
    "label": "أنواع المقاييس الأربعة"
   }
  },
@@ -58,7 +58,7 @@ const CH9_POOL = [
   ],
   "answerIndex": 3,
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#scale-types",
+   "url": "chapters/chapter-9-lesson.html#scale-types", "page": 193,
    "label": "أنواع المقاييس الأربعة"
   }
  },
@@ -75,7 +75,7 @@ const CH9_POOL = [
   ],
   "answerIndex": 1,
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#itemized-decisions",
+   "url": "chapters/chapter-9-lesson.html#itemized-decisions", "page": 207,
    "label": "قرارات المقاييس ذات البنود"
   }
  },
@@ -92,7 +92,7 @@ const CH9_POOL = [
   ],
   "answerIndex": 3,
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#validity-types",
+   "url": "chapters/chapter-9-lesson.html#validity-types", "page": 213,
    "label": "أنواع الصلاحية"
   }
  },
@@ -103,7 +103,7 @@ const CH9_POOL = [
   "explanation": "صحيح — هيك بالضبط أسلوب تقييم صلاحية التلازم.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#validity-types",
+   "url": "chapters/chapter-9-lesson.html#validity-types", "page": 212,
    "label": "أنواع الصلاحية"
   }
  },
@@ -113,7 +113,7 @@ const CH9_POOL = [
   "explanation": "صحيح — هيك بالضبط تعريف ثبات المقياس.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#multi-item",
+   "url": "chapters/chapter-9-lesson.html#multi-item", "page": 212,
    "label": "المقياس متعدد العبارات"
   }
  },
@@ -124,7 +124,7 @@ const CH9_POOL = [
   "explanation": "صحيح — هيك بالضبط التعريف.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#multi-item",
+   "url": "chapters/chapter-9-lesson.html#multi-item", "page": 213,
    "label": "المقياس متعدد العبارات"
   }
  },
@@ -141,7 +141,7 @@ const CH9_POOL = [
   ],
   "answerIndex": 0,
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#itemized-decisions",
+   "url": "chapters/chapter-9-lesson.html#itemized-decisions", "page": 216,
    "label": "قرارات المقاييس ذات البنود"
   }
  },
@@ -152,7 +152,7 @@ const CH9_POOL = [
   "answer": true,
   "explanation": "صحيح.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#validity-types",
+   "url": "chapters/chapter-9-lesson.html#validity-types", "page": 212,
    "label": "أنواع الصلاحية"
   }
  },
@@ -162,7 +162,7 @@ const CH9_POOL = [
   "answer": true,
   "explanation": "صحيح: لأنها تُستخدم على عينة مختلفة كل مرة.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#multi-item",
+   "url": "chapters/chapter-9-lesson.html#multi-item", "page": 211,
    "label": "المقياس متعدد العبارات"
   }
  },
@@ -173,7 +173,7 @@ const CH9_POOL = [
   "answer": false,
   "explanation": "خطأ: هذا هو الثبات.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#validity-types",
+   "url": "chapters/chapter-9-lesson.html#validity-types", "page": 212,
    "label": "أنواع الصلاحية"
   }
  },
@@ -189,7 +189,7 @@ const CH9_POOL = [
   "answerIndex": 2,
   "explanation": "الأشد تعقيداً.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#validity-types",
+   "url": "chapters/chapter-9-lesson.html#validity-types", "page": 213,
    "label": "أنواع الصلاحية"
   }
  },
@@ -206,7 +206,7 @@ const CH9_POOL = [
   "answerIndex": 1,
   "explanation": "للمستجوب خيارات محددة لالختيار.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#noncomparative",
+   "url": "chapters/chapter-9-lesson.html#noncomparative", "page": 216,
    "label": "المقاييس المفردة"
   }
  },
@@ -217,7 +217,7 @@ const CH9_POOL = [
   "answer": true,
   "explanation": "صحيح.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#measurement",
+   "url": "chapters/chapter-9-lesson.html#measurement", "page": 187,
    "label": "مفهوم القياس"
   }
  },
@@ -228,7 +228,7 @@ const CH9_POOL = [
   "answer": true,
   "explanation": "صحيح.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#measurement",
+   "url": "chapters/chapter-9-lesson.html#measurement", "page": 187,
    "label": "مفهوم القياس"
   }
  },
@@ -245,7 +245,7 @@ const CH9_POOL = [
   "answerIndex": 2,
   "explanation": "مقياس النسب.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#scale-types",
+   "url": "chapters/chapter-9-lesson.html#scale-types", "page": 192,
    "label": "أنواع المقاييس الأربعة"
   }
  },
@@ -262,7 +262,7 @@ const CH9_POOL = [
   "answerIndex": 1,
   "explanation": "الأرقام مجرد تسمية.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#scale-types",
+   "url": "chapters/chapter-9-lesson.html#scale-types", "page": 199,
    "label": "أنواع المقاييس الأربعة"
   }
  },
@@ -279,7 +279,7 @@ const CH9_POOL = [
   "answerIndex": 1,
   "explanation": "صفر نسبي.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#scale-types",
+   "url": "chapters/chapter-9-lesson.html#scale-types", "page": 193,
    "label": "أنواع المقاييس الأربعة"
   }
  },
@@ -296,7 +296,7 @@ const CH9_POOL = [
   "answerIndex": 3,
   "explanation": "مع الارتباط والانحدار.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#scale-types",
+   "url": "chapters/chapter-9-lesson.html#scale-types", "page": 192,
    "label": "أنواع المقاييس الأربعة"
   }
  },
@@ -307,7 +307,7 @@ const CH9_POOL = [
   "answer": false,
   "explanation": "خطأ: يحدد الأماكن النسبية فقط، أما مقدار الفرق فمن المسافات المتساوية.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#scale-types",
+   "url": "chapters/chapter-9-lesson.html#scale-types", "page": 191,
    "label": "أنواع المقاييس الأربعة"
   }
  },
@@ -324,7 +324,7 @@ const CH9_POOL = [
   "answerIndex": 0,
   "explanation": "ترتيبية فقط.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#comparative",
+   "url": "chapters/chapter-9-lesson.html#comparative", "page": 194,
    "label": "المقاييس المقارنة"
   }
  },
@@ -341,7 +341,7 @@ const CH9_POOL = [
   "answerIndex": 0,
   "explanation": "مناسبة لعدد محدود من الأشياء.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#comparative",
+   "url": "chapters/chapter-9-lesson.html#comparative", "page": 194,
    "label": "المقاييس المقارنة"
   }
  },
@@ -352,7 +352,7 @@ const CH9_POOL = [
   "answer": true,
   "explanation": "صحيح.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#comparative",
+   "url": "chapters/chapter-9-lesson.html#comparative", "page": 197,
    "label": "المقاييس المقارنة"
   }
  },
@@ -369,7 +369,7 @@ const CH9_POOL = [
   "answerIndex": 0,
   "explanation": "Stapel وحيد القطبية من 10.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#noncomparative",
+   "url": "chapters/chapter-9-lesson.html#noncomparative", "page": 209,
    "label": "المقاييس المفردة"
   }
  },
@@ -386,7 +386,7 @@ const CH9_POOL = [
   "answerIndex": 1,
   "explanation": "Stapel.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#noncomparative",
+   "url": "chapters/chapter-9-lesson.html#noncomparative", "page": 209,
    "label": "المقاييس المفردة"
   }
  },
@@ -397,7 +397,7 @@ const CH9_POOL = [
   "answer": true,
   "explanation": "صحيح.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#noncomparative",
+   "url": "chapters/chapter-9-lesson.html#noncomparative", "page": 203,
    "label": "المقاييس المفردة"
   }
  },
@@ -414,7 +414,7 @@ const CH9_POOL = [
   "answerIndex": 3,
   "explanation": "لتجميع العبارات بشكل صحيح.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#noncomparative",
+   "url": "chapters/chapter-9-lesson.html#noncomparative", "page": 206,
    "label": "المقاييس المفردة"
   }
  },
@@ -431,7 +431,7 @@ const CH9_POOL = [
   "answerIndex": 1,
   "explanation": "الزوجي بدون حياد.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#itemized-decisions",
+   "url": "chapters/chapter-9-lesson.html#itemized-decisions", "page": 207,
    "label": "قرارات المقاييس ذات البنود"
   }
  },
@@ -442,7 +442,7 @@ const CH9_POOL = [
   "answer": true,
   "explanation": "صحيح.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#itemized-decisions",
+   "url": "chapters/chapter-9-lesson.html#itemized-decisions", "page": 208,
    "label": "قرارات المقاييس ذات البنود"
   }
  },
@@ -459,7 +459,7 @@ const CH9_POOL = [
   "answerIndex": 1,
   "explanation": "للحصول على بيانات موضوعية.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#itemized-decisions",
+   "url": "chapters/chapter-9-lesson.html#itemized-decisions", "page": 207,
    "label": "قرارات المقاييس ذات البنود"
   }
  },
@@ -476,7 +476,7 @@ const CH9_POOL = [
   "answerIndex": 1,
   "explanation": "التنبؤ.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#validity-types",
+   "url": "chapters/chapter-9-lesson.html#validity-types", "page": 212,
    "label": "أنواع الصلاحية"
   }
  },
@@ -487,7 +487,7 @@ const CH9_POOL = [
   "answer": false,
   "explanation": "خطأ: ذاتية.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#validity-types",
+   "url": "chapters/chapter-9-lesson.html#validity-types", "page": 212,
    "label": "أنواع الصلاحية"
   }
  },
@@ -504,7 +504,7 @@ const CH9_POOL = [
   "answerIndex": 1,
   "explanation": "ثبات وصلاحية وقابلية تعميم.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#multi-item",
+   "url": "chapters/chapter-9-lesson.html#multi-item", "page": 211,
    "label": "المقياس متعدد العبارات"
   }
  },
@@ -520,7 +520,7 @@ const CH9_POOL = [
   ],
   "answerIndex": 3,
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#noncomparative",
+   "url": "chapters/chapter-9-lesson.html#noncomparative", "page": 209,
    "label": "المقاييس غير المقارنة"
   }
  }

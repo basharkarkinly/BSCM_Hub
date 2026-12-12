@@ -8,7 +8,7 @@ const CH1_POOL = [
   "answer": false,
   "explanation": "خطأ — الممارسة قديمة (حتى بالأسرة)، بس المفهوم والتخصص حديث، تطوّر خلال القرن العشرين.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#evolution",
+   "url": "chapters/chapter-1-lesson.html#evolution", "page": 12,
    "label": "ليش تطوّرت إدارة الموارد البشرية؟"
   }
  },
@@ -25,7 +25,7 @@ const CH1_POOL = [
   "answerIndex": 0,
   "explanation": "أول سبب بالمقرر: التوسع والتطور الصناعي وظهور التنظيمات العالمية ومشاكلها مع الموارد البشرية.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#evolution",
+   "url": "chapters/chapter-1-lesson.html#evolution", "page": 29,
    "label": "ليش تطوّرت إدارة الموارد البشرية؟"
   }
  },
@@ -36,7 +36,7 @@ const CH1_POOL = [
   "answer": true,
   "explanation": "صح — مايو ولوين شدّدوا على تحسين بيئة العمل ومجموعات العمل كاستراتيجية لتحسين الإنتاجية.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#stages",
+   "url": "chapters/chapter-1-lesson.html#stages", "page": 13,
    "label": "مراحل التطور وروّاد الفكر"
   }
  },
@@ -53,7 +53,7 @@ const CH1_POOL = [
   "answerIndex": 0,
   "explanation": "أبراهام ماسلو هو صاحب التسلسل الهرمي للاحتياجات.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#stages",
+   "url": "chapters/chapter-1-lesson.html#stages", "page": 13,
    "label": "مراحل التطور وروّاد الفكر"
   }
  },
@@ -70,7 +70,7 @@ const CH1_POOL = [
   "answerIndex": 2,
   "explanation": "الوظائف الخمس: التوظيف، تقييم الأداء، التدريب والتطوير، التعويضات، علاقات الموظفين — الهيكل التنظيمي مو منها.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#functions",
+   "url": "chapters/chapter-1-lesson.html#functions", "page": 15,
    "label": "وظائف إدارة شؤون الموظفين الخمس"
   }
  },
@@ -81,7 +81,7 @@ const CH1_POOL = [
   "answer": false,
   "explanation": "خطأ — العكس: تغيّر من رد الفعل إلى النهج الاستباقي، ومن الروتيني إلى الاستراتيجي.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#shift",
+   "url": "chapters/chapter-1-lesson.html#shift", "page": 17,
    "label": "التحول إلى إدارة الموارد البشرية"
   }
  },
@@ -92,7 +92,7 @@ const CH1_POOL = [
   "answer": false,
   "explanation": "خطأ — هذا تعريف مازن رشيد. Storey عرّفها كمدخل متميز للحصول على الميزة التنافسية بقوى عاملة ماهرة وملتزمة.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#definition",
+   "url": "chapters/chapter-1-lesson.html#definition", "page": 20,
    "label": "تعريف المورد البشري وإدارة الموارد البشرية"
   }
  },
@@ -109,7 +109,7 @@ const CH1_POOL = [
   "answerIndex": 3,
   "explanation": "الفلسفات الست ما فيها «مواصفات إنتاجية عالية».",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#philosophies",
+   "url": "chapters/chapter-1-lesson.html#philosophies", "page": 20,
    "label": "فلسفات إدارة الموارد البشرية الست"
   }
  },
@@ -120,7 +120,7 @@ const CH1_POOL = [
   "answer": false,
   "explanation": "خطأ — العكس: النظر إلى الموظفين كأصول بدلًا من الالتزامات (التكلفة).",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#philosophies",
+   "url": "chapters/chapter-1-lesson.html#philosophies", "page": 21,
    "label": "فلسفات إدارة الموارد البشرية الست"
   }
  },
@@ -131,7 +131,7 @@ const CH1_POOL = [
   "answer": true,
   "explanation": "صح — هو الهدف السابع من أهداف إدارة الموارد البشرية.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#objectives",
+   "url": "chapters/chapter-1-lesson.html#objectives", "page": 24,
    "label": "أهداف إدارة الموارد البشرية"
   }
  },
@@ -142,7 +142,7 @@ const CH1_POOL = [
   "answer": false,
   "explanation": "حسب مفتاح إجابة المقرر: خطأ — لأنها مو من الأهداف الثمانية المشتقة من الفلسفات (بتنذكر ضمن الأهداف العامة غير المشتقة). بعض الملخصات بتجاوبها «صح» فانتبه.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#objectives",
+   "url": "chapters/chapter-1-lesson.html#objectives", "page": 25,
    "label": "أهداف إدارة الموارد البشرية"
   }
  }

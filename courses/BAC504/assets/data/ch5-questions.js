@@ -13,7 +13,7 @@ const CH5_POOL = [
   "answerIndex": 1,
   "explanation": "الأصول (بقيمتها الدفترية) تُقفَل بإخراجها من الدفاتر: <b>من ح/ التصفية (مدين) ← إلى كل حساب أصل (دائن)</b>، أي حساب التصفية بيستوعب كل الأصول تمهيداً لبيعها.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#liquidation",
+   "url": "chapters/chapter-5-lesson.html#liquidation", "page": 154,
    "label": "إقفال الأصول في حساب التصفية"
   }
  },
@@ -30,7 +30,7 @@ const CH5_POOL = [
   "answerIndex": 0,
   "explanation": "التصفية = <b>زوال</b> الشخصية الاعتبارية نهائياً: بيع الأصول، تحصيل الديون، سداد الالتزامات، وتوزيع المتبقي على الشركاء.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#intro",
+   "url": "chapters/chapter-5-lesson.html#intro", "page": 147,
    "label": "مفهوم التصفية"
   }
  },
@@ -47,7 +47,7 @@ const CH5_POOL = [
   "answerIndex": 2,
   "explanation": "زيادة رأس المال عن الحاجة سبب <b>لتخفيض رأس المال</b> (فصل 3)، مو سبب للتصفية. أسباب التصفية الأربعة: انتهاء المدة، انتهاء الغاية، اتفاق جميع الشركاء، أو إشهار الإفلاس.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#intro",
+   "url": "chapters/chapter-5-lesson.html#intro", "page": 147,
    "label": "أسباب التصفية"
   }
  },
@@ -58,7 +58,7 @@ const CH5_POOL = [
   "answer": true,
   "explanation": "صحيح، وهو سبب اختياري (بعكس إشهار الإفلاس الذي هو سبب قضائي إجباري).",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#intro",
+   "url": "chapters/chapter-5-lesson.html#intro", "page": 147,
    "label": "أسباب التصفية"
   }
  },
@@ -69,7 +69,7 @@ const CH5_POOL = [
   "answer": true,
   "explanation": "صحيح: شركة التضامن تقوم على تعدد الشركاء، فبقاء شريك واحد فقط سبب لانتهاء الشركة (ما لم يُضَم شريك جديد بسرعة).",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#intro",
+   "url": "chapters/chapter-5-lesson.html#intro", "page": 147,
    "label": "أسباب التصفية"
   }
  },
@@ -86,7 +86,7 @@ const CH5_POOL = [
   "answerIndex": 1,
   "explanation": "بالتصفية القضائية، تعيّن المحكمة <b>مصفياً</b> يقوم بإعداد قائمة بأصول الشركة والتزاماتها، ثم بيع الأصول وسداد الالتزامات.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#intro",
+   "url": "chapters/chapter-5-lesson.html#intro", "page": 147,
    "label": "المصفّي"
   }
  },
@@ -103,7 +103,7 @@ const CH5_POOL = [
   "answerIndex": 0,
   "explanation": "الطريقتان الرئيسيتان: <b>تصفية سريعة</b> (إنهاء العملية بفترة قصيرة من الزمن) أو <b>تصفية تدريجية</b> (فترة زمنية طويلة بسبب صعوبات ببيع الأصول أو تحصيل الديون).",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#methods",
+   "url": "chapters/chapter-5-lesson.html#methods", "page": 147,
    "label": "طرق التصفية"
   }
  },
@@ -114,7 +114,7 @@ const CH5_POOL = [
   "answer": true,
   "explanation": "صحيح، وهذا هو الفرق الجوهري بين الطريقتين.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#methods",
+   "url": "chapters/chapter-5-lesson.html#methods", "page": 147,
    "label": "التصفية التدريجية"
   }
  },
@@ -131,7 +131,7 @@ const CH5_POOL = [
   "answerIndex": 0,
   "explanation": "ببيع الشركة دفعة واحدة، تنتقل ملكية الأصول للمشتري، ويتحمل هو الالتزامات تجاه الغير، وتتم المعالجة المحاسبية للشركة القديمة بإقفال كل الحسابات في ح/ التصفية.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#methods",
+   "url": "chapters/chapter-5-lesson.html#methods", "page": 149,
    "label": "بيع الشركة دفعة واحدة"
   }
  },
@@ -148,7 +148,7 @@ const CH5_POOL = [
   "answerIndex": 0,
   "explanation": "التصفية السريعة تشمل حالتين: بيع الشركة <b>دفعة واحدة</b> بمبلغ محدد، أو بيع <b>كل أصل على حدة</b> (أو مجموعة أصول دفعة واحدة) ثم سداد الالتزامات — المهم إنو العملية بتتم بفترة زمنية قصيرة.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#methods",
+   "url": "chapters/chapter-5-lesson.html#methods", "page": 148,
    "label": "بيع كل أصل على حدة"
   }
  },
@@ -165,7 +165,7 @@ const CH5_POOL = [
   "answerIndex": 0,
   "explanation": "الترتيب الصحيح: <b>1) نفقات التصفية وأتعاب المصفي</b> ← 2) المبالغ المستحقة للخزينة العامة ← 3) المبالغ المستحقة للعاملين ← 4) الديون المستحقة للغير ← 5) القروض المقدَّمة من الشركاء.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#priority",
+   "url": "chapters/chapter-5-lesson.html#priority", "page": 148,
    "label": "أولوية سداد الالتزامات"
   }
  },
@@ -182,7 +182,7 @@ const CH5_POOL = [
   "answerIndex": 1,
   "explanation": "قروض الشركاء تأتي في <b>آخر</b> ترتيب الأولوية (بعد نفقات التصفية، الخزينة العامة، العاملين، والديون للغير) — لأن الشريك بصفته مالكاً يأتي بعد الدائنين الخارجيين.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#priority",
+   "url": "chapters/chapter-5-lesson.html#priority", "page": 148,
    "label": "ترتيب قروض الشركاء"
   }
  },
@@ -193,7 +193,7 @@ const CH5_POOL = [
   "answer": true,
   "explanation": "صحيح، الترتيب: نفقات التصفية، ثم الخزينة العامة، ثم العاملون، ثم الغير (الدائنون العاديون)، ثم قروض الشركاء.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#priority",
+   "url": "chapters/chapter-5-lesson.html#priority", "page": 148,
    "label": "أولوية الخزينة العامة"
   }
  },
@@ -210,7 +210,7 @@ const CH5_POOL = [
   "answerIndex": 0,
   "explanation": "مجمع الاهتلاك والمخصصات حسابات <b>مقابلة</b> (رصيدها دائن)، فبإقفالها: <b>من ح/ مجمع الاهتلاك (مدين، فبيتصفّر) ← إلى ح/ التصفية (دائن)</b>.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#liquidation",
+   "url": "chapters/chapter-5-lesson.html#liquidation", "page": 149,
    "label": "إقفال الحسابات المقابلة"
   }
  },
@@ -227,7 +227,7 @@ const CH5_POOL = [
   "answerIndex": 0,
   "explanation": "الالتزامات (أرصدة دائنة) تُقفَل: <b>من كل التزام (مدين، فبيتصفّر) ← إلى ح/ التصفية (دائن)</b>.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#liquidation",
+   "url": "chapters/chapter-5-lesson.html#liquidation", "page": 149,
    "label": "إقفال الالتزامات في حساب التصفية"
   }
  },
@@ -238,7 +238,7 @@ const CH5_POOL = [
   "answer": true,
   "explanation": "صحيح، ورصيد التصفية الدائن (ربح) يُقفَل: من ح/ التصفية إلى ح/ رأس مال كل شريك بنصيبه.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#liquidation",
+   "url": "chapters/chapter-5-lesson.html#liquidation", "page": 148,
    "label": "قراءة رصيد حساب التصفية"
   }
  },
@@ -249,7 +249,7 @@ const CH5_POOL = [
   "answer": true,
   "explanation": "صحيح، وخسارة التصفية تُقفَل: من ح/ رأس مال كل شريك (بنصيبه) إلى ح/ التصفية.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#liquidation",
+   "url": "chapters/chapter-5-lesson.html#liquidation", "page": 148,
    "label": "خسارة التصفية"
   }
  },
@@ -266,7 +266,7 @@ const CH5_POOL = [
   "answerIndex": 0,
   "explanation": "قبل السداد النهائي، تُقفَل <b>كل حقوق والتزامات الشريك</b> على شركته (جاري دائن أو مدين، قروض دائنة) في حساب رأس ماله، ليصبح الرصيد النهائي لرأس المال هو صافي المستحق له.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#liquidation",
+   "url": "chapters/chapter-5-lesson.html#liquidation", "page": 177,
    "label": "إقفال الحسابات الجارية والقروض"
   }
  },
@@ -283,7 +283,7 @@ const CH5_POOL = [
   "answerIndex": 0,
   "explanation": "آخر خطوة: <b>من ح/ رأس مال كل شريك ← إلى ح/ المصرف</b>، أي سداد صافي حقوق كل شريك نقداً، وبهاي بتنتهي التصفية.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#liquidation",
+   "url": "chapters/chapter-5-lesson.html#liquidation", "page": 176,
    "label": "القيد الختامي"
   }
  },
@@ -294,7 +294,7 @@ const CH5_POOL = [
   "answer": true,
   "explanation": "صحيح، وهذا فحص توازن أساسي: كل النقدية المتوفرة بالمصرف لازم تساوي بالضبط مجموع صافي حقوق الشركاء يلي رح تُدفع لهم.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#liquidation",
+   "url": "chapters/chapter-5-lesson.html#liquidation", "page": 177,
    "label": "فحص التوازن قبل السداد"
   }
  },
@@ -311,7 +311,7 @@ const CH5_POOL = [
   "answerIndex": 1,
   "explanation": "خسارة التصفية = (القيمة الدفترية − ثمن البيع) + مصاريف التصفية = 800,000 + 300,000 = <b>1,100,000</b>.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#liquidation",
+   "url": "chapters/chapter-5-lesson.html#liquidation", "page": 149,
    "label": "حساب خسارة التصفية"
   }
  },
@@ -339,7 +339,7 @@ const CH5_POOL = [
   "answer": true,
   "explanation": "صحيح: الشخصية الاعتبارية تبقى قائمة طوال فترة التصفية، وتزول فقط بعد اكتمال بيع الأصول وسداد الالتزامات وتوزيع الباقي.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#intro",
+   "url": "chapters/chapter-5-lesson.html#intro", "page": 147,
    "label": "استمرار الشخصية الاعتبارية أثناء التصفية"
   }
  },
@@ -350,7 +350,7 @@ const CH5_POOL = [
   "answer": true,
   "explanation": "صحيح، بعكس التصفية القضائية (كحالة الإفلاس) التي تستوجب تعيين مصفٍّ من قبل المحكمة.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#intro",
+   "url": "chapters/chapter-5-lesson.html#intro", "page": 147,
    "label": "التصفية الاختيارية مقابل القضائية"
   }
  },
@@ -367,7 +367,7 @@ const CH5_POOL = [
   "answerIndex": 0,
   "explanation": "مصاريف التصفية تُدفع من المصرف ثم تُقفَل بحساب <b>التصفية</b> (من ح/ التصفية إلى ح/ مصاريف التصفية)، فتزيد الخسارة أو تُنقص الربح الناتج عن التصفية.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#liquidation",
+   "url": "chapters/chapter-5-lesson.html#liquidation", "page": 148,
    "label": "مصاريف التصفية"
   }
  },
@@ -384,7 +384,7 @@ const CH5_POOL = [
   "answerIndex": 0,
   "explanation": "ثمن بيع الشركة (القيمة المتفق عليها) يدخل المصرف: <b>من ح/ المصرف (مدين) ← إلى ح/ التصفية (دائن)</b>.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#liquidation",
+   "url": "chapters/chapter-5-lesson.html#liquidation", "page": 149,
    "label": "قيد استلام ثمن البيع"
   }
  },
@@ -395,7 +395,7 @@ const CH5_POOL = [
   "answer": true,
   "explanation": "صحيح: بعد ما تنقفل كل الحقوق والالتزامات (جاري، قروض، أرباح/خسائر التصفية) في رأس المال، الباقي بالمصرف يُوزَّع حسب رصيد كل شريك برأس ماله.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#liquidation",
+   "url": "chapters/chapter-5-lesson.html#liquidation", "page": 149,
    "label": "توزيع الباقي على الشركاء"
   }
  },
@@ -412,7 +412,7 @@ const CH5_POOL = [
   "answerIndex": 1,
   "explanation": "بصفته شريكاً <b>متضامناً</b> (مسؤولية غير محدودة)، لازم يسدد العجز من أمواله الخاصة. وإذا تعذّر ذلك (إعسار)، عندها يتحمله باقي الشركاء الموسرين.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#liquidation",
+   "url": "chapters/chapter-5-lesson.html#liquidation", "page": 172,
    "label": "عجز رصيد أحد الشركاء"
   }
  },
@@ -423,7 +423,7 @@ const CH5_POOL = [
   "answer": true,
   "explanation": "صحيح: بيع أصل بأكثر من قيمته الدفترية يُنتج ربحاً يزيد رصيد ح/ التصفية الدائن (أو يُقلل خسارتها).",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#methods",
+   "url": "chapters/chapter-5-lesson.html#methods", "page": 148,
    "label": "بيع أصل بأعلى من الدفترية"
   }
  },
@@ -440,17 +440,17 @@ const CH5_POOL = [
   "answerIndex": 0,
   "explanation": "أول خطوة عملياً: إخراج كل الأصول من الدفاتر بتجميعها بحساب التصفية (من ح/ التصفية إلى كل حساب أصل)، تمهيداً لبيعها كوحدة واحدة.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#liquidation",
+   "url": "chapters/chapter-5-lesson.html#liquidation", "page": 148,
    "label": "أولى خطوات التصفية"
   }
  },
   /* ===== أسئلة الكتاب (آخر الفصل) ===== */
-  {book:1, "origin": "bank", "type": "tf", "question": "قرض الشريك المتضامن له الأولوية في السداد قبل سداد الدائنين.", "answer": false, "explanation": "خطأ: قروض الشركاء آخر أولوية بعد الديون للغير.", "ref": {"url": "chapters/chapter-5-lesson.html#priority", "label": "أولوية سداد الالتزامات"}},
-  {book:2, "origin": "bank", "type": "tf", "question": "إذا لم يتفق الشركاء على تعيين المصفي أو انقضت الشركة بحكم قضائي يقوم الدائنون بتعيين المصفي وتحديد أجره.", "answer": false, "explanation": "خطأ: المحكمة هي اللي بتعيّن المصفي وبتحدد أجره.", "ref": {"url": "chapters/chapter-5-lesson.html#methods", "label": "طرق التصفية"}},
-  {book:3, "origin": "bank", "type": "tf", "question": "في حال الاتفاق على تصفية الشركة تقفل قروض الشركاء وحساباتهم الجارية في حساب رأس مال الشركاء.", "answer": true, "explanation": "صح.", "ref": {"url": "chapters/chapter-5-lesson.html#liquidation", "label": "حساب التصفية"}},
-  {book:4, "origin": "bank", "type": "tf", "question": "تقفل الخسائر المدورة وغير الموزعة في تاريخ التصفية في حساب التصفية.", "answer": false, "explanation": "خطأ: بتنقفل برؤوس أموال الشركاء بنسبة توزيع الأرباح والخسائر.", "ref": {"url": "chapters/chapter-5-lesson.html#liquidation", "label": "حساب التصفية"}},
-  {book:5, "origin": "bank", "type": "tf", "question": "إذا كانت نتيجة التصفية خسارة تتعدى حقوق أحد الشركاء وكان معسراً، يتوجب عليه سداد الرصيد المدين لحصته من أمواله الخاصة.", "answer": false, "explanation": "خطأ: هاد حكم الشريك الموسر. المعسر ما بيقدر يدفع، فرصيده المدين بيتوزع على الباقين.", "ref": {"url": "chapters/chapter-5-lesson.html#liquidation", "label": "حساب التصفية"}},
-  {book:6, "origin": "bank", "type": "tf", "question": "إذا كانت نتيجة التصفية خسارة تتعدى حقوق أحد الشركاء وكان موسراً، يتوجب عليه سداد الرصيد المدين لحصته من أمواله الخاصة حتى يتمكن المصفي من سداد باقي حقوق الشركاء.", "answer": true, "explanation": "صح.", "ref": {"url": "chapters/chapter-5-lesson.html#liquidation", "label": "حساب التصفية"}},
-  {book:7, "origin": "bank", "type": "tf", "question": "إذا كانت نتيجة التصفية خسارة تتعدى حقوق أحد الشركاء وكان معسراً، يتم توزيع الرصيد المدين لحصته على الشركاء الباقين بنسبة توزيع الأرباح والخسائر.", "answer": true, "explanation": "صح.", "ref": {"url": "chapters/chapter-5-lesson.html#liquidation", "label": "حساب التصفية"}},
-  {book:8, "origin": "bank", "type": "tf", "question": "تعتبر نتيجة التصفية ربحاً إذا كانت النقدية المتبقية بعد تحصيل الديون وبيع الأصول وسداد الالتزامات أكبر من حقوق الشركاء.", "answer": true, "explanation": "صح.", "ref": {"url": "chapters/chapter-5-lesson.html#liquidation", "label": "حساب التصفية"}}
+  {book:1, "origin": "bank", "type": "tf", "question": "قرض الشريك المتضامن له الأولوية في السداد قبل سداد الدائنين.", "answer": false, "explanation": "خطأ: قروض الشركاء آخر أولوية بعد الديون للغير.", "ref": {"url": "chapters/chapter-5-lesson.html#priority", "page": 148, "label": "أولوية سداد الالتزامات"}},
+  {book:2, "origin": "bank", "type": "tf", "question": "إذا لم يتفق الشركاء على تعيين المصفي أو انقضت الشركة بحكم قضائي يقوم الدائنون بتعيين المصفي وتحديد أجره.", "answer": false, "explanation": "خطأ: المحكمة هي اللي بتعيّن المصفي وبتحدد أجره.", "ref": {"url": "chapters/chapter-5-lesson.html#methods", "page": 147, "label": "طرق التصفية"}},
+  {book:3, "origin": "bank", "type": "tf", "question": "في حال الاتفاق على تصفية الشركة تقفل قروض الشركاء وحساباتهم الجارية في حساب رأس مال الشركاء.", "answer": true, "explanation": "صح.", "ref": {"url": "chapters/chapter-5-lesson.html#liquidation", "page": 149, "label": "حساب التصفية"}},
+  {book:4, "origin": "bank", "type": "tf", "question": "تقفل الخسائر المدورة وغير الموزعة في تاريخ التصفية في حساب التصفية.", "answer": false, "explanation": "خطأ: بتنقفل برؤوس أموال الشركاء بنسبة توزيع الأرباح والخسائر.", "ref": {"url": "chapters/chapter-5-lesson.html#liquidation", "page": 159, "label": "حساب التصفية"}},
+  {book:5, "origin": "bank", "type": "tf", "question": "إذا كانت نتيجة التصفية خسارة تتعدى حقوق أحد الشركاء وكان معسراً، يتوجب عليه سداد الرصيد المدين لحصته من أمواله الخاصة.", "answer": false, "explanation": "خطأ: هاد حكم الشريك الموسر. المعسر ما بيقدر يدفع، فرصيده المدين بيتوزع على الباقين.", "ref": {"url": "chapters/chapter-5-lesson.html#liquidation", "page": 172, "label": "حساب التصفية"}},
+  {book:6, "origin": "bank", "type": "tf", "question": "إذا كانت نتيجة التصفية خسارة تتعدى حقوق أحد الشركاء وكان موسراً، يتوجب عليه سداد الرصيد المدين لحصته من أمواله الخاصة حتى يتمكن المصفي من سداد باقي حقوق الشركاء.", "answer": true, "explanation": "صح.", "ref": {"url": "chapters/chapter-5-lesson.html#liquidation", "page": 172, "label": "حساب التصفية"}},
+  {book:7, "origin": "bank", "type": "tf", "question": "إذا كانت نتيجة التصفية خسارة تتعدى حقوق أحد الشركاء وكان معسراً، يتم توزيع الرصيد المدين لحصته على الشركاء الباقين بنسبة توزيع الأرباح والخسائر.", "answer": true, "explanation": "صح.", "ref": {"url": "chapters/chapter-5-lesson.html#liquidation", "page": 172, "label": "حساب التصفية"}},
+  {book:8, "origin": "bank", "type": "tf", "question": "تعتبر نتيجة التصفية ربحاً إذا كانت النقدية المتبقية بعد تحصيل الديون وبيع الأصول وسداد الالتزامات أكبر من حقوق الشركاء.", "answer": true, "explanation": "صح.", "ref": {"url": "chapters/chapter-5-lesson.html#liquidation", "page": 165, "label": "حساب التصفية"}}
 ];

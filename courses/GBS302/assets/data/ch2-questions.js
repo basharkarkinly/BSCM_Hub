@@ -7,7 +7,7 @@ const CH2_POOL = [
   "answer": true,
   "explanation": "صح ✔️ — وبتمكّن المستخدمين من تبادل الملفات والتشارك بالبرمجيات والموارد متل الطابعات.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#definition",
+   "url": "chapters/chapter-2-lesson.html#definition", "page": 31,
    "label": "تعريف الشبكة"
   }
  },
@@ -24,7 +24,7 @@ const CH2_POOL = [
   "answerIndex": 3,
   "explanation": "الشبكة بتسمح بتبادل الملفات والتشارك بالبرمجيات والعتاد.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#definition",
+   "url": "chapters/chapter-2-lesson.html#definition", "page": 31,
    "label": "تعريف الشبكة"
   }
  },
@@ -35,7 +35,7 @@ const CH2_POOL = [
   "answer": true,
   "explanation": "صح ✔️ — LAN: مدرسة، مكتب، منزل.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#geo",
+   "url": "chapters/chapter-2-lesson.html#geo", "page": 31,
    "label": "أنواع الشبكات حسب الامتداد الجغرافي"
   }
  },
@@ -46,7 +46,7 @@ const CH2_POOL = [
   "answer": false,
   "explanation": "خطأ — هاد وصف الشبكة <b>المناطقية (الإقليمية) MAN</b>. المحلية LAN بمنطقة صغيرة متل المدرسة أو المنزل.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#geo",
+   "url": "chapters/chapter-2-lesson.html#geo", "page": 31,
    "label": "أنواع الشبكات حسب الامتداد الجغرافي"
   }
  },
@@ -57,7 +57,7 @@ const CH2_POOL = [
   "answer": false,
   "explanation": "خطأ — هاد وصف <b>الشبكة الواسعة WAN</b>. الإقليمية MAN بتصل شبكات محلية داخل <b>المدن والبلدات</b>.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#geo",
+   "url": "chapters/chapter-2-lesson.html#geo", "page": 32,
    "label": "أنواع الشبكات حسب الامتداد الجغرافي"
   }
  },
@@ -68,7 +68,7 @@ const CH2_POOL = [
   "answer": false,
   "explanation": "خطأ — بتمتد ضمن <b>المدن والبلدات</b>. الدول والقارات للواسعة WAN.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#geo",
+   "url": "chapters/chapter-2-lesson.html#geo", "page": 32,
    "label": "أنواع الشبكات حسب الامتداد الجغرافي"
   }
  },
@@ -84,7 +84,7 @@ const CH2_POOL = [
   "answerIndex": 2,
   "explanation": "المحلية LAN.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#geo",
+   "url": "chapters/chapter-2-lesson.html#geo", "page": 31,
    "label": "أنواع الشبكات حسب الامتداد الجغرافي"
   }
  },
@@ -100,7 +100,7 @@ const CH2_POOL = [
   "answerIndex": 1,
   "explanation": "MAN = Metropolitan Area Network.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#geo",
+   "url": "chapters/chapter-2-lesson.html#geo", "page": 32,
    "label": "أنواع الشبكات حسب الامتداد الجغرافي"
   }
  },
@@ -116,7 +116,7 @@ const CH2_POOL = [
   "answerIndex": 2,
   "explanation": "الواسعة WAN بتغطي الدول والقارات، ومن أمثلتها الإنترنت.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#geo",
+   "url": "chapters/chapter-2-lesson.html#geo", "page": 32,
    "label": "أنواع الشبكات حسب الامتداد الجغرافي"
   }
  },
@@ -132,7 +132,7 @@ const CH2_POOL = [
   ],
   "explanation": "WAN = Wide Area Network.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#geo",
+   "url": "chapters/chapter-2-lesson.html#geo", "page": 32,
    "label": "أنواع الشبكات حسب الامتداد الجغرافي"
   }
  },
@@ -149,7 +149,7 @@ const CH2_POOL = [
   "answerIndex": 1,
   "explanation": "الألياف البصرية: زجاج نقي، والبيانات بومضات ليزرية، وهي الأسرع.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#media",
+   "url": "chapters/chapter-2-lesson.html#media", "page": 33,
    "label": "أنواع الشبكات حسب وسائل الربط"
   }
  },
@@ -165,7 +165,7 @@ const CH2_POOL = [
   "answerIndex": 2,
   "explanation": "الكبل المحوري: محور نحاس صلب + عازل + ضفائر معدنية + غطاء خارجي، متل كبل التلفزيون.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#media",
+   "url": "chapters/chapter-2-lesson.html#media", "page": 33,
    "label": "أنواع الشبكات حسب وسائل الربط"
   }
  },
@@ -181,7 +181,7 @@ const CH2_POOL = [
   "answerIndex": 1,
   "explanation": "الألياف البصرية هي الأسرع.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#media",
+   "url": "chapters/chapter-2-lesson.html#media", "page": 33,
    "label": "أنواع الشبكات حسب وسائل الربط"
   }
  },
@@ -198,7 +198,7 @@ const CH2_POOL = [
   "answerIndex": 3,
   "explanation": "التلات أنواع كابلات للشبكة السلكية.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#media",
+   "url": "chapters/chapter-2-lesson.html#media", "page": 33,
    "label": "أنواع الشبكات حسب وسائل الربط"
   }
  },
@@ -209,7 +209,7 @@ const CH2_POOL = [
   "answer": true,
   "explanation": "صح ✔️",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#media",
+   "url": "chapters/chapter-2-lesson.html#media", "page": 33,
    "label": "أنواع الشبكات حسب وسائل الربط"
   }
  },
@@ -220,7 +220,7 @@ const CH2_POOL = [
   "answer": false,
   "explanation": "خطأ — هاد <b>نظام الأقمار الصناعية</b>. البث الخلوي بيقسم المدينة لخلايا، بكل خلية جهاز بث واستقبال لاسلكي.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#media",
+   "url": "chapters/chapter-2-lesson.html#media", "page": 34,
    "label": "أنواع الشبكات حسب وسائل الربط"
   }
  },
@@ -234,7 +234,7 @@ const CH2_POOL = [
   ],
   "explanation": "الألياف البصرية من الزجاج النقي.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#media",
+   "url": "chapters/chapter-2-lesson.html#media", "page": 33,
    "label": "أنواع الشبكات حسب وسائل الربط"
   }
  },
@@ -245,7 +245,7 @@ const CH2_POOL = [
   "answer": true,
   "explanation": "صح ✔️ — وبيحتاج الخادم إدارة من شخص متخصص.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#arch",
+   "url": "chapters/chapter-2-lesson.html#arch", "page": 35,
    "label": "أنواع الشبكات حسب بنية الشبكة"
   }
  },
@@ -256,7 +256,7 @@ const CH2_POOL = [
   "answer": true,
   "explanation": "صح ✔️ — بشبكة مخدم/عميل الخادم هو المركز الرئيسي لموارد الشبكة.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#arch",
+   "url": "chapters/chapter-2-lesson.html#arch", "page": 35,
    "label": "أنواع الشبكات حسب بنية الشبكة"
   }
  },
@@ -267,7 +267,7 @@ const CH2_POOL = [
   "answer": false,
   "explanation": "خطأ — بالند للند الحواسب <b>حقوقها متساوية وعددها قليل</b> (ما بيتجاوز 10)، وتكلفتها قليلة، وكل جهاز زبون ومخدم بنفس الوقت.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#arch",
+   "url": "chapters/chapter-2-lesson.html#arch", "page": 35,
    "label": "أنواع الشبكات حسب بنية الشبكة"
   }
  },
@@ -283,7 +283,7 @@ const CH2_POOL = [
   "answerIndex": 1,
   "explanation": "الند للند Peer to Peer، بنشوفها بمراكز التدريب على الحاسوب.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#arch",
+   "url": "chapters/chapter-2-lesson.html#arch", "page": 35,
    "label": "أنواع الشبكات حسب بنية الشبكة"
   }
  },
@@ -299,7 +299,7 @@ const CH2_POOL = [
   ],
   "explanation": "الند للند للشبكات الصغيرة، ما بتتجاوز 10 أجهزة.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#arch",
+   "url": "chapters/chapter-2-lesson.html#arch", "page": 35,
    "label": "أنواع الشبكات حسب بنية الشبكة"
   }
  },
@@ -310,7 +310,7 @@ const CH2_POOL = [
   "answer": true,
   "explanation": "صح ✔️ — المتصفح برنامج بيتيح تصفح المواقع والبحث فيها.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#internet",
+   "url": "chapters/chapter-2-lesson.html#internet", "page": 38,
    "label": "الإنترنت ومتطلبات الاتصال"
   }
  },
@@ -327,7 +327,7 @@ const CH2_POOL = [
   "answerIndex": 3,
   "explanation": "المتطلبات: اشتراك ISP + جهاز + مودم + متصفح.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#internet",
+   "url": "chapters/chapter-2-lesson.html#internet", "page": 37,
    "label": "الإنترنت ومتطلبات الاتصال"
   }
  },
@@ -341,7 +341,7 @@ const CH2_POOL = [
   ],
   "explanation": "ISP = Internet Service Provider، بيعطيك اسم مستخدم وكلمة مرور.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#internet",
+   "url": "chapters/chapter-2-lesson.html#internet", "page": 37,
    "label": "الإنترنت ومتطلبات الاتصال"
   }
  },
@@ -352,7 +352,7 @@ const CH2_POOL = [
   "answer": false,
   "explanation": "خطأ — الاتصال الهاتفي من التقنيات <b>القديمة وغير المستخدمة حالياً</b>، وسرعته منخفضة.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#tech",
+   "url": "chapters/chapter-2-lesson.html#tech", "page": 38,
    "label": "تقنيات الاتصال بالإنترنت"
   }
  },
@@ -363,7 +363,7 @@ const CH2_POOL = [
   "answer": false,
   "explanation": "خطأ — الـ4G أسرع بـ<b>10 أضعاف</b> من الـ3G. (والـ5G أسرع بـ100 ضعف من الـ4G.)",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#tech",
+   "url": "chapters/chapter-2-lesson.html#tech", "page": 40,
    "label": "تقنيات الاتصال بالإنترنت"
   }
  },
@@ -374,7 +374,7 @@ const CH2_POOL = [
   "answer": true,
   "explanation": "صح ✔️ — لهيك سُمّي غير متماثل.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#tech",
+   "url": "chapters/chapter-2-lesson.html#tech", "page": 39,
    "label": "تقنيات الاتصال بالإنترنت"
   }
  },
@@ -390,7 +390,7 @@ const CH2_POOL = [
   "answerIndex": 1,
   "explanation": "تقنيات الهاتف النقال (3G/4G/5G) بتضمن بقاء الاتصال حتى عند التنقل.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#tech",
+   "url": "chapters/chapter-2-lesson.html#tech", "page": 40,
    "label": "تقنيات الاتصال بالإنترنت"
   }
  },
@@ -407,7 +407,7 @@ const CH2_POOL = [
   "answerIndex": 2,
   "explanation": "الأقمار الاصطناعية الأسرع، بس أغلى.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#tech",
+   "url": "chapters/chapter-2-lesson.html#tech", "page": 40,
    "label": "تقنيات الاتصال بالإنترنت"
   }
  },
@@ -424,7 +424,7 @@ const CH2_POOL = [
   "answerIndex": 1,
   "explanation": "المرشح/المقسّم بيفصل الخط لمجالين: صوت ومعلومات.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#tech",
+   "url": "chapters/chapter-2-lesson.html#tech", "page": 39,
    "label": "تقنيات الاتصال بالإنترنت"
   }
  },
@@ -435,7 +435,7 @@ const CH2_POOL = [
   "answer": true,
   "explanation": "صح ✔️",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#tech",
+   "url": "chapters/chapter-2-lesson.html#tech", "page": 38,
    "label": "تقنيات الاتصال بالإنترنت"
   }
  },
@@ -446,7 +446,7 @@ const CH2_POOL = [
   "answer": false,
   "explanation": "خطأ — حسب المقرر الـ5G أسرع بـ<b>100 ضعف</b> من الـ4G. الـ10 أضعاف بين الـ4G والـ3G.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#tech",
+   "url": "chapters/chapter-2-lesson.html#tech", "page": 40,
    "label": "تقنيات الاتصال بالإنترنت"
   }
  },
@@ -457,7 +457,7 @@ const CH2_POOL = [
   "answer": true,
   "explanation": "صح ✔️ — شبكة داخلية لمشاركة الموارد والمعلومات بين موظفي الشركة فقط.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#concepts",
+   "url": "chapters/chapter-2-lesson.html#concepts", "page": 42,
    "label": "عناوين الإنترنت والإنترانت والإكسترانت"
   }
  },
@@ -473,7 +473,7 @@ const CH2_POOL = [
   "answerIndex": 1,
   "explanation": "الإنترانت Intranet.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#concepts",
+   "url": "chapters/chapter-2-lesson.html#concepts", "page": 42,
    "label": "عناوين الإنترنت والإنترانت والإكسترانت"
   }
  },
@@ -489,7 +489,7 @@ const CH2_POOL = [
   "answerIndex": 2,
   "explanation": "الإكسترانت بتربط شبكات إنترانت مع الحفاظ على خصوصية كل وحدة.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#concepts",
+   "url": "chapters/chapter-2-lesson.html#concepts", "page": 42,
    "label": "عناوين الإنترنت والإنترانت والإكسترانت"
   }
  },
@@ -505,7 +505,7 @@ const CH2_POOL = [
   "answerIndex": 1,
   "explanation": "اسم النطاق بديل نصي عن العنوان الرقمي.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#concepts",
+   "url": "chapters/chapter-2-lesson.html#concepts", "page": 42,
    "label": "عناوين الإنترنت والإنترانت والإكسترانت"
   }
  },
@@ -521,7 +521,7 @@ const CH2_POOL = [
   "answerIndex": 0,
   "explanation": "DNS = Domain Name Server.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#concepts",
+   "url": "chapters/chapter-2-lesson.html#concepts", "page": 42,
    "label": "عناوين الإنترنت والإنترانت والإكسترانت"
   }
  },
@@ -537,7 +537,7 @@ const CH2_POOL = [
   ],
   "explanation": "مثال: 74.125.224.72.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#concepts",
+   "url": "chapters/chapter-2-lesson.html#concepts", "page": 42,
    "label": "عناوين الإنترنت والإنترانت والإكسترانت"
   }
  },
@@ -547,7 +547,7 @@ const CH2_POOL = [
   "explanation": "صح: ADSL خط غير متماثل — سرعة التنزيل أكبر من سرعة التحميل.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#tech",
+   "url": "chapters/chapter-2-lesson.html#tech", "page": 39,
    "label": "تقنيات الاتصال بالإنترنت"
   }
  },
@@ -557,7 +557,7 @@ const CH2_POOL = [
   "explanation": "خطأ: هاد تعريف الإكسترانت. الإنترانت شبكة خاصة داخل المؤسسة بتستخدم تقنيات الإنترنت.",
   "answer": false,
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#concepts",
+   "url": "chapters/chapter-2-lesson.html#concepts", "page": 42,
    "label": "مفاهيم متعلقة بالشبكات"
   }
  },
@@ -567,7 +567,7 @@ const CH2_POOL = [
   "explanation": "خطأ: هاد تعريف الشبكة المحلية LAN. الإقليمية MAN بتغطي مدينة أو منطقة.",
   "answer": false,
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#geo",
+   "url": "chapters/chapter-2-lesson.html#geo", "page": 31,
    "label": "أنواع الشبكات حسب الامتداد الجغرافي"
   }
  },
@@ -583,7 +583,7 @@ const CH2_POOL = [
   ],
   "answerIndex": 3,
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#geo",
+   "url": "chapters/chapter-2-lesson.html#geo", "page": 32,
    "label": "أنواع الشبكات حسب الامتداد الجغرافي"
   }
  },
@@ -599,7 +599,7 @@ const CH2_POOL = [
   ],
   "answerIndex": 2,
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#media",
+   "url": "chapters/chapter-2-lesson.html#media", "page": 33,
    "label": "أنواع الشبكات حسب وسط النقل"
   }
  },
@@ -615,7 +615,7 @@ const CH2_POOL = [
   ],
   "answerIndex": 3,
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#tech",
+   "url": "chapters/chapter-2-lesson.html#tech", "page": 38,
    "label": "تقنيات الاتصال بالإنترنت"
   }
  }

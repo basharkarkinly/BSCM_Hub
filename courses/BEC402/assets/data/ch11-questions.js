@@ -7,7 +7,7 @@ const CH11_POOL = [
   "answer": true,
   "explanation": "شرط من شروط المنافسة التامة: نفس القدرة عالوصول للمدخلات بنفس الأسعار.",
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#efficiency",
+   "url": "chapters/chapter-11-lesson.html#efficiency", "page": 256,
    "label": "كفاءة سوق المنافسة التامة"
   }
  },
@@ -18,7 +18,7 @@ const CH11_POOL = [
   "answer": false,
   "explanation": "إلى الحد الأدنى من التكلفة <b>الوسطية</b>.",
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#advantages",
+   "url": "chapters/chapter-11-lesson.html#advantages", "page": 248,
    "label": "مزايا المنافسة التامة"
   }
  },
@@ -29,7 +29,7 @@ const CH11_POOL = [
   "answer": true,
   "explanation": "P = min AC.",
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#advantages",
+   "url": "chapters/chapter-11-lesson.html#advantages", "page": 248,
    "label": "مزايا المنافسة التامة"
   }
  },
@@ -40,7 +40,7 @@ const CH11_POOL = [
   "answer": false,
   "explanation": "انزياح منحنى <b>العرض</b> (وخروج الأقل كفاءة صحيح).",
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#advantages",
+   "url": "chapters/chapter-11-lesson.html#advantages", "page": 249,
    "label": "مزايا المنافسة التامة"
   }
  },
@@ -57,7 +57,7 @@ const CH11_POOL = [
   "answerIndex": 0,
   "explanation": "والكفاءة منفصلة عن المساواة.",
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#efficiency",
+   "url": "chapters/chapter-11-lesson.html#efficiency", "page": 255,
    "label": "كفاءة سوق المنافسة التامة"
   }
  },
@@ -68,7 +68,7 @@ const CH11_POOL = [
   "answer": true,
   "explanation": "وبأي سوق بغض النظر عن درجة المنافسة.",
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#demand-curves",
+   "url": "chapters/chapter-11-lesson.html#demand-curves", "page": 252,
    "label": "طلب السوق وطلب المنشأة ودور الشروط"
   }
  },
@@ -79,7 +79,7 @@ const CH11_POOL = [
   "answer": false,
   "explanation": "نظري ويصعب تحققو بالكامل، بس بيصلح <b>معيار</b> للمقارنة.",
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#advantages",
+   "url": "chapters/chapter-11-lesson.html#advantages", "page": 246,
    "label": "مزايا المنافسة التامة"
   }
  },
@@ -90,7 +90,7 @@ const CH11_POOL = [
   "answer": false,
   "explanation": "بياخدوا <b>ربح عادي</b>، وهو جزء من تكاليف الإنتاج.",
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#advantages",
+   "url": "chapters/chapter-11-lesson.html#advantages", "page": 247,
    "label": "مزايا المنافسة التامة"
   }
  },
@@ -107,7 +107,7 @@ const CH11_POOL = [
   "answerIndex": 0,
   "explanation": "إذا افترضنا إنو المنظّم بيستثمر طالما العائد فوق الفائدة.",
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#advantages",
+   "url": "chapters/chapter-11-lesson.html#advantages", "page": 248,
    "label": "مزايا المنافسة التامة"
   }
  },
@@ -118,7 +118,7 @@ const CH11_POOL = [
   "answer": true,
   "explanation": "والفائض كلو بيروح للمستهلك.",
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#advantages",
+   "url": "chapters/chapter-11-lesson.html#advantages", "page": 248,
    "label": "مزايا المنافسة التامة"
   }
  },
@@ -135,7 +135,7 @@ const CH11_POOL = [
   "answerIndex": 0,
   "explanation": "ولو صار هدر، منتجين أكفأ بيدخلوا وبيطلّعوا المهدرين.",
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#advantages",
+   "url": "chapters/chapter-11-lesson.html#advantages", "page": 248,
    "label": "مزايا المنافسة التامة"
   }
  },
@@ -146,7 +146,7 @@ const CH11_POOL = [
   "answer": false,
   "explanation": "مستحيل: الأكفأ بيدخلوا، السعر بينزل، والأقل كفاءة بيخسروا وبيطلعوا أو بيتعلّموا.",
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#advantages",
+   "url": "chapters/chapter-11-lesson.html#advantages", "page": 248,
    "label": "مزايا المنافسة التامة"
   }
  },
@@ -163,7 +163,7 @@ const CH11_POOL = [
   "answerIndex": 0,
   "explanation": "على الأمد الطويل الربح الاقتصادي <b>صفر</b>.",
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#advantages",
+   "url": "chapters/chapter-11-lesson.html#advantages", "page": 249,
    "label": "مزايا المنافسة التامة"
   }
  },
@@ -174,7 +174,7 @@ const CH11_POOL = [
   "answer": false,
   "explanation": "طلب السوق <b>هابط</b>؛ طلب المنشأة الأفقي.",
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#demand-curves",
+   "url": "chapters/chapter-11-lesson.html#demand-curves", "page": 244,
    "label": "طلب السوق وطلب المنشأة ودور الشروط"
   }
  },
@@ -185,7 +185,7 @@ const CH11_POOL = [
   "answer": true,
   "explanation": "أي رفع للسعر بيحوّل كل الزباين للتانية.",
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#demand-curves",
+   "url": "chapters/chapter-11-lesson.html#demand-curves", "page": 250,
    "label": "طلب السوق وطلب المنشأة ودور الشروط"
   }
  },
@@ -202,7 +202,7 @@ const CH11_POOL = [
   "answerIndex": 0,
   "explanation": "التسطّح سببو التجانس؛ العدد الكبير ضمان ضد المؤامرات.",
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#demand-curves",
+   "url": "chapters/chapter-11-lesson.html#demand-curves", "page": 251,
    "label": "طلب السوق وطلب المنشأة ودور الشروط"
   }
  },
@@ -219,7 +219,7 @@ const CH11_POOL = [
   "answerIndex": 0,
   "explanation": "شكل الكتاب 3.11.",
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#demand-curves",
+   "url": "chapters/chapter-11-lesson.html#demand-curves", "page": 251,
    "label": "طلب السوق وطلب المنشأة ودور الشروط"
   }
  },
@@ -236,7 +236,7 @@ const CH11_POOL = [
   "answerIndex": 0,
   "explanation": "S₂.",
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#lr-supply",
+   "url": "chapters/chapter-11-lesson.html#lr-supply", "page": 252,
    "label": "منحنى عرض السوق بحرية الدخول والخروج"
   }
  },
@@ -247,7 +247,7 @@ const CH11_POOL = [
   "answer": true,
   "explanation": "الجمع بدو عدد محدد بلحظة محددة.",
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#lr-supply",
+   "url": "chapters/chapter-11-lesson.html#lr-supply", "page": 253,
    "label": "منحنى عرض السوق بحرية الدخول والخروج"
   }
  },
@@ -264,7 +264,7 @@ const CH11_POOL = [
   "answerIndex": 0,
   "explanation": "الكمية الكلية بتزيد بزيادة عدد المنشآت.",
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#lr-supply",
+   "url": "chapters/chapter-11-lesson.html#lr-supply", "page": 253,
    "label": "منحنى عرض السوق بحرية الدخول والخروج"
   }
  },
@@ -281,7 +281,7 @@ const CH11_POOL = [
   "answerIndex": 0,
   "explanation": "الخصال التلاتة.",
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#efficiency",
+   "url": "chapters/chapter-11-lesson.html#efficiency", "page": 255,
    "label": "كفاءة سوق المنافسة التامة"
   }
  },
@@ -292,7 +292,7 @@ const CH11_POOL = [
   "answer": false,
   "explanation": "الكفاءة <b>منفصلة</b> عن العدالة والمساواة.",
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#efficiency",
+   "url": "chapters/chapter-11-lesson.html#efficiency", "page": 255,
    "label": "كفاءة سوق المنافسة التامة"
   }
  },
@@ -309,7 +309,7 @@ const CH11_POOL = [
   "answerIndex": 0,
   "explanation": "السعر = قيمة المنتج عند المستهلك، وMC = تكلفة الفرصة البديلة للموارد.",
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#efficiency",
+   "url": "chapters/chapter-11-lesson.html#efficiency", "page": 257,
    "label": "كفاءة سوق المنافسة التامة"
   }
  },
@@ -320,7 +320,7 @@ const CH11_POOL = [
   "answer": true,
   "explanation": "القيمة اللي بيعلّقها المستهلك أعلى من تكلفة الفرصة البديلة.",
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#efficiency",
+   "url": "chapters/chapter-11-lesson.html#efficiency", "page": 258,
    "label": "كفاءة سوق المنافسة التامة"
   }
  },
@@ -331,7 +331,7 @@ const CH11_POOL = [
   "answer": true,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#efficiency",
+   "url": "chapters/chapter-11-lesson.html#efficiency", "page": 258,
    "label": "كفاءة سوق المنافسة التامة"
   }
  },
@@ -342,7 +342,7 @@ const CH11_POOL = [
   "answer": false,
   "explanation": "بتدفع <b>نفس الأسعار</b>، فنقل عامل بين المنشآت ما بيضيف قيمة.",
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#efficiency",
+   "url": "chapters/chapter-11-lesson.html#efficiency", "page": 256,
    "label": "كفاءة سوق المنافسة التامة"
   }
  },
@@ -359,7 +359,7 @@ const CH11_POOL = [
   "answerIndex": 0,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#market-failure",
+   "url": "chapters/chapter-11-lesson.html#market-failure", "page": 259,
    "label": "المنافسة التامة والواقع: فشل السوق"
   }
  },
@@ -376,7 +376,7 @@ const CH11_POOL = [
   "answerIndex": 0,
   "explanation": "حرية الدخول شرط من شروط المنافسة التامة.",
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#market-failure",
+   "url": "chapters/chapter-11-lesson.html#market-failure", "page": 259,
    "label": "المنافسة التامة والواقع: فشل السوق"
   }
  },
@@ -393,7 +393,7 @@ const CH11_POOL = [
   "answerIndex": 0,
   "explanation": "price maker.",
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#market-failure",
+   "url": "chapters/chapter-11-lesson.html#market-failure", "page": 259,
    "label": "المنافسة التامة والواقع: فشل السوق"
   }
  },
@@ -404,7 +404,7 @@ const CH11_POOL = [
   "answer": false,
   "explanation": "كمية <b>أقل</b> بسعر <b>أعلى</b>، وما بيتساوى السعر مع MC.",
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#market-failure",
+   "url": "chapters/chapter-11-lesson.html#market-failure", "page": 259,
    "label": "المنافسة التامة والواقع: فشل السوق"
   }
  },
@@ -421,7 +421,7 @@ const CH11_POOL = [
   "answerIndex": 0,
   "explanation": "تكاليف اجتماعية ما بتدخل بحسابات المنشأة.",
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#market-failure",
+   "url": "chapters/chapter-11-lesson.html#market-failure", "page": 259,
    "label": "المنافسة التامة والواقع: فشل السوق"
   }
  },
@@ -438,7 +438,7 @@ const CH11_POOL = [
   "answerIndex": 0,
   "explanation": "بدها إنفاق حكومي.",
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#market-failure",
+   "url": "chapters/chapter-11-lesson.html#market-failure", "page": 259,
    "label": "المنافسة التامة والواقع: فشل السوق"
   }
  },
@@ -455,7 +455,7 @@ const CH11_POOL = [
   "answerIndex": 0,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#market-failure",
+   "url": "chapters/chapter-11-lesson.html#market-failure", "page": 260,
    "label": "المنافسة التامة والواقع: فشل السوق"
   }
  }

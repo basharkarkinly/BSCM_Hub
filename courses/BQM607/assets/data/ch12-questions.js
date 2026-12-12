@@ -13,7 +13,7 @@ const CH12_POOL = [
   "answerIndex": 0,
   "explanation": "<b>العادي</b>.",
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#types",
+   "url": "chapters/chapter-12-lesson.html#types", "page": 312,
    "label": "أنماط إغلاق المشروع"
   }
  },
@@ -30,7 +30,7 @@ const CH12_POOL = [
   "answerIndex": 1,
   "explanation": "<b>المبكّر</b>.",
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#types",
+   "url": "chapters/chapter-12-lesson.html#types", "page": 312,
    "label": "أنماط إغلاق المشروع"
   }
  },
@@ -47,7 +47,7 @@ const CH12_POOL = [
   "answerIndex": 3,
   "explanation": "<b>فشل المشروع</b>.",
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#types",
+   "url": "chapters/chapter-12-lesson.html#types", "page": 312,
    "label": "أنماط إغلاق المشروع"
   }
  },
@@ -64,7 +64,7 @@ const CH12_POOL = [
   "answerIndex": 0,
   "explanation": "ضبط الجودة شغل <b>أثناء التنفيذ</b>.",
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#why",
+   "url": "chapters/chapter-12-lesson.html#why", "page": 313,
    "label": "ليش الإغلاق مهم؟"
   }
  },
@@ -81,7 +81,7 @@ const CH12_POOL = [
   "answerIndex": 1,
   "explanation": "الأداء <b>الفردي</b> إلو مراجعة منفصلة (تقييم الأفراد).",
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#team-eval",
+   "url": "chapters/chapter-12-lesson.html#team-eval", "page": 313,
    "label": "تقييم فريق العمل"
   }
  },
@@ -98,7 +98,7 @@ const CH12_POOL = [
   "answerIndex": 2,
   "explanation": "مو مذكور بالعوائق بهالصيغة.",
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#lessons",
+   "url": "chapters/chapter-12-lesson.html#lessons", "page": 313,
    "label": "تقييمات ما بعد المشروع والدروس المستفادة"
   }
  },
@@ -115,7 +115,7 @@ const CH12_POOL = [
   "answerIndex": 3,
   "explanation": "النقل مو من وظيفتي التقييم.",
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#individual",
+   "url": "chapters/chapter-12-lesson.html#individual", "page": 314,
    "label": "تقييم أداء الأفراد"
   }
  },
@@ -132,7 +132,7 @@ const CH12_POOL = [
   "answerIndex": 0,
   "explanation": "Build, Own, Operate, Transfer.",
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#acceptance",
+   "url": "chapters/chapter-12-lesson.html#acceptance", "page": 300,
    "label": "قبول التسليم وBOOT"
   }
  },
@@ -143,7 +143,7 @@ const CH12_POOL = [
   "answer": true,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#why",
+   "url": "chapters/chapter-12-lesson.html#why", "page": 295,
    "label": "ليش الإغلاق مهم؟"
   }
  },
@@ -154,7 +154,7 @@ const CH12_POOL = [
   "answer": false,
   "explanation": "تجميع الخيوط وإنهاء الأعمال فيها صعوبة، والدافع هو التحدي.",
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#why",
+   "url": "chapters/chapter-12-lesson.html#why", "page": 295,
    "label": "ليش الإغلاق مهم؟"
   }
  },
@@ -171,7 +171,7 @@ const CH12_POOL = [
   "answerIndex": 0,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#why",
+   "url": "chapters/chapter-12-lesson.html#why", "page": 296,
    "label": "ليش الإغلاق مهم؟"
   }
  },
@@ -188,7 +188,7 @@ const CH12_POOL = [
   "answerIndex": 0,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#why",
+   "url": "chapters/chapter-12-lesson.html#why", "page": 296,
    "label": "ليش الإغلاق مهم؟"
   }
  },
@@ -205,7 +205,7 @@ const CH12_POOL = [
   "answerIndex": 0,
   "explanation": "أكتر من <b>100 مهمة</b>.",
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#why",
+   "url": "chapters/chapter-12-lesson.html#why", "page": 296,
    "label": "ليش الإغلاق مهم؟"
   }
  },
@@ -222,7 +222,7 @@ const CH12_POOL = [
   "answerIndex": 3,
   "explanation": "كلهن.",
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#why",
+   "url": "chapters/chapter-12-lesson.html#why", "page": 296,
    "label": "ليش الإغلاق مهم؟"
   }
  },
@@ -239,7 +239,7 @@ const CH12_POOL = [
   "answerIndex": 2,
   "explanation": "<b>خمسة</b>.",
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#types",
+   "url": "chapters/chapter-12-lesson.html#types", "page": 297,
    "label": "أنماط إغلاق المشروع"
   }
  },
@@ -256,7 +256,7 @@ const CH12_POOL = [
   "answerIndex": 0,
   "explanation": "<b>الأبدي</b>.",
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#types",
+   "url": "chapters/chapter-12-lesson.html#types", "page": 298,
    "label": "أنماط إغلاق المشروع"
   }
  },
@@ -273,7 +273,7 @@ const CH12_POOL = [
   "answerIndex": 0,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#types",
+   "url": "chapters/chapter-12-lesson.html#types", "page": 298,
    "label": "أنماط إغلاق المشروع"
   }
  },
@@ -284,7 +284,7 @@ const CH12_POOL = [
   "answer": false,
   "explanation": "لازم <b>ما يحسّوا بوصمة عار</b>، لأنو كتير مشاريع بتفشل لظروف برّا سيطرتهم.",
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#types",
+   "url": "chapters/chapter-12-lesson.html#types", "page": 299,
    "label": "أنماط إغلاق المشروع"
   }
  },
@@ -301,7 +301,7 @@ const CH12_POOL = [
   "answerIndex": 0,
   "explanation": "<b>تغيّر الأولويات</b>.",
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#types",
+   "url": "chapters/chapter-12-lesson.html#types", "page": 299,
    "label": "أنماط إغلاق المشروع"
   }
  },
@@ -312,7 +312,7 @@ const CH12_POOL = [
   "answer": true,
   "explanation": "صح، فالفوايد ممكن تكون وهمية.",
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#types",
+   "url": "chapters/chapter-12-lesson.html#types", "page": 298,
    "label": "أنماط إغلاق المشروع"
   }
  },
@@ -323,7 +323,7 @@ const CH12_POOL = [
   "answer": true,
   "explanation": "صح، وإلا قبول التسليم بيصير صعب.",
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#acceptance",
+   "url": "chapters/chapter-12-lesson.html#acceptance", "page": 300,
    "label": "قبول التسليم وBOOT"
   }
  },
@@ -340,7 +340,7 @@ const CH12_POOL = [
   "answerIndex": 3,
   "explanation": "كلهن.",
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#acceptance",
+   "url": "chapters/chapter-12-lesson.html#acceptance", "page": 299,
    "label": "قبول التسليم وBOOT"
   }
  },
@@ -351,7 +351,7 @@ const CH12_POOL = [
   "answer": false,
   "explanation": "مو كل المشاريع بعقد، فمو كلها بدها إغلاق عقد.",
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#contract",
+   "url": "chapters/chapter-12-lesson.html#contract", "page": 300,
    "label": "إغلاق العقد"
   }
  },
@@ -368,7 +368,7 @@ const CH12_POOL = [
   "answerIndex": 0,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#contract",
+   "url": "chapters/chapter-12-lesson.html#contract", "page": 301,
    "label": "إغلاق العقد"
   }
  },
@@ -379,7 +379,7 @@ const CH12_POOL = [
   "answer": false,
   "explanation": "<b>مو فكرة جيدة</b>؛ الأفضل نناقش المشاكل أثناء المشروع (تدقيق الجودة).",
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#contract",
+   "url": "chapters/chapter-12-lesson.html#contract", "page": 301,
    "label": "إغلاق العقد"
   }
  },
@@ -396,7 +396,7 @@ const CH12_POOL = [
   "answerIndex": 0,
   "explanation": "<b>مدير المشروع</b>.",
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#contract",
+   "url": "chapters/chapter-12-lesson.html#contract", "page": 301,
    "label": "إغلاق العقد"
   }
  },
@@ -407,7 +407,7 @@ const CH12_POOL = [
   "answer": false,
   "explanation": "<b>مو عملية رسمية</b>.",
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#release",
+   "url": "chapters/chapter-12-lesson.html#release", "page": 302,
    "label": "تحرير الفريق والدفعات النهائية"
   }
  },
@@ -424,7 +424,7 @@ const CH12_POOL = [
   "answerIndex": 0,
   "explanation": "<b>تدريجياً</b>.",
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#release",
+   "url": "chapters/chapter-12-lesson.html#release", "page": 302,
    "label": "تحرير الفريق والدفعات النهائية"
   }
  },
@@ -441,7 +441,7 @@ const CH12_POOL = [
   "answerIndex": 0,
   "explanation": "قبل <b>بضعة أشهر</b>.",
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#release",
+   "url": "chapters/chapter-12-lesson.html#release", "page": 302,
    "label": "تحرير الفريق والدفعات النهائية"
   }
  },
@@ -458,7 +458,7 @@ const CH12_POOL = [
   "answerIndex": 0,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#release",
+   "url": "chapters/chapter-12-lesson.html#release", "page": 303,
    "label": "تحرير الفريق والدفعات النهائية"
   }
  },
@@ -469,7 +469,7 @@ const CH12_POOL = [
   "answer": true,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#lessons",
+   "url": "chapters/chapter-12-lesson.html#lessons", "page": 303,
    "label": "تقييمات ما بعد المشروع والدروس المستفادة"
   }
  },
@@ -486,7 +486,7 @@ const CH12_POOL = [
   "answerIndex": 0,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#lessons",
+   "url": "chapters/chapter-12-lesson.html#lessons", "page": 304,
    "label": "تقييمات ما بعد المشروع والدروس المستفادة"
   }
  },
@@ -503,7 +503,7 @@ const CH12_POOL = [
   "answerIndex": 0,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#lessons",
+   "url": "chapters/chapter-12-lesson.html#lessons", "page": 304,
    "label": "تقييمات ما بعد المشروع والدروس المستفادة"
   }
  },
@@ -520,7 +520,7 @@ const CH12_POOL = [
   "answerIndex": 3,
   "explanation": "كلهن.",
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#lessons",
+   "url": "chapters/chapter-12-lesson.html#lessons", "page": 304,
    "label": "تقييمات ما بعد المشروع والدروس المستفادة"
   }
  },
@@ -531,7 +531,7 @@ const CH12_POOL = [
   "answer": false,
   "explanation": "<b>مو دليل</b>؛ مفيد نقارن كلفة التجنب بكلفة الأحداث.",
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#reviews",
+   "url": "chapters/chapter-12-lesson.html#reviews", "page": 305,
    "label": "مراجعات ما بعد المشروع"
   }
  },
@@ -548,7 +548,7 @@ const CH12_POOL = [
   "answerIndex": 0,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#reviews",
+   "url": "chapters/chapter-12-lesson.html#reviews", "page": 305,
    "label": "مراجعات ما بعد المشروع"
   }
  },
@@ -565,7 +565,7 @@ const CH12_POOL = [
   "answerIndex": 0,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#reviews",
+   "url": "chapters/chapter-12-lesson.html#reviews", "page": 305,
    "label": "مراجعات ما بعد المشروع"
   }
  },
@@ -582,7 +582,7 @@ const CH12_POOL = [
   "answerIndex": 0,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#reviews",
+   "url": "chapters/chapter-12-lesson.html#reviews", "page": 306,
    "label": "مراجعات ما بعد المشروع"
   }
  },
@@ -599,7 +599,7 @@ const CH12_POOL = [
   "answerIndex": 3,
   "explanation": "المسودات الشخصية مو منها.",
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#archive",
+   "url": "chapters/chapter-12-lesson.html#archive", "page": 307,
    "label": "الأرشفة والتقرير النهائي"
   }
  },
@@ -616,7 +616,7 @@ const CH12_POOL = [
   "answerIndex": 3,
   "explanation": "ومعهن المراجعة والتحليل والملاحق.",
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#archive",
+   "url": "chapters/chapter-12-lesson.html#archive", "page": 307,
    "label": "الأرشفة والتقرير النهائي"
   }
  },
@@ -627,7 +627,7 @@ const CH12_POOL = [
   "answer": true,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#archive",
+   "url": "chapters/chapter-12-lesson.html#archive", "page": 307,
    "label": "الأرشفة والتقرير النهائي"
   }
  },
@@ -638,7 +638,7 @@ const CH12_POOL = [
   "answer": true,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#team-eval",
+   "url": "chapters/chapter-12-lesson.html#team-eval", "page": 308,
    "label": "تقييم فريق العمل"
   }
  },
@@ -649,7 +649,7 @@ const CH12_POOL = [
   "answer": true,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#team-eval",
+   "url": "chapters/chapter-12-lesson.html#team-eval", "page": 309,
    "label": "تقييم فريق العمل"
   }
  },
@@ -666,7 +666,7 @@ const CH12_POOL = [
   "answerIndex": 0,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#team-eval",
+   "url": "chapters/chapter-12-lesson.html#team-eval", "page": 309,
    "label": "تقييم فريق العمل"
   }
  },
@@ -683,7 +683,7 @@ const CH12_POOL = [
   "answerIndex": 0,
   "explanation": "<b>المدير الوظيفي</b>.",
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#individual",
+   "url": "chapters/chapter-12-lesson.html#individual", "page": 310,
    "label": "تقييم أداء الأفراد"
   }
  },
@@ -700,7 +700,7 @@ const CH12_POOL = [
   "answerIndex": 0,
   "explanation": "يتشاركوا.",
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#individual",
+   "url": "chapters/chapter-12-lesson.html#individual", "page": 310,
    "label": "تقييم أداء الأفراد"
   }
  },
@@ -717,7 +717,7 @@ const CH12_POOL = [
   "answerIndex": 0,
   "explanation": "<b>مدير المشروع</b>.",
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#individual",
+   "url": "chapters/chapter-12-lesson.html#individual", "page": 310,
    "label": "تقييم أداء الأفراد"
   }
  },
@@ -728,7 +728,7 @@ const CH12_POOL = [
   "answer": true,
   "explanation": "لأنو صعب يكون المدير مدرّب وقاضي بنفس الوقت.",
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#individual",
+   "url": "chapters/chapter-12-lesson.html#individual", "page": 311,
    "label": "تقييم أداء الأفراد"
   }
  }

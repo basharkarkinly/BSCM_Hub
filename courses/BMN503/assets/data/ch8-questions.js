@@ -8,7 +8,7 @@ const CH8_POOL = [
   "explanation": "صحيح.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#qn-8-0",
+   "url": "chapters/chapter-8-lesson.html#qn-8-0", "page": 152,
    "label": "الفصل 8"
   },
   "book": 4
@@ -20,7 +20,7 @@ const CH8_POOL = [
   "explanation": "بالعكس، تلجأ لتقييس المخرجات أو المهارات.",
   "answer": false,
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#coordination",
+   "url": "chapters/chapter-8-lesson.html#coordination", "page": 154,
    "label": "الفصل 8"
   }
  },
@@ -31,7 +31,7 @@ const CH8_POOL = [
   "explanation": "صحيح.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#coordination",
+   "url": "chapters/chapter-8-lesson.html#coordination", "page": 154,
    "label": "الفصل 8"
   }
  },
@@ -42,7 +42,7 @@ const CH8_POOL = [
   "explanation": "صحيح.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#parts",
+   "url": "chapters/chapter-8-lesson.html#parts", "page": 155,
    "label": "الفصل 8"
   }
  },
@@ -59,7 +59,7 @@ const CH8_POOL = [
   ],
   "answerIndex": 3,
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#parts",
+   "url": "chapters/chapter-8-lesson.html#parts", "page": 156,
    "label": "الفصل 8"
   },
   "book": 5
@@ -71,7 +71,7 @@ const CH8_POOL = [
   "explanation": "صحيح.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#coordination",
+   "url": "chapters/chapter-8-lesson.html#coordination", "page": 152,
    "label": "الفصل 8"
   },
   "book": 2
@@ -83,7 +83,7 @@ const CH8_POOL = [
   "explanation": "صحيح، مثال: مطبعة الجامعة.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#parts",
+   "url": "chapters/chapter-8-lesson.html#parts", "page": 156,
    "label": "الفصل 8"
   }
  },
@@ -94,7 +94,7 @@ const CH8_POOL = [
   "explanation": "القمة الاستراتيجية هي القوة الوسيطة، مش الإدارة الوسطى.",
   "answer": false,
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#parts",
+   "url": "chapters/chapter-8-lesson.html#parts", "page": 155,
    "label": "الفصل 8"
   }
  },
@@ -127,7 +127,7 @@ const CH8_POOL = [
   ],
   "answerIndex": 0,
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#coordination",
+   "url": "chapters/chapter-8-lesson.html#coordination", "page": 153,
    "label": "الفصل 8"
   }
  },
@@ -138,7 +138,7 @@ const CH8_POOL = [
   "explanation": "صحيح.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#qn-8-0",
+   "url": "chapters/chapter-8-lesson.html#qn-8-0", "page": 152,
    "label": "آليات التنسيق"
   }
  },
@@ -149,7 +149,7 @@ const CH8_POOL = [
   "explanation": "القمة الاستراتيجية هي القوة الوسيطة بين المنظمة وبيئتها، مش الإدارة الوسطى.",
   "answer": false,
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#parts",
+   "url": "chapters/chapter-8-lesson.html#parts", "page": 155,
    "label": "الأجزاء الأساسية"
   },
   "book": 3
@@ -161,7 +161,7 @@ const CH8_POOL = [
   "explanation": "صحيح.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#coordination",
+   "url": "chapters/chapter-8-lesson.html#coordination", "page": 152,
    "label": "آليات التنسيق"
   }
  },
@@ -177,7 +177,7 @@ const CH8_POOL = [
   ],
   "answerIndex": 2,
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#parts",
+   "url": "chapters/chapter-8-lesson.html#parts", "page": 156,
    "label": "مركز التشغيل"
   }
  },
@@ -193,7 +193,7 @@ const CH8_POOL = [
   ],
   "answerIndex": 0,
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#coordination",
+   "url": "chapters/chapter-8-lesson.html#coordination", "page": 153,
    "label": "آليات التنسيق"
   }
  },
@@ -209,7 +209,7 @@ const CH8_POOL = [
   ],
   "answerIndex": 2,
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#parts",
+   "url": "chapters/chapter-8-lesson.html#parts", "page": 156,
    "label": "الأجزاء الأساسية"
   }
  },
@@ -225,7 +225,7 @@ const CH8_POOL = [
   ],
   "answerIndex": 0,
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#coordination",
+   "url": "chapters/chapter-8-lesson.html#coordination", "page": 152,
    "label": "آليات التنسيق"
   }
  },
@@ -258,7 +258,7 @@ const CH8_POOL = [
   "explanation": "خطأ: بالعكس، فينا نقيّس المخرجات لما تكون نتائج العمل محددة بدقة (متل أبعاد القطعة اللي بيصنعها النجار).",
   "answer": false,
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#coordination",
+   "url": "chapters/chapter-8-lesson.html#coordination", "page": 153,
    "label": "مستويات التقييس"
   },
   "book": 1
@@ -276,7 +276,7 @@ const CH8_POOL = [
   ],
   "answerIndex": 3,
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#parts",
+   "url": "chapters/chapter-8-lesson.html#parts", "page": 155,
    "label": "الخط الوسط"
   },
   "book": 6
@@ -288,7 +288,7 @@ const CH8_POOL = [
   "explanation": "صحيح: الآليات بتشتغل بشكل متسلسل حسب المقرر.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#coordination",
+   "url": "chapters/chapter-8-lesson.html#coordination", "page": 153,
    "label": "العلاقة بين آليات التنسيق"
   }
  },
@@ -299,7 +299,7 @@ const CH8_POOL = [
   "explanation": "خطأ: آلية التنسيق المفضلة بين مدراء القمة الاستراتيجية هي التكيف المتبادل.",
   "answer": false,
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#parts",
+   "url": "chapters/chapter-8-lesson.html#parts", "page": 155,
    "label": "القمة الاستراتيجية"
   }
  }

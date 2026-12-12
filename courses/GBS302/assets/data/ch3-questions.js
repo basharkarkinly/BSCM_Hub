@@ -8,7 +8,7 @@ const CH3_POOL = [
   "answer": true,
   "explanation": "صح ✔️",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#intro",
+   "url": "chapters/chapter-3-lesson.html#intro", "page": 46,
    "label": "شو الجديد بويندوز 10"
   }
  },
@@ -19,7 +19,7 @@ const CH3_POOL = [
   "answer": true,
   "explanation": "صح ✔️ — وما فيه فأرة، فبدو خبرة عالية من المستخدم.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#qn-3-1",
+   "url": "chapters/chapter-3-lesson.html#qn-3-1", "page": 47,
    "label": "شو الجديد بويندوز 10"
   }
  },
@@ -30,7 +30,7 @@ const CH3_POOL = [
   "answer": true,
   "explanation": "صح ✔️ — Multitasking.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#intro",
+   "url": "chapters/chapter-3-lesson.html#intro", "page": 47,
    "label": "شو الجديد بويندوز 10"
   }
  },
@@ -41,7 +41,7 @@ const CH3_POOL = [
   "answer": true,
   "explanation": "صح ✔️ — كلاسيكية متل Windows 7 + تصميم Metro/Modern UI متل Windows 8.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#intro",
+   "url": "chapters/chapter-3-lesson.html#intro", "page": 47,
    "label": "شو الجديد بويندوز 10"
   }
  },
@@ -52,7 +52,7 @@ const CH3_POOL = [
   "answer": false,
   "explanation": "خطأ — خلال <b>آخر ثلاثين يوماً</b>، وكمان بيسمح بإنشاء أكتر من سطح مكتب.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#intro",
+   "url": "chapters/chapter-3-lesson.html#intro", "page": 47,
    "label": "شو الجديد بويندوز 10"
   }
  },
@@ -69,7 +69,7 @@ const CH3_POOL = [
   "answerIndex": 1,
   "explanation": "كورتانا Cortana.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#intro",
+   "url": "chapters/chapter-3-lesson.html#intro", "page": 47,
    "label": "شو الجديد بويندوز 10"
   }
  },
@@ -80,7 +80,7 @@ const CH3_POOL = [
   "answer": true,
   "explanation": "صح ✔️",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#intro",
+   "url": "chapters/chapter-3-lesson.html#intro", "page": 47,
    "label": "شو الجديد بويندوز 10"
   }
  },
@@ -97,7 +97,7 @@ const CH3_POOL = [
   "answerIndex": 0,
   "explanation": "Edge بيقدر يعرض النص بس لقراءة أسهل.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#intro",
+   "url": "chapters/chapter-3-lesson.html#intro", "page": 47,
    "label": "شو الجديد بويندوز 10"
   }
  },
@@ -112,7 +112,7 @@ const CH3_POOL = [
   ],
   "explanation": "شريط المهام Taskbar.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#desktop",
+   "url": "chapters/chapter-3-lesson.html#desktop", "page": 48,
    "label": "سطح المكتب واستخدامات الفأرة"
   }
  },
@@ -129,7 +129,7 @@ const CH3_POOL = [
   "answerIndex": 2,
   "explanation": "النقر المزدوج Double Click.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#desktop",
+   "url": "chapters/chapter-3-lesson.html#desktop", "page": 49,
    "label": "سطح المكتب واستخدامات الفأرة"
   }
  },
@@ -146,7 +146,7 @@ const CH3_POOL = [
   "answerIndex": 1,
   "explanation": "السحب والإفلات لتحريك العناصر. (والنقر بالزر الأيمن لإظهار لائحة الأوامر السريعة.)",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#desktop",
+   "url": "chapters/chapter-3-lesson.html#desktop", "page": 49,
    "label": "سطح المكتب واستخدامات الفأرة"
   }
  },
@@ -157,7 +157,7 @@ const CH3_POOL = [
   "answer": true,
   "explanation": "صح ✔️",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#desktop",
+   "url": "chapters/chapter-3-lesson.html#desktop", "page": 55,
    "label": "سطح المكتب واستخدامات الفأرة"
   }
  },
@@ -168,7 +168,7 @@ const CH3_POOL = [
   "answer": false,
   "explanation": "خطأ — هاد <b>مربع البحث Search Box</b>. منطقة الإعلام فيها اختصارات لبرامج ومعلومات عن حالة الحاسوب.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#desktop",
+   "url": "chapters/chapter-3-lesson.html#desktop", "page": 48,
    "label": "سطح المكتب واستخدامات الفأرة"
   }
  },
@@ -179,7 +179,7 @@ const CH3_POOL = [
   "answer": false,
   "explanation": "خطأ — السبات Hibernate بينتهي بالضغط على <b>زر الطاقة</b>. أما <b>السكون</b> Sleep فبينتهي بأي زر بلوحة المفاتيح أو بتحريك الفأرة.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#power",
+   "url": "chapters/chapter-3-lesson.html#power", "page": 49,
    "label": "خيارات التشغيل"
   }
  },
@@ -195,7 +195,7 @@ const CH3_POOL = [
   "answerIndex": 1,
   "explanation": "السكون بيحافظ على جلسة العمل لتوفير الطاقة. إعادة التشغيل وتسجيل الخروج بينهوا الجلسة.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#power",
+   "url": "chapters/chapter-3-lesson.html#power", "page": 49,
    "label": "خيارات التشغيل"
   }
  },
@@ -212,7 +212,7 @@ const CH3_POOL = [
   "answerIndex": 1,
   "explanation": "السبات Hibernate.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#power",
+   "url": "chapters/chapter-3-lesson.html#power", "page": 49,
    "label": "خيارات التشغيل"
   }
  },
@@ -229,7 +229,7 @@ const CH3_POOL = [
   "answerIndex": 1,
   "explanation": "تسجيل الخروج Sign out.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#power",
+   "url": "chapters/chapter-3-lesson.html#power", "page": 50,
    "label": "خيارات التشغيل"
   }
  },
@@ -240,7 +240,7 @@ const CH3_POOL = [
   "answer": true,
   "explanation": "صح ✔️",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#power",
+   "url": "chapters/chapter-3-lesson.html#power", "page": 50,
    "label": "خيارات التشغيل"
   }
  },
@@ -256,7 +256,7 @@ const CH3_POOL = [
   ],
   "explanation": "Administrator كاملة، Standard محدودة.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#power",
+   "url": "chapters/chapter-3-lesson.html#power", "page": 50,
    "label": "خيارات التشغيل"
   }
  },
@@ -272,7 +272,7 @@ const CH3_POOL = [
   "answerIndex": 3,
   "explanation": "الأيقونات الأساسية: This PC، ملفات المستخدم، الشبكة، سلة المحذوفات، لوحة التحكم.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#icons",
+   "url": "chapters/chapter-3-lesson.html#icons", "page": 51,
    "label": "العمل مع الأيقونات"
   }
  },
@@ -287,7 +287,7 @@ const CH3_POOL = [
   "answerIndex": 1,
   "explanation": "Ctrl للمتباعدة، و Shift للمتجاورة.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#icons",
+   "url": "chapters/chapter-3-lesson.html#icons", "page": 52,
    "label": "العمل مع الأيقونات"
   }
  },
@@ -298,7 +298,7 @@ const CH3_POOL = [
   "answer": false,
   "explanation": "خطأ — <b>لازم</b> تلغي خاصية الترتيب التلقائي Auto arrange icons من View أولاً.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#icons",
+   "url": "chapters/chapter-3-lesson.html#icons", "page": 53,
    "label": "العمل مع الأيقونات"
   }
  },
@@ -309,7 +309,7 @@ const CH3_POOL = [
   "answer": true,
   "explanation": "صح ✔️",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#icons",
+   "url": "chapters/chapter-3-lesson.html#icons", "page": 54,
    "label": "العمل مع الأيقونات"
   }
  },
@@ -320,7 +320,7 @@ const CH3_POOL = [
   "answer": false,
   "explanation": "خطأ — للمتجاورة منستخدم <b>Shift</b>. الـCtrl للمتباعدة.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#icons",
+   "url": "chapters/chapter-3-lesson.html#icons", "page": 52,
    "label": "العمل مع الأيقونات"
   }
  },
@@ -337,7 +337,7 @@ const CH3_POOL = [
   "answerIndex": 1,
   "explanation": "إرسال إلى Send To ← إنشاء اختصار على سطح المكتب.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#icons",
+   "url": "chapters/chapter-3-lesson.html#icons", "page": 54,
    "label": "العمل مع الأيقونات"
   }
  },
@@ -348,7 +348,7 @@ const CH3_POOL = [
   "answer": true,
   "explanation": "صح ✔️ — أو النقر المزدوج، أو الزر الأيمن ثم Open، أو Open من قائمة Home.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#icons",
+   "url": "chapters/chapter-3-lesson.html#icons", "page": 53,
    "label": "العمل مع الأيقونات"
   }
  },
@@ -359,7 +359,7 @@ const CH3_POOL = [
   "answer": false,
   "explanation": "خطأ — عند <b>أحد زوايا النافذة</b>. الحد الأعلى أو الأسفل بيغيّر الحجم عمودياً بس.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#windows",
+   "url": "chapters/chapter-3-lesson.html#windows", "page": 56,
    "label": "استخدام النوافذ"
   }
  },
@@ -370,7 +370,7 @@ const CH3_POOL = [
   "answer": false,
   "explanation": "خطأ — فيه <b>تلات</b> أزرار: الإغلاق والتصغير والتكبير.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#windows",
+   "url": "chapters/chapter-3-lesson.html#windows", "page": 54,
    "label": "استخدام النوافذ"
   }
  },
@@ -386,7 +386,7 @@ const CH3_POOL = [
   "answerIndex": 2,
   "explanation": "شريط العنوان فيه الإغلاق والتصغير والتكبير.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#windows",
+   "url": "chapters/chapter-3-lesson.html#windows", "page": 54,
    "label": "استخدام النوافذ"
   }
  },
@@ -403,7 +403,7 @@ const CH3_POOL = [
   "answerIndex": 3,
   "explanation": "زر يمين على شريط المهام: Cascade / Stacked / Side by side.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#windows",
+   "url": "chapters/chapter-3-lesson.html#windows", "page": 57,
    "label": "استخدام النوافذ"
   }
  },
@@ -420,7 +420,7 @@ const CH3_POOL = [
   "answerIndex": 1,
   "explanation": "جزء التنقل.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#windows",
+   "url": "chapters/chapter-3-lesson.html#windows", "page": 55,
    "label": "استخدام النوافذ"
   }
  },
@@ -431,7 +431,7 @@ const CH3_POOL = [
   "answer": false,
   "explanation": "خطأ — منحط المؤشر بمكان فارغ من <b>شريط العنوان</b>.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#windows",
+   "url": "chapters/chapter-3-lesson.html#windows", "page": 55,
    "label": "استخدام النوافذ"
   }
  },
@@ -448,7 +448,7 @@ const CH3_POOL = [
   "answerIndex": 1,
   "explanation": "Task Manager ← نحدد التطبيق ← End Task.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#windows",
+   "url": "chapters/chapter-3-lesson.html#windows", "page": 57,
    "label": "استخدام النوافذ"
   }
  },
@@ -465,7 +465,7 @@ const CH3_POOL = [
   "answerIndex": 0,
   "explanation": "Programs and Features ← Uninstall.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#control",
+   "url": "chapters/chapter-3-lesson.html#control", "page": 60,
    "label": "لوحة التحكم وإدارة الطباعة"
   }
  },
@@ -476,7 +476,7 @@ const CH3_POOL = [
   "answer": true,
   "explanation": "صح ✔️",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#control",
+   "url": "chapters/chapter-3-lesson.html#control", "page": 58,
    "label": "لوحة التحكم وإدارة الطباعة"
   }
  },
@@ -493,7 +493,7 @@ const CH3_POOL = [
   "answerIndex": 1,
   "explanation": "Set as Default Printer من Devices and Printers.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#control",
+   "url": "chapters/chapter-3-lesson.html#control", "page": 62,
    "label": "لوحة التحكم وإدارة الطباعة"
   }
  },
@@ -504,7 +504,7 @@ const CH3_POOL = [
   "answer": false,
   "explanation": "خطأ — Resume بيكمّل <b>من النقطة اللي وقف عندها</b>. إعادة الطباعة من البداية هي <b>Restart</b>.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#control",
+   "url": "chapters/chapter-3-lesson.html#control", "page": 63,
    "label": "لوحة التحكم وإدارة الطباعة"
   }
  },
@@ -520,7 +520,7 @@ const CH3_POOL = [
   ],
   "explanation": "Cancel = إلغاء مهام الطباعة.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#control",
+   "url": "chapters/chapter-3-lesson.html#control", "page": 63,
    "label": "لوحة التحكم وإدارة الطباعة"
   }
  },
@@ -531,7 +531,7 @@ const CH3_POOL = [
   "answer": true,
   "explanation": "صح ✔️",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#shortcuts",
+   "url": "chapters/chapter-3-lesson.html#shortcuts", "page": 64,
    "label": "أهم اختصارات ويندوز 10"
   }
  },
@@ -542,7 +542,7 @@ const CH3_POOL = [
   "answer": false,
   "explanation": "خطأ — <b>Alt + F4</b>.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#shortcuts",
+   "url": "chapters/chapter-3-lesson.html#shortcuts", "page": 64,
    "label": "أهم اختصارات ويندوز 10"
   }
  },
@@ -558,7 +558,7 @@ const CH3_POOL = [
   "answerIndex": 1,
   "explanation": "Ctrl + Shift + Esc.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#shortcuts",
+   "url": "chapters/chapter-3-lesson.html#shortcuts", "page": 64,
    "label": "أهم اختصارات ويندوز 10"
   }
  },
@@ -574,7 +574,7 @@ const CH3_POOL = [
   "answerIndex": 2,
   "explanation": "X قص، C نسخ، V لصق.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#shortcuts",
+   "url": "chapters/chapter-3-lesson.html#shortcuts", "page": 64,
    "label": "أهم اختصارات ويندوز 10"
   }
  },
@@ -590,7 +590,7 @@ const CH3_POOL = [
   "answerIndex": 1,
   "explanation": "Ctrl + S = Save.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#shortcuts",
+   "url": "chapters/chapter-3-lesson.html#shortcuts", "page": 64,
    "label": "أهم اختصارات ويندوز 10"
   }
  },
@@ -606,7 +606,7 @@ const CH3_POOL = [
   "answerIndex": 2,
   "explanation": "N = New. (O = Open لفتح ملف موجود.)",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#shortcuts",
+   "url": "chapters/chapter-3-lesson.html#shortcuts", "page": 53,
    "label": "أهم اختصارات ويندوز 10"
   }
  },
@@ -622,7 +622,7 @@ const CH3_POOL = [
   "answerIndex": 0,
   "explanation": "Left يسار، و Right يمين.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#shortcuts",
+   "url": "chapters/chapter-3-lesson.html#shortcuts", "page": 65,
    "label": "أهم اختصارات ويندوز 10"
   }
  },
@@ -639,7 +639,7 @@ const CH3_POOL = [
   "answerIndex": 3,
   "explanation": "حسب جدول اختصارات المقرر: Alt + PrtSc للنافذة النشطة بس. (النماذج المحلولة كاتبة Ctrl + PrtSc وهاد مو موجود بالمقرر.)",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#shortcuts",
+   "url": "chapters/chapter-3-lesson.html#shortcuts", "page": 64,
    "label": "أهم اختصارات ويندوز 10"
   }
  },
@@ -656,7 +656,7 @@ const CH3_POOL = [
   "answerIndex": 1,
   "explanation": "L = Lock. D سطح المكتب، E متصفح الملفات، I الإعدادات.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#shortcuts",
+   "url": "chapters/chapter-3-lesson.html#shortcuts", "page": 65,
    "label": "أهم اختصارات ويندوز 10"
   }
  },
@@ -673,7 +673,7 @@ const CH3_POOL = [
   "answerIndex": 1,
   "explanation": "Alt + Enter = Properties.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#shortcuts",
+   "url": "chapters/chapter-3-lesson.html#shortcuts", "page": 64,
    "label": "أهم اختصارات ويندوز 10"
   }
  },
@@ -687,7 +687,7 @@ const CH3_POOL = [
   ],
   "explanation": "Win + D.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#shortcuts",
+   "url": "chapters/chapter-3-lesson.html#shortcuts", "page": 65,
    "label": "أهم اختصارات ويندوز 10"
   }
  },
@@ -698,7 +698,7 @@ const CH3_POOL = [
   "answer": false,
   "explanation": "خطأ — Ctrl + Esc بيفتح <b>قائمة ابدأ</b>. مدير المهام Ctrl + Shift + Esc.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#shortcuts",
+   "url": "chapters/chapter-3-lesson.html#shortcuts", "page": 64,
    "label": "أهم اختصارات ويندوز 10"
   }
  },
@@ -708,7 +708,7 @@ const CH3_POOL = [
   "explanation": "خطأ: السكون بيحافظ على جلسة العمل وبيخفّض استهلاك الطاقة.",
   "answer": false,
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#power",
+   "url": "chapters/chapter-3-lesson.html#power", "page": 49,
    "label": "خيارات الطاقة"
   }
  },
@@ -718,7 +718,7 @@ const CH3_POOL = [
   "explanation": "صح: من أيقونات سطح المكتب الأساسية: هذا الحاسوب، ملفات المستخدم، الشبكة، سلة المحذوفات، لوحة التحكم.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#icons",
+   "url": "chapters/chapter-3-lesson.html#icons", "page": 51,
    "label": "الأيقونات"
   }
  },
@@ -728,7 +728,7 @@ const CH3_POOL = [
   "explanation": "خطأ: الاختصار مجرد رابط، وحذفه ما بيحذف العنصر الأصلي.",
   "answer": false,
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#icons",
+   "url": "chapters/chapter-3-lesson.html#icons", "page": 53,
    "label": "الأيقونات"
   }
  },
@@ -738,7 +738,7 @@ const CH3_POOL = [
   "explanation": "صح: Alt + Tab للتبديل بين النوافذ المفتوحة.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#shortcuts",
+   "url": "chapters/chapter-3-lesson.html#shortcuts", "page": 56,
    "label": "اختصارات ويندوز"
   }
  },
@@ -748,7 +748,7 @@ const CH3_POOL = [
   "explanation": "صح: لوحة التحكم مخصصة لتغيير إعدادات النظام.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#control",
+   "url": "chapters/chapter-3-lesson.html#control", "page": 57,
    "label": "لوحة التحكم"
   }
  },
@@ -758,7 +758,7 @@ const CH3_POOL = [
   "explanation": "صح: النقر المزدوج على أيقونة الطابعة بمنطقة الإعلام بيفتح قائمة مهام الطباعة.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#control",
+   "url": "chapters/chapter-3-lesson.html#control", "page": 62,
    "label": "لوحة التحكم وإدارة الطباعة"
   }
  },
@@ -768,7 +768,7 @@ const CH3_POOL = [
   "explanation": "خطأ: الإغلاق بـ Alt + F4.",
   "answer": false,
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#shortcuts",
+   "url": "chapters/chapter-3-lesson.html#shortcuts", "page": 68,
    "label": "اختصارات ويندوز"
   }
  },
@@ -784,7 +784,7 @@ const CH3_POOL = [
   ],
   "answerIndex": 2,
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#power",
+   "url": "chapters/chapter-3-lesson.html#power", "page": 49,
    "label": "خيارات الطاقة"
   }
  }

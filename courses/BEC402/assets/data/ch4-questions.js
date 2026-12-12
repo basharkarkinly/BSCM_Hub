@@ -13,7 +13,7 @@ const CH4_POOL = [
   "answerIndex": 3,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#axioms",
+   "url": "chapters/chapter-4-lesson.html#axioms", "page": 83,
    "label": "مسلّمات التفضيلات ومنحنى السواء"
   }
  },
@@ -30,7 +30,7 @@ const CH4_POOL = [
   "answerIndex": 1,
   "explanation": "حسب مفتاح الكتاب: بالسوق التضحية الفعلية بتتحدد بنسبة الأسعار؛ أما MRS فهو استعداد المستهلك الداخلي.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#feasible",
+   "url": "chapters/chapter-4-lesson.html#feasible", "page": 101,
    "label": "المجموعة المجدية وخط الميزانية"
   }
  },
@@ -47,7 +47,7 @@ const CH4_POOL = [
   "answerIndex": 2,
   "explanation": "سيّان.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#axioms",
+   "url": "chapters/chapter-4-lesson.html#axioms", "page": 101,
    "label": "مسلّمات التفضيلات ومنحنى السواء"
   }
  },
@@ -64,7 +64,7 @@ const CH4_POOL = [
   "answerIndex": 1,
   "explanation": "4×3 + 2×2 = 16، و4×2 + 2×4 = 16.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#monotonic",
+   "url": "chapters/chapter-4-lesson.html#monotonic", "page": 101,
    "label": "التحويلات الرتيبة الموجبة"
   }
  },
@@ -81,7 +81,7 @@ const CH4_POOL = [
   "answerIndex": 2,
   "explanation": "MUx/MUy = 4/2 = 2 ثابت.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#mrs",
+   "url": "chapters/chapter-4-lesson.html#mrs", "page": 102,
    "label": "المعدل الحدي للإبدال والمنافع الحدية"
   }
  },
@@ -98,7 +98,7 @@ const CH4_POOL = [
   "answerIndex": 0,
   "explanation": "MRS = y/x = 2/5 = 0.4.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#mrs",
+   "url": "chapters/chapter-4-lesson.html#mrs", "page": 104,
    "label": "المعدل الحدي للإبدال والمنافع الحدية"
   }
  },
@@ -115,7 +115,7 @@ const CH4_POOL = [
   "answerIndex": 3,
   "explanation": "كلها تحويلات رتيبة موجبة.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#monotonic",
+   "url": "chapters/chapter-4-lesson.html#monotonic", "page": 91,
    "label": "التحويلات الرتيبة الموجبة"
   }
  },
@@ -132,7 +132,7 @@ const CH4_POOL = [
   "answerIndex": 3,
   "explanation": "U = (x + y)² ← تحويل رتيب لـ x + y ← خطوط مستقيمة.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#monotonic",
+   "url": "chapters/chapter-4-lesson.html#monotonic", "page": 91,
    "label": "التحويلات الرتيبة الموجبة"
   }
  },
@@ -149,7 +149,7 @@ const CH4_POOL = [
   "answerIndex": 3,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#monotonic",
+   "url": "chapters/chapter-4-lesson.html#monotonic", "page": 102,
    "label": "التحويلات الرتيبة الموجبة"
   }
  },
@@ -166,7 +166,7 @@ const CH4_POOL = [
   "answerIndex": 0,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#non-satiation",
+   "url": "chapters/chapter-4-lesson.html#non-satiation", "page": 103,
    "label": "عدم الإشباع الكامل وتناقص MRS"
   }
  },
@@ -183,7 +183,7 @@ const CH4_POOL = [
   "answerIndex": 2,
   "explanation": "min(3، 6) = 3 = min(4، 3).",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#monotonic",
+   "url": "chapters/chapter-4-lesson.html#monotonic", "page": 103,
    "label": "التحويلات الرتيبة الموجبة"
   }
  },
@@ -200,7 +200,7 @@ const CH4_POOL = [
   "answerIndex": 3,
   "explanation": "زيادة y بتنقّص المنفعة.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#non-satiation",
+   "url": "chapters/chapter-4-lesson.html#non-satiation", "page": 103,
    "label": "عدم الإشباع الكامل وتناقص MRS"
   }
  },
@@ -217,7 +217,7 @@ const CH4_POOL = [
   "answerIndex": 3,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#feasible",
+   "url": "chapters/chapter-4-lesson.html#feasible", "page": 103,
    "label": "المجموعة المجدية وخط الميزانية"
   }
  },
@@ -234,7 +234,7 @@ const CH4_POOL = [
   "answerIndex": 1,
   "explanation": "MRS = 2 أقل من Px/Py = 4.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#maximization",
+   "url": "chapters/chapter-4-lesson.html#maximization", "page": 104,
    "label": "تعظيم المنفعة والتوازن"
   }
  },
@@ -251,7 +251,7 @@ const CH4_POOL = [
   "answerIndex": 3,
   "explanation": "2 ÷ 10.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#mrs",
+   "url": "chapters/chapter-4-lesson.html#mrs", "page": 104,
    "label": "المعدل الحدي للإبدال والمنافع الحدية"
   }
  },
@@ -268,7 +268,7 @@ const CH4_POOL = [
   "answerIndex": 2,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#non-satiation",
+   "url": "chapters/chapter-4-lesson.html#non-satiation", "page": 104,
    "label": "عدم الإشباع الكامل وتناقص MRS"
   }
  },
@@ -285,7 +285,7 @@ const CH4_POOL = [
   "answerIndex": 2,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#feasible",
+   "url": "chapters/chapter-4-lesson.html#feasible", "page": 104,
    "label": "المجموعة المجدية وخط الميزانية"
   }
  },
@@ -302,7 +302,7 @@ const CH4_POOL = [
   "answerIndex": 1,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#feasible",
+   "url": "chapters/chapter-4-lesson.html#feasible", "page": 105,
    "label": "المجموعة المجدية وخط الميزانية"
   }
  },
@@ -319,7 +319,7 @@ const CH4_POOL = [
   "answerIndex": 3,
   "explanation": "القاطع الأفقي M/Px بيبعد، والعمودي ثابت.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#feasible",
+   "url": "chapters/chapter-4-lesson.html#feasible", "page": 105,
    "label": "المجموعة المجدية وخط الميزانية"
   }
  },
@@ -336,7 +336,7 @@ const CH4_POOL = [
   "answerIndex": 0,
   "explanation": "حسب مفتاح الكتاب: MRS ثابت (بدائل تامة) ← حل زاوية بسلعة وحدة.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#maximization",
+   "url": "chapters/chapter-4-lesson.html#maximization", "page": 105,
    "label": "تعظيم المنفعة والتوازن"
   }
  },
@@ -353,7 +353,7 @@ const CH4_POOL = [
   "answerIndex": 1,
   "explanation": "تماس <b>أعلى</b> منحنى سواء ممكن مع خط الميزانية.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#maximization",
+   "url": "chapters/chapter-4-lesson.html#maximization", "page": 95,
    "label": "تعظيم المنفعة والتوازن"
   }
  },
@@ -370,7 +370,7 @@ const CH4_POOL = [
   "answerIndex": 0,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#non-satiation",
+   "url": "chapters/chapter-4-lesson.html#non-satiation", "page": 87,
    "label": "عدم الإشباع الكامل وتناقص MRS"
   }
  },
@@ -387,7 +387,7 @@ const CH4_POOL = [
   "answerIndex": 0,
   "explanation": "|dy/dx| على نفس منحنى السواء.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#non-satiation",
+   "url": "chapters/chapter-4-lesson.html#non-satiation", "page": 89,
    "label": "عدم الإشباع الكامل وتناقص MRS"
   }
  },
@@ -404,7 +404,7 @@ const CH4_POOL = [
   "answerIndex": 0,
   "explanation": "300 + 200 = 500.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#feasible",
+   "url": "chapters/chapter-4-lesson.html#feasible", "page": 93,
    "label": "المجموعة المجدية وخط الميزانية"
   }
  },
@@ -421,7 +421,7 @@ const CH4_POOL = [
   "answerIndex": 1,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#feasible",
+   "url": "chapters/chapter-4-lesson.html#feasible", "page": 104,
    "label": "المجموعة المجدية وخط الميزانية"
   }
  },
@@ -438,7 +438,7 @@ const CH4_POOL = [
   "answerIndex": 2,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#feasible",
+   "url": "chapters/chapter-4-lesson.html#feasible", "page": 104,
    "label": "المجموعة المجدية وخط الميزانية"
   }
  },
@@ -455,7 +455,7 @@ const CH4_POOL = [
   "answerIndex": 3,
   "explanation": "كل الحالات ما بتغيّر الأسعار النسبية فبيصير انزياح متوازي (لجوّا أو لبرّا).",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#feasible",
+   "url": "chapters/chapter-4-lesson.html#feasible", "page": 104,
    "label": "المجموعة المجدية وخط الميزانية"
   }
  },
@@ -472,7 +472,7 @@ const CH4_POOL = [
   "answerIndex": 3,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#maximization",
+   "url": "chapters/chapter-4-lesson.html#maximization", "page": 108,
    "label": "تعظيم المنفعة والتوازن"
   }
  },
@@ -523,7 +523,7 @@ const CH4_POOL = [
   "answerIndex": 3,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#maximization",
+   "url": "chapters/chapter-4-lesson.html#maximization", "page": 96,
    "label": "تعظيم المنفعة والتوازن"
   }
  },
@@ -540,7 +540,7 @@ const CH4_POOL = [
   "answerIndex": 1,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#feasible",
+   "url": "chapters/chapter-4-lesson.html#feasible", "page": 104,
    "label": "المجموعة المجدية وخط الميزانية"
   }
  },
@@ -557,7 +557,7 @@ const CH4_POOL = [
   "answerIndex": 0,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#feasible",
+   "url": "chapters/chapter-4-lesson.html#feasible", "page": 104,
    "label": "المجموعة المجدية وخط الميزانية"
   }
  },
@@ -574,7 +574,7 @@ const CH4_POOL = [
   "answerIndex": 0,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#non-satiation",
+   "url": "chapters/chapter-4-lesson.html#non-satiation", "page": 86,
    "label": "عدم الإشباع الكامل وتناقص MRS"
   }
  },
@@ -591,7 +591,7 @@ const CH4_POOL = [
   "answerIndex": 0,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#axioms",
+   "url": "chapters/chapter-4-lesson.html#axioms", "page": 83,
    "label": "مسلّمات التفضيلات ومنحنى السواء"
   }
  },
@@ -608,7 +608,7 @@ const CH4_POOL = [
   "answerIndex": 0,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#axioms",
+   "url": "chapters/chapter-4-lesson.html#axioms", "page": 83,
    "label": "مسلّمات التفضيلات ومنحنى السواء"
   }
  },
@@ -619,7 +619,7 @@ const CH4_POOL = [
   "answer": true,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#feasible",
+   "url": "chapters/chapter-4-lesson.html#feasible", "page": 93,
    "label": "المجموعة المجدية وخط الميزانية"
   }
  },
@@ -630,7 +630,7 @@ const CH4_POOL = [
   "answer": false,
   "explanation": "عدم الإشباع الكامل بيستبعد المنحنيات الدائرية.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#non-satiation",
+   "url": "chapters/chapter-4-lesson.html#non-satiation", "page": 86,
    "label": "عدم الإشباع الكامل وتناقص MRS"
   }
  },
@@ -641,7 +641,7 @@ const CH4_POOL = [
   "answer": false,
   "explanation": "هي <b>محدّبة إزاء الأصل</b> (مقعّرة نحو الأعلى).",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#non-satiation",
+   "url": "chapters/chapter-4-lesson.html#non-satiation", "page": 87,
    "label": "عدم الإشباع الكامل وتناقص MRS"
   }
  },
@@ -652,7 +652,7 @@ const CH4_POOL = [
   "answer": false,
   "explanation": "بيتقاس بالكمية اللي بتنقص من سلعة مقابل الكمية اللي بتزيد من التانية؛ وبيساوي نسبة الأسعار <b>بس عند التوازن</b>.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#mrs",
+   "url": "chapters/chapter-4-lesson.html#mrs", "page": 104,
    "label": "المعدل الحدي للإبدال والمنافع الحدية"
   }
  },
@@ -663,7 +663,7 @@ const CH4_POOL = [
   "answer": false,
   "explanation": "تحدّبو بيعكس <b>تناقص</b> المعدل الحدي للإبدال.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#non-satiation",
+   "url": "chapters/chapter-4-lesson.html#non-satiation", "page": 87,
    "label": "عدم الإشباع الكامل وتناقص MRS"
   }
  },
@@ -674,7 +674,7 @@ const CH4_POOL = [
   "answer": true,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#axioms",
+   "url": "chapters/chapter-4-lesson.html#axioms", "page": 83,
    "label": "مسلّمات التفضيلات ومنحنى السواء"
   }
  },
@@ -696,7 +696,7 @@ const CH4_POOL = [
   "answer": true,
   "explanation": "منفعة ترتيبية.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#intro",
+   "url": "chapters/chapter-4-lesson.html#intro", "page": 81,
    "label": "تمهيد: المنفعة الترتيبية"
   }
  },
@@ -707,7 +707,7 @@ const CH4_POOL = [
   "answer": true,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#axioms",
+   "url": "chapters/chapter-4-lesson.html#axioms", "page": 79,
    "label": "مسلّمات التفضيلات ومنحنى السواء"
   }
  },
@@ -718,7 +718,7 @@ const CH4_POOL = [
   "answer": false,
   "explanation": "مو ضروريتين للتمثيل، بس ضروريتين للتحليل الرياضي والتعظيم المقيّد.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#axioms",
+   "url": "chapters/chapter-4-lesson.html#axioms", "page": 86,
    "label": "مسلّمات التفضيلات ومنحنى السواء"
   }
  },
@@ -735,7 +735,7 @@ const CH4_POOL = [
   "answerIndex": 0,
   "explanation": "−dy/dx على نفس المنحنى.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#non-satiation",
+   "url": "chapters/chapter-4-lesson.html#non-satiation", "page": 87,
    "label": "عدم الإشباع الكامل وتناقص MRS"
   }
  },
@@ -746,7 +746,7 @@ const CH4_POOL = [
   "answer": true,
   "explanation": "MRSyx = MUx/MUy.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#mrs",
+   "url": "chapters/chapter-4-lesson.html#mrs", "page": 89,
    "label": "المعدل الحدي للإبدال والمنافع الحدية"
   }
  },
@@ -757,7 +757,7 @@ const CH4_POOL = [
   "answer": true,
   "explanation": "تحويل رتيب موجب.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#monotonic",
+   "url": "chapters/chapter-4-lesson.html#monotonic", "page": 91,
    "label": "التحويلات الرتيبة الموجبة"
   }
  },
@@ -768,7 +768,7 @@ const CH4_POOL = [
   "answer": false,
   "explanation": "بيعكس الترتيب فما بيعتبر تحويل رتيب موجب.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#monotonic",
+   "url": "chapters/chapter-4-lesson.html#monotonic", "page": 91,
    "label": "التحويلات الرتيبة الموجبة"
   }
  },
@@ -779,7 +779,7 @@ const CH4_POOL = [
   "answer": false,
   "explanation": "<b>غير وحيد</b>؛ وحيد بس لتحويل رتيب موجب.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#monotonic",
+   "url": "chapters/chapter-4-lesson.html#monotonic", "page": 91,
    "label": "التحويلات الرتيبة الموجبة"
   }
  },
@@ -796,7 +796,7 @@ const CH4_POOL = [
   "answerIndex": 0,
   "explanation": "80 ألف أكتر من الميزانية.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#feasible",
+   "url": "chapters/chapter-4-lesson.html#feasible", "page": 93,
    "label": "المجموعة المجدية وخط الميزانية"
   }
  },
@@ -813,7 +813,7 @@ const CH4_POOL = [
   "answerIndex": 0,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#feasible",
+   "url": "chapters/chapter-4-lesson.html#feasible", "page": 94,
    "label": "المجموعة المجدية وخط الميزانية"
   }
  },
@@ -830,7 +830,7 @@ const CH4_POOL = [
   "answerIndex": 0,
   "explanation": "والمنفعة 125.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#lagrange",
+   "url": "chapters/chapter-4-lesson.html#lagrange", "page": 100,
    "label": "التعظيم المقيّد (لاغرانج)"
   }
  },
@@ -841,7 +841,7 @@ const CH4_POOL = [
   "answer": true,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#maximization",
+   "url": "chapters/chapter-4-lesson.html#maximization", "page": 96,
    "label": "تعظيم المنفعة والتوازن"
   }
  }

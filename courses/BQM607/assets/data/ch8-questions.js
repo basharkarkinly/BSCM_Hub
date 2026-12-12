@@ -13,7 +13,7 @@ const CH8_POOL = [
   "answerIndex": 3,
   "explanation": "<b>الموازنة Budget</b>.",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#budget",
+   "url": "chapters/chapter-8-lesson.html#budget", "page": 218,
    "label": "إعداد الموازنة"
   }
  },
@@ -30,7 +30,7 @@ const CH8_POOL = [
   "answerIndex": 0,
   "explanation": "<b>منحني S</b>.",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#budget",
+   "url": "chapters/chapter-8-lesson.html#budget", "page": 206,
    "label": "إعداد الموازنة"
   }
  },
@@ -47,7 +47,7 @@ const CH8_POOL = [
   "answerIndex": 2,
   "explanation": "الطرق: إلكتروني، يدوي، تفتيش بالموقع، مقابلات، اجتماعات. <b>الاستبيانات مع ممثلي الزبون</b> مو منها.",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#monitoring",
+   "url": "chapters/chapter-8-lesson.html#monitoring", "page": 208,
    "label": "عملية المراقبة والضبط"
   }
  },
@@ -64,7 +64,7 @@ const CH8_POOL = [
   "answerIndex": 1,
   "explanation": "العقوبات مو من أهداف التحليل.",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#variances",
+   "url": "chapters/chapter-8-lesson.html#variances", "page": 218,
    "label": "الانحرافات والتقارير والإجراءات"
   }
  },
@@ -81,7 +81,7 @@ const CH8_POOL = [
   "answerIndex": 1,
   "explanation": "القيمة المكتسبة = <b>BCWP</b>.",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#eva-variables",
+   "url": "chapters/chapter-8-lesson.html#eva-variables", "page": 213,
    "label": "متحولات القيمة المكتسبة"
   }
  },
@@ -98,7 +98,7 @@ const CH8_POOL = [
   "answerIndex": 2,
   "explanation": "SV = 12 − 10 = <b>+2</b> (SPI = 1.2) ← <b>مسبّق</b>.",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#indices",
+   "url": "chapters/chapter-8-lesson.html#indices", "page": 219,
    "label": "الانحرافات ومؤشرات الأداء"
   }
  },
@@ -115,7 +115,7 @@ const CH8_POOL = [
   "answerIndex": 1,
   "explanation": "CV = 12 − 14 = <b>−2</b> (CPI ≈ 0.86) ← <b>أكتر من الموازنة</b>.",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#indices",
+   "url": "chapters/chapter-8-lesson.html#indices", "page": 219,
    "label": "الانحرافات ومؤشرات الأداء"
   }
  },
@@ -132,7 +132,7 @@ const CH8_POOL = [
   "answerIndex": 1,
   "explanation": "SPI = 12 ÷ 10 = 1.2 ← 100 ÷ 1.2 ≈ <b>83 يوم</b>.",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#indices",
+   "url": "chapters/chapter-8-lesson.html#indices", "page": 219,
    "label": "الانحرافات ومؤشرات الأداء"
   }
  },
@@ -149,7 +149,7 @@ const CH8_POOL = [
   "answerIndex": 3,
   "explanation": "متأخر: BCWP &lt; BCWS ← B (600 &lt; 900) وD (1300 &lt; 1400). أقل من الموازنة: BCWP &gt; ACWP ← D (1300 &gt; 900)، أما B (600 &lt; 700) فوق الموازنة. الجواب <b>D</b>.",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#indices",
+   "url": "chapters/chapter-8-lesson.html#indices", "page": 219,
    "label": "الانحرافات ومؤشرات الأداء"
   }
  },
@@ -160,7 +160,7 @@ const CH8_POOL = [
   "answer": true,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#cost-estimating",
+   "url": "chapters/chapter-8-lesson.html#cost-estimating", "page": 200,
    "label": "تقدير التكاليف"
   }
  },
@@ -177,7 +177,7 @@ const CH8_POOL = [
   "answerIndex": 0,
   "explanation": "<b>تحليل الاحتياطي</b>.",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#cost-estimating",
+   "url": "chapters/chapter-8-lesson.html#cost-estimating", "page": 201,
    "label": "تقدير التكاليف"
   }
  },
@@ -194,7 +194,7 @@ const CH8_POOL = [
   "answerIndex": 0,
   "explanation": "<b>تكلفة الجودة</b>.",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#cost-estimating",
+   "url": "chapters/chapter-8-lesson.html#cost-estimating", "page": 201,
    "label": "تقدير التكاليف"
   }
  },
@@ -205,7 +205,7 @@ const CH8_POOL = [
   "answer": true,
   "explanation": "صح، ومشان هيك في دايماً تكاليف جودة.",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#cost-estimating",
+   "url": "chapters/chapter-8-lesson.html#cost-estimating", "page": 201,
    "label": "تقدير التكاليف"
   }
  },
@@ -216,7 +216,7 @@ const CH8_POOL = [
   "answer": true,
   "explanation": "وبتعتمد أكتر على حكم الخبراء.",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#cost-estimating",
+   "url": "chapters/chapter-8-lesson.html#cost-estimating", "page": 202,
    "label": "تقدير التكاليف"
   }
  },
@@ -233,7 +233,7 @@ const CH8_POOL = [
   "answerIndex": 0,
   "explanation": "<b>المماثل</b>.",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#estimating-methods",
+   "url": "chapters/chapter-8-lesson.html#estimating-methods", "page": 202,
    "label": "طرق تقدير التكاليف"
   }
  },
@@ -250,7 +250,7 @@ const CH8_POOL = [
   "answerIndex": 0,
   "explanation": "معلمات × تكلفة الوحدة ← <b>معلمي</b>.",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#estimating-methods",
+   "url": "chapters/chapter-8-lesson.html#estimating-methods", "page": 202,
    "label": "طرق تقدير التكاليف"
   }
  },
@@ -267,7 +267,7 @@ const CH8_POOL = [
   "answerIndex": 0,
   "explanation": "<b>التصاعدي</b>.",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#estimating-methods",
+   "url": "chapters/chapter-8-lesson.html#estimating-methods", "page": 203,
    "label": "طرق تقدير التكاليف"
   }
  },
@@ -284,7 +284,7 @@ const CH8_POOL = [
   "answerIndex": 0,
   "explanation": "<b>القائمة على الأنشطة</b>.",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#estimating-methods",
+   "url": "chapters/chapter-8-lesson.html#estimating-methods", "page": 203,
    "label": "طرق تقدير التكاليف"
   }
  },
@@ -295,7 +295,7 @@ const CH8_POOL = [
   "answer": true,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#budget",
+   "url": "chapters/chapter-8-lesson.html#budget", "page": 203,
    "label": "إعداد الموازنة"
   }
  },
@@ -312,7 +312,7 @@ const CH8_POOL = [
   "answerIndex": 3,
   "explanation": "كلهن.",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#budget",
+   "url": "chapters/chapter-8-lesson.html#budget", "page": 204,
    "label": "إعداد الموازنة"
   }
  },
@@ -323,7 +323,7 @@ const CH8_POOL = [
   "answer": false,
   "explanation": "ممكن يكون بمشكلة إذا <b>التمويل مو متاح وقت الحاجة</b> (التدفق النقدي).",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#reserves",
+   "url": "chapters/chapter-8-lesson.html#reserves", "page": 204,
    "label": "التدفق النقدي والاحتياطيات"
   }
  },
@@ -340,7 +340,7 @@ const CH8_POOL = [
   "answerIndex": 0,
   "explanation": "<b>احتياطيات الطوارئ</b>.",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#reserves",
+   "url": "chapters/chapter-8-lesson.html#reserves", "page": 205,
    "label": "التدفق النقدي والاحتياطيات"
   }
  },
@@ -357,7 +357,7 @@ const CH8_POOL = [
   "answerIndex": 0,
   "explanation": "<b>احتياطيات الإدارة</b>.",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#reserves",
+   "url": "chapters/chapter-8-lesson.html#reserves", "page": 205,
    "label": "التدفق النقدي والاحتياطيات"
   }
  },
@@ -368,7 +368,7 @@ const CH8_POOL = [
   "answer": false,
   "explanation": "<b>من غير المحتمل</b> تنصرف، و<b>مو جزء</b> من خط الأساس.",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#reserves",
+   "url": "chapters/chapter-8-lesson.html#reserves", "page": 205,
    "label": "التدفق النقدي والاحتياطيات"
   }
  },
@@ -379,7 +379,7 @@ const CH8_POOL = [
   "answer": true,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#reserves",
+   "url": "chapters/chapter-8-lesson.html#reserves", "page": 205,
    "label": "التدفق النقدي والاحتياطيات"
   }
  },
@@ -390,7 +390,7 @@ const CH8_POOL = [
   "answer": true,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#monitoring",
+   "url": "chapters/chapter-8-lesson.html#monitoring", "page": 207,
    "label": "عملية المراقبة والضبط"
   }
  },
@@ -401,7 +401,7 @@ const CH8_POOL = [
   "answer": false,
   "explanation": "الكبيرة بدها <b>رقابة رسمية</b> ونظام معلومات.",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#monitoring",
+   "url": "chapters/chapter-8-lesson.html#monitoring", "page": 207,
    "label": "عملية المراقبة والضبط"
   }
  },
@@ -418,7 +418,7 @@ const CH8_POOL = [
   "answerIndex": 0,
   "explanation": "فعالية الخطة.",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#monitoring",
+   "url": "chapters/chapter-8-lesson.html#monitoring", "page": 207,
    "label": "عملية المراقبة والضبط"
   }
  },
@@ -435,7 +435,7 @@ const CH8_POOL = [
   "answerIndex": 0,
   "explanation": "مو كافي، بدنا تواتر أكبر.",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#monitoring",
+   "url": "chapters/chapter-8-lesson.html#monitoring", "page": 208,
    "label": "عملية المراقبة والضبط"
   }
  },
@@ -452,7 +452,7 @@ const CH8_POOL = [
   "answerIndex": 0,
   "explanation": "للكشف المبكر عن المشاكل.",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#monitoring",
+   "url": "chapters/chapter-8-lesson.html#monitoring", "page": 208,
    "label": "عملية المراقبة والضبط"
   }
  },
@@ -463,7 +463,7 @@ const CH8_POOL = [
   "answer": true,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#monitoring",
+   "url": "chapters/chapter-8-lesson.html#monitoring", "page": 208,
    "label": "عملية المراقبة والضبط"
   }
  },
@@ -474,7 +474,7 @@ const CH8_POOL = [
   "answer": false,
   "explanation": "<b>مو كلها</b> سلبية ولا كلها بدها تصحيح.",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#variances",
+   "url": "chapters/chapter-8-lesson.html#variances", "page": 209,
    "label": "الانحرافات والتقارير والإجراءات"
   }
  },
@@ -491,7 +491,7 @@ const CH8_POOL = [
   "answerIndex": 0,
   "explanation": "<b>وقائية</b>.",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#variances",
+   "url": "chapters/chapter-8-lesson.html#variances", "page": 210,
    "label": "الانحرافات والتقارير والإجراءات"
   }
  },
@@ -502,7 +502,7 @@ const CH8_POOL = [
   "answer": true,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#variances",
+   "url": "chapters/chapter-8-lesson.html#variances", "page": 210,
    "label": "الانحرافات والتقارير والإجراءات"
   }
  },
@@ -513,7 +513,7 @@ const CH8_POOL = [
   "answer": true,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#eva",
+   "url": "chapters/chapter-8-lesson.html#eva", "page": 210,
    "label": "تحليل القيمة المكتسبة"
   }
  },
@@ -530,7 +530,7 @@ const CH8_POOL = [
   "answerIndex": 0,
   "explanation": "اكتشاف الانحرافات السلبية بكير.",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#eva",
+   "url": "chapters/chapter-8-lesson.html#eva", "page": 212,
    "label": "تحليل القيمة المكتسبة"
   }
  },
@@ -547,7 +547,7 @@ const CH8_POOL = [
   "answerIndex": 0,
   "explanation": "بالترتيب.",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#eva",
+   "url": "chapters/chapter-8-lesson.html#eva", "page": 212,
    "label": "تحليل القيمة المكتسبة"
   }
  },
@@ -564,7 +564,7 @@ const CH8_POOL = [
   "answerIndex": 2,
   "explanation": "ستة.",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#eva",
+   "url": "chapters/chapter-8-lesson.html#eva", "page": 213,
    "label": "تحليل القيمة المكتسبة"
   }
  },
@@ -581,7 +581,7 @@ const CH8_POOL = [
   "answerIndex": 0,
   "explanation": "<b>BCWS</b>.",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#eva-variables",
+   "url": "chapters/chapter-8-lesson.html#eva-variables", "page": 213,
    "label": "متحولات القيمة المكتسبة"
   }
  },
@@ -598,7 +598,7 @@ const CH8_POOL = [
   "answerIndex": 0,
   "explanation": "<b>ACWP</b>.",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#eva-variables",
+   "url": "chapters/chapter-8-lesson.html#eva-variables", "page": 213,
    "label": "متحولات القيمة المكتسبة"
   }
  },
@@ -615,7 +615,7 @@ const CH8_POOL = [
   "answerIndex": 0,
   "explanation": "نسبة الإنجاز × إجمالي الموازنة.",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#eva-variables",
+   "url": "chapters/chapter-8-lesson.html#eva-variables", "page": 213,
    "label": "متحولات القيمة المكتسبة"
   }
  },
@@ -632,7 +632,7 @@ const CH8_POOL = [
   "answerIndex": 0,
   "explanation": "0.30 × 200,000 = <b>60,000</b>.",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#eva-variables",
+   "url": "chapters/chapter-8-lesson.html#eva-variables", "page": 213,
    "label": "متحولات القيمة المكتسبة"
   }
  },
@@ -649,7 +649,7 @@ const CH8_POOL = [
   "answerIndex": 0,
   "explanation": "زمن نهاية المشروع TAC وموازنة نهاية المشروع BAC.",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#eva-variables",
+   "url": "chapters/chapter-8-lesson.html#eva-variables", "page": 214,
    "label": "متحولات القيمة المكتسبة"
   }
  },
@@ -666,7 +666,7 @@ const CH8_POOL = [
   "answerIndex": 0,
   "explanation": "SV = BCWP − BCWS.",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#indices",
+   "url": "chapters/chapter-8-lesson.html#indices", "page": 215,
    "label": "الانحرافات ومؤشرات الأداء"
   }
  },
@@ -683,7 +683,7 @@ const CH8_POOL = [
   "answerIndex": 0,
   "explanation": "CV = BCWP − ACWP.",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#indices",
+   "url": "chapters/chapter-8-lesson.html#indices", "page": 215,
    "label": "الانحرافات ومؤشرات الأداء"
   }
  },
@@ -694,7 +694,7 @@ const CH8_POOL = [
   "answer": false,
   "explanation": "بوحدة <b>مالية</b>، لأنو الإنجاز انعبّر عنو بالموازنة المستهلكة (BCWP).",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#indices",
+   "url": "chapters/chapter-8-lesson.html#indices", "page": 215,
    "label": "الانحرافات ومؤشرات الأداء"
   }
  },
@@ -711,7 +711,7 @@ const CH8_POOL = [
   "answerIndex": 0,
   "explanation": "SPI = BCWP ÷ BCWS.",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#indices",
+   "url": "chapters/chapter-8-lesson.html#indices", "page": 215,
    "label": "الانحرافات ومؤشرات الأداء"
   }
  },
@@ -728,7 +728,7 @@ const CH8_POOL = [
   "answerIndex": 0,
   "explanation": "CPI = BCWP ÷ ACWP.",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#indices",
+   "url": "chapters/chapter-8-lesson.html#indices", "page": 215,
    "label": "الانحرافات ومؤشرات الأداء"
   }
  },
@@ -745,7 +745,7 @@ const CH8_POOL = [
   "answerIndex": 0,
   "explanation": "CPI &gt; 1 = توفير.",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#indices",
+   "url": "chapters/chapter-8-lesson.html#indices", "page": 216,
    "label": "الانحرافات ومؤشرات الأداء"
   }
  },
@@ -762,7 +762,7 @@ const CH8_POOL = [
   "answerIndex": 0,
   "explanation": "SPI &lt; 1 = أبطأ.",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#indices",
+   "url": "chapters/chapter-8-lesson.html#indices", "page": 215,
    "label": "الانحرافات ومؤشرات الأداء"
   }
  },
@@ -779,7 +779,7 @@ const CH8_POOL = [
   "answerIndex": 0,
   "explanation": "CSI = CPI × SPI.",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#indices",
+   "url": "chapters/chapter-8-lesson.html#indices", "page": 217,
    "label": "الانحرافات ومؤشرات الأداء"
   }
  },
@@ -796,7 +796,7 @@ const CH8_POOL = [
   "answerIndex": 0,
   "explanation": "0.8 × 1.25 = <b>1</b> ← بالأداء المطلوب.",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#indices",
+   "url": "chapters/chapter-8-lesson.html#indices", "page": 217,
    "label": "الانحرافات ومؤشرات الأداء"
   }
  },
@@ -813,7 +813,7 @@ const CH8_POOL = [
   "answerIndex": 0,
   "explanation": "SV = 400 − 500 = −100، CV = 400 − 450 = −50.",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#indices",
+   "url": "chapters/chapter-8-lesson.html#indices", "page": 215,
    "label": "الانحرافات ومؤشرات الأداء"
   }
  },
@@ -830,7 +830,7 @@ const CH8_POOL = [
   "answerIndex": 0,
   "explanation": "SV = +200 (متقدّم)، CV = −200 (فوق الموازنة). (هاد النشاط C بسؤال الدورة.)",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#indices",
+   "url": "chapters/chapter-8-lesson.html#indices", "page": 215,
    "label": "الانحرافات ومؤشرات الأداء"
   }
  },
@@ -847,7 +847,7 @@ const CH8_POOL = [
   "answerIndex": 0,
   "explanation": "60 ÷ 0.75 = <b>80</b>.",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#indices",
+   "url": "chapters/chapter-8-lesson.html#indices", "page": 220,
    "label": "الانحرافات ومؤشرات الأداء"
   }
  }

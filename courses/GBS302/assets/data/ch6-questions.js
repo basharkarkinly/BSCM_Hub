@@ -8,7 +8,7 @@ const CH6_POOL = [
   "answer": true,
   "explanation": "صح ✔️",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#text",
+   "url": "chapters/chapter-6-lesson.html#text", "page": 116,
    "label": "تنسيق النصوص وأنماط الخط"
   }
  },
@@ -19,7 +19,7 @@ const CH6_POOL = [
   "answer": true,
   "explanation": "صح ✔️",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#text",
+   "url": "chapters/chapter-6-lesson.html#text", "page": 117,
    "label": "تنسيق النصوص وأنماط الخط"
   }
  },
@@ -30,7 +30,7 @@ const CH6_POOL = [
   "answer": false,
   "explanation": "خطأ — بيتيح المعاينة <b>قبل</b> اعتمادها (بمجرد ما تحط الماوس على نوع الخط).",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#text",
+   "url": "chapters/chapter-6-lesson.html#text", "page": 116,
    "label": "تنسيق النصوص وأنماط الخط"
   }
  },
@@ -41,7 +41,7 @@ const CH6_POOL = [
   "answer": true,
   "explanation": "صح ✔️",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#text",
+   "url": "chapters/chapter-6-lesson.html#text", "page": 118,
    "label": "تنسيق النصوص وأنماط الخط"
   }
  },
@@ -52,7 +52,7 @@ const CH6_POOL = [
   "answer": true,
   "explanation": "صح ✔️",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#text",
+   "url": "chapters/chapter-6-lesson.html#text", "page": 117,
    "label": "تنسيق النصوص وأنماط الخط"
   }
  },
@@ -63,7 +63,7 @@ const CH6_POOL = [
   "answer": false,
   "explanation": "خطأ — هاد اختصار النمط <b>المائل</b>. التسطير Ctrl + U أو Ctrl + 4.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#text",
+   "url": "chapters/chapter-6-lesson.html#text", "page": 117,
    "label": "تنسيق النصوص وأنماط الخط"
   }
  },
@@ -79,7 +79,7 @@ const CH6_POOL = [
   "answerIndex": 0,
   "explanation": "Ctrl + U أو Ctrl + 4.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#text",
+   "url": "chapters/chapter-6-lesson.html#text", "page": 117,
    "label": "تنسيق النصوص وأنماط الخط"
   }
  },
@@ -96,7 +96,7 @@ const CH6_POOL = [
   "answerIndex": 1,
   "explanation": "Subscript منخفض، Superscript مرتفع.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#text",
+   "url": "chapters/chapter-6-lesson.html#text", "page": 118,
    "label": "تنسيق النصوص وأنماط الخط"
   }
  },
@@ -113,7 +113,7 @@ const CH6_POOL = [
   "answerIndex": 1,
   "explanation": "Change Case.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#text",
+   "url": "chapters/chapter-6-lesson.html#text", "page": 118,
    "label": "تنسيق النصوص وأنماط الخط"
   }
  },
@@ -127,7 +127,7 @@ const CH6_POOL = [
   ],
   "explanation": "Clear All Formatting.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#text",
+   "url": "chapters/chapter-6-lesson.html#text", "page": 118,
    "label": "تنسيق النصوص وأنماط الخط"
   }
  },
@@ -143,7 +143,7 @@ const CH6_POOL = [
   "answerIndex": 2,
   "explanation": "تنسيق الفقرات: المسافات البادئة قبل النص وبعده، والتباعد...",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#para",
+   "url": "chapters/chapter-6-lesson.html#para", "page": 119,
    "label": "تنسيق الفقرات والفاصل السطري والمسافات"
   }
  },
@@ -159,7 +159,7 @@ const CH6_POOL = [
   "answerIndex": 0,
   "explanation": "Enter فقرة جديدة. (Ctrl + Enter فاصل صفحة.)",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#para",
+   "url": "chapters/chapter-6-lesson.html#para", "page": 119,
    "label": "تنسيق الفقرات والفاصل السطري والمسافات"
   }
  },
@@ -170,7 +170,7 @@ const CH6_POOL = [
   "answer": false,
   "explanation": "خطأ — <b>دون</b> البدء بفقرة جديدة.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#para",
+   "url": "chapters/chapter-6-lesson.html#para", "page": 119,
    "label": "تنسيق الفقرات والفاصل السطري والمسافات"
   }
  },
@@ -181,7 +181,7 @@ const CH6_POOL = [
   "answer": false,
   "explanation": "خطأ — <b>Shift + Enter</b>.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#para",
+   "url": "chapters/chapter-6-lesson.html#para", "page": 119,
    "label": "تنسيق الفقرات والفاصل السطري والمسافات"
   }
  },
@@ -192,7 +192,7 @@ const CH6_POOL = [
   "answer": true,
   "explanation": "صح ✔️",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#para",
+   "url": "chapters/chapter-6-lesson.html#para", "page": 119,
    "label": "تنسيق الفقرات والفاصل السطري والمسافات"
   }
  },
@@ -203,7 +203,7 @@ const CH6_POOL = [
   "answer": true,
   "explanation": "صح ✔️",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#para",
+   "url": "chapters/chapter-6-lesson.html#para", "page": 120,
    "label": "تنسيق الفقرات والفاصل السطري والمسافات"
   }
  },
@@ -214,7 +214,7 @@ const CH6_POOL = [
   "answer": false,
   "explanation": "خطأ — Ctrl + L للمحاذاة <b>لليسار</b>. (المضبوطة Justified بين الهامشين.)",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#para",
+   "url": "chapters/chapter-6-lesson.html#para", "page": 120,
    "label": "تنسيق الفقرات والفاصل السطري والمسافات"
   }
  },
@@ -225,7 +225,7 @@ const CH6_POOL = [
   "answer": true,
   "explanation": "صح ✔️",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#para",
+   "url": "chapters/chapter-6-lesson.html#para", "page": 120,
    "label": "تنسيق الفقرات والفاصل السطري والمسافات"
   }
  },
@@ -243,7 +243,7 @@ const CH6_POOL = [
   "answerIndex": 4,
   "explanation": "أربع أنواع: يمين، يسار، السطر الأول، المعلقة.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#para",
+   "url": "chapters/chapter-6-lesson.html#para", "page": 120,
    "label": "تنسيق الفقرات والفاصل السطري والمسافات"
   }
  },
@@ -254,7 +254,7 @@ const CH6_POOL = [
   "answer": true,
   "explanation": "صح ✔️",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#para",
+   "url": "chapters/chapter-6-lesson.html#para", "page": 121,
    "label": "تنسيق الفقرات والفاصل السطري والمسافات"
   }
  },
@@ -265,7 +265,7 @@ const CH6_POOL = [
   "answer": false,
   "explanation": "خطأ — المسافة <b>العمودية</b> بين أسطر الفقرة الواحدة.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#para",
+   "url": "chapters/chapter-6-lesson.html#para", "page": 123,
    "label": "تنسيق الفقرات والفاصل السطري والمسافات"
   }
  },
@@ -276,7 +276,7 @@ const CH6_POOL = [
   "answer": false,
   "explanation": "خطأ — هاد <b>التظليل</b> Shading. الحدود خطوط فوق/تحت/يمين/يسار الفقرة.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#para",
+   "url": "chapters/chapter-6-lesson.html#para", "page": 124,
    "label": "تنسيق الفقرات والفاصل السطري والمسافات"
   }
  },
@@ -287,7 +287,7 @@ const CH6_POOL = [
   "answer": true,
   "explanation": "صح ✔️ — أو بنهاية الأولى ونضغط Delete.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#para",
+   "url": "chapters/chapter-6-lesson.html#para", "page": 119,
    "label": "تنسيق الفقرات والفاصل السطري والمسافات"
   }
  },
@@ -301,7 +301,7 @@ const CH6_POOL = [
   ],
   "explanation": "Paragraph Spacing.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#para",
+   "url": "chapters/chapter-6-lesson.html#para", "page": 124,
    "label": "تنسيق الفقرات والفاصل السطري والمسافات"
   }
  },
@@ -312,7 +312,7 @@ const CH6_POOL = [
   "answer": true,
   "explanation": "صح ✔️",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#lists",
+   "url": "chapters/chapter-6-lesson.html#lists", "page": 125,
    "label": "القوائم والأنماط ونسخ التنسيق"
   }
  },
@@ -323,7 +323,7 @@ const CH6_POOL = [
   "answer": true,
   "explanation": "صح ✔️",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#lists",
+   "url": "chapters/chapter-6-lesson.html#lists", "page": 126,
    "label": "القوائم والأنماط ونسخ التنسيق"
   }
  },
@@ -334,7 +334,7 @@ const CH6_POOL = [
   "answer": false,
   "explanation": "خطأ — بيساعد على التنسيق <b>بشكل موحد</b>.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#lists",
+   "url": "chapters/chapter-6-lesson.html#lists", "page": 126,
    "label": "القوائم والأنماط ونسخ التنسيق"
   }
  },
@@ -345,7 +345,7 @@ const CH6_POOL = [
   "answer": false,
   "explanation": "خطأ — <b>Esc</b>.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#lists",
+   "url": "chapters/chapter-6-lesson.html#lists", "page": 126,
    "label": "القوائم والأنماط ونسخ التنسيق"
   }
  },
@@ -362,7 +362,7 @@ const CH6_POOL = [
   "answerIndex": 1,
   "explanation": "نقر مزدوج على Format Painter.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#lists",
+   "url": "chapters/chapter-6-lesson.html#lists", "page": 127,
    "label": "القوائم والأنماط ونسخ التنسيق"
   }
  },
@@ -379,7 +379,7 @@ const CH6_POOL = [
   "answerIndex": 0,
   "explanation": "Set Numbering Value ← Start New List أو Continue from Previous List.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#lists",
+   "url": "chapters/chapter-6-lesson.html#lists", "page": 125,
    "label": "القوائم والأنماط ونسخ التنسيق"
   }
  },
@@ -395,7 +395,7 @@ const CH6_POOL = [
   "answerIndex": 2,
   "explanation": "Table Tools: شريط مؤقت بيطلع لما تكون جوّا الجدول.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#tables",
+   "url": "chapters/chapter-6-lesson.html#tables", "page": 129,
    "label": "العمل مع الجداول"
   }
  },
@@ -412,7 +412,7 @@ const CH6_POOL = [
   "answerIndex": 0,
   "explanation": "Tab للتالية بالصف، و Shift + Tab للسابقة. (مفتاح الحل بالنماذج المحلولة كاتب «السابقة»، والمقرر واضح إنها التالية.)",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#tables",
+   "url": "chapters/chapter-6-lesson.html#tables", "page": 129,
    "label": "العمل مع الجداول"
   }
  },
@@ -423,7 +423,7 @@ const CH6_POOL = [
   "answer": true,
   "explanation": "صح ✔️",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#tables",
+   "url": "chapters/chapter-6-lesson.html#tables", "page": 129,
    "label": "العمل مع الجداول"
   }
  },
@@ -440,7 +440,7 @@ const CH6_POOL = [
   "answerIndex": 2,
   "explanation": "العمود من حافته العلوية، الصف من هامشه خارج الجدول، والجدول من مقبض التحريك.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#tables",
+   "url": "chapters/chapter-6-lesson.html#tables", "page": 129,
    "label": "العمل مع الجداول"
   }
  },
@@ -451,7 +451,7 @@ const CH6_POOL = [
   "answer": false,
   "explanation": "خطأ — الـShift بيحدد خلايا <b>متجاورة</b> (من خلية لخلية). للمتباعدة منستخدم <b>Ctrl</b>.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#tables",
+   "url": "chapters/chapter-6-lesson.html#tables", "page": 129,
    "label": "العمل مع الجداول"
   }
  },
@@ -462,7 +462,7 @@ const CH6_POOL = [
   "answer": false,
   "explanation": "خطأ — من <b>Layout التخطيط</b>.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#tables",
+   "url": "chapters/chapter-6-lesson.html#tables", "page": 130,
    "label": "العمل مع الجداول"
   }
  },
@@ -473,7 +473,7 @@ const CH6_POOL = [
   "answer": true,
   "explanation": "صح ✔️",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#tables",
+   "url": "chapters/chapter-6-lesson.html#tables", "page": 133,
    "label": "العمل مع الجداول"
   }
  },
@@ -484,7 +484,7 @@ const CH6_POOL = [
   "answer": true,
   "explanation": "صح ✔️ — أو من Layout ← Delete.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#tables",
+   "url": "chapters/chapter-6-lesson.html#tables", "page": 129,
    "label": "العمل مع الجداول"
   }
  },
@@ -501,7 +501,7 @@ const CH6_POOL = [
   "answerIndex": 1,
   "explanation": "حسب المقرر: نقر مزدوج داخل الخلية.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#tables",
+   "url": "chapters/chapter-6-lesson.html#tables", "page": 129,
    "label": "العمل مع الجداول"
   }
  },
@@ -518,7 +518,7 @@ const CH6_POOL = [
   "answerIndex": 1,
   "explanation": "Insert Below.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#tables",
+   "url": "chapters/chapter-6-lesson.html#tables", "page": 130,
    "label": "العمل مع الجداول"
   }
  },
@@ -535,7 +535,7 @@ const CH6_POOL = [
   "answerIndex": 2,
   "explanation": "Split Table من مجموعة Merge.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#tables",
+   "url": "chapters/chapter-6-lesson.html#tables", "page": 132,
    "label": "العمل مع الجداول"
   }
  },
@@ -551,7 +551,7 @@ const CH6_POOL = [
   ],
   "explanation": "Insert ← Table.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#tables",
+   "url": "chapters/chapter-6-lesson.html#tables", "page": 129,
    "label": "العمل مع الجداول"
   }
  },
@@ -562,7 +562,7 @@ const CH6_POOL = [
   "answer": false,
   "explanation": "خطأ — <b>نقرة واحدة</b> فقط، فبيطلع حوله مقابض.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#objects",
+   "url": "chapters/chapter-6-lesson.html#objects", "page": 135,
    "label": "الكائنات الرسومية"
   }
  },
@@ -578,7 +578,7 @@ const CH6_POOL = [
   "answerIndex": 1,
   "explanation": "Delete أو Backspace.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#objects",
+   "url": "chapters/chapter-6-lesson.html#objects", "page": 135,
    "label": "الكائنات الرسومية"
   }
  },
@@ -594,7 +594,7 @@ const CH6_POOL = [
   "answerIndex": 0,
   "explanation": "Insert ← Illustrations ← Chart.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#objects",
+   "url": "chapters/chapter-6-lesson.html#objects", "page": 134,
    "label": "الكائنات الرسومية"
   }
  },
@@ -605,7 +605,7 @@ const CH6_POOL = [
   "answer": true,
   "explanation": "صح ✔️",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#objects",
+   "url": "chapters/chapter-6-lesson.html#objects", "page": 135,
    "label": "الكائنات الرسومية"
   }
  },
@@ -622,7 +622,7 @@ const CH6_POOL = [
   "answerIndex": 0,
   "explanation": "Insert ← Illustrations.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#objects",
+   "url": "chapters/chapter-6-lesson.html#objects", "page": 135,
    "label": "الكائنات الرسومية"
   }
  },
@@ -633,7 +633,7 @@ const CH6_POOL = [
   "answer": false,
   "explanation": "خطأ — بالعمودي Portrait الطول <b>أكبر</b> من العرض. الأفقي Landscape العرض أكبر.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#layout",
+   "url": "chapters/chapter-6-lesson.html#layout", "page": 137,
    "label": "تخطيط الصفحة والرأس والتذييل"
   }
  },
@@ -644,7 +644,7 @@ const CH6_POOL = [
   "answer": true,
   "explanation": "صح ✔️ — اختصاره Ctrl + Enter.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#layout",
+   "url": "chapters/chapter-6-lesson.html#layout", "page": 138,
    "label": "تخطيط الصفحة والرأس والتذييل"
   }
  },
@@ -655,7 +655,7 @@ const CH6_POOL = [
   "answer": true,
   "explanation": "صح ✔️",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#layout",
+   "url": "chapters/chapter-6-lesson.html#layout", "page": 139,
    "label": "تخطيط الصفحة والرأس والتذييل"
   }
  },
@@ -666,7 +666,7 @@ const CH6_POOL = [
   "answer": false,
   "explanation": "خطأ — هاد <b>ترقيم الأسطر</b> Line Numbering.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#layout",
+   "url": "chapters/chapter-6-lesson.html#layout", "page": 138,
    "label": "تخطيط الصفحة والرأس والتذييل"
   }
  },
@@ -677,7 +677,7 @@ const CH6_POOL = [
   "answer": false,
   "explanation": "خطأ — بيتطبّق على <b>جميع</b> الصفحات افتراضياً. لاستثناء الأولى منفعّل Different First Page.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#layout",
+   "url": "chapters/chapter-6-lesson.html#layout", "page": 139,
    "label": "تخطيط الصفحة والرأس والتذييل"
   }
  },
@@ -688,7 +688,7 @@ const CH6_POOL = [
   "answer": false,
   "explanation": "خطأ — <b>يمكننا</b>: Page Layout ← Page Setup ← Size.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#layout",
+   "url": "chapters/chapter-6-lesson.html#layout", "page": 138,
    "label": "تخطيط الصفحة والرأس والتذييل"
   }
  },
@@ -699,7 +699,7 @@ const CH6_POOL = [
   "answer": true,
   "explanation": "صح ✔️ — Top of Page / Bottom of Page / Page Margins.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#layout",
+   "url": "chapters/chapter-6-lesson.html#layout", "page": 140,
    "label": "تخطيط الصفحة والرأس والتذييل"
   }
  },
@@ -716,7 +716,7 @@ const CH6_POOL = [
   "answerIndex": 3,
   "explanation": "كلها بتنضاف ضمن الهوامش.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#layout",
+   "url": "chapters/chapter-6-lesson.html#layout", "page": 137,
    "label": "تخطيط الصفحة والرأس والتذييل"
   }
  },
@@ -733,7 +733,7 @@ const CH6_POOL = [
   "answerIndex": 1,
   "explanation": "Ctrl + Enter.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#layout",
+   "url": "chapters/chapter-6-lesson.html#layout", "page": 138,
    "label": "تخطيط الصفحة والرأس والتذييل"
   }
  },
@@ -747,7 +747,7 @@ const CH6_POOL = [
   ],
   "explanation": "Different First Page.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#layout",
+   "url": "chapters/chapter-6-lesson.html#layout", "page": 139,
    "label": "تخطيط الصفحة والرأس والتذييل"
   }
  },
@@ -758,7 +758,7 @@ const CH6_POOL = [
   "answer": false,
   "explanation": "خطأ — <b>بالعكس</b>: أحمر تحت الخطأ <b>الإملائي</b>، وأزرق تحت الخطأ <b>النحوي</b>.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#proof",
+   "url": "chapters/chapter-6-lesson.html#proof", "page": 141,
    "label": "التدقيق والطباعة"
   }
  },
@@ -775,7 +775,7 @@ const CH6_POOL = [
   "answerIndex": 1,
   "explanation": "Review ← Proofing.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#proof",
+   "url": "chapters/chapter-6-lesson.html#proof", "page": 141,
    "label": "التدقيق والطباعة"
   }
  },
@@ -792,7 +792,7 @@ const CH6_POOL = [
   "answerIndex": 1,
   "explanation": "Ignore تجاهل، Add للقاموس، Change تغيير.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#proof",
+   "url": "chapters/chapter-6-lesson.html#proof", "page": 141,
    "label": "التدقيق والطباعة"
   }
  },
@@ -803,7 +803,7 @@ const CH6_POOL = [
   "answer": true,
   "explanation": "صح ✔️",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#proof",
+   "url": "chapters/chapter-6-lesson.html#proof", "page": 141,
    "label": "التدقيق والطباعة"
   }
  },
@@ -813,7 +813,7 @@ const CH6_POOL = [
   "explanation": "صح: Ctrl + B (أو Ctrl + 2) للغامق.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#text",
+   "url": "chapters/chapter-6-lesson.html#text", "page": 117,
    "label": "تنسيق النص"
   }
  },
@@ -823,7 +823,7 @@ const CH6_POOL = [
   "explanation": "خطأ: إدراج جدول من تبويب «إدراج Insert» ← جدول Table.",
   "answer": false,
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#tables",
+   "url": "chapters/chapter-6-lesson.html#tables", "page": 129,
    "label": "الجداول"
   }
  },
@@ -833,7 +833,7 @@ const CH6_POOL = [
   "explanation": "صح.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#tables",
+   "url": "chapters/chapter-6-lesson.html#tables", "page": 130,
    "label": "الجداول"
   }
  },
@@ -843,7 +843,7 @@ const CH6_POOL = [
   "explanation": "صح: من Custom Margins.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#layout",
+   "url": "chapters/chapter-6-lesson.html#layout", "page": 137,
    "label": "تخطيط الصفحة"
   }
  },
@@ -860,7 +860,7 @@ const CH6_POOL = [
   ],
   "answerIndex": 0,
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#objects",
+   "url": "chapters/chapter-6-lesson.html#objects", "page": 134,
    "label": "الأغراض والصور"
   }
  },
@@ -876,7 +876,7 @@ const CH6_POOL = [
   ],
   "answerIndex": 2,
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#layout",
+   "url": "chapters/chapter-6-lesson.html#layout", "page": 138,
    "label": "تخطيط الصفحة"
   }
  },
@@ -892,7 +892,7 @@ const CH6_POOL = [
   ],
   "answerIndex": 0,
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#tables",
+   "url": "chapters/chapter-6-lesson.html#tables", "page": 129,
    "label": "الجداول"
   }
  }

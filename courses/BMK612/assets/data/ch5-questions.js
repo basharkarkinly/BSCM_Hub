@@ -15,7 +15,7 @@ const CH5_POOL = [
   "answerIndex": 2,
   "explanation": "✅ high-touch. (📖 سؤال الكتاب 1، ص 106؛ الجواب ص 103)",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#gccp",
+   "url": "chapters/chapter-5-lesson.html#gccp", "page": 103,
    "label": "High-touch products"
   },
   "ar": {
@@ -42,7 +42,7 @@ const CH5_POOL = [
   "answerIndex": 1,
   "explanation": "✅ brand positioning. (📖 سؤال الكتاب 2، ص 106؛ الجواب ص 101)",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#positioning",
+   "url": "chapters/chapter-5-lesson.html#positioning", "page": 101,
    "label": "Brand position"
   },
   "ar": {
@@ -69,7 +69,7 @@ const CH5_POOL = [
   "answerIndex": 0,
   "explanation": "✅ global elite. (📖 سؤال الكتاب 3، ص 106؛ الجواب ص 96)",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#age",
+   "url": "chapters/chapter-5-lesson.html#age", "page": 96,
    "label": "Global elite"
   },
   "ar": {
@@ -96,7 +96,7 @@ const CH5_POOL = [
   "answerIndex": 1,
   "explanation": "✅ user status. (📖 سؤال الكتاب 4، ص 106؛ الجواب ص 98)",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#behav",
+   "url": "chapters/chapter-5-lesson.html#behav", "page": 98,
    "label": "User status"
   },
   "ar": {
@@ -123,7 +123,7 @@ const CH5_POOL = [
   "answerIndex": 1,
   "explanation": "✅ International market segmentation (ص 89).",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#definition",
+   "url": "chapters/chapter-5-lesson.html#definition", "page": 89,
    "label": "Definition"
   },
   "ar": {
@@ -143,7 +143,7 @@ const CH5_POOL = [
   "answer": true,
   "explanation": "✅ صح: «whether they be country or individual consumer groups».",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#definition",
+   "url": "chapters/chapter-5-lesson.html#definition", "page": 89,
    "label": "Definition"
   },
   "ar": {
@@ -157,7 +157,7 @@ const CH5_POOL = [
   "answer": true,
   "explanation": "✅ صح (pluralization of consumption / segment simultaneity).",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#levitt",
+   "url": "chapters/chapter-5-lesson.html#levitt", "page": 89,
    "label": "Levitt"
   },
   "ar": {
@@ -177,7 +177,7 @@ const CH5_POOL = [
   "answerIndex": 0,
   "explanation": "✅ pluralization of consumption (أو segment simultaneity).",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#levitt",
+   "url": "chapters/chapter-5-lesson.html#levitt", "page": 89,
    "label": "Pluralization of consumption"
   },
   "ar": {
@@ -197,7 +197,7 @@ const CH5_POOL = [
   "answer": false,
   "explanation": "❌ خطأ: Domino's بفرنسا جبنة ماعز، وبتايوان حبّار وقريدس وأناناس.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#definition",
+   "url": "chapters/chapter-5-lesson.html#definition", "page": 89,
    "label": "Pizza example"
   },
   "ar": {
@@ -217,7 +217,7 @@ const CH5_POOL = [
   "answerIndex": 3,
   "explanation": "✅ Price escalation: من الفصل 9. الأسباب الستة: screening, research, entry, positioning, resource allocation, marketing mix.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#reasons",
+   "url": "chapters/chapter-5-lesson.html#reasons", "page": 90,
    "label": "Reasons"
   },
   "ar": {
@@ -243,7 +243,7 @@ const CH5_POOL = [
   "answerIndex": 0,
   "explanation": "✅ Country screening.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#r-screen",
+   "url": "chapters/chapter-5-lesson.html#r-screen", "page": 90,
    "label": "Country screening"
   },
   "ar": {
@@ -263,7 +263,7 @@ const CH5_POOL = [
   "answer": true,
   "explanation": "✅ صح.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#r-research",
+   "url": "chapters/chapter-5-lesson.html#r-research", "page": 90,
    "label": "Marketing research"
   },
   "ar": {
@@ -277,7 +277,7 @@ const CH5_POOL = [
   "answer": true,
   "explanation": "✅ صح: هيك التجزئة بتساعد بقرار ترتيب دخول الدول (entry decisions).",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#r-entry",
+   "url": "chapters/chapter-5-lesson.html#r-entry", "page": 90,
    "label": "Entry decisions"
   },
   "ar": {
@@ -297,7 +297,7 @@ const CH5_POOL = [
   "answerIndex": 1,
   "explanation": "✅ Positioning strategy (الآسيويين = 80% من زبائنها).",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#r-position",
+   "url": "chapters/chapter-5-lesson.html#r-position", "page": 90,
    "label": "Positioning strategy"
   },
   "ar": {
@@ -323,7 +323,7 @@ const CH5_POOL = [
   "answerIndex": 1,
   "explanation": "✅ بعدين: growth potential (متل نمو 5 سنين) + competitive position (متل الحصة السوقية).",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#r-resource",
+   "url": "chapters/chapter-5-lesson.html#r-resource", "page": 91,
    "label": "BCG"
   },
   "ar": {
@@ -343,7 +343,7 @@ const CH5_POOL = [
   "answer": true,
   "explanation": "✅ صح.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#r-resource",
+   "url": "chapters/chapter-5-lesson.html#r-resource", "page": 91,
    "label": "Resource allocation"
   },
   "ar": {
@@ -357,7 +357,7 @@ const CH5_POOL = [
   "answer": true,
   "explanation": "✅ صح (marketing mix policy)، بس لازم ربط واضح بين أساس التجزئة وتجاوب الزبون.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#r-mix",
+   "url": "chapters/chapter-5-lesson.html#r-mix", "page": 91,
    "label": "Marketing mix policy"
   },
   "ar": {
@@ -377,7 +377,7 @@ const CH5_POOL = [
   "answerIndex": 3,
   "explanation": "✅ All of the above (+ Accessible, Stability, Responsive).",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#effective",
+   "url": "chapters/chapter-5-lesson.html#effective", "page": 92,
    "label": "Effective segmentation"
   },
   "ar": {
@@ -403,7 +403,7 @@ const CH5_POOL = [
   "answerIndex": 2,
   "explanation": "✅ Identifiable.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#e-ident",
+   "url": "chapters/chapter-5-lesson.html#e-ident", "page": 92,
    "label": "Identifiable"
   },
   "ar": {
@@ -423,7 +423,7 @@ const CH5_POOL = [
   "answer": false,
   "explanation": "❌ خطأ: القيم ونمط الحياة <b>أصعب</b>، والصفات الموضوعية (جنس وعمر) أسهل.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#e-ident",
+   "url": "chapters/chapter-5-lesson.html#e-ident", "page": 92,
    "label": "Identifiable"
   },
   "ar": {
@@ -437,7 +437,7 @@ const CH5_POOL = [
   "answer": true,
   "explanation": "✅ صح، وشرائح صغيرة ببلد واحد بتصير جذابة لما تنجمع عبر الحدود.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#e-size",
+   "url": "chapters/chapter-5-lesson.html#e-size", "page": 92,
    "label": "Sizable"
   },
   "ar": {
@@ -457,7 +457,7 @@ const CH5_POOL = [
   "answerIndex": 3,
   "explanation": "✅ Accessible.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#e-access",
+   "url": "chapters/chapter-5-lesson.html#e-access", "page": 92,
    "label": "Accessible"
   },
   "ar": {
@@ -483,7 +483,7 @@ const CH5_POOL = [
   "answerIndex": 2,
   "explanation": "✅ Actionable.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#e-action",
+   "url": "chapters/chapter-5-lesson.html#e-action", "page": 93,
    "label": "Actionable"
   },
   "ar": {
@@ -503,7 +503,7 @@ const CH5_POOL = [
   "answer": false,
   "explanation": "❌ خطأ: لازم تتجاوب <b>بشكل مختلف عن بعض</b> (Responsive).",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#e-resp",
+   "url": "chapters/chapter-5-lesson.html#e-resp", "page": 92,
    "label": "Responsive"
   },
   "ar": {
@@ -517,7 +517,7 @@ const CH5_POOL = [
   "answer": true,
   "explanation": "✅ صح (Stability).",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#e-stable",
+   "url": "chapters/chapter-5-lesson.html#e-stable", "page": 92,
    "label": "Stability"
   },
   "ar": {
@@ -537,7 +537,7 @@ const CH5_POOL = [
   "answerIndex": 0,
   "explanation": "✅ Proximity: أسواق قريبة وسهل تزورها بنفس الرحلة.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#geo",
+   "url": "chapters/chapter-5-lesson.html#geo", "page": 93,
    "label": "Geographic"
   },
   "ar": {
@@ -557,7 +557,7 @@ const CH5_POOL = [
   "answer": false,
   "explanation": "❌ خطأ: اليابان وفيتنام بشرق آسيا ومختلفين كتير.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#geo",
+   "url": "chapters/chapter-5-lesson.html#geo", "page": 93,
    "label": "Geographic limitation"
   },
   "ar": {
@@ -577,7 +577,7 @@ const CH5_POOL = [
   "answerIndex": 2,
   "explanation": "✅ نفس المنطقة بس مختلفين كتير.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#geo",
+   "url": "chapters/chapter-5-lesson.html#geo", "page": 93,
    "label": "Geographic"
   },
   "ar": {
@@ -603,7 +603,7 @@ const CH5_POOL = [
   "answerIndex": 3,
   "explanation": "✅ All of the above.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#demo",
+   "url": "chapters/chapter-5-lesson.html#demo", "page": 93,
    "label": "Demographic"
   },
   "ar": {
@@ -623,7 +623,7 @@ const CH5_POOL = [
   "answer": true,
   "explanation": "✅ صح.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#demo-facts",
+   "url": "chapters/chapter-5-lesson.html#demo-facts", "page": 93,
    "label": "Demographic facts"
   },
   "ar": {
@@ -643,7 +643,7 @@ const CH5_POOL = [
   "answerIndex": 1,
   "explanation": "✅ 12%.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#income",
+   "url": "chapters/chapter-5-lesson.html#income", "page": 94,
    "label": "Triad"
   },
   "ar": {
@@ -663,7 +663,7 @@ const CH5_POOL = [
   "answer": false,
   "explanation": "❌ خطأ: <b>ما بيوصلوا</b> لتقريباً 90% من سكان العالم.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#income",
+   "url": "chapters/chapter-5-lesson.html#income", "page": 94,
    "label": "Income"
   },
   "ar": {
@@ -677,7 +677,7 @@ const CH5_POOL = [
   "answer": true,
   "explanation": "✅ صح، ومثالو: أمريكا سابعة بدخل الفرد وعاشرة بمستوى المعيشة.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#income",
+   "url": "chapters/chapter-5-lesson.html#income", "page": 94,
    "label": "PPP"
   },
   "ar": {
@@ -697,7 +697,7 @@ const CH5_POOL = [
   "answerIndex": 1,
   "explanation": "✅ Income and population: فيك تكون عالمي باستهداف 10 دول أو أقل.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#income",
+   "url": "chapters/chapter-5-lesson.html#income", "page": 95,
    "label": "McDonald's"
   },
   "ar": {
@@ -717,7 +717,7 @@ const CH5_POOL = [
   "answer": true,
   "explanation": "✅ صح، والسكان أقل تركّز من الدخل بس في نمط تركّز.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#income",
+   "url": "chapters/chapter-5-lesson.html#income", "page": 95,
    "label": "Population"
   },
   "ar": {
@@ -737,7 +737,7 @@ const CH5_POOL = [
   "answerIndex": 3,
   "explanation": "✅ Global teens.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#age",
+   "url": "chapters/chapter-5-lesson.html#age", "page": 96,
    "label": "Global teens"
   },
   "ar": {
@@ -757,7 +757,7 @@ const CH5_POOL = [
   "answer": true,
   "explanation": "✅ صح (أكتر من خُمسين باليابان)، من 20% هلأ.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#age",
+   "url": "chapters/chapter-5-lesson.html#age", "page": 96,
    "label": "Over-60"
   },
   "ar": {
@@ -771,7 +771,7 @@ const CH5_POOL = [
   "answer": false,
   "explanation": "❌ خطأ: مثال على <b>gender segmentation</b> (مصمّم لكيمياء جسم المرأة).",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#gender",
+   "url": "chapters/chapter-5-lesson.html#gender", "page": 96,
    "label": "Gender"
   },
   "ar": {
@@ -791,7 +791,7 @@ const CH5_POOL = [
   "answerIndex": 2,
   "explanation": "✅ Psychographic (lifestyle) segmentation.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#psycho",
+   "url": "chapters/chapter-5-lesson.html#psycho", "page": 96,
    "label": "Psychographic"
   },
   "ar": {
@@ -811,7 +811,7 @@ const CH5_POOL = [
   "answer": false,
   "explanation": "❌ خطأ: بالعكس، رتّبها <b>حسب نمط الحياة</b> («Meals in Minutes»…) مو البروتين.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#psycho",
+   "url": "chapters/chapter-5-lesson.html#psycho", "page": 97,
    "label": "Kroger"
   },
   "ar": {
@@ -831,7 +831,7 @@ const CH5_POOL = [
   "answerIndex": 2,
   "explanation": "✅ سبعة.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#hakuhodo",
+   "url": "chapters/chapter-5-lesson.html#hakuhodo", "page": 97,
    "label": "Hakuhodo"
   },
   "ar": {
@@ -857,7 +857,7 @@ const CH5_POOL = [
   "answerIndex": 2,
   "explanation": "✅ The Invisibles.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#habit",
+   "url": "chapters/chapter-5-lesson.html#habit", "page": 97,
    "label": "Invisibles"
   },
   "ar": {
@@ -883,7 +883,7 @@ const CH5_POOL = [
   "answerIndex": 0,
   "explanation": "✅ Hungry Climbers (15.3%).",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#habit",
+   "url": "chapters/chapter-5-lesson.html#habit", "page": 97,
    "label": "Hungry Climbers"
   },
   "ar": {
@@ -909,7 +909,7 @@ const CH5_POOL = [
   "answerIndex": 3,
   "explanation": "✅ Doing Well, Doing Good (10.6%).",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#habit",
+   "url": "chapters/chapter-5-lesson.html#habit", "page": 98,
    "label": "Doing Well, Doing Good"
   },
   "ar": {
@@ -929,7 +929,7 @@ const CH5_POOL = [
   "answer": true,
   "explanation": "✅ صح (4%).",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#habit",
+   "url": "chapters/chapter-5-lesson.html#habit", "page": 98,
    "label": "First to Crave"
   },
   "ar": {
@@ -943,7 +943,7 @@ const CH5_POOL = [
   "answer": true,
   "explanation": "✅ صح (18.7%).",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#habit",
+   "url": "chapters/chapter-5-lesson.html#habit", "page": 97,
    "label": "My Family, My World"
   },
   "ar": {
@@ -963,7 +963,7 @@ const CH5_POOL = [
   "answerIndex": 3,
   "explanation": "✅ Buy/use, how often, how much.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#behav",
+   "url": "chapters/chapter-5-lesson.html#behav", "page": 98,
    "label": "Behavioral"
   },
   "ar": {
@@ -989,7 +989,7 @@ const CH5_POOL = [
   "answerIndex": 1,
   "explanation": "✅ Usage rate.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#behav",
+   "url": "chapters/chapter-5-lesson.html#behav", "page": 98,
    "label": "Usage rate"
   },
   "ar": {
@@ -1015,7 +1015,7 @@ const CH5_POOL = [
   "answerIndex": 3,
   "explanation": "✅ اسمها كمان law of disproportionality أو Pareto's Law.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#behav",
+   "url": "chapters/chapter-5-lesson.html#behav", "page": 98,
    "label": "80/20"
   },
   "ar": {
@@ -1041,7 +1041,7 @@ const CH5_POOL = [
   "answerIndex": 0,
   "explanation": "✅ ومثالها الأشهر معجون الأسنان.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#benefit",
+   "url": "chapters/chapter-5-lesson.html#benefit", "page": 99,
    "label": "Benefit"
   },
   "ar": {
@@ -1067,7 +1067,7 @@ const CH5_POOL = [
   "answerIndex": 0,
   "explanation": "✅ Large families · heavy users · Crest.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#toothpaste",
+   "url": "chapters/chapter-5-lesson.html#toothpaste", "page": 99,
    "label": "Toothpaste"
   },
   "ar": {
@@ -1087,7 +1087,7 @@ const CH5_POOL = [
   "answer": false,
   "explanation": "❌ خطأ: Cosmetic = مراهقين وشباب ومدخنين (Aqua-Fresh, Ultra Brite). الأطفال = Taste.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#toothpaste",
+   "url": "chapters/chapter-5-lesson.html#toothpaste", "page": 99,
    "label": "Toothpaste"
   },
   "ar": {
@@ -1107,7 +1107,7 @@ const CH5_POOL = [
   "answerIndex": 1,
   "explanation": "✅ Target market.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#target",
+   "url": "chapters/chapter-5-lesson.html#target", "page": 99,
    "label": "Target market"
   },
   "ar": {
@@ -1133,7 +1133,7 @@ const CH5_POOL = [
   "answerIndex": 0,
   "explanation": "✅ Mass market + standardized mix، تكييف بالحد الأدنى، وتوزيع مكثّف.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#undiff",
+   "url": "chapters/chapter-5-lesson.html#undiff", "page": 100,
    "label": "Standardized"
   },
   "ar": {
@@ -1153,7 +1153,7 @@ const CH5_POOL = [
   "answer": true,
   "explanation": "✅ صح، والجاذبية: كلفة إنتاج واتصالات أقل.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#undiff",
+   "url": "chapters/chapter-5-lesson.html#undiff", "page": 100,
    "label": "Standardized"
   },
   "ar": {
@@ -1173,7 +1173,7 @@ const CH5_POOL = [
   "answerIndex": 3,
   "explanation": "✅ Differentiated: شريحتين أو أكتر بمزيجات متعددة (ومتلها Nike).",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#diff",
+   "url": "chapters/chapter-5-lesson.html#diff", "page": 100,
    "label": "Differentiated"
   },
   "ar": {
@@ -1193,7 +1193,7 @@ const CH5_POOL = [
   "answer": false,
   "explanation": "❌ خطأ: <b>more ambitious</b>.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#diff",
+   "url": "chapters/chapter-5-lesson.html#diff", "page": 100,
    "label": "Differentiated"
   },
   "ar": {
@@ -1213,7 +1213,7 @@ const CH5_POOL = [
   "answerIndex": 3,
   "explanation": "✅ بدل حصة صغيرة من سوق كبير، حصة كبيرة من شريحة وحدة أو niche.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#concentrated",
+   "url": "chapters/chapter-5-lesson.html#concentrated", "page": 101,
    "label": "Concentrated"
   },
   "ar": {
@@ -1239,7 +1239,7 @@ const CH5_POOL = [
   "answerIndex": 0,
   "explanation": "✅ Niche.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#concentrated",
+   "url": "chapters/chapter-5-lesson.html#concentrated", "page": 101,
    "label": "Niche"
   },
   "ar": {
@@ -1259,7 +1259,7 @@ const CH5_POOL = [
   "answer": true,
   "explanation": "✅ صح: «global depth rather than national breadth».",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#concentrated",
+   "url": "chapters/chapter-5-lesson.html#concentrated", "page": 101,
    "label": "Winterhalter"
   },
   "ar": {
@@ -1273,7 +1273,7 @@ const CH5_POOL = [
   "answer": true,
   "explanation": "✅ صح.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#positioning",
+   "url": "chapters/chapter-5-lesson.html#positioning", "page": 101,
    "label": "Positioning examples"
   },
   "ar": {
@@ -1293,7 +1293,7 @@ const CH5_POOL = [
   "answerIndex": 3,
   "explanation": "✅ All of the above (+ competitor).",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#positioning",
+   "url": "chapters/chapter-5-lesson.html#positioning", "page": 101,
    "label": "Positioning strategies"
   },
   "ar": {
@@ -1319,7 +1319,7 @@ const CH5_POOL = [
   "answerIndex": 0,
   "explanation": "✅ Transformation advertising (ضمن Quality and Price).",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#pos-quality",
+   "url": "chapters/chapter-5-lesson.html#pos-quality", "page": 102,
    "label": "Transformation advertising"
   },
   "ar": {
@@ -1345,7 +1345,7 @@ const CH5_POOL = [
   "answerIndex": 0,
   "explanation": "✅ Use or user.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#pos-user",
+   "url": "chapters/chapter-5-lesson.html#pos-user", "page": 102,
    "label": "Use or user"
   },
   "ar": {
@@ -1365,7 +1365,7 @@ const CH5_POOL = [
   "answer": false,
   "explanation": "❌ خطأ: «good value (rather than low quality) at a reasonable price».",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#pos-quality",
+   "url": "chapters/chapter-5-lesson.html#pos-quality", "page": 102,
    "label": "Quality and price"
   },
   "ar": {
@@ -1385,7 +1385,7 @@ const CH5_POOL = [
   "answerIndex": 2,
   "explanation": "✅ GCCP.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#gccp",
+   "url": "chapters/chapter-5-lesson.html#gccp", "page": 103,
    "label": "GCCP"
   },
   "ar": {
@@ -1411,7 +1411,7 @@ const CH5_POOL = [
   "answerIndex": 3,
   "explanation": "✅ High-tech.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#gccp",
+   "url": "chapters/chapter-5-lesson.html#gccp", "page": 103,
    "label": "High-tech"
   },
   "ar": {
@@ -1431,7 +1431,7 @@ const CH5_POOL = [
   "answer": true,
   "explanation": "✅ صح.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#gccp",
+   "url": "chapters/chapter-5-lesson.html#gccp", "page": 103,
    "label": "Bipolar"
   },
   "ar": {
@@ -1451,7 +1451,7 @@ const CH5_POOL = [
   "answerIndex": 3,
   "explanation": "✅ Foreign consumer culture positioning.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#fccp",
+   "url": "chapters/chapter-5-lesson.html#fccp", "page": 103,
    "label": "FCCP"
   },
   "ar": {
@@ -1477,7 +1477,7 @@ const CH5_POOL = [
   "answerIndex": 1,
   "explanation": "✅ LCCP.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#lccp",
+   "url": "chapters/chapter-5-lesson.html#lccp", "page": 103,
    "label": "LCCP"
   },
   "ar": {
@@ -1497,7 +1497,7 @@ const CH5_POOL = [
   "answer": false,
   "explanation": "❌ خطأ: هاد <b>FCCP</b> (foreign).",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#pos-attr",
+   "url": "chapters/chapter-5-lesson.html#pos-attr", "page": 102,
    "label": "Attribute/FCCP"
   },
   "ar": {
@@ -1511,7 +1511,7 @@ const CH5_POOL = [
   "answer": true,
   "explanation": "✅ صح (الكتاب ذكرها تحت Competition).",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#pos-comp",
+   "url": "chapters/chapter-5-lesson.html#pos-comp", "page": 103,
    "label": "Competition"
   },
   "ar": {
@@ -1525,7 +1525,7 @@ const CH5_POOL = [
   "answer": true,
   "explanation": "✅ صح (خلاصة الفصل).",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#positioning",
+   "url": "chapters/chapter-5-lesson.html#positioning", "page": 104,
    "label": "Conclusion"
   },
   "ar": {

@@ -13,7 +13,7 @@ const CH1_POOL = [
   ],
   "answerIndex": 0,
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#by-executor",
+   "url": "chapters/chapter-1-lesson.html#by-executor", "page": 10,
    "label": "تصنيف البحوث تبعاً للجهة المنفذة"
   }
  },
@@ -29,7 +29,7 @@ const CH1_POOL = [
   ],
   "answerIndex": 1,
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#six-steps",
+   "url": "chapters/chapter-1-lesson.html#six-steps", "page": 14,
    "label": "خطوات البحث الإداري الست"
   }
  },
@@ -39,7 +39,7 @@ const CH1_POOL = [
   "explanation": "صحيح — هاد بالضبط الهدف من المجال التطبيقي للبحوث الإدارية.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#importance",
+   "url": "chapters/chapter-1-lesson.html#importance", "page": 9,
    "label": "ليش البحوث الإدارية مهمة؟"
   }
  },
@@ -49,7 +49,7 @@ const CH1_POOL = [
   "explanation": "خطأ — تطوير الفرضيات جزء من الخطوة الثانية (تطوير مقاربة للمشكلة)، مش الأولى.",
   "answer": false,
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#six-steps",
+   "url": "chapters/chapter-1-lesson.html#six-steps", "page": 14,
    "label": "خطوات البحث الإداري الست"
   }
  },
@@ -59,7 +59,7 @@ const CH1_POOL = [
   "explanation": "خطأ — الخطوة الأخيرة هي إعداد التقرير وتقديمه. تحليل البيانات هو الخطوة الخامسة.",
   "answer": false,
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#six-steps",
+   "url": "chapters/chapter-1-lesson.html#six-steps", "page": 17,
    "label": "خطوات البحث الإداري الست"
   }
  },
@@ -69,7 +69,7 @@ const CH1_POOL = [
   "explanation": "صحيح — تحديد الهدف بوضوح ودقة هو أول مواصفة من مواصفات البحث الجيد.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#good-research",
+   "url": "chapters/chapter-1-lesson.html#good-research", "page": 18,
    "label": "مواصفات البحث الجيد"
   }
  },
@@ -79,7 +79,7 @@ const CH1_POOL = [
   "explanation": "خطأ — البحث يساعد على اتخاذ القرارات المناسبة حيث يكون مجدياً، مش بالضرورة كل قرار بالمنظمة.",
   "answer": false,
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#qn-1-6",
+   "url": "chapters/chapter-1-lesson.html#qn-1-6", "page": 9,
    "label": "ليش البحوث الإدارية مهمة؟"
   }
  },
@@ -89,7 +89,7 @@ const CH1_POOL = [
   "explanation": "خطأ — من أهداف البحوث الإدارية بالمجال العلمي تطوير نظريات جديدة أو مقاييس جديدة للمتغيرات.",
   "answer": false,
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#importance",
+   "url": "chapters/chapter-1-lesson.html#importance", "page": 9,
    "label": "ليش البحوث الإدارية مهمة؟"
   }
  },
@@ -99,7 +99,7 @@ const CH1_POOL = [
   "explanation": "خطأ — نتائج الخطوة الأولى أولية فقط، وبتحتاج الخطوات التالية لتتحول لنتائج نهائية.",
   "answer": false,
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#six-steps",
+   "url": "chapters/chapter-1-lesson.html#six-steps", "page": 19,
    "label": "خطوات البحث الإداري الست"
   }
  },
@@ -109,7 +109,7 @@ const CH1_POOL = [
   "explanation": "خطأ — تصميم البحث يتضمن وضع خطة لتحليل البيانات، أما التحليل الفعلي فبيصير لاحقاً بخطوة تحضير وتحليل البيانات.",
   "answer": false,
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#six-steps",
+   "url": "chapters/chapter-1-lesson.html#six-steps", "page": 16,
    "label": "خطوات البحث الإداري الست"
   }
  },
@@ -123,7 +123,7 @@ const CH1_POOL = [
    "تطبيقي"
   ],
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#importance",
+   "url": "chapters/chapter-1-lesson.html#importance", "page": 9,
    "label": "ليش البحوث الإدارية مهمة؟"
   }
  },
@@ -137,7 +137,7 @@ const CH1_POOL = [
    "علمي"
   ],
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#importance",
+   "url": "chapters/chapter-1-lesson.html#importance", "page": 9,
    "label": "ليش البحوث الإدارية مهمة؟"
   }
  },
@@ -154,7 +154,7 @@ const CH1_POOL = [
   ],
   "answerIndex": 3,
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#by-executor",
+   "url": "chapters/chapter-1-lesson.html#by-executor", "page": 10,
    "label": "تصنيف البحوث تبعاً للجهة المنفذة"
   }
  },
@@ -171,7 +171,7 @@ const CH1_POOL = [
   ],
   "answerIndex": 1,
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#by-executor",
+   "url": "chapters/chapter-1-lesson.html#by-executor", "page": 10,
    "label": "تصنيف البحوث تبعاً للجهة المنفذة"
   }
  },
@@ -187,7 +187,7 @@ const CH1_POOL = [
    "التحديد الاولي لمسبب المشكلة"
   ],
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#six-steps",
+   "url": "chapters/chapter-1-lesson.html#six-steps", "page": 14,
    "label": "خطوات البحث الإداري الست"
   }
  },
@@ -201,7 +201,7 @@ const CH1_POOL = [
    "تطوير مقاربة"
   ],
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#six-steps",
+   "url": "chapters/chapter-1-lesson.html#six-steps", "page": 14,
    "label": "خطوات البحث الإداري الست"
   }
  },
@@ -214,7 +214,7 @@ const CH1_POOL = [
    "تصميم البحث"
   ],
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#six-steps",
+   "url": "chapters/chapter-1-lesson.html#six-steps", "page": 14,
    "label": "خطوات البحث الإداري الست"
   }
  },
@@ -231,7 +231,7 @@ const CH1_POOL = [
   ],
   "answerIndex": 3,
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#six-steps",
+   "url": "chapters/chapter-1-lesson.html#six-steps", "page": 14,
    "label": "خطوات البحث الإداري الست"
   }
  },
@@ -242,7 +242,7 @@ const CH1_POOL = [
   "explanation": "صحيح — هالتصنيف بالضبط أساس الفصل الأول.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#by-executor",
+   "url": "chapters/chapter-1-lesson.html#by-executor", "page": 10,
    "label": "تصنيف البحوث تبعاً للجهة المنفذة"
   }
  },
@@ -253,7 +253,7 @@ const CH1_POOL = [
   "explanation": "خطأ — العميل الأساسي للبحوث العلمية هو المجتمع العلمي، أما الإداريون فهم عملاء البحوث التطبيقية.",
   "answer": false,
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#by-executor",
+   "url": "chapters/chapter-1-lesson.html#by-executor", "page": 10,
    "label": "تصنيف البحوث تبعاً للجهة المنفذة"
   }
  },
@@ -264,7 +264,7 @@ const CH1_POOL = [
   "explanation": "صحيح — هاد من أهم مواصفات البحث الجيد المذكورة بالفصل.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#good-research",
+   "url": "chapters/chapter-1-lesson.html#good-research", "page": 18,
    "label": "مواصفات البحث الجيد"
   }
  },
@@ -275,7 +275,7 @@ const CH1_POOL = [
   "explanation": "خطأ — غالباً المنظمات تفضل جهات خارجية متخصصة لأنها أعلى خبرة، والقسم الداخلي أحياناً أقل جدوى اقتصادياً.",
   "answer": false,
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#who-executes",
+   "url": "chapters/chapter-1-lesson.html#who-executes", "page": 20,
    "label": "مين بينفذ البحث الإداري؟"
   }
  },
@@ -292,7 +292,7 @@ const CH1_POOL = [
   ],
   "answerIndex": 3,
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#decision-criteria",
+   "url": "chapters/chapter-1-lesson.html#decision-criteria", "page": 20,
    "label": "إمتى قرار عمل البحث يكون منطقي؟"
   }
  },
@@ -309,7 +309,7 @@ const CH1_POOL = [
   ],
   "answerIndex": 3,
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#importance",
+   "url": "chapters/chapter-1-lesson.html#importance", "page": 9,
    "label": "ليش البحوث الإدارية مهمة؟"
   }
  },
@@ -326,7 +326,7 @@ const CH1_POOL = [
   ],
   "answerIndex": 1,
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#importance",
+   "url": "chapters/chapter-1-lesson.html#importance", "page": 9,
    "label": "ليش البحوث الإدارية مهمة؟"
   }
  },
@@ -343,7 +343,7 @@ const CH1_POOL = [
   ],
   "answerIndex": 0,
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#by-executor",
+   "url": "chapters/chapter-1-lesson.html#by-executor", "page": 10,
    "label": "تصنيف البحوث تبعاً للجهة المنفذة"
   }
  },
@@ -357,7 +357,7 @@ const CH1_POOL = [
    "المسببات الاولية للمشكلة"
   ],
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#six-steps",
+   "url": "chapters/chapter-1-lesson.html#six-steps", "page": 14,
    "label": "خطوات البحث الإداري الست"
   }
  },
@@ -368,7 +368,7 @@ const CH1_POOL = [
   "answer": false,
   "explanation": "خطأ: البحث مبني على علاقات وروابط منطقية وليس على آراء، فالمعلومات تُجمع وتُفسَّر بشكل منظم.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#what-is-research",
+   "url": "chapters/chapter-1-lesson.html#what-is-research", "page": 9,
    "label": "شو هو البحث الإداري؟"
   }
  },
@@ -396,7 +396,7 @@ const CH1_POOL = [
   "answerIndex": 1,
   "explanation": "الباحثون بالجامعات والمعاهد ينجزونها، وأهدافها بيختارها الباحث نفسه، ومرونتها بالوقت أعلى.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#by-executor",
+   "url": "chapters/chapter-1-lesson.html#by-executor", "page": 10,
    "label": "تصنيف البحوث تبعاً للجهة المنفذة"
   }
  },
@@ -407,7 +407,7 @@ const CH1_POOL = [
   "answer": false,
   "explanation": "خطأ: أولاً بنحدد المشكلة بدقة، وبعدها بنبحث عن الحلول.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#by-goals",
+   "url": "chapters/chapter-1-lesson.html#by-goals", "page": 11,
    "label": "تصنيف البحوث تبعاً لأهدافها"
   }
  },
@@ -418,7 +418,7 @@ const CH1_POOL = [
   "answer": true,
   "explanation": "صحيح: قد تكون موجودة حالياً أو من المحتمل أن تظهر مستقبلاً.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#by-goals",
+   "url": "chapters/chapter-1-lesson.html#by-goals", "page": 10,
    "label": "تصنيف البحوث تبعاً لأهدافها"
   }
  },
@@ -435,7 +435,7 @@ const CH1_POOL = [
   "answerIndex": 3,
   "explanation": "البحوث الإدارية بتخدم وظائف التسويق والإنتاج والموارد البشرية والمالية.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#by-function",
+   "url": "chapters/chapter-1-lesson.html#by-function", "page": 13,
    "label": "تصنيف البحوث تبعاً لوظائف المنظمة"
   }
  },
@@ -452,7 +452,7 @@ const CH1_POOL = [
   "answerIndex": 1,
   "explanation": "الترتيب: تحديد أولي، مقاربة، تصميم، ثم العمل الميداني (الرابعة)، فتحليل البيانات، فالتقرير.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#six-steps",
+   "url": "chapters/chapter-1-lesson.html#six-steps", "page": 16,
    "label": "خطوات البحث الإداري الست"
   }
  },
@@ -469,7 +469,7 @@ const CH1_POOL = [
   "answerIndex": 3,
   "explanation": "مراجعة الاستمارات وتشفيرها وأرشفتها هي جزء من تحضير وتحليل البيانات.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#six-steps",
+   "url": "chapters/chapter-1-lesson.html#six-steps", "page": 16,
    "label": "خطوات البحث الإداري الست"
   }
  },
@@ -480,7 +480,7 @@ const CH1_POOL = [
   "answer": true,
   "explanation": "صحيح: الاختيار والتدريب والإشراف والتقييم الملائم لطاقم العمل الميداني.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#six-steps",
+   "url": "chapters/chapter-1-lesson.html#six-steps", "page": 16,
    "label": "خطوات البحث الإداري الست"
   }
  },
@@ -497,7 +497,7 @@ const CH1_POOL = [
   "answerIndex": 1,
   "explanation": "القرار الصحيح مبني على معلومات ملائمة ودقيقة وموثوقة وحديثة، مو على الحدس والتخمين وحدهم.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#role-of-research",
+   "url": "chapters/chapter-1-lesson.html#role-of-research", "page": 18,
    "label": "دور البحوث باتخاذ القرارات الإدارية"
   }
  },
@@ -508,7 +508,7 @@ const CH1_POOL = [
   "answer": false,
   "explanation": "خطأ: هذا وصف البيئة الخارجية. البيئة الداخلية تحت سيطرة المنظمة (تسويق، إنتاج، موارد بشرية، مالية، نظم معلومات).",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#role-of-research",
+   "url": "chapters/chapter-1-lesson.html#role-of-research", "page": 17,
    "label": "دور البحوث باتخاذ القرارات الإدارية"
   }
  },
@@ -525,7 +525,7 @@ const CH1_POOL = [
   "answerIndex": 2,
   "explanation": "أصحاب المصالح: المستهلكين، الموظفين، المساهمين، الموردين.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#role-of-research",
+   "url": "chapters/chapter-1-lesson.html#role-of-research", "page": 17,
    "label": "دور البحوث باتخاذ القرارات الإدارية"
   }
  },
@@ -536,7 +536,7 @@ const CH1_POOL = [
   "answer": true,
   "explanation": "صحيح: وصف عملية البحث بشكل مفصل.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#good-research",
+   "url": "chapters/chapter-1-lesson.html#good-research", "page": 18,
    "label": "مواصفات البحث الجيد"
   }
  },
@@ -547,7 +547,7 @@ const CH1_POOL = [
   "answer": true,
   "explanation": "صحيح: تبرير الاستنتاجات، وعدم توسيع الاستقراء بتجارب الباحث الشخصية.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#good-research",
+   "url": "chapters/chapter-1-lesson.html#good-research", "page": 19,
    "label": "مواصفات البحث الجيد"
   }
  },
@@ -564,7 +564,7 @@ const CH1_POOL = [
   "answerIndex": 1,
   "explanation": "الشرط: المنافع المتوقعة أكبر من التكاليف.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#decision-criteria",
+   "url": "chapters/chapter-1-lesson.html#decision-criteria", "page": 19,
    "label": "إمتى قرار عمل البحث يكون منطقي؟"
   }
  },
@@ -575,7 +575,7 @@ const CH1_POOL = [
   "answer": false,
   "explanation": "خطأ: الاتجاه نحو القسم الداخلي قليل لأنه قد يكون أقل خبرة أو غير مجدٍ اقتصادياً؛ المنظمات تفضل جهات خارجية متخصصة.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#who-executes",
+   "url": "chapters/chapter-1-lesson.html#who-executes", "page": 20,
    "label": "مين بينفذ البحث الإداري؟"
   }
  },
@@ -592,7 +592,7 @@ const CH1_POOL = [
   "answerIndex": 3,
   "explanation": "نوعان: خدمات بحثية متكاملة، وخدمات بحثية متخصصة بمجال معين.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#who-executes",
+   "url": "chapters/chapter-1-lesson.html#who-executes", "page": 20,
    "label": "مين بينفذ البحث الإداري؟"
   }
  },
@@ -613,7 +613,7 @@ const CH1_POOL = [
   "answer": true,
   "explanation": "صحيح: انخفاض المبيعات ← بحث لتحديد الأسباب ← بحث لتحديد الحلول ← قرار.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#kelloggs-toyota",
+   "url": "chapters/chapter-1-lesson.html#kelloggs-toyota", "page": 11,
    "label": "مثالا Kellogg's وToyota"
   }
  }

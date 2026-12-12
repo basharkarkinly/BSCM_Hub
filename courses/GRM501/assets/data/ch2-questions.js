@@ -14,7 +14,7 @@ const CH2_POOL = [
   ],
   "answerIndex": 3,
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#problem-vs-symptom",
+   "url": "chapters/chapter-2-lesson.html#problem-vs-symptom", "page": 28,
    "label": "الفرق بين المشكلة والعَرَض"
   }
  },
@@ -31,7 +31,7 @@ const CH2_POOL = [
   ],
   "answerIndex": 1,
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#problem-vs-symptom",
+   "url": "chapters/chapter-2-lesson.html#problem-vs-symptom", "page": 29,
    "label": "الفرق بين المشكلة والعَرَض"
   }
  },
@@ -47,7 +47,7 @@ const CH2_POOL = [
   ],
   "answerIndex": 1,
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#tasks",
+   "url": "chapters/chapter-2-lesson.html#tasks", "page": 26,
    "label": "المهام المرتبطة بالتحديد الأولي"
   }
  },
@@ -63,7 +63,7 @@ const CH2_POOL = [
   ],
   "answerIndex": 1,
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#importance-of-defining",
+   "url": "chapters/chapter-2-lesson.html#importance-of-defining", "page": 30,
    "label": "ليش التحديد الأولي للمشكلة هو الخطوة الأهم؟"
   }
  },
@@ -80,7 +80,7 @@ const CH2_POOL = [
   ],
   "answerIndex": 2,
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#tasks",
+   "url": "chapters/chapter-2-lesson.html#tasks", "page": 26,
    "label": "المهام المرتبطة بالتحديد الأولي"
   }
  },
@@ -97,7 +97,7 @@ const CH2_POOL = [
   ],
   "answerIndex": 0,
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#experts",
+   "url": "chapters/chapter-2-lesson.html#experts", "page": 32,
    "label": "مقابلات مع الخبراء"
   }
  },
@@ -107,7 +107,7 @@ const CH2_POOL = [
   "answer": false,
   "explanation": "خطأ: مهام الخطوة الأولى: مناقشات الإدارة، مقابلات الخبراء، الدراسات السابقة، البيانات الثانوية، البحوث النوعية. الاستبيان يأتي لاحقاً.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#tasks",
+   "url": "chapters/chapter-2-lesson.html#tasks", "page": 26,
    "label": "المهام المرتبطة بالتحديد الأولي"
   }
  },
@@ -117,7 +117,7 @@ const CH2_POOL = [
   "answer": true,
   "explanation": "صحيح.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#tasks",
+   "url": "chapters/chapter-2-lesson.html#tasks", "page": 26,
    "label": "المهام المرتبطة بالتحديد الأولي"
   }
  },
@@ -127,7 +127,7 @@ const CH2_POOL = [
   "answer": false,
   "explanation": "خطأ: نتائجها أولية، ومنها بتنشتق التساؤلات والفرضيات.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#importance-of-defining",
+   "url": "chapters/chapter-2-lesson.html#importance-of-defining", "page": 28,
    "label": "ليش التحديد الأولي للمشكلة هو الخطوة الأهم؟"
   }
  },
@@ -137,7 +137,7 @@ const CH2_POOL = [
   "answer": true,
   "explanation": "صحيح: تحليل النطاق المحيط بالمشكلة جزء من الخطوة الأولى.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#environment",
+   "url": "chapters/chapter-2-lesson.html#environment", "page": 35,
    "label": "تحليل النطاق المحيط بالمشكلة"
   }
  },
@@ -147,7 +147,7 @@ const CH2_POOL = [
   "answer": true,
   "explanation": "صحيح.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#importance-of-defining",
+   "url": "chapters/chapter-2-lesson.html#importance-of-defining", "page": 28,
    "label": "ليش التحديد الأولي للمشكلة هو الخطوة الأهم؟"
   }
  },
@@ -157,7 +157,7 @@ const CH2_POOL = [
   "answer": true,
   "explanation": "صحيح: من مهامها البحوث النوعية.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#qualitative-research",
+   "url": "chapters/chapter-2-lesson.html#qualitative-research", "page": 35,
    "label": "البحوث النوعية"
   }
  },
@@ -167,7 +167,7 @@ const CH2_POOL = [
   "answer": true,
   "explanation": "صحيح: مخرجاتها (المسببات الأولية) بتُشتق منها التساؤلات التي تُطوَّر لفرضيات.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#importance-of-defining",
+   "url": "chapters/chapter-2-lesson.html#importance-of-defining", "page": 43,
    "label": "ليش التحديد الأولي للمشكلة هو الخطوة الأهم؟"
   }
  },
@@ -184,7 +184,7 @@ const CH2_POOL = [
   "answerIndex": 2,
   "explanation": "المشكلة هي الفجوة بين الواقع الحالي والمرغوب، أما العرَض فهو مؤشر عليها.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#problem-vs-symptom",
+   "url": "chapters/chapter-2-lesson.html#problem-vs-symptom", "page": 28,
    "label": "الفرق بين المشكلة والعَرَض"
   }
  },
@@ -195,7 +195,7 @@ const CH2_POOL = [
   "answer": true,
   "explanation": "صحيح.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#problem-vs-symptom",
+   "url": "chapters/chapter-2-lesson.html#problem-vs-symptom", "page": 29,
    "label": "الفرق بين المشكلة والعَرَض"
   }
  },
@@ -206,7 +206,7 @@ const CH2_POOL = [
   "answer": false,
   "explanation": "خطأ: هو السبب الرئيسي للفشل وضياع الجهود والأموال اللي بتُنفق بعده.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#importance-of-defining",
+   "url": "chapters/chapter-2-lesson.html#importance-of-defining", "page": 28,
    "label": "ليش التحديد الأولي للمشكلة هو الخطوة الأهم؟"
   }
  },
@@ -223,7 +223,7 @@ const CH2_POOL = [
   "answerIndex": 2,
   "explanation": "الثانوية جُمعت سابقاً لغايات غير المشكلة البحثية الحالية.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#secondary-data",
+   "url": "chapters/chapter-2-lesson.html#secondary-data", "page": 34,
    "label": "تحليل البيانات الثانوية"
   }
  },
@@ -234,7 +234,7 @@ const CH2_POOL = [
   "answer": false,
   "explanation": "خطأ: لا تُجمع البيانات الأولية حتى تُحلل الثانوية.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#secondary-data",
+   "url": "chapters/chapter-2-lesson.html#secondary-data", "page": 34,
    "label": "تحليل البيانات الثانوية"
   }
  },
@@ -245,7 +245,7 @@ const CH2_POOL = [
   "answer": false,
   "explanation": "خطأ: البيانات الثانوية سريعة ورخيصة لأنها متاحة من مصادر الحكومة والأعمال.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#secondary-data",
+   "url": "chapters/chapter-2-lesson.html#secondary-data", "page": 34,
    "label": "تحليل البيانات الثانوية"
   }
  },
@@ -262,7 +262,7 @@ const CH2_POOL = [
   "answerIndex": 3,
   "explanation": "هذه هي خصائصها الأساسية.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#qualitative-research",
+   "url": "chapters/chapter-2-lesson.html#qualitative-research", "page": 35,
    "label": "البحوث النوعية"
   }
  },
@@ -273,7 +273,7 @@ const CH2_POOL = [
   "answer": true,
   "explanation": "صحيح.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#qualitative-research",
+   "url": "chapters/chapter-2-lesson.html#qualitative-research", "page": 35,
    "label": "البحوث النوعية"
   }
  },
@@ -290,7 +290,7 @@ const CH2_POOL = [
   "answerIndex": 2,
   "explanation": "قد تكون الحالات موظفين، مستهلكين، متاجر، أو مواقع إلكترونية.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#qualitative-research",
+   "url": "chapters/chapter-2-lesson.html#qualitative-research", "page": 35,
    "label": "البحوث النوعية"
   }
  },
@@ -301,7 +301,7 @@ const CH2_POOL = [
   "answer": false,
   "explanation": "خطأ: البحث بيزوّد بالمعلومات فقط؛ الحلول تتطلب محاكمة وتقديراً إدارياً.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#decision-makers",
+   "url": "chapters/chapter-2-lesson.html#decision-makers", "page": 31,
    "label": "مناقشات مع صناع القرار"
   }
  },
@@ -318,7 +318,7 @@ const CH2_POOL = [
   "answerIndex": 2,
   "explanation": "الثقة والتعاون والصدق وعدم الأهداف الخفية والإبداع بدل النمطية…",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#seven-cs",
+   "url": "chapters/chapter-2-lesson.html#seven-cs", "page": 32,
    "label": "صفات التفاعل (7 C's)"
   }
  },
@@ -335,7 +335,7 @@ const CH2_POOL = [
   "answerIndex": 2,
   "explanation": "تشمل: تاريخ المشكلة، البدائل ومعيار تقييمها، المقترحات، المعلومات اللازمة وكيفية استخدامها، وثقافة المنظمة.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#decision-makers",
+   "url": "chapters/chapter-2-lesson.html#decision-makers", "page": 31,
    "label": "مناقشات مع صناع القرار"
   }
  },
@@ -346,7 +346,7 @@ const CH2_POOL = [
   "answer": true,
   "explanation": "صحيح: كلا النوعين.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#environment",
+   "url": "chapters/chapter-2-lesson.html#environment", "page": 36,
    "label": "تحليل النطاق المحيط بالمشكلة"
   }
  },
@@ -363,7 +363,7 @@ const CH2_POOL = [
   "answerIndex": 2,
   "explanation": "قوانين وتشريعات تؤثر على المنظمات والأفراد.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#environment",
+   "url": "chapters/chapter-2-lesson.html#environment", "page": 36,
    "label": "تحليل النطاق المحيط بالمشكلة"
   }
  },
@@ -380,7 +380,7 @@ const CH2_POOL = [
   "answerIndex": 2,
   "explanation": "هذه عناصر البيئة الاقتصادية.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#environment",
+   "url": "chapters/chapter-2-lesson.html#environment", "page": 36,
    "label": "تحليل النطاق المحيط بالمشكلة"
   }
  },
@@ -391,7 +391,7 @@ const CH2_POOL = [
   "answer": true,
   "explanation": "صحيح.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#environment",
+   "url": "chapters/chapter-2-lesson.html#environment", "page": 36,
    "label": "تحليل النطاق المحيط بالمشكلة"
   }
  },
@@ -408,7 +408,7 @@ const CH2_POOL = [
   "answerIndex": 3,
   "explanation": "التعريف الواسع بلا توجيه، أما الضيق فيعيق المسارات البديلة.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#define-problem",
+   "url": "chapters/chapter-2-lesson.html#define-problem", "page": 40,
    "label": "تحديد المشكلة البحثية"
   }
  },
@@ -419,7 +419,7 @@ const CH2_POOL = [
   "answer": true,
   "explanation": "صحيح.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#define-problem",
+   "url": "chapters/chapter-2-lesson.html#define-problem", "page": 40,
    "label": "تحديد المشكلة البحثية"
   }
  },
@@ -435,7 +435,7 @@ const CH2_POOL = [
   ],
   "answerIndex": 3,
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#tasks",
+   "url": "chapters/chapter-2-lesson.html#tasks", "page": 26,
    "label": "مهام تحديد المشكلة"
   }
  },
@@ -451,7 +451,7 @@ const CH2_POOL = [
   ],
   "answerIndex": 0,
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#tasks",
+   "url": "chapters/chapter-2-lesson.html#tasks", "page": 26,
    "label": "مهام تحديد المشكلة"
   }
  }

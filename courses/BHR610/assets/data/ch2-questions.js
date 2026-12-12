@@ -8,7 +8,7 @@ const CH2_POOL = [
   "answer": false,
   "explanation": "خطأ حسب مفتاح أسئلة الفصل بالمقرر: بناء الفريق ما بيقتصر على الإدارة العليا؛ هو عملية مخططة بيشارك فيها الأعضاء (المشاركة باتخاذ القرارات، الإدارة الذاتية)، ودور الإدارة العليا هو «الدعم التنظيمي».",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#selection",
+   "url": "chapters/chapter-2-lesson.html#selection", "page": 59,
    "label": "معايير اختيار أعضاء الفريق"
   }
  },
@@ -30,7 +30,7 @@ const CH2_POOL = [
   "answer": true,
   "explanation": "صحيح.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#norming",
+   "url": "chapters/chapter-2-lesson.html#norming", "page": 74,
    "label": "مرحلة التنميط"
   }
  },
@@ -63,7 +63,7 @@ const CH2_POOL = [
   "answer": false,
   "explanation": "خطأ: الفريق الفعال يحقق أهداف المنظمة وأهداف الأعضاء معاً.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#effective-traits",
+   "url": "chapters/chapter-2-lesson.html#effective-traits", "page": 68,
    "label": "خصائص الفرق الفعالة"
   }
  },
@@ -131,7 +131,7 @@ const CH2_POOL = [
   "answerIndex": 0,
   "explanation": "حسب مفتاح المقرر: منهج القيم يركز على الموقف الشامل للفريق تجاه عمله والقيم التي يتبناها. أما «توضيح الأدوار وتوقعاتها» فهو منهج تعريف الدور.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#approaches",
+   "url": "chapters/chapter-2-lesson.html#approaches", "page": 62,
    "label": "مناهج بناء الفريق"
   }
  },
@@ -142,7 +142,7 @@ const CH2_POOL = [
   "answer": true,
   "explanation": "صحيح: من مبادئ العلاقات الإنسانية.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#human-relations",
+   "url": "chapters/chapter-2-lesson.html#human-relations", "page": 69,
    "label": "العلاقات الإنسانية"
   }
  },
@@ -153,7 +153,7 @@ const CH2_POOL = [
   "answer": false,
   "explanation": "خطأ: كثرة النزاعات في مرحلة الاضطراب (العاصفة).",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#storming",
+   "url": "chapters/chapter-2-lesson.html#storming", "page": 72,
    "label": "مرحلة العاصفة"
   }
  },
@@ -170,7 +170,7 @@ const CH2_POOL = [
   "answerIndex": 2,
   "explanation": "المؤشر هو ارتفاع الهدر لا انخفاضه.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#indicators",
+   "url": "chapters/chapter-2-lesson.html#indicators", "page": 58,
    "label": "مؤشرات الحاجة لبناء الفريق"
   }
  },
@@ -187,7 +187,7 @@ const CH2_POOL = [
   "answerIndex": 3,
   "explanation": "كلها من أهداف بناء الفريق.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#goals",
+   "url": "chapters/chapter-2-lesson.html#goals", "page": 58,
    "label": "أهداف بناء فرق العمل"
   }
  },
@@ -204,7 +204,7 @@ const CH2_POOL = [
   "answerIndex": 2,
   "explanation": "هذا هو الترتيب.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#stages",
+   "url": "chapters/chapter-2-lesson.html#stages", "page": 71,
    "label": "دورة حياة الفريق"
   }
  },
@@ -215,7 +215,7 @@ const CH2_POOL = [
   "answer": true,
   "explanation": "صحيح.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#concept",
+   "url": "chapters/chapter-2-lesson.html#concept", "page": 57,
    "label": "مفهوم بناء الفرق"
   }
  },
@@ -226,7 +226,7 @@ const CH2_POOL = [
   "answer": true,
   "explanation": "صحيح.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#goals",
+   "url": "chapters/chapter-2-lesson.html#goals", "page": 58,
    "label": "أهداف بناء فرق العمل"
   }
  },
@@ -237,7 +237,7 @@ const CH2_POOL = [
   "answer": true,
   "explanation": "صحيح.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#indicators",
+   "url": "chapters/chapter-2-lesson.html#indicators", "page": 58,
    "label": "مؤشرات الحاجة لبناء الفريق"
   }
  },
@@ -248,7 +248,7 @@ const CH2_POOL = [
   "answer": false,
   "explanation": "خطأ: من فوائدها تقليل الاعتماد على الوصف الوظيفي.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#benefits",
+   "url": "chapters/chapter-2-lesson.html#benefits", "page": 60,
    "label": "فوائد بناء الفرق"
   }
  },
@@ -259,7 +259,7 @@ const CH2_POOL = [
   "answer": true,
   "explanation": "صحيح، ويناسب القطاع العام والطوعي.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#approaches",
+   "url": "chapters/chapter-2-lesson.html#approaches", "page": 62,
    "label": "مناهج بناء الفريق"
   }
  },
@@ -270,7 +270,7 @@ const CH2_POOL = [
   "answer": false,
   "explanation": "خطأ: يركز على ما يفعله الناس وما يحتاجونه من الآخرين وليس على مشاعرهم.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#approaches",
+   "url": "chapters/chapter-2-lesson.html#approaches", "page": 62,
    "label": "مناهج بناء الفريق"
   }
  },
@@ -281,7 +281,7 @@ const CH2_POOL = [
   "answer": true,
   "explanation": "صحيح.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#approaches",
+   "url": "chapters/chapter-2-lesson.html#approaches", "page": 63,
    "label": "مناهج بناء الفريق"
   }
  },
@@ -292,7 +292,7 @@ const CH2_POOL = [
   "answer": true,
   "explanation": "صحيح.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#approaches",
+   "url": "chapters/chapter-2-lesson.html#approaches", "page": 63,
    "label": "مناهج بناء الفريق"
   }
  },
@@ -303,7 +303,7 @@ const CH2_POOL = [
   "answer": true,
   "explanation": "صحيح.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#social-being",
+   "url": "chapters/chapter-2-lesson.html#social-being", "page": 64,
    "label": "منهج الكينونة الاجتماعية"
   }
  },
@@ -314,7 +314,7 @@ const CH2_POOL = [
   "answer": true,
   "explanation": "صحيح.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#forming",
+   "url": "chapters/chapter-2-lesson.html#forming", "page": 71,
    "label": "مرحلة التشكيل"
   }
  },
@@ -325,7 +325,7 @@ const CH2_POOL = [
   "answer": false,
   "explanation": "خطأ: هي مرحلة وسيطة تمهّد للإنجاز ويجب ألا تطول.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#norming",
+   "url": "chapters/chapter-2-lesson.html#norming", "page": 74,
    "label": "مرحلة التنميط"
   }
  },
@@ -336,7 +336,7 @@ const CH2_POOL = [
   "answer": true,
   "explanation": "صحيح.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#performing",
+   "url": "chapters/chapter-2-lesson.html#performing", "page": 76,
    "label": "مرحلة الإنجاز"
   }
  },
@@ -347,7 +347,7 @@ const CH2_POOL = [
   "answer": true,
   "explanation": "صحيح.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#adjourning",
+   "url": "chapters/chapter-2-lesson.html#adjourning", "page": 76,
    "label": "مرحلة الانتهاء"
   }
  },
@@ -358,7 +358,7 @@ const CH2_POOL = [
   "answer": false,
   "explanation": "خطأ: هذه الأدوار الاجتماعية العاطفية. أدوار المهام تركز على إنجاز أهداف الفريق.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#selection",
+   "url": "chapters/chapter-2-lesson.html#selection", "page": 79,
    "label": "معايير اختيار أعضاء الفريق"
   }
  },
@@ -375,7 +375,7 @@ const CH2_POOL = [
   "answerIndex": 2,
   "explanation": "منهج القيم.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#approaches",
+   "url": "chapters/chapter-2-lesson.html#approaches", "page": 63,
    "label": "مناهج بناء الفريق"
   }
  },
@@ -392,7 +392,7 @@ const CH2_POOL = [
   "answerIndex": 3,
   "explanation": "منهج تعريف الدور.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#approaches",
+   "url": "chapters/chapter-2-lesson.html#approaches", "page": 62,
    "label": "مناهج بناء الفريق"
   }
  },
@@ -409,7 +409,7 @@ const CH2_POOL = [
   "answerIndex": 0,
   "explanation": "الكرامة الإنسانية، الفروق الفردية، المصلحة المشتركة، الحوافز.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#human-relations",
+   "url": "chapters/chapter-2-lesson.html#human-relations", "page": 69,
    "label": "العلاقات الإنسانية"
   }
  },
@@ -426,7 +426,7 @@ const CH2_POOL = [
   "answerIndex": 2,
   "explanation": "الفيزيولوجية ثم الأمان ثم الانتماء ثم المركز الاجتماعي ثم تحقيق الذات.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#theories",
+   "url": "chapters/chapter-2-lesson.html#theories", "page": 70,
    "label": "النظريات السلوكية والإدارية"
   }
  },
@@ -443,7 +443,7 @@ const CH2_POOL = [
   "answerIndex": 0,
   "explanation": "مرحلة الإنجاز (الإنتاج).",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#performing",
+   "url": "chapters/chapter-2-lesson.html#performing", "page": 76,
    "label": "مرحلة الإنجاز"
   }
  },
@@ -460,7 +460,7 @@ const CH2_POOL = [
   "answerIndex": 0,
   "explanation": "وهي من أصعب المراحل بالنسبة لفرق العمل الدولية.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#storming",
+   "url": "chapters/chapter-2-lesson.html#storming", "page": 72,
    "label": "مرحلة العاصفة"
   }
  },
@@ -471,7 +471,7 @@ const CH2_POOL = [
   "answer": false,
   "explanation": "خطأ: هو حدث مخطط له بعناية.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#concept",
+   "url": "chapters/chapter-2-lesson.html#concept", "page": 57,
    "label": "مفهوم بناء الفرق"
   }
  },
@@ -482,7 +482,7 @@ const CH2_POOL = [
   "answer": false,
   "explanation": "خطأ: الأخيرة هي الانتهاء. العاصفة هي الثانية.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#stages",
+   "url": "chapters/chapter-2-lesson.html#stages", "page": 71,
    "label": "دورة حياة الفريق"
   }
  },
@@ -493,7 +493,7 @@ const CH2_POOL = [
   "answer": false,
   "explanation": "خطأ: هذا منهج تعريف الدور. منهج ما بين الأشخاص يركز على التفاعل الشخصي والثقة.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#approaches",
+   "url": "chapters/chapter-2-lesson.html#approaches", "page": 62,
    "label": "مناهج بناء الفريق"
   }
  },
@@ -504,7 +504,7 @@ const CH2_POOL = [
   "answer": false,
   "explanation": "خطأ: يجب ألا تطول لأنها مرحلة وسيطة.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#norming",
+   "url": "chapters/chapter-2-lesson.html#norming", "page": 74,
    "label": "مرحلة التنميط"
   }
  }

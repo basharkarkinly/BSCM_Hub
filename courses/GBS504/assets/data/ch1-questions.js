@@ -14,7 +14,7 @@ const CH1_POOL = [
   "answerIndex": 3,
   "explanation": "تطبيقات الحاسوب في الإدارة = برمجيات تساعد المستخدمين والمديرين في ممارسة وظائفهم الإدارية.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#c1-management-apps",
+   "url": "chapters/chapter-1-lesson.html#c1-management-apps", "page": 4,
    "label": "تطبيقات الحاسوب في الإدارة"
   }
  },
@@ -48,7 +48,7 @@ const CH1_POOL = [
   "answerIndex": 3,
   "explanation": "تعلّم الآلة يندرج ضمن برامج التنقيب في البيانات، وهي من تطبيقات البرمجيات المتقدمة.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#c1-datamining",
+   "url": "chapters/chapter-1-lesson.html#c1-datamining", "page": 22,
    "label": "التنقيب في البيانات"
   }
  },
@@ -65,7 +65,7 @@ const CH1_POOL = [
   "answerIndex": 1,
   "explanation": "Excel وAccess كلاهما من التطبيقات المرتبطة بمعالجة وتنظيم قواعد البيانات.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#c1-general-apps",
+   "url": "chapters/chapter-1-lesson.html#c1-general-apps", "page": 33,
    "label": "ذات الأغراض العامة"
   }
  },
@@ -82,7 +82,7 @@ const CH1_POOL = [
   "answerIndex": 0,
   "explanation": "الاتجاه الحديث في أتمتة المكاتب يقلل الاعتماد على الأرشفة الورقية لصالح الأرشفة الرقمية المنظمة.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#c1-office-requirements",
+   "url": "chapters/chapter-1-lesson.html#c1-office-requirements", "page": 16,
    "label": "متطلبات بيئة المكتب"
   }
  },
@@ -99,7 +99,7 @@ const CH1_POOL = [
   "answerIndex": 1,
   "explanation": "الوظائف الأربع الأساسية لأتمتة المكتب: إنشاء، معالجة، توزيع، وأرشفة المستندات.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#c1-office-functions",
+   "url": "chapters/chapter-1-lesson.html#c1-office-functions", "page": 16,
    "label": "الوظائف الأساسية لأتمتة أي مكتب"
   }
  },
@@ -116,7 +116,7 @@ const CH1_POOL = [
   "answerIndex": 1,
   "explanation": "الحواسيب خاصة الأغراض مصممة لتنفيذ وظيفة محددة (توجيه طائرات، أقمار صناعية، مراقبة تصنيع...).",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#c1-by-purpose",
+   "url": "chapters/chapter-1-lesson.html#c1-by-purpose", "page": 10,
    "label": "من حيث الغرض"
   }
  },
@@ -133,7 +133,7 @@ const CH1_POOL = [
   "answerIndex": 1,
   "explanation": "الحاسوب آلة سريعة ودقيقة ولا تتعب، لكنه لا يملك ذكاءً ذاتياً كالإنسان — وهذا عيبه الرئيسي.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#c1-weakness",
+   "url": "chapters/chapter-1-lesson.html#c1-weakness", "page": 8,
    "label": "العيب الرئيسي"
   }
  },
@@ -150,7 +150,7 @@ const CH1_POOL = [
   "answerIndex": 3,
   "explanation": "المفسّر يترجم وينفّذ تعليمة بتعليمة دون إنتاج ملف كائن، أما المترجم فيترجم البرنامج كاملاً مرة واحدة وينتج برنامج كائن قابل للتنفيذ المباشر.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#c1-interpreter",
+   "url": "chapters/chapter-1-lesson.html#c1-interpreter", "page": 28,
    "label": "المفسّر (Interpreter)"
   }
  },
@@ -167,7 +167,7 @@ const CH1_POOL = [
   "answerIndex": 0,
   "explanation": "الحاسوب التناظري يقيس ظواهر طبيعية مستمرة (كالحرارة ودقات القلب) ويحوّلها لقيم متناظرة.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#c1-by-type",
+   "url": "chapters/chapter-1-lesson.html#c1-by-type", "page": 8,
    "label": "من حيث النوع"
   }
  },
@@ -184,7 +184,7 @@ const CH1_POOL = [
   "answerIndex": 3,
   "explanation": "هذه الثلاثة تشكّل البنية الأساسية لأي نظام حاسوب.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#c1-system-units",
+   "url": "chapters/chapter-1-lesson.html#c1-system-units", "page": 4,
    "label": "وحدات نظام الحاسوب"
   }
  },
@@ -201,7 +201,7 @@ const CH1_POOL = [
   "answerIndex": 0,
   "explanation": "الثلاثة أنواع الأساسية لمترجمات اللغات: Interpreter, Compiler, Assembler.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#c1-system-types",
+   "url": "chapters/chapter-1-lesson.html#c1-system-types", "page": 27,
    "label": "برامج النظام ومترجمات اللغات"
   }
  },
@@ -218,7 +218,7 @@ const CH1_POOL = [
   "answerIndex": 2,
   "explanation": "الأربعة أنظمة المذكورة في الملخص لتصنيف أنظمة أتمتة المكاتب.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#c1-automation-systems",
+   "url": "chapters/chapter-1-lesson.html#c1-automation-systems", "page": 17,
    "label": "أنظمة أتمتة المكاتب الأربعة"
   }
  },
@@ -229,7 +229,7 @@ const CH1_POOL = [
   "answer": true,
   "explanation": "صحيح: هذا تعريف الحاسوب.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#c1-definition",
+   "url": "chapters/chapter-1-lesson.html#c1-definition", "page": 6,
    "label": "تعريف الحاسوب"
   }
  },
@@ -240,7 +240,7 @@ const CH1_POOL = [
   "answer": true,
   "explanation": "صحيح: هذه ميزة «الاجتهاد».",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#c1-features",
+   "url": "chapters/chapter-1-lesson.html#c1-features", "page": 7,
    "label": "مزايا الحاسوب"
   }
  },
@@ -251,7 +251,7 @@ const CH1_POOL = [
   "answer": false,
   "explanation": "خطأ: العيب الرئيسي للحاسوب هو عدم الذكاء، فهو آلة بلا ذكاء خاص.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#c1-weakness",
+   "url": "chapters/chapter-1-lesson.html#c1-weakness", "page": 8,
    "label": "العيب الرئيسي"
   }
  },
@@ -268,7 +268,7 @@ const CH1_POOL = [
   "answerIndex": 2,
   "explanation": "الحاسوب بلا ذكاء خاص؛ وهذا هو عيبه الرئيسي مقارنة بالإنسان.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#c1-features",
+   "url": "chapters/chapter-1-lesson.html#c1-features", "page": 8,
    "label": "مزايا الحاسوب"
   }
  },
@@ -285,7 +285,7 @@ const CH1_POOL = [
   "answerIndex": 0,
   "explanation": "الأدوار الثلاثة: دعم العمليات التجارية، ودعم القرارات الإدارية، ودعم الميزة التنافسية.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#c1-roles",
+   "url": "chapters/chapter-1-lesson.html#c1-roles", "page": 12,
    "label": "الأدوار الحيوية الثلاثة"
   }
  },
@@ -296,7 +296,7 @@ const CH1_POOL = [
   "answer": true,
   "explanation": "صحيح: الحاسوب الرقمي ينفّذ العمليات الحسابية والمنطقية وهو الأكثر شيوعاً.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#c1-by-type",
+   "url": "chapters/chapter-1-lesson.html#c1-by-type", "page": 8,
    "label": "تصنيف الحواسيب من حيث النوع"
   }
  },
@@ -307,7 +307,7 @@ const CH1_POOL = [
   "answer": false,
   "explanation": "خطأ: الأكثر استخداماً هو الحاسوب الرقمي.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#c1-by-type",
+   "url": "chapters/chapter-1-lesson.html#c1-by-type", "page": 8,
    "label": "تصنيف الحواسيب من حيث النوع"
   }
  },
@@ -324,7 +324,7 @@ const CH1_POOL = [
   "answerIndex": 1,
   "explanation": "الحاسوب المختلط يجمع الاثنين.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#c1-by-type",
+   "url": "chapters/chapter-1-lesson.html#c1-by-type", "page": 8,
    "label": "تصنيف الحواسيب من حيث النوع"
   }
  },
@@ -341,7 +341,7 @@ const CH1_POOL = [
   "answerIndex": 0,
   "explanation": "الحواسيب العملاقة (Super) أشهرها كيري.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#c1-by-size",
+   "url": "chapters/chapter-1-lesson.html#c1-by-size", "page": 9,
    "label": "تصنيف الحواسيب من حيث الحجم"
   }
  },
@@ -358,7 +358,7 @@ const CH1_POOL = [
   "answerIndex": 2,
   "explanation": "الحاسوب الشخصي هو مثال الحواسيب الصغيرة.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#c1-by-size",
+   "url": "chapters/chapter-1-lesson.html#c1-by-size", "page": 9,
    "label": "تصنيف الحواسيب من حيث الحجم"
   }
  },
@@ -369,7 +369,7 @@ const CH1_POOL = [
   "answer": false,
   "explanation": "خطأ: هذا وصف الحواسيب خاصة الأغراض؛ أما العامة فتشغّل مجموعة كبيرة من التطبيقات.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#c1-by-purpose",
+   "url": "chapters/chapter-1-lesson.html#c1-by-purpose", "page": 10,
    "label": "تصنيف الحواسيب من حيث الغرض"
   }
  },
@@ -386,7 +386,7 @@ const CH1_POOL = [
   "answerIndex": 0,
   "explanation": "الأنظمة الأربعة: إدارة المستندات، الاتصالات، المؤتمرات عن بعد، أنظمة الدعم.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#c1-automation-systems",
+   "url": "chapters/chapter-1-lesson.html#c1-automation-systems", "page": 17,
    "label": "أنظمة أتمتة المكاتب الأربعة"
   }
  },
@@ -403,7 +403,7 @@ const CH1_POOL = [
   "answerIndex": 1,
   "explanation": "الأرشفة: حفظ منظم للاستخدام اللاحق.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#c1-office-functions",
+   "url": "chapters/chapter-1-lesson.html#c1-office-functions", "page": 16,
    "label": "الوظائف الأساسية لأتمتة المكتب"
   }
  },
@@ -414,7 +414,7 @@ const CH1_POOL = [
   "answer": false,
   "explanation": "خطأ: هما ضمن «معالجة المستندات»؛ أما التوزيع فهو إصدار الوثائق وتحديد الجهة والوسيلة.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#c1-office-functions",
+   "url": "chapters/chapter-1-lesson.html#c1-office-functions", "page": 16,
    "label": "الوظائف الأساسية لأتمتة المكتب"
   }
  },
@@ -425,7 +425,7 @@ const CH1_POOL = [
   "answer": false,
   "explanation": "خطأ: هذا وصف المفسّر؛ المترجم يترجم البرنامج المصدر كاملاً ويُنتج برنامج كائن.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#c1-compiler",
+   "url": "chapters/chapter-1-lesson.html#c1-compiler", "page": 28,
    "label": "المترجم (Compiler)"
   }
  },
@@ -442,7 +442,7 @@ const CH1_POOL = [
   "answerIndex": 0,
   "explanation": "المجمّع يحوّل لغة الأسمبلي إلى لغة الآلة.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#c1-assembler",
+   "url": "chapters/chapter-1-lesson.html#c1-assembler", "page": 28,
    "label": "المجمّع (Assembler)"
   }
  },
@@ -453,7 +453,7 @@ const CH1_POOL = [
   "answer": true,
   "explanation": "صحيح: برامج إدارة النظام تشمل نظام التشغيل وبيئات التشغيل.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#c1-system-types",
+   "url": "chapters/chapter-1-lesson.html#c1-system-types", "page": 18,
    "label": "برامج النظام ومترجمات اللغات"
   }
  },
@@ -464,7 +464,7 @@ const CH1_POOL = [
   "answer": false,
   "explanation": "خطأ: هي من برامج تطوير النظام.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#c1-system-types",
+   "url": "chapters/chapter-1-lesson.html#c1-system-types", "page": 18,
    "label": "برامج النظام ومترجمات اللغات"
   }
  },
@@ -481,7 +481,7 @@ const CH1_POOL = [
   "answerIndex": 2,
   "explanation": "المفسّر من مترجمات اللغات وليس من الأدوات المساعدة.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#c1-utilities",
+   "url": "chapters/chapter-1-lesson.html#c1-utilities", "page": 26,
    "label": "الأدوات المساعدة (Utilities)"
   }
  },
@@ -492,7 +492,7 @@ const CH1_POOL = [
   "answer": true,
   "explanation": "صحيح.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#c1-general-apps",
+   "url": "chapters/chapter-1-lesson.html#c1-general-apps", "page": 22,
    "label": "البرمجيات ذات الأغراض العامة"
   }
  },
@@ -509,7 +509,7 @@ const CH1_POOL = [
   "answerIndex": 0,
   "explanation": "هي برمجيات تطبيقات ذات أغراض خاصة.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#c1-special-apps",
+   "url": "chapters/chapter-1-lesson.html#c1-special-apps", "page": 35,
    "label": "البرمجيات ذات الأغراض الخاصة"
   }
  },
@@ -526,7 +526,7 @@ const CH1_POOL = [
   "answerIndex": 2,
   "explanation": "هي تطبيقات علمية ضمن برمجيات الأغراض الخاصة.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#c1-special-apps",
+   "url": "chapters/chapter-1-lesson.html#c1-special-apps", "page": 35,
    "label": "البرمجيات ذات الأغراض الخاصة"
   }
  },
@@ -537,7 +537,7 @@ const CH1_POOL = [
   "answer": true,
   "explanation": "صحيح.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#c1-custom-apps",
+   "url": "chapters/chapter-1-lesson.html#c1-custom-apps", "page": 37,
    "label": "البرامج المخصّصة"
   }
  },
@@ -548,7 +548,7 @@ const CH1_POOL = [
   "answer": true,
   "explanation": "صحيح.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#c1-system-sw",
+   "url": "chapters/chapter-1-lesson.html#c1-system-sw", "page": 17,
    "label": "برمجيات النظام"
   }
  },
@@ -559,7 +559,7 @@ const CH1_POOL = [
   "explanation": "خطأ: الحواسيب الصغيرة أصغر من الحواسيب الكبيرة بالحجم والسعة والسرعة، بس أكبر من الحاسوب الشخصي (الحاسوب المصغّر Micro).",
   "answer": false,
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#c1-classification",
+   "url": "chapters/chapter-1-lesson.html#c1-classification", "page": 9,
    "label": "تصنيف الحواسيب"
   }
  },
@@ -570,7 +570,7 @@ const CH1_POOL = [
   "explanation": "خطأ: من خصائص الحاسوب «عدم الذكاء» — هو آلة ما عندها ذكاء خاص فيها ولازم نعطيها كل التعليمات، وما بتاخد قرارات لحالها.",
   "answer": false,
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#c1-computer",
+   "url": "chapters/chapter-1-lesson.html#c1-computer", "page": 8,
    "label": "مفهوم الحاسوب وخصائصه"
   }
  },
@@ -581,7 +581,7 @@ const CH1_POOL = [
   "explanation": "خطأ: التثبيت الكامل للحاسوب يعني الحاسوب بكل مكوناته: وحدة المعالجة المركزية والأجهزة الطرفية (محركات الأقراص، الشاشة، لوحة المفاتيح…).",
   "answer": false,
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#c1-computer",
+   "url": "chapters/chapter-1-lesson.html#c1-computer", "page": 11,
    "label": "مفهوم الحاسوب وخصائصه"
   }
  },
@@ -592,7 +592,7 @@ const CH1_POOL = [
   "explanation": "صح: الماسح الضوئي بيدخّل الصور والمستندات للحاسوب، فهو من وحدات الإدخال.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#c1-computer",
+   "url": "chapters/chapter-1-lesson.html#c1-computer", "page": 11,
    "label": "مفهوم الحاسوب وخصائصه"
   }
  },
@@ -603,7 +603,7 @@ const CH1_POOL = [
   "explanation": "خطأ: وحدة التحكم (CU) ووحدة الحساب والمنطق (ALU) جزأين منفصلين من وحدة المعالجة المركزية CPU، مع المسجلات والنواقل والساعة.",
   "answer": false,
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#c1-computer",
+   "url": "chapters/chapter-1-lesson.html#c1-computer", "page": 12,
    "label": "مفهوم الحاسوب وخصائصه"
   }
  },
@@ -620,7 +620,7 @@ const CH1_POOL = [
   ],
   "answerIndex": 1,
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#c1-office-automation",
+   "url": "chapters/chapter-1-lesson.html#c1-office-automation", "page": 14,
    "label": "أتمتة المكاتب وتطبيقات الحاسوب في الإدارة"
   }
  },
@@ -631,7 +631,7 @@ const CH1_POOL = [
   "explanation": "صح: الأدوات المساعدة (البرامج الملحقة) بتشمل محرر النصوص، مدير الملفات، المحمّل، محدد الموقع، والرابط.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#c1-software",
+   "url": "chapters/chapter-1-lesson.html#c1-software", "page": 30,
    "label": "البرمجيات وأنواعها"
   }
  },
@@ -642,7 +642,7 @@ const CH1_POOL = [
   "explanation": "خطأ: محدد الموقع (Locator) بيخصّص عناوين ذاكرة محددة لشيفرة الآلة للبرنامج اللي عم ينحمّل بالذاكرة.",
   "answer": false,
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#c1-software",
+   "url": "chapters/chapter-1-lesson.html#c1-software", "page": 30,
    "label": "البرمجيات وأنواعها"
   }
  },
@@ -653,7 +653,7 @@ const CH1_POOL = [
   "explanation": "خطأ: العكس — المجمّع (Assembler) بيحوّل البرنامج المكتوب بلغة الأسمبلي (تعليمات رمزية) إلى ما يعادله بلغة الآلة.",
   "answer": false,
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#c1-software",
+   "url": "chapters/chapter-1-lesson.html#c1-software", "page": 28,
    "label": "البرمجيات وأنواعها"
   }
  },
@@ -664,7 +664,7 @@ const CH1_POOL = [
   "explanation": "صح: مترجمات اللغات (المفسر والمترجم والمجمع) من حزم برامج النظام.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#c1-software",
+   "url": "chapters/chapter-1-lesson.html#c1-software", "page": 27,
    "label": "البرمجيات وأنواعها"
   }
  },
@@ -675,7 +675,7 @@ const CH1_POOL = [
   "explanation": "خطأ: المترجم بيقرا البرنامج المصدر كله بالذاكرة وبيترجمه دفعة وحدة وبينتج برنامج كائن، بينما المفسر بيشتغل تعليمة تعليمة، فالمفسر أوفر بالذاكرة.",
   "answer": false,
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#c1-software",
+   "url": "chapters/chapter-1-lesson.html#c1-software", "page": 28,
    "label": "البرمجيات وأنواعها"
   }
  },
@@ -686,7 +686,7 @@ const CH1_POOL = [
   "explanation": "خطأ: نظام التشغيل هو اللي بيدير موارد الحاسوب ويربط المستخدم والبرامج بالجهاز، وما بيشتغل الحاسوب بدونه.",
   "answer": false,
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#c1-software",
+   "url": "chapters/chapter-1-lesson.html#c1-software", "page": 29,
    "label": "البرمجيات وأنواعها"
   }
  },
@@ -697,7 +697,7 @@ const CH1_POOL = [
   "explanation": "خطأ: نظام التشغيل من أهم برامج النظام (مو البرامج التطبيقية).",
   "answer": false,
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#c1-software",
+   "url": "chapters/chapter-1-lesson.html#c1-software", "page": 26,
    "label": "البرمجيات وأنواعها"
   }
  },
@@ -708,7 +708,7 @@ const CH1_POOL = [
   "explanation": "خطأ: النشر المكتبي من التطبيقات ذات الأغراض العامة (متل معالجة النصوص والجداول الإلكترونية)، أما الخاصة فمتل تطبيقات إدارة الأعمال والتطبيقات العلمية وتطبيقات الإنترنت.",
   "answer": false,
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#c1-software",
+   "url": "chapters/chapter-1-lesson.html#c1-software", "page": 18,
    "label": "البرمجيات وأنواعها"
   }
  },
@@ -736,7 +736,7 @@ const CH1_POOL = [
   ],
   "answerIndex": 3,
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#c1-software",
+   "url": "chapters/chapter-1-lesson.html#c1-software", "page": 22,
    "label": "البرمجيات وأنواعها"
   }
  },
@@ -753,7 +753,7 @@ const CH1_POOL = [
   ],
   "answerIndex": 0,
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#c1-software",
+   "url": "chapters/chapter-1-lesson.html#c1-software", "page": 22,
    "label": "البرمجيات وأنواعها"
   }
  },
@@ -770,7 +770,7 @@ const CH1_POOL = [
   ],
   "answerIndex": 3,
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#c1-software",
+   "url": "chapters/chapter-1-lesson.html#c1-software", "page": 35,
    "label": "البرمجيات وأنواعها"
   }
  },
@@ -787,7 +787,7 @@ const CH1_POOL = [
   ],
   "answerIndex": 3,
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#c1-software",
+   "url": "chapters/chapter-1-lesson.html#c1-software", "page": 35,
    "label": "البرمجيات وأنواعها"
   }
  }

@@ -14,7 +14,7 @@ const CH7_POOL = [
   "answerIndex": 1,
   "explanation": "تجزئة السوق Market segmentation.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#segmentation",
+   "url": "chapters/chapter-7-lesson.html#segmentation", "page": 144,
    "label": "تجزئة الأسواق الاستهلاكية"
   }
  },
@@ -30,7 +30,7 @@ const CH7_POOL = [
   "answerIndex": 0,
   "explanation": "التجزئة الجغرافية.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#geo-demo",
+   "url": "chapters/chapter-7-lesson.html#geo-demo", "page": 144,
    "label": "التجزئة الجغرافية والديموغرافية"
   }
  },
@@ -47,7 +47,7 @@ const CH7_POOL = [
   "answerIndex": 1,
   "explanation": "التجزئة الديموغرافية (السكانية).",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#geo-demo",
+   "url": "chapters/chapter-7-lesson.html#geo-demo", "page": 145,
    "label": "التجزئة الجغرافية والديموغرافية"
   }
  },
@@ -63,7 +63,7 @@ const CH7_POOL = [
   "answerIndex": 3,
   "explanation": "التجزئة السلوكية.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#psycho-behav",
+   "url": "chapters/chapter-7-lesson.html#psycho-behav", "page": 146,
    "label": "التجزئة النفسية والسلوكية"
   }
  },
@@ -80,7 +80,7 @@ const CH7_POOL = [
   "answerIndex": 1,
   "explanation": "المتغيرات الديموغرافية.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#geo-demo",
+   "url": "chapters/chapter-7-lesson.html#geo-demo", "page": 145,
    "label": "التجزئة الجغرافية والديموغرافية"
   }
  },
@@ -97,7 +97,7 @@ const CH7_POOL = [
   "answerIndex": 0,
   "explanation": "التجزئة النفسية Psychographic.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#psycho-behav",
+   "url": "chapters/chapter-7-lesson.html#psycho-behav", "page": 145,
    "label": "التجزئة النفسية والسلوكية"
   }
  },
@@ -114,7 +114,7 @@ const CH7_POOL = [
   "answerIndex": 1,
   "explanation": "نمط الحياة حسب المقرر.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#psycho-behav",
+   "url": "chapters/chapter-7-lesson.html#psycho-behav", "page": 145,
    "label": "التجزئة النفسية والسلوكية"
   }
  },
@@ -131,7 +131,7 @@ const CH7_POOL = [
   "answerIndex": 3,
   "explanation": "وكمان إمكانية التحديد وإمكانية الوصول.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#evaluate",
+   "url": "chapters/chapter-7-lesson.html#evaluate", "page": 143,
    "label": "تقييم الشرائح السوقية"
   }
  },
@@ -148,7 +148,7 @@ const CH7_POOL = [
   "answerIndex": 2,
   "explanation": "السوق المستهدفة Target market.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#target",
+   "url": "chapters/chapter-7-lesson.html#target", "page": 151,
    "label": "اختيار السوق المستهدفة"
   }
  },
@@ -164,7 +164,7 @@ const CH7_POOL = [
   "answerIndex": 0,
   "explanation": "الاستهداف غير التمييزي (التسويق الجماهيري).",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#undiff",
+   "url": "chapters/chapter-7-lesson.html#undiff", "page": 153,
    "label": "الاستهداف غير التمييزي"
   }
  },
@@ -181,7 +181,7 @@ const CH7_POOL = [
   "answerIndex": 0,
   "explanation": "الاستهداف غير التمييزي.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#undiff",
+   "url": "chapters/chapter-7-lesson.html#undiff", "page": 153,
    "label": "الاستهداف غير التمييزي"
   }
  },
@@ -198,7 +198,7 @@ const CH7_POOL = [
   "answerIndex": 0,
   "explanation": "مثال المقرر على التسويق غير التمييزي.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#undiff",
+   "url": "chapters/chapter-7-lesson.html#undiff", "page": 153,
    "label": "الاستهداف غير التمييزي"
   }
  },
@@ -215,7 +215,7 @@ const CH7_POOL = [
   "answerIndex": 3,
   "explanation": "وبالتالي تخفيض الأسعار أو رفع الهامش الربحي.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#undiff",
+   "url": "chapters/chapter-7-lesson.html#undiff", "page": 153,
    "label": "الاستهداف غير التمييزي"
   }
  },
@@ -227,7 +227,7 @@ const CH7_POOL = [
   "answerIndex": 3,
   "explanation": "الخطران حسب المقرر. تخفيض التكاليف التسويقية ورفع الكفاءة الإنتاجية من إيجابياتو مو من مخاطره.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#undiff",
+   "url": "chapters/chapter-7-lesson.html#undiff", "page": 153,
    "label": "الاستهداف غير التمييزي"
   }
  },
@@ -244,7 +244,7 @@ const CH7_POOL = [
   "answerIndex": 1,
   "explanation": "الاستهداف التمييزي.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#diff",
+   "url": "chapters/chapter-7-lesson.html#diff", "page": 154,
    "label": "الاستهداف التمييزي"
   }
  },
@@ -261,7 +261,7 @@ const CH7_POOL = [
   "answerIndex": 1,
   "explanation": "الاستهداف التمييزي.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#diff",
+   "url": "chapters/chapter-7-lesson.html#diff", "page": 154,
    "label": "الاستهداف التمييزي"
   }
  },
@@ -278,7 +278,7 @@ const CH7_POOL = [
   "answerIndex": 1,
   "explanation": "حسب المقرر هذا استهداف تمييزي (شرائح متعددة)، والمقرر قارنه بالاستهداف المركز لدى Newton Running. بعض نماذج الدورات وضعت الجواب \"المركز\" — المعتمد هو المقرر.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#diff",
+   "url": "chapters/chapter-7-lesson.html#diff", "page": 155,
    "label": "الاستهداف التمييزي"
   }
  },
@@ -294,7 +294,7 @@ const CH7_POOL = [
   "answerIndex": 2,
   "explanation": "الاستهداف المركز.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#concentrated",
+   "url": "chapters/chapter-7-lesson.html#concentrated", "page": 155,
    "label": "الاستهداف المركز"
   }
  },
@@ -311,7 +311,7 @@ const CH7_POOL = [
   "answerIndex": 0,
   "explanation": "التسويق الجزئي Micromarketing.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#micro",
+   "url": "chapters/chapter-7-lesson.html#micro", "page": 157,
    "label": "التسويق الجزئي"
   }
  },
@@ -328,7 +328,7 @@ const CH7_POOL = [
   "answerIndex": 1,
   "explanation": "التسويق الفردي One-to-one.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#micro",
+   "url": "chapters/chapter-7-lesson.html#micro", "page": 158,
    "label": "التسويق الجزئي"
   }
  },
@@ -345,7 +345,7 @@ const CH7_POOL = [
   "answerIndex": 2,
   "explanation": "التسويق المحلي.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#micro",
+   "url": "chapters/chapter-7-lesson.html#micro", "page": 157,
    "label": "التسويق الجزئي"
   }
  },
@@ -362,7 +362,7 @@ const CH7_POOL = [
   "answerIndex": 1,
   "explanation": "التسويق الفردي.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#micro",
+   "url": "chapters/chapter-7-lesson.html#micro", "page": 158,
    "label": "التسويق الجزئي"
   }
  },
@@ -373,7 +373,7 @@ const CH7_POOL = [
   "answer": false,
   "explanation": "خطأ — لا تضمن ذلك لكنها تساعد في تحديد الأنماط العامة للقرار.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#geo-demo",
+   "url": "chapters/chapter-7-lesson.html#geo-demo", "page": 144,
    "label": "التجزئة الجغرافية والديموغرافية"
   }
  },
@@ -390,7 +390,7 @@ const CH7_POOL = [
   "answerIndex": 0,
   "explanation": "التجزئة بالمنافع Benefit segmentation — من التجزئة السلوكية.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#psycho-behav",
+   "url": "chapters/chapter-7-lesson.html#psycho-behav", "page": 147,
    "label": "التجزئة النفسية والسلوكية"
   }
  },
@@ -407,7 +407,7 @@ const CH7_POOL = [
   "answerIndex": 3,
   "explanation": "حالة المستخدم من المعايير السلوكية.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#psycho-behav",
+   "url": "chapters/chapter-7-lesson.html#psycho-behav", "page": 147,
    "label": "التجزئة النفسية والسلوكية"
   }
  },
@@ -424,7 +424,7 @@ const CH7_POOL = [
   "answerIndex": 3,
   "explanation": "أسس تجزئة أسواق منظمات الأعمال حسب المقرر.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#b2b-seg",
+   "url": "chapters/chapter-7-lesson.html#b2b-seg", "page": 148,
    "label": "تجزئة أسواق منظمات الأعمال"
   }
  },
@@ -435,7 +435,7 @@ const CH7_POOL = [
   "answer": true,
   "explanation": "صح — من شروط إمكانية التحديد أن تستجيب الشرائح بشكل مختلف للمزيج التسويقي.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#evaluate",
+   "url": "chapters/chapter-7-lesson.html#evaluate", "page": 150,
    "label": "تقييم الشرائح السوقية"
   }
  },
@@ -452,7 +452,7 @@ const CH7_POOL = [
   "answerIndex": 2,
   "explanation": "إمكانية الوصول.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#evaluate",
+   "url": "chapters/chapter-7-lesson.html#evaluate", "page": 150,
    "label": "تقييم الشرائح السوقية"
   }
  },
@@ -469,7 +469,7 @@ const CH7_POOL = [
   "answerIndex": 0,
   "explanation": "الربحية المتوقعة للشريحة.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#evaluate",
+   "url": "chapters/chapter-7-lesson.html#evaluate", "page": 151,
    "label": "تقييم الشرائح السوقية"
   }
  },
@@ -486,7 +486,7 @@ const CH7_POOL = [
   "answerIndex": 0,
   "explanation": "من سلبيات الاستهداف التمييزي.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#diff",
+   "url": "chapters/chapter-7-lesson.html#diff", "page": 154,
    "label": "الاستهداف التمييزي"
   }
  },
@@ -497,7 +497,7 @@ const CH7_POOL = [
   "answer": false,
   "explanation": "خطأ — يولد مبيعات وأرباحاً أكبر لكنه يزيد تكاليف التصميم والإنتاج والترويج والتخزين والبحوث والإدارة.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#diff",
+   "url": "chapters/chapter-7-lesson.html#diff", "page": 154,
    "label": "الاستهداف التمييزي"
   }
  },
@@ -514,7 +514,7 @@ const CH7_POOL = [
   "answerIndex": 0,
   "explanation": "Market niche.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#concentrated",
+   "url": "chapters/chapter-7-lesson.html#concentrated", "page": 155,
    "label": "الاستهداف المركز"
   }
  },
@@ -525,7 +525,7 @@ const CH7_POOL = [
   "answer": true,
   "explanation": "صح — إذا تقلصت الشريحة أو دخل منافس قوي تتأثر الشركة كثيراً (مثال Head & Shoulders).",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#concentrated",
+   "url": "chapters/chapter-7-lesson.html#concentrated", "page": 156,
    "label": "الاستهداف المركز"
   }
  },
@@ -536,7 +536,7 @@ const CH7_POOL = [
   "answer": true,
   "explanation": "صح، بالإضافة إلى المشاكل اللوجستية.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#micro",
+   "url": "chapters/chapter-7-lesson.html#micro", "page": 157,
    "label": "التسويق الجزئي"
   }
  }

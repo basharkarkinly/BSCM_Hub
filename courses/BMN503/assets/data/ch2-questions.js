@@ -8,7 +8,7 @@ const CH2_POOL = [
   "explanation": "صحيح.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#approaches",
+   "url": "chapters/chapter-2-lesson.html#approaches", "page": 22,
    "label": "الفصل 2"
   },
   "book": 2
@@ -26,7 +26,7 @@ const CH2_POOL = [
   ],
   "answerIndex": 3,
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#approaches",
+   "url": "chapters/chapter-2-lesson.html#approaches", "page": 31,
    "label": "الفصل 2"
   },
   "book": 5
@@ -44,7 +44,7 @@ const CH2_POOL = [
   ],
   "answerIndex": 3,
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#approaches",
+   "url": "chapters/chapter-2-lesson.html#approaches", "page": 24,
    "label": "الفصل 2"
   }
  },
@@ -61,7 +61,7 @@ const CH2_POOL = [
   ],
   "answerIndex": 3,
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#qn-2-3",
+   "url": "chapters/chapter-2-lesson.html#qn-2-3", "page": 25,
    "label": "الفصل 2"
   }
  },
@@ -78,7 +78,7 @@ const CH2_POOL = [
   ],
   "answerIndex": 3,
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#systems",
+   "url": "chapters/chapter-2-lesson.html#systems", "page": 25,
    "label": "الفصل 2"
   }
  },
@@ -95,7 +95,7 @@ const CH2_POOL = [
   ],
   "answerIndex": 1,
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#lifecycle",
+   "url": "chapters/chapter-2-lesson.html#lifecycle", "page": 27,
    "label": "الفصل 2"
   }
  },
@@ -111,7 +111,7 @@ const CH2_POOL = [
   ],
   "answerIndex": 2,
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#lifecycle",
+   "url": "chapters/chapter-2-lesson.html#lifecycle", "page": 32,
    "label": "الفصل 2"
   }
  },
@@ -122,7 +122,7 @@ const CH2_POOL = [
   "explanation": "صحيح.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#lifecycle",
+   "url": "chapters/chapter-2-lesson.html#lifecycle", "page": 27,
    "label": "الفصل 2"
   }
  },
@@ -133,7 +133,7 @@ const CH2_POOL = [
   "explanation": "هذا وصف المدخل البيئي مش الاستراتيجي.",
   "answer": false,
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#approaches",
+   "url": "chapters/chapter-2-lesson.html#approaches", "page": 23,
    "label": "الفصل 2"
   },
   "book": 1
@@ -145,7 +145,7 @@ const CH2_POOL = [
   "explanation": "هذا وصف النظم المغلقة مش المفتوحة.",
   "answer": false,
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#systems",
+   "url": "chapters/chapter-2-lesson.html#systems", "page": 25,
    "label": "الفصل 2"
   },
   "book": 3
@@ -157,7 +157,7 @@ const CH2_POOL = [
   "explanation": "صحيح.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#lifecycle",
+   "url": "chapters/chapter-2-lesson.html#lifecycle", "page": 27,
    "label": "الفصل 2"
   }
  },
@@ -168,7 +168,7 @@ const CH2_POOL = [
   "explanation": "نطاق الرقابة من مرتكزات المدرسة التقليدية مش السلوكية.",
   "answer": false,
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#approaches",
+   "url": "chapters/chapter-2-lesson.html#approaches", "page": 22,
    "label": "الفصل 2"
   }
  },
@@ -179,7 +179,7 @@ const CH2_POOL = [
   "explanation": "صحيح.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#approaches",
+   "url": "chapters/chapter-2-lesson.html#approaches", "page": 24,
    "label": "الفصل 2"
   }
  },
@@ -190,7 +190,7 @@ const CH2_POOL = [
   "explanation": "هذا وصف منحى «التطوير وتنمية المنظمات» مش المعرفي.",
   "answer": false,
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#approaches",
+   "url": "chapters/chapter-2-lesson.html#approaches", "page": 24,
    "label": "الفصل 2"
   }
  },
@@ -201,7 +201,7 @@ const CH2_POOL = [
   "explanation": "التغذية المرتدة بتيجي من البيئة الخارجية عادة، مش الداخلية فقط.",
   "answer": false,
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#systems",
+   "url": "chapters/chapter-2-lesson.html#systems", "page": 26,
    "label": "الفصل 2"
   }
  },
@@ -212,7 +212,7 @@ const CH2_POOL = [
   "explanation": "المركزية بمرحلة الولادة تكون عالية جدًا.",
   "answer": false,
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#lifecycle",
+   "url": "chapters/chapter-2-lesson.html#lifecycle", "page": 29,
    "label": "الفصل 2"
   }
  },
@@ -223,7 +223,7 @@ const CH2_POOL = [
   "explanation": "صحيح، استقرار الهرمية بمرحلة النضوج.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#lifecycle",
+   "url": "chapters/chapter-2-lesson.html#lifecycle", "page": 37,
    "label": "الفصل 2"
   }
  },
@@ -234,7 +234,7 @@ const CH2_POOL = [
   "explanation": "صحيح.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#approaches",
+   "url": "chapters/chapter-2-lesson.html#approaches", "page": 22,
    "label": "المداخل الأساسية"
   }
  },
@@ -267,7 +267,7 @@ const CH2_POOL = [
   "explanation": "هذا تعريف المنحى المعرفي، مو الثقافي.",
   "answer": false,
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#approaches",
+   "url": "chapters/chapter-2-lesson.html#approaches", "page": 24,
    "label": "المدخل التكاملي"
   }
  },
@@ -278,7 +278,7 @@ const CH2_POOL = [
   "explanation": "هذا وصف النظام المفتوح؛ المغلق مستقل تمامًا عن البيئة.",
   "answer": false,
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#systems",
+   "url": "chapters/chapter-2-lesson.html#systems", "page": 25,
    "label": "النظم المفتوحة والمغلقة"
   }
  },
@@ -289,7 +289,7 @@ const CH2_POOL = [
   "explanation": "المركزية بمرحلة الولادة تكون عالية جدًا، مش قليلة.",
   "answer": false,
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#lifecycle",
+   "url": "chapters/chapter-2-lesson.html#lifecycle", "page": 29,
    "label": "دورة حياة المنظمة"
   }
  },
@@ -300,7 +300,7 @@ const CH2_POOL = [
   "explanation": "صحيح.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#lifecycle",
+   "url": "chapters/chapter-2-lesson.html#lifecycle", "page": 27,
    "label": "دورة حياة المنظمة"
   }
  },
@@ -317,7 +317,7 @@ const CH2_POOL = [
   ],
   "answerIndex": 2,
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#approaches",
+   "url": "chapters/chapter-2-lesson.html#approaches", "page": 21,
    "label": "المداخل الأساسية"
   }
  },
@@ -334,7 +334,7 @@ const CH2_POOL = [
   ],
   "answerIndex": 0,
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#approaches",
+   "url": "chapters/chapter-2-lesson.html#approaches", "page": 23,
    "label": "المداخل الأساسية"
   }
  },
@@ -351,7 +351,7 @@ const CH2_POOL = [
   ],
   "answerIndex": 3,
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#systems",
+   "url": "chapters/chapter-2-lesson.html#systems", "page": 25,
    "label": "خصائص النظم المفتوحة"
   }
  },
@@ -365,7 +365,7 @@ const CH2_POOL = [
    "مدخلات"
   ],
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#systems",
+   "url": "chapters/chapter-2-lesson.html#systems", "page": 26,
    "label": "خصائص النظم المفتوحة"
   }
  },
@@ -381,7 +381,7 @@ const CH2_POOL = [
   ],
   "answerIndex": 0,
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#lifecycle",
+   "url": "chapters/chapter-2-lesson.html#lifecycle", "page": 29,
    "label": "دورة حياة المنظمة"
   }
  },
@@ -392,7 +392,7 @@ const CH2_POOL = [
   "explanation": "صحيح حسب المقرر.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#lifecycle",
+   "url": "chapters/chapter-2-lesson.html#lifecycle", "page": 27,
    "label": "دورة حياة المنظمة"
   },
   "book": 4
@@ -410,7 +410,7 @@ const CH2_POOL = [
   ],
   "answerIndex": 3,
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#approaches",
+   "url": "chapters/chapter-2-lesson.html#approaches", "page": 23,
    "label": "المداخل الأساسية"
   },
   "book": 6

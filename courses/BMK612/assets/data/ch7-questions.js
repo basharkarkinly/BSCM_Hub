@@ -15,7 +15,7 @@ const CH7_POOL = [
   "answerIndex": 3,
   "explanation": "✅ Country risk: عامل خارجي.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#internal",
+   "url": "chapters/chapter-7-lesson.html#internal", "page": 126,
    "label": "Internal factors"
   },
   "ar": {
@@ -41,7 +41,7 @@ const CH7_POOL = [
   "answerIndex": 3,
   "explanation": "✅ All of the above (+ country risk).",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#external",
+   "url": "chapters/chapter-7-lesson.html#external", "page": 124,
    "label": "External factors"
   },
   "ar": {
@@ -61,7 +61,7 @@ const CH7_POOL = [
   "answer": true,
   "explanation": "✅ صح (سؤال دورات).",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#internal",
+   "url": "chapters/chapter-7-lesson.html#internal", "page": 125,
    "label": "Firm size"
   },
   "ar": {
@@ -81,7 +81,7 @@ const CH7_POOL = [
   "answerIndex": 1,
   "explanation": "✅ Experience.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#int-exp",
+   "url": "chapters/chapter-7-lesson.html#int-exp", "page": 125,
    "label": "International experience"
   },
   "ar": {
@@ -101,7 +101,7 @@ const CH7_POOL = [
   "answer": true,
   "explanation": "✅ صح.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#int-exp",
+   "url": "chapters/chapter-7-lesson.html#int-exp", "page": 125,
    "label": "International experience"
   },
   "ar": {
@@ -115,7 +115,7 @@ const CH7_POOL = [
   "answer": false,
   "explanation": "❌ خطأ: بتخفّض <b>cost</b> وعدم التأكد، وبتزيد <b>probability</b> الالتزام (سؤال دورات).",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#int-exp",
+   "url": "chapters/chapter-7-lesson.html#int-exp", "page": 125,
    "label": "International experience"
   },
   "ar": {
@@ -129,7 +129,7 @@ const CH7_POOL = [
   "answer": true,
   "explanation": "✅ صح (سؤال دورات).",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#int-product",
+   "url": "chapters/chapter-7-lesson.html#int-product", "page": 126,
    "label": "Product/service"
   },
   "ar": {
@@ -143,7 +143,7 @@ const CH7_POOL = [
   "answer": true,
   "explanation": "✅ صح.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#int-product",
+   "url": "chapters/chapter-7-lesson.html#int-product", "page": 126,
    "label": "Product/service"
   },
   "ar": {
@@ -157,7 +157,7 @@ const CH7_POOL = [
   "answer": true,
   "explanation": "✅ صح.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#external",
+   "url": "chapters/chapter-7-lesson.html#external", "page": 126,
    "label": "Country risk"
   },
   "ar": {
@@ -171,7 +171,7 @@ const CH7_POOL = [
   "answer": false,
   "explanation": "❌ خطأ: بتفضّل التزام <b>قليل</b> (export modes) لأنو الأسواق أقل ربح.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#external",
+   "url": "chapters/chapter-7-lesson.html#external", "page": 127,
    "label": "Competition"
   },
   "ar": {
@@ -191,7 +191,7 @@ const CH7_POOL = [
   "answerIndex": 3,
   "explanation": "✅ All of the above.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#desired",
+   "url": "chapters/chapter-7-lesson.html#desired", "page": 127,
    "label": "Desired mode characteristics"
   },
   "ar": {
@@ -217,7 +217,7 @@ const CH7_POOL = [
   "answerIndex": 2,
   "explanation": "✅ export modes أو licensing لأنو التزامهن بالموارد قليل.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#desired",
+   "url": "chapters/chapter-7-lesson.html#desired", "page": 127,
    "label": "Risk-averse"
   },
   "ar": {
@@ -237,7 +237,7 @@ const CH7_POOL = [
   "answer": true,
   "explanation": "✅ صح.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#desired",
+   "url": "chapters/chapter-7-lesson.html#desired", "page": 126,
    "label": "Control"
   },
   "ar": {
@@ -251,7 +251,7 @@ const CH7_POOL = [
   "answer": false,
   "explanation": "❌ خطأ: هي <b>الأقل مرونة</b> والأصعب تتغير، والتصدير الأكتر مرونة.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#desired",
+   "url": "chapters/chapter-7-lesson.html#desired", "page": 128,
    "label": "Flexibility"
   },
   "ar": {
@@ -271,7 +271,7 @@ const CH7_POOL = [
   "answerIndex": 2,
   "explanation": "✅ contract manufacturing. (📖 سؤال الكتاب 2، ص 139؛ الجواب ص 128)",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#contract-mfg",
+   "url": "chapters/chapter-7-lesson.html#contract-mfg", "page": 128,
    "label": "Contract manufacturing"
   },
   "ar": {
@@ -298,7 +298,7 @@ const CH7_POOL = [
   "answerIndex": 2,
   "explanation": "✅ Manufacturing contracts.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#contract-mfg",
+   "url": "chapters/chapter-7-lesson.html#contract-mfg", "page": 128,
    "label": "Contract manufacturing"
   },
   "ar": {
@@ -324,7 +324,7 @@ const CH7_POOL = [
   "answerIndex": 1,
   "explanation": "✅ Contract manufacturing.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#contract-mfg",
+   "url": "chapters/chapter-7-lesson.html#contract-mfg", "page": 128,
    "label": "Contract manufacturing"
   },
   "ar": {
@@ -350,7 +350,7 @@ const CH7_POOL = [
   "answerIndex": 0,
   "explanation": "✅ Manufacturing contracts.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#contract-mfg",
+   "url": "chapters/chapter-7-lesson.html#contract-mfg", "page": 129,
    "label": "Contract manufacturing"
   },
   "ar": {
@@ -376,7 +376,7 @@ const CH7_POOL = [
   "answerIndex": 3,
   "explanation": "✅ Management contracting.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#mgmt-contract",
+   "url": "chapters/chapter-7-lesson.html#mgmt-contract", "page": 129,
    "label": "Management contracting"
   },
   "ar": {
@@ -402,7 +402,7 @@ const CH7_POOL = [
   "answerIndex": 2,
   "explanation": "✅ Licensing. (📖 سؤال الكتاب 3، ص 139؛ الجواب ص 129؛ وطلع بالدورات)",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#licensing",
+   "url": "chapters/chapter-7-lesson.html#licensing", "page": 129,
    "label": "Licensing"
   },
   "ar": {
@@ -429,7 +429,7 @@ const CH7_POOL = [
   "answerIndex": 3,
   "explanation": "✅ Avoiding trade barriers. الباقي عيوب (سؤال دورات).",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#licensing",
+   "url": "chapters/chapter-7-lesson.html#licensing", "page": 129,
    "label": "Licensing"
   },
   "ar": {
@@ -455,7 +455,7 @@ const CH7_POOL = [
   "answerIndex": 0,
   "explanation": "✅ الصورة بالسوق من <b>العيوب</b> (تحكم قليل فيها).",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#licensing",
+   "url": "chapters/chapter-7-lesson.html#licensing", "page": 130,
    "label": "Licensing"
   },
   "ar": {
@@ -481,7 +481,7 @@ const CH7_POOL = [
   "answerIndex": 3,
   "explanation": "✅ All of the above.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#licensing",
+   "url": "chapters/chapter-7-lesson.html#licensing", "page": 129,
    "label": "Licensing"
   },
   "ar": {
@@ -507,7 +507,7 @@ const CH7_POOL = [
   "answerIndex": 1,
   "explanation": "✅ Franchising (سؤال دورات).",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#franchising",
+   "url": "chapters/chapter-7-lesson.html#franchising", "page": 130,
    "label": "Franchising"
   },
   "ar": {
@@ -533,7 +533,7 @@ const CH7_POOL = [
   "answerIndex": 1,
   "explanation": "✅ Product and trade name franchising (معبئي Coca-Cola وPepsi).",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#franchising",
+   "url": "chapters/chapter-7-lesson.html#franchising", "page": 131,
    "label": "Product & trade name franchising"
   },
   "ar": {
@@ -559,7 +559,7 @@ const CH7_POOL = [
   "answerIndex": 0,
   "explanation": "✅ Business format 'package' franchising.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#franchising",
+   "url": "chapters/chapter-7-lesson.html#franchising", "page": 131,
    "label": "Business format"
   },
   "ar": {
@@ -585,7 +585,7 @@ const CH7_POOL = [
   "answerIndex": 3,
   "explanation": "✅ All of the above.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#franchising",
+   "url": "chapters/chapter-7-lesson.html#franchising", "page": 131,
    "label": "Business format"
   },
   "ar": {
@@ -611,7 +611,7 @@ const CH7_POOL = [
   "answerIndex": 3,
   "explanation": "✅ All of the above.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#franchising",
+   "url": "chapters/chapter-7-lesson.html#franchising", "page": 139,
    "label": "Franchising"
   },
   "ar": {
@@ -631,7 +631,7 @@ const CH7_POOL = [
   "answer": true,
   "explanation": "✅ صح.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#franchising",
+   "url": "chapters/chapter-7-lesson.html#franchising", "page": 132,
    "label": "Franchising"
   },
   "ar": {
@@ -651,7 +651,7 @@ const CH7_POOL = [
   "answerIndex": 1,
   "explanation": "✅ franchising (سؤال دورات).",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#franchise-top",
+   "url": "chapters/chapter-7-lesson.html#franchise-top", "page": 132,
    "label": "Franchising"
   },
   "ar": {
@@ -677,7 +677,7 @@ const CH7_POOL = [
   "answerIndex": 3,
   "explanation": "✅ All of the above (سؤال دورات).",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#franchise-top",
+   "url": "chapters/chapter-7-lesson.html#franchise-top", "page": 132,
    "label": "Top franchisors"
   },
   "ar": {
@@ -697,7 +697,7 @@ const CH7_POOL = [
   "answer": true,
   "explanation": "✅ صح.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#fdi",
+   "url": "chapters/chapter-7-lesson.html#fdi", "page": 133,
    "label": "FDI"
   },
   "ar": {
@@ -717,7 +717,7 @@ const CH7_POOL = [
   "answerIndex": 2,
   "explanation": "✅ an acquisition.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#fdi",
+   "url": "chapters/chapter-7-lesson.html#fdi", "page": 133,
    "label": "FDI"
   },
   "ar": {
@@ -743,7 +743,7 @@ const CH7_POOL = [
   "answerIndex": 2,
   "explanation": "✅ green-field investment.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#fdi",
+   "url": "chapters/chapter-7-lesson.html#fdi", "page": 133,
    "label": "FDI"
   },
   "ar": {
@@ -769,7 +769,7 @@ const CH7_POOL = [
   "answerIndex": 3,
   "explanation": "✅ Avoids tariffs or import quotas. الباقي عيوب.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#fdi",
+   "url": "chapters/chapter-7-lesson.html#fdi", "page": 133,
    "label": "FDI advantages"
   },
   "ar": {
@@ -795,7 +795,7 @@ const CH7_POOL = [
   "answerIndex": 3,
   "explanation": "✅ Increased exposure to local political risks (سؤال دورات).",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#fdi-dis",
+   "url": "chapters/chapter-7-lesson.html#fdi-dis", "page": 134,
    "label": "FDI disadvantages"
   },
   "ar": {
@@ -821,7 +821,7 @@ const CH7_POOL = [
   "answerIndex": 1,
   "explanation": "✅ Joint venture. (📖 سؤال الكتاب 4، ص 139؛ الجواب ص 134؛ وطلع بالدورات)",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#jv",
+   "url": "chapters/chapter-7-lesson.html#jv", "page": 134,
    "label": "Joint venture"
   },
   "ar": {
@@ -848,7 +848,7 @@ const CH7_POOL = [
   "answerIndex": 3,
   "explanation": "✅ All of the above.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#jv-reasons",
+   "url": "chapters/chapter-7-lesson.html#jv-reasons", "page": 134,
    "label": "Reasons for JV"
   },
   "ar": {
@@ -874,7 +874,7 @@ const CH7_POOL = [
   "answerIndex": 1,
   "explanation": "✅ joint ventures.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#jv-reasons",
+   "url": "chapters/chapter-7-lesson.html#jv-reasons", "page": 134,
    "label": "Joint ventures"
   },
   "ar": {
@@ -900,7 +900,7 @@ const CH7_POOL = [
   "answerIndex": 3,
   "explanation": "✅ All of the above.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#jv",
+   "url": "chapters/chapter-7-lesson.html#jv", "page": 134,
    "label": "JV advantages"
   },
   "ar": {
@@ -926,7 +926,7 @@ const CH7_POOL = [
   "answerIndex": 3,
   "explanation": "✅ All of the above.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#jv",
+   "url": "chapters/chapter-7-lesson.html#jv", "page": 134,
    "label": "JV disadvantages"
   },
   "ar": {
@@ -952,7 +952,7 @@ const CH7_POOL = [
   "answerIndex": 1,
   "explanation": "✅ Strategic alliances. (📖 سؤال الكتاب 1، ص 139؛ الجواب ص 135)",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#alliances",
+   "url": "chapters/chapter-7-lesson.html#alliances", "page": 135,
    "label": "Strategic alliances"
   },
   "ar": {
@@ -979,7 +979,7 @@ const CH7_POOL = [
   "answerIndex": 2,
   "explanation": "✅ Strategic alliances.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#alliances",
+   "url": "chapters/chapter-7-lesson.html#alliances", "page": 135,
    "label": "Strategic alliances"
   },
   "ar": {
@@ -1005,7 +1005,7 @@ const CH7_POOL = [
   "answerIndex": 3,
   "explanation": "✅ All of the above (+ dividing risks, overcoming competition).",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#alliance-reasons",
+   "url": "chapters/chapter-7-lesson.html#alliance-reasons", "page": 136,
    "label": "Reasons"
   },
   "ar": {
@@ -1031,7 +1031,7 @@ const CH7_POOL = [
   "answerIndex": 3,
   "explanation": "✅ economies of scale.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#alliance-reasons",
+   "url": "chapters/chapter-7-lesson.html#alliance-reasons", "page": 135,
    "label": "Economies of scale"
   },
   "ar": {
@@ -1051,7 +1051,7 @@ const CH7_POOL = [
   "answer": true,
   "explanation": "✅ صح: enhancing competitiveness.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#alliance-reasons",
+   "url": "chapters/chapter-7-lesson.html#alliance-reasons", "page": 136,
    "label": "Enhancing competitiveness"
   },
   "ar": {
@@ -1071,7 +1071,7 @@ const CH7_POOL = [
   "answerIndex": 3,
   "explanation": "✅ distribution alliances.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#al-dist",
+   "url": "chapters/chapter-7-lesson.html#al-dist", "page": 136,
    "label": "Distribution alliances"
   },
   "ar": {
@@ -1097,7 +1097,7 @@ const CH7_POOL = [
   "answerIndex": 0,
   "explanation": "✅ manufacturing alliances.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#al-mfg",
+   "url": "chapters/chapter-7-lesson.html#al-mfg", "page": 137,
    "label": "Manufacturing alliances"
   },
   "ar": {
@@ -1123,7 +1123,7 @@ const CH7_POOL = [
   "answerIndex": 0,
   "explanation": "✅ R&D alliances (سؤال دورات).",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#al-rd",
+   "url": "chapters/chapter-7-lesson.html#al-rd", "page": 137,
    "label": "R&D alliances"
   },
   "ar": {

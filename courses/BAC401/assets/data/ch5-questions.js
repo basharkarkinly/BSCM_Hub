@@ -13,7 +13,7 @@ const CH5_POOL = [
   "answerIndex": 0,
   "explanation": "مجمل الربح = المبيعات − <b>تكلفة البضاعة المباعة</b>.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#merch",
+   "url": "chapters/chapter-5-lesson.html#merch", "page": 361,
    "label": "المشروع التجاري وقياس الربح"
   }
  },
@@ -30,7 +30,7 @@ const CH5_POOL = [
   "answerIndex": 2,
   "explanation": "التنين حسابات <b>إيراد مقابل</b> رصيدها مدين.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#sales",
+   "url": "chapters/chapter-5-lesson.html#sales", "page": 308,
    "label": "تسجيل المبيعات"
   }
  },
@@ -47,7 +47,7 @@ const CH5_POOL = [
   "answerIndex": 2,
   "explanation": "23 تموز = 10 أيام ← ضمن المهلة. (75,000 − 5,000) × 98% = <b>68,600</b>.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#terms",
+   "url": "chapters/chapter-5-lesson.html#terms", "page": 359,
    "label": "شروط الخصم"
   }
  },
@@ -64,7 +64,7 @@ const CH5_POOL = [
   "answerIndex": 1,
   "explanation": "60,000 + 380,000 − 50,000 = <b>390,000</b>.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#cost-flow",
+   "url": "chapters/chapter-5-lesson.html#cost-flow", "page": 343,
    "label": "تدفق التكاليف"
   }
  },
@@ -81,7 +81,7 @@ const CH5_POOL = [
   "answerIndex": 2,
   "explanation": "حسب شرح الكتاب: الخصم على المبيعات <b>حساب إيراد مقابل</b> لإيراد المبيعات ورصيدو مدين. ⚠️ مفتاح الكتاب كاتب (ب) مصروف، بس هاد بيعارض الشرح.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#sales",
+   "url": "chapters/chapter-5-lesson.html#sales", "page": 308,
    "label": "تسجيل المبيعات"
   }
  },
@@ -98,7 +98,7 @@ const CH5_POOL = [
   "answerIndex": 2,
   "explanation": "التنين سوا.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#income-statement",
+   "url": "chapters/chapter-5-lesson.html#income-statement", "page": 343,
    "label": "قائمة الدخل متعددة الخطوات"
   }
  },
@@ -115,7 +115,7 @@ const CH5_POOL = [
   "answerIndex": 0,
   "explanation": "<b>المصاريف التشغيلية</b> بالتنين. الباقي خاص بالتجاري.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#merch",
+   "url": "chapters/chapter-5-lesson.html#merch", "page": 344,
    "label": "المشروع التجاري وقياس الربح"
   }
  },
@@ -132,7 +132,7 @@ const CH5_POOL = [
   "answerIndex": 0,
   "explanation": "إيراد المبيعات إيراد <b>تشغيلي رئيسي</b>.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#income-statement",
+   "url": "chapters/chapter-5-lesson.html#income-statement", "page": 344,
    "label": "قائمة الدخل متعددة الخطوات"
   }
  },
@@ -149,7 +149,7 @@ const CH5_POOL = [
   "answerIndex": 0,
   "explanation": "الدخل التشغيلي = <b>مجمل الربح − المصاريف التشغيلية</b>. ⚠️ مفتاح الكتاب كاتب (د)، بس صافي المبيعات − المصاريف التشغيلية بيتجاهل تكلفة البضاعة؛ اعتمدنا تعريف قائمة الدخل متعددة الخطوات.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#income-statement",
+   "url": "chapters/chapter-5-lesson.html#income-statement", "page": 344,
    "label": "قائمة الدخل متعددة الخطوات"
   }
  },
@@ -166,7 +166,7 @@ const CH5_POOL = [
   "answerIndex": 2,
   "explanation": "صافي المبيعات 960,000 − 600,000 = <b>360,000</b>.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#income-statement",
+   "url": "chapters/chapter-5-lesson.html#income-statement", "page": 345,
    "label": "قائمة الدخل متعددة الخطوات"
   }
  },
@@ -183,7 +183,7 @@ const CH5_POOL = [
   "answerIndex": 1,
   "explanation": "التكلفة = 500,000 − 150,000 = 350,000. المتاحة = 540,000 ← آخر المدة = 540,000 − 350,000 = <b>190,000</b>.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#cost-flow",
+   "url": "chapters/chapter-5-lesson.html#cost-flow", "page": 345,
    "label": "تدفق التكاليف"
   }
  },
@@ -200,7 +200,7 @@ const CH5_POOL = [
   "answerIndex": 1,
   "explanation": "20,000 + 166,000 − 4,800 − 28,000 = <b>153,200</b>. نقل <b>المبيعات</b> مصروف تشغيلي — ما بيدخل!",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#periodic",
+   "url": "chapters/chapter-5-lesson.html#periodic", "page": 346,
    "label": "الجرد الدوري وحساب التكلفة"
   }
  },
@@ -217,7 +217,7 @@ const CH5_POOL = [
   "answerIndex": 1,
   "explanation": "أول المدة + <b>المشتريات</b>.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#cost-flow",
+   "url": "chapters/chapter-5-lesson.html#cost-flow", "page": 346,
    "label": "تدفق التكاليف"
   }
  },
@@ -234,7 +234,7 @@ const CH5_POOL = [
   "answerIndex": 3,
   "explanation": "<b>الجرد المستمر</b> بس. (إجا بالدورات.)",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#systems",
+   "url": "chapters/chapter-5-lesson.html#systems", "page": 347,
    "label": "الجرد المستمر والدوري"
   }
  },
@@ -251,7 +251,7 @@ const CH5_POOL = [
   "answerIndex": 3,
   "explanation": "كلها صح. (إجا بالدورات.)",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#systems",
+   "url": "chapters/chapter-5-lesson.html#systems", "page": 289,
    "label": "الجرد المستمر والدوري"
   }
  },
@@ -268,7 +268,7 @@ const CH5_POOL = [
   "answerIndex": 2,
   "explanation": "الميزة الأساسية بالكتاب: بيبيّن المخزون والتكلفة <b>بأي وقت</b> (مفتاح الكتاب ج).",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#systems",
+   "url": "chapters/chapter-5-lesson.html#systems", "page": 347,
    "label": "الجرد المستمر والدوري"
   }
  },
@@ -285,7 +285,7 @@ const CH5_POOL = [
   "answerIndex": 0,
   "explanation": "التعريف.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#terms",
+   "url": "chapters/chapter-5-lesson.html#terms", "page": 303,
    "label": "شروط الخصم"
   }
  },
@@ -302,7 +302,7 @@ const CH5_POOL = [
   "answerIndex": 0,
   "explanation": "(ب) هي <b>المسموحات</b>.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#sales",
+   "url": "chapters/chapter-5-lesson.html#sales", "page": 348,
    "label": "تسجيل المبيعات"
   }
  },
@@ -319,7 +319,7 @@ const CH5_POOL = [
   "answerIndex": 0,
   "explanation": "حسب مفتاح الكتاب: بتعطي الإدارة مؤشر على <b>عدم رضا الزبائن</b>.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#sales",
+   "url": "chapters/chapter-5-lesson.html#sales", "page": 348,
    "label": "تسجيل المبيعات"
   }
  },
@@ -336,7 +336,7 @@ const CH5_POOL = [
   "answerIndex": 3,
   "explanation": "كلها حسابات مؤقتة برصيد مدين.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#adj-close",
+   "url": "chapters/chapter-5-lesson.html#adj-close", "page": 315,
    "label": "التسويات والإقفال بالمشروع التجاري"
   }
  },
@@ -353,7 +353,7 @@ const CH5_POOL = [
   "answerIndex": 1,
   "explanation": "مجموع المدين 3,418,000 − الدائن الآخر (1,000,000 + 10,000 + 3,000 + 25,000 = 1,038,000) = <b>2,380,000</b>.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#periodic",
+   "url": "chapters/chapter-5-lesson.html#periodic", "page": 349,
    "label": "الجرد الدوري وحساب التكلفة"
   }
  },
@@ -370,7 +370,7 @@ const CH5_POOL = [
   "answerIndex": 0,
   "explanation": "المشتريات، أول المدة، الخصم الممنوح، مردودات المبيعات، المصاريف، الأصول، ونقل المشتريات والمبيعات = <b>3,418,000</b>.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#periodic",
+   "url": "chapters/chapter-5-lesson.html#periodic", "page": 349,
    "label": "الجرد الدوري وحساب التكلفة"
   }
  },
@@ -387,7 +387,7 @@ const CH5_POOL = [
   "answerIndex": 0,
   "explanation": "1,000,000 − 2,000 − 5,000 = <b>993,000</b>.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#periodic",
+   "url": "chapters/chapter-5-lesson.html#periodic", "page": 349,
    "label": "الجرد الدوري وحساب التكلفة"
   }
  },
@@ -404,7 +404,7 @@ const CH5_POOL = [
   "answerIndex": 0,
   "explanation": "300,000 + 2,000 − 10,000 − 3,000 = <b>289,000</b>.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#periodic",
+   "url": "chapters/chapter-5-lesson.html#periodic", "page": 349,
    "label": "الجرد الدوري وحساب التكلفة"
   }
  },
@@ -421,7 +421,7 @@ const CH5_POOL = [
   "answerIndex": 1,
   "explanation": "25,000 + 289,000 = <b>314,000</b>.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#periodic",
+   "url": "chapters/chapter-5-lesson.html#periodic", "page": 349,
    "label": "الجرد الدوري وحساب التكلفة"
   }
  },
@@ -438,7 +438,7 @@ const CH5_POOL = [
   "answerIndex": 2,
   "explanation": "993,000 − 314,000 = <b>679,000</b>.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#periodic",
+   "url": "chapters/chapter-5-lesson.html#periodic", "page": 349,
    "label": "الجرد الدوري وحساب التكلفة"
   }
  },
@@ -455,7 +455,7 @@ const CH5_POOL = [
   "answerIndex": 3,
   "explanation": "679,000 − (15,000 + 2,000 + 1,000 + 1,000) = <b>660,000</b>.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#periodic",
+   "url": "chapters/chapter-5-lesson.html#periodic", "page": 349,
    "label": "الجرد الدوري وحساب التكلفة"
   }
  },
@@ -472,7 +472,7 @@ const CH5_POOL = [
   "answerIndex": 2,
   "explanation": "دعاية مدفوعة مقدماً 5,000 + سيارة 3,000,000 + مدينين 30,000 + معدات 25,000 + أثاث 5,000 = <b>3,065,000</b>.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#periodic",
+   "url": "chapters/chapter-5-lesson.html#periodic", "page": 349,
    "label": "الجرد الدوري وحساب التكلفة"
   }
  },
@@ -489,7 +489,7 @@ const CH5_POOL = [
   "answerIndex": 1,
   "explanation": "2,380,000 + 660,000 = <b>3,040,000</b> (و3,065,000 = 25,000 + 3,040,000 ✓).",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#periodic",
+   "url": "chapters/chapter-5-lesson.html#periodic", "page": 349,
    "label": "الجرد الدوري وحساب التكلفة"
   }
  },
@@ -506,7 +506,7 @@ const CH5_POOL = [
   "answerIndex": 0,
   "explanation": "2,000,000 − 6,000 − 4,000 = <b>1,990,000</b>.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#periodic",
+   "url": "chapters/chapter-5-lesson.html#periodic", "page": 352,
    "label": "الجرد الدوري وحساب التكلفة"
   }
  },
@@ -523,7 +523,7 @@ const CH5_POOL = [
   "answerIndex": 0,
   "explanation": "10,000 + 500,000 + 3,000 − 5,000 − 2,000 − 15,000 = <b>491,000</b>.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#periodic",
+   "url": "chapters/chapter-5-lesson.html#periodic", "page": 352,
    "label": "الجرد الدوري وحساب التكلفة"
   }
  },
@@ -540,7 +540,7 @@ const CH5_POOL = [
   "answerIndex": 1,
   "explanation": "1,990,000 − 491,000 = <b>1,499,000</b>.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#periodic",
+   "url": "chapters/chapter-5-lesson.html#periodic", "page": 352,
    "label": "الجرد الدوري وحساب التكلفة"
   }
  },
@@ -557,7 +557,7 @@ const CH5_POOL = [
   "answerIndex": 0,
   "explanation": "375,000 − 32,000 − 12,000 = <b>331,000</b>.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#income-statement",
+   "url": "chapters/chapter-5-lesson.html#income-statement", "page": 352,
    "label": "قائمة الدخل متعددة الخطوات"
   }
  },
@@ -574,7 +574,7 @@ const CH5_POOL = [
   "answerIndex": 1,
   "explanation": "331,000 − 255,000 = <b>76,000</b>.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#income-statement",
+   "url": "chapters/chapter-5-lesson.html#income-statement", "page": 352,
    "label": "قائمة الدخل متعددة الخطوات"
   }
  },
@@ -591,7 +591,7 @@ const CH5_POOL = [
   "answerIndex": 2,
   "explanation": "750,000 − 9,000 − المردودات = 736,000 ← المردودات = <b>5,000</b>.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#income-statement",
+   "url": "chapters/chapter-5-lesson.html#income-statement", "page": 345,
    "label": "قائمة الدخل متعددة الخطوات"
   }
  },
@@ -608,7 +608,7 @@ const CH5_POOL = [
   "answerIndex": 3,
   "explanation": "736,000 − 310,000 = <b>426,000</b>.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#income-statement",
+   "url": "chapters/chapter-5-lesson.html#income-statement", "page": 345,
    "label": "قائمة الدخل متعددة الخطوات"
   }
  },
@@ -625,7 +625,7 @@ const CH5_POOL = [
   "answerIndex": 0,
   "explanation": "صافي المبيعات = 620,000 + 185,000 = 805,000 ← المبيعات = 805,000 + 25,000 + 15,000 = <b>845,000</b>.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#income-statement",
+   "url": "chapters/chapter-5-lesson.html#income-statement", "page": 345,
    "label": "قائمة الدخل متعددة الخطوات"
   }
  },
@@ -642,7 +642,7 @@ const CH5_POOL = [
   "answerIndex": 1,
   "explanation": "620,000 + 185,000 = <b>805,000</b>.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#income-statement",
+   "url": "chapters/chapter-5-lesson.html#income-statement", "page": 345,
    "label": "قائمة الدخل متعددة الخطوات"
   }
  },
@@ -659,7 +659,7 @@ const CH5_POOL = [
   "answerIndex": 2,
   "explanation": "ضمن المهلة: 800 × 99% = <b>792</b>.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#terms",
+   "url": "chapters/chapter-5-lesson.html#terms", "page": 356,
    "label": "شروط الخصم"
   }
  },
@@ -676,7 +676,7 @@ const CH5_POOL = [
   "answerIndex": 1,
   "explanation": "(800 − 100) × 99% = <b>693</b>. (إجا بالدورات.)",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#terms",
+   "url": "chapters/chapter-5-lesson.html#terms", "page": 356,
    "label": "شروط الخصم"
   }
  },
@@ -693,7 +693,7 @@ const CH5_POOL = [
   "answerIndex": 2,
   "explanation": "(1,000 − 300) × 98% = <b>686</b>.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#terms",
+   "url": "chapters/chapter-5-lesson.html#terms", "page": 356,
    "label": "شروط الخصم"
   }
  },
@@ -710,7 +710,7 @@ const CH5_POOL = [
   "answerIndex": 0,
   "explanation": "صافي المبيعات 980,000. التكلفة = 40,000 + 585,000 + 7,500 − 6,300 − 2,700 − 52,600 = 570,900 ← مجمل الربح = <b>409,100</b>.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#periodic",
+   "url": "chapters/chapter-5-lesson.html#periodic", "page": 357,
    "label": "الجرد الدوري وحساب التكلفة"
   }
  },
@@ -727,7 +727,7 @@ const CH5_POOL = [
   "answerIndex": 2,
   "explanation": "<b>مجمل الربح</b>. (إجا بالدورات.)",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#merch",
+   "url": "chapters/chapter-5-lesson.html#merch", "page": 345,
    "label": "المشروع التجاري وقياس الربح"
   }
  },
@@ -744,7 +744,7 @@ const CH5_POOL = [
   "answerIndex": 1,
   "explanation": "التنين.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#income-statement",
+   "url": "chapters/chapter-5-lesson.html#income-statement", "page": 358,
    "label": "قائمة الدخل متعددة الخطوات"
   }
  },
@@ -761,7 +761,7 @@ const CH5_POOL = [
   "answerIndex": 0,
   "explanation": "التوزيعات (متل المسحوبات) بتنقص حقوق الملكية.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#qn-5-44",
+   "url": "chapters/chapter-5-lesson.html#qn-5-44", "page": 358,
    "label": "قائمة الدخل متعددة الخطوات"
   }
  },
@@ -778,7 +778,7 @@ const CH5_POOL = [
   "answerIndex": 3,
   "explanation": "(12,000 − 600) × 98% = <b>11,172</b>. الخصم على الفاتورة ناقص المردودات، ونقل المبيعات مصروف على البائع.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#terms",
+   "url": "chapters/chapter-5-lesson.html#terms", "page": 359,
    "label": "شروط الخصم"
   }
  },
@@ -795,7 +795,7 @@ const CH5_POOL = [
   "answerIndex": 0,
   "explanation": "7,000 × 98% = <b>6,860</b>. النقل على البائع ← ما بيدخل بتكلفتنا.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#freight",
+   "url": "chapters/chapter-5-lesson.html#freight", "page": 359,
    "label": "مصاريف النقل"
   }
  },
@@ -812,7 +812,7 @@ const CH5_POOL = [
   "answerIndex": 1,
   "explanation": "<b>مصروف</b>.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#qn-5-47",
+   "url": "chapters/chapter-5-lesson.html#qn-5-47", "page": 359,
    "label": "المشروع التجاري وقياس الربح"
   }
  },
@@ -829,7 +829,7 @@ const CH5_POOL = [
   "answerIndex": 3,
   "explanation": "<b>مصاريف نقل المبيعات</b> (مصروف تشغيلي).",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#freight",
+   "url": "chapters/chapter-5-lesson.html#freight", "page": 359,
    "label": "مصاريف النقل"
   }
  },
@@ -846,7 +846,7 @@ const CH5_POOL = [
   "answerIndex": 1,
   "explanation": "<b>الفائدة</b> مصروف غير تشغيلي.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#income-statement",
+   "url": "chapters/chapter-5-lesson.html#income-statement", "page": 360,
    "label": "قائمة الدخل متعددة الخطوات"
   }
  },
@@ -863,7 +863,7 @@ const CH5_POOL = [
   "answerIndex": 3,
   "explanation": "الفاتورة − المردودات والمسموحات.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#terms",
+   "url": "chapters/chapter-5-lesson.html#terms", "page": 308,
    "label": "شروط الخصم"
   }
  },
@@ -880,7 +880,7 @@ const CH5_POOL = [
   "answerIndex": 0,
   "explanation": "من ح/ مردودات ومسموحات المبيعات إلى ح/ المدينين (وفي قيد تاني بالتكلفة).",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#sales",
+   "url": "chapters/chapter-5-lesson.html#sales", "page": 306,
    "label": "تسجيل المبيعات"
   }
  },
@@ -897,7 +897,7 @@ const CH5_POOL = [
   "answerIndex": 0,
   "explanation": "مجمل الربح = 450,000 − 10,000 − 220,000 = 220,000؛ المصاريف = 220,000 − 150,000 = <b>70,000</b>. (إجا بالدورات.)",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#income-statement",
+   "url": "chapters/chapter-5-lesson.html#income-statement", "page": 361,
    "label": "قائمة الدخل متعددة الخطوات"
   }
  },
@@ -914,7 +914,7 @@ const CH5_POOL = [
   "answerIndex": 2,
   "explanation": "<b>أصل جاري</b> بعد المدينين.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#merch",
+   "url": "chapters/chapter-5-lesson.html#merch", "page": 361,
    "label": "المشروع التجاري وقياس الربح"
   }
  },
@@ -931,7 +931,7 @@ const CH5_POOL = [
   "answerIndex": 0,
   "explanation": "(صافي) المبيعات − <b>تكلفة البضاعة المباعة</b>.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#merch",
+   "url": "chapters/chapter-5-lesson.html#merch", "page": 361,
    "label": "المشروع التجاري وقياس الربح"
   }
  },
@@ -948,7 +948,7 @@ const CH5_POOL = [
   "answerIndex": 3,
   "explanation": "60,000 + 38,000 − 50,000 = <b>48,000</b>.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#cost-flow",
+   "url": "chapters/chapter-5-lesson.html#cost-flow", "page": 361,
    "label": "تدفق التكاليف"
   }
  },
@@ -965,7 +965,7 @@ const CH5_POOL = [
   "answerIndex": 1,
   "explanation": "بالدوري: من ح/ <b>المشتريات</b>.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#periodic",
+   "url": "chapters/chapter-5-lesson.html#periodic", "page": 362,
    "label": "الجرد الدوري وحساب التكلفة"
   }
  },
@@ -982,7 +982,7 @@ const CH5_POOL = [
   "answerIndex": 3,
   "explanation": "<b>تكلفة البضاعة المباعة</b> بالتنين؛ مجمل الربح والدخل التشغيلي بالمتعددة بس.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#income-statement",
+   "url": "chapters/chapter-5-lesson.html#income-statement", "page": 362,
    "label": "قائمة الدخل متعددة الخطوات"
   }
  },
@@ -999,7 +999,7 @@ const CH5_POOL = [
   "answerIndex": 1,
   "explanation": "400,000 − 310,000 = <b>90,000</b>. ⚠️ 30,000 هو <b>صافي</b> الربح (فخ).",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#merch",
+   "url": "chapters/chapter-5-lesson.html#merch", "page": 362,
    "label": "المشروع التجاري وقياس الربح"
   }
  },
@@ -1010,7 +1010,7 @@ const CH5_POOL = [
   "answer": true,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#merch",
+   "url": "chapters/chapter-5-lesson.html#merch", "page": 289,
    "label": "المشروع التجاري وقياس الربح"
   }
  },
@@ -1021,7 +1021,7 @@ const CH5_POOL = [
   "answer": false,
   "explanation": "خطأ، <b>أطول</b> لأنو في شراء بضاعة وبيعها.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#merch",
+   "url": "chapters/chapter-5-lesson.html#merch", "page": 295,
    "label": "المشروع التجاري وقياس الربح"
   }
  },
@@ -1032,7 +1032,7 @@ const CH5_POOL = [
   "answer": true,
   "explanation": "صح، جزء من تكلفتها.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#freight",
+   "url": "chapters/chapter-5-lesson.html#freight", "page": 300,
    "label": "مصاريف النقل"
   }
  },
@@ -1043,7 +1043,7 @@ const CH5_POOL = [
   "answer": false,
   "explanation": "خطأ، مصروف تشغيلي (نقل المبيعات).",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#freight",
+   "url": "chapters/chapter-5-lesson.html#freight", "page": 300,
    "label": "مصاريف النقل"
   }
  },
@@ -1054,7 +1054,7 @@ const CH5_POOL = [
   "answer": false,
   "explanation": "خطأ، قيد واحد بثمن البيع لأن البضاعة ما رجعت.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#sales",
+   "url": "chapters/chapter-5-lesson.html#sales", "page": 307,
    "label": "تسجيل المبيعات"
   }
  },
@@ -1065,7 +1065,7 @@ const CH5_POOL = [
   "answer": true,
   "explanation": "صح، لأنو بيخفّض التكلفة.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#terms",
+   "url": "chapters/chapter-5-lesson.html#terms", "page": 360,
    "label": "شروط الخصم"
   }
  },
@@ -1076,7 +1076,7 @@ const CH5_POOL = [
   "answer": false,
   "explanation": "خطأ، التكلفة آخر الفترة بس.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#periodic",
+   "url": "chapters/chapter-5-lesson.html#periodic", "page": 321,
    "label": "الجرد الدوري وحساب التكلفة"
   }
  },
@@ -1087,7 +1087,7 @@ const CH5_POOL = [
   "answer": true,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#adj-close",
+   "url": "chapters/chapter-5-lesson.html#adj-close", "page": 315,
    "label": "التسويات والإقفال بالمشروع التجاري"
   }
  },
@@ -1098,7 +1098,7 @@ const CH5_POOL = [
   "answer": false,
   "explanation": "خطأ، ما فيها مجمل ربح.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#income-statement",
+   "url": "chapters/chapter-5-lesson.html#income-statement", "page": 362,
    "label": "قائمة الدخل متعددة الخطوات"
   }
  },
@@ -1109,7 +1109,7 @@ const CH5_POOL = [
   "answer": false,
   "explanation": "خطأ، <b>بعد</b> المدينين لأنو أبعد عن السيولة.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#merch",
+   "url": "chapters/chapter-5-lesson.html#merch", "page": 320,
    "label": "المشروع التجاري وقياس الربح"
   }
  },
@@ -1126,7 +1126,7 @@ const CH5_POOL = [
   "answerIndex": 0,
   "explanation": "الخصم بيخفّض البضاعة.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#terms",
+   "url": "chapters/chapter-5-lesson.html#terms", "page": 360,
    "label": "شروط الخصم"
   }
  },
@@ -1143,7 +1143,7 @@ const CH5_POOL = [
   "answerIndex": 0,
   "explanation": "التكلفة مدين، والبضاعة دائن.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#sales",
+   "url": "chapters/chapter-5-lesson.html#sales", "page": 306,
    "label": "تسجيل المبيعات"
   }
  },
@@ -1160,7 +1160,7 @@ const CH5_POOL = [
   "answerIndex": 0,
   "explanation": "بالدوري الحساب منفصل.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#periodic",
+   "url": "chapters/chapter-5-lesson.html#periodic", "page": 301,
    "label": "الجرد الدوري وحساب التكلفة"
   }
  },
@@ -1177,7 +1177,7 @@ const CH5_POOL = [
   "answerIndex": 0,
   "explanation": "مجمل الربح ÷ <b>صافي المبيعات</b>.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#income-statement",
+   "url": "chapters/chapter-5-lesson.html#income-statement", "page": 361,
    "label": "قائمة الدخل متعددة الخطوات"
   }
  },
@@ -1193,7 +1193,7 @@ const CH5_POOL = [
   ],
   "explanation": "البضاعة <b>المتاحة</b> للبيع.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#cost-flow",
+   "url": "chapters/chapter-5-lesson.html#cost-flow", "page": 296,
    "label": "تدفق التكاليف"
   }
  }

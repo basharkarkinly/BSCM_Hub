@@ -8,7 +8,7 @@ const CH2_POOL = [
   "answer": false,
   "explanation": "خطأ — وجوب الإثبات <b>بالكتابة</b> هو القاعدة <b>بالمواد المدنية</b>. بالمواد التجارية الإثبات حر بكل الطرق (شهادة، قرائن، دفاتر تجارية).",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#diff",
+   "url": "chapters/chapter-2-lesson.html#diff", "page": 32,
    "label": "شو بيميّز العمل التجاري عن المدني"
   }
  },
@@ -19,7 +19,7 @@ const CH2_POOL = [
   "answer": true,
   "explanation": "صح ✔️ — هاد مبدأ <b>حرية الإثبات</b>. بس مو مطلق: في عقود بيوجب القانون فيها الكتابة، متل عقد الشركة والأسناد التجارية.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#diff",
+   "url": "chapters/chapter-2-lesson.html#diff", "page": 32,
    "label": "شو بيميّز العمل التجاري عن المدني"
   }
  },
@@ -30,7 +30,7 @@ const CH2_POOL = [
   "answer": false,
   "explanation": "خطأ — العكس: <b>4% بالمدنية و5% بالتجارية</b>، لأن المال بالتجارة بيدر ربح أكبر، فخسارة التأخير أكبر.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#diff",
+   "url": "chapters/chapter-2-lesson.html#diff", "page": 33,
    "label": "شو بيميّز العمل التجاري عن المدني"
   }
  },
@@ -47,7 +47,7 @@ const CH2_POOL = [
   "answerIndex": 0,
   "explanation": "الجواب: <b>4% مدني و5% تجاري</b>.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#diff",
+   "url": "chapters/chapter-2-lesson.html#diff", "page": 33,
    "label": "شو بيميّز العمل التجاري عن المدني"
   }
  },
@@ -58,7 +58,7 @@ const CH2_POOL = [
   "answer": true,
   "explanation": "صح ✔️ — بالتجارة التضامن مفترض بلا حاجة لنص أو اتفاق، إلا إذا في نص أو اتفاق صريح يخالفه.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#diff",
+   "url": "chapters/chapter-2-lesson.html#diff", "page": 33,
    "label": "شو بيميّز العمل التجاري عن المدني"
   }
  },
@@ -69,7 +69,7 @@ const CH2_POOL = [
   "answer": true,
   "explanation": "صح ✔️ — والإعسار بيختلف بإجراءاته ونتائجه عن الإفلاس.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#diff",
+   "url": "chapters/chapter-2-lesson.html#diff", "page": 34,
    "label": "شو بيميّز العمل التجاري عن المدني"
   }
  },
@@ -80,7 +80,7 @@ const CH2_POOL = [
   "answer": true,
   "explanation": "صح ✔️ — هي <b>المهلة القضائية</b>. أما بالمواد التجارية فما بيحق للمحكمة تعطي مهل للوفاء إلا بظروف استثنائية للغاية.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#diff",
+   "url": "chapters/chapter-2-lesson.html#diff", "page": 35,
    "label": "شو بيميّز العمل التجاري عن المدني"
   }
  },
@@ -91,7 +91,7 @@ const CH2_POOL = [
   "answer": true,
   "explanation": "صح ✔️ — إذا ما دفع المدين بتاريخ الاستحقاق، الدائن بيطلب التنفيذ وبعد 8 أيام من التبليغ بيُباع المرهون بالمزاد. بالرهن المدني لازم حكم قضائي.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#diff",
+   "url": "chapters/chapter-2-lesson.html#diff", "page": 35,
    "label": "شو بيميّز العمل التجاري عن المدني"
   }
  },
@@ -108,7 +108,7 @@ const CH2_POOL = [
   "answerIndex": 0,
   "explanation": "الجواب: <b>عشر سنوات</b> ما لم يحدد القانون أجل أقصر. بالأمور المدنية الأصل <b>15 سنة</b>.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#diff",
+   "url": "chapters/chapter-2-lesson.html#diff", "page": 36,
    "label": "شو بيميّز العمل التجاري عن المدني"
   }
  },
@@ -119,7 +119,7 @@ const CH2_POOL = [
   "answer": false,
   "explanation": "خطأ — هاد بالمواد <b>المدنية</b>. بالتجارية الإنذار ممكن برسالة عادية أو برقية أو تلكس أو فاكس أو حتى شفهياً.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#diff",
+   "url": "chapters/chapter-2-lesson.html#diff", "page": 37,
    "label": "شو بيميّز العمل التجاري عن المدني"
   }
  },
@@ -164,7 +164,7 @@ const CH2_POOL = [
   "answerIndex": 1,
   "explanation": "الجواب: المدعي عنده <b>خيار</b>: محكمة موطن المدعى عليه، أو محكمة مكان الاتفاق وتسليم البضاعة، أو مكان الوفاء — هاد <b>الاختصاص القضائي</b> بالتجارة.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#diff",
+   "url": "chapters/chapter-2-lesson.html#diff", "page": 36,
    "label": "شو بيميّز العمل التجاري عن المدني"
   }
  },
@@ -175,7 +175,7 @@ const CH2_POOL = [
   "answer": true,
   "explanation": "صح ✔️ — العمل تجاري إذا كان هدفه تحقيق الربح.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#theories",
+   "url": "chapters/chapter-2-lesson.html#theories", "page": 28,
    "label": "نظريات تمييز العمل التجاري"
   }
  },
@@ -186,7 +186,7 @@ const CH2_POOL = [
   "answer": true,
   "explanation": "صح ✔️",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#theories",
+   "url": "chapters/chapter-2-lesson.html#theories", "page": 27,
    "label": "نظريات تمييز العمل التجاري"
   }
  },
@@ -197,7 +197,7 @@ const CH2_POOL = [
   "answer": true,
   "explanation": "صح ✔️ — وحسبها لازم <b>يسبق البيع شراء</b>.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#theories",
+   "url": "chapters/chapter-2-lesson.html#theories", "page": 29,
    "label": "نظريات تمييز العمل التجاري"
   }
  },
@@ -214,7 +214,7 @@ const CH2_POOL = [
   "answerIndex": 0,
   "explanation": "الجواب: <b>التداول</b> — لهيك المزارع اللي بيبيع محصول أرضه مو تاجر (بيع غير مسبوق بشراء).",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#theories",
+   "url": "chapters/chapter-2-lesson.html#theories", "page": 29,
    "label": "نظريات تمييز العمل التجاري"
   }
  },
@@ -225,7 +225,7 @@ const CH2_POOL = [
   "answer": false,
   "explanation": "خطأ — هاي <b>نظرية المضاربة</b>. التداول = الوساطة بانتقال السلع من المنتج للمستهلك.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#theories",
+   "url": "chapters/chapter-2-lesson.html#theories", "page": 29,
    "label": "نظريات تمييز العمل التجاري"
   }
  },
@@ -236,7 +236,7 @@ const CH2_POOL = [
   "answer": true,
   "explanation": "صح ✔️ — ما في سعي لتحقيق الربح.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#theories",
+   "url": "chapters/chapter-2-lesson.html#theories", "page": 29,
    "label": "نظريات تمييز العمل التجاري"
   }
  },
@@ -253,7 +253,7 @@ const CH2_POOL = [
   "answerIndex": 0,
   "explanation": "الجواب: <b>المشروع</b> = تنظيم برأس مال وعمال ومظاهر خارجية متل المحل أو الشركة.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#theories",
+   "url": "chapters/chapter-2-lesson.html#theories", "page": 30,
    "label": "نظريات تمييز العمل التجاري"
   }
  },
@@ -270,7 +270,7 @@ const CH2_POOL = [
   "answerIndex": 2,
   "explanation": "الجواب: <b>جمع أفكار النظريات التلاتة</b>.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#theories",
+   "url": "chapters/chapter-2-lesson.html#theories", "page": 29,
    "label": "نظريات تمييز العمل التجاري"
   }
  },
@@ -281,7 +281,7 @@ const CH2_POOL = [
   "answer": true,
   "explanation": "صح ✔️ — (والمشاريع منها ما بتعتبر تجارية إلا إذا تمت ضمن مشروع).",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#kinds",
+   "url": "chapters/chapter-2-lesson.html#kinds", "page": 40,
    "label": "أقسام الأعمال التجارية"
   }
  },
@@ -298,7 +298,7 @@ const CH2_POOL = [
   "answerIndex": 0,
   "explanation": "الجواب: <b>تعتبر تجارية ولو تمت لمرة واحدة</b> (هي الأعمال المنفردة). التانية = بالتبعية، التالتة = المختلطة.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#kinds",
+   "url": "chapters/chapter-2-lesson.html#kinds", "page": 40,
    "label": "أقسام الأعمال التجارية"
   }
  },
@@ -315,7 +315,7 @@ const CH2_POOL = [
   "answerIndex": 1,
   "explanation": "الجواب: <b>المشاريع التجارية</b>: المشروع = تكرار العمل استناداً إلى تنظيم سابق وخطة موضوعة.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#kinds",
+   "url": "chapters/chapter-2-lesson.html#kinds", "page": 57,
    "label": "أقسام الأعمال التجارية"
   }
  },
@@ -332,7 +332,7 @@ const CH2_POOL = [
   "answerIndex": 0,
   "explanation": "الجواب: <b>بحكم ماهيتها الذاتية، بالتبعية، المختلطة</b>.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#kinds",
+   "url": "chapters/chapter-2-lesson.html#kinds", "page": 40,
    "label": "أقسام الأعمال التجارية"
   }
  },
@@ -349,7 +349,7 @@ const CH2_POOL = [
   "answerIndex": 0,
   "explanation": "الجواب: <b>أربع شروط مجتمعة</b>: شراء، على منقول، بنية البيع أو التأجير (وقت الشراء)، بهدف الربح.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#single",
+   "url": "chapters/chapter-2-lesson.html#single", "page": 45,
    "label": "الأعمال المنفردة: الشراء لأجل البيع والمصارف"
   }
  },
@@ -360,7 +360,7 @@ const CH2_POOL = [
   "answer": false,
   "explanation": "خطأ — ما في <b>شراء</b> مسبق، فالعمل <b>مدني</b>. ونفس الشي اللي ورث مال وباعه، أو الرسام اللي بيبيع لوحاته.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#single",
+   "url": "chapters/chapter-2-lesson.html#single", "page": 43,
    "label": "الأعمال المنفردة: الشراء لأجل البيع والمصارف"
   }
  },
@@ -377,7 +377,7 @@ const CH2_POOL = [
   "answerIndex": 1,
   "explanation": "الجواب: <b>تجاري للتاجر</b> (شرا ليبيع بربح)، ومدني للمزارع (بيع غير مسبوق بشراء) ← عمل مختلط. (سؤال من أسئلة الفصل بالمقرر)",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#single",
+   "url": "chapters/chapter-2-lesson.html#single", "page": 43,
    "label": "الأعمال المنفردة: الشراء لأجل البيع والمصارف"
   }
  },
@@ -394,7 +394,7 @@ const CH2_POOL = [
   "answerIndex": 0,
   "explanation": "الجواب: <b>عمل مدني</b> — ما سبقه شراء.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#single",
+   "url": "chapters/chapter-2-lesson.html#single", "page": 29,
    "label": "الأعمال المنفردة: الشراء لأجل البيع والمصارف"
   }
  },
@@ -405,7 +405,7 @@ const CH2_POOL = [
   "answer": false,
   "explanation": "خطأ — الشراء لأجل البيع لازم يكون على <b>منقول</b>. شراء العقارات لبيعها ما بيكون تجاري إلا ضمن <b>مشروع</b> (مشروع شراء العقارات لبيعها بربح).",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#single",
+   "url": "chapters/chapter-2-lesson.html#single", "page": 44,
    "label": "الأعمال المنفردة: الشراء لأجل البيع والمصارف"
   }
  },
@@ -422,7 +422,7 @@ const CH2_POOL = [
   "answerIndex": 2,
   "explanation": "الجواب: <b>منقولات بحسب المآل</b> — العقار رح يصير أنقاض منقولة، فشراؤه بقصد بيع الأنقاض عمل تجاري. (ومثله شراء الأشجار لقطعها وبيعها أخشاباً)",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#single",
+   "url": "chapters/chapter-2-lesson.html#single", "page": 44,
    "label": "الأعمال المنفردة: الشراء لأجل البيع والمصارف"
   }
  },
@@ -433,7 +433,7 @@ const CH2_POOL = [
   "answer": true,
   "explanation": "صح ✔️ — العبرة <b>بالقصد وقت الشراء</b>. وبالعكس: إذا اشترى ليبيع وبعدين قرر يحتفظ فيها، الشراء بيضل تجاري ولو ما بيعها.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#single",
+   "url": "chapters/chapter-2-lesson.html#single", "page": 45,
    "label": "الأعمال المنفردة: الشراء لأجل البيع والمصارف"
   }
  },
@@ -444,7 +444,7 @@ const CH2_POOL = [
   "answer": true,
   "explanation": "صح ✔️ — الشرط هو <b>هدف</b> تحقيق الربح، مو تحققه فعلاً.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#single",
+   "url": "chapters/chapter-2-lesson.html#single", "page": 45,
    "label": "الأعمال المنفردة: الشراء لأجل البيع والمصارف"
   }
  },
@@ -461,7 +461,7 @@ const CH2_POOL = [
   "answerIndex": 3,
   "explanation": "الجواب: <b>تجارية بالنسبة للمصرف دوماً</b> ولو لمرة واحدة. بالنسبة للعميل ما بتعتبر تجارية إلا إذا كان تاجر. (سؤال من أسئلة الفصل بالمقرر)",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#single",
+   "url": "chapters/chapter-2-lesson.html#single", "page": 46,
    "label": "الأعمال المنفردة: الشراء لأجل البيع والمصارف"
   }
  },
@@ -472,7 +472,7 @@ const CH2_POOL = [
   "answer": false,
   "explanation": "خطأ — تجارية <b>للمصرف دوماً</b>، أما للعميل فما بتكون تجارية إلا إذا كان تاجر.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#single",
+   "url": "chapters/chapter-2-lesson.html#single", "page": 46,
    "label": "الأعمال المنفردة: الشراء لأجل البيع والمصارف"
   }
  },
@@ -489,7 +489,7 @@ const CH2_POOL = [
   "answerIndex": 1,
   "explanation": "الجواب: <b>الصرف المسحوب</b> — بيتجنب مخاطر الطريق. الصرف اليدوي = تسليم باليد بنفس المكان.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#single",
+   "url": "chapters/chapter-2-lesson.html#single", "page": 46,
    "label": "الأعمال المنفردة: الشراء لأجل البيع والمصارف"
   }
  },
@@ -506,7 +506,7 @@ const CH2_POOL = [
   "answerIndex": 3,
   "explanation": "الجواب: <b>جميع ما سبق</b> — سند السحب والسند لأمر والشيك.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#bills",
+   "url": "chapters/chapter-2-lesson.html#bills", "page": 47,
    "label": "الأسناد التجارية: السحب، السند لأمر، الشيك"
   }
  },
@@ -517,7 +517,7 @@ const CH2_POOL = [
   "answer": true,
   "explanation": "صح ✔️ — وكل عمل مرتبط بالأسناد التجارية <b>تجاري ولو لمرة واحدة</b>.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#bills",
+   "url": "chapters/chapter-2-lesson.html#bills", "page": 47,
    "label": "الأسناد التجارية: السحب، السند لأمر، الشيك"
   }
  },
@@ -534,7 +534,7 @@ const CH2_POOL = [
   "answerIndex": 0,
   "explanation": "الجواب: <b>سند السحب</b> — تلات أشخاص: ساحب، مسحوب عليه، مستفيد.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#bills",
+   "url": "chapters/chapter-2-lesson.html#bills", "page": 51,
    "label": "الأسناد التجارية: السحب، السند لأمر، الشيك"
   }
  },
@@ -551,7 +551,7 @@ const CH2_POOL = [
   "answerIndex": 0,
   "explanation": "الجواب: <b>الساحب، المسحوب عليه، المستفيد</b>. أما السند لأمر فطرفين بس: المحرر والمستفيد.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#bills",
+   "url": "chapters/chapter-2-lesson.html#bills", "page": 48,
    "label": "الأسناد التجارية: السحب، السند لأمر، الشيك"
   }
  },
@@ -568,7 +568,7 @@ const CH2_POOL = [
   "answerIndex": 0,
   "explanation": "الجواب: <b>السند لأمر</b> — فيه <b>تعهد</b> وشخصين بس، ما في مسحوب عليه.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#bills",
+   "url": "chapters/chapter-2-lesson.html#bills", "page": 51,
    "label": "الأسناد التجارية: السحب، السند لأمر، الشيك"
   }
  },
@@ -579,7 +579,7 @@ const CH2_POOL = [
   "answer": true,
   "explanation": "صح ✔️ — وهاد الفرق الأساسي بين الشيك وسند السحب.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#bills",
+   "url": "chapters/chapter-2-lesson.html#bills", "page": 52,
    "label": "الأسناد التجارية: السحب، السند لأمر، الشيك"
   }
  },
@@ -590,7 +590,7 @@ const CH2_POOL = [
   "answer": true,
   "explanation": "صح ✔️",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#bills",
+   "url": "chapters/chapter-2-lesson.html#bills", "page": 51,
    "label": "الأسناد التجارية: السحب، السند لأمر، الشيك"
   }
  },
@@ -607,7 +607,7 @@ const CH2_POOL = [
   "answerIndex": 0,
   "explanation": "الجواب: <b>الشيك</b> — «في العادة مصرف» + «لدى الاطلاع» = شيك.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#bills",
+   "url": "chapters/chapter-2-lesson.html#bills", "page": 51,
    "label": "الأسناد التجارية: السحب، السند لأمر، الشيك"
   }
  },
@@ -618,7 +618,7 @@ const CH2_POOL = [
   "answer": false,
   "explanation": "خطأ — من بياناته الإلزامية: <b>أمر غير معلق على شرط</b> بأداء قدر معين من النقود.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#bills",
+   "url": "chapters/chapter-2-lesson.html#bills", "page": 52,
    "label": "الأسناد التجارية: السحب، السند لأمر، الشيك"
   }
  },
@@ -629,7 +629,7 @@ const CH2_POOL = [
   "answer": true,
   "explanation": "صح ✔️ — بس شراء السفن للنزهة أو للصيد ما بيعتبر تجاري.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#sea",
+   "url": "chapters/chapter-2-lesson.html#sea", "page": 55,
    "label": "الأعمال المتعلقة بالتجارة البحرية"
   }
  },
@@ -640,7 +640,7 @@ const CH2_POOL = [
   "answer": false,
   "explanation": "خطأ — سفن النزهة والصيد أعمال <b>مدنية</b> بطبيعتها.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#sea",
+   "url": "chapters/chapter-2-lesson.html#sea", "page": 55,
    "label": "الأعمال المتعلقة بالتجارة البحرية"
   }
  },
@@ -651,7 +651,7 @@ const CH2_POOL = [
   "answer": true,
   "explanation": "صح ✔️",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#sea",
+   "url": "chapters/chapter-2-lesson.html#sea", "page": 39,
    "label": "الأعمال المتعلقة بالتجارة البحرية"
   }
  },
@@ -668,7 +668,7 @@ const CH2_POOL = [
   "answerIndex": 0,
   "explanation": "الجواب: <b>تجاري بالتبعية</b> — النقل بالنسبة للشاحن بيتوقف على صفته: إذا تاجر ولحاجات تجارته ← بالتبعية. (للناقل البحري هو تجاري بحكم ماهيته)",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#sea",
+   "url": "chapters/chapter-2-lesson.html#sea", "page": 56,
    "label": "الأعمال المتعلقة بالتجارة البحرية"
   }
  },
@@ -679,7 +679,7 @@ const CH2_POOL = [
   "answer": true,
   "explanation": "صح ✔️",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#sea",
+   "url": "chapters/chapter-2-lesson.html#sea", "page": 63,
    "label": "الأعمال المتعلقة بالتجارة البحرية"
   }
  },
@@ -696,7 +696,7 @@ const CH2_POOL = [
   "answerIndex": 0,
   "explanation": "الجواب: <b>مشروع وكالة الأشغال</b> (مكاتب تحصيل الديون، إدارة الأملاك، تخليص البضائع، الإعلانات...).",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#projects",
+   "url": "chapters/chapter-2-lesson.html#projects", "page": 70,
    "label": "المشاريع التجارية"
   }
  },
@@ -724,7 +724,7 @@ const CH2_POOL = [
   "answerIndex": 1,
   "explanation": "الجواب: <b>لازم يتم ضمن مشروع</b>. (النقل البحري وحده تجاري ولو لمرة واحدة)",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#projects",
+   "url": "chapters/chapter-2-lesson.html#projects", "page": 38,
    "label": "المشاريع التجارية"
   }
  },
@@ -741,7 +741,7 @@ const CH2_POOL = [
   "answerIndex": 0,
   "explanation": "الجواب: <b>أنشطة تسلية الجمهور أو تثقيفه لقاء أجر</b>: سينما، مسارح، معارض، حفلات، ألعاب رياضية — بشرط تتم ضمن مشروع منظم ومستمر.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#projects",
+   "url": "chapters/chapter-2-lesson.html#projects", "page": 66,
    "label": "المشاريع التجارية"
   }
  },
@@ -775,7 +775,7 @@ const CH2_POOL = [
   "answerIndex": 0,
   "explanation": "الجواب: <b>تجاري للناشر</b> — اشترى حق التأليف ليبيع بربح (مشروع النشر). فالعقد بين الكاتب والناشر <b>مختلط</b>.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#projects",
+   "url": "chapters/chapter-2-lesson.html#projects", "page": 67,
    "label": "المشاريع التجارية"
   }
  },
@@ -792,7 +792,7 @@ const CH2_POOL = [
   "answerIndex": 0,
   "explanation": "الجواب: <b>التوريد</b> — متل توريد اللحوم والأغذية للمطاعم والمستشفيات.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#projects",
+   "url": "chapters/chapter-2-lesson.html#projects", "page": 60,
    "label": "المشاريع التجارية"
   }
  },
@@ -803,7 +803,7 @@ const CH2_POOL = [
   "answer": false,
   "explanation": "خطأ — السمسرة والوكالة ما بتعتبر تجارية إلا إذا تمت من خلال <b>تنظيم أو مشروع</b> (شركات الوكالات، المكاتب العقارية).",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#projects",
+   "url": "chapters/chapter-2-lesson.html#projects", "page": 60,
    "label": "المشاريع التجارية"
   }
  },
@@ -820,7 +820,7 @@ const CH2_POOL = [
   "answerIndex": 0,
   "explanation": "الجواب: <b>ما بيكتسب صفة التاجر</b> — عمله مو مشروع لأنه ما بيعتمد على استخدام الغير. إذا صار ما بيشتغل بإيده وبيعتمد على عمال كتير ← مشروع.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#projects",
+   "url": "chapters/chapter-2-lesson.html#projects", "page": 58,
    "label": "المشاريع التجارية"
   }
  },
@@ -831,7 +831,7 @@ const CH2_POOL = [
   "answer": true,
   "explanation": "صح ✔️ — ما اشتراها ليبيعها، بل ليستعملها لأغراض تجارته. (سؤال من أسئلة الفصل بالمقرر)",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#accessory",
+   "url": "chapters/chapter-2-lesson.html#accessory", "page": 75,
    "label": "الأعمال التجارية بالتبعية"
   }
  },
@@ -848,7 +848,7 @@ const CH2_POOL = [
   "answerIndex": 0,
   "explanation": "الجواب: <b>بالتبعية</b>. إذا اشتراها لاستعماله الخاص ← مدني، وإذا اشتراها ليبيعها بربح ← تجاري بحكم ماهيته الذاتية.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#accessory",
+   "url": "chapters/chapter-2-lesson.html#accessory", "page": 27,
    "label": "الأعمال التجارية بالتبعية"
   }
  },
@@ -865,7 +865,7 @@ const CH2_POOL = [
   "answerIndex": 0,
   "explanation": "الجواب: <b>مدني</b> — ما بيتعلق بشؤون تجارته.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#accessory",
+   "url": "chapters/chapter-2-lesson.html#accessory", "page": 45,
    "label": "الأعمال التجارية بالتبعية"
   }
  },
@@ -876,7 +876,7 @@ const CH2_POOL = [
   "answer": true,
   "explanation": "صح ✔️ — شرطين: (1) صدور العمل من تاجر (2) ارتباطه بنشاطه التجاري.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#accessory",
+   "url": "chapters/chapter-2-lesson.html#accessory", "page": 71,
    "label": "الأعمال التجارية بالتبعية"
   }
  },
@@ -887,7 +887,7 @@ const CH2_POOL = [
   "answer": true,
   "explanation": "صح ✔️ — قرينة لصالح التبعية.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#accessory",
+   "url": "chapters/chapter-2-lesson.html#accessory", "page": 71,
    "label": "الأعمال التجارية بالتبعية"
   }
  },
@@ -904,7 +904,7 @@ const CH2_POOL = [
   "answerIndex": 0,
   "explanation": "الجواب: <b>بالتبعية</b> — الشركة ما اشترتها لتبيعها، بس بيعها مرتبط بنشاطها التجاري. (حالة عملية من أسئلة الفصل بالمقرر)",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#accessory",
+   "url": "chapters/chapter-2-lesson.html#accessory", "page": 74,
    "label": "الأعمال التجارية بالتبعية"
   }
  },
@@ -921,7 +921,7 @@ const CH2_POOL = [
   "answerIndex": 0,
   "explanation": "الجواب: لمحله ← <b>بالتبعية</b>، ليبيعه ← <b>بحكم ماهيته الذاتية</b>، لمنزله ← <b>مدني</b>.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#accessory",
+   "url": "chapters/chapter-2-lesson.html#accessory", "page": 70,
    "label": "الأعمال التجارية بالتبعية"
   }
  },
@@ -932,7 +932,7 @@ const CH2_POOL = [
   "answer": true,
   "explanation": "صح ✔️",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#mixed",
+   "url": "chapters/chapter-2-lesson.html#mixed", "page": 76,
    "label": "الأعمال المختلطة"
   }
  },
@@ -949,7 +949,7 @@ const CH2_POOL = [
   "answerIndex": 0,
   "explanation": "الجواب: <b>المختلط</b> — أمثلة: تاجر بيشتري من مزارع محصوله، الناشر والمؤلف، المصرف وعميله غير التاجر.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#mixed",
+   "url": "chapters/chapter-2-lesson.html#mixed", "page": 76,
    "label": "الأعمال المختلطة"
   }
  },
@@ -966,7 +966,7 @@ const CH2_POOL = [
   "answerIndex": 3,
   "explanation": "الجواب: <b>جميع ما سبق</b> — وكمان التاجر اللي بيفتح حساب مصرفي لأسرته.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#mixed",
+   "url": "chapters/chapter-2-lesson.html#mixed", "page": 76,
    "label": "الأعمال المختلطة"
   }
  }

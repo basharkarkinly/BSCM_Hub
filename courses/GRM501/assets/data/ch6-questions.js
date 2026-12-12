@@ -14,7 +14,7 @@ const CH6_POOL = [
   ],
   "answerIndex": 0,
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#quant-descriptive",
+   "url": "chapters/chapter-6-lesson.html#quant-descriptive", "page": 122,
    "label": "البحوث الكمية والوصفية"
   }
  },
@@ -24,7 +24,7 @@ const CH6_POOL = [
   "explanation": "صحيح — وتتكون من أفراد وافقوا على المشاركة الدورية.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#mail-electronic",
+   "url": "chapters/chapter-6-lesson.html#mail-electronic", "page": 132,
    "label": "أساليب البريد والإلكترونية"
   }
  },
@@ -41,7 +41,7 @@ const CH6_POOL = [
   ],
   "answerIndex": 2,
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#quant-descriptive",
+   "url": "chapters/chapter-6-lesson.html#quant-descriptive", "page": 139,
    "label": "البحوث الكمية والوصفية"
   }
  },
@@ -58,7 +58,7 @@ const CH6_POOL = [
   ],
   "answerIndex": 2,
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#survey-def",
+   "url": "chapters/chapter-6-lesson.html#survey-def", "page": 136,
    "label": "أساليب الاستقصاء"
   }
  },
@@ -68,7 +68,7 @@ const CH6_POOL = [
   "answer": false,
   "explanation": "خطأ: كل منهما يكمل الآخر.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#quant-descriptive",
+   "url": "chapters/chapter-6-lesson.html#quant-descriptive", "page": 122,
    "label": "البحوث الكمية والوصفية"
   }
  },
@@ -78,7 +78,7 @@ const CH6_POOL = [
   "answer": false,
   "explanation": "خطأ: عامل ظرفي.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#comparison-criteria",
+   "url": "chapters/chapter-6-lesson.html#comparison-criteria", "page": 135,
    "label": "معايير المقارنة بين أساليب الاستقصاء"
   }
  },
@@ -88,7 +88,7 @@ const CH6_POOL = [
   "answer": true,
   "explanation": "صحيح.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#comparison-criteria",
+   "url": "chapters/chapter-6-lesson.html#comparison-criteria", "page": 135,
    "label": "معايير المقارنة بين أساليب الاستقصاء"
   }
  },
@@ -98,7 +98,7 @@ const CH6_POOL = [
   "answer": true,
   "explanation": "صحيح.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#personal",
+   "url": "chapters/chapter-6-lesson.html#personal", "page": 128,
    "label": "الاستقصاء الشخصي"
   }
  },
@@ -114,7 +114,7 @@ const CH6_POOL = [
   "answerIndex": 1,
   "explanation": "الكمي يقيس ويعبر بأرقام.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#quant-descriptive",
+   "url": "chapters/chapter-6-lesson.html#quant-descriptive", "page": 122,
    "label": "البحوث الكمية والوصفية"
   }
  },
@@ -130,7 +130,7 @@ const CH6_POOL = [
   "answerIndex": 0,
   "explanation": "هدفها أرقام دقيقة عن العلاقات.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#quant-descriptive",
+   "url": "chapters/chapter-6-lesson.html#quant-descriptive", "page": 139,
    "label": "البحوث الكمية والوصفية"
   }
  },
@@ -147,7 +147,7 @@ const CH6_POOL = [
   "answerIndex": 2,
   "explanation": "استبيان منظم مرتب الهيكل.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#survey-def",
+   "url": "chapters/chapter-6-lesson.html#survey-def", "page": 125,
    "label": "أساليب الاستقصاء"
   }
  },
@@ -164,7 +164,7 @@ const CH6_POOL = [
   "answerIndex": 3,
   "explanation": "هذه الأربعة.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#survey-def",
+   "url": "chapters/chapter-6-lesson.html#survey-def", "page": 125,
    "label": "أساليب الاستقصاء"
   }
  },
@@ -175,7 +175,7 @@ const CH6_POOL = [
   "answer": false,
   "explanation": "خطأ: التلفوني بمساعدة الكمبيوتر هو الأكثر شيوعاً.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#phone",
+   "url": "chapters/chapter-6-lesson.html#phone", "page": 120,
    "label": "الاستقصاء بالتلفون"
   }
  },
@@ -203,7 +203,7 @@ const CH6_POOL = [
   "answerIndex": 0,
   "explanation": "أحد أسلوبي التلفوني بمساعدة الكمبيوتر.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#phone",
+   "url": "chapters/chapter-6-lesson.html#phone", "page": 129,
    "label": "الاستقصاء بالتلفون"
   }
  },
@@ -214,7 +214,7 @@ const CH6_POOL = [
   "answer": true,
   "explanation": "صحيح.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#personal",
+   "url": "chapters/chapter-6-lesson.html#personal", "page": 128,
    "label": "الاستقصاء الشخصي"
   }
  },
@@ -231,7 +231,7 @@ const CH6_POOL = [
   "answerIndex": 0,
   "explanation": "الأماكن العامة أحسن من البيوت.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#personal",
+   "url": "chapters/chapter-6-lesson.html#personal", "page": 128,
    "label": "الاستقصاء الشخصي"
   }
  },
@@ -248,7 +248,7 @@ const CH6_POOL = [
   "answerIndex": 0,
   "explanation": "يستخدم الشاشة ولوحة التحكم.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#personal",
+   "url": "chapters/chapter-6-lesson.html#personal", "page": 129,
    "label": "الاستقصاء الشخصي"
   }
  },
@@ -265,7 +265,7 @@ const CH6_POOL = [
   "answerIndex": 0,
   "explanation": "الإيميل: ASCII. الموقع: HTML.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#mail-electronic",
+   "url": "chapters/chapter-6-lesson.html#mail-electronic", "page": 132,
    "label": "أساليب البريد والإلكترونية"
   }
  },
@@ -282,7 +282,7 @@ const CH6_POOL = [
   "answerIndex": 0,
   "explanation": "بعكس الموقع الذي يستخدم HTML.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#mail-electronic",
+   "url": "chapters/chapter-6-lesson.html#mail-electronic", "page": 132,
    "label": "أساليب البريد والإلكترونية"
   }
  },
@@ -293,7 +293,7 @@ const CH6_POOL = [
   "answer": true,
   "explanation": "صحيح.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#mail-electronic",
+   "url": "chapters/chapter-6-lesson.html#mail-electronic", "page": 132,
    "label": "أساليب البريد والإلكترونية"
   }
  },
@@ -310,7 +310,7 @@ const CH6_POOL = [
   "answerIndex": 3,
   "explanation": "الظرفية: الرقابة، القوة الميدانية، تحيز المقابلين، السرعة، التكلفة.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#comparison-criteria",
+   "url": "chapters/chapter-6-lesson.html#comparison-criteria", "page": 135,
    "label": "معايير المقارنة بين أساليب الاستقصاء"
   }
  },
@@ -327,7 +327,7 @@ const CH6_POOL = [
   "answerIndex": 2,
   "explanation": "المهمة: تنوع، محفزات، سيطرة على العينة، كمية البيانات، معدل الاستجابة.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#comparison-criteria",
+   "url": "chapters/chapter-6-lesson.html#comparison-criteria", "page": 135,
    "label": "معايير المقارنة بين أساليب الاستقصاء"
   }
  },
@@ -344,7 +344,7 @@ const CH6_POOL = [
   "answerIndex": 1,
   "explanation": "من عوامل المستجوبين.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#comparison-criteria",
+   "url": "chapters/chapter-6-lesson.html#comparison-criteria", "page": 135,
    "label": "معايير المقارنة بين أساليب الاستقصاء"
   }
  },
@@ -355,7 +355,7 @@ const CH6_POOL = [
   "answer": true,
   "explanation": "صحيح.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#comparison-criteria",
+   "url": "chapters/chapter-6-lesson.html#comparison-criteria", "page": 135,
    "label": "معايير المقارنة بين أساليب الاستقصاء"
   }
  },
@@ -366,7 +366,7 @@ const CH6_POOL = [
   "answer": false,
   "explanation": "خطأ: من عوامل المهمة.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#comparison-criteria",
+   "url": "chapters/chapter-6-lesson.html#comparison-criteria", "page": 135,
    "label": "معايير المقارنة بين أساليب الاستقصاء"
   }
  },
@@ -377,7 +377,7 @@ const CH6_POOL = [
   "answer": true,
   "explanation": "صحيح.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#quant-descriptive",
+   "url": "chapters/chapter-6-lesson.html#quant-descriptive", "page": 122,
    "label": "البحوث الكمية والوصفية"
   }
  },
@@ -388,7 +388,7 @@ const CH6_POOL = [
   "answer": true,
   "explanation": "صحيح.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#quant-descriptive",
+   "url": "chapters/chapter-6-lesson.html#quant-descriptive", "page": 122,
    "label": "البحوث الكمية والوصفية"
   }
  },
@@ -399,7 +399,7 @@ const CH6_POOL = [
   "answer": true,
   "explanation": "صحيح.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#quant-descriptive",
+   "url": "chapters/chapter-6-lesson.html#quant-descriptive", "page": 122,
    "label": "البحوث الكمية والوصفية"
   }
  }

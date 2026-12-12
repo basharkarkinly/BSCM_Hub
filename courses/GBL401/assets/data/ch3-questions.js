@@ -14,7 +14,7 @@ const CH3_POOL = [
   "answerIndex": 0,
   "explanation": "الجواب: <b>الشخص الطبيعي أو الاعتباري الذي يمتهن أو يحترف الأعمال التجارية</b>.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#def",
+   "url": "chapters/chapter-3-lesson.html#def", "page": 84,
    "label": "تعريف التاجر وشروط اكتساب الصفة"
   }
  },
@@ -31,7 +31,7 @@ const CH3_POOL = [
   "answerIndex": 0,
   "explanation": "الجواب: <b>القيام بالأعمال التجارية + احترافها + الأهلية التجارية</b>. (مسك الدفاتر والتسجيل <b>واجبات</b> بعد اكتساب الصفة، مو شروط)",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#def",
+   "url": "chapters/chapter-3-lesson.html#def", "page": 83,
    "label": "تعريف التاجر وشروط اكتساب الصفة"
   }
  },
@@ -48,7 +48,7 @@ const CH3_POOL = [
   "answerIndex": 0,
   "explanation": "الجواب: <b>التكرار والارتزاق</b> — ممارسة مستمرة ومتكررة، والتاجر بيعتبرها مهنته الرئيسية اللي بيرتزق منها.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#def",
+   "url": "chapters/chapter-3-lesson.html#def", "page": 85,
    "label": "تعريف التاجر وشروط اكتساب الصفة"
   }
  },
@@ -59,7 +59,7 @@ const CH3_POOL = [
   "answer": false,
   "explanation": "خطأ — لازم <b>الاحتراف</b> (تكرار + ارتزاق). اللي بيمارس العمل بشكل عارض أو بالصدفة ما بيكتسب صفة التاجر.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#def",
+   "url": "chapters/chapter-3-lesson.html#def", "page": 85,
    "label": "تعريف التاجر وشروط اكتساب الصفة"
   }
  },
@@ -70,7 +70,7 @@ const CH3_POOL = [
   "answer": false,
   "explanation": "خطأ — ما بيشترط تكون التجارة نشاطه الوحيد، بيكفي تكون مهنة بيحترفها بتكرار وارتزاق. (سؤال من أسئلة الفصل بالمقرر)",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#def",
+   "url": "chapters/chapter-3-lesson.html#def", "page": 85,
    "label": "تعريف التاجر وشروط اكتساب الصفة"
   }
  },
@@ -81,7 +81,7 @@ const CH3_POOL = [
   "answer": true,
   "explanation": "صح ✔️ — التبعية بتفترض إنو الشخص <b>تاجر من قبل</b>.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#def",
+   "url": "chapters/chapter-3-lesson.html#def", "page": 84,
    "label": "تعريف التاجر وشروط اكتساب الصفة"
   }
  },
@@ -92,7 +92,7 @@ const CH3_POOL = [
   "answer": false,
   "explanation": "خطأ — لازم يقوم بالأعمال التجارية <b>باسمه ولحسابه</b> وعلى وجه الاستقلال. فالوكيل والولي والوصي ومديرو الشركات والعمال ما بيعتبروا تجار.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#def",
+   "url": "chapters/chapter-3-lesson.html#def", "page": 85,
    "label": "تعريف التاجر وشروط اكتساب الصفة"
   }
  },
@@ -109,7 +109,7 @@ const CH3_POOL = [
   "answerIndex": 3,
   "explanation": "الجواب: <b>جميع ما سبق</b> — كلهم ما بيعملوا باسمهم ولحسابهم الخاص.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#def",
+   "url": "chapters/chapter-3-lesson.html#def", "page": 85,
    "label": "تعريف التاجر وشروط اكتساب الصفة"
   }
  },
@@ -126,7 +126,7 @@ const CH3_POOL = [
   "answerIndex": 0,
   "explanation": "الجواب: <b>أهلية وجوب + أهلية أداء</b>.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#capacity",
+   "url": "chapters/chapter-3-lesson.html#capacity", "page": 87,
    "label": "الأهلية التجارية"
   }
  },
@@ -143,7 +143,7 @@ const CH3_POOL = [
   "answerIndex": 0,
   "explanation": "الجواب: <b>أهلية الوجوب</b> — ناقصة للجنين وكاملة لكل إنسان بعد الولادة. أهلية الأداء = صلاحيته لممارسة التصرفات بنفسه.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#capacity",
+   "url": "chapters/chapter-3-lesson.html#capacity", "page": 87,
    "label": "الأهلية التجارية"
   }
  },
@@ -160,7 +160,7 @@ const CH3_POOL = [
   "answerIndex": 0,
   "explanation": "الجواب: <b>18 سنة</b> كاملة، بشرط يكون متمتع بقواه العقلية ومو محجور عليه.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#capacity",
+   "url": "chapters/chapter-3-lesson.html#capacity", "page": 88,
    "label": "الأهلية التجارية"
   }
  },
@@ -171,7 +171,7 @@ const CH3_POOL = [
   "answer": true,
   "explanation": "صح ✔️",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#capacity",
+   "url": "chapters/chapter-3-lesson.html#capacity", "page": 88,
    "label": "الأهلية التجارية"
   }
  },
@@ -188,7 +188,7 @@ const CH3_POOL = [
   "answerIndex": 0,
   "explanation": "الجواب: <b>قابلة للإبطال لمصلحته</b>. النافعة نفعاً محضاً ← صحيحة، والضارة ضرراً محضاً ← باطلة.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#capacity",
+   "url": "chapters/chapter-3-lesson.html#capacity", "page": 88,
    "label": "الأهلية التجارية"
   }
  },
@@ -199,7 +199,7 @@ const CH3_POOL = [
   "answer": false,
   "explanation": "خطأ — الصغير غير المميز <b>فاقد الأهلية</b>، وكل تصرفاته <b>باطلة</b>.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#capacity",
+   "url": "chapters/chapter-3-lesson.html#capacity", "page": 89,
    "label": "الأهلية التجارية"
   }
  },
@@ -210,7 +210,7 @@ const CH3_POOL = [
   "answer": true,
   "explanation": "صح ✔️ — أما قبل إشهار الحجر فما بيكون باطل إلا إذا كانت حالة الجنون شائعة وقت التعاقد أو كان الطرف التاني على بينة منها.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#capacity",
+   "url": "chapters/chapter-3-lesson.html#capacity", "page": 89,
    "label": "الأهلية التجارية"
   }
  },
@@ -221,7 +221,7 @@ const CH3_POOL = [
   "answer": true,
   "explanation": "صح ✔️ — نقطة مهمة بتجي بالدورات.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#capacity",
+   "url": "chapters/chapter-3-lesson.html#capacity", "page": 89,
    "label": "الأهلية التجارية"
   }
  },
@@ -238,7 +238,7 @@ const CH3_POOL = [
   "answerIndex": 0,
   "explanation": "الجواب: <b>إلزامية واختيارية</b>.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#books",
+   "url": "chapters/chapter-3-lesson.html#books", "page": 92,
    "label": "مسك الدفاتر التجارية"
   }
  },
@@ -255,7 +255,7 @@ const CH3_POOL = [
   "answerIndex": 0,
   "explanation": "الجواب: <b>دفتر اليومية، ودفتر الجرد والميزانية</b>. الباقي اختيارية.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#books",
+   "url": "chapters/chapter-3-lesson.html#books", "page": 92,
    "label": "مسك الدفاتر التجارية"
   }
  },
@@ -266,7 +266,7 @@ const CH3_POOL = [
   "answer": true,
   "explanation": "صح ✔️",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#books",
+   "url": "chapters/chapter-3-lesson.html#books", "page": 92,
    "label": "مسك الدفاتر التجارية"
   }
  },
@@ -277,7 +277,7 @@ const CH3_POOL = [
   "answer": true,
   "explanation": "صح ✔️",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#books",
+   "url": "chapters/chapter-3-lesson.html#books", "page": 92,
    "label": "مسك الدفاتر التجارية"
   }
  },
@@ -294,7 +294,7 @@ const CH3_POOL = [
   "answerIndex": 1,
   "explanation": "الجواب: <b>اختياري</b> — هو مسودة لدفتر اليومية. (سؤال من أسئلة الفصل بالمقرر)",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#books",
+   "url": "chapters/chapter-3-lesson.html#books", "page": 93,
    "label": "مسك الدفاتر التجارية"
   }
  },
@@ -305,7 +305,7 @@ const CH3_POOL = [
   "answer": true,
   "explanation": "صح ✔️",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#books",
+   "url": "chapters/chapter-3-lesson.html#books", "page": 93,
    "label": "مسك الدفاتر التجارية"
   }
  },
@@ -316,7 +316,7 @@ const CH3_POOL = [
   "answer": false,
   "explanation": "خطأ — <b>اختياري</b>. الإلزامية بس: اليومية، والجرد والميزانية.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#books",
+   "url": "chapters/chapter-3-lesson.html#books", "page": 92,
    "label": "مسك الدفاتر التجارية"
   }
  },
@@ -333,7 +333,7 @@ const CH3_POOL = [
   "answerIndex": 0,
   "explanation": "الجواب: <b>دفتر اليومية</b> — أهم الدفاتر، وهو إلزامي.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#books",
+   "url": "chapters/chapter-3-lesson.html#books", "page": 92,
    "label": "مسك الدفاتر التجارية"
   }
  },
@@ -350,7 +350,7 @@ const CH3_POOL = [
   "answerIndex": 0,
   "explanation": "الجواب: <b>الجرد والميزانية</b> — بيفيد التاجر يعرف مركزه المالي، والدائنين بحالة الإفلاس.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#books",
+   "url": "chapters/chapter-3-lesson.html#books", "page": 93,
    "label": "مسك الدفاتر التجارية"
   }
  },
@@ -361,7 +361,7 @@ const CH3_POOL = [
   "answer": true,
   "explanation": "صح ✔️ — لأن أرباحهم قليلة وبتأمّن معيشتهم.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#books",
+   "url": "chapters/chapter-3-lesson.html#books", "page": 91,
    "label": "مسك الدفاتر التجارية"
   }
  },
@@ -378,7 +378,7 @@ const CH3_POOL = [
   "answerIndex": 3,
   "explanation": "الجواب: <b>جميع ما سبق</b>.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#books",
+   "url": "chapters/chapter-3-lesson.html#books", "page": 91,
    "label": "مسك الدفاتر التجارية"
   }
  },
@@ -395,7 +395,7 @@ const CH3_POOL = [
   "answerIndex": 1,
   "explanation": "الجواب: <b>عشر سنوات من تاريخ اختتامها</b>. (سؤال من أسئلة الفصل بالمقرر)",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#proof",
+   "url": "chapters/chapter-3-lesson.html#proof", "page": 96,
    "label": "تنظيم الدفاتر وحجيتها في الإثبات"
   }
  },
@@ -406,7 +406,7 @@ const CH3_POOL = [
   "answer": true,
   "explanation": "صح ✔️ — تبدأ من <b>تاريخ اختتامها</b>. (سؤال من أسئلة الفصل بالمقرر)",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#proof",
+   "url": "chapters/chapter-3-lesson.html#proof", "page": 96,
    "label": "تنظيم الدفاتر وحجيتها في الإثبات"
   }
  },
@@ -417,7 +417,7 @@ const CH3_POOL = [
   "answer": true,
   "explanation": "صح ✔️",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#proof",
+   "url": "chapters/chapter-3-lesson.html#proof", "page": 96,
    "label": "تنظيم الدفاتر وحجيتها في الإثبات"
   }
  },
@@ -428,7 +428,7 @@ const CH3_POOL = [
   "answer": false,
   "explanation": "خطأ — <b>عشر سنوات</b> من تاريخ اختتامها.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#proof",
+   "url": "chapters/chapter-3-lesson.html#proof", "page": 96,
    "label": "تنظيم الدفاتر وحجيتها في الإثبات"
   }
  },
@@ -439,7 +439,7 @@ const CH3_POOL = [
   "answer": true,
   "explanation": "صح ✔️ — ومن شروط التنظيم كمان: بدون بياض أو فراغ أو محو أو تحشية، وباللغة العربية.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#proof",
+   "url": "chapters/chapter-3-lesson.html#proof", "page": 96,
    "label": "تنظيم الدفاتر وحجيتها في الإثبات"
   }
  },
@@ -450,7 +450,7 @@ const CH3_POOL = [
   "answer": false,
   "explanation": "خطأ — ممنوع المحو. التاجر بيصحح <b>بقيد ثانٍ معاكس</b> بتاريخ اكتشاف الخطأ.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#proof",
+   "url": "chapters/chapter-3-lesson.html#proof", "page": 96,
    "label": "تنظيم الدفاتر وحجيتها في الإثبات"
   }
  },
@@ -467,7 +467,7 @@ const CH3_POOL = [
   "answerIndex": 0,
   "explanation": "الجواب: <b>باللغة العربية</b>.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#proof",
+   "url": "chapters/chapter-3-lesson.html#proof", "page": 96,
    "label": "تنظيم الدفاتر وحجيتها في الإثبات"
   }
  },
@@ -484,7 +484,7 @@ const CH3_POOL = [
   "answerIndex": 0,
   "explanation": "الجواب: <b>ما بتصلح دليل</b>، بس بتسمح للمحكمة توجه اليمين المتممة لأي طرف. أما إذا الخصم تاجر والنزاع تجاري والدفاتر إلزامية ومنتظمة ← حجة كاملة ملزمة ما لم ينقضها الخصم.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#proof",
+   "url": "chapters/chapter-3-lesson.html#proof", "page": 97,
    "label": "تنظيم الدفاتر وحجيتها في الإثبات"
   }
  },
@@ -495,7 +495,7 @@ const CH3_POOL = [
   "answer": true,
   "explanation": "صح ✔️",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#proof",
+   "url": "chapters/chapter-3-lesson.html#proof", "page": 97,
    "label": "تنظيم الدفاتر وحجيتها في الإثبات"
   }
  },
@@ -506,7 +506,7 @@ const CH3_POOL = [
   "answer": true,
   "explanation": "صح ✔️ — لأنها بمثابة إقرار، بشرط عدم تجزئة ما ورد فيها، والحجة غير مطلقة فالقاضي بياخد فيها أو بيهملها.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#proof",
+   "url": "chapters/chapter-3-lesson.html#proof", "page": 97,
    "label": "تنظيم الدفاتر وحجيتها في الإثبات"
   }
  },
@@ -523,7 +523,7 @@ const CH3_POOL = [
   "answerIndex": 0,
   "explanation": "الجواب: هو <b>دفتر</b> بيسجل فيه التجار والمؤسسات والشركات التجارية والمدنية والمتاجر، وكل ما بيطرأ عليها، حتى يقدر الغير يطلع على حقيقة مركزها.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#register",
+   "url": "chapters/chapter-3-lesson.html#register", "page": 98,
    "label": "التسجيل في سجل التجارة"
   }
  },
@@ -540,7 +540,7 @@ const CH3_POOL = [
   "answerIndex": 3,
   "explanation": "الجواب: <b>جميع ما سبق</b>.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#register",
+   "url": "chapters/chapter-3-lesson.html#register", "page": 99,
    "label": "التسجيل في سجل التجارة"
   }
  },
@@ -551,7 +551,7 @@ const CH3_POOL = [
   "answer": false,
   "explanation": "خطأ — التجار اللي متاجرهم الرئيسية بسورية <b>مهما كانت جنسيتهم</b>، وكمان الشركات والشركات المدنية والمتاجر.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#register",
+   "url": "chapters/chapter-3-lesson.html#register", "page": 99,
    "label": "التسجيل في سجل التجارة"
   }
  },
@@ -562,7 +562,7 @@ const CH3_POOL = [
   "answer": true,
   "explanation": "صح ✔️ — من آثار التسجيل.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#register",
+   "url": "chapters/chapter-3-lesson.html#register", "page": 100,
    "label": "التسجيل في سجل التجارة"
   }
  },
@@ -579,7 +579,7 @@ const CH3_POOL = [
   "answerIndex": 0,
   "explanation": "الجواب: <b>قرينة بسيطة</b> من تاريخ التسجيل، وبتقبل إثبات العكس بكل الوسائل.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#register",
+   "url": "chapters/chapter-3-lesson.html#register", "page": 100,
    "label": "التسجيل في سجل التجارة"
   }
  },
@@ -590,7 +590,7 @@ const CH3_POOL = [
   "answer": true,
   "explanation": "صح ✔️ — والشطب بقرار من أمين سجل التجارة.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#register",
+   "url": "chapters/chapter-3-lesson.html#register", "page": 100,
    "label": "التسجيل في سجل التجارة"
   }
  }

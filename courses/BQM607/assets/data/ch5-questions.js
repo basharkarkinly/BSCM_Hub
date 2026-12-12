@@ -13,7 +13,7 @@ const CH5_POOL = [
   "answerIndex": 1,
   "explanation": "النشاط الوهمي بالـ <b>AOA بس</b>. الـ AON ما بتحتاجو.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#aoa",
+   "url": "chapters/chapter-5-lesson.html#aoa", "page": 142,
    "label": "الأنشطة على الأسهم AOA"
   }
  },
@@ -30,7 +30,7 @@ const CH5_POOL = [
   "answerIndex": 2,
   "explanation": "FS: الأول لازم <b>ينتهي</b> ليقدر التاني <b>يبدأ</b>.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#dependencies",
+   "url": "chapters/chapter-5-lesson.html#dependencies", "page": 142,
    "label": "علاقات التبعية الأربعة"
   }
  },
@@ -47,7 +47,7 @@ const CH5_POOL = [
   "answerIndex": 0,
   "explanation": "Lag = تأخير، Lead = تسبيق.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#lag-lead",
+   "url": "chapters/chapter-5-lesson.html#lag-lead", "page": 142,
    "label": "التخلف والقيادة"
   }
  },
@@ -64,7 +64,7 @@ const CH5_POOL = [
   "answerIndex": 3,
   "explanation": "FF: نهاية التاني مربوطة بنهاية الأول.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#dependencies",
+   "url": "chapters/chapter-5-lesson.html#dependencies", "page": 142,
    "label": "علاقات التبعية الأربعة"
   }
  },
@@ -81,7 +81,7 @@ const CH5_POOL = [
   "answerIndex": 2,
   "explanation": "الفرق: الأنشطة <b>بالعقد</b> (AON) أو <b>عالأسهم</b> (AOA).",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#aon",
+   "url": "chapters/chapter-5-lesson.html#aon", "page": 143,
    "label": "الأنشطة في العقد AON"
   }
  },
@@ -98,7 +98,7 @@ const CH5_POOL = [
   "answerIndex": 1,
   "explanation": "10 + 5 + 12 = <b>27 يوم</b>.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#lag-lead",
+   "url": "chapters/chapter-5-lesson.html#lag-lead", "page": 128,
    "label": "التخلف والقيادة"
   }
  },
@@ -109,7 +109,7 @@ const CH5_POOL = [
   "answer": true,
   "explanation": "صح، والزمن والتكلفة والجودة لازم ينشافوا سوا.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#time-planning",
+   "url": "chapters/chapter-5-lesson.html#time-planning", "page": 117,
    "label": "تخطيط الزمن والرقابة"
   }
  },
@@ -120,7 +120,7 @@ const CH5_POOL = [
   "answer": false,
   "explanation": "بالعكس: غالباً <b>الأكتر تحدياً وصعوبة</b>.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#time-planning",
+   "url": "chapters/chapter-5-lesson.html#time-planning", "page": 117,
    "label": "تخطيط الزمن والرقابة"
   }
  },
@@ -137,7 +137,7 @@ const CH5_POOL = [
   "answerIndex": 3,
   "explanation": "الأهداف: الغاية، الوضع الحالي، المسار، حدود الانحرافات، موارد التصحيح، الاحتياطيات. توقيع العقود مو منها.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#planning-goals",
+   "url": "chapters/chapter-5-lesson.html#planning-goals", "page": 118,
    "label": "أهداف عملية التخطيط"
   }
  },
@@ -154,7 +154,7 @@ const CH5_POOL = [
   "answerIndex": 3,
   "explanation": "كلهن.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#planning-goals",
+   "url": "chapters/chapter-5-lesson.html#planning-goals", "page": 118,
    "label": "أهداف عملية التخطيط"
   }
  },
@@ -165,7 +165,7 @@ const CH5_POOL = [
   "answer": true,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#planning-goals",
+   "url": "chapters/chapter-5-lesson.html#planning-goals", "page": 118,
    "label": "أهداف عملية التخطيط"
   }
  },
@@ -182,7 +182,7 @@ const CH5_POOL = [
   "answerIndex": 0,
   "explanation": "بيان العمل، هيكل تقسيم العمل، شبكة المسار الحرج، الجدول الزمني.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#planning-process",
+   "url": "chapters/chapter-5-lesson.html#planning-process", "page": 119,
    "label": "عملية التخطيط"
   }
  },
@@ -193,7 +193,7 @@ const CH5_POOL = [
   "answer": true,
   "explanation": "صح، بتختلف حسب نظام التخطيط والرقابة.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#planning-process",
+   "url": "chapters/chapter-5-lesson.html#planning-process", "page": 118,
    "label": "عملية التخطيط"
   }
  },
@@ -210,7 +210,7 @@ const CH5_POOL = [
   "answerIndex": 3,
   "explanation": "كلهن.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#planning-process",
+   "url": "chapters/chapter-5-lesson.html#planning-process", "page": 119,
    "label": "عملية التخطيط"
   }
  },
@@ -227,7 +227,7 @@ const CH5_POOL = [
   "answerIndex": 0,
   "explanation": "تعريف ← تسلسل ← مدد ← موارد ← جدول.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#planning-process",
+   "url": "chapters/chapter-5-lesson.html#planning-process", "page": 120,
    "label": "عملية التخطيط"
   }
  },
@@ -238,7 +238,7 @@ const CH5_POOL = [
   "answer": false,
   "explanation": "الأنشطة <b>مو المخرجات</b>؛ هي وحدات العمل اللي بتوصلنا للنواتج.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#activities",
+   "url": "chapters/chapter-5-lesson.html#activities", "page": 121,
    "label": "تعريف الأنشطة"
   }
  },
@@ -255,7 +255,7 @@ const CH5_POOL = [
   "answerIndex": 0,
   "explanation": "<b>تخطيط الموجات</b>.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#activities",
+   "url": "chapters/chapter-5-lesson.html#activities", "page": 121,
    "label": "تعريف الأنشطة"
   }
  },
@@ -266,7 +266,7 @@ const CH5_POOL = [
   "answer": true,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#activities",
+   "url": "chapters/chapter-5-lesson.html#activities", "page": 124,
    "label": "تعريف الأنشطة"
   }
  },
@@ -283,7 +283,7 @@ const CH5_POOL = [
   "answerIndex": 1,
   "explanation": "عن طريق <b>نظام التحكم بالتغيير</b>.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#activities",
+   "url": "chapters/chapter-5-lesson.html#activities", "page": 131,
    "label": "تعريف الأنشطة"
   }
  },
@@ -300,7 +300,7 @@ const CH5_POOL = [
   "answerIndex": 2,
   "explanation": "أربعة: FS وSS وFF وSF.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#dependencies",
+   "url": "chapters/chapter-5-lesson.html#dependencies", "page": 125,
    "label": "علاقات التبعية الأربعة"
   }
  },
@@ -317,7 +317,7 @@ const CH5_POOL = [
   "answerIndex": 0,
   "explanation": "FS.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#dependencies",
+   "url": "chapters/chapter-5-lesson.html#dependencies", "page": 125,
    "label": "علاقات التبعية الأربعة"
   }
  },
@@ -334,7 +334,7 @@ const CH5_POOL = [
   "answerIndex": 0,
   "explanation": "SS.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#dependencies",
+   "url": "chapters/chapter-5-lesson.html#dependencies", "page": 126,
    "label": "علاقات التبعية الأربعة"
   }
  },
@@ -351,7 +351,7 @@ const CH5_POOL = [
   "answerIndex": 0,
   "explanation": "SF.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#dependencies",
+   "url": "chapters/chapter-5-lesson.html#dependencies", "page": 127,
    "label": "علاقات التبعية الأربعة"
   }
  },
@@ -368,7 +368,7 @@ const CH5_POOL = [
   "answerIndex": 0,
   "explanation": "FF.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#dependencies",
+   "url": "chapters/chapter-5-lesson.html#dependencies", "page": 127,
    "label": "علاقات التبعية الأربعة"
   }
  },
@@ -379,7 +379,7 @@ const CH5_POOL = [
   "answer": true,
   "explanation": "الكتاب بيذكر إمكانية الـ Lag مع كل نوع.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#qn-5-24",
+   "url": "chapters/chapter-5-lesson.html#qn-5-24", "page": 125,
    "label": "التخلف والقيادة"
   }
  },
@@ -396,7 +396,7 @@ const CH5_POOL = [
   "answerIndex": 0,
   "explanation": "تأخير 5 أيام بعد نهاية A.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#lag-lead",
+   "url": "chapters/chapter-5-lesson.html#lag-lead", "page": 128,
    "label": "التخلف والقيادة"
   }
  },
@@ -413,7 +413,7 @@ const CH5_POOL = [
   "answerIndex": 0,
   "explanation": "رقم سالب = <b>قيادة</b> (تداخل).",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#lag-lead",
+   "url": "chapters/chapter-5-lesson.html#lag-lead", "page": 129,
    "label": "التخلف والقيادة"
   }
  },
@@ -424,7 +424,7 @@ const CH5_POOL = [
   "answer": true,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#lag-lead",
+   "url": "chapters/chapter-5-lesson.html#lag-lead", "page": 129,
    "label": "التخلف والقيادة"
   }
  },
@@ -441,7 +441,7 @@ const CH5_POOL = [
   "answerIndex": 0,
   "explanation": "B بيبدأ قبل نهاية A بيومين: 6 − 2 + 4 = <b>8 أيام</b>.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#lag-lead",
+   "url": "chapters/chapter-5-lesson.html#lag-lead", "page": 125,
    "label": "التخلف والقيادة"
   }
  },
@@ -458,7 +458,7 @@ const CH5_POOL = [
   "answerIndex": 1,
   "explanation": "7 + 2 + 3 = <b>12</b>.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#lag-lead",
+   "url": "chapters/chapter-5-lesson.html#lag-lead", "page": 128,
    "label": "التخلف والقيادة"
   }
  },
@@ -475,7 +475,7 @@ const CH5_POOL = [
   "answerIndex": 0,
   "explanation": "شي من خارج شغل المشروع ← <b>خارجية</b>.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#dep-kinds",
+   "url": "chapters/chapter-5-lesson.html#dep-kinds", "page": 130,
    "label": "التبعية الخارجية والتفضيلية والإلزامية"
   }
  },
@@ -492,7 +492,7 @@ const CH5_POOL = [
   "answerIndex": 0,
   "explanation": "مسألة تفضيل، مو إلزامية ← <b>تفضيلية</b>.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#dep-kinds",
+   "url": "chapters/chapter-5-lesson.html#dep-kinds", "page": 130,
    "label": "التبعية الخارجية والتفضيلية والإلزامية"
   }
  },
@@ -509,7 +509,7 @@ const CH5_POOL = [
   "answerIndex": 0,
   "explanation": "بسبب طبيعة العمل ← <b>إلزامية</b>.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#dep-kinds",
+   "url": "chapters/chapter-5-lesson.html#dep-kinds", "page": 130,
    "label": "التبعية الخارجية والتفضيلية والإلزامية"
   }
  },
@@ -520,7 +520,7 @@ const CH5_POOL = [
   "answer": true,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#dep-kinds",
+   "url": "chapters/chapter-5-lesson.html#dep-kinds", "page": 130,
    "label": "التبعية الخارجية والتفضيلية والإلزامية"
   }
  },
@@ -531,7 +531,7 @@ const CH5_POOL = [
   "answer": true,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#dep-kinds",
+   "url": "chapters/chapter-5-lesson.html#dep-kinds", "page": 131,
    "label": "التبعية الخارجية والتفضيلية والإلزامية"
   }
  },
@@ -545,7 +545,7 @@ const CH5_POOL = [
   ],
   "explanation": "مخطط الأسبقية + المدد.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#network",
+   "url": "chapters/chapter-5-lesson.html#network", "page": 132,
    "label": "المخطط الشبكي"
   }
  },
@@ -556,7 +556,7 @@ const CH5_POOL = [
   "answer": true,
   "explanation": "ترك نشاط واحد بيغيّر المدة والتكاليف.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#network",
+   "url": "chapters/chapter-5-lesson.html#network", "page": 132,
    "label": "المخطط الشبكي"
   }
  },
@@ -567,7 +567,7 @@ const CH5_POOL = [
   "answer": false,
   "explanation": "WBS <b>مو جدول زمني</b>، بس هو الأساس لبنائو.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#network",
+   "url": "chapters/chapter-5-lesson.html#network", "page": 132,
    "label": "المخطط الشبكي"
   }
  },
@@ -578,7 +578,7 @@ const CH5_POOL = [
   "answer": true,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#network",
+   "url": "chapters/chapter-5-lesson.html#network", "page": 134,
    "label": "المخطط الشبكي"
   }
  },
@@ -589,7 +589,7 @@ const CH5_POOL = [
   "answer": false,
   "explanation": "من اليسار لليمين، بس <b>بدون محور زمن</b> محدد.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#network",
+   "url": "chapters/chapter-5-lesson.html#network", "page": 134,
    "label": "المخطط الشبكي"
   }
  },
@@ -600,7 +600,7 @@ const CH5_POOL = [
   "answer": true,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#network",
+   "url": "chapters/chapter-5-lesson.html#network", "page": 133,
    "label": "المخطط الشبكي"
   }
  },
@@ -617,7 +617,7 @@ const CH5_POOL = [
   "answerIndex": 0,
   "explanation": "بالـ AOA الأسهم = الأنشطة، والعقد = الأحداث.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#aoa",
+   "url": "chapters/chapter-5-lesson.html#aoa", "page": 134,
    "label": "الأنشطة على الأسهم AOA"
   }
  },
@@ -634,7 +634,7 @@ const CH5_POOL = [
   "answerIndex": 0,
   "explanation": "العقد = أحداث.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#aoa",
+   "url": "chapters/chapter-5-lesson.html#aoa", "page": 134,
    "label": "الأنشطة على الأسهم AOA"
   }
  },
@@ -645,7 +645,7 @@ const CH5_POOL = [
   "answer": false,
   "explanation": "الأنشطة الوهمية <b>ما بتستهلك أي وقت</b>.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#aoa",
+   "url": "chapters/chapter-5-lesson.html#aoa", "page": 135,
    "label": "الأنشطة على الأسهم AOA"
   }
  },
@@ -662,7 +662,7 @@ const CH5_POOL = [
   "answerIndex": 3,
   "explanation": "التلاتة.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#aoa",
+   "url": "chapters/chapter-5-lesson.html#aoa", "page": 139,
    "label": "الأنشطة على الأسهم AOA"
   }
  },
@@ -679,7 +679,7 @@ const CH5_POOL = [
   "answerIndex": 0,
   "explanation": "بالـ AON العقد = الأنشطة، والأسهم = التبعية.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#aon",
+   "url": "chapters/chapter-5-lesson.html#aon", "page": 137,
    "label": "الأنشطة في العقد AON"
   }
  },
@@ -690,7 +690,7 @@ const CH5_POOL = [
   "answer": true,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#aon",
+   "url": "chapters/chapter-5-lesson.html#aon", "page": 137,
    "label": "الأنشطة في العقد AON"
   }
  },
@@ -701,7 +701,7 @@ const CH5_POOL = [
   "answer": false,
   "explanation": "بالعكس: <b>AON تطوّرت من AOA</b>.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#aon",
+   "url": "chapters/chapter-5-lesson.html#aon", "page": 138,
    "label": "الأنشطة في العقد AON"
   }
  },
@@ -718,7 +718,7 @@ const CH5_POOL = [
   "answerIndex": 0,
   "explanation": "أطول مسار.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#aon",
+   "url": "chapters/chapter-5-lesson.html#aon", "page": 139,
    "label": "الأنشطة في العقد AON"
   }
  },
@@ -735,7 +735,7 @@ const CH5_POOL = [
   "answerIndex": 0,
   "explanation": "اللي ما إلها سابق.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#levels",
+   "url": "chapters/chapter-5-lesson.html#levels", "page": 140,
    "label": "جدول المستويات"
   }
  },
@@ -752,7 +752,7 @@ const CH5_POOL = [
   "answerIndex": 2,
   "explanation": "المستوى 1: A، 2: B وC وD، 3: E وF، <b>4: G</b>، 5: H.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#levels",
+   "url": "chapters/chapter-5-lesson.html#levels", "page": 140,
    "label": "جدول المستويات"
   }
  },
@@ -769,7 +769,7 @@ const CH5_POOL = [
   "answerIndex": 0,
   "explanation": "E وF.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#levels",
+   "url": "chapters/chapter-5-lesson.html#levels", "page": 137,
    "label": "جدول المستويات"
   }
  },
@@ -780,7 +780,7 @@ const CH5_POOL = [
   "answer": true,
   "explanation": "صح (متل السهم من E لـ H).",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#levels",
+   "url": "chapters/chapter-5-lesson.html#levels", "page": 141,
    "label": "جدول المستويات"
   }
  }

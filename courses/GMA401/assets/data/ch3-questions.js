@@ -8,7 +8,7 @@ const CH3_POOL = [
   "answer": true,
   "explanation": "<b>✅ الجواب الصحيح: صح</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step m\">\\(\\forall c\\gt0:\\ ac\\lt bc\\iff a\\lt b\\)</div></div>",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#props",
+   "url": "chapters/chapter-3-lesson.html#props", "page": 43,
    "label": "المتراجحات وخواصها"
   }
  },
@@ -30,7 +30,7 @@ const CH3_POOL = [
   "answer": true,
   "explanation": "<b>✅ الجواب الصحيح: صح</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step\">إذا \\(0\\lt a\\lt b\\) فإن \\(\\frac1b\\lt\\frac1a\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step\"><span class=\"sol-lbl\">مثال</span><div class=\"m\">\\(2\\lt4\\)</div></div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(\\frac14\\lt\\frac12\\)</div></div>",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#props",
+   "url": "chapters/chapter-3-lesson.html#props", "page": 44,
    "label": "المتراجحات وخواصها"
   }
  },
@@ -157,7 +157,7 @@ const CH3_POOL = [
   "answerIndex": 2,
   "explanation": "<b>✅ الجواب الصحيح: \\(x\\gt8\\)</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step m\">\\(2x-x\\gt5+3\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(x\\gt8\\)</div></div>",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#deg1",
+   "url": "chapters/chapter-3-lesson.html#deg1", "page": 44,
    "label": "المتراجحات ذات المجهول الواحد"
   }
  },
@@ -168,7 +168,7 @@ const CH3_POOL = [
   "answer": false,
   "explanation": "<b>✅ الجواب الصحيح: خطأ</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step m\">\\(3x\\lt12\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step\">\\(x\\lt4\\) (قسمنا على 3 الموجب فالاتجاه ما تغيّر)</div></div>",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#deg1",
+   "url": "chapters/chapter-3-lesson.html#deg1", "page": 48,
    "label": "المتراجحات ذات المجهول الواحد"
   }
  },
@@ -287,7 +287,7 @@ const CH3_POOL = [
   "answer": true,
   "explanation": "<b>✅ الجواب الصحيح: صح</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step m\">\\(2x^2\\ge0\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(2x^2+5\\ge5\\gt0\\)</div></div>",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#deg1",
+   "url": "chapters/chapter-3-lesson.html#deg1", "page": 48,
    "label": "المتراجحات ذات المجهول الواحد"
   }
  },
@@ -305,7 +305,7 @@ const CH3_POOL = [
   "answerIndex": 0,
   "explanation": "<b>✅ الجواب الصحيح: تحقق المتراجحة</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step\"><span class=\"sol-lbl\">نعوّض</span><div class=\"m\">\\(2(4)+3(2)-7=8+6-7=7\\)</div></div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(7\\gt0\\) ✓</div></div>",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#deg1",
+   "url": "chapters/chapter-3-lesson.html#deg1", "page": 45,
    "label": "المتراجحات ذات المجهول الواحد"
   }
  },
@@ -323,7 +323,7 @@ const CH3_POOL = [
   "answerIndex": 1,
   "explanation": "<b>✅ الجواب الصحيح: لا تحقق المتراجحة</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step m\">\\(16+4=20\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step\">\\(20\\gt20\\) ✗ (المتراجحة تامة)</div></div><b>❌ انتبه:</b> \\(\\gt\\) تامة: المساواة ما بتحقق.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#deg1",
+   "url": "chapters/chapter-3-lesson.html#deg1", "page": 45,
    "label": "المتراجحات ذات المجهول الواحد"
   }
  },
@@ -406,7 +406,7 @@ const CH3_POOL = [
   "answerIndex": 1,
   "explanation": "<b>✅ الجواب الصحيح: لا تحقق المتراجحتين معاً</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step m\">\\(-2-1=-3\\gt0\\) ✗</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(2(-2)=-4\\lt4\\) ✓</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step\">ما بتحقق الاتنين سوا</div></div>",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#double",
+   "url": "chapters/chapter-3-lesson.html#double", "page": 45,
    "label": "المتراجحات المضاعفة (المزدوجة)"
   }
  },
@@ -442,7 +442,7 @@ const CH3_POOL = [
   "answerIndex": 0,
   "explanation": "<b>✅ الجواب الصحيح: \\(]-3,-\\frac12[\\,\\cup\\,]3,\\infty[\\)</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step m\">\\(2x^2-5x-3=(2x+1)(x-3)\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step\"><span class=\"sol-lbl\">الجذور</span><div class=\"m\">\\(-3,\\ -\\frac12,\\ 3\\)</div></div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step\">جدول الإشارة: موجب على \\(]-3,-\\frac12[\\) و \\(]3,\\infty[\\)</div></div>",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#product",
+   "url": "chapters/chapter-3-lesson.html#product", "page": 43,
    "label": "المتراجحات ذات الجداء والكسرية"
   }
  },
@@ -478,7 +478,7 @@ const CH3_POOL = [
   "answerIndex": 0,
   "explanation": "<b>✅ الجواب الصحيح: \\(]-\\infty,-2[\\,\\cup\\,]-1,1[\\,\\cup\\,]2,\\infty[\\)</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step\">\\(\\frac{(x-1)(x-2)}{(x+1)(x+2)}\\gt0\\)، الشرط \\(x\\ne-1,-2\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step\"><span class=\"sol-lbl\">النقاط</span><div class=\"m\">\\(-2,\\ -1,\\ 1,\\ 2\\)</div></div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step\"><span class=\"sol-lbl\">الإشارة</span><div class=\"m\">\\(+\\ -\\ +\\ -\\ +\\)</div></div></div>",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#product",
+   "url": "chapters/chapter-3-lesson.html#product", "page": 45,
    "label": "المتراجحات ذات الجداء والكسرية"
   }
  },
@@ -514,7 +514,7 @@ const CH3_POOL = [
   "answerIndex": 0,
   "explanation": "<b>✅ الجواب الصحيح: تحقق المتراجحة</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step\">البسط: \\(1-9=-8\\) · المقام: \\(3\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(\\frac{-8}{3}\\lt0\\) ✓</div></div>",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#product",
+   "url": "chapters/chapter-3-lesson.html#product", "page": 43,
    "label": "المتراجحات ذات الجداء والكسرية"
   }
  },
@@ -525,7 +525,7 @@ const CH3_POOL = [
   "answer": true,
   "explanation": "<b>✅ الجواب الصحيح: صح</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step\">ملاحظة المقرر بهامش المتراجحات الكسرية</div></div>",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#qn-3-33",
+   "url": "chapters/chapter-3-lesson.html#qn-3-33", "page": 43,
    "label": "المتراجحات ذات الجداء والكسرية"
   }
  },
@@ -536,7 +536,7 @@ const CH3_POOL = [
   "answer": true,
   "explanation": "<b>✅ الجواب الصحيح: صح</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step\">هي طريقة القوة التحليلية لنقطة بالمقرر</div></div>",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#twovar",
+   "url": "chapters/chapter-3-lesson.html#twovar", "page": 46,
    "label": "المتراجحات بمجهولين"
   }
  },
@@ -554,7 +554,7 @@ const CH3_POOL = [
   "answerIndex": 0,
   "explanation": "<b>✅ الجواب الصحيح: 26</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step m\">\\(A_0=ax_0+by_0+c\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(5(7)-4(3)+3=35-12+3=26\\)</div></div>",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#twovar",
+   "url": "chapters/chapter-3-lesson.html#twovar", "page": 45,
    "label": "المتراجحات بمجهولين"
   }
  },
@@ -572,7 +572,7 @@ const CH3_POOL = [
   "answerIndex": 1,
   "explanation": "<b>✅ الجواب الصحيح: \\((2,3)\\)</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step m\">\\((2,3)\\): \\(4+9-1=12\\gt0\\) ✓</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\((0,0)\\): \\(-1\\) ✗ · \\((-1,0)\\): \\(-3\\) ✗ · \\((0,-1)\\): \\(-4\\) ✗</div></div>",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#twovar",
+   "url": "chapters/chapter-3-lesson.html#twovar", "page": 45,
    "label": "المتراجحات بمجهولين"
   }
  },
@@ -590,7 +590,7 @@ const CH3_POOL = [
   "answerIndex": 0,
   "explanation": "<b>✅ الجواب الصحيح: تحوي مبدأ الإحداثيات \\(O(0,0)\\)</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step\"><span class=\"sol-lbl\">نعوّض \\(O(0,0)\\)</span><div class=\"m\">\\(0-0+6=6\\gt0\\) ✓</div></div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step\">فالنصف اللي فيه المبدأ هو منطقة الحل</div></div>",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#twovar",
+   "url": "chapters/chapter-3-lesson.html#twovar", "page": 46,
    "label": "المتراجحات بمجهولين"
   }
  },
@@ -601,7 +601,7 @@ const CH3_POOL = [
   "answer": false,
   "explanation": "<b>✅ الجواب الصحيح: خطأ</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step m\">\\(2-2(1)+5=5\\gt0\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step\">ما بتحقق \\(\\lt0\\) (مثال المقرر 16-3)</div></div>",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#twovar",
+   "url": "chapters/chapter-3-lesson.html#twovar", "page": 45,
    "label": "المتراجحات بمجهولين"
   }
  },
@@ -612,7 +612,7 @@ const CH3_POOL = [
   "answer": true,
   "explanation": "<b>✅ الجواب الصحيح: صح</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step\">ملاحظة المقرر</div></div>",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#qn-3-39",
+   "url": "chapters/chapter-3-lesson.html#qn-3-39", "page": 45,
    "label": "المتراجحات بمجهولين"
   }
  },
@@ -623,7 +623,7 @@ const CH3_POOL = [
   "answer": true,
   "explanation": "<b>✅ الجواب الصحيح: صح</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step\">مثال: جملة \\(x\\le4,\\ y\\le3,\\ x+2y\\le8\\) بالمقرر</div></div>",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#twovar",
+   "url": "chapters/chapter-3-lesson.html#twovar", "page": 45,
    "label": "المتراجحات بمجهولين"
   }
  },
@@ -641,7 +641,7 @@ const CH3_POOL = [
   "answerIndex": 1,
   "explanation": "<b>✅ الجواب الصحيح: \\(\\{-1,4\\}\\)</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step\"><span class=\"sol-lbl\">نربّع</span><div class=\"m\">\\(x^2-3x=4\\)</div></div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(x^2-3x-4=0\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\((x-4)(x+1)=0\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step\"><span class=\"sol-lbl\">تحقق \\(x=4\\)</span><div class=\"m\">\\(\\sqrt{16-12}=2\\) ✓</div></div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step\"><span class=\"sol-lbl\">تحقق \\(x=-1\\)</span><div class=\"m\">\\(\\sqrt{1+3}=\\sqrt4=2\\) ✓</div></div></div><b>❌ انتبه:</b> بعض الحلول رافضة \\(x=-1\\) بغلطة تعويض: \\((-1)^2-3(-1)=1+3=4\\) مو \\(1-3\\).",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#radical",
+   "url": "chapters/chapter-3-lesson.html#radical", "page": 56,
    "label": "المعادلات الجذرية (الصماء)"
   }
  },
@@ -659,7 +659,7 @@ const CH3_POOL = [
   "answerIndex": 1,
   "explanation": "<b>✅ الجواب الصحيح: \\(x=2\\)</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step\"><span class=\"sol-lbl\">نربّع ونبسّط</span><div class=\"m\">\\(4(x-1)(2-x)=0\\)</div></div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step\">\\(x=1\\) أو \\(x=2\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step\">تحقق \\(x=1\\): \\(0-1=-1\\ne1\\) ✗ مرفوض</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step\"><span class=\"sol-lbl\">تحقق \\(x=2\\)</span><div class=\"m\">\\(1-0=1\\) ✓</div></div></div><b>❌ انتبه:</b> التربيع ممكن يضيف جذور غريبة، فلازم نتحقق بالتعويض بالمعادلة الأصلية.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#radical",
+   "url": "chapters/chapter-3-lesson.html#radical", "page": 56,
    "label": "المعادلات الجذرية (الصماء)"
   }
  },
@@ -677,7 +677,7 @@ const CH3_POOL = [
   "answerIndex": 0,
   "explanation": "<b>✅ الجواب الصحيح: \\(x=3\\)</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step\"><span class=\"sol-lbl\">نربّع</span><div class=\"m\">\\(3x+3x-5-2\\sqrt{3x(3x-5)}=1\\)</div></div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(\\sqrt{3x(3x-5)}=3x-3\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step\"><span class=\"sol-lbl\">نربّع مرة تانية ونبسّط</span><div class=\"m\">\\(12x=36\\)</div></div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(x=3\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step\"><span class=\"sol-lbl\">تحقق</span><div class=\"m\">\\(\\sqrt9-\\sqrt4=3-2=1\\) ✓</div></div></div>",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#radical",
+   "url": "chapters/chapter-3-lesson.html#radical", "page": 56,
    "label": "المعادلات الجذرية (الصماء)"
   }
  },
@@ -695,7 +695,7 @@ const CH3_POOL = [
   "answerIndex": 4,
   "explanation": "<b>✅ الجواب الصحيح: غير ذلك — ما إلها حل</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step\"><span class=\"sol-lbl\">بعد التربيع</span><div class=\"m\">\\(3x^2-4x-64=0\\)</div></div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step\">\\(x=\\frac{16}{3}\\) أو \\(x=-4\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step\"><span class=\"sol-lbl\">مجموعة التعريف</span><div class=\"m\">\\(x\\ge5\\)</div></div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step\">\\(-4\\) مرفوض</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step\">\\(x=\\frac{16}{3}\\): الطرف الأيسر سالب والأيمن موجب</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step\">مرفوض</div></div>",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#radical",
+   "url": "chapters/chapter-3-lesson.html#radical", "page": 56,
    "label": "المعادلات الجذرية (الصماء)"
   }
  },
@@ -706,7 +706,7 @@ const CH3_POOL = [
   "answer": true,
   "explanation": "<b>✅ الجواب الصحيح: صح</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step\">ملاحظة هامة بالمقرر: التربيع ممكن يغيّر الإشارات</div></div>",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#radical",
+   "url": "chapters/chapter-3-lesson.html#radical", "page": 56,
    "label": "المعادلات الجذرية (الصماء)"
   }
  },
@@ -724,7 +724,7 @@ const CH3_POOL = [
   "answerIndex": 0,
   "explanation": "<b>✅ الجواب الصحيح: \\(\\{4,2\\}\\)</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step\"><span class=\"sol-lbl\">إما</span><div class=\"m\">\\(2x-6=2\\)</div></div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(x=4\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step\"><span class=\"sol-lbl\">أو</span><div class=\"m\">\\(2x-6=-2\\)</div></div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(x=2\\)</div></div>",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#absq",
+   "url": "chapters/chapter-3-lesson.html#absq", "page": 58,
    "label": "معادلات القيمة المطلقة"
   }
  },
@@ -742,7 +742,7 @@ const CH3_POOL = [
   "answerIndex": 2,
   "explanation": "<b>✅ الجواب الصحيح: \\(\\{-6,-\\frac14\\}\\)</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step\"><span class=\"sol-lbl\">إما</span><div class=\"m\">\\(5x+7=3x-5\\)</div></div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(2x=-12\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(x=-6\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step\"><span class=\"sol-lbl\">أو</span><div class=\"m\">\\(5x+7=-(3x-5)\\)</div></div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(8x=-2\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(x=-\\frac14\\)</div></div>",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#absq",
+   "url": "chapters/chapter-3-lesson.html#absq", "page": 57,
    "label": "معادلات القيمة المطلقة"
   }
  },
@@ -814,7 +814,7 @@ const CH3_POOL = [
   "answerIndex": 0,
   "explanation": "<b>✅ الجواب الصحيح: \\(\\{-3,-1\\}\\)</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step\"><span class=\"sol-lbl\">إما</span><div class=\"m\">\\(3x+1=5x+7\\)</div></div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(-2x=6\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(x=-3\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step\"><span class=\"sol-lbl\">أو</span><div class=\"m\">\\(3x+1=-5x-7\\)</div></div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(8x=-8\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(x=-1\\)</div></div>",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#absq",
+   "url": "chapters/chapter-3-lesson.html#absq", "page": 58,
    "label": "معادلات القيمة المطلقة"
   }
  },
@@ -832,7 +832,7 @@ const CH3_POOL = [
   "answerIndex": 0,
   "explanation": "<b>✅ الجواب الصحيح: \\(\\{\\frac{8}{11},-\\frac27\\}\\)</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step\"><span class=\"sol-lbl\">إما</span><div class=\"m\">\\(3-9x=2x-5\\)</div></div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(11x=8\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(x=\\frac8{11}\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step\"><span class=\"sol-lbl\">أو</span><div class=\"m\">\\(3-9x=-(2x-5)\\)</div></div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(-7x=2\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(x=-\\frac27\\)</div></div>",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#absq",
+   "url": "chapters/chapter-3-lesson.html#absq", "page": 58,
    "label": "معادلات القيمة المطلقة"
   }
  },
@@ -850,7 +850,7 @@ const CH3_POOL = [
   "answerIndex": 0,
   "explanation": "<b>✅ الجواب الصحيح: \\(\\{\\frac83,-\\frac67\\}\\)</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step\"><span class=\"sol-lbl\">إما</span><div class=\"m\">\\(2x+7=5x-1\\)</div></div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(3x=8\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(x=\\frac83\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step\"><span class=\"sol-lbl\">أو</span><div class=\"m\">\\(2x+7=-5x+1\\)</div></div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(7x=-6\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(x=-\\frac67\\)</div></div>",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#absq",
+   "url": "chapters/chapter-3-lesson.html#absq", "page": 58,
    "label": "معادلات القيمة المطلقة"
   }
  },
@@ -868,7 +868,7 @@ const CH3_POOL = [
   "answerIndex": 0,
   "explanation": "<b>✅ الجواب الصحيح: \\(\\{\\frac73,-1\\}\\)</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step\"><span class=\"sol-lbl\">إما</span><div class=\"m\">\\(3x-2=5\\)</div></div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(x=\\frac73\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step\"><span class=\"sol-lbl\">أو</span><div class=\"m\">\\(3x-2=-5\\)</div></div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(x=-1\\)</div></div>",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#absq",
+   "url": "chapters/chapter-3-lesson.html#absq", "page": 58,
    "label": "معادلات القيمة المطلقة"
   }
  },
@@ -904,7 +904,7 @@ const CH3_POOL = [
   "answerIndex": 0,
   "explanation": "<b>✅ الجواب الصحيح: \\(\\{4,-\\frac13\\}\\)</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step\"><span class=\"sol-lbl\">إما</span><div class=\"m\">\\(4x-3=2x+5\\)</div></div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(x=4\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step\"><span class=\"sol-lbl\">أو</span><div class=\"m\">\\(4x-3=-2x-5\\)</div></div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(6x=-2\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(x=-\\frac13\\)</div></div>",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#absq",
+   "url": "chapters/chapter-3-lesson.html#absq", "page": 58,
    "label": "معادلات القيمة المطلقة"
   }
  },
@@ -933,7 +933,7 @@ const CH3_POOL = [
   "answerIndex": 0,
   "explanation": "<b>✅ الجواب الصحيح: \\(x=\\frac43\\)</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step m\">\\(e^{5x-3}=e^{2x+1}\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step\">الأسس متساوية</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(5x-3=2x+1\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(3x=4\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(x=\\frac43\\)</div></div>",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#expq",
+   "url": "chapters/chapter-3-lesson.html#expq", "page": 58,
    "label": "المعادلات الأسية"
   }
  },
@@ -1041,7 +1041,7 @@ const CH3_POOL = [
   "answerIndex": 0,
   "explanation": "<b>✅ الجواب الصحيح: \\(x=\\frac53\\)</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step m\">\\(125=5^3\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(125^{2-x}=5^{6-3x}\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(3x-4=6-3x\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(6x=10\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(x=\\frac53\\)</div></div><b>❌ انتبه:</b> بعض الحلول المكتوبة قرأت 125 كأنها \\(12\\cdot5\\) وطلّعت جواب لوغاريتمي — المقام \\(125^{2-x}\\).",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#expq",
+   "url": "chapters/chapter-3-lesson.html#expq", "page": 43,
    "label": "المعادلات الأسية"
   }
  },
@@ -1059,7 +1059,7 @@ const CH3_POOL = [
   "answerIndex": 0,
   "explanation": "<b>✅ الجواب الصحيح: \\(x=0\\) أو \\(x=\\ln4\\)</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step\"><span class=\"sol-lbl\">نفرض \\(t=e^x\\gt0\\)</span><div class=\"m\">\\(t^2-5t+4=0\\)</div></div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\((t-1)(t-4)=0\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step\">\\(t=1\\) أو \\(t=4\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(e^x=1\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(x=0\\) · \\(e^x=4\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(x=\\ln4\\)</div></div><b>❌ انتبه:</b> \\(t=1,4\\) هي قيم \\(e^x\\) مو قيم \\(x\\).",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#expq",
+   "url": "chapters/chapter-3-lesson.html#expq", "page": 56,
    "label": "المعادلات الأسية"
   }
  },
@@ -1077,7 +1077,7 @@ const CH3_POOL = [
   "answerIndex": 0,
   "explanation": "<b>✅ الجواب الصحيح: \\(x=\\ln2\\)</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step\"><span class=\"sol-lbl\">نضرب بـ\\(e^x\\)</span><div class=\"m\">\\(e^{3x}-3e^x-2=0\\)</div></div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step\">\\(t^3-3t-2=0\\) حيث \\(t=e^x\\gt0\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\((t+1)^2(t-2)=0\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step\">\\(t=-1\\) مرفوض (\\(e^x\\gt0\\))</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(t=2\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(e^x=2\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(x=\\ln2\\)</div></div>",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#expq",
+   "url": "chapters/chapter-3-lesson.html#expq", "page": 56,
    "label": "المعادلات الأسية"
   }
  },
@@ -1113,7 +1113,7 @@ const CH3_POOL = [
   "answerIndex": 0,
   "explanation": "<b>✅ الجواب الصحيح: \\(x=8\\)</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step\"><span class=\"sol-lbl\">الشرط</span><div class=\"m\">\\(x\\gt0\\)</div></div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(\\log x^2=\\log(7x+8)\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(x^2-7x-8=0\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\((x-8)(x+1)=0\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step\">\\(x=8\\) مقبول · \\(x=-1\\) مرفوض</div></div><b>❌ انتبه:</b> ما في لوغاريتم لعدد سالب، فلازم ترفض \\(x=-1\\).",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#logq",
+   "url": "chapters/chapter-3-lesson.html#logq", "page": 59,
    "label": "المعادلات اللوغاريتمية"
   }
  },
@@ -1131,7 +1131,7 @@ const CH3_POOL = [
   "answerIndex": 0,
   "explanation": "<b>✅ الجواب الصحيح: \\(x=6\\)</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step\"><span class=\"sol-lbl\">الشرط</span><div class=\"m\">\\(x\\gt0\\)</div></div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(4\\log x^{1/2}=\\log x^2\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(x^2=5x+6\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(x^2-5x-6=0\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step\">\\(x=6\\) مقبول، \\(x=-1\\) مرفوض</div></div>",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#logq",
+   "url": "chapters/chapter-3-lesson.html#logq", "page": 59,
    "label": "المعادلات اللوغاريتمية"
   }
  },
@@ -1167,7 +1167,7 @@ const CH3_POOL = [
   "answerIndex": 0,
   "explanation": "<b>✅ الجواب الصحيح: \\(x=3\\)</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step m\">\\(x^2=2x+3\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(x^2-2x-3=0\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step\">\\(x=3\\) أو \\(x=-1\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step\">\\(x=-1\\) مرفوض (الشرط \\(x\\gt0\\))</div></div>",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#logq",
+   "url": "chapters/chapter-3-lesson.html#logq", "page": 59,
    "label": "المعادلات اللوغاريتمية"
   }
  },
@@ -1185,7 +1185,7 @@ const CH3_POOL = [
   "answerIndex": 1,
   "explanation": "<b>✅ الجواب الصحيح: \\(x=-4\\)</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step m\">\\(-3x=x^2-4\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(x^2+3x-4=0\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\((x-1)(x+4)=0\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step\">\\(x=1\\): \\(\\ln(-3)\\) غير معرّف</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step\">مرفوض</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(x=-4\\): \\(\\ln12=\\ln12\\) ✓</div></div>",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#logq",
+   "url": "chapters/chapter-3-lesson.html#logq", "page": 59,
    "label": "المعادلات اللوغاريتمية"
   }
  },
@@ -1221,7 +1221,7 @@ const CH3_POOL = [
   "answerIndex": 1,
   "explanation": "<b>✅ الجواب الصحيح: \\(\\{1,4\\}\\)</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step m\">\\(\\log x^2=\\log(5x-4)\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(x^2-5x+4=0\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\((x-1)(x-4)=0\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step\">\\(x=1\\) و \\(x=4\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step\"><span class=\"sol-lbl\">الاتنين موجبين و</span><div class=\"m\">\\(5x-4\\gt0\\)</div></div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step\">مقبولين</div></div>",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#logq",
+   "url": "chapters/chapter-3-lesson.html#logq", "page": 56,
    "label": "المعادلات اللوغاريتمية"
   }
  },

@@ -13,7 +13,7 @@ const CH2_POOL = [
   "answerIndex": 3,
   "explanation": "أوراق القبض (مثل المدينين) بتنتقل دايماً <b>بقيمتها الدفترية</b> 550,000. والفرق بينها وبين القيمة المقدّرة (550,000 − 500,000 = 50,000) بيظهر <b>مخصص آجيو</b>. فالصافي 500,000.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#inkind",
+   "url": "chapters/chapter-2-lesson.html#inkind", "page": 40,
    "label": "قواعد انتقال الأصول العينية"
   }
  },
@@ -30,7 +30,7 @@ const CH2_POOL = [
   "answerIndex": 3,
   "explanation": "النسبة 3:1 يعني الرأسمال مقسّم لأربع حصص: كريم = 8,000,000 × 3/4 = <b>6,000,000</b>، وسعيد = 8,000,000 × 1/4 = <b>2,000,000</b>.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#capital",
+   "url": "chapters/chapter-2-lesson.html#capital", "page": 27,
    "label": "حساب حصة كل شريك"
   }
  },
@@ -47,7 +47,7 @@ const CH2_POOL = [
   "answerIndex": 0,
   "explanation": "الآلات بصافي الدفترية: 2,000,000 − 1,000,000 = 1,000,000. ثم نجمع: 1,000,000 + أراضي 500,000 + مدينون 110,000 − مخصص 10,000 = <b>1,600,000</b>. الحصة 2,000,000، فالمتبقي = 2,000,000 − 1,600,000 = <b>400,000 يسدده الشريك</b>.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#inkind",
+   "url": "chapters/chapter-2-lesson.html#inkind", "page": 31,
    "label": "السداد العيني بالقيم الدفترية"
   }
  },
@@ -64,7 +64,7 @@ const CH2_POOL = [
   "answerIndex": 2,
   "explanation": "السداد لاحق (1 نيسان و1 حزيران)، فبنثبّت التعهّد أولاً: <b>حصص الشركاء مدين</b> (حساب وسيط) و<b>رأس المال دائن</b>. الصندوق ما دخلت فيه فلوس لسا، ولهيك الخيار الثاني غلط. لكل شريك 10,000,000 ÷ 2 = 5,000,000.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#cash",
+   "url": "chapters/chapter-2-lesson.html#cash", "page": 27,
    "label": "السداد النقدي على فترات"
   }
  },
@@ -81,7 +81,7 @@ const CH2_POOL = [
   "answerIndex": 3,
   "explanation": "صافي أصول إيهاب = 1,900,000 + 300,000 + 500,000 − 200,000 = <b>2,500,000</b>. حصته 3,000,000 ← عليه سداد 500,000 نقداً. الصندوق = 2,000,000 (أيهم) + 500,000 (إيهاب) = <b>2,500,000</b>.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#tradebalance",
+   "url": "chapters/chapter-2-lesson.html#tradebalance", "page": 40,
    "label": "تقديم ميزانية محل تجاري"
   }
  },
@@ -98,7 +98,7 @@ const CH2_POOL = [
   "answerIndex": 0,
   "explanation": "الأركان الموضوعية ثلاثة: <b>الرضا، الأهلية، الغرض</b>. أما الكتابة والتوثيق والتسجيل فهي أركان <b>شكلية</b>.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#contract",
+   "url": "chapters/chapter-2-lesson.html#contract", "page": 25,
    "label": "أركان العقد"
   }
  },
@@ -109,7 +109,7 @@ const CH2_POOL = [
   "answer": true,
   "explanation": "صحيح، وهذا هو الركن الشكلي للعقد.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#contract",
+   "url": "chapters/chapter-2-lesson.html#contract", "page": 25,
    "label": "الأركان الشكلية"
   }
  },
@@ -120,7 +120,7 @@ const CH2_POOL = [
   "answer": false,
   "explanation": "خطأ: لا يجوز للشركة مباشرة أعمالها إلا <b>بعد استكمال إجراءات التسجيل</b>.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#registration",
+   "url": "chapters/chapter-2-lesson.html#registration", "page": 26,
    "label": "التسجيل والإشهار"
   }
  },
@@ -137,7 +137,7 @@ const CH2_POOL = [
   "answerIndex": 0,
   "explanation": "أمين السجل هو من يصدر قرار الموافقة على التسجيل وشهادة التسجيل، وينشر إعلان التأسيس بالجريدة الرسمية.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#registration",
+   "url": "chapters/chapter-2-lesson.html#registration", "page": 26,
    "label": "التسجيل والإشهار"
   }
  },
@@ -154,7 +154,7 @@ const CH2_POOL = [
   "answerIndex": 3,
   "explanation": "العقد بيتضمن: العنوان والاسم التجاري، بيانات الشركاء، المركز الرئيسي والفروع، رأس المال وقيمة الحصص، نسبة توزيع الأرباح والخسائر، مدة الشركة، الشريك المفوّض بالإدارة، والوضع عند وفاة أحد الشركاء. أسعار المنتجات مالها علاقة.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#contract",
+   "url": "chapters/chapter-2-lesson.html#contract", "page": 25,
    "label": "بيانات العقد"
   }
  },
@@ -165,7 +165,7 @@ const CH2_POOL = [
   "answer": true,
   "explanation": "صحيح: يكون مديناً بحصص الشركاء وينتهي رصيده إلى <b>صفر</b> بعد سداد كامل الحصص.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#cash",
+   "url": "chapters/chapter-2-lesson.html#cash", "page": 27,
    "label": "السداد النقدي لحصص الشركاء"
   }
  },
@@ -182,7 +182,7 @@ const CH2_POOL = [
   "answerIndex": 2,
   "explanation": "الحساب مدين بقيد التعهّد ودائن بقيود السداد، وعند السداد الكامل يتساويان فيصبح رصيده <b>صفراً</b>.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#cash",
+   "url": "chapters/chapter-2-lesson.html#cash", "page": 27,
    "label": "السداد النقدي لحصص الشركاء"
   }
  },
@@ -193,7 +193,7 @@ const CH2_POOL = [
   "answer": true,
   "explanation": "صحيح: القيد يكون مباشرة من ح/ النقدية (صندوق أو مصرف) إلى ح/ رأس مال الشريك.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#cash",
+   "url": "chapters/chapter-2-lesson.html#cash", "page": 27,
    "label": "السداد النقدي دفعة واحدة"
   }
  },
@@ -210,7 +210,7 @@ const CH2_POOL = [
   "answerIndex": 1,
   "explanation": "تُنقل بصافي القيمة الدفترية (بعد طرح مجمع الاهتلاك)، ويُهمل مجمع الاهتلاك لأن الشركة الجديدة بتبدأ احتساب الاهتلاك من جديد.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#inkind",
+   "url": "chapters/chapter-2-lesson.html#inkind", "page": 30,
    "label": "الأصول الثابتة"
   }
  },
@@ -221,7 +221,7 @@ const CH2_POOL = [
   "answer": false,
   "explanation": "خطأ: تنتقل <b>بقيمتها الدفترية</b> ويُنشأ <b>مخصص جديد</b> بالفرق بين الدفترية والمقدّرة، وتُهمل المخصصات القديمة.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#inkind",
+   "url": "chapters/chapter-2-lesson.html#inkind", "page": 43,
    "label": "الأصول المتداولة"
   }
  },
@@ -238,7 +238,7 @@ const CH2_POOL = [
   "answerIndex": 0,
   "explanation": "الشركة استلمت أقل من الحصة ← إما <b>يدفع الشريك الفرق</b> أو نسجّله <b>شهرة محل موجبة</b> (أصل معنوي). الخيارات الأخرى هي حالات الزيادة.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#compare",
+   "url": "chapters/chapter-2-lesson.html#compare", "page": 42,
    "label": "المقارنة مع الحصة"
   }
  },
@@ -255,7 +255,7 @@ const CH2_POOL = [
   "answerIndex": 3,
   "explanation": "شهرة المحل <b>الموجبة</b> بتظهر لما يكون صافي الأصول <b>أقل</b> من الحصة. بحالة الزيادة الخيارات: سداد نقدي، قرض من الشريك، أو احتياطي رأسمالي (شهرة سالبة).",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#summary",
+   "url": "chapters/chapter-2-lesson.html#summary", "page": 42,
    "label": "خلاصة الفصل"
   }
  },
@@ -272,7 +272,7 @@ const CH2_POOL = [
   "answerIndex": 0,
   "explanation": "صافي الأصول = ما استلمته الشركة من أصول − ما تحمّلته من التزامات (دائنون، أوراق دفع...).",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#tradebalance",
+   "url": "chapters/chapter-2-lesson.html#tradebalance", "page": 40,
    "label": "صافي الأصول المنقولة"
   }
  },
@@ -289,7 +289,7 @@ const CH2_POOL = [
   "answerIndex": 0,
   "explanation": "الشهرة الموجبة أصل معنوي، والأصول بتكون في الجانب <b>المدين</b> (من ح/ شهرة محل).",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#compare",
+   "url": "chapters/chapter-2-lesson.html#compare", "page": 42,
    "label": "شهرة المحل"
   }
  },
@@ -300,7 +300,7 @@ const CH2_POOL = [
   "answer": true,
   "explanation": "صحيح: الفرق الزائد بيعتبر احتياطياً رأسمالياً، فهو مصدر من مصادر أموال الشركة.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#summary",
+   "url": "chapters/chapter-2-lesson.html#summary", "page": 42,
    "label": "خلاصة الفصل"
   }
  },
@@ -317,7 +317,7 @@ const CH2_POOL = [
   "answerIndex": 3,
   "explanation": "الخيار الأخير خاطئ: عند إعادة التقدير الأصول المتداولة الأخرى (مثل المخزون) بتنتقل <b>بقيمتها المقدّرة الجديدة</b>، والمدينون وأوراق القبض بتنتقل بالدفترية مع مخصص بالفرق.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#inkind",
+   "url": "chapters/chapter-2-lesson.html#inkind", "page": 43,
    "label": "قواعد الانتقال"
   }
  },
@@ -334,7 +334,7 @@ const CH2_POOL = [
   "answerIndex": 1,
   "explanation": "مجموع الأجزاء 3 + 2 + 1 = 6. حصة الثاني = 12,000,000 × 2/6 = <b>4,000,000</b>.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#capital",
+   "url": "chapters/chapter-2-lesson.html#capital", "page": 27,
    "label": "حساب الحصص"
   }
  },
@@ -351,7 +351,7 @@ const CH2_POOL = [
   "answerIndex": 2,
   "explanation": "مجموع الأجزاء 9. حصة الأول = 9,000,000 × 5/9 = <b>5,000,000</b> (والثاني 4,000,000).",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#capital",
+   "url": "chapters/chapter-2-lesson.html#capital", "page": 50,
    "label": "حساب الحصص"
   }
  },
@@ -368,7 +368,7 @@ const CH2_POOL = [
   "answerIndex": 0,
   "explanation": "التعهّد سبق إثباته (حصة مدين / رأس مال دائن). السداد بيدخّل فلوس: <b>الصندوق مدين</b>، وبيقفل الحصة فيكون <b>حصة الشريك دائن</b> ويصير رصيدها صفراً.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#cash",
+   "url": "chapters/chapter-2-lesson.html#cash", "page": 26,
    "label": "قيد السداد النقدي"
   }
  },
@@ -385,7 +385,7 @@ const CH2_POOL = [
   "answerIndex": 2,
   "explanation": "بصافي القيمة الدفترية: 2,400,000 − 900,000 = <b>1,500,000</b>، ويُهمل مجمع الاهتلاك.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#inkind",
+   "url": "chapters/chapter-2-lesson.html#inkind", "page": 31,
    "label": "الأصول الثابتة بالدفترية"
   }
  },
@@ -402,7 +402,7 @@ const CH2_POOL = [
   "answerIndex": 3,
   "explanation": "عند إعادة التقدير الأصول الثابتة بتنتقل <b>بقيمتها المقدّرة الجديدة</b> = 1,250,000.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#inkind",
+   "url": "chapters/chapter-2-lesson.html#inkind", "page": 30,
    "label": "الأصول الثابتة بإعادة التقدير"
   }
  },
@@ -419,7 +419,7 @@ const CH2_POOL = [
   "answerIndex": 1,
   "explanation": "تنتقل بالدفترية 800,000، ويُهمل المخصص القديم، والمخصص الجديد = الدفترية − المقدّرة = 800,000 − 700,000 = <b>100,000</b>.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#inkind",
+   "url": "chapters/chapter-2-lesson.html#inkind", "page": 30,
    "label": "المدينون بإعادة التقدير"
   }
  },
@@ -436,7 +436,7 @@ const CH2_POOL = [
   "answerIndex": 2,
   "explanation": "مخصص الآجيو = 600,000 − 540,000 = <b>60,000</b>، وتظهر الأوراق بالدفترية 600,000 (60,000) مخصص آجيو.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#inkind",
+   "url": "chapters/chapter-2-lesson.html#inkind", "page": 57,
    "label": "أوراق القبض"
   }
  },
@@ -453,7 +453,7 @@ const CH2_POOL = [
   "answerIndex": 1,
   "explanation": "آلات بالصافي 1,800,000 − 600,000 = 1,200,000. مدينون 300,000 − 20,000 = 280,000. أراضي 400,000. المجموع = 1,200,000 + 280,000 + 400,000 = <b>1,880,000</b>.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#inkind",
+   "url": "chapters/chapter-2-lesson.html#inkind", "page": 31,
    "label": "حساب ما يُقيَّد للشريك"
   }
  },
@@ -470,7 +470,7 @@ const CH2_POOL = [
   "answerIndex": 0,
   "explanation": "المتبقي = الحصة − قيمة الأصول المقدّمة = 2,500,000 − 1,880,000 = <b>620,000</b>.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#inkind",
+   "url": "chapters/chapter-2-lesson.html#inkind", "page": 40,
    "label": "سداد المتبقي"
   }
  },
@@ -487,7 +487,7 @@ const CH2_POOL = [
   "answerIndex": 1,
   "explanation": "الفائض = 1,850,000 − 1,500,000 = <b>350,000</b>. (وبحسب العقد ممكن يُقيَّد أيضاً على حساب جاري الشريك).",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#inkind",
+   "url": "chapters/chapter-2-lesson.html#inkind", "page": 31,
    "label": "سحب الفائض"
   }
  },
@@ -504,7 +504,7 @@ const CH2_POOL = [
   "answerIndex": 1,
   "explanation": "الأصول = 150,000 + (500,000 − 25,000) + 700,000 + 900,000 = 2,225,000. الالتزامات = 350,000 + 100,000 = 450,000. الصافي = 2,225,000 − 450,000 = <b>1,775,000</b>.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#tradebalance",
+   "url": "chapters/chapter-2-lesson.html#tradebalance", "page": 47,
    "label": "صافي الأصول"
   }
  },
@@ -521,7 +521,7 @@ const CH2_POOL = [
   "answerIndex": 0,
   "explanation": "الشهرة = الحصة − صافي الأصول = 2,000,000 − 1,775,000 = <b>225,000</b> (شهرة موجبة).",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#compare",
+   "url": "chapters/chapter-2-lesson.html#compare", "page": 42,
    "label": "الشهرة الموجبة"
   }
  },
@@ -538,7 +538,7 @@ const CH2_POOL = [
   "answerIndex": 3,
   "explanation": "آلات بالمقدّرة 1,450,000. مدينون 600,000 − مخصص جديد 100,000 = 500,000. أوراق قبض 250,000 − آجيو 20,000 = 230,000. المجموع = <b>2,180,000</b>. (2,130,000 هو ناتج الخطأ باستعمال القيم الدفترية.)",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#inkind",
+   "url": "chapters/chapter-2-lesson.html#inkind", "page": 57,
    "label": "إعادة التقدير الكاملة"
   }
  },
@@ -555,7 +555,7 @@ const CH2_POOL = [
   "answerIndex": 2,
   "explanation": "حصة رامي = 6,000,000 × 2/5 = 2,400,000، وحصة سامر = 3,600,000. سامر يسدد الفرق = 3,600,000 − 3,100,000 = 500,000. الصندوق = 2,400,000 + 500,000 = <b>2,900,000</b>.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#tradebalance",
+   "url": "chapters/chapter-2-lesson.html#tradebalance", "page": 40,
    "label": "الصندوق بعد التنفيذ"
   }
  },
@@ -566,19 +566,19 @@ const CH2_POOL = [
   "answer": true,
   "explanation": "صحيح، وهذه هي القاعدة الأهم بالأصول المتداولة.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#inkind",
+   "url": "chapters/chapter-2-lesson.html#inkind", "page": 43,
    "label": "المدينون بإعادة التقدير"
   }
  },
   /* ===== أسئلة الكتاب (آخر الفصل) ===== */
-  {book:1, "origin": "bank", "type": "tf", "question": "يتكون رأس مال شركة التضامن من مجموع قيم الحصص التي يقدمها الشركاء سواء في صورة نقدية أو عينية.", "answer": true, "explanation": "صح.", "ref": {"url": "chapters/chapter-2-lesson.html#capital", "label": "رأس مال شركة التضامن"}},
-  {book:2, "origin": "bank", "type": "tf", "question": "عندما يقدم الشريك حصته في رأس مال الشركة في صورة نقدية يُجعل حساب الصندوق أو المصرف دائناً وحساب رأس مال الشركة مديناً.", "answer": false, "explanation": "خطأ: العكس — الصندوق/المصرف مدين ورأس مال الشريك دائن.", "ref": {"url": "chapters/chapter-2-lesson.html#cash", "label": "السداد النقدي"}},
-  {book:3, "origin": "bank", "type": "tf", "question": "عندما يسدد الشريك حصته في رأس مال الشركة من خلال تقديم أصول فإنها دوماً تُؤخذ بالقيمة الدفترية.", "answer": false, "explanation": "خطأ: حسب الاتفاق — يا بالقيمة الدفترية يا بعد إعادة التقدير.", "ref": {"url": "chapters/chapter-2-lesson.html#inkind", "label": "السداد العيني"}},
-  {book:4, "origin": "bank", "type": "tf", "question": "عندما يسدد الشريك حصته بتقديم أصول والتزامات منشأته الفردية بالقيمة الدفترية، وكان صافي الأصول المقدمة أكبر من حصته، إما أن تسدد الشركة الفرق نقداً للشريك أو يعالج الفرق كاحتياطي رأسمالي.", "answer": true, "explanation": "صح.", "ref": {"url": "chapters/chapter-2-lesson.html#tradebalance", "label": "تقديم ميزانية محل تجاري"}},
-  {book:5, "origin": "bank", "type": "tf", "question": "عندما يسدد الشريك حصته بتقديم أصول والتزامات منشأته الفردية والاتفاق ينص على إعادة تقديرها، وكان صافي الأصول المقدمة أصغر من حصته، يتوجب على الشريك سداد الفرق نقداً للشركة.", "answer": true, "explanation": "صح.", "ref": {"url": "chapters/chapter-2-lesson.html#tradebalance", "label": "تقديم ميزانية محل تجاري"}},
-  {book:6, "origin": "bank", "type": "tf", "question": "عندما يسدد الشريك حصته بتقديم أصول والتزامات منشأته الفردية بالقيمة الدفترية، تنتقل الأصول الثابتة إلى دفاتر شركة التضامن بقيمتها الدفترية مع مجمعات الاهتلاك الخاصة بها.", "answer": false, "explanation": "خطأ حسب المقرر: الأصل الثابت بينتقل بصافي قيمته الدفترية (التكلفة − مجمع الاهتلاك)، وما بينتقل مجمع الاهتلاك لدفاتر الشركة.", "ref": {"url": "chapters/chapter-2-lesson.html#inkind", "label": "السداد العيني"}},
-  {book:7, "origin": "bank", "type": "mcq", "question": "حصة الشريك سعيد في رأس مال شركة تضامن 50,000 ل.س، والقيمة الدفترية للأصول المقدمة منه 100,000 ل.س، والقيمة الدفترية للالتزامات التي تعهدت بها الشركة نيابة عنه 30,000 ل.س، وذلك سداداً لكامل حصته. إن الفرق بين صافي الأصول والحصة يعالج:", "options": ["يقوم الشريك سعيد بسداد الفرق وقدره 20,000 ل.س نقداً", "يعالج الفرق وقدره 20,000 ل.س كشهرة محل", "يعالج الفرق وقدره 20,000 ل.س كاحتياطي رأسمالي", "كل ما سبق غير صحيح"], "answerIndex": 2, "explanation": "صافي الأصول = 100,000 − 30,000 = 70,000 > الحصة 50,000 بفرق 20,000. وبما إنو سداد لكامل الحصة، الفرق بيعالج كاحتياطي رأسمالي (شهرة سالبة).", "ref": {"url": "chapters/chapter-2-lesson.html#tradebalance", "label": "تقديم ميزانية محل تجاري"}},
-  {book:8, "origin": "bank", "type": "mcq", "question": "حصة الشريك ب في رأس مال شركة تضامن 90,000 ل.س، ومجموع قيم الأصول المُعاد تقديرها التي قدمها 200,000 ل.س، والتزاماته للغير 130,000 ل.س لم تتعهد الشركة منها إلا بـ 120,000 ل.س، وذلك وفاءً لحصته. الفرق بين صافي الأصول والحصة يعالج:", "options": ["يعالج الفرق وقدره 10,000 ل.س كاحتياطي رأسمالي", "يسدد الشريك الفرق وقدره 10,000 ل.س نقداً", "يعالج الفرق وقدره 10,000 ل.س كشهرة محل", "كل ما سبق غير صحيح"], "answerIndex": 1, "explanation": "صافي الأصول = 200,000 − 120,000 (اللي تعهدت فيها الشركة بس) = 80,000 < الحصة 90,000. ومع إعادة التقدير، الشريك بيسدد الفرق 10,000 نقداً.", "ref": {"url": "chapters/chapter-2-lesson.html#tradebalance", "label": "تقديم ميزانية محل تجاري"}},
-  {book:9, "origin": "bank", "type": "mcq", "question": "القيمة الدفترية للأصول التي قدمها الشريك أ لشركة تضامن 40,000 ل.س، والقيمة الدفترية للالتزامات التي تعهدت بها الشركة نيابة عنه 5,000 ل.س، والحصة المتفق عليها 25,000 ل.س. الفرق بين صافي الأصول والحصة يعالج:", "options": ["يعالج الفرق وقدره 10,000 ل.س كشهرة محل", "يقوم الشريك أ بسحب الفرق وقدره 10,000 ل.س نقداً", "يقوم الشريك أ بسداد الفرق وقدره 10,000 ل.س نقداً", "كل ما سبق غير صحيح"], "answerIndex": 1, "explanation": "صافي الأصول = 40,000 − 5,000 = 35,000 > الحصة 25,000 بفرق 10,000، فالشريك بيسحب الفرق نقداً (من الخيارات المتاحة).", "ref": {"url": "chapters/chapter-2-lesson.html#tradebalance", "label": "تقديم ميزانية محل تجاري"}},
-  {book:10, "origin": "bank", "type": "mcq", "question": "حصة الشريك عماد في رأس مال شركة تضامن 1,400,000 ل.س، والقيمة الدفترية للأصول المقدمة منه 1,600,000 ل.س، والقيمة الدفترية للالتزامات التي تعهدت بها الشركة نيابة عنه 300,000 ل.س، وذلك سداداً لكامل حصته. إن الفرق بين صافي الأصول والحصة يعالج:", "options": ["يقوم الشريك عماد بسحب الفرق وقدره 100,000 ل.س نقداً", "يعالج الفرق وقدره 100,000 ل.س كاحتياطي رأسمالي", "يعالج الفرق وقدره 100,000 ل.س كشهرة محل", "كل ما سبق غير صحيح"], "answerIndex": 2, "explanation": "صافي الأصول = 1,600,000 − 300,000 = 1,300,000 < الحصة 1,400,000. وبما إنو بالقيم الدفترية وسداد لكامل الحصة، الفرق 100,000 بيعالج كشهرة محل (موجبة).", "ref": {"url": "chapters/chapter-2-lesson.html#tradebalance", "label": "تقديم ميزانية محل تجاري"}}
+  {book:1, "origin": "bank", "type": "tf", "question": "يتكون رأس مال شركة التضامن من مجموع قيم الحصص التي يقدمها الشركاء سواء في صورة نقدية أو عينية.", "answer": true, "explanation": "صح.", "ref": {"url": "chapters/chapter-2-lesson.html#capital", "page": 29, "label": "رأس مال شركة التضامن"}},
+  {book:2, "origin": "bank", "type": "tf", "question": "عندما يقدم الشريك حصته في رأس مال الشركة في صورة نقدية يُجعل حساب الصندوق أو المصرف دائناً وحساب رأس مال الشركة مديناً.", "answer": false, "explanation": "خطأ: العكس — الصندوق/المصرف مدين ورأس مال الشريك دائن.", "ref": {"url": "chapters/chapter-2-lesson.html#cash", "page": 27, "label": "السداد النقدي"}},
+  {book:3, "origin": "bank", "type": "tf", "question": "عندما يسدد الشريك حصته في رأس مال الشركة من خلال تقديم أصول فإنها دوماً تُؤخذ بالقيمة الدفترية.", "answer": false, "explanation": "خطأ: حسب الاتفاق — يا بالقيمة الدفترية يا بعد إعادة التقدير.", "ref": {"url": "chapters/chapter-2-lesson.html#inkind", "page": 43, "label": "السداد العيني"}},
+  {book:4, "origin": "bank", "type": "tf", "question": "عندما يسدد الشريك حصته بتقديم أصول والتزامات منشأته الفردية بالقيمة الدفترية، وكان صافي الأصول المقدمة أكبر من حصته، إما أن تسدد الشركة الفرق نقداً للشريك أو يعالج الفرق كاحتياطي رأسمالي.", "answer": true, "explanation": "صح.", "ref": {"url": "chapters/chapter-2-lesson.html#tradebalance", "page": 40, "label": "تقديم ميزانية محل تجاري"}},
+  {book:5, "origin": "bank", "type": "tf", "question": "عندما يسدد الشريك حصته بتقديم أصول والتزامات منشأته الفردية والاتفاق ينص على إعادة تقديرها، وكان صافي الأصول المقدمة أصغر من حصته، يتوجب على الشريك سداد الفرق نقداً للشركة.", "answer": true, "explanation": "صح.", "ref": {"url": "chapters/chapter-2-lesson.html#tradebalance", "page": 40, "label": "تقديم ميزانية محل تجاري"}},
+  {book:6, "origin": "bank", "type": "tf", "question": "عندما يسدد الشريك حصته بتقديم أصول والتزامات منشأته الفردية بالقيمة الدفترية، تنتقل الأصول الثابتة إلى دفاتر شركة التضامن بقيمتها الدفترية مع مجمعات الاهتلاك الخاصة بها.", "answer": false, "explanation": "خطأ حسب المقرر: الأصل الثابت بينتقل بصافي قيمته الدفترية (التكلفة − مجمع الاهتلاك)، وما بينتقل مجمع الاهتلاك لدفاتر الشركة.", "ref": {"url": "chapters/chapter-2-lesson.html#inkind", "page": 40, "label": "السداد العيني"}},
+  {book:7, "origin": "bank", "type": "mcq", "question": "حصة الشريك سعيد في رأس مال شركة تضامن 50,000 ل.س، والقيمة الدفترية للأصول المقدمة منه 100,000 ل.س، والقيمة الدفترية للالتزامات التي تعهدت بها الشركة نيابة عنه 30,000 ل.س، وذلك سداداً لكامل حصته. إن الفرق بين صافي الأصول والحصة يعالج:", "options": ["يقوم الشريك سعيد بسداد الفرق وقدره 20,000 ل.س نقداً", "يعالج الفرق وقدره 20,000 ل.س كشهرة محل", "يعالج الفرق وقدره 20,000 ل.س كاحتياطي رأسمالي", "كل ما سبق غير صحيح"], "answerIndex": 2, "explanation": "صافي الأصول = 100,000 − 30,000 = 70,000 > الحصة 50,000 بفرق 20,000. وبما إنو سداد لكامل الحصة، الفرق بيعالج كاحتياطي رأسمالي (شهرة سالبة).", "ref": {"url": "chapters/chapter-2-lesson.html#tradebalance", "page": 42, "label": "تقديم ميزانية محل تجاري"}},
+  {book:8, "origin": "bank", "type": "mcq", "question": "حصة الشريك ب في رأس مال شركة تضامن 90,000 ل.س، ومجموع قيم الأصول المُعاد تقديرها التي قدمها 200,000 ل.س، والتزاماته للغير 130,000 ل.س لم تتعهد الشركة منها إلا بـ 120,000 ل.س، وذلك وفاءً لحصته. الفرق بين صافي الأصول والحصة يعالج:", "options": ["يعالج الفرق وقدره 10,000 ل.س كاحتياطي رأسمالي", "يسدد الشريك الفرق وقدره 10,000 ل.س نقداً", "يعالج الفرق وقدره 10,000 ل.س كشهرة محل", "كل ما سبق غير صحيح"], "answerIndex": 1, "explanation": "صافي الأصول = 200,000 − 120,000 (اللي تعهدت فيها الشركة بس) = 80,000 < الحصة 90,000. ومع إعادة التقدير، الشريك بيسدد الفرق 10,000 نقداً.", "ref": {"url": "chapters/chapter-2-lesson.html#tradebalance", "page": 43, "label": "تقديم ميزانية محل تجاري"}},
+  {book:9, "origin": "bank", "type": "mcq", "question": "القيمة الدفترية للأصول التي قدمها الشريك أ لشركة تضامن 40,000 ل.س، والقيمة الدفترية للالتزامات التي تعهدت بها الشركة نيابة عنه 5,000 ل.س، والحصة المتفق عليها 25,000 ل.س. الفرق بين صافي الأصول والحصة يعالج:", "options": ["يعالج الفرق وقدره 10,000 ل.س كشهرة محل", "يقوم الشريك أ بسحب الفرق وقدره 10,000 ل.س نقداً", "يقوم الشريك أ بسداد الفرق وقدره 10,000 ل.س نقداً", "كل ما سبق غير صحيح"], "answerIndex": 1, "explanation": "صافي الأصول = 40,000 − 5,000 = 35,000 > الحصة 25,000 بفرق 10,000، فالشريك بيسحب الفرق نقداً (من الخيارات المتاحة).", "ref": {"url": "chapters/chapter-2-lesson.html#tradebalance", "page": 40, "label": "تقديم ميزانية محل تجاري"}},
+  {book:10, "origin": "bank", "type": "mcq", "question": "حصة الشريك عماد في رأس مال شركة تضامن 1,400,000 ل.س، والقيمة الدفترية للأصول المقدمة منه 1,600,000 ل.س، والقيمة الدفترية للالتزامات التي تعهدت بها الشركة نيابة عنه 300,000 ل.س، وذلك سداداً لكامل حصته. إن الفرق بين صافي الأصول والحصة يعالج:", "options": ["يقوم الشريك عماد بسحب الفرق وقدره 100,000 ل.س نقداً", "يعالج الفرق وقدره 100,000 ل.س كاحتياطي رأسمالي", "يعالج الفرق وقدره 100,000 ل.س كشهرة محل", "كل ما سبق غير صحيح"], "answerIndex": 2, "explanation": "صافي الأصول = 1,600,000 − 300,000 = 1,300,000 < الحصة 1,400,000. وبما إنو بالقيم الدفترية وسداد لكامل الحصة، الفرق 100,000 بيعالج كشهرة محل (موجبة).", "ref": {"url": "chapters/chapter-2-lesson.html#tradebalance", "page": 40, "label": "تقديم ميزانية محل تجاري"}}
 ];

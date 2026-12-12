@@ -14,7 +14,7 @@ const CH4_POOL = [
   "answerIndex": 0,
   "explanation": "الجواب: <b>أموال منقولة مادية ومعنوية</b> بيجمعها التاجر ليمارس نشاطه. المتجر مو هو العقار أو المحل بس.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#def",
+   "url": "chapters/chapter-4-lesson.html#def", "page": 106,
    "label": "مفهوم المتجر وطبيعته القانونية"
   }
  },
@@ -25,7 +25,7 @@ const CH4_POOL = [
   "answer": false,
   "explanation": "خطأ — المتجر مجموعة أموال <b>منقولة</b> مادية ومعنوية.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#def",
+   "url": "chapters/chapter-4-lesson.html#def", "page": 106,
    "label": "مفهوم المتجر وطبيعته القانونية"
   }
  },
@@ -42,7 +42,7 @@ const CH4_POOL = [
   "answerIndex": 3,
   "explanation": "الجواب: <b>المتجر</b>. (سؤال من أسئلة الفصل بالمقرر)",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#def",
+   "url": "chapters/chapter-4-lesson.html#def", "page": 106,
    "label": "مفهوم المتجر وطبيعته القانونية"
   }
  },
@@ -53,7 +53,7 @@ const CH4_POOL = [
   "answer": false,
   "explanation": "خطأ — العكس: العناصر <b>المعنوية</b> أكتر أهمية وقيمة (الاسم والشهرة والزبائن). مثال الملخص: قيمة العقار ما بتتعدى 15% من قيمة المتجر، والـ85% الباقية هي الفروغ.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#def",
+   "url": "chapters/chapter-4-lesson.html#def", "page": 106,
    "label": "مفهوم المتجر وطبيعته القانونية"
   }
  },
@@ -64,7 +64,7 @@ const CH4_POOL = [
   "answer": false,
   "explanation": "خطأ — العقار <b>ما بيدخل</b> بعناصر المتجر لأن المتجر مال منقول. (سؤال من أسئلة الفصل بالمقرر)",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#def",
+   "url": "chapters/chapter-4-lesson.html#def", "page": 115,
    "label": "مفهوم المتجر وطبيعته القانونية"
   }
  },
@@ -81,7 +81,7 @@ const CH4_POOL = [
   "answerIndex": 2,
   "explanation": "الجواب: <b>الملكية المعنوية</b>: المتجر <b>مال منقول معنوي</b>. نظرية الذمة المستقلة مرفوضة لأن القانون السوري بياخد بمبدأ وحدة الذمة المالية.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#def",
+   "url": "chapters/chapter-4-lesson.html#def", "page": 110,
    "label": "مفهوم المتجر وطبيعته القانونية"
   }
  },
@@ -92,7 +92,7 @@ const CH4_POOL = [
   "answer": false,
   "explanation": "خطأ — هالنظرية <b>غير مقبولة</b> لأن القانون السوري بياخد بمبدأ <b>وحدة الذمة المالية</b>، والدائنين بيقدروا يستوفوا حقوقهم من كل أموال التاجر.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#def",
+   "url": "chapters/chapter-4-lesson.html#def", "page": 107,
    "label": "مفهوم المتجر وطبيعته القانونية"
   }
  },
@@ -103,7 +103,7 @@ const CH4_POOL = [
   "answer": true,
   "explanation": "صح ✔️ — هالقاعدة خاصة بالمنقولات المادية. وكمان الوصية بكل الأموال المنقولة بتشمل المتاجر.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#def",
+   "url": "chapters/chapter-4-lesson.html#def", "page": 110,
    "label": "مفهوم المتجر وطبيعته القانونية"
   }
  },
@@ -120,7 +120,7 @@ const CH4_POOL = [
   "answerIndex": 0,
   "explanation": "الجواب: <b>البضائع، التجهيزات والعدد الصناعية، الأثاث</b>. الباقي عناصر معنوية، والعقار مو من عناصر المتجر.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#material",
+   "url": "chapters/chapter-4-lesson.html#material", "page": 111,
    "label": "العناصر المادية للمتجر"
   }
  },
@@ -131,7 +131,7 @@ const CH4_POOL = [
   "answer": true,
   "explanation": "صح ✔️ — أو نصف مصنعة. (سؤال من أسئلة الفصل بالمقرر)",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#material",
+   "url": "chapters/chapter-4-lesson.html#material", "page": 111,
    "label": "العناصر المادية للمتجر"
   }
  },
@@ -148,7 +148,7 @@ const CH4_POOL = [
   "answerIndex": 0,
   "explanation": "الجواب: <b>التجهيزات والعدد الصناعية</b>. البضائع بالمقابل <b>معدة للبيع</b>.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#material",
+   "url": "chapters/chapter-4-lesson.html#material", "page": 112,
    "label": "العناصر المادية للمتجر"
   }
  },
@@ -159,7 +159,7 @@ const CH4_POOL = [
   "answer": false,
   "explanation": "خطأ — هي <b>تجهيزات وعدد صناعية</b> لأنها مو معدة للبيع.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#material",
+   "url": "chapters/chapter-4-lesson.html#material", "page": 111,
    "label": "العناصر المادية للمتجر"
   }
  },
@@ -176,7 +176,7 @@ const CH4_POOL = [
   "answerIndex": 0,
   "explanation": "الجواب: هي هالسبعة. الأثاث والبضائع مادية.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#moral",
+   "url": "chapters/chapter-4-lesson.html#moral", "page": 113,
    "label": "العناصر المعنوية: الزبائن، الاسم التجاري، الشعار، الرخص، حق الإيجار"
   }
  },
@@ -187,7 +187,7 @@ const CH4_POOL = [
   "answer": true,
   "explanation": "صح ✔️ — الزبون حر، بس التاجر إله حق يرفع دعوى على الغير اللي بيحوّل زبائنه بوسائل غير مشروعة.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#moral",
+   "url": "chapters/chapter-4-lesson.html#moral", "page": 112,
    "label": "العناصر المعنوية: الزبائن، الاسم التجاري، الشعار، الرخص، حق الإيجار"
   }
  },
@@ -198,7 +198,7 @@ const CH4_POOL = [
   "answer": false,
   "explanation": "خطأ — ما إله حق على زبائنه، بس بيحميه من تحويلهم <b>بوسائل غير مشروعة</b>.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#moral",
+   "url": "chapters/chapter-4-lesson.html#moral", "page": 112,
    "label": "العناصر المعنوية: الزبائن، الاسم التجاري، الشعار، الرخص، حق الإيجار"
   }
  },
@@ -209,7 +209,7 @@ const CH4_POOL = [
   "answer": true,
   "explanation": "صح ✔️ — أما <b>الشعار</b> فبيشير إلى <b>المتجر</b>.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#moral",
+   "url": "chapters/chapter-4-lesson.html#moral", "page": 114,
    "label": "العناصر المعنوية: الزبائن، الاسم التجاري، الشعار، الرخص، حق الإيجار"
   }
  },
@@ -226,7 +226,7 @@ const CH4_POOL = [
   "answerIndex": 2,
   "explanation": "الجواب: <b>الشعار</b>. (سؤال من أسئلة الفصل بالمقرر)",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#moral",
+   "url": "chapters/chapter-4-lesson.html#moral", "page": 113,
    "label": "العناصر المعنوية: الزبائن، الاسم التجاري، الشعار، الرخص، حق الإيجار"
   }
  },
@@ -237,7 +237,7 @@ const CH4_POOL = [
   "answer": true,
   "explanation": "صح ✔️",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#moral",
+   "url": "chapters/chapter-4-lesson.html#moral", "page": 113,
    "label": "العناصر المعنوية: الزبائن، الاسم التجاري، الشعار، الرخص، حق الإيجار"
   }
  },
@@ -254,7 +254,7 @@ const CH4_POOL = [
   "answerIndex": 0,
   "explanation": "الجواب: <b>شعار</b> — ممكن الشعار يكون اسم شخص (صالون سعيد) أو تسمية مبتكرة (مسبح العندليب) أو رسم (رسم طيارة لمطعم الطيارة).",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#moral",
+   "url": "chapters/chapter-4-lesson.html#moral", "page": 113,
    "label": "العناصر المعنوية: الزبائن، الاسم التجاري، الشعار، الرخص، حق الإيجار"
   }
  },
@@ -271,7 +271,7 @@ const CH4_POOL = [
   "answerIndex": 0,
   "explanation": "الجواب: <b>دعوى المنافسة غير المشروعة</b> — بتضمن حقوق صاحب أسبقية الاستعمال، حتى لو ما ثبت الضرر.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#moral",
+   "url": "chapters/chapter-4-lesson.html#moral", "page": 114,
    "label": "العناصر المعنوية: الزبائن، الاسم التجاري، الشعار، الرخص، حق الإيجار"
   }
  },
@@ -282,7 +282,7 @@ const CH4_POOL = [
   "answer": false,
   "explanation": "خطأ — القانون ألزم التاجر <b>بالعنوان التجاري</b>، أما الشعار <b>اختياري</b>.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#moral",
+   "url": "chapters/chapter-4-lesson.html#moral", "page": 114,
    "label": "العناصر المعنوية: الزبائن، الاسم التجاري، الشعار، الرخص، حق الإيجار"
   }
  },
@@ -293,7 +293,7 @@ const CH4_POOL = [
   "answer": true,
   "explanation": "صح ✔️ — الاسم أو العنوان التجاري ما بينتقل إلا باتفاق صريح أو ضمني مسجل بسجل التجارة.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#moral",
+   "url": "chapters/chapter-4-lesson.html#moral", "page": 114,
    "label": "العناصر المعنوية: الزبائن، الاسم التجاري، الشعار، الرخص، حق الإيجار"
   }
  },
@@ -310,7 +310,7 @@ const CH4_POOL = [
   "answerIndex": 0,
   "explanation": "الجواب: <b>الاسم التجاري</b> — بخلاف الاسم المدني، بيدخل بتكوين المتجر وبيجوز التصرف فيه، بس تبعاً للمتجر مو بشكل مستقل.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#moral",
+   "url": "chapters/chapter-4-lesson.html#moral", "page": 113,
    "label": "العناصر المعنوية: الزبائن، الاسم التجاري، الشعار، الرخص، حق الإيجار"
   }
  },
@@ -327,7 +327,7 @@ const CH4_POOL = [
   "answerIndex": 0,
   "explanation": "الجواب: <b>حق المستأجر</b>. إذا التاجر مالك للعقار ← ما في شي اسمه حق إيجار.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#moral",
+   "url": "chapters/chapter-4-lesson.html#moral", "page": 115,
    "label": "العناصر المعنوية: الزبائن، الاسم التجاري، الشعار، الرخص، حق الإيجار"
   }
  },
@@ -338,7 +338,7 @@ const CH4_POOL = [
   "answer": false,
   "explanation": "خطأ — حق الإيجار بيظهر بس لما يكون <b>مستأجر</b>. المالك ما عنده حق إيجار.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#moral",
+   "url": "chapters/chapter-4-lesson.html#moral", "page": 115,
    "label": "العناصر المعنوية: الزبائن، الاسم التجاري، الشعار، الرخص، حق الإيجار"
   }
  },
@@ -355,7 +355,7 @@ const CH4_POOL = [
   "answerIndex": 0,
   "explanation": "الجواب: <b>تصاريح إدارية</b> — متل رخصة فتح مقهى أو محطة وقود.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#moral",
+   "url": "chapters/chapter-4-lesson.html#moral", "page": 115,
    "label": "العناصر المعنوية: الزبائن، الاسم التجاري، الشعار، الرخص، حق الإيجار"
   }
  },
@@ -372,7 +372,7 @@ const CH4_POOL = [
   "answerIndex": 3,
   "explanation": "الجواب: <b>جميع ما سبق</b>.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#ip",
+   "url": "chapters/chapter-4-lesson.html#ip", "page": 116,
    "label": "حقوق الملكية التجارية والصناعية وبراءات الاختراع"
   }
  },
@@ -383,7 +383,7 @@ const CH4_POOL = [
   "answer": true,
   "explanation": "صح ✔️ — ممكن تكون اسم، رمز، حروف، رسوم، أختام، ألوان، أو شكل المنتج.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#ip",
+   "url": "chapters/chapter-4-lesson.html#ip", "page": 118,
    "label": "حقوق الملكية التجارية والصناعية وبراءات الاختراع"
   }
  },
@@ -400,7 +400,7 @@ const CH4_POOL = [
   "answerIndex": 0,
   "explanation": "الجواب: <b>اسم أو إشارة أو رمز</b> (وكمان حروف، رسوم، أختام، ألوان...) بشرط تكون مرئية.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#ip",
+   "url": "chapters/chapter-4-lesson.html#ip", "page": 116,
    "label": "حقوق الملكية التجارية والصناعية وبراءات الاختراع"
   }
  },
@@ -417,7 +417,7 @@ const CH4_POOL = [
   "answerIndex": 0,
   "explanation": "الجواب: <b>المؤشرات الجغرافية</b> — متل الحرير الهندي، الشاي السيلاني، السيجار الكوبي.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#ip",
+   "url": "chapters/chapter-4-lesson.html#ip", "page": 117,
    "label": "حقوق الملكية التجارية والصناعية وبراءات الاختراع"
   }
  },
@@ -428,7 +428,7 @@ const CH4_POOL = [
   "answer": true,
   "explanation": "صح ✔️ — أما <b>النموذج الصناعي</b> فهو الشكل الخارجي لأي مجسم.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#ip",
+   "url": "chapters/chapter-4-lesson.html#ip", "page": 118,
    "label": "حقوق الملكية التجارية والصناعية وبراءات الاختراع"
   }
  },
@@ -445,7 +445,7 @@ const CH4_POOL = [
   "answerIndex": 0,
   "explanation": "الجواب: <b>النموذج الصناعي</b>. الرسم = ترتيب خطوط وألوان على المنتج.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#ip",
+   "url": "chapters/chapter-4-lesson.html#ip", "page": 118,
    "label": "حقوق الملكية التجارية والصناعية وبراءات الاختراع"
   }
  },
@@ -462,7 +462,7 @@ const CH4_POOL = [
   "answerIndex": 0,
   "explanation": "الجواب: <b>الرسوم والنماذج الصناعية</b>.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#ip",
+   "url": "chapters/chapter-4-lesson.html#ip", "page": 118,
    "label": "حقوق الملكية التجارية والصناعية وبراءات الاختراع"
   }
  },
@@ -473,7 +473,7 @@ const CH4_POOL = [
   "answer": true,
   "explanation": "صح ✔️",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#ip",
+   "url": "chapters/chapter-4-lesson.html#ip", "page": 116,
    "label": "حقوق الملكية التجارية والصناعية وبراءات الاختراع"
   }
  },
@@ -484,7 +484,7 @@ const CH4_POOL = [
   "answer": true,
   "explanation": "صح ✔️",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#ip",
+   "url": "chapters/chapter-4-lesson.html#ip", "page": 119,
    "label": "حقوق الملكية التجارية والصناعية وبراءات الاختراع"
   }
  },
@@ -501,7 +501,7 @@ const CH4_POOL = [
   "answerIndex": 0,
   "explanation": "الجواب: <b>براءات الاختراع</b>.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#ip",
+   "url": "chapters/chapter-4-lesson.html#ip", "page": 119,
    "label": "حقوق الملكية التجارية والصناعية وبراءات الاختراع"
   }
  }

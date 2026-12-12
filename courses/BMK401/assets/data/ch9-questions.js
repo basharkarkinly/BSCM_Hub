@@ -14,7 +14,7 @@ const CH9_POOL = [
   "answerIndex": 0,
   "explanation": "الترتيب حسب المقرر: توليد، غربلة، مفهوم، استراتيجية، تحليل أعمال، تطوير منتج، اختبار تسويقي، تقديم تجاري.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#npd",
+   "url": "chapters/chapter-9-lesson.html#npd", "page": 186,
    "label": "مراحل تطوير المنتجات الجديدة"
   }
  },
@@ -31,7 +31,7 @@ const CH9_POOL = [
   "answerIndex": 3,
   "explanation": "كلها مصادر أفكار حسب المقرر.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#ideas",
+   "url": "chapters/chapter-9-lesson.html#ideas", "page": 187,
    "label": "توليد الأفكار وغربلتها"
   }
  },
@@ -47,7 +47,7 @@ const CH9_POOL = [
   "answerIndex": 1,
   "explanation": "غربلة الأفكار Idea screening.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#ideas",
+   "url": "chapters/chapter-9-lesson.html#ideas", "page": 189,
    "label": "توليد الأفكار وغربلتها"
   }
  },
@@ -63,7 +63,7 @@ const CH9_POOL = [
   "answerIndex": 0,
   "explanation": "مفهوم المنتج Product concept.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#concept",
+   "url": "chapters/chapter-9-lesson.html#concept", "page": 189,
    "label": "تطوير واختبار المفهوم والاستراتيجية التسويقية"
   }
  },
@@ -80,7 +80,7 @@ const CH9_POOL = [
   "answerIndex": 3,
   "explanation": "اختبار المفهوم Concept testing.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#concept",
+   "url": "chapters/chapter-9-lesson.html#concept", "page": 190,
    "label": "تطوير واختبار المفهوم والاستراتيجية التسويقية"
   }
  },
@@ -97,7 +97,7 @@ const CH9_POOL = [
   "answerIndex": 0,
   "explanation": "اختبار ألفا Alpha testing.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#development",
+   "url": "chapters/chapter-9-lesson.html#development", "page": 191,
    "label": "تحليل الأعمال وتطوير المنتج"
   }
  },
@@ -114,7 +114,7 @@ const CH9_POOL = [
   "answerIndex": 0,
   "explanation": "اختبار ألفا.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#development",
+   "url": "chapters/chapter-9-lesson.html#development", "page": 191,
    "label": "تحليل الأعمال وتطوير المنتج"
   }
  },
@@ -131,7 +131,7 @@ const CH9_POOL = [
   "answerIndex": 1,
   "explanation": "اختبار بيتا Beta testing.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#development",
+   "url": "chapters/chapter-9-lesson.html#development", "page": 191,
    "label": "تحليل الأعمال وتطوير المنتج"
   }
  },
@@ -148,7 +148,7 @@ const CH9_POOL = [
   "answerIndex": 0,
   "explanation": "اختبارات الأسواق المضبوطة Controlled test markets.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#test",
+   "url": "chapters/chapter-9-lesson.html#test", "page": 193,
    "label": "الاختبار التسويقي والتقديم التجاري"
   }
  },
@@ -165,7 +165,7 @@ const CH9_POOL = [
   "answerIndex": 1,
   "explanation": "اختبار محاكاة الأسواق Simulated test markets.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#test",
+   "url": "chapters/chapter-9-lesson.html#test", "page": 193,
    "label": "الاختبار التسويقي والتقديم التجاري"
   }
  },
@@ -182,7 +182,7 @@ const CH9_POOL = [
   "answerIndex": 3,
   "explanation": "الأقسام الثلاثة هي الخيارات الأولى، أما تحليل المنافسين فليس منها.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#concept",
+   "url": "chapters/chapter-9-lesson.html#concept", "page": 190,
    "label": "تطوير واختبار المفهوم والاستراتيجية التسويقية"
   }
  },
@@ -199,7 +199,7 @@ const CH9_POOL = [
   "answerIndex": 1,
   "explanation": "تحليل الأعمال Business analysis.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#development",
+   "url": "chapters/chapter-9-lesson.html#development", "page": 191,
    "label": "تحليل الأعمال وتطوير المنتج"
   }
  },
@@ -216,7 +216,7 @@ const CH9_POOL = [
   "answerIndex": 2,
   "explanation": "تطوير المنتج Product development.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#development",
+   "url": "chapters/chapter-9-lesson.html#development", "page": 191,
    "label": "تحليل الأعمال وتطوير المنتج"
   }
  },
@@ -233,7 +233,7 @@ const CH9_POOL = [
   "answerIndex": 0,
   "explanation": "التقديم ← النمو ← النضج ← الانحدار.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#plc",
+   "url": "chapters/chapter-9-lesson.html#plc", "page": 193,
    "label": "دورة حياة المنتج ومرحلة التقديم"
   }
  },
@@ -249,7 +249,7 @@ const CH9_POOL = [
   "answerIndex": 0,
   "explanation": "مرحلة تقديم المنتج Introduction.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#plc",
+   "url": "chapters/chapter-9-lesson.html#plc", "page": 194,
    "label": "دورة حياة المنتج ومرحلة التقديم"
   }
  },
@@ -266,7 +266,7 @@ const CH9_POOL = [
   "answerIndex": 3,
   "explanation": "الإعلان والعلاقات العامة والدعاية.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#plc",
+   "url": "chapters/chapter-9-lesson.html#plc", "page": 195,
    "label": "دورة حياة المنتج ومرحلة التقديم"
   }
  },
@@ -278,7 +278,7 @@ const CH9_POOL = [
   "answerIndex": 0,
   "explanation": "التجريب بيتشجّع بأدوات البيع والعروض السعرية. الإعلان والعلاقات العامة لزيادة الوعي (هدف تاني)، والإنفاق على الترويج بمرحلة التقديم بيكون بذروته مو منخفض.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#plc",
+   "url": "chapters/chapter-9-lesson.html#plc", "page": 195,
    "label": "دورة حياة المنتج ومرحلة التقديم"
   }
  },
@@ -295,7 +295,7 @@ const CH9_POOL = [
   "answerIndex": 3,
   "explanation": "كلها من أهداف مرحلة التقديم.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#plc",
+   "url": "chapters/chapter-9-lesson.html#plc", "page": 195,
    "label": "دورة حياة المنتج ومرحلة التقديم"
   }
  },
@@ -312,7 +312,7 @@ const CH9_POOL = [
   "answerIndex": 0,
   "explanation": "القشط السريع.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#intro-strategies",
+   "url": "chapters/chapter-9-lesson.html#intro-strategies", "page": 196,
    "label": "استراتيجيات مرحلة التقديم"
   }
  },
@@ -329,7 +329,7 @@ const CH9_POOL = [
   "answerIndex": 1,
   "explanation": "التغلغل السريع.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#intro-strategies",
+   "url": "chapters/chapter-9-lesson.html#intro-strategies", "page": 196,
    "label": "استراتيجيات مرحلة التقديم"
   }
  },
@@ -346,7 +346,7 @@ const CH9_POOL = [
   "answerIndex": 3,
   "explanation": "التغلغل المتدرج.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#intro-strategies",
+   "url": "chapters/chapter-9-lesson.html#intro-strategies", "page": 196,
    "label": "استراتيجيات مرحلة التقديم"
   }
  },
@@ -363,7 +363,7 @@ const CH9_POOL = [
   "answerIndex": 2,
   "explanation": "القشط المتدرج.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#intro-strategies",
+   "url": "chapters/chapter-9-lesson.html#intro-strategies", "page": 196,
    "label": "استراتيجيات مرحلة التقديم"
   }
  },
@@ -380,7 +380,7 @@ const CH9_POOL = [
   "answerIndex": 2,
   "explanation": "مرحلة النضج Maturity.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#maturity",
+   "url": "chapters/chapter-9-lesson.html#maturity", "page": 198,
    "label": "مرحلة النضج"
   }
  },
@@ -397,7 +397,7 @@ const CH9_POOL = [
   "answerIndex": 3,
   "explanation": "الأنواع الثلاثة حسب المقرر.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#maturity",
+   "url": "chapters/chapter-9-lesson.html#maturity", "page": 199,
    "label": "مرحلة النضج"
   }
  },
@@ -414,7 +414,7 @@ const CH9_POOL = [
   "answerIndex": 0,
   "explanation": "مرحلة النمو Growth.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#growth",
+   "url": "chapters/chapter-9-lesson.html#growth", "page": 196,
    "label": "مرحلة النمو"
   }
  },
@@ -431,7 +431,7 @@ const CH9_POOL = [
   "answerIndex": 3,
   "explanation": "مرحلة الانحدار Decline.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#decline",
+   "url": "chapters/chapter-9-lesson.html#decline", "page": 201,
    "label": "مرحلة الانحدار"
   }
  },
@@ -447,7 +447,7 @@ const CH9_POOL = [
   "answerIndex": 2,
   "explanation": "من أسئلة المقرر: مرحلة النضج، وهي عادة أطول من المرحلة السابقة.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#qn-9-26",
+   "url": "chapters/chapter-9-lesson.html#qn-9-26", "page": 199,
    "label": "مرحلة النضج"
   }
  },
@@ -464,7 +464,7 @@ const CH9_POOL = [
   "answerIndex": 0,
   "explanation": "الابتكار العكسي Reverse innovation.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#ideas",
+   "url": "chapters/chapter-9-lesson.html#ideas", "page": 187,
    "label": "توليد الأفكار وغربلتها"
   }
  },
@@ -475,7 +475,7 @@ const CH9_POOL = [
   "answer": false,
   "explanation": "خطأ — لا يوجد قبول أو رفض مباشر، ويتم التصويت على الأفكار في نهاية الجلسة فقط.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#ideas",
+   "url": "chapters/chapter-9-lesson.html#ideas", "page": 188,
    "label": "توليد الأفكار وغربلتها"
   }
  },
@@ -486,7 +486,7 @@ const CH9_POOL = [
   "answer": true,
   "explanation": "صح — مثل تطبيق الدفع الذي أطلقته Starbucks سريعاً.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#test",
+   "url": "chapters/chapter-9-lesson.html#test", "page": 192,
    "label": "الاختبار التسويقي والتقديم التجاري"
   }
  },
@@ -497,7 +497,7 @@ const CH9_POOL = [
   "answer": false,
   "explanation": "خطأ — تميل الأسعار للارتفاع بسبب تزايد التكاليف وأهمية الاستثمار في الترويج.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#plc",
+   "url": "chapters/chapter-9-lesson.html#plc", "page": 194,
    "label": "دورة حياة المنتج ومرحلة التقديم"
   }
  },
@@ -508,7 +508,7 @@ const CH9_POOL = [
   "answer": true,
   "explanation": "صح حسب المقرر.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#growth",
+   "url": "chapters/chapter-9-lesson.html#growth", "page": 198,
    "label": "مرحلة النمو"
   }
  },
@@ -525,7 +525,7 @@ const CH9_POOL = [
   "answerIndex": 0,
   "explanation": "لذلك تزيد المبيعات بزيادة المستخدمين أو معدل الاستخدام.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#maturity",
+   "url": "chapters/chapter-9-lesson.html#maturity", "page": 199,
    "label": "مرحلة النضج"
   }
  },
@@ -542,7 +542,7 @@ const CH9_POOL = [
   "answerIndex": 0,
   "explanation": "من استراتيجيات تغيير وتطوير المنتج في مرحلة النضج.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#maturity",
+   "url": "chapters/chapter-9-lesson.html#maturity", "page": 200,
    "label": "مرحلة النضج"
   }
  },
@@ -559,7 +559,7 @@ const CH9_POOL = [
   "answerIndex": 0,
   "explanation": "الحصاد — أحد الخيارات الخمسة في الانحدار.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#decline",
+   "url": "chapters/chapter-9-lesson.html#decline", "page": 203,
    "label": "مرحلة الانحدار"
   }
  }

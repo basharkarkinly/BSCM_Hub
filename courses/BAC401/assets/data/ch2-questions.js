@@ -47,7 +47,7 @@ const CH2_POOL = [
   "answerIndex": 1,
   "explanation": "الإيراد بيزيد حقوق الملكية متل رأس المال ← <b>بيزيد بالدائن</b> ورصيدو الطبيعي دائن.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#rules",
+   "url": "chapters/chapter-2-lesson.html#rules", "page": 96,
    "label": "قواعد المدين والدائن"
   }
  },
@@ -64,7 +64,7 @@ const CH2_POOL = [
   "answerIndex": 3,
   "explanation": "«أمم»: <b>أ</b>صول، <b>م</b>سحوبات، <b>م</b>صاريف.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#rules",
+   "url": "chapters/chapter-2-lesson.html#rules", "page": 105,
    "label": "قواعد المدين والدائن"
   }
  },
@@ -81,7 +81,7 @@ const CH2_POOL = [
   "answerIndex": 1,
   "explanation": "خطوات التسجيل التلاتة: تحليل ← تسجيل باليومية ← ترحيل. <b>ميزان المراجعة</b> بيجي بعدها.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#steps",
+   "url": "chapters/chapter-2-lesson.html#steps", "page": 144,
    "label": "خطوات التسجيل المحاسبي"
   }
  },
@@ -98,7 +98,7 @@ const CH2_POOL = [
   "answerIndex": 3,
   "explanation": "الترحيل = نقل قيود <b>اليومية ← الأستاذ</b> (مو العكس، ومو اختياري).",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#posting",
+   "url": "chapters/chapter-2-lesson.html#posting", "page": 144,
    "label": "الترحيل"
   }
  },
@@ -115,7 +115,7 @@ const CH2_POOL = [
   "answerIndex": 2,
   "explanation": "بس بـ(ج) <b>المدين (1,000) ≠ الدائن (100)</b>. الترحيل مرتين بيزيد الطرفين سوا فبيضل متوازن، و(ب) و(د) قيود صحيحة.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#tb-limits",
+   "url": "chapters/chapter-2-lesson.html#tb-limits", "page": 144,
    "label": "محددات ميزان المراجعة"
   }
  },
@@ -132,7 +132,7 @@ const CH2_POOL = [
   "answerIndex": 0,
   "explanation": "المدين: 5,000 + 40,000 + 10,000 + 15,000 + 61,000 = <b>131,000</b> = الدائن 85,000 + 4,000 + 42,000.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#tb-calc",
+   "url": "chapters/chapter-2-lesson.html#tb-calc", "page": 145,
    "label": "أسئلة الأرقام على ميزان المراجعة"
   }
  },
@@ -149,7 +149,7 @@ const CH2_POOL = [
   "answerIndex": 1,
   "explanation": "85,000 − 40,000 − 10,000 = <b>35,000</b>.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#tb-calc",
+   "url": "chapters/chapter-2-lesson.html#tb-calc", "page": 145,
    "label": "أسئلة الأرقام على ميزان المراجعة"
   }
  },
@@ -166,7 +166,7 @@ const CH2_POOL = [
   "answerIndex": 2,
   "explanation": "النقدية 5,000 + المعدات 61,000 = <b>66,000</b>.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#tb-calc",
+   "url": "chapters/chapter-2-lesson.html#tb-calc", "page": 145,
    "label": "أسئلة الأرقام على ميزان المراجعة"
   }
  },
@@ -183,7 +183,7 @@ const CH2_POOL = [
   "answerIndex": 3,
   "explanation": "بس الرواتب واجبة السداد = <b>4,000</b>.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#tb-calc",
+   "url": "chapters/chapter-2-lesson.html#tb-calc", "page": 145,
    "label": "أسئلة الأرقام على ميزان المراجعة"
   }
  },
@@ -200,7 +200,7 @@ const CH2_POOL = [
   "answerIndex": 0,
   "explanation": "42,000 + 35,000 − 15,000 = <b>62,000</b>.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#tb-calc",
+   "url": "chapters/chapter-2-lesson.html#tb-calc", "page": 145,
    "label": "أسئلة الأرقام على ميزان المراجعة"
   }
  },
@@ -217,7 +217,7 @@ const CH2_POOL = [
   "answerIndex": 1,
   "explanation": "المدين: 20,000 + 35,000 + 5,000 + 3,000 + 3,000 + 25,000 + 5,000 + 11,000 + 2,000 + 2,500 + 1,500 + 500 = <b>113,500</b>. (مجمع الاهتلاك رصيدو <b>دائن</b>.)",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#tb-calc",
+   "url": "chapters/chapter-2-lesson.html#tb-calc", "page": 147,
    "label": "أسئلة الأرقام على ميزان المراجعة"
   }
  },
@@ -234,7 +234,7 @@ const CH2_POOL = [
   "answerIndex": 1,
   "explanation": "المصاريف = 11,000 + 2,000 + 2,500 + 1,500 + 500 = 17,500 ← 50,000 − 17,500 = <b>32,500</b>. (الرسوم المقبوضة مقدماً مو إيراد لسا.)",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#tb-calc",
+   "url": "chapters/chapter-2-lesson.html#tb-calc", "page": 147,
    "label": "أسئلة الأرقام على ميزان المراجعة"
   }
  },
@@ -251,7 +251,7 @@ const CH2_POOL = [
   "answerIndex": 0,
   "explanation": "20,000 + 35,000 + 5,000 + 3,000 + 3,000 + (25,000 − 5,000 مجمع الاهتلاك) = <b>86,000</b>.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#tb-calc",
+   "url": "chapters/chapter-2-lesson.html#tb-calc", "page": 147,
    "label": "أسئلة الأرقام على ميزان المراجعة"
   }
  },
@@ -268,7 +268,7 @@ const CH2_POOL = [
   "answerIndex": 2,
   "explanation": "الدائنون 15,000 + رواتب واجبة السداد 7,000 + رسوم مقبوضة مقدماً 9,000 = <b>31,000</b>.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#tb-calc",
+   "url": "chapters/chapter-2-lesson.html#tb-calc", "page": 147,
    "label": "أسئلة الأرقام على ميزان المراجعة"
   }
  },
@@ -285,7 +285,7 @@ const CH2_POOL = [
   "answerIndex": 3,
   "explanation": "27,500 + 32,500 − 5,000 = <b>55,000</b>. وتحقق: 31,000 + 55,000 = 86,000 ✓",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#tb-calc",
+   "url": "chapters/chapter-2-lesson.html#tb-calc", "page": 147,
    "label": "أسئلة الأرقام على ميزان المراجعة"
   }
  },
@@ -302,7 +302,7 @@ const CH2_POOL = [
   "answerIndex": 2,
   "explanation": "الأستاذ = <b>مجموعة الحسابات</b>. «دفتر القيد الأساسي» هو اليومية.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#ledger",
+   "url": "chapters/chapter-2-lesson.html#ledger", "page": 102,
    "label": "دفتر الأستاذ وخريطة الحسابات"
   }
  },
@@ -319,7 +319,7 @@ const CH2_POOL = [
   "answerIndex": 0,
   "explanation": "100,000 + 16,600 + 30,000 + 20,000 + 70,000 + 50,000 + 240,000 = <b>526,600</b>.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#tb-calc",
+   "url": "chapters/chapter-2-lesson.html#tb-calc", "page": 149,
    "label": "أسئلة الأرقام على ميزان المراجعة"
   }
  },
@@ -336,7 +336,7 @@ const CH2_POOL = [
   "answerIndex": 1,
   "explanation": "الالتزامات = 60,000 + 17,000 + 10,600 = 87,600 ← رأس المال = 526,600 − 87,600 = <b>439,000</b>.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#tb-calc",
+   "url": "chapters/chapter-2-lesson.html#tb-calc", "page": 149,
    "label": "أسئلة الأرقام على ميزان المراجعة"
   }
  },
@@ -353,7 +353,7 @@ const CH2_POOL = [
   "answerIndex": 2,
   "explanation": "قرض 60,000 + دائنون 17,000 + أوراق دفع 10,600 = <b>87,600</b>. (أوراق القبض أصل!)",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#tb-calc",
+   "url": "chapters/chapter-2-lesson.html#tb-calc", "page": 149,
    "label": "أسئلة الأرقام على ميزان المراجعة"
   }
  },
@@ -370,7 +370,7 @@ const CH2_POOL = [
   "answerIndex": 3,
   "explanation": "حقوق الملكية <b>حق المالك</b> مو مورد بيملكو المشروع.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#qn-2-21",
+   "url": "chapters/chapter-2-lesson.html#qn-2-21", "page": 150,
    "label": "قواعد المدين والدائن"
   }
  },
@@ -387,7 +387,7 @@ const CH2_POOL = [
   "answerIndex": 2,
   "explanation": "<b>الضرائب المستحقة</b> دين على المشروع ← التزام. الباقي أصول.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#qn-2-22",
+   "url": "chapters/chapter-2-lesson.html#qn-2-22", "page": 150,
    "label": "قواعد المدين والدائن"
   }
  },
@@ -404,7 +404,7 @@ const CH2_POOL = [
   "answerIndex": 0,
   "explanation": "الأصول = 1,600,000 ← الدائنون = 1,600,000 − 900,000 − 500,000 = <b>200,000</b>.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#tb-calc",
+   "url": "chapters/chapter-2-lesson.html#tb-calc", "page": 151,
    "label": "أسئلة الأرقام على ميزان المراجعة"
   }
  },
@@ -421,7 +421,7 @@ const CH2_POOL = [
   "answerIndex": 1,
   "explanation": "مجموع المدين = 6,840,000. الدائن بدون رأس المال = 50,000 + 10,000 + 10,000 + 10,000 + 20,000 + 8,000 + 200,000 = 308,000 ← رأس المال = <b>6,532,000</b>.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#tb-calc",
+   "url": "chapters/chapter-2-lesson.html#tb-calc", "page": 147,
    "label": "أسئلة الأرقام على ميزان المراجعة"
   }
  },
@@ -438,7 +438,7 @@ const CH2_POOL = [
   "answerIndex": 2,
   "explanation": "أمم: 200,000 + 10,000 + 8,000 + 5,000,000 + 5,000 + 100,000 + 2,000 + 5,000 + 10,000 + 1,500,000 = <b>6,840,000</b>.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#tb-calc",
+   "url": "chapters/chapter-2-lesson.html#tb-calc", "page": 147,
    "label": "أسئلة الأرقام على ميزان المراجعة"
   }
  },
@@ -455,7 +455,7 @@ const CH2_POOL = [
   "answerIndex": 3,
   "explanation": "ميزان المراجعة متوازن ← الدائن = المدين = <b>6,840,000</b>.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#tb-calc",
+   "url": "chapters/chapter-2-lesson.html#tb-calc", "page": 147,
    "label": "أسئلة الأرقام على ميزان المراجعة"
   }
  },
@@ -472,7 +472,7 @@ const CH2_POOL = [
   "answerIndex": 0,
   "explanation": "الأيمن = <b>المدين</b>، والأيسر = الدائن. ومدين/دائن مو يعني زيادة/نقصان.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#account",
+   "url": "chapters/chapter-2-lesson.html#account", "page": 91,
    "label": "الحساب وحرف T"
   }
  },
@@ -489,7 +489,7 @@ const CH2_POOL = [
   "answerIndex": 0,
   "explanation": "الأيسر = <b>الدائن</b>.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#account",
+   "url": "chapters/chapter-2-lesson.html#account", "page": 90,
    "label": "الحساب وحرف T"
   }
  },
@@ -506,7 +506,7 @@ const CH2_POOL = [
   "answerIndex": 0,
   "explanation": "الدائن أكبر ← رصيد <b>دائن</b> = 300,000 − 150,000 = <b>150,000</b>.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#normal-balance",
+   "url": "chapters/chapter-2-lesson.html#normal-balance", "page": 93,
    "label": "الرصيد الطبيعي"
   }
  },
@@ -523,7 +523,7 @@ const CH2_POOL = [
   "answerIndex": 0,
   "explanation": "85,000 − 62,000 = <b>23,000</b>.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#tb-calc",
+   "url": "chapters/chapter-2-lesson.html#tb-calc", "page": 135,
    "label": "أسئلة الأرقام على ميزان المراجعة"
   }
  },
@@ -540,7 +540,7 @@ const CH2_POOL = [
   "answerIndex": 0,
   "explanation": "110,000 − 60,000 = <b>50,000</b>.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#tb-calc",
+   "url": "chapters/chapter-2-lesson.html#tb-calc", "page": 135,
    "label": "أسئلة الأرقام على ميزان المراجعة"
   }
  },
@@ -557,7 +557,7 @@ const CH2_POOL = [
   "answerIndex": 0,
   "explanation": "60,000 = 23,000 + الاستثمارات + 35,000 − 18,000 ← الاستثمارات = <b>20,000</b>.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#tb-calc",
+   "url": "chapters/chapter-2-lesson.html#tb-calc", "page": 135,
    "label": "أسئلة الأرقام على ميزان المراجعة"
   }
  },
@@ -568,7 +568,7 @@ const CH2_POOL = [
   "answer": false,
   "explanation": "خطأ، يعنوا <b>الجانب الأيمن والأيسر</b> من الحساب بس.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#account",
+   "url": "chapters/chapter-2-lesson.html#account", "page": 96,
    "label": "الحساب وحرف T"
   }
  },
@@ -579,7 +579,7 @@ const CH2_POOL = [
   "answer": true,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#account",
+   "url": "chapters/chapter-2-lesson.html#account", "page": 91,
    "label": "الحساب وحرف T"
   }
  },
@@ -590,7 +590,7 @@ const CH2_POOL = [
   "answer": true,
   "explanation": "صح — «أمم».",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#rules",
+   "url": "chapters/chapter-2-lesson.html#rules", "page": 96,
    "label": "قواعد المدين والدائن"
   }
  },
@@ -601,7 +601,7 @@ const CH2_POOL = [
   "answer": false,
   "explanation": "خطأ، المسحوبات بتزيد بـ<b>المدين</b> (أمم).",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#rules",
+   "url": "chapters/chapter-2-lesson.html#rules", "page": 96,
    "label": "قواعد المدين والدائن"
   }
  },
@@ -623,7 +623,7 @@ const CH2_POOL = [
   "answer": true,
   "explanation": "صح، وهاد أساس القيد المزدوج.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#rules",
+   "url": "chapters/chapter-2-lesson.html#rules", "page": 125,
    "label": "قواعد المدين والدائن"
   }
  },
@@ -634,7 +634,7 @@ const CH2_POOL = [
   "answer": true,
   "explanation": "صح، لأن الرصيد الطبيعي للأصل مدين.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#normal-balance",
+   "url": "chapters/chapter-2-lesson.html#normal-balance", "page": 96,
    "label": "الرصيد الطبيعي"
   }
  },
@@ -645,7 +645,7 @@ const CH2_POOL = [
   "answer": true,
   "explanation": "صح، وهو استثناء من الرصيد الطبيعي.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#normal-balance",
+   "url": "chapters/chapter-2-lesson.html#normal-balance", "page": 96,
    "label": "الرصيد الطبيعي"
   }
  },
@@ -656,7 +656,7 @@ const CH2_POOL = [
   "answer": true,
   "explanation": "صح، لأنو أول مكان بتنسجّل فيه العمليات حسب تسلسلها الزمني.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#journal",
+   "url": "chapters/chapter-2-lesson.html#journal", "page": 102,
    "label": "دفتر اليومية"
   }
  },
@@ -667,7 +667,7 @@ const CH2_POOL = [
   "answer": false,
   "explanation": "خطأ، <b>المدين أول</b> (من ح/) وبعدين الدائن (إلى ح/).",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#journal",
+   "url": "chapters/chapter-2-lesson.html#journal", "page": 104,
    "label": "دفتر اليومية"
   }
  },
@@ -678,7 +678,7 @@ const CH2_POOL = [
   "answer": true,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#journal",
+   "url": "chapters/chapter-2-lesson.html#journal", "page": 105,
    "label": "دفتر اليومية"
   }
  },
@@ -689,7 +689,7 @@ const CH2_POOL = [
   "answer": false,
   "explanation": "خطأ، بيضل فاضي وبينكتب فيه رقم الحساب <b>وقت الترحيل</b>.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#posting",
+   "url": "chapters/chapter-2-lesson.html#posting", "page": 109,
    "label": "الترحيل"
   }
  },
@@ -700,7 +700,7 @@ const CH2_POOL = [
   "answer": true,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#posting",
+   "url": "chapters/chapter-2-lesson.html#posting", "page": 109,
    "label": "الترحيل"
   }
  },
@@ -711,7 +711,7 @@ const CH2_POOL = [
   "answer": true,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#ledger",
+   "url": "chapters/chapter-2-lesson.html#ledger", "page": 105,
    "label": "دفتر الأستاذ وخريطة الحسابات"
   }
  },
@@ -722,7 +722,7 @@ const CH2_POOL = [
   "answer": true,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#ledger",
+   "url": "chapters/chapter-2-lesson.html#ledger", "page": 106,
    "label": "دفتر الأستاذ وخريطة الحسابات"
   }
  },
@@ -733,7 +733,7 @@ const CH2_POOL = [
   "answer": true,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#ledger",
+   "url": "chapters/chapter-2-lesson.html#ledger", "page": 112,
    "label": "دفتر الأستاذ وخريطة الحسابات"
   }
  },
@@ -744,7 +744,7 @@ const CH2_POOL = [
   "answer": false,
   "explanation": "خطأ، الميزان ما بيكشف كل الأخطاء (عملية ما انسجلت، ترحيل لحساب غلط، ترحيل مرتين…).",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#tb-limits",
+   "url": "chapters/chapter-2-lesson.html#tb-limits", "page": 126,
    "label": "محددات ميزان المراجعة"
   }
  },
@@ -755,7 +755,7 @@ const CH2_POOL = [
   "answer": true,
   "explanation": "صح، المدين والدائن بيزيدوا سوا.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#tb-limits",
+   "url": "chapters/chapter-2-lesson.html#tb-limits", "page": 126,
    "label": "محددات ميزان المراجعة"
   }
  },
@@ -766,7 +766,7 @@ const CH2_POOL = [
   "answer": true,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#trial-balance",
+   "url": "chapters/chapter-2-lesson.html#trial-balance", "page": 125,
    "label": "ميزان المراجعة"
   }
  },
@@ -777,7 +777,7 @@ const CH2_POOL = [
   "answer": false,
   "explanation": "خطأ، مو عملية مالية؛ منسجّل وقت دفع الرواتب.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#example",
+   "url": "chapters/chapter-2-lesson.html#example", "page": 119,
    "label": "مثال الريادة للدعاية والإعلان"
   }
  },
@@ -788,7 +788,7 @@ const CH2_POOL = [
   "answer": true,
   "explanation": "صح، لأنو التزام لسا ما تحقق.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#example",
+   "url": "chapters/chapter-2-lesson.html#example", "page": 115,
    "label": "مثال الريادة للدعاية والإعلان"
   }
  },
@@ -805,7 +805,7 @@ const CH2_POOL = [
   "answerIndex": 0,
   "explanation": "المصروف بيزيد (مدين) والنقدية بتنقص (دائن).",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#journal",
+   "url": "chapters/chapter-2-lesson.html#journal", "page": 105,
    "label": "دفتر اليومية"
   }
  },
@@ -839,7 +839,7 @@ const CH2_POOL = [
   "answerIndex": 0,
   "explanation": "النقدية بتزيد (مدين) والمدينين بينقصوا (دائن). الإيراد انسجل قبل.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#journal",
+   "url": "chapters/chapter-2-lesson.html#journal", "page": 105,
    "label": "دفتر اليومية"
   }
  },
@@ -856,7 +856,7 @@ const CH2_POOL = [
   "answerIndex": 0,
   "explanation": "الالتزام بينقص (مدين) والنقدية بتنقص (دائن).",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#journal",
+   "url": "chapters/chapter-2-lesson.html#journal", "page": 105,
    "label": "دفتر اليومية"
   }
  },
@@ -873,7 +873,7 @@ const CH2_POOL = [
   "answerIndex": 0,
   "explanation": "أصل (مدينين) مدين، والإيراد دائن.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#journal",
+   "url": "chapters/chapter-2-lesson.html#journal", "page": 106,
    "label": "دفتر اليومية"
   }
  },
@@ -890,7 +890,7 @@ const CH2_POOL = [
   "answerIndex": 0,
   "explanation": "المسحوبات بتزيد بالمدين (أمم).",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#journal",
+   "url": "chapters/chapter-2-lesson.html#journal", "page": 105,
    "label": "دفتر اليومية"
   }
  },
@@ -907,7 +907,7 @@ const CH2_POOL = [
   "answerIndex": 0,
   "explanation": "فيه 3 حسابات (السيارات، النقدية، الدائنون) ← <b>مركّب</b>.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#journal",
+   "url": "chapters/chapter-2-lesson.html#journal", "page": 105,
    "label": "دفتر اليومية"
   }
  },
@@ -924,7 +924,7 @@ const CH2_POOL = [
   "answerIndex": 0,
   "explanation": "الباقي بالدين = 140,000 − 80,000 = <b>60,000</b>.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#journal",
+   "url": "chapters/chapter-2-lesson.html#journal", "page": 105,
    "label": "دفتر اليومية"
   }
  },
@@ -941,7 +941,7 @@ const CH2_POOL = [
   "answerIndex": 0,
   "explanation": "الإيراد بيزيد بالدائن. الباقي «أمم».",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#normal-balance",
+   "url": "chapters/chapter-2-lesson.html#normal-balance", "page": 96,
    "label": "الرصيد الطبيعي"
   }
  },
@@ -958,7 +958,7 @@ const CH2_POOL = [
   "answerIndex": 0,
   "explanation": "<b>ميزان المراجعة</b>.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#trial-balance",
+   "url": "chapters/chapter-2-lesson.html#trial-balance", "page": 125,
    "label": "ميزان المراجعة"
   }
  },
@@ -975,7 +975,7 @@ const CH2_POOL = [
   "answerIndex": 0,
   "explanation": "18,300 − 10,250 = <b>8,050</b>، والمدين أكبر ← رصيد مدين.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#balancing",
+   "url": "chapters/chapter-2-lesson.html#balancing", "page": 109,
    "label": "الترصيد"
   }
  },
@@ -989,7 +989,7 @@ const CH2_POOL = [
   ],
   "explanation": "<b>الترحيل</b>.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#posting",
+   "url": "chapters/chapter-2-lesson.html#posting", "page": 102,
    "label": "الترحيل"
   }
  },
@@ -1004,7 +1004,7 @@ const CH2_POOL = [
   ],
   "explanation": "القيد <b>المركّب</b>.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#journal",
+   "url": "chapters/chapter-2-lesson.html#journal", "page": 105,
    "label": "دفتر اليومية"
   }
  }

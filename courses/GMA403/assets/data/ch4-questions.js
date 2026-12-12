@@ -15,7 +15,7 @@ const CH4_POOL = [
   "answerIndex": 2,
   "explanation": "<b>✅ الجواب الصحيح: \\(q=1+t\\)</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step\">كل دفعة بتتضاعف كل سنة بـ\\((1+t)\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(A,\\ A(1+t),\\ A(1+t)^2,\\dots\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(q=1+t\\)</div></div>",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#annuity",
+   "url": "chapters/chapter-4-lesson.html#annuity", "page": 112,
    "label": "القيمة المستقبلية والحالية لجملة دفعات"
   }
  },
@@ -32,7 +32,7 @@ const CH4_POOL = [
   "answerIndex": 4,
   "explanation": "<b>✅ الجواب الصحيح: غير ذلك</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step m\">\\(K_n=K(1+t)^n\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(10000(1.1)^2\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(=12100\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step\">مو بالخيارات</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step\">غير ذلك</div></div><b>❌ انتبه:</b> 12000 هي الفائدة <b>البسيطة</b>. (بملف الدورات مظلل 21000 وهو غلط حسابياً؛ بأسئلة المقرر نفس السؤال وجوابه 12100.)",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#interest",
+   "url": "chapters/chapter-4-lesson.html#interest", "page": 130,
    "label": "الفائدة البسيطة والمركبة"
   }
  },
@@ -43,7 +43,7 @@ const CH4_POOL = [
   "answer": false,
   "explanation": "<b>✅ الجواب الصحيح: خطأ</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step\">أساس سالب \\(q\\lt0\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step\">كل حد أصغر من اللي قبله</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step\"><b>متناقصة</b></div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step\">مثال \\(q=-3\\): \\(5,2,-1,-4\\)</div></div><b>❌ انتبه:</b> بملف الدورات مظلل «صح»، بس حسب المقرر: الحسابية متناقصة إذا أساسها سالب مهما كانت قيمته.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#arith",
+   "url": "chapters/chapter-4-lesson.html#arith", "page": 108,
    "label": "المتتالية الحسابية"
   }
  },
@@ -60,7 +60,7 @@ const CH4_POOL = [
   "answerIndex": 0,
   "explanation": "<b>✅ الجواب الصحيح: \\(q=\\frac1{1+t}\\)</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step\">منحسم كل دفعة لليوم</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(\\frac A{1+t},\\ \\frac A{(1+t)^2},\\dots\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(q=\\frac1{1+t}\\)</div></div><b>❌ انتبه:</b> \\(1+t\\) هو أساس القيمة <b>المستقبلية</b>.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#annuity",
+   "url": "chapters/chapter-4-lesson.html#annuity", "page": 112,
    "label": "القيمة المستقبلية والحالية لجملة دفعات"
   }
  },
@@ -78,7 +78,7 @@ const CH4_POOL = [
   "answerIndex": 2,
   "explanation": "<b>✅ الجواب الصحيح: \\(U_{n+1}=\\frac13U_n\\)</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step m\">\\(\\frac{27}{81}=\\frac9{27}=\\frac13\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step\">هندسية أساسها \\(\\frac13\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(U_{n+1}=\\frac13U_n\\)</div></div><b>❌ انتبه:</b> إذا قريتها بالعكس \\(3,9,27,81\\) بيصير الأساس 3.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#geo",
+   "url": "chapters/chapter-4-lesson.html#geo", "page": 112,
    "label": "المتتالية الهندسية"
   }
  },
@@ -88,7 +88,7 @@ const CH4_POOL = [
   "answer": true,
   "explanation": "<b>✅ الجواب الصحيح: صح</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step m\">\\(U_{n+1}-U_n=q\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step\">هاد تعريف الحسابية</div></div>",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#arith",
+   "url": "chapters/chapter-4-lesson.html#arith", "page": 108,
    "label": "المتتالية الحسابية"
   }
  },
@@ -98,7 +98,7 @@ const CH4_POOL = [
   "answer": false,
   "explanation": "<b>✅ الجواب الصحيح: خطأ</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step m\">\\(-9-(-6)=-3\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step\">الأساس \\(-3\\)</div></div>",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#arith",
+   "url": "chapters/chapter-4-lesson.html#arith", "page": 108,
    "label": "المتتالية الحسابية"
   }
  },
@@ -108,7 +108,7 @@ const CH4_POOL = [
   "answer": false,
   "explanation": "<b>✅ الجواب الصحيح: خطأ</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step m\">\\(0\\lt q\\lt1\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step\">متناقصة</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step\">مثال: \\(1,\\frac12,\\frac14\\)</div></div>",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#geo",
+   "url": "chapters/chapter-4-lesson.html#geo", "page": 110,
    "label": "المتتالية الهندسية"
   }
  },
@@ -118,7 +118,7 @@ const CH4_POOL = [
   "answer": false,
   "explanation": "<b>✅ الجواب الصحيح: خطأ</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step m\">\\(\\frac{1/8}{1/4}=\\frac12\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(q=\\frac12\\)</div></div>",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#geo",
+   "url": "chapters/chapter-4-lesson.html#geo", "page": 110,
    "label": "المتتالية الهندسية"
   }
  },
@@ -128,7 +128,7 @@ const CH4_POOL = [
   "answer": true,
   "explanation": "<b>✅ الجواب الصحيح: صح</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step m\">\\(\\sqrt n\\to\\infty\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(\\frac1{\\sqrt n}\\to0\\)</div></div>",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#geo",
+   "url": "chapters/chapter-4-lesson.html#geo", "page": 115,
    "label": "المتتالية الهندسية"
   }
  },
@@ -146,7 +146,7 @@ const CH4_POOL = [
   "answerIndex": 2,
   "explanation": "<b>✅ الجواب الصحيح: \\(U_n=n^2\\)</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step m\">\\(1^2,2^2,3^2,4^2,\\dots\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(U_n=n^2\\)</div></div>",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#geo",
+   "url": "chapters/chapter-4-lesson.html#geo", "page": 110,
    "label": "المتتالية الهندسية"
   }
  },
@@ -163,7 +163,7 @@ const CH4_POOL = [
   "answerIndex": 1,
   "explanation": "<b>✅ الجواب الصحيح: \\(U_{n+1}=U_n+5\\)</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step m\">\\(17-12=5\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step\">حسابية أساسها 5</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(U_{n+1}=U_n+5\\)</div></div>",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#arith",
+   "url": "chapters/chapter-4-lesson.html#arith", "page": 108,
    "label": "المتتالية الحسابية"
   }
  },
@@ -198,7 +198,7 @@ const CH4_POOL = [
   "answerIndex": 0,
   "explanation": "<b>✅ الجواب الصحيح: 2</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step\">نقسم على \\(n\\): \\(\\frac{8+6/n}{4-7/n}\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(\\to\\frac84=2\\)</div></div>",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#geo",
+   "url": "chapters/chapter-4-lesson.html#geo", "page": 107,
    "label": "المتتالية الهندسية"
   }
  },
@@ -216,7 +216,7 @@ const CH4_POOL = [
   "answerIndex": 1,
   "explanation": "<b>✅ الجواب الصحيح: 10056.8</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step m\">\\(K_5=5000(1.15)^5\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(\\approx10056.8\\)</div></div><b>❌ انتبه:</b> 8750 = الفائدة البسيطة \\(5000(1+0.15\\times5)\\)، و33711.9 هي FV لدفعات سنوية.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#interest",
+   "url": "chapters/chapter-4-lesson.html#interest", "page": 130,
    "label": "الفائدة البسيطة والمركبة"
   }
  },
@@ -234,7 +234,7 @@ const CH4_POOL = [
   "answerIndex": 1,
   "explanation": "<b>✅ الجواب الصحيح: 625</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step m\">\\(I=K\\cdot i\\cdot n\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(=5000\\times0.15\\times\\frac{10}{12}\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(=625\\)</div></div><b>❌ انتبه:</b> المدة بالأشهر ← حوّلها لسنة: \\(\\frac{10}{12}\\).",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#interest",
+   "url": "chapters/chapter-4-lesson.html#interest", "page": 130,
    "label": "الفائدة البسيطة والمركبة"
   }
  },
@@ -252,20 +252,20 @@ const CH4_POOL = [
   "answerIndex": 0,
   "explanation": "<b>✅ الجواب الصحيح: 33711.9</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step m\">\\(FV=5000\\cdot\\frac{1.15^5-1}{0.15}\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(\\approx33711.9\\)</div></div><b>❌ انتبه:</b> 16760.8 هي القيمة <b>الحالية</b> PV لنفس الدفعات.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#annuity",
+   "url": "chapters/chapter-4-lesson.html#annuity", "page": 130,
    "label": "القيمة المستقبلية والحالية لجملة دفعات"
   }
  },
   /* ===== أسئلة الكتاب (آخر الفصل) ===== */
-  {book:1, "origin": "bank", "type": "tf", "question": "نقول عن متتالية أنها متزايدة إذا تحقق الشرط \\(U_n<U_{n+1}\\) من أجل كل \\(n\\in\\mathbb N\\).", "answer": true, "explanation": "صح.", "ref": {"url": "chapters/chapter-4-lesson.html#arith", "label": "المتتاليات الحسابية"}},
-  {book:2, "origin": "bank", "type": "tf", "question": "نقول عن متتالية أنها متناقصة إذا تحقق الشرط \\(U_n<U_{n+1}\\) من أجل كل \\(n\\in\\mathbb N\\).", "answer": false, "explanation": "خطأ: هاد شرط التزايد. المتناقصة: \\(U_{n+1}<U_n\\).", "ref": {"url": "chapters/chapter-4-lesson.html#arith", "label": "المتتاليات الحسابية"}},
-  {book:4, "origin": "bank", "type": "tf", "question": "نقول عن متتالية عددية أنها حسابية إذا أمكن استنتاج أي حد من حدودها من الحد الذي يسبقه بإضافة عدد ثابت.", "answer": true, "explanation": "صح: \\(U_{n+1}=U_n+r\\).", "ref": {"url": "chapters/chapter-4-lesson.html#arith", "label": "المتتاليات الحسابية"}},
-  {book:6, "origin": "bank", "type": "tf", "question": "إذا كان حاصل قسمة أي حدين متتاليين من المتتالية \\(U_n\\) ثابتاً ويساوي \\(q\\)، نقول إن المتتالية هندسية وأساسها \\(q\\).", "answer": true, "explanation": "صح.", "ref": {"url": "chapters/chapter-4-lesson.html#geo", "label": "المتتاليات الهندسية"}},
-  {book:8, "origin": "bank", "type": "tf", "question": "المتتالية \\(4,\\ 8,\\ 16,\\ 32,\\ \\dots\\) هي متتالية هندسية أساسها \\(q=2\\).", "answer": true, "explanation": "صح: كل حد = الحد اللي قبله × 2.", "ref": {"url": "chapters/chapter-4-lesson.html#geo", "label": "المتتاليات الهندسية"}},
-  {book:10, "origin": "bank", "type": "tf", "question": "القيمة المستقبلية \\(FV\\) لسلسلة تدفقات مالية ثابتة سنوياً وبمعدل فائدة سنوي ثابت \\(t\\) هي مجموع متتالية هندسية أساسها \\(q=1+t\\).", "answer": true, "explanation": "صح.", "ref": {"url": "chapters/chapter-4-lesson.html#annuity", "label": "الدفعات المتساوية"}},
-  {book:12, "origin": "bank", "type": "tf", "question": "نهاية المتتالية \\(U_n=(\\sqrt9)^n\\) عندما تسعى \\(n\\) إلى اللانهاية هي الصفر.", "answer": false, "explanation": "خطأ: \\((\\sqrt9)^n=3^n\\to\\infty\\).", "ref": {"url": "chapters/chapter-4-lesson.html#geo", "label": "المتتاليات الهندسية"}},
-  {book:13, "origin": "bank", "type": "mcq", "question": "المتتالية \\(U_n=n^2+2\\) هي متتالية:", "options": ["حسابية", "هندسية", "حسابية وهندسية بنفس الوقت", "جميع الإجابات السابقة خاطئة"], "answerIndex": 3, "explanation": "حدودها 3، 6، 11، 18… لا الفرق ثابت ولا النسبة ثابتة.", "ref": {"url": "chapters/chapter-4-lesson.html#arith", "label": "المتتاليات الحسابية"}},
-  {book:15, "origin": "bank", "type": "mcq", "question": "نهاية المتتالية \\(U_n=\\frac{3n^2}{n^3}\\) عندما \\(n\\to\\infty\\) هي:", "options": ["واحد", "اللانهاية", "صفر", "جميع الإجابات السابقة خاطئة"], "answerIndex": 2, "explanation": "\\(\\frac{3n^2}{n^3}=\\frac3n\\to0\\).", "ref": {"url": "chapters/chapter-4-lesson.html#geo", "label": "المتتاليات الهندسية"}},
-  {book:16, "origin": "bank", "type": "mcq", "question": "نهاية المتتالية \\(U_n=\\frac{8n^2+n}{n^2}\\) عندما \\(n\\to\\infty\\) هي:", "options": ["8", "اللانهاية", "5", "جميع الإجابات السابقة خاطئة"], "answerIndex": 0, "explanation": "\\(8+\\frac1n\\to8\\).", "ref": {"url": "chapters/chapter-4-lesson.html#geo", "label": "المتتاليات الهندسية"}},
-  {book:20, "origin": "bank", "type": "mcq", "question": "في المتتالية الهندسية \\(U_n\\)، الصيغة \\(U_1\\cdot U_n=U_2\\cdot U_{n-1}=U_i\\cdot U_{n-i+1}\\):", "options": ["محققة للحدين الأول والأخير فقط", "دوماً محققة", "محققة فقط إذا كانت المتتالية متناوبة", "جميع الإجابات السابقة خاطئة"], "answerIndex": 1, "explanation": "جداء الحدود المتناظرة عن الطرفين ثابت بالمتتالية الهندسية.", "ref": {"url": "chapters/chapter-4-lesson.html#geo", "label": "المتتاليات الهندسية"}}
+  {book:1, "origin": "bank", "type": "tf", "question": "نقول عن متتالية أنها متزايدة إذا تحقق الشرط \\(U_n<U_{n+1}\\) من أجل كل \\(n\\in\\mathbb N\\).", "answer": true, "explanation": "صح.", "ref": {"url": "chapters/chapter-4-lesson.html#arith", "page": 106, "label": "المتتاليات الحسابية"}},
+  {book:2, "origin": "bank", "type": "tf", "question": "نقول عن متتالية أنها متناقصة إذا تحقق الشرط \\(U_n<U_{n+1}\\) من أجل كل \\(n\\in\\mathbb N\\).", "answer": false, "explanation": "خطأ: هاد شرط التزايد. المتناقصة: \\(U_{n+1}<U_n\\).", "ref": {"url": "chapters/chapter-4-lesson.html#arith", "page": 106, "label": "المتتاليات الحسابية"}},
+  {book:4, "origin": "bank", "type": "tf", "question": "نقول عن متتالية عددية أنها حسابية إذا أمكن استنتاج أي حد من حدودها من الحد الذي يسبقه بإضافة عدد ثابت.", "answer": true, "explanation": "صح: \\(U_{n+1}=U_n+r\\).", "ref": {"url": "chapters/chapter-4-lesson.html#arith", "page": 107, "label": "المتتاليات الحسابية"}},
+  {book:6, "origin": "bank", "type": "tf", "question": "إذا كان حاصل قسمة أي حدين متتاليين من المتتالية \\(U_n\\) ثابتاً ويساوي \\(q\\)، نقول إن المتتالية هندسية وأساسها \\(q\\).", "answer": true, "explanation": "صح.", "ref": {"url": "chapters/chapter-4-lesson.html#geo", "page": 110, "label": "المتتاليات الهندسية"}},
+  {book:8, "origin": "bank", "type": "tf", "question": "المتتالية \\(4,\\ 8,\\ 16,\\ 32,\\ \\dots\\) هي متتالية هندسية أساسها \\(q=2\\).", "answer": true, "explanation": "صح: كل حد = الحد اللي قبله × 2.", "ref": {"url": "chapters/chapter-4-lesson.html#geo", "page": 110, "label": "المتتاليات الهندسية"}},
+  {book:10, "origin": "bank", "type": "tf", "question": "القيمة المستقبلية \\(FV\\) لسلسلة تدفقات مالية ثابتة سنوياً وبمعدل فائدة سنوي ثابت \\(t\\) هي مجموع متتالية هندسية أساسها \\(q=1+t\\).", "answer": true, "explanation": "صح.", "ref": {"url": "chapters/chapter-4-lesson.html#annuity", "page": 130, "label": "الدفعات المتساوية"}},
+  {book:12, "origin": "bank", "type": "tf", "question": "نهاية المتتالية \\(U_n=(\\sqrt9)^n\\) عندما تسعى \\(n\\) إلى اللانهاية هي الصفر.", "answer": false, "explanation": "خطأ: \\((\\sqrt9)^n=3^n\\to\\infty\\).", "ref": {"url": "chapters/chapter-4-lesson.html#geo", "page": 115, "label": "المتتاليات الهندسية"}},
+  {book:13, "origin": "bank", "type": "mcq", "question": "المتتالية \\(U_n=n^2+2\\) هي متتالية:", "options": ["حسابية", "هندسية", "حسابية وهندسية بنفس الوقت", "جميع الإجابات السابقة خاطئة"], "answerIndex": 3, "explanation": "حدودها 3، 6، 11، 18… لا الفرق ثابت ولا النسبة ثابتة.", "ref": {"url": "chapters/chapter-4-lesson.html#arith", "page": 96, "label": "المتتاليات الحسابية"}},
+  {book:15, "origin": "bank", "type": "mcq", "question": "نهاية المتتالية \\(U_n=\\frac{3n^2}{n^3}\\) عندما \\(n\\to\\infty\\) هي:", "options": ["واحد", "اللانهاية", "صفر", "جميع الإجابات السابقة خاطئة"], "answerIndex": 2, "explanation": "\\(\\frac{3n^2}{n^3}=\\frac3n\\to0\\).", "ref": {"url": "chapters/chapter-4-lesson.html#geo", "page": 107, "label": "المتتاليات الهندسية"}},
+  {book:16, "origin": "bank", "type": "mcq", "question": "نهاية المتتالية \\(U_n=\\frac{8n^2+n}{n^2}\\) عندما \\(n\\to\\infty\\) هي:", "options": ["8", "اللانهاية", "5", "جميع الإجابات السابقة خاطئة"], "answerIndex": 0, "explanation": "\\(8+\\frac1n\\to8\\).", "ref": {"url": "chapters/chapter-4-lesson.html#geo", "page": 107, "label": "المتتاليات الهندسية"}},
+  {book:20, "origin": "bank", "type": "mcq", "question": "في المتتالية الهندسية \\(U_n\\)، الصيغة \\(U_1\\cdot U_n=U_2\\cdot U_{n-1}=U_i\\cdot U_{n-i+1}\\):", "options": ["محققة للحدين الأول والأخير فقط", "دوماً محققة", "محققة فقط إذا كانت المتتالية متناوبة", "جميع الإجابات السابقة خاطئة"], "answerIndex": 1, "explanation": "جداء الحدود المتناظرة عن الطرفين ثابت بالمتتالية الهندسية.", "ref": {"url": "chapters/chapter-4-lesson.html#geo", "page": 110, "label": "المتتاليات الهندسية"}}
 ];

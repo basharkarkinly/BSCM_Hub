@@ -15,7 +15,7 @@ const CH9_POOL = [
   "answerIndex": 1,
   "explanation": "✅ grey market goods. (📖 سؤال الكتاب 1، ص 182؛ الجواب ص 179)",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#grey9",
+   "url": "chapters/chapter-9-lesson.html#grey9", "page": 179,
    "label": "Grey market"
   },
   "ar": {
@@ -42,7 +42,7 @@ const CH9_POOL = [
   "answerIndex": 0,
   "explanation": "✅ tactical dumping. (📖 سؤال الكتاب 2، ص 182؛ الجواب ص 179)",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#dumping9",
+   "url": "chapters/chapter-9-lesson.html#dumping9", "page": 179,
    "label": "Tactical dumping"
   },
   "ar": {
@@ -69,7 +69,7 @@ const CH9_POOL = [
   "answerIndex": 0,
   "explanation": "✅ arm's length. (📖 سؤال الكتاب 3، ص 182؛ الجواب ص 178)",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#transfer",
+   "url": "chapters/chapter-9-lesson.html#transfer", "page": 182,
    "label": "Arm's length"
   },
   "ar": {
@@ -96,7 +96,7 @@ const CH9_POOL = [
   "answerIndex": 0,
   "explanation": "✅ FOB. (📖 سؤال الكتاب 4، ص 182؛ الجواب ص 177)",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#incoterms",
+   "url": "chapters/chapter-9-lesson.html#incoterms", "page": 177,
    "label": "FOB"
   },
   "ar": {
@@ -117,7 +117,7 @@ const CH9_POOL = [
   "answer": true,
   "explanation": "✅ صح، ولهيك السعر إلو دور كبير.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#basics",
+   "url": "chapters/chapter-9-lesson.html#basics", "page": 164,
    "label": "Basic concepts"
   },
   "ar": {
@@ -131,7 +131,7 @@ const CH9_POOL = [
   "answer": false,
   "explanation": "❌ خطأ: <b>only few companies</b> بتعترف فيه.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#basics",
+   "url": "chapters/chapter-9-lesson.html#basics", "page": 164,
    "label": "Basic concepts"
   },
   "ar": {
@@ -151,7 +151,7 @@ const CH9_POOL = [
   "answerIndex": 3,
   "explanation": "✅ All of the above.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#basics",
+   "url": "chapters/chapter-9-lesson.html#basics", "page": 164,
    "label": "Additional costs"
   },
   "ar": {
@@ -177,7 +177,7 @@ const CH9_POOL = [
   "answerIndex": 3,
   "explanation": "✅ All of the above.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#firm",
+   "url": "chapters/chapter-9-lesson.html#firm", "page": 166,
    "label": "Firm-level factors"
   },
   "ar": {
@@ -203,7 +203,7 @@ const CH9_POOL = [
   "answerIndex": 3,
   "explanation": "✅ (1) ROI مُرضي، (2) الحفاظ عالحصة، (3) هدف ربح محدد.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#goals",
+   "url": "chapters/chapter-9-lesson.html#goals", "page": 164,
    "label": "Company goals"
   },
   "ar": {
@@ -223,7 +223,7 @@ const CH9_POOL = [
   "answer": true,
   "explanation": "✅ صح: منظور طويل الأمد للربح.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#goals",
+   "url": "chapters/chapter-9-lesson.html#goals", "page": 164,
    "label": "Japanese firms"
   },
   "ar": {
@@ -237,7 +237,7 @@ const CH9_POOL = [
   "answer": false,
   "explanation": "❌ خطأ: بيخليها تاخد سعر <b>أعلى</b> (country of origin).",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#firm",
+   "url": "chapters/chapter-9-lesson.html#firm", "page": 165,
    "label": "Country of origin"
   },
   "ar": {
@@ -251,7 +251,7 @@ const CH9_POOL = [
   "answer": true,
   "explanation": "✅ صح (entry mode).",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#firm",
+   "url": "chapters/chapter-9-lesson.html#firm", "page": 165,
    "label": "Entry mode"
   },
   "ar": {
@@ -271,7 +271,7 @@ const CH9_POOL = [
   "answerIndex": 1,
   "explanation": "✅ Product factors: shortening product life cycles.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#product9",
+   "url": "chapters/chapter-9-lesson.html#product9", "page": 166,
    "label": "Product factors"
   },
   "ar": {
@@ -297,7 +297,7 @@ const CH9_POOL = [
   "answerIndex": 3,
   "explanation": "✅ All of the above.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#env9",
+   "url": "chapters/chapter-9-lesson.html#env9", "page": 166,
    "label": "Environmental factors"
   },
   "ar": {
@@ -317,7 +317,7 @@ const CH9_POOL = [
   "answer": true,
   "explanation": "✅ صح: بيقدر يخفّض السعر أو يكسب هامش أكبر.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#currency",
+   "url": "chapters/chapter-9-lesson.html#currency", "page": 166,
    "label": "Currency"
   },
   "ar": {
@@ -331,7 +331,7 @@ const CH9_POOL = [
   "answer": false,
   "explanation": "❌ خطأ: <b>unfavorable</b> لأنو الإيرادات برّا بتصغر لما تتحوّل.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#currency",
+   "url": "chapters/chapter-9-lesson.html#currency", "page": 166,
    "label": "Currency"
   },
   "ar": {
@@ -351,7 +351,7 @@ const CH9_POOL = [
   "answerIndex": 1,
   "explanation": "✅ Market holding strategy.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#currency",
+   "url": "chapters/chapter-9-lesson.html#currency", "page": 166,
    "label": "Market holding"
   },
   "ar": {
@@ -377,7 +377,7 @@ const CH9_POOL = [
   "answerIndex": 0,
   "explanation": "✅ Price transparency.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#currency",
+   "url": "chapters/chapter-9-lesson.html#currency", "page": 167,
    "label": "Price transparency"
   },
   "ar": {
@@ -397,7 +397,7 @@ const CH9_POOL = [
   "answer": true,
   "explanation": "✅ صح.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#inflation",
+   "url": "chapters/chapter-9-lesson.html#inflation", "page": 167,
    "label": "Inflation"
   },
   "ar": {
@@ -417,7 +417,7 @@ const CH9_POOL = [
   "answerIndex": 3,
   "explanation": "✅ All of the above (+ تعديل المكونات، وموردين أرخص).",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#infl-ways",
+   "url": "chapters/chapter-9-lesson.html#infl-ways", "page": 167,
    "label": "Inflation safeguards"
   },
   "ar": {
@@ -437,7 +437,7 @@ const CH9_POOL = [
   "answer": false,
   "explanation": "❌ خطأ: <b>Shorten</b> credit terms.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#infl-ways",
+   "url": "chapters/chapter-9-lesson.html#infl-ways", "page": 167,
    "label": "Inflation safeguards"
   },
   "ar": {
@@ -451,7 +451,7 @@ const CH9_POOL = [
   "answer": true,
   "explanation": "✅ صح: سعر أقل = إيداع أقل.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#gov",
+   "url": "chapters/chapter-9-lesson.html#gov", "page": 168,
    "label": "Cash deposit"
   },
   "ar": {
@@ -465,7 +465,7 @@ const CH9_POOL = [
   "answer": true,
   "explanation": "✅ صح.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#gov",
+   "url": "chapters/chapter-9-lesson.html#gov", "page": 168,
    "label": "Profit transfer rules"
   },
   "ar": {
@@ -485,7 +485,7 @@ const CH9_POOL = [
   "answerIndex": 2,
   "explanation": "✅ Government controls and subsidies.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#gov",
+   "url": "chapters/chapter-9-lesson.html#gov", "page": 167,
    "label": "Government"
   },
   "ar": {
@@ -505,7 +505,7 @@ const CH9_POOL = [
   "answer": false,
   "explanation": "❌ خطأ: السعر <b>بينحط بالسوق</b>، والحرية بتكون بالمنافسة الاحتكارية أو غير الكاملة.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#competition9",
+   "url": "chapters/chapter-9-lesson.html#competition9", "page": 168,
    "label": "Competition"
   },
   "ar": {
@@ -525,7 +525,7 @@ const CH9_POOL = [
   "answerIndex": 1,
   "explanation": "✅ Price escalation.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#escalation",
+   "url": "chapters/chapter-9-lesson.html#escalation", "page": 168,
    "label": "Price escalation"
   },
   "ar": {
@@ -551,7 +551,7 @@ const CH9_POOL = [
   "answerIndex": 3,
   "explanation": "✅ All of the above (+ إدارية وتقلبات الصرف).",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#escalation",
+   "url": "chapters/chapter-9-lesson.html#escalation", "page": 168,
    "label": "Causes"
   },
   "ar": {
@@ -577,7 +577,7 @@ const CH9_POOL = [
   "answerIndex": 3,
   "explanation": "✅ All of the above (+ الضغط عالوسطاء).",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#esc-fix",
+   "url": "chapters/chapter-9-lesson.html#esc-fix", "page": 169,
    "label": "Countering escalation"
   },
   "ar": {
@@ -597,7 +597,7 @@ const CH9_POOL = [
   "answer": true,
   "explanation": "✅ صح.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#esc-fix",
+   "url": "chapters/chapter-9-lesson.html#esc-fix", "page": 169,
    "label": "Lower factory price"
   },
   "ar": {
@@ -611,7 +611,7 @@ const CH9_POOL = [
   "answer": true,
   "explanation": "✅ صح.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#esc-fix",
+   "url": "chapters/chapter-9-lesson.html#esc-fix", "page": 169,
    "label": "Pressure channel members"
   },
   "ar": {
@@ -625,7 +625,7 @@ const CH9_POOL = [
   "answer": false,
   "explanation": "❌ خطأ: لازم <b>تقلّل</b> الحلقات (rationalizing).",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#esc-fix",
+   "url": "chapters/chapter-9-lesson.html#esc-fix", "page": 169,
    "label": "Rationalizing"
   },
   "ar": {
@@ -645,7 +645,7 @@ const CH9_POOL = [
   "answerIndex": 3,
   "explanation": "✅ Ethnocentric = standardization.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#ethno",
+   "url": "chapters/chapter-9-lesson.html#ethno", "page": 170,
    "label": "Ethnocentric"
   },
   "ar": {
@@ -665,7 +665,7 @@ const CH9_POOL = [
   "answer": true,
   "explanation": "✅ صح، والعيب: ما في تكييف للظروف المحلية.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#ethno",
+   "url": "chapters/chapter-9-lesson.html#ethno", "page": 170,
    "label": "Ethnocentric"
   },
   "ar": {
@@ -679,7 +679,7 @@ const CH9_POOL = [
   "answer": false,
   "explanation": "❌ خطأ: <b>low degree of differentiation</b>.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#ethno",
+   "url": "chapters/chapter-9-lesson.html#ethno", "page": 170,
    "label": "Ethnocentric"
   },
   "ar": {
@@ -699,7 +699,7 @@ const CH9_POOL = [
   "answerIndex": 3,
   "explanation": "✅ Lack of HQ control، وأسعار مختلفة بأسواق متجاورة بتضر الصورة.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#poly",
+   "url": "chapters/chapter-9-lesson.html#poly", "page": 170,
    "label": "Polycentric"
   },
   "ar": {
@@ -725,7 +725,7 @@ const CH9_POOL = [
   "answerIndex": 3,
   "explanation": "✅ Polycentric.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#poly",
+   "url": "chapters/chapter-9-lesson.html#poly", "page": 170,
    "label": "IKEA"
   },
   "ar": {
@@ -751,7 +751,7 @@ const CH9_POOL = [
   "answerIndex": 1,
   "explanation": "✅ Geocentric = invention.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#geo9",
+   "url": "chapters/chapter-9-lesson.html#geo9", "page": 171,
    "label": "Geocentric"
   },
   "ar": {
@@ -777,7 +777,7 @@ const CH9_POOL = [
   "answerIndex": 2,
   "explanation": "✅ Frequency of purchase.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#five-char",
+   "url": "chapters/chapter-9-lesson.html#five-char", "page": 171,
    "label": "Frequency of purchase"
   },
   "ar": {
@@ -797,7 +797,7 @@ const CH9_POOL = [
   "answer": true,
   "explanation": "✅ صح (degree of comparability).",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#five-char",
+   "url": "chapters/chapter-9-lesson.html#five-char", "page": 171,
    "label": "Comparability"
   },
   "ar": {
@@ -817,7 +817,7 @@ const CH9_POOL = [
   "answerIndex": 2,
   "explanation": "✅ Fashion or status: السعر العالي علامة جودة.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#five-char",
+   "url": "chapters/chapter-9-lesson.html#five-char", "page": 171,
    "label": "Fashion or status"
   },
   "ar": {
@@ -843,7 +843,7 @@ const CH9_POOL = [
   "answerIndex": 1,
   "explanation": "✅ Skimming.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#skim",
+   "url": "chapters/chapter-9-lesson.html#skim", "page": 172,
    "label": "Skimming"
   },
   "ar": {
@@ -863,7 +863,7 @@ const CH9_POOL = [
   "answer": true,
   "explanation": "✅ صح.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#skim",
+   "url": "chapters/chapter-9-lesson.html#skim", "page": 172,
    "label": "Skimming"
   },
   "ar": {
@@ -883,7 +883,7 @@ const CH9_POOL = [
   "answerIndex": 3,
   "explanation": "✅ All of the above.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#pen",
+   "url": "chapters/chapter-9-lesson.html#pen", "page": 172,
    "label": "Penetration"
   },
   "ar": {
@@ -903,7 +903,7 @@ const CH9_POOL = [
   "answer": true,
   "explanation": "✅ صح (خطر بالاختراق، ومتلو إنو السعر يطلع مو مصدّق).",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#pen",
+   "url": "chapters/chapter-9-lesson.html#pen", "page": 172,
    "label": "Penetration risks"
   },
   "ar": {
@@ -917,7 +917,7 @@ const CH9_POOL = [
   "answer": false,
   "explanation": "❌ خطأ: استعملوا <b>penetration pricing</b>.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#pen",
+   "url": "chapters/chapter-9-lesson.html#pen", "page": 173,
    "label": "Japanese firms"
   },
   "ar": {
@@ -937,7 +937,7 @@ const CH9_POOL = [
   "answerIndex": 0,
   "explanation": "✅ Cost-plus، ومن مزاياه الشفافية.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#costplus",
+   "url": "chapters/chapter-9-lesson.html#costplus", "page": 173,
    "label": "Cost-plus"
   },
   "ar": {
@@ -963,7 +963,7 @@ const CH9_POOL = [
   "answerIndex": 2,
   "explanation": "✅ والسعر ممكن يطلع عالي كتير أو قليل كتير. ميزتو البساطة.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#costplus",
+   "url": "chapters/chapter-9-lesson.html#costplus", "page": 173,
    "label": "Rigid cost-plus"
   },
   "ar": {
@@ -983,7 +983,7 @@ const CH9_POOL = [
   "answer": true,
   "explanation": "✅ صح.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#costplus",
+   "url": "chapters/chapter-9-lesson.html#costplus", "page": 173,
    "label": "Flexible cost-plus"
   },
   "ar": {
@@ -1003,7 +1003,7 @@ const CH9_POOL = [
   "answerIndex": 2,
   "explanation": "✅ Countertrade.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#countertrade",
+   "url": "chapters/chapter-9-lesson.html#countertrade", "page": 173,
    "label": "Countertrade"
   },
   "ar": {
@@ -1023,7 +1023,7 @@ const CH9_POOL = [
   "answer": true,
   "explanation": "✅ صح.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#countertrade",
+   "url": "chapters/chapter-9-lesson.html#countertrade", "page": 174,
    "label": "Driving force"
   },
   "ar": {
@@ -1043,7 +1043,7 @@ const CH9_POOL = [
   "answerIndex": 2,
   "explanation": "✅ Simple barter، والسعر فيها ضمني.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#ct-types",
+   "url": "chapters/chapter-9-lesson.html#ct-types", "page": 174,
    "label": "Barter"
   },
   "ar": {
@@ -1069,7 +1069,7 @@ const CH9_POOL = [
   "answerIndex": 3,
   "explanation": "✅ Barter.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#ct-types",
+   "url": "chapters/chapter-9-lesson.html#ct-types", "page": 174,
    "label": "PepsiCo"
   },
   "ar": {
@@ -1095,7 +1095,7 @@ const CH9_POOL = [
   "answerIndex": 2,
   "explanation": "✅ Counter purchase (parallel trading / parallel barter) · GE وطيارات JAS.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#ct-types",
+   "url": "chapters/chapter-9-lesson.html#ct-types", "page": 174,
    "label": "Counter purchase"
   },
   "ar": {
@@ -1121,7 +1121,7 @@ const CH9_POOL = [
   "answerIndex": 3,
   "explanation": "✅ Offset (طيارات عسكرية، اتصالات).",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#ct-types",
+   "url": "chapters/chapter-9-lesson.html#ct-types", "page": 175,
    "label": "Offset"
   },
   "ar": {
@@ -1141,7 +1141,7 @@ const CH9_POOL = [
   "answer": true,
   "explanation": "✅ صح.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#ct-types",
+   "url": "chapters/chapter-9-lesson.html#ct-types", "page": 175,
    "label": "Buyback"
   },
   "ar": {
@@ -1161,7 +1161,7 @@ const CH9_POOL = [
   "answerIndex": 3,
   "explanation": "✅ Switch trading (triangular trade / swap).",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#ct-types",
+   "url": "chapters/chapter-9-lesson.html#ct-types", "page": 175,
    "label": "Switch trading"
   },
   "ar": {
@@ -1181,7 +1181,7 @@ const CH9_POOL = [
   "answer": true,
   "explanation": "✅ صح.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#ct-types",
+   "url": "chapters/chapter-9-lesson.html#ct-types", "page": 176,
    "label": "Switch trading"
   },
   "ar": {
@@ -1201,7 +1201,7 @@ const CH9_POOL = [
   "answerIndex": 2,
   "explanation": "✅ Clearing agreement (clearing account units بالبنوك المركزية).",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#ct-types",
+   "url": "chapters/chapter-9-lesson.html#ct-types", "page": 176,
    "label": "Clearing"
   },
   "ar": {
@@ -1227,7 +1227,7 @@ const CH9_POOL = [
   "answerIndex": 0,
   "explanation": "✅ وبتقلّل عدم التأكد وسوء الفهم.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#incoterms",
+   "url": "chapters/chapter-9-lesson.html#incoterms", "page": 176,
    "label": "Incoterms"
   },
   "ar": {
@@ -1253,7 +1253,7 @@ const CH9_POOL = [
   "answerIndex": 0,
   "explanation": "✅ EXW: الشاري بيتحمّل كل المخاطر والمصاريف من هديك النقطة.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#incoterms",
+   "url": "chapters/chapter-9-lesson.html#incoterms", "page": 176,
    "label": "EXW"
   },
   "ar": {
@@ -1279,7 +1279,7 @@ const CH9_POOL = [
   "answerIndex": 2,
   "explanation": "✅ Delivered duty paid.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#incoterms",
+   "url": "chapters/chapter-9-lesson.html#incoterms", "page": 176,
    "label": "DDP"
   },
   "ar": {
@@ -1305,7 +1305,7 @@ const CH9_POOL = [
   "answerIndex": 2,
   "explanation": "✅ FAS: free alongside ship.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#incoterms",
+   "url": "chapters/chapter-9-lesson.html#incoterms", "page": 177,
    "label": "FAS"
   },
   "ar": {
@@ -1325,7 +1325,7 @@ const CH9_POOL = [
   "answer": true,
   "explanation": "✅ صح.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#incoterms",
+   "url": "chapters/chapter-9-lesson.html#incoterms", "page": 177,
    "label": "CIF"
   },
   "ar": {
@@ -1339,7 +1339,7 @@ const CH9_POOL = [
   "answer": false,
   "explanation": "❌ خطأ: FCA من الـ<b>F-Terms</b> (pre-main-carriage). الـC-terms: CIF وCFR.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#incoterms",
+   "url": "chapters/chapter-9-lesson.html#incoterms", "page": 177,
    "label": "FCA"
   },
   "ar": {
@@ -1359,7 +1359,7 @@ const CH9_POOL = [
   "answerIndex": 2,
   "explanation": "✅ Transfer pricing (intercompany pricing).",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#transfer",
+   "url": "chapters/chapter-9-lesson.html#transfer", "page": 177,
    "label": "Transfer pricing"
   },
   "ar": {
@@ -1379,7 +1379,7 @@ const CH9_POOL = [
   "answer": true,
   "explanation": "✅ صح.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#tp-benefits",
+   "url": "chapters/chapter-9-lesson.html#tp-benefits", "page": 177,
    "label": "Benefits"
   },
   "ar": {
@@ -1393,7 +1393,7 @@ const CH9_POOL = [
   "answer": false,
   "explanation": "❌ خطأ: <b>overpricing</b>، فالأرباح بتختفي هناك وبتنتقل للبلدان قليلة الضريبة.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#tp-benefits",
+   "url": "chapters/chapter-9-lesson.html#tp-benefits", "page": 177,
    "label": "Benefits"
   },
   "ar": {
@@ -1413,7 +1413,7 @@ const CH9_POOL = [
   "answerIndex": 2,
   "explanation": "✅ Transfer at cost: مركز الإنتاج بينقيّم بالكفاءة مو الربحية.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#tp-methods",
+   "url": "chapters/chapter-9-lesson.html#tp-methods", "page": 178,
    "label": "Transfer at cost"
   },
   "ar": {
@@ -1439,7 +1439,7 @@ const CH9_POOL = [
   "answerIndex": 3,
   "explanation": "✅ Transfer at cost plus.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#tp-methods",
+   "url": "chapters/chapter-9-lesson.html#tp-methods", "page": 178,
    "label": "Cost plus"
   },
   "ar": {
@@ -1459,7 +1459,7 @@ const CH9_POOL = [
   "answer": true,
   "explanation": "✅ صح.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#dumping9",
+   "url": "chapters/chapter-9-lesson.html#dumping9", "page": 178,
    "label": "Definition"
   },
   "ar": {
@@ -1479,7 +1479,7 @@ const CH9_POOL = [
   "answerIndex": 3,
   "explanation": "✅ Over-capacity dumping.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#dumping9",
+   "url": "chapters/chapter-9-lesson.html#dumping9", "page": 179,
    "label": "Over-capacity"
   },
   "ar": {
@@ -1505,7 +1505,7 @@ const CH9_POOL = [
   "answerIndex": 1,
   "explanation": "✅ Predatory: الأكتر تدميراً للبلد.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#dumping9",
+   "url": "chapters/chapter-9-lesson.html#dumping9", "page": 179,
    "label": "Predatory"
   },
   "ar": {
@@ -1525,7 +1525,7 @@ const CH9_POOL = [
   "answer": true,
   "explanation": "✅ صح.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#dumping9",
+   "url": "chapters/chapter-9-lesson.html#dumping9", "page": 179,
    "label": "Government-supported"
   },
   "ar": {
@@ -1539,7 +1539,7 @@ const CH9_POOL = [
   "answer": true,
   "explanation": "✅ صح.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#dumping9",
+   "url": "chapters/chapter-9-lesson.html#dumping9", "page": 179,
    "label": "Opponents"
   },
   "ar": {
@@ -1559,7 +1559,7 @@ const CH9_POOL = [
   "answerIndex": 2,
   "explanation": "✅ Polycentric pricing.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#grey9",
+   "url": "chapters/chapter-9-lesson.html#grey9", "page": 179,
    "label": "Parallel importing"
   },
   "ar": {
@@ -1585,7 +1585,7 @@ const CH9_POOL = [
   "answerIndex": 3,
   "explanation": "✅ All of the above، والأهم فقدان الثقة بالعلامة.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#grey9",
+   "url": "chapters/chapter-9-lesson.html#grey9", "page": 179,
    "label": "Consequences"
   },
   "ar": {

@@ -14,7 +14,7 @@ const CH5_POOL = [
   ],
   "answerIndex": 3,
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#studies",
+   "url": "chapters/chapter-5-lesson.html#studies", "page": 95,
    "label": "الفصل 5"
   }
  },
@@ -25,7 +25,7 @@ const CH5_POOL = [
   "explanation": "هذا وصف المنظور النظمي.",
   "answer": false,
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#perspectives",
+   "url": "chapters/chapter-5-lesson.html#perspectives", "page": 86,
    "label": "الفصل 5"
   },
   "book": 1
@@ -37,7 +37,7 @@ const CH5_POOL = [
   "explanation": "صحيح.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#env-sectors",
+   "url": "chapters/chapter-5-lesson.html#env-sectors", "page": 85,
    "label": "قطاعات بيئة المنظمة العامة"
   },
   "book": 2
@@ -49,7 +49,7 @@ const CH5_POOL = [
   "explanation": "صحيح.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#env-relations",
+   "url": "chapters/chapter-5-lesson.html#env-relations", "page": 96,
    "label": "الفصل 5"
   }
  },
@@ -60,7 +60,7 @@ const CH5_POOL = [
   "explanation": "صحيح.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#env-relations",
+   "url": "chapters/chapter-5-lesson.html#env-relations", "page": 96,
    "label": "الفصل 5"
   }
  },
@@ -71,7 +71,7 @@ const CH5_POOL = [
   "explanation": "صحيح.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#env-sectors",
+   "url": "chapters/chapter-5-lesson.html#env-sectors", "page": 97,
    "label": "قطاعات بيئة المنظمة العامة"
   }
  },
@@ -82,7 +82,7 @@ const CH5_POOL = [
   "explanation": "المنظورات أربعة: نظمي، موقفي، تكيفي، تكاملي (لا يوجد منظور «أفقي»).",
   "answer": false,
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#perspectives",
+   "url": "chapters/chapter-5-lesson.html#perspectives", "page": 86,
    "label": "الفصل 5"
   }
  },
@@ -93,7 +93,7 @@ const CH5_POOL = [
   "explanation": "صحيح.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#perspectives",
+   "url": "chapters/chapter-5-lesson.html#perspectives", "page": 86,
    "label": "الفصل 5"
   }
  },
@@ -104,7 +104,7 @@ const CH5_POOL = [
   "explanation": "صحيح.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#env-sectors",
+   "url": "chapters/chapter-5-lesson.html#env-sectors", "page": 88,
    "label": "قطاعات بيئة المنظمة العامة"
   }
  },
@@ -120,7 +120,7 @@ const CH5_POOL = [
   ],
   "answerIndex": 1,
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#studies",
+   "url": "chapters/chapter-5-lesson.html#studies", "page": 94,
    "label": "الفصل 5"
   },
   "book": 6
@@ -137,7 +137,7 @@ const CH5_POOL = [
   ],
   "answerIndex": 0,
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#studies",
+   "url": "chapters/chapter-5-lesson.html#studies", "page": 93,
    "label": "الفصل 5"
   }
  },
@@ -148,7 +148,7 @@ const CH5_POOL = [
   "explanation": "صحيح.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#env-relations",
+   "url": "chapters/chapter-5-lesson.html#env-relations", "page": 96,
    "label": "الفصل 5"
   }
  },
@@ -159,7 +159,7 @@ const CH5_POOL = [
   "explanation": "صحيح.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#perspectives",
+   "url": "chapters/chapter-5-lesson.html#perspectives", "page": 86,
    "label": "منظورات البيئة"
   }
  },
@@ -170,7 +170,7 @@ const CH5_POOL = [
   "explanation": "صحيح.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#env-relations",
+   "url": "chapters/chapter-5-lesson.html#env-relations", "page": 96,
    "label": "علاقة البيئة بالهيكل"
   }
  },
@@ -181,7 +181,7 @@ const CH5_POOL = [
   "explanation": "التصحيح: البيئة المستقرة تقود إلى رسمية أعلى لأنها تقلل من أهمية الاستجابة السريعة.",
   "answer": false,
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#env-relations",
+   "url": "chapters/chapter-5-lesson.html#env-relations", "page": 96,
    "label": "علاقة البيئة بالهيكل"
   }
  },
@@ -192,7 +192,7 @@ const CH5_POOL = [
   "explanation": "يناسبها الهيكل العضوي لأنه أكثر مرونة وقابلية للتكيف.",
   "answer": false,
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#studies",
+   "url": "chapters/chapter-5-lesson.html#studies", "page": 94,
    "label": "دراسة إمري وترست"
   }
  },
@@ -203,7 +203,7 @@ const CH5_POOL = [
   "explanation": "صحيح.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#studies",
+   "url": "chapters/chapter-5-lesson.html#studies", "page": 94,
    "label": "دراسة إمري وترست"
   }
  },
@@ -219,7 +219,7 @@ const CH5_POOL = [
   ],
   "answerIndex": 2,
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#uncertainty",
+   "url": "chapters/chapter-5-lesson.html#uncertainty", "page": 91,
    "label": "مصادر عدم التأكد البيئي"
   }
  },
@@ -235,7 +235,7 @@ const CH5_POOL = [
   ],
   "answerIndex": 2,
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#studies",
+   "url": "chapters/chapter-5-lesson.html#studies", "page": 94,
    "label": "دراسة برنز وستالكر"
   }
  },
@@ -249,7 +249,7 @@ const CH5_POOL = [
    "الدولي"
   ],
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#env-sectors",
+   "url": "chapters/chapter-5-lesson.html#env-sectors", "page": 88,
    "label": "قطاعات بيئة المنظمة العامة"
   }
  },
@@ -264,7 +264,7 @@ const CH5_POOL = [
   ],
   "answerIndex": 0,
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#studies",
+   "url": "chapters/chapter-5-lesson.html#studies", "page": 94,
    "label": "دراسة برنز وستالكر"
   }
  },
@@ -275,7 +275,7 @@ const CH5_POOL = [
   "explanation": "خطأ: ما في منظمة بتشتغل بعيد عن محيطها البيئي المحلي والدولي؛ بتنولد فيه وبتنمو وبتعيد تشكيل حالها حسب متطلباتو.",
   "answer": false,
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#perspectives",
+   "url": "chapters/chapter-5-lesson.html#perspectives", "page": 86,
    "label": "ماهية بيئة المنظمة"
   },
   "book": 3
@@ -287,7 +287,7 @@ const CH5_POOL = [
   "explanation": "صحيح حسب المقرر.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#perspectives",
+   "url": "chapters/chapter-5-lesson.html#perspectives", "page": 86,
    "label": "إدارة بيئة المنظمة"
   },
   "book": 4
@@ -305,7 +305,7 @@ const CH5_POOL = [
   ],
   "answerIndex": 3,
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#uncertainty",
+   "url": "chapters/chapter-5-lesson.html#uncertainty", "page": 91,
    "label": "مصادر عدم التأكد"
   },
   "book": 5
@@ -317,7 +317,7 @@ const CH5_POOL = [
   "explanation": "صحيح حسب المقرر.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#stakeholders",
+   "url": "chapters/chapter-5-lesson.html#stakeholders", "page": 97,
    "label": "أصحاب المصالح"
   }
  },
@@ -328,7 +328,7 @@ const CH5_POOL = [
   "explanation": "خطأ: التوازن ما بيعني المساواة بالمساهمات والمكافآت.",
   "answer": false,
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#stakeholders",
+   "url": "chapters/chapter-5-lesson.html#stakeholders", "page": 99,
    "label": "أصحاب المصالح"
   }
  }

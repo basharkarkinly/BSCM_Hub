@@ -13,7 +13,7 @@ const CH6_POOL = [
   "answerIndex": 0,
   "explanation": "<b>الجدول الزمني للمشروع</b>.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#critical-path",
+   "url": "chapters/chapter-6-lesson.html#critical-path", "page": 170,
    "label": "المسار الحرج"
   }
  },
@@ -30,7 +30,7 @@ const CH6_POOL = [
   "answerIndex": 3,
   "explanation": "CPM <b>حتمية</b> (مدة وحدة)، وPERT <b>احتمالية</b> (تلات مدد).",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#cpm",
+   "url": "chapters/chapter-6-lesson.html#cpm", "page": 170,
    "label": "طريقة المسار الحرج CPM"
   }
  },
@@ -47,7 +47,7 @@ const CH6_POOL = [
   "answerIndex": 3,
   "explanation": "المسار الحرج = <b>أطول مسار</b>.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#critical-path",
+   "url": "chapters/chapter-6-lesson.html#critical-path", "page": 170,
    "label": "المسار الحرج"
   }
  },
@@ -64,7 +64,7 @@ const CH6_POOL = [
   "answerIndex": 1,
   "explanation": "الذهاب للأمام = <b>الأزمنة المبكرة</b> (ES وEF).",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#forward",
+   "url": "chapters/chapter-6-lesson.html#forward", "page": 159,
    "label": "الذهاب للأمام والعودة من الخلف"
   }
  },
@@ -81,7 +81,7 @@ const CH6_POOL = [
   "answerIndex": 2,
   "explanation": "العمل الإضافي منخطّطو <b>بالتدريج كخطة طوارئ</b>، مو بالخطة الأصلية.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#compression",
+   "url": "chapters/chapter-6-lesson.html#compression", "page": 165,
    "label": "ضغط الجدول الزمني"
   }
  },
@@ -98,7 +98,7 @@ const CH6_POOL = [
   "answerIndex": 1,
   "explanation": "<b>المحاكاة</b>.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#techniques",
+   "url": "chapters/chapter-6-lesson.html#techniques", "page": 171,
    "label": "تقنيات التقدير"
   }
  },
@@ -115,7 +115,7 @@ const CH6_POOL = [
   "answerIndex": 0,
   "explanation": "المسار الحرج A–B–D–G–I = 3 + 4 + 5 + 6 + 7 = <b>25</b>.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#forward",
+   "url": "chapters/chapter-6-lesson.html#forward", "page": 159,
    "label": "الذهاب للأمام والعودة من الخلف"
   }
  },
@@ -132,7 +132,7 @@ const CH6_POOL = [
   "answerIndex": 3,
   "explanation": "أطول مسار: <b>A-B-D-G-I</b> = 25 يوم (وكل أنشطتو عومها صفر).",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#float",
+   "url": "chapters/chapter-6-lesson.html#float", "page": 164,
    "label": "فترات العوم والمسار الحرج"
   }
  },
@@ -149,7 +149,7 @@ const CH6_POOL = [
   "answerIndex": 3,
   "explanation": "E بعد C: ES(E) = EF(C) = 3 + 2 = <b>5</b>.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#forward",
+   "url": "chapters/chapter-6-lesson.html#forward", "page": 161,
    "label": "الذهاب للأمام والعودة من الخلف"
   }
  },
@@ -166,7 +166,7 @@ const CH6_POOL = [
   "answerIndex": 2,
   "explanation": "LF(C) = أصغر LS للاحقين (D=7، E=8، F=7) = 7 ← LS = 7 − 2 = <b>5</b>.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#forward",
+   "url": "chapters/chapter-6-lesson.html#forward", "page": 162,
    "label": "الذهاب للأمام والعودة من الخلف"
   }
  },
@@ -183,7 +183,7 @@ const CH6_POOL = [
   "answerIndex": 2,
   "explanation": "ES(H) = 8، وLF(H) = أصغر LS للاحقين (I=18، J=22) = 18 ← LS = 10 ← العوم = 10 − 8 = <b>2</b>.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#float",
+   "url": "chapters/chapter-6-lesson.html#float", "page": 163,
    "label": "فترات العوم والمسار الحرج"
   }
  },
@@ -200,7 +200,7 @@ const CH6_POOL = [
   "answerIndex": 1,
   "explanation": "ES(G) = أكبر EF للسابقين (D=12، E=9) = 12 ← EF = 12 + 6 = <b>18</b>.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#forward",
+   "url": "chapters/chapter-6-lesson.html#forward", "page": 161,
    "label": "الذهاب للأمام والعودة من الخلف"
   }
  },
@@ -217,7 +217,7 @@ const CH6_POOL = [
   "answerIndex": 3,
   "explanation": "كلهن من محدوديتو.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#gantt-limits",
+   "url": "chapters/chapter-6-lesson.html#gantt-limits", "page": 157,
    "label": "محدودية مخطط غانت"
   }
  },
@@ -234,7 +234,7 @@ const CH6_POOL = [
   "answerIndex": 0,
   "explanation": "<b>بالتماثل</b>.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#techniques",
+   "url": "chapters/chapter-6-lesson.html#techniques", "page": 150,
    "label": "تقنيات التقدير"
   }
  },
@@ -245,7 +245,7 @@ const CH6_POOL = [
   "answer": true,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#techniques",
+   "url": "chapters/chapter-6-lesson.html#techniques", "page": 150,
    "label": "تقنيات التقدير"
   }
  },
@@ -256,7 +256,7 @@ const CH6_POOL = [
   "answer": false,
   "explanation": "بالعكس: <b>أدق</b>، بس أغلى وأطول.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#techniques",
+   "url": "chapters/chapter-6-lesson.html#techniques", "page": 150,
    "label": "تقنيات التقدير"
   }
  },
@@ -273,7 +273,7 @@ const CH6_POOL = [
   "answerIndex": 0,
   "explanation": "التقسيم.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#techniques",
+   "url": "chapters/chapter-6-lesson.html#techniques", "page": 150,
    "label": "تقنيات التقدير"
   }
  },
@@ -290,7 +290,7 @@ const CH6_POOL = [
   "answerIndex": 0,
   "explanation": "<b>المعاملات</b>.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#techniques",
+   "url": "chapters/chapter-6-lesson.html#techniques", "page": 151,
    "label": "تقنيات التقدير"
   }
  },
@@ -307,7 +307,7 @@ const CH6_POOL = [
   "answerIndex": 0,
   "explanation": "<b>النمذجة</b>.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#techniques",
+   "url": "chapters/chapter-6-lesson.html#techniques", "page": 150,
    "label": "تقنيات التقدير"
   }
  },
@@ -324,7 +324,7 @@ const CH6_POOL = [
   "answerIndex": 0,
   "explanation": "<b>تحليل الاحتياطي</b>.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#techniques",
+   "url": "chapters/chapter-6-lesson.html#techniques", "page": 153,
    "label": "تقنيات التقدير"
   }
  },
@@ -341,7 +341,7 @@ const CH6_POOL = [
   "answerIndex": 0,
   "explanation": "<b>المقارنة</b>.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#techniques",
+   "url": "chapters/chapter-6-lesson.html#techniques", "page": 150,
    "label": "تقنيات التقدير"
   }
  },
@@ -358,7 +358,7 @@ const CH6_POOL = [
   "answerIndex": 0,
   "explanation": "(2 + 4×5 + 14) ÷ 6 = 36 ÷ 6 = <b>6</b>.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#three-point",
+   "url": "chapters/chapter-6-lesson.html#three-point", "page": 152,
    "label": "التقدير المكوّن من تلات نقاط"
   }
  },
@@ -375,7 +375,7 @@ const CH6_POOL = [
   "answerIndex": 1,
   "explanation": "(4 + 24 + 14) ÷ 6 = 42 ÷ 6 = <b>7</b>.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#three-point",
+   "url": "chapters/chapter-6-lesson.html#three-point", "page": 152,
    "label": "التقدير المكوّن من تلات نقاط"
   }
  },
@@ -392,7 +392,7 @@ const CH6_POOL = [
   "answerIndex": 0,
   "explanation": "(3 + 24 + 9) ÷ 6 = 36 ÷ 6 = <b>6</b>.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#three-point",
+   "url": "chapters/chapter-6-lesson.html#three-point", "page": 152,
    "label": "التقدير المكوّن من تلات نقاط"
   }
  },
@@ -403,7 +403,7 @@ const CH6_POOL = [
   "answer": true,
   "explanation": "صح، والمتفائل والمتشائم وزن 1 لكل واحد، والمجموع ÷ 6.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#three-point",
+   "url": "chapters/chapter-6-lesson.html#three-point", "page": 152,
    "label": "التقدير المكوّن من تلات نقاط"
   }
  },
@@ -420,7 +420,7 @@ const CH6_POOL = [
   "answerIndex": 0,
   "explanation": "−25% لـ +75%.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#accuracy",
+   "url": "chapters/chapter-6-lesson.html#accuracy", "page": 153,
    "label": "دقة التقديرات"
   }
  },
@@ -437,7 +437,7 @@ const CH6_POOL = [
   "answerIndex": 0,
   "explanation": "−10% لـ +25%.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#accuracy",
+   "url": "chapters/chapter-6-lesson.html#accuracy", "page": 153,
    "label": "دقة التقديرات"
   }
  },
@@ -454,7 +454,7 @@ const CH6_POOL = [
   "answerIndex": 0,
   "explanation": "−5% لـ +10%.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#accuracy",
+   "url": "chapters/chapter-6-lesson.html#accuracy", "page": 153,
    "label": "دقة التقديرات"
   }
  },
@@ -471,7 +471,7 @@ const CH6_POOL = [
   "answerIndex": 0,
   "explanation": "10 × 0.75 = 7.5 و10 × 1.75 = <b>17.5</b>.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#accuracy",
+   "url": "chapters/chapter-6-lesson.html#accuracy", "page": 153,
    "label": "دقة التقديرات"
   }
  },
@@ -482,7 +482,7 @@ const CH6_POOL = [
   "answer": true,
   "explanation": "وبيضل مصاري ووقت أقل للمشروع نفسو.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#accuracy",
+   "url": "chapters/chapter-6-lesson.html#accuracy", "page": 153,
    "label": "دقة التقديرات"
   }
  },
@@ -493,7 +493,7 @@ const CH6_POOL = [
   "answer": true,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#gantt",
+   "url": "chapters/chapter-6-lesson.html#gantt", "page": 153,
    "label": "مخطط غانت"
   }
  },
@@ -510,7 +510,7 @@ const CH6_POOL = [
   "answerIndex": 3,
   "explanation": "التلاتة.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#gantt",
+   "url": "chapters/chapter-6-lesson.html#gantt", "page": 155,
    "label": "مخطط غانت"
   }
  },
@@ -527,7 +527,7 @@ const CH6_POOL = [
   "answerIndex": 0,
   "explanation": "معيّن أو مثلث (والاجتماعات دائرة، والمراجعات مربع).",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#gantt",
+   "url": "chapters/chapter-6-lesson.html#gantt", "page": 154,
    "label": "مخطط غانت"
   }
  },
@@ -538,7 +538,7 @@ const CH6_POOL = [
   "answer": true,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#gantt",
+   "url": "chapters/chapter-6-lesson.html#gantt", "page": 153,
    "label": "مخطط غانت"
   }
  },
@@ -549,7 +549,7 @@ const CH6_POOL = [
   "answer": false,
   "explanation": "بالعكس: إعادة التخطيط <b>صعبة بغانت</b> وأسهل بالشبكة.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#gantt-limits",
+   "url": "chapters/chapter-6-lesson.html#gantt-limits", "page": 157,
    "label": "محدودية مخطط غانت"
   }
  },
@@ -560,7 +560,7 @@ const CH6_POOL = [
   "answer": true,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#critical-path",
+   "url": "chapters/chapter-6-lesson.html#critical-path", "page": 157,
    "label": "المسار الحرج"
   }
  },
@@ -571,7 +571,7 @@ const CH6_POOL = [
   "answer": true,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#critical-path",
+   "url": "chapters/chapter-6-lesson.html#critical-path", "page": 158,
    "label": "المسار الحرج"
   }
  },
@@ -582,7 +582,7 @@ const CH6_POOL = [
   "answer": false,
   "explanation": "مو بالضرورة: بيقدر يتأخر لحد فترة عومو.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#critical-path",
+   "url": "chapters/chapter-6-lesson.html#critical-path", "page": 158,
    "label": "المسار الحرج"
   }
  },
@@ -599,7 +599,7 @@ const CH6_POOL = [
   "answerIndex": 0,
   "explanation": "الأنشطة الحرجة.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#critical-path",
+   "url": "chapters/chapter-6-lesson.html#critical-path", "page": 158,
    "label": "المسار الحرج"
   }
  },
@@ -616,7 +616,7 @@ const CH6_POOL = [
   "answerIndex": 0,
   "explanation": "<b>DuPont</b> لبرمجة صيانة المصانع الكيميائية.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#cpm",
+   "url": "chapters/chapter-6-lesson.html#cpm", "page": 159,
    "label": "طريقة المسار الحرج CPM"
   }
  },
@@ -633,7 +633,7 @@ const CH6_POOL = [
   "answerIndex": 0,
   "explanation": "تلات مدد.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#cpm",
+   "url": "chapters/chapter-6-lesson.html#cpm", "page": 159,
    "label": "طريقة المسار الحرج CPM"
   }
  },
@@ -650,7 +650,7 @@ const CH6_POOL = [
   "answerIndex": 0,
   "explanation": "صفر.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#forward",
+   "url": "chapters/chapter-6-lesson.html#forward", "page": 161,
    "label": "الذهاب للأمام والعودة من الخلف"
   }
  },
@@ -667,7 +667,7 @@ const CH6_POOL = [
   "answerIndex": 0,
   "explanation": "<b>أكبر EF</b>.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#forward",
+   "url": "chapters/chapter-6-lesson.html#forward", "page": 161,
    "label": "الذهاب للأمام والعودة من الخلف"
   }
  },
@@ -684,7 +684,7 @@ const CH6_POOL = [
   "answerIndex": 0,
   "explanation": "<b>أصغر LS</b>.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#forward",
+   "url": "chapters/chapter-6-lesson.html#forward", "page": 162,
    "label": "الذهاب للأمام والعودة من الخلف"
   }
  },
@@ -701,7 +701,7 @@ const CH6_POOL = [
   "answerIndex": 0,
   "explanation": "EF = 4 + 6 = <b>10</b>.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#forward",
+   "url": "chapters/chapter-6-lesson.html#forward", "page": 162,
    "label": "الذهاب للأمام والعودة من الخلف"
   }
  },
@@ -718,7 +718,7 @@ const CH6_POOL = [
   "answerIndex": 0,
   "explanation": "LS = 15 − 5 = <b>10</b>.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#forward",
+   "url": "chapters/chapter-6-lesson.html#forward", "page": 162,
    "label": "الذهاب للأمام والعودة من الخلف"
   }
  },
@@ -735,7 +735,7 @@ const CH6_POOL = [
   "answerIndex": 0,
   "explanation": "أكبر EF = <b>9</b>.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#forward",
+   "url": "chapters/chapter-6-lesson.html#forward", "page": 161,
    "label": "الذهاب للأمام والعودة من الخلف"
   }
  },
@@ -752,7 +752,7 @@ const CH6_POOL = [
   "answerIndex": 0,
   "explanation": "أصغر LS = <b>10</b>.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#forward",
+   "url": "chapters/chapter-6-lesson.html#forward", "page": 162,
    "label": "الذهاب للأمام والعودة من الخلف"
   }
  },
@@ -769,7 +769,7 @@ const CH6_POOL = [
   "answerIndex": 0,
   "explanation": "العوم = LS − ES = 9 − 5 = <b>4</b>.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#float",
+   "url": "chapters/chapter-6-lesson.html#float", "page": 163,
    "label": "فترات العوم والمسار الحرج"
   }
  },
@@ -786,7 +786,7 @@ const CH6_POOL = [
   "answerIndex": 0,
   "explanation": "العوم = LF − EF = 0 ← <b>حرج</b>.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#float",
+   "url": "chapters/chapter-6-lesson.html#float", "page": 163,
    "label": "فترات العوم والمسار الحرج"
   }
  },
@@ -797,7 +797,7 @@ const CH6_POOL = [
   "answer": true,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#float",
+   "url": "chapters/chapter-6-lesson.html#float", "page": 163,
    "label": "فترات العوم والمسار الحرج"
   }
  },
@@ -808,7 +808,7 @@ const CH6_POOL = [
   "answer": false,
   "explanation": "ممكن <b>يتغيّر</b> لما نستهلك عوم أنشطة غير حرجة.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#float",
+   "url": "chapters/chapter-6-lesson.html#float", "page": 164,
    "label": "فترات العوم والمسار الحرج"
   }
  },
@@ -825,7 +825,7 @@ const CH6_POOL = [
   "answerIndex": 0,
   "explanation": "38 يوم، والمسار الحرج A–E–F–G–L–N.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#float",
+   "url": "chapters/chapter-6-lesson.html#float", "page": 164,
    "label": "فترات العوم والمسار الحرج"
   }
  },
@@ -836,7 +836,7 @@ const CH6_POOL = [
   "answer": false,
   "explanation": "<b>مو بالضرورة</b>؛ منركّز على المسار الحرج.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#compression",
+   "url": "chapters/chapter-6-lesson.html#compression", "page": 165,
    "label": "ضغط الجدول الزمني"
   }
  },
@@ -853,7 +853,7 @@ const CH6_POOL = [
   "answerIndex": 0,
   "explanation": "ساعتين بس.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#compression",
+   "url": "chapters/chapter-6-lesson.html#compression", "page": 165,
    "label": "ضغط الجدول الزمني"
   }
  },
@@ -870,7 +870,7 @@ const CH6_POOL = [
   "answerIndex": 0,
   "explanation": "بيزيد المخاطر.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#compression",
+   "url": "chapters/chapter-6-lesson.html#compression", "page": 165,
    "label": "ضغط الجدول الزمني"
   }
  },
@@ -881,7 +881,7 @@ const CH6_POOL = [
   "answer": false,
   "explanation": "<b>لا</b>، ما لازم نخفّضها تعسفياً.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#compression",
+   "url": "chapters/chapter-6-lesson.html#compression", "page": 166,
    "label": "ضغط الجدول الزمني"
   }
  },
@@ -898,7 +898,7 @@ const CH6_POOL = [
   "answerIndex": 3,
   "explanation": "كلهن.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#compression",
+   "url": "chapters/chapter-6-lesson.html#compression", "page": 166,
    "label": "ضغط الجدول الزمني"
   }
  },
@@ -909,7 +909,7 @@ const CH6_POOL = [
   "answer": true,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#time-cost",
+   "url": "chapters/chapter-6-lesson.html#time-cost", "page": 166,
    "label": "منحني الزمن-التكلفة"
   }
  },
@@ -926,7 +926,7 @@ const CH6_POOL = [
   "answerIndex": 0,
   "explanation": "الأرخص بالوحدة (من الحرجة).",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#time-cost",
+   "url": "chapters/chapter-6-lesson.html#time-cost", "page": 167,
    "label": "منحني الزمن-التكلفة"
   }
  },
@@ -943,7 +943,7 @@ const CH6_POOL = [
   "answerIndex": 0,
   "explanation": "النقطة C: 10 أسابيع بـ 100,000.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#time-cost",
+   "url": "chapters/chapter-6-lesson.html#time-cost", "page": 168,
    "label": "منحني الزمن-التكلفة"
   }
  },
@@ -954,7 +954,7 @@ const CH6_POOL = [
   "answer": true,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#time-cost",
+   "url": "chapters/chapter-6-lesson.html#time-cost", "page": 167,
    "label": "منحني الزمن-التكلفة"
   }
  }

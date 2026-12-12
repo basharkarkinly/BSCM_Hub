@@ -8,7 +8,7 @@ const CH2_POOL = [
   "answer": false,
   "explanation": "خطأ: يمكن الاستفادة من أدوات Excel (الجدولة والحسابات وSolver) في جوانب من إدارة المشاريع.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#c2-excel-pm",
+   "url": "chapters/chapter-2-lesson.html#c2-excel-pm", "page": 101,
    "label": "Excel وإدارة المشاريع"
   }
  },
@@ -25,7 +25,7 @@ const CH2_POOL = [
   "answerIndex": 0,
   "explanation": "أمر Sort موجود ضمن قائمة Data (البيانات).",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#c2-sort",
+   "url": "chapters/chapter-2-lesson.html#c2-sort", "page": 72,
    "label": "الفرز (Sort)"
   }
  },
@@ -42,7 +42,7 @@ const CH2_POOL = [
   "answerIndex": 1,
   "explanation": "أمر Filter (التصفية) موجود ضمن قائمة Data تماماً مثل Sort.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#c2-filter",
+   "url": "chapters/chapter-2-lesson.html#c2-filter", "page": 77,
    "label": "التصفية (Filter)"
   }
  },
@@ -59,7 +59,7 @@ const CH2_POOL = [
   "answerIndex": 1,
   "explanation": "حالة التأكد تعني أن كل البيانات معروفة ومؤكدة بالكامل دون أي هامش شك.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#c2-certainty",
+   "url": "chapters/chapter-2-lesson.html#c2-certainty", "page": 109,
    "label": "حالة التأكد (Certainty)"
   }
  },
@@ -76,7 +76,7 @@ const CH2_POOL = [
   "answerIndex": 2,
   "explanation": "كل هذه الشروط مطلوبة معاً لبناء قاعدة بيانات سليمة في Excel.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#c2-db-rules",
+   "url": "chapters/chapter-2-lesson.html#c2-db-rules", "page": 65,
    "label": "قاعدة بيانات Excel: الشروط"
   }
  },
@@ -161,7 +161,7 @@ const CH2_POOL = [
   "answerIndex": 3,
   "explanation": "NPV تحسب صافي القيمة الحالية بالاعتماد على معدل خصم وسلسلة تدفقات (دفعات وإيرادات).",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#c2-npv",
+   "url": "chapters/chapter-2-lesson.html#c2-npv", "page": 49,
    "label": "NPV"
   }
  },
@@ -178,7 +178,7 @@ const CH2_POOL = [
   "answerIndex": 1,
   "explanation": "FV = Future Value، تحسب القيمة المستقبلية لاستثمار بدفعات دورية ثابتة ومعدل فائدة ثابت.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#c2-fv",
+   "url": "chapters/chapter-2-lesson.html#c2-fv", "page": 52,
    "label": "FV"
   }
  },
@@ -195,7 +195,7 @@ const CH2_POOL = [
   "answerIndex": 2,
   "explanation": "PV = Present Value، تُحسب بها القيمة الحالية للتدفقات النقدية المستقبلية.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#c2-pv",
+   "url": "chapters/chapter-2-lesson.html#c2-pv", "page": 47,
    "label": "PV"
   }
  },
@@ -229,7 +229,7 @@ const CH2_POOL = [
   "answerIndex": 1,
   "explanation": "أسماء الحقول يجب أن تكون دوماً في السطر الأول من قاعدة البيانات.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#c2-db-rules",
+   "url": "chapters/chapter-2-lesson.html#c2-db-rules", "page": 65,
    "label": "قاعدة بيانات Excel: الشروط"
   }
  },
@@ -263,7 +263,7 @@ const CH2_POOL = [
   "answerIndex": 3,
   "explanation": "تثبيت أحد الاثنين (العمود أو السطر) فقط دون الآخر يُنتج مرجعاً مختلطاً.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#c2-ref-mixed",
+   "url": "chapters/chapter-2-lesson.html#c2-ref-mixed", "page": 81,
    "label": "مختلط"
   }
  },
@@ -297,7 +297,7 @@ const CH2_POOL = [
   "answerIndex": 3,
   "explanation": "المرجع النسبي هو الذي يتغيّر تلقائياً تبعاً لموضع الخلية الجديد.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#c2-ref-relative",
+   "url": "chapters/chapter-2-lesson.html#c2-ref-relative", "page": 81,
    "label": "نسبي"
   }
  },
@@ -348,7 +348,7 @@ const CH2_POOL = [
   "answerIndex": 1,
   "explanation": "? يمثل حرفاً أو رقماً مجهولاً واحداً بالضبط، بعكس * التي تمثل عدداً غير محدد.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#c2-wildcards",
+   "url": "chapters/chapter-2-lesson.html#c2-wildcards", "page": 77,
    "label": "الرموز البديلة (* ? #)"
   }
  },
@@ -365,7 +365,7 @@ const CH2_POOL = [
   "answerIndex": 1,
   "explanation": "التسمية الصحيحة تبدأ بحرف العمود ثم رقم السطر: A5.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#c2-cell-name",
+   "url": "chapters/chapter-2-lesson.html#c2-cell-name", "page": 81,
    "label": "تسمية الخلية (A5)"
   }
  },
@@ -382,7 +382,7 @@ const CH2_POOL = [
   "answerIndex": 2,
   "explanation": "E هو العمود الخامس، و12 هو رقم السطر، فتمثل الخلية: السطر 12 من العمود E (الخامس).",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#c2-cell-name",
+   "url": "chapters/chapter-2-lesson.html#c2-cell-name", "page": 91,
    "label": "تسمية الخلية (A5)"
   }
  },
@@ -399,7 +399,7 @@ const CH2_POOL = [
   "answerIndex": 3,
   "explanation": "=TODAY() تُظهر تاريخ اليوم الحالي فقط دون الوقت.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#c2-today",
+   "url": "chapters/chapter-2-lesson.html#c2-today", "page": 69,
    "label": "TODAY"
   }
  },
@@ -433,7 +433,7 @@ const CH2_POOL = [
   "answerIndex": 3,
   "explanation": "أقصى تاريخ يقبله Excel هو 31/12/9999.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#c2-dates",
+   "url": "chapters/chapter-2-lesson.html#c2-dates", "page": 83,
    "label": "التواريخ في Excel"
   }
  },
@@ -467,7 +467,7 @@ const CH2_POOL = [
   "answerIndex": 1,
   "explanation": "Filter (التصفية) تُظهر فقط السجلات المطابقة للمعيار وتُخفي غيرها دون حذفها.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#c2-filter",
+   "url": "chapters/chapter-2-lesson.html#c2-filter", "page": 77,
    "label": "التصفية (Filter)"
   }
  },
@@ -501,7 +501,7 @@ const CH2_POOL = [
   "answerIndex": 0,
   "explanation": "كل هذه الطرق الأربع مذكورة كطرق صحيحة لإدخال البيانات.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#qn-2-29",
+   "url": "chapters/chapter-2-lesson.html#qn-2-29", "page": 66,
    "label": "وسائط دالة IF"
   }
  },
@@ -518,7 +518,7 @@ const CH2_POOL = [
   "answerIndex": 3,
   "explanation": "1*1=1، ثم 3+1=4، ثم 4=4 → الناتج True.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#c2-bool",
+   "url": "chapters/chapter-2-lesson.html#c2-bool", "page": 80,
    "label": "الدوال والقيم المنطقية"
   }
  },
@@ -535,7 +535,7 @@ const CH2_POOL = [
   "answerIndex": 3,
   "explanation": "Solver تصل لقيمة مثلى بصيغة خلية الهدف من خلال تغيير قيم خلايا مرتبطة وفق قيود محددة.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#c2-solver",
+   "url": "chapters/chapter-2-lesson.html#c2-solver", "page": 101,
    "label": "Solver"
   }
  },
@@ -552,7 +552,7 @@ const CH2_POOL = [
   "answerIndex": 3,
   "explanation": "الاستثمار يُعتبر مربحاً حين تكون NPV > 0.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#c2-npv-profit",
+   "url": "chapters/chapter-2-lesson.html#c2-npv-profit", "page": 51,
    "label": "الاستثمار مربح"
   }
  },
@@ -569,7 +569,7 @@ const CH2_POOL = [
   "answerIndex": 1,
   "explanation": "يُفضّل تخصيص ورقة مستقلة، وإن تعذّر ذلك يجب الفصل بسطر وعمود فارغين.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#c2-db-rules",
+   "url": "chapters/chapter-2-lesson.html#c2-db-rules", "page": 65,
    "label": "قاعدة بيانات Excel: الشروط"
   }
  },
@@ -586,7 +586,7 @@ const CH2_POOL = [
   "answerIndex": 0,
   "explanation": "AutoFilter هي أحد أنواع أمر Filter في قائمة Data.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#c2-filter",
+   "url": "chapters/chapter-2-lesson.html#c2-filter", "page": 75,
    "label": "التصفية (Filter)"
   }
  },
@@ -603,7 +603,7 @@ const CH2_POOL = [
   "answerIndex": 2,
   "explanation": "Data Validation تُقيّد نوع وقيمة البيانات المسموح إدخالها، وتُظهر رسائل تنبيه أو إرشاد.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#c2-validation",
+   "url": "chapters/chapter-2-lesson.html#c2-validation", "page": 69,
    "label": "Data Validation"
   }
  },
@@ -620,7 +620,7 @@ const CH2_POOL = [
   "answerIndex": 3,
   "explanation": "كلا الطرفين مثبتان بالكامل ($ قبل الحرف وقبل الرقم) → مرجع مطلق.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#c2-ref-absolute",
+   "url": "chapters/chapter-2-lesson.html#c2-ref-absolute", "page": 81,
    "label": "مطلق"
   }
  },
@@ -654,7 +654,7 @@ const CH2_POOL = [
   "answerIndex": 0,
   "explanation": "TRUE تُعامَل كـ1 وFALSE كـ0 عند استخدامها داخل عملية حسابية.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#c2-bool",
+   "url": "chapters/chapter-2-lesson.html#c2-bool", "page": 55,
    "label": "الدوال والقيم المنطقية"
   }
  },
@@ -671,7 +671,7 @@ const CH2_POOL = [
   "answerIndex": 2,
   "explanation": "ثلاثة أنواع للمراجع: نسبي، مطلق، مختلط.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#c2-ref-relative",
+   "url": "chapters/chapter-2-lesson.html#c2-ref-relative", "page": 81,
    "label": "نسبي"
   }
  },
@@ -688,7 +688,7 @@ const CH2_POOL = [
   "answerIndex": 3,
   "explanation": "11*1/1 = 11، وبالضمّ (&): \"1\" & \"11\" & \"11\" = \"11111\".",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#c2-order-ops",
+   "url": "chapters/chapter-2-lesson.html#c2-order-ops", "page": 80,
    "label": "ترتيب العمليات الحسابية"
   }
  },
@@ -705,7 +705,7 @@ const CH2_POOL = [
   "answerIndex": 1,
   "explanation": "‎-2/2 = -1، ‎-1×4 = -4، ثم (-4)/(-4) = 1.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#c2-order-ops",
+   "url": "chapters/chapter-2-lesson.html#c2-order-ops", "page": 54,
    "label": "ترتيب العمليات الحسابية"
   }
  },
@@ -722,7 +722,7 @@ const CH2_POOL = [
   "answerIndex": 2,
   "explanation": "3*3=9، و9/2=4.5، وبالتالي 9=4.5 → False = 0. فيكون الناتج 0+11 = 11.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#c2-order-ops",
+   "url": "chapters/chapter-2-lesson.html#c2-order-ops", "page": 80,
    "label": "ترتيب العمليات الحسابية"
   }
  },
@@ -739,7 +739,7 @@ const CH2_POOL = [
   "answerIndex": 1,
   "explanation": "3*3=9 → 9=9 صحيح → True = 1. فيكون الناتج 1+11 = 12.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#c2-order-ops",
+   "url": "chapters/chapter-2-lesson.html#c2-order-ops", "page": 80,
    "label": "ترتيب العمليات الحسابية"
   }
  },
@@ -756,7 +756,7 @@ const CH2_POOL = [
   "answerIndex": 2,
   "explanation": "100-79=21، و21=21 صحيح → True=1، فيكون الناتج 1+79=80.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#c2-order-ops",
+   "url": "chapters/chapter-2-lesson.html#c2-order-ops", "page": 80,
    "label": "ترتيب العمليات الحسابية"
   }
  },
@@ -773,7 +773,7 @@ const CH2_POOL = [
   "answerIndex": 2,
   "explanation": "حسب أولوية العمليات: 8/4=2 أولاً، ثم 8+2=10.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#c2-order-ops",
+   "url": "chapters/chapter-2-lesson.html#c2-order-ops", "page": 101,
    "label": "ترتيب العمليات الحسابية"
   }
  },
@@ -790,7 +790,7 @@ const CH2_POOL = [
   "answerIndex": 2,
   "explanation": "يُحسب الجمع أولاً: 1+10=11، ثم الضمّ: \"10\" & \"11\" = \"1011\".",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#c2-order-ops",
+   "url": "chapters/chapter-2-lesson.html#c2-order-ops", "page": 81,
    "label": "ترتيب العمليات الحسابية"
   }
  },
@@ -807,7 +807,7 @@ const CH2_POOL = [
   "answerIndex": 0,
   "explanation": "8/4=2، و4=2 غير صحيح → الناتج False.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#c2-order-ops",
+   "url": "chapters/chapter-2-lesson.html#c2-order-ops", "page": 80,
    "label": "ترتيب العمليات الحسابية"
   }
  },
@@ -824,7 +824,7 @@ const CH2_POOL = [
   "answerIndex": 0,
   "explanation": "8/2=4، و4=4 صحيح → الناتج True.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#c2-order-ops",
+   "url": "chapters/chapter-2-lesson.html#c2-order-ops", "page": 80,
    "label": "ترتيب العمليات الحسابية"
   }
  },
@@ -841,7 +841,7 @@ const CH2_POOL = [
   "answerIndex": 2,
   "explanation": "232/2=116 أولاً حسب الأولوية، ثم 8+116=124.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#c2-order-ops",
+   "url": "chapters/chapter-2-lesson.html#c2-order-ops", "page": 81,
    "label": "ترتيب العمليات الحسابية"
   }
  },
@@ -858,7 +858,7 @@ const CH2_POOL = [
   "answerIndex": 2,
   "explanation": "4/4=1 أولاً، ثم 17-1+1=17.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#c2-order-ops",
+   "url": "chapters/chapter-2-lesson.html#c2-order-ops", "page": 81,
    "label": "ترتيب العمليات الحسابية"
   }
  },
@@ -875,7 +875,7 @@ const CH2_POOL = [
   "answerIndex": 0,
   "explanation": "SUM ضمن نطاق يتجاهل النص والقيم المنطقية: -5+20+25 = 40.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#c2-sum",
+   "url": "chapters/chapter-2-lesson.html#c2-sum", "page": 77,
    "label": "SUM"
   }
  },
@@ -909,7 +909,7 @@ const CH2_POOL = [
   "answerIndex": 1,
   "explanation": "40 (نتيجة النطاق) + 60 (المضافة مباشرة) = 100.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#c2-sum",
+   "url": "chapters/chapter-2-lesson.html#c2-sum", "page": 64,
    "label": "SUM"
   }
  },
@@ -926,7 +926,7 @@ const CH2_POOL = [
   "answerIndex": 0,
   "explanation": "40 (النطاق) + 1 (TRUE المُدرجة مباشرة كوسيط تُحسب فعلياً) = 41.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#c2-sum",
+   "url": "chapters/chapter-2-lesson.html#c2-sum", "page": 80,
    "label": "SUM"
   }
  },
@@ -943,7 +943,7 @@ const CH2_POOL = [
   "answerIndex": 0,
   "explanation": "SUM(A1:A8) داخل النطاق = 40 (تتجاهل A5,A7,A8 المنطقية)، + TRUE المباشرة = 1 → المجموع 41.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#c2-sum",
+   "url": "chapters/chapter-2-lesson.html#c2-sum", "page": 85,
    "label": "SUM"
   }
  },
@@ -960,7 +960,7 @@ const CH2_POOL = [
   "answerIndex": 3,
   "explanation": "40 (النطاق) + 0 (FALSE المباشرة) = 40.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#c2-sum",
+   "url": "chapters/chapter-2-lesson.html#c2-sum", "page": 64,
    "label": "SUM"
   }
  },
@@ -1045,7 +1045,7 @@ const CH2_POOL = [
   "answerIndex": 2,
   "explanation": "MINA تُدخل النص كـ0 والمنطقية كـ1/0، فتبقى -5 الأصغر على أي حال.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#c2-mina",
+   "url": "chapters/chapter-2-lesson.html#c2-mina", "page": 80,
    "label": "MINA / MAXA"
   }
  },
@@ -1062,7 +1062,7 @@ const CH2_POOL = [
   "answerIndex": 3,
   "explanation": "ضمن A3:A8: 20, 25, TRUE(1), FALSE(0) → الأصغر هو 0 (من FALSE).",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#c2-mina",
+   "url": "chapters/chapter-2-lesson.html#c2-mina", "page": 80,
    "label": "MINA / MAXA"
   }
  },
@@ -1079,7 +1079,7 @@ const CH2_POOL = [
   "answerIndex": 1,
   "explanation": "ضمن A3:A7: 20, 25, TRUE(1), TRUE(1) → الأصغر بينها هو 1.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#c2-mina",
+   "url": "chapters/chapter-2-lesson.html#c2-mina", "page": 80,
    "label": "MINA / MAXA"
   }
  },
@@ -1096,7 +1096,7 @@ const CH2_POOL = [
   "answerIndex": 0,
   "explanation": "المتوسط للأرقام فقط: (-5+20+25)/3 = 13.33.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#c2-average",
+   "url": "chapters/chapter-2-lesson.html#c2-average", "page": 86,
    "label": "AVERAGE"
   }
  },
@@ -1113,7 +1113,7 @@ const CH2_POOL = [
   "answerIndex": 1,
   "explanation": "AVERAGEA تحسب كل الخلايا غير الفارغة (نص=0, منطقية=1/0): (0-5+20+25+1+1+0)/7 = 42/7 = 6.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#c2-averagea",
+   "url": "chapters/chapter-2-lesson.html#c2-averagea", "page": 55,
    "label": "AVERAGEA"
   }
  },
@@ -1130,7 +1130,7 @@ const CH2_POOL = [
   "answerIndex": 2,
   "explanation": "رقم الدالة 1-11 (كـ9=SUM) يشمل الصفوف المخفية بالحساب.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#c2-subtotal",
+   "url": "chapters/chapter-2-lesson.html#c2-subtotal", "page": 85,
    "label": "SUBTOTAL"
   }
  },
@@ -1147,7 +1147,7 @@ const CH2_POOL = [
   "answerIndex": 3,
   "explanation": "إضافة 100 لرقم الدالة (101-111) يجعلها تتجاهل الصفوف المخفية وتحسب الظاهرة فقط.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#c2-subtotal",
+   "url": "chapters/chapter-2-lesson.html#c2-subtotal", "page": 85,
    "label": "SUBTOTAL"
   }
  },
@@ -1164,7 +1164,7 @@ const CH2_POOL = [
   "answerIndex": 0,
   "explanation": "INT تُرجع الجزء الصحيح من الرقم وتحذف الكسور العشرية (بالتقريب للأسفل).",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#c2-int",
+   "url": "chapters/chapter-2-lesson.html#c2-int", "page": 69,
    "label": "INT"
   }
  },
@@ -1181,7 +1181,7 @@ const CH2_POOL = [
   "answerIndex": 2,
   "explanation": "اسم الخلية = دمج حرف العمود ورقم السطر (مثل B7).",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#c2-cell-name",
+   "url": "chapters/chapter-2-lesson.html#c2-cell-name", "page": 77,
    "label": "تسمية الخلية (A5)"
   }
  },
@@ -1198,7 +1198,7 @@ const CH2_POOL = [
   "answerIndex": 1,
   "explanation": "الخلية تقبل أنواعاً متعددة من البيانات: نص، رقم، تاريخ، منطقية، وغيرها.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#c2-cell-types",
+   "url": "chapters/chapter-2-lesson.html#c2-cell-types", "page": 83,
    "label": "أنواع بيانات الخلية"
   }
  },
@@ -1215,7 +1215,7 @@ const CH2_POOL = [
   "answerIndex": 2,
   "explanation": "كلما اقترب R² من 1 كان تطابق خط الاتجاه مع البيانات الفعلية أعلى، وكان الاعتماد عليه أفضل.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#c2-trendline",
+   "url": "chapters/chapter-2-lesson.html#c2-trendline", "page": 98,
    "label": "خط الاتجاه (Trendline)"
   }
  },
@@ -1232,7 +1232,7 @@ const CH2_POOL = [
   "answerIndex": 2,
   "explanation": "برمجيات الحل الأمثل (كـ Solver) هدفها تعظيم/تصغير دالة هدف ضمن قيود — وهي غير مخصصة لجدولة ومراقبة المشاريع (تلك وظيفة أدوات إدارة مشاريع مثل MS Project).",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#c2-solver",
+   "url": "chapters/chapter-2-lesson.html#c2-solver", "page": 100,
    "label": "Solver"
   }
  },
@@ -1266,7 +1266,7 @@ const CH2_POOL = [
   "answerIndex": 0,
   "explanation": "12/3=4 (رقم)، ثم يُضمّ بعملية & مع النص \"وحدة\" لتصبح النتيجة نصاً: \"4وحدة\".",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#c2-order-ops",
+   "url": "chapters/chapter-2-lesson.html#c2-order-ops", "page": 81,
    "label": "ترتيب العمليات الحسابية"
   }
  },
@@ -1283,7 +1283,7 @@ const CH2_POOL = [
   "answerIndex": 3,
   "explanation": "A1 بلا أي علامة $ هو مرجع نسبي بالكامل، يتغيّر العمود والسطر معاً عند النقل.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#c2-ref-relative",
+   "url": "chapters/chapter-2-lesson.html#c2-ref-relative", "page": 81,
    "label": "نسبي"
   }
  },
@@ -1300,7 +1300,7 @@ const CH2_POOL = [
   "answerIndex": 3,
   "explanation": "رقم الدالة 109 (=100+9) يعني SUM لكن مع تجاهل الصفوف المخفية بالتصفية.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#c2-subtotal",
+   "url": "chapters/chapter-2-lesson.html#c2-subtotal", "page": 85,
    "label": "SUBTOTAL"
   }
  },
@@ -1317,7 +1317,7 @@ const CH2_POOL = [
   "answerIndex": 1,
   "explanation": "في المنطق المالي لدوال Excel كـ PV/FV/NPV، الدفعات الصادرة (تدفقات خارجة) تُكتب بقيمة سالبة، والإيرادات (تدفقات داخلة) بقيمة موجبة.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#c2-pv-sign",
+   "url": "chapters/chapter-2-lesson.html#c2-pv-sign", "page": 49,
    "label": "إشارة الدفعات"
   }
  },
@@ -1390,7 +1390,7 @@ const CH2_POOL = [
   "answer": false,
   "explanation": "خطأ: المرجع المطلق يبقى ثابتاً عند النسخ.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#c2-ref-absolute",
+   "url": "chapters/chapter-2-lesson.html#c2-ref-absolute", "page": 81,
    "label": "المرجع المطلق"
   }
  },
@@ -1401,7 +1401,7 @@ const CH2_POOL = [
   "answer": true,
   "explanation": "صحيح.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#c2-bool",
+   "url": "chapters/chapter-2-lesson.html#c2-bool", "page": 81,
    "label": "الدوال والقيم المنطقية"
   }
  },
@@ -1412,7 +1412,7 @@ const CH2_POOL = [
   "answer": false,
   "explanation": "خطأ: ? حرف أو رقم مجهول واحد فقط؛ أما * فبعدد غير محدد.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#c2-wildcards",
+   "url": "chapters/chapter-2-lesson.html#c2-wildcards", "page": 77,
    "label": "الرموز البديلة (* ? #)"
   }
  },
@@ -1423,7 +1423,7 @@ const CH2_POOL = [
   "answer": false,
   "explanation": "خطأ: كلما اقترب R² من 1 زاد الاعتماد على خط الاتجاه.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#c2-trendline",
+   "url": "chapters/chapter-2-lesson.html#c2-trendline", "page": 98,
    "label": "خط الاتجاه (Trendline)"
   }
  },
@@ -1440,7 +1440,7 @@ const CH2_POOL = [
   "answerIndex": 2,
   "explanation": "الضرب قبل الجمع: 3*4=12 ثم 12+2=14.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#c2-order-ops",
+   "url": "chapters/chapter-2-lesson.html#c2-order-ops", "page": 102,
    "label": "ترتيب العمليات الحسابية"
   }
  },
@@ -1457,7 +1457,7 @@ const CH2_POOL = [
   "answerIndex": 2,
   "explanation": "الأقواس أولاً: 5*4=20.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#c2-order-ops",
+   "url": "chapters/chapter-2-lesson.html#c2-order-ops", "page": 81,
    "label": "ترتيب العمليات الحسابية"
   }
  },
@@ -1474,7 +1474,7 @@ const CH2_POOL = [
   "answerIndex": 3,
   "explanation": "القسمة تُنفَّذ من اليسار: 20/4=5 ثم 5/5=1.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#c2-order-ops",
+   "url": "chapters/chapter-2-lesson.html#c2-order-ops", "page": 68,
    "label": "ترتيب العمليات الحسابية"
   }
  },
@@ -1502,7 +1502,7 @@ const CH2_POOL = [
   "explanation": "خطأ: العنوان = حرف العمود ثم رقم السطر، فالعمود الثالث C والسطر الثاني 2 ← العنوان C2.",
   "answer": false,
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#c2-cell-file",
+   "url": "chapters/chapter-2-lesson.html#c2-cell-file", "page": 63,
    "label": "الخلية وملف العمل"
   }
  },
@@ -1513,7 +1513,7 @@ const CH2_POOL = [
   "explanation": "خطأ: كلما اقترب R² من الواحد زاد الاعتماد على خط الاتجاه (بالكتاب مكتوبة «الجذر التربيعي» والمقصود R²).",
   "answer": false,
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#c2-advanced",
+   "url": "chapters/chapter-2-lesson.html#c2-advanced", "page": 98,
    "label": "أدوات التحليل المتقدمة"
   }
  },
@@ -1524,7 +1524,7 @@ const CH2_POOL = [
   "explanation": "صح: قاعدة بيانات Excel مناسبة لاستخدام فردي أو لعدد قليل من المستخدمين، أما الاستخدام الواسع فبيحتاج DBMS.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#c2-database",
+   "url": "chapters/chapter-2-lesson.html#c2-database", "page": 65,
    "label": "قاعدة البيانات في Excel"
   }
  },
@@ -1535,7 +1535,7 @@ const CH2_POOL = [
   "explanation": "صح: تحليل What-If بيقيّم بدائل الحل عبر سيناريوهات مختلفة.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#c2-advanced",
+   "url": "chapters/chapter-2-lesson.html#c2-advanced", "page": 106,
    "label": "أدوات التحليل المتقدمة"
   }
  },
@@ -1557,7 +1557,7 @@ const CH2_POOL = [
   "explanation": "خطأ: برمجيات الحل الأمثل وظيفتها إيجاد أفضل قيمة لدالة الهدف (أكبر ربح/أقل تكلفة)، أما مراقبة وجدولة المشاريع فشغل برمجيات إدارة المشاريع.",
   "answer": false,
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#c2-advanced",
+   "url": "chapters/chapter-2-lesson.html#c2-advanced", "page": 100,
    "label": "أدوات التحليل المتقدمة"
   }
  },
@@ -1568,7 +1568,7 @@ const CH2_POOL = [
   "explanation": "خطأ: القيمة الافتراضية لعدد التكرارات (Iterations) في Solver هي 100.",
   "answer": false,
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#c2-advanced",
+   "url": "chapters/chapter-2-lesson.html#c2-advanced", "page": 101,
    "label": "أدوات التحليل المتقدمة"
   }
  },
@@ -1602,7 +1602,7 @@ const CH2_POOL = [
   ],
   "answerIndex": 0,
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#c2-sort-filter",
+   "url": "chapters/chapter-2-lesson.html#c2-sort-filter", "page": 79,
    "label": "الفرز والتصفية"
   }
  },
@@ -1619,7 +1619,7 @@ const CH2_POOL = [
   ],
   "answerIndex": 0,
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#c2-references",
+   "url": "chapters/chapter-2-lesson.html#c2-references", "page": 81,
    "label": "المراجع"
   }
  },
@@ -1653,7 +1653,7 @@ const CH2_POOL = [
   "answerIndex": 0,
   "explanation": "الترتيب PV(rate;nper;pmt;fv;type): المعدل 6% أولاً، بعدين عدد الدفعات 4، بعدين الدفعة 8000، وfv فاضية، وtype = 0 لأنو العائد بنهاية السنة. النتيجة ≈ -27,720.84.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#ex-pv",
+   "url": "chapters/chapter-2-lesson.html#ex-pv", "page": 52,
    "label": "مثال PV"
   }
  },
@@ -1670,7 +1670,7 @@ const CH2_POOL = [
   "answerIndex": 1,
   "explanation": "لازم rate وnper يكونوا بنفس الوحدة (الشهر): المعدل الشهري = 9% ÷ 12، وعدد الدفعات = 12 × 3 = 36.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#c2-rate-nper",
+   "url": "chapters/chapter-2-lesson.html#c2-rate-nper", "page": 48,
    "label": "نفس الوحدة لـ rate وnper"
   }
  },
@@ -1687,7 +1687,7 @@ const CH2_POOL = [
   "answerIndex": 1,
   "explanation": "NPV بتعتبر أول قيمة بنهاية السنة الأولى، فالتكلفة يلي بتندفع اليوم ما بتنحط جوّا الدالة: منطرحها برّا. النتيجة ≈ 225.39.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#ex-npv",
+   "url": "chapters/chapter-2-lesson.html#ex-npv", "page": 50,
    "label": "مثال NPV"
   }
  },
@@ -1704,7 +1704,7 @@ const CH2_POOL = [
   "answerIndex": 0,
   "explanation": "القاعدة: الاستثمار مربح إذا NPV أكبر من الصفر، مهما كان صغير. ومجموع العوائد بدون خصم (120,000) ما بيعطي القرار لأنو ما بياخد قيمة الزمن بعين الاعتبار.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#c2-npv-profit",
+   "url": "chapters/chapter-2-lesson.html#c2-npv-profit", "page": 51,
    "label": "متى الاستثمار مربح"
   }
  },
@@ -1715,7 +1715,7 @@ const CH2_POOL = [
   "answer": true,
   "explanation": "صح: الإشارة السالبة معناها إنو القيمة الحالية للعوائد أقل من التكلفة، فالاستثمار خاسر.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#ex-npv",
+   "url": "chapters/chapter-2-lesson.html#ex-npv", "page": 50,
    "label": "مثال NPV"
   }
  },
@@ -1726,7 +1726,7 @@ const CH2_POOL = [
   "answer": false,
   "explanation": "خطأ: value1 بتعتبرها NPV بنهاية الفترة الأولى، فلو حطيت التكلفة جوّا بتنخصم سنة بلا داعي. التكلفة المدفوعة اليوم بتنطرح برّا: =NPV(…)-A3.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#ex-npv",
+   "url": "chapters/chapter-2-lesson.html#ex-npv", "page": 50,
    "label": "مثال NPV"
   }
  },
@@ -1743,7 +1743,7 @@ const CH2_POOL = [
   "answerIndex": 0,
   "explanation": "«تعيين الخلية» لازم تكون الخلية يلي فيها الصيغة (NPV)، و«إلى القيمة» القيمة المستهدفة (مثلاً 1)، و«بتغيير الخلية» هي خلية التكلفة.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#c2-goal-seek",
+   "url": "chapters/chapter-2-lesson.html#c2-goal-seek", "page": 51,
    "label": "Goal Seek مع NPV"
   }
  },
@@ -1760,7 +1760,7 @@ const CH2_POOL = [
   "answerIndex": 1,
   "explanation": "type = 1 لما الدفع ببداية الفترة، و0 (الافتراضي) لما يكون بنهايتها. النتيجة هون ≈ 52,078.88.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#ex-fv",
+   "url": "chapters/chapter-2-lesson.html#ex-fv", "page": 53,
    "label": "مثال FV"
   }
  },
@@ -1777,7 +1777,7 @@ const CH2_POOL = [
   "answerIndex": 1,
   "explanation": "pv بتستخدم لدفعة واحدة ببداية الفترة أو لدفعة أولية مختلفة عن الدفعات الدورية، وpmt للدفعة الدورية المتساوية.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#ex-fv",
+   "url": "chapters/chapter-2-lesson.html#ex-fv", "page": 53,
    "label": "مثال FV"
   }
  },
@@ -1788,7 +1788,7 @@ const CH2_POOL = [
   "answer": true,
   "explanation": "صح: الدفعات الصادرة (المدفوعة) سالبة، والإيرادات الداخلة موجبة.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#c2-pv-sign",
+   "url": "chapters/chapter-2-lesson.html#c2-pv-sign", "page": 49,
    "label": "إشارة الدفعات"
   }
  },
@@ -1805,7 +1805,7 @@ const CH2_POOL = [
   "answerIndex": 1,
   "explanation": "CUMIPMT = الفائدة التراكمية بين فترتين. أما CUMPRINC فبترجّع رأس المال التراكمي، وPPMT دفعة رأس المال لفترة وحدة.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#c2-cumipmt",
+   "url": "chapters/chapter-2-lesson.html#c2-cumipmt", "page": 58,
    "label": "CUMIPMT"
   }
  },
@@ -1822,7 +1822,7 @@ const CH2_POOL = [
   "answerIndex": 2,
   "explanation": "CUMPRINC بتحسب الجزء يلي سدّ أصل القرض (رأس المال) بين فترتين، بنفس وسطاء CUMIPMT.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#c2-cumprinc",
+   "url": "chapters/chapter-2-lesson.html#c2-cumprinc", "page": 58,
    "label": "CUMPRINC"
   }
  },
@@ -1839,7 +1839,7 @@ const CH2_POOL = [
   "answerIndex": 0,
   "explanation": "PPMT = الجزء من القسط يلي بيروح لأصل القرض بفترة وحدة (per).",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#c2-ppmt",
+   "url": "chapters/chapter-2-lesson.html#c2-ppmt", "page": 61,
    "label": "PPMT"
   }
  },
@@ -1856,7 +1856,7 @@ const CH2_POOL = [
   "answerIndex": 1,
   "explanation": "EFFECT(nominal_rate;npery): من المعدل الاسمي وعدد مرات التركيب بالسنة للمعدل الفعلي. مثال الكتاب: 5.25% مركّب 4 مرات ← 5.35%.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#c2-effect",
+   "url": "chapters/chapter-2-lesson.html#c2-effect", "page": 60,
    "label": "EFFECT"
   }
  },
@@ -1867,7 +1867,7 @@ const CH2_POOL = [
   "answer": true,
   "explanation": "صح: لأنو الفائدة بتنحسب على الفائدة. بمثال الكتاب 5.25% اسمي ← 5.35% فعلي.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#c2-effect",
+   "url": "chapters/chapter-2-lesson.html#c2-effect", "page": 60,
    "label": "EFFECT"
   }
  },
@@ -1884,7 +1884,7 @@ const CH2_POOL = [
   "answerIndex": 1,
   "explanation": "DB(cost;salvage;life;period;[month]) بتستخدم أسلوب الرصيد المتناقص الثابت.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#c2-db",
+   "url": "chapters/chapter-2-lesson.html#c2-db", "page": 59,
    "label": "DB"
   }
  },
@@ -1901,7 +1901,7 @@ const CH2_POOL = [
   "answerIndex": 2,
   "explanation": "month = عدد أشهر السنة الأولى، وإذا انحذف بيفترض إنو 12.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#c2-db",
+   "url": "chapters/chapter-2-lesson.html#c2-db", "page": 60,
    "label": "DB"
   }
  },
@@ -1918,7 +1918,7 @@ const CH2_POOL = [
   "answerIndex": 0,
   "explanation": "ACCRINT = الفائدة المستحقة لورقة مالية. أما COUPDAYBS فبترجّع عدد الأيام من بداية فترة القسيمة للتسوية.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#c2-accrint",
+   "url": "chapters/chapter-2-lesson.html#c2-accrint", "page": 56,
    "label": "ACCRINT"
   }
  },
@@ -1935,7 +1935,7 @@ const CH2_POOL = [
   "answerIndex": 0,
   "explanation": "COUPDAYBS(settlement;maturity;frequency;[basis]) ← الأيام من بداية فترة القسيمة لتاريخ التسوية. بمثال الكتاب طلعت 71 يوم.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#c2-coupdaybs",
+   "url": "chapters/chapter-2-lesson.html#c2-coupdaybs", "page": 56,
    "label": "COUPDAYBS"
   }
  },
@@ -1952,7 +1952,7 @@ const CH2_POOL = [
   "answerIndex": 1,
   "explanation": "frequency: 1 سنوية، 2 نصف سنوية، 4 ربع سنوية.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#c2-accrint",
+   "url": "chapters/chapter-2-lesson.html#c2-accrint", "page": 56,
    "label": "ACCRINT"
   }
  }

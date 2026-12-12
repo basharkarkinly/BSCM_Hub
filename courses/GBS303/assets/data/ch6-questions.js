@@ -8,7 +8,7 @@ const CH6_POOL = [
   "answer": false,
   "explanation": "خطأ: التوقيع مهم جداً لمعرفة من كتب الرسالة، لأنه سيتحمل المسؤولية.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#letter-types",
+   "url": "chapters/chapter-6-lesson.html#letter-types", "page": 172,
    "label": "الفرق بين الرسائل"
   }
  },
@@ -19,7 +19,7 @@ const CH6_POOL = [
   "answer": true,
   "explanation": "صحيح: هو منظم معلومات شخصية فيه تقويم وتذكيرات.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#email",
+   "url": "chapters/chapter-6-lesson.html#email", "page": 179,
    "label": "البريد الإلكتروني"
   }
  },
@@ -30,7 +30,7 @@ const CH6_POOL = [
   "answer": false,
   "explanation": "خطأ: الأنواع أربعة: شخصية، رسمية، تجارية، شبه رسمية.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#letter-types",
+   "url": "chapters/chapter-6-lesson.html#letter-types", "page": 197,
    "label": "أنواع الرسائل"
   }
  },
@@ -41,7 +41,7 @@ const CH6_POOL = [
   "answer": true,
   "explanation": "صحيح: وهو يساعد في الأرشفة والتصنيف.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#reference",
+   "url": "chapters/chapter-6-lesson.html#reference", "page": 174,
    "label": "المرجع"
   }
  },
@@ -52,7 +52,7 @@ const CH6_POOL = [
   "answer": true,
   "explanation": "صحيح: الاسم، ويمكن إضافة المنصب الوظيفي.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#signature",
+   "url": "chapters/chapter-6-lesson.html#signature", "page": 175,
    "label": "التوقيع"
   }
  },
@@ -63,7 +63,7 @@ const CH6_POOL = [
   "answer": true,
   "explanation": "صحيح: ترتيبه الاسم ثم المنصب ثم بيانات الشركة.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#e-signature",
+   "url": "chapters/chapter-6-lesson.html#e-signature", "page": 181,
    "label": "التوقيع الإلكتروني"
   }
  },
@@ -74,7 +74,7 @@ const CH6_POOL = [
   "answer": false,
   "explanation": "خطأ: العرض والإيضاح مهمان جداً، وإخفاء التفاصيل يضطرنا لرسالة أخرى وهذا يكلف وقتاً ومالاً.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#qn-6-6",
+   "url": "chapters/chapter-6-lesson.html#qn-6-6", "page": 172,
    "label": "الفرق بين الرسائل"
   }
  },
@@ -85,7 +85,7 @@ const CH6_POOL = [
   "answer": true,
   "explanation": "صحيح، وهي غير ضرورية في الشخصية.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#letter-types",
+   "url": "chapters/chapter-6-lesson.html#letter-types", "page": 172,
    "label": "الفرق بين الرسائل"
   }
  },
@@ -96,7 +96,7 @@ const CH6_POOL = [
   "answer": false,
   "explanation": "خطأ: الـ user name هو الاسم الذي اشتركت به، أما مزود الخدمة فهو provider_name.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#email",
+   "url": "chapters/chapter-6-lesson.html#email", "page": 179,
    "label": "البريد الإلكتروني"
   }
  },
@@ -107,7 +107,7 @@ const CH6_POOL = [
   "answer": true,
   "explanation": "صحيح، ولا يمكن استرجاع إيميل أُرسل بالخطأ لشخص خارج مخدمات الشركة.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#outlook-keys",
+   "url": "chapters/chapter-6-lesson.html#outlook-keys", "page": 184,
    "label": "مفاتيح Outlook"
   }
  },
@@ -118,7 +118,7 @@ const CH6_POOL = [
   "answer": true,
   "explanation": "صحيح.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#other-types",
+   "url": "chapters/chapter-6-lesson.html#other-types", "page": 185,
    "label": "المذكرات والتعاميم"
   }
  },
@@ -129,7 +129,7 @@ const CH6_POOL = [
   "answer": true,
   "explanation": "صحيح.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#report",
+   "url": "chapters/chapter-6-lesson.html#report", "page": 186,
    "label": "التقرير"
   }
  },
@@ -140,7 +140,7 @@ const CH6_POOL = [
   "answer": false,
   "explanation": "خطأ: يلتزم الأعضاء بتنفيذ القرارات بعد موافقتهم عليها بالتصويت.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#minutes",
+   "url": "chapters/chapter-6-lesson.html#minutes", "page": 187,
    "label": "محضر الاجتماع"
   }
  },
@@ -157,7 +157,7 @@ const CH6_POOL = [
   "answerIndex": 3,
   "explanation": "كلها من أنواع الرسائل.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#letter-types",
+   "url": "chapters/chapter-6-lesson.html#letter-types", "page": 197,
    "label": "أنواع الرسائل"
   }
  },
@@ -174,7 +174,7 @@ const CH6_POOL = [
   "answerIndex": 3,
   "explanation": "التوقيع والخاتمة والجوهر كلها من أجزاء الرسالة.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#components",
+   "url": "chapters/chapter-6-lesson.html#components", "page": 175,
    "label": "أجزاء الرسالة"
   }
  },
@@ -191,7 +191,7 @@ const CH6_POOL = [
   "answerIndex": 1,
   "explanation": "Forward = تمرير.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#outlook-keys",
+   "url": "chapters/chapter-6-lesson.html#outlook-keys", "page": 181,
    "label": "مفاتيح Outlook"
   }
  },
@@ -208,7 +208,7 @@ const CH6_POOL = [
   "answerIndex": 1,
   "explanation": "هذا تعريف التقرير.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#report",
+   "url": "chapters/chapter-6-lesson.html#report", "page": 186,
    "label": "التقرير"
   }
  },
@@ -225,7 +225,7 @@ const CH6_POOL = [
   "answerIndex": 2,
   "explanation": "الصيغة: user_name@provider_name.extension.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#email",
+   "url": "chapters/chapter-6-lesson.html#email", "page": 179,
    "label": "عنوان البريد الإلكتروني"
   }
  },
@@ -236,7 +236,7 @@ const CH6_POOL = [
   "answer": true,
   "explanation": "صحيح.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#email",
+   "url": "chapters/chapter-6-lesson.html#email", "page": 169,
    "label": "البريد الإلكتروني"
   }
  },
@@ -247,7 +247,7 @@ const CH6_POOL = [
   "answer": true,
   "explanation": "صحيح.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#outlook-keys",
+   "url": "chapters/chapter-6-lesson.html#outlook-keys", "page": 180,
    "label": "مفاتيح Outlook"
   }
  },
@@ -258,7 +258,7 @@ const CH6_POOL = [
   "answer": true,
   "explanation": "صحيح.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#outlook-keys",
+   "url": "chapters/chapter-6-lesson.html#outlook-keys", "page": 181,
    "label": "مفاتيح Outlook"
   }
  },
@@ -269,7 +269,7 @@ const CH6_POOL = [
   "answer": false,
   "explanation": "خطأ: لا تستخدم الرموز التعبيرية ولا خلفيات ملونة مزعجة.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#dos-donts",
+   "url": "chapters/chapter-6-lesson.html#dos-donts", "page": 184,
    "label": "الطريقة الاحترافية"
   }
  },
@@ -280,7 +280,7 @@ const CH6_POOL = [
   "answer": true,
   "explanation": "صحيح.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#dos-donts",
+   "url": "chapters/chapter-6-lesson.html#dos-donts", "page": 185,
    "label": "الطريقة الاحترافية"
   }
  },
@@ -291,7 +291,7 @@ const CH6_POOL = [
   "answer": false,
   "explanation": "خطأ: لا ترد على أي إيميل وأنت غاضب.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#dos-donts",
+   "url": "chapters/chapter-6-lesson.html#dos-donts", "page": 184,
    "label": "الطريقة الاحترافية"
   }
  },
@@ -302,7 +302,7 @@ const CH6_POOL = [
   "answer": true,
   "explanation": "صحيح، بخلاف المذكرة التي لا تتطلب توقيعاً.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#memo-circular",
+   "url": "chapters/chapter-6-lesson.html#memo-circular", "page": 197,
    "label": "المذكرات والتعاميم"
   }
  },
@@ -313,7 +313,7 @@ const CH6_POOL = [
   "answer": false,
   "explanation": "خطأ: يجب أن يكون الورق أبيض ليسهل قراءة المحتوى.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#minutes",
+   "url": "chapters/chapter-6-lesson.html#minutes", "page": 187,
    "label": "محضر الاجتماع"
   }
  },
@@ -324,7 +324,7 @@ const CH6_POOL = [
   "answer": true,
   "explanation": "صحيح.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#features",
+   "url": "chapters/chapter-6-lesson.html#features", "page": 177,
    "label": "خصائص رسالة الأعمال"
   }
  },
@@ -341,7 +341,7 @@ const CH6_POOL = [
   "answerIndex": 0,
   "explanation": "منها: طلب عروض أسعار وإنشاء طلبية ورسائل الشكاوى والتوصية والدعوات.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#usage",
+   "url": "chapters/chapter-6-lesson.html#usage", "page": 191,
    "label": "استخدامات المراسلات التجارية"
   }
  },
@@ -358,7 +358,7 @@ const CH6_POOL = [
   "answerIndex": 2,
   "explanation": "الفاتورة (Invoice).",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#documents",
+   "url": "chapters/chapter-6-lesson.html#documents", "page": 188,
    "label": "أهم الوثائق التجارية"
   }
  },
@@ -375,7 +375,7 @@ const CH6_POOL = [
   "answerIndex": 3,
   "explanation": "الرسائل شبه الرسمية.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#letter-types",
+   "url": "chapters/chapter-6-lesson.html#letter-types", "page": 172,
    "label": "أنواع الرسائل"
   }
  },
@@ -392,7 +392,7 @@ const CH6_POOL = [
   "answerIndex": 3,
   "explanation": "هي النوع الرابع من المراسلات الأساسية.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#types",
+   "url": "chapters/chapter-6-lesson.html#types", "page": 171,
    "label": "أنواع المراسلات"
   }
  },
@@ -403,7 +403,7 @@ const CH6_POOL = [
   "answer": false,
   "explanation": "خطأ: لا يمكن استرجاعه إذا أُرسل لشخص خارج مخدمات الشركة.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#outlook-keys",
+   "url": "chapters/chapter-6-lesson.html#outlook-keys", "page": 184,
    "label": "مفاتيح Outlook"
   }
  },
@@ -414,7 +414,7 @@ const CH6_POOL = [
   "answer": false,
   "explanation": "خطأ: يُكتب الشهر كتابة وليس رقماً لتجنب اللبس بين اليوم والشهر.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#date",
+   "url": "chapters/chapter-6-lesson.html#date", "page": 174,
    "label": "التاريخ"
   }
  },
@@ -425,11 +425,11 @@ const CH6_POOL = [
   "answer": false,
   "explanation": "خطأ: الرسائل التجارية والرسمية تُطبع؛ أما الشخصية فغالباً بخط اليد.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#letter-types",
+   "url": "chapters/chapter-6-lesson.html#letter-types", "page": 173,
    "label": "الفرق بين الرسائل"
   }
  },
   /* ===== أسئلة الكتاب (آخر الفصل) ===== */
-  {book:4, "origin": "bank", "type": "tf", "question": "لا بد من استخدام الألقاب قبل الاسم عند إرسال بريد إلكتروني.", "answer": true, "explanation": "صح حسب المقرر.", "ref": {"url": "chapters/chapter-6-lesson.html#dos-donts", "label": "ما يجب وما لا يجب بالبريد"}},
-  {book:12, "origin": "bank", "type": "mcq", "question": "____ هو عرض مختصر لمجموعة من المعلومات والبيانات التي تتعلق بقضية معينة، بالإضافة إلى كتابة معلومات وحقائق جديدة ومقترحات وتوصيات تخدم القضية التي تم طرحها.", "options": ["المذكرة", "التقرير", "التعميم", "جميع الأجوبة خاطئة"], "answerIndex": 1, "explanation": "هاد تعريف التقرير.", "ref": {"url": "chapters/chapter-6-lesson.html#documents", "label": "الوثائق والتقارير"}}
+  {book:4, "origin": "bank", "type": "tf", "question": "لا بد من استخدام الألقاب قبل الاسم عند إرسال بريد إلكتروني.", "answer": true, "explanation": "صح حسب المقرر.", "ref": {"url": "chapters/chapter-6-lesson.html#dos-donts", "page": 179, "label": "ما يجب وما لا يجب بالبريد"}},
+  {book:12, "origin": "bank", "type": "mcq", "question": "____ هو عرض مختصر لمجموعة من المعلومات والبيانات التي تتعلق بقضية معينة، بالإضافة إلى كتابة معلومات وحقائق جديدة ومقترحات وتوصيات تخدم القضية التي تم طرحها.", "options": ["المذكرة", "التقرير", "التعميم", "جميع الأجوبة خاطئة"], "answerIndex": 1, "explanation": "هاد تعريف التقرير.", "ref": {"url": "chapters/chapter-6-lesson.html#documents", "page": 197, "label": "الوثائق والتقارير"}}
 ];

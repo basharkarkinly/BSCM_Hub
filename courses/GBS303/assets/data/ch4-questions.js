@@ -14,7 +14,7 @@ const CH4_POOL = [
   "answerIndex": 0,
   "explanation": "العرقية (Ethnocentrism) هي النظر إلى ثقافة معينة على إنها متفوقة على الثقافات الأخرى.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#cross-culture",
+   "url": "chapters/chapter-4-lesson.html#cross-culture", "page": 107,
    "label": "التواصل بين الثقافات"
   }
  },
@@ -31,7 +31,7 @@ const CH4_POOL = [
   "answerIndex": 2,
   "explanation": "الفعالية تتحقق لما يُفهم المعنى المقصود بشكل كامل.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#communication",
+   "url": "chapters/chapter-4-lesson.html#communication", "page": 97,
    "label": "التواصل الفعال"
   }
  },
@@ -42,7 +42,7 @@ const CH4_POOL = [
   "answer": true,
   "explanation": "صحيح: مثل مقاطعات الهاتف وكثرة الزوار وعدم الخصوصية.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#barriers",
+   "url": "chapters/chapter-4-lesson.html#barriers", "page": 105,
    "label": "حواجز التواصل"
   }
  },
@@ -53,7 +53,7 @@ const CH4_POOL = [
   "answer": false,
   "explanation": "خطأ: بالعكس، التواصل الفعال ضروري لنجاح التعاون.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#collaboration",
+   "url": "chapters/chapter-4-lesson.html#collaboration", "page": 108,
    "label": "تحسين التعاون"
   }
  },
@@ -70,7 +70,7 @@ const CH4_POOL = [
   "answerIndex": 1,
   "explanation": "الاستماع الفعال: اتخاذ إجراءات لمساعدة شخص ليقول ما يعنيه حقاً.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#listening",
+   "url": "chapters/chapter-4-lesson.html#listening", "page": 112,
    "label": "الاستماع الفعال"
   }
  },
@@ -87,7 +87,7 @@ const CH4_POOL = [
   "answerIndex": 3,
   "explanation": "التفاوض التكاملي (Principled) هدفه Win-win.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#negotiation-types",
+   "url": "chapters/chapter-4-lesson.html#negotiation-types", "page": 129,
    "label": "أنواع التفاوض"
   }
  },
@@ -104,7 +104,7 @@ const CH4_POOL = [
   "answerIndex": 0,
   "explanation": "الأساليب الخمسة: التجنب، المسايرة، المنافسة، التسوية، التعاون.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#conflict-styles",
+   "url": "chapters/chapter-4-lesson.html#conflict-styles", "page": 122,
    "label": "أساليب إدارة النزاع"
   }
  },
@@ -121,7 +121,7 @@ const CH4_POOL = [
   "answerIndex": 3,
   "explanation": "القضايا العاطفية هي الغضب وعدم الثقة والكراهية والخوف، أما الجوهرية فتتعلق بالأهداف والموارد والسياسات.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#conflict",
+   "url": "chapters/chapter-4-lesson.html#conflict", "page": 118,
    "label": "إدارة النزاع"
   }
  },
@@ -132,7 +132,7 @@ const CH4_POOL = [
   "answer": true,
   "explanation": "صحيح: الفعالية تعني تطابق المعنى المقصود مع المفهوم.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#communication",
+   "url": "chapters/chapter-4-lesson.html#communication", "page": 97,
    "label": "التواصل الفعال"
   }
  },
@@ -143,7 +143,7 @@ const CH4_POOL = [
   "answer": true,
   "explanation": "صحيح.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#phone",
+   "url": "chapters/chapter-4-lesson.html#phone", "page": 137,
    "label": "الهاتف والموبايل"
   }
  },
@@ -154,7 +154,7 @@ const CH4_POOL = [
   "answer": false,
   "explanation": "خطأ: الحروف الكبيرة تعطي انطباعاً بأنك تصرخ على القارئ.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#email",
+   "url": "chapters/chapter-4-lesson.html#email", "page": 134,
    "label": "كتابة الإيميل"
   }
  },
@@ -165,7 +165,7 @@ const CH4_POOL = [
   "answer": true,
   "explanation": "صحيح.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#romance",
+   "url": "chapters/chapter-4-lesson.html#romance", "page": 137,
    "label": "العلاقات العاطفية"
   }
  },
@@ -176,7 +176,7 @@ const CH4_POOL = [
   "answer": true,
   "explanation": "صحيح.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#communication",
+   "url": "chapters/chapter-4-lesson.html#communication", "page": 96,
    "label": "التواصل الفعال"
   }
  },
@@ -187,7 +187,7 @@ const CH4_POOL = [
   "answer": true,
   "explanation": "صحيح، وقد يحدث تفاضل بينه وبين التواصل الفعال.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#communication",
+   "url": "chapters/chapter-4-lesson.html#communication", "page": 97,
    "label": "التواصل الفعال"
   }
  },
@@ -198,7 +198,7 @@ const CH4_POOL = [
   "answer": true,
   "explanation": "صحيح: مثل إخفاء الأخبار غير المواتية عن المدير.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#barriers",
+   "url": "chapters/chapter-4-lesson.html#barriers", "page": 103,
    "label": "حواجز التواصل"
   }
  },
@@ -209,7 +209,7 @@ const CH4_POOL = [
   "answer": false,
   "explanation": "خطأ: هذه ميزة القنوات المكتوبة. المحكية أفضل للرسائل المعقدة التي تحتاج تغذية راجعة.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#barriers",
+   "url": "chapters/chapter-4-lesson.html#barriers", "page": 104,
    "label": "حواجز التواصل"
   }
  },
@@ -220,7 +220,7 @@ const CH4_POOL = [
   "answer": true,
   "explanation": "صحيح.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#barriers",
+   "url": "chapters/chapter-4-lesson.html#barriers", "page": 101,
    "label": "حواجز التواصل"
   }
  },
@@ -231,7 +231,7 @@ const CH4_POOL = [
   "answer": false,
   "explanation": "خطأ: لا تفترض وجود خصوصية البريد الإلكتروني بالعمل، واعرف سياسة صاحب العمل.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#collaboration",
+   "url": "chapters/chapter-4-lesson.html#collaboration", "page": 111,
    "label": "تحسين التعاون"
   }
  },
@@ -242,7 +242,7 @@ const CH4_POOL = [
   "answer": true,
   "explanation": "صحيح، وتُعد شكلاً من التواصل غير اللفظي.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#collaboration",
+   "url": "chapters/chapter-4-lesson.html#collaboration", "page": 117,
    "label": "تصميم المساحات"
   }
  },
@@ -253,7 +253,7 @@ const CH4_POOL = [
   "answer": true,
   "explanation": "صحيح.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#collaboration",
+   "url": "chapters/chapter-4-lesson.html#collaboration", "page": 116,
    "label": "التغذية الراجعة البناءة"
   }
  },
@@ -264,7 +264,7 @@ const CH4_POOL = [
   "answer": true,
   "explanation": "صحيح.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#conflict",
+   "url": "chapters/chapter-4-lesson.html#conflict", "page": 119,
    "label": "إدارة النزاع"
   }
  },
@@ -275,7 +275,7 @@ const CH4_POOL = [
   "answer": false,
   "explanation": "خطأ: التجنب = لا تعاون ولا إصرار (توكيد).",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#conflict-styles",
+   "url": "chapters/chapter-4-lesson.html#conflict-styles", "page": 122,
    "label": "أساليب إدارة النزاع"
   }
  },
@@ -286,7 +286,7 @@ const CH4_POOL = [
   "answer": false,
   "explanation": "خطأ: هذا التحكيم. الوسيط يحسّن الاتصال ولا يصدر قراراً ملزماً.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#third-party",
+   "url": "chapters/chapter-4-lesson.html#third-party", "page": 132,
    "label": "الطرف الثالث"
   }
  },
@@ -297,7 +297,7 @@ const CH4_POOL = [
   "answer": true,
   "explanation": "صحيح.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#negotiation-types",
+   "url": "chapters/chapter-4-lesson.html#negotiation-types", "page": 129,
    "label": "أنواع التفاوض"
   }
  },
@@ -308,7 +308,7 @@ const CH4_POOL = [
   "answer": true,
   "explanation": "صحيح.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#negotiation",
+   "url": "chapters/chapter-4-lesson.html#negotiation", "page": 129,
    "label": "إدارة التفاوض"
   }
  },
@@ -319,7 +319,7 @@ const CH4_POOL = [
   "answer": false,
   "explanation": "خطأ: «التكلم كثيراً والاستماع قليلاً» من مطبات التفاوض.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#pitfalls",
+   "url": "chapters/chapter-4-lesson.html#pitfalls", "page": 131,
    "label": "مطبات التفاوض"
   }
  },
@@ -330,7 +330,7 @@ const CH4_POOL = [
   "answer": true,
   "explanation": "صحيح.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#meetings",
+   "url": "chapters/chapter-4-lesson.html#meetings", "page": 136,
    "label": "آداب الاجتماعات"
   }
  },
@@ -341,7 +341,7 @@ const CH4_POOL = [
   "answer": true,
   "explanation": "صحيح.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#phone",
+   "url": "chapters/chapter-4-lesson.html#phone", "page": 136,
    "label": "الهاتف والموبايل"
   }
  },
@@ -352,7 +352,7 @@ const CH4_POOL = [
   "answer": true,
   "explanation": "صحيح.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#office",
+   "url": "chapters/chapter-4-lesson.html#office", "page": 137,
    "label": "آداب المكتب"
   }
  },
@@ -369,7 +369,7 @@ const CH4_POOL = [
   "answerIndex": 3,
   "explanation": "Quality, Cost, Harmony.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#negotiation-criteria",
+   "url": "chapters/chapter-4-lesson.html#negotiation-criteria", "page": 127,
    "label": "معايير التفاوض"
   }
  },
@@ -386,7 +386,7 @@ const CH4_POOL = [
   "answerIndex": 2,
   "explanation": "المنافسة: توكيد بدون تعاون.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#conflict-styles",
+   "url": "chapters/chapter-4-lesson.html#conflict-styles", "page": 122,
    "label": "أساليب إدارة النزاع"
   }
  },
@@ -403,7 +403,7 @@ const CH4_POOL = [
   "answerIndex": 3,
   "explanation": "وكذلك نشر إشاعات كاذبة وتزعزع علاقات الفريق.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#gossip",
+   "url": "chapters/chapter-4-lesson.html#gossip", "page": 138,
    "label": "الثرثرة"
   }
  },
@@ -420,7 +420,7 @@ const CH4_POOL = [
   "answerIndex": 0,
   "explanation": "المُحكِّم يعمل كحَكَم ويصدر قراراً مُلزماً.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#third-party",
+   "url": "chapters/chapter-4-lesson.html#third-party", "page": 132,
    "label": "الطرف الثالث"
   }
  },
@@ -437,7 +437,7 @@ const CH4_POOL = [
   "answerIndex": 2,
   "explanation": "هذه من آداب الاجتماع.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#meetings",
+   "url": "chapters/chapter-4-lesson.html#meetings", "page": 135,
    "label": "آداب الاجتماعات"
   }
  },
@@ -448,7 +448,7 @@ const CH4_POOL = [
   "answer": false,
   "explanation": "خطأ: هذا التواصل المجدي. الفعال هو أن يُفهم المعنى المقصود بشكل كامل.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#communication",
+   "url": "chapters/chapter-4-lesson.html#communication", "page": 97,
    "label": "التواصل الفعال"
   }
  },
@@ -459,7 +459,7 @@ const CH4_POOL = [
   "answer": false,
   "explanation": "خطأ: التكاملي اربح – اربح؛ أما الإفرادي فهو اربح – اخسر.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#negotiation-types",
+   "url": "chapters/chapter-4-lesson.html#negotiation-types", "page": 129,
    "label": "أنواع التفاوض"
   }
  },
@@ -470,7 +470,7 @@ const CH4_POOL = [
   "answer": false,
   "explanation": "خطأ: لا تستعمل البريد الإلكتروني الخاص بالعمل لأغراض شخصية.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#office",
+   "url": "chapters/chapter-4-lesson.html#office", "page": 137,
    "label": "آداب المكتب"
   }
  },
@@ -481,7 +481,7 @@ const CH4_POOL = [
   "answer": false,
   "explanation": "خطأ: هي ممنوعة لأنها تسبب مشاكل وتفقد المصداقية وتصعّب التركيز.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#romance",
+   "url": "chapters/chapter-4-lesson.html#romance", "page": 137,
    "label": "العلاقات العاطفية"
   }
  },
@@ -509,7 +509,7 @@ const CH4_POOL = [
   "explanation": "خطأ: يجب أن تكون مباشرة ومحددة وبوقت مناسب وبجرعات صغيرة.",
   "answer": false,
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#collaboration",
+   "url": "chapters/chapter-4-lesson.html#collaboration", "page": 116,
    "label": "التغذية الراجعة البناءة"
   }
  },
@@ -520,7 +520,7 @@ const CH4_POOL = [
   "explanation": "صحيح، ومن مصادرها سوء اختيار القنوات وسوء التعبير والتدخلات المادية.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#barriers",
+   "url": "chapters/chapter-4-lesson.html#barriers", "page": 102,
    "label": "حواجز التواصل"
   }
  },
@@ -531,7 +531,7 @@ const CH4_POOL = [
   "explanation": "صحيح حسب المقرر.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#collaboration",
+   "url": "chapters/chapter-4-lesson.html#collaboration", "page": 109,
    "label": "تحسين التعاون"
   }
  },
@@ -548,7 +548,7 @@ const CH4_POOL = [
   ],
   "answerIndex": 0,
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#collaboration",
+   "url": "chapters/chapter-4-lesson.html#collaboration", "page": 113,
    "label": "الإصغاء الفعال"
   }
  },
@@ -559,7 +559,7 @@ const CH4_POOL = [
   "explanation": "صحيح (منحنى U المقلوب).",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#conflict",
+   "url": "chapters/chapter-4-lesson.html#conflict", "page": 119,
    "label": "إدارة النزاع"
   }
  },
@@ -570,7 +570,7 @@ const CH4_POOL = [
   "explanation": "صحيح حسب المقرر.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#barriers",
+   "url": "chapters/chapter-4-lesson.html#barriers", "page": 103,
    "label": "حواجز التواصل"
   }
  },
@@ -587,7 +587,7 @@ const CH4_POOL = [
   ],
   "answerIndex": 1,
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#negotiation",
+   "url": "chapters/chapter-4-lesson.html#negotiation", "page": 130,
    "label": "منطقة المساومة"
   }
  },
@@ -598,7 +598,7 @@ const CH4_POOL = [
   "explanation": "صحيح حسب المقرر.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#negotiation",
+   "url": "chapters/chapter-4-lesson.html#negotiation", "page": 130,
    "label": "منطقة المساومة"
   }
  },
@@ -609,7 +609,7 @@ const CH4_POOL = [
   "explanation": "خطأ: لا تسأل فوراً؛ يجب أن يكون رئيسك أو من يجري المقابلة أول من يطرح الراتب.",
   "answer": false,
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#negotiation",
+   "url": "chapters/chapter-4-lesson.html#negotiation", "page": 128,
    "label": "التفاوض على الراتب"
   }
  },
@@ -620,7 +620,7 @@ const CH4_POOL = [
   "explanation": "خطأ: الوسيط لا يصدر قراراً؛ المُحكّم هو من يصدر القرار الملزم.",
   "answer": false,
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#negotiation",
+   "url": "chapters/chapter-4-lesson.html#negotiation", "page": 132,
    "label": "حل نزاع الطرف الثالث"
   }
  },
@@ -631,7 +631,7 @@ const CH4_POOL = [
   "explanation": "صحيح، وكلما كان أقوى وإلى الأعلى زادت العدوانية.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#body-language",
+   "url": "chapters/chapter-4-lesson.html#body-language", "page": 140,
    "label": "لغة الجسد"
   }
  },
@@ -648,7 +648,7 @@ const CH4_POOL = [
   ],
   "answerIndex": 2,
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#body-language",
+   "url": "chapters/chapter-4-lesson.html#body-language", "page": 140,
    "label": "لغة الجسد"
   }
  },
@@ -665,7 +665,7 @@ const CH4_POOL = [
   ],
   "answerIndex": 3,
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#collaboration",
+   "url": "chapters/chapter-4-lesson.html#collaboration", "page": 115,
    "label": "التحدث الفعال"
   }
  },
@@ -676,38 +676,38 @@ const CH4_POOL = [
   "explanation": "صحيح، إلى جانب تجميع المعلومات واتخاذ القرارات والتعلم.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#meetings",
+   "url": "chapters/chapter-4-lesson.html#meetings", "page": 135,
    "label": "إدارة الاجتماعات"
   }
  },
   /* ===== أسئلة الكتاب (آخر الفصل) ===== */
-  {book:1, "origin": "bank", "type": "tf", "question": "التواصل هو عملية شخصية لإرسال الرموز واستقبالها مع الرسائل المرفقة بها.", "answer": true, "explanation": "صح.", "ref": {"url": "chapters/chapter-4-lesson.html#communication", "label": "التواصل"}},
-  {book:2, "origin": "bank", "type": "tf", "question": "يكون الاتصال مجدياً عندما يتم إرسال الرسالة بغض النظر عن الكلفة بالنسبة للمرسل.", "answer": false, "explanation": "خطأ: المجدي هو اللي بيحقق الهدف بأقل كلفة.", "ref": {"url": "chapters/chapter-4-lesson.html#communication", "label": "التواصل"}},
-  {book:3, "origin": "bank", "type": "tf", "question": "يحصل التواصل المقنع عندما يقوم المستقبل بعمل ما يريده منه المرسل، ويتم اكتساب المصداقية بالخبرة، وتعد العلاقات الجيدة ضرورية للتواصل المقنع.", "answer": true, "explanation": "صح.", "ref": {"url": "chapters/chapter-4-lesson.html#communication", "label": "التواصل"}},
-  {book:4, "origin": "bank", "type": "tf", "question": "الضوضاء هي أي شيء يؤثر على فاعلية التواصل؛ والأمثلة الشائعة هي الاستخدام السيئ لقنوات التواصل، والتعبير السيئ أو الشفهي، والتشتت البدني، والتأثير على موقف الشخص.", "answer": true, "explanation": "صح.", "ref": {"url": "chapters/chapter-4-lesson.html#barriers", "label": "معوقات التواصل"}},
-  {book:5, "origin": "bank", "type": "tf", "question": "الشفافية بمعنى أن المعلومات التي يتم نقلها إلى الآخرين صادقة وذات مصداقية، والإفصاح عنها بالكامل هي طريقة مهمة لتحسين التواصل في مكان العمل.", "answer": true, "explanation": "صح.", "ref": {"url": "chapters/chapter-4-lesson.html#communication", "label": "التواصل"}},
-  {book:6, "origin": "bank", "type": "tf", "question": "ليس بالضرورة أن تكون التغذية الراجعة البنّاءة محددة ومباشرة وجيدة التوقيت وتقتصر على الأشياء التي يمكن للمستقبل تغييرها.", "answer": false, "explanation": "خطأ: لازم تكون كذلك.", "ref": {"url": "chapters/chapter-4-lesson.html#communication", "label": "التواصل"}},
-  {book:7, "origin": "bank", "type": "tf", "question": "يمكن أن يؤدي الاختيار الصحيح لقنوات الاتصال واستخدام تكنولوجيا المعلومات إلى تحسين الاتصال في المؤسسات.", "answer": true, "explanation": "صح.", "ref": {"url": "chapters/chapter-4-lesson.html#communication", "label": "التواصل"}},
-  {book:8, "origin": "bank", "type": "tf", "question": "يُعد الوعي والحساسية بين الثقافات أكثر أهمية إذا أردنا التغلب على التأثيرات السلبية للعرقية على التواصل.", "answer": true, "explanation": "صح.", "ref": {"url": "chapters/chapter-4-lesson.html#barriers", "label": "معوقات التواصل"}},
-  {book:9, "origin": "bank", "type": "tf", "question": "لا يحدث النزاع على خلافات حول قضايا جوهرية أو عاطفية.", "answer": false, "explanation": "خطأ: النزاع بيحدث على قضايا جوهرية وعاطفية.", "ref": {"url": "chapters/chapter-4-lesson.html#conflict", "label": "إدارة النزاع"}},
-  {book:10, "origin": "bank", "type": "tf", "question": "تعد مستويات النزاع المعتدلة وظيفية للأداء والإبداع؛ فعندما يكون هناك القليل جداً أو الكثير من النزاع يصبح هناك خلل وظيفي.", "answer": true, "explanation": "صح.", "ref": {"url": "chapters/chapter-4-lesson.html#conflict", "label": "إدارة النزاع"}},
-  {book:11, "origin": "bank", "type": "tf", "question": "يمكن إدارة النزاع من خلال الطرائق الهيكلية وتتضمن عدم تغيير الأشخاص أو الأهداف أو الموارد أو ترتيبات العمل.", "answer": false, "explanation": "خطأ: الطرائق الهيكلية بتتضمن تغيير الأشخاص أو الأهداف أو الموارد أو ترتيبات العمل.", "ref": {"url": "chapters/chapter-4-lesson.html#conflict", "label": "إدارة النزاع"}},
-  {book:12, "origin": "bank", "type": "tf", "question": "تتضمن أساليب إدارة النزاع بين الأفراد: المواجهة والمسايرة والتسوية والمنافسة والتعاون.", "answer": false, "explanation": "خطأ حسب المقرر: الأساليب الخمسة هي التجنب/الانسحاب، المسايرة، المنافسة (التسلط)، التسوية، والتعاون.", "ref": {"url": "chapters/chapter-4-lesson.html#conflict", "label": "إدارة النزاع"}},
-  {book:13, "origin": "bank", "type": "tf", "question": "تُعدّ الأهداف الجوهرية المعنية بالمحتوى وأهداف العلاقات المعنية بعمليات التفاوض مهمة في التفاوض الناجح.", "answer": true, "explanation": "صح.", "ref": {"url": "chapters/chapter-4-lesson.html#negotiation", "label": "التفاوض"}},
-  {book:14, "origin": "bank", "type": "tf", "question": "يحدث التفاوض الفعال عندما يتم حل القضايا الجوهرية بينما تحافظ عملية التفاوض على علاقات عمل جيدة.", "answer": true, "explanation": "صح.", "ref": {"url": "chapters/chapter-4-lesson.html#negotiation", "label": "التفاوض"}},
-  {book:15, "origin": "bank", "type": "tf", "question": "تُشدد المفاوضات الإفرادية على نتائج الربح والخسارة؛ بينما يؤكد التفاوض المبدئي Principled negotiation والذي يسمى أحياناً التفاوض التكاملي على الجدوى.", "answer": false, "explanation": "خطأ حسب المقرر: التفاوض المبدئي (التكاملي) بيركّز على المصالح والمكاسب المشتركة (ربح–ربح).", "ref": {"url": "chapters/chapter-4-lesson.html#negotiation", "label": "التفاوض"}},
-  {book:16, "origin": "bank", "type": "tf", "question": "تشتمل مآزق التفاوض الشائعة على: أسطورة الفطيرة الثابتة، الثقة الزائدة وتجاهل احتياجات الآخر، «التكلم» كثيراً و«الاستماع» قليلاً، وساحة اللامبالاة.", "answer": false, "explanation": "خطأ حسب المقرر: ساحة اللامبالاة مو من المآزق.", "ref": {"url": "chapters/chapter-4-lesson.html#negotiation", "label": "التفاوض"}},
-  {book:17, "origin": "bank", "type": "tf", "question": "الوساطة والتحكيم مقاربتان منظمتان لحل النزاعات من طرف ثالث.", "answer": true, "explanation": "صح.", "ref": {"url": "chapters/chapter-4-lesson.html#negotiation", "label": "التفاوض"}},
-  {book:18, "origin": "bank", "type": "mcq", "question": "عندما يكون المعنى المقصود من المرسل والمعنى المفسر من قبل المستقبل هو نفسه، يكون التواصل:", "options": ["فعالاً", "مقنعاً", "انتقائياً", "مجدياً"], "answerIndex": 0, "explanation": "تطابق المعنى = تواصل فعال.", "ref": {"url": "chapters/chapter-4-lesson.html#communication", "label": "التواصل"}},
-  {book:19, "origin": "bank", "type": "mcq", "question": "إن إعادة التفكير بما يقال وإعادة صياغة الكلمات للوصول إلى فهم أفضل لما يقوله شخص آخر في التواصل هو سمة من سمات:", "options": ["الرسائل المختلطة", "الاستماع الفعال (الإصغاء)", "التخطيط", "النزاع الخاسر"], "answerIndex": 1, "explanation": "هاد جوهر الإصغاء الفعال.", "ref": {"url": "chapters/chapter-4-lesson.html#communication", "label": "التواصل"}},
-  {book:20, "origin": "bank", "type": "mcq", "question": "ما أفضل مثال على قيام المشرف بعمل ملاحظات وصفية بدلاً من التقويمية؟", "options": ["أنت مهمل", "أنت غير مسؤول", "تسبب لي الكثير من المشكلات", "لقد تأخرت عن العمل ثلاثة أيام في هذا الشهر"], "answerIndex": 3, "explanation": "الملاحظة الوصفية بتوصف سلوك محدد بدون حكم.", "ref": {"url": "chapters/chapter-4-lesson.html#communication", "label": "التواصل"}},
-  {book:21, "origin": "bank", "type": "mcq", "question": "عندما يستخدم المدير البريد الإلكتروني لإيصال رسالة معينة وكان من الأفضل أن يتم تسليمها وجهاً لوجه، فإن عملية الاتصال هذه تعاني من:", "options": ["مشكلة في المعنى", "الاختيار السيئ لقنوات الاتصال", "التدخلات المادية", "المعلومات الزائدة"], "answerIndex": 0, "explanation": "حسب الكتاب: مشكلة في المعنى. (الخيار ب منطقي كمان، بس المقرر اعتمد أ.)", "ref": {"url": "chapters/chapter-4-lesson.html#barriers", "label": "معوقات التواصل"}},
-  {book:22, "origin": "bank", "type": "mcq", "question": "إذا قام شخص بزيارة بلد أجنبي واستخدم إيماءات مألوفة في بلده الأم حتى بعد أن عرف أنها تسيء إلى سكان البلد، فهذا يعني أن الزائر:", "options": ["مستمع سلبي", "متحيز لعرق ما", "أكثر جدوى من أن يكون فعالاً", "مستمع نشط"], "answerIndex": 1, "explanation": "العرقية/الإثنية: النظر لثقافته كمتفوقة.", "ref": {"url": "chapters/chapter-4-lesson.html#barriers", "label": "معوقات التواصل"}},
-  {book:23, "origin": "bank", "type": "mcq", "question": "من أجل أن يكون المدير مقنعاً أثناء تواصله مع الآخرين في العمل، يجب عليه بناء المصداقية من خلال:", "options": ["التأكد من أن مكافآت الالتزام بالعمل واضحة", "التأكد من أن العقوبات المفروضة بسبب عدم الالتزام واضحة", "التأكد من أنهم يعرفون من هو الرئيس", "التأكد من إقامة علاقات عمل جيدة"], "answerIndex": 3, "explanation": "العلاقات الجيدة ضرورية للتواصل المقنع.", "ref": {"url": "chapters/chapter-4-lesson.html#communication", "label": "التواصل"}},
-  {book:24, "origin": "bank", "type": "mcq", "question": "إن المدير الذي يفهم أهمية التقارب proxemics (استخدام المساحات في مكان العمل) في التواصل فمن المرجح أن:", "options": ["يتجنب إرسال رسائل متباينة", "يرتب مساحات العمل لتشجيع التفاعل", "يحذر جداً في اختيار الكلمات المكتوبة والمنطوقة", "يستخدم رسائل البريد الإلكتروني بشكل متكرر"], "answerIndex": 1, "explanation": "التقارب = ترتيب المساحات لتسهيل التفاعل.", "ref": {"url": "chapters/chapter-4-lesson.html#communication", "label": "التواصل"}},
-  {book:25, "origin": "bank", "type": "mcq", "question": "إن اللجوء إلى وضع أهداف للمرؤوسين هو مثال على ____ وهو منهج لإدارة النزاع.", "options": ["التجنب/الانسحاب", "طريقة إعادة الهيكلة لإدارة النزاع", "النزاع المعطل للأداء", "الخدمة الذاتية"], "answerIndex": 1, "explanation": "من الطرائق الهيكلية لإدارة النزاع.", "ref": {"url": "chapters/chapter-4-lesson.html#conflict", "label": "إدارة النزاع"}},
-  {book:26, "origin": "bank", "type": "mcq", "question": "عندما يكون الشخص متعاوناً للغاية ولكن ليس لديه توكيد، ويترك رغبات الآخرين تحكم الموقف، يشار إلى أسلوب إدارة النزاع على أنه:", "options": ["التجنب/الانسحاب", "المتسلط", "المسايرة", "التعاون"], "answerIndex": 2, "explanation": "تعاون عالي + توكيد منخفض = مسايرة.", "ref": {"url": "chapters/chapter-4-lesson.html#conflict", "label": "إدارة النزاع"}},
-  {book:27, "origin": "bank", "type": "mcq", "question": "المعايير الثلاثة للتفاوض الفعال هي الجودة والتكلفة و:", "options": ["الانسجام في التفاوض", "الجدول الزمني", "الجدوى", "الفعالية"], "answerIndex": 0, "explanation": "الجودة + التكلفة + الانسجام.", "ref": {"url": "chapters/chapter-4-lesson.html#negotiation", "label": "التفاوض"}},
-  {book:28, "origin": "bank", "type": "mcq", "question": "في التفاوض التقليدي، يُعرَّف الفرق بين طرفي التفاوض على أنه المسافة بين الحد الأدنى لنقطة طرف واحد والنقطة القصوى للطرف الآخر باسم:", "options": ["باتنا BATNA", "ساحة اللامبالاة", "أسطورة الفطيرة الثابتة", "منطقة المساومة"], "answerIndex": 3, "explanation": "منطقة المساومة.", "ref": {"url": "chapters/chapter-4-lesson.html#negotiation", "label": "التفاوض"}},
-  {book:29, "origin": "bank", "type": "mcq", "question": "القاعدة الأولى لكسب الاتفاقات المتكاملة في المفاوضات هي:", "options": ["فصل الأشخاص عن المشكلة", "التركيز على المناصب", "التعامل مع الحد الأدنى من البدائل", "تجنب وضع معايير لقياس النتائج"], "answerIndex": 0, "explanation": "القاعدة الأولى للتفاوض المبدئي.", "ref": {"url": "chapters/chapter-4-lesson.html#negotiation", "label": "التفاوض"}}
+  {book:1, "origin": "bank", "type": "tf", "question": "التواصل هو عملية شخصية لإرسال الرموز واستقبالها مع الرسائل المرفقة بها.", "answer": true, "explanation": "صح.", "ref": {"url": "chapters/chapter-4-lesson.html#communication", "page": 95, "label": "التواصل"}},
+  {book:2, "origin": "bank", "type": "tf", "question": "يكون الاتصال مجدياً عندما يتم إرسال الرسالة بغض النظر عن الكلفة بالنسبة للمرسل.", "answer": false, "explanation": "خطأ: المجدي هو اللي بيحقق الهدف بأقل كلفة.", "ref": {"url": "chapters/chapter-4-lesson.html#communication", "page": 97, "label": "التواصل"}},
+  {book:3, "origin": "bank", "type": "tf", "question": "يحصل التواصل المقنع عندما يقوم المستقبل بعمل ما يريده منه المرسل، ويتم اكتساب المصداقية بالخبرة، وتعد العلاقات الجيدة ضرورية للتواصل المقنع.", "answer": true, "explanation": "صح.", "ref": {"url": "chapters/chapter-4-lesson.html#communication", "page": 99, "label": "التواصل"}},
+  {book:4, "origin": "bank", "type": "tf", "question": "الضوضاء هي أي شيء يؤثر على فاعلية التواصل؛ والأمثلة الشائعة هي الاستخدام السيئ لقنوات التواصل، والتعبير السيئ أو الشفهي، والتشتت البدني، والتأثير على موقف الشخص.", "answer": true, "explanation": "صح.", "ref": {"url": "chapters/chapter-4-lesson.html#barriers", "page": 102, "label": "معوقات التواصل"}},
+  {book:5, "origin": "bank", "type": "tf", "question": "الشفافية بمعنى أن المعلومات التي يتم نقلها إلى الآخرين صادقة وذات مصداقية، والإفصاح عنها بالكامل هي طريقة مهمة لتحسين التواصل في مكان العمل.", "answer": true, "explanation": "صح.", "ref": {"url": "chapters/chapter-4-lesson.html#communication", "page": 109, "label": "التواصل"}},
+  {book:6, "origin": "bank", "type": "tf", "question": "ليس بالضرورة أن تكون التغذية الراجعة البنّاءة محددة ومباشرة وجيدة التوقيت وتقتصر على الأشياء التي يمكن للمستقبل تغييرها.", "answer": false, "explanation": "خطأ: لازم تكون كذلك.", "ref": {"url": "chapters/chapter-4-lesson.html#communication", "page": 116, "label": "التواصل"}},
+  {book:7, "origin": "bank", "type": "tf", "question": "يمكن أن يؤدي الاختيار الصحيح لقنوات الاتصال واستخدام تكنولوجيا المعلومات إلى تحسين الاتصال في المؤسسات.", "answer": true, "explanation": "صح.", "ref": {"url": "chapters/chapter-4-lesson.html#communication", "page": 109, "label": "التواصل"}},
+  {book:8, "origin": "bank", "type": "tf", "question": "يُعد الوعي والحساسية بين الثقافات أكثر أهمية إذا أردنا التغلب على التأثيرات السلبية للعرقية على التواصل.", "answer": true, "explanation": "صح.", "ref": {"url": "chapters/chapter-4-lesson.html#barriers", "page": 102, "label": "معوقات التواصل"}},
+  {book:9, "origin": "bank", "type": "tf", "question": "لا يحدث النزاع على خلافات حول قضايا جوهرية أو عاطفية.", "answer": false, "explanation": "خطأ: النزاع بيحدث على قضايا جوهرية وعاطفية.", "ref": {"url": "chapters/chapter-4-lesson.html#conflict", "page": 118, "label": "إدارة النزاع"}},
+  {book:10, "origin": "bank", "type": "tf", "question": "تعد مستويات النزاع المعتدلة وظيفية للأداء والإبداع؛ فعندما يكون هناك القليل جداً أو الكثير من النزاع يصبح هناك خلل وظيفي.", "answer": true, "explanation": "صح.", "ref": {"url": "chapters/chapter-4-lesson.html#conflict", "page": 119, "label": "إدارة النزاع"}},
+  {book:11, "origin": "bank", "type": "tf", "question": "يمكن إدارة النزاع من خلال الطرائق الهيكلية وتتضمن عدم تغيير الأشخاص أو الأهداف أو الموارد أو ترتيبات العمل.", "answer": false, "explanation": "خطأ: الطرائق الهيكلية بتتضمن تغيير الأشخاص أو الأهداف أو الموارد أو ترتيبات العمل.", "ref": {"url": "chapters/chapter-4-lesson.html#conflict", "page": 125, "label": "إدارة النزاع"}},
+  {book:12, "origin": "bank", "type": "tf", "question": "تتضمن أساليب إدارة النزاع بين الأفراد: المواجهة والمسايرة والتسوية والمنافسة والتعاون.", "answer": false, "explanation": "خطأ حسب المقرر: الأساليب الخمسة هي التجنب/الانسحاب، المسايرة، المنافسة (التسلط)، التسوية، والتعاون.", "ref": {"url": "chapters/chapter-4-lesson.html#conflict", "page": 122, "label": "إدارة النزاع"}},
+  {book:13, "origin": "bank", "type": "tf", "question": "تُعدّ الأهداف الجوهرية المعنية بالمحتوى وأهداف العلاقات المعنية بعمليات التفاوض مهمة في التفاوض الناجح.", "answer": true, "explanation": "صح.", "ref": {"url": "chapters/chapter-4-lesson.html#negotiation", "page": 127, "label": "التفاوض"}},
+  {book:14, "origin": "bank", "type": "tf", "question": "يحدث التفاوض الفعال عندما يتم حل القضايا الجوهرية بينما تحافظ عملية التفاوض على علاقات عمل جيدة.", "answer": true, "explanation": "صح.", "ref": {"url": "chapters/chapter-4-lesson.html#negotiation", "page": 127, "label": "التفاوض"}},
+  {book:15, "origin": "bank", "type": "tf", "question": "تُشدد المفاوضات الإفرادية على نتائج الربح والخسارة؛ بينما يؤكد التفاوض المبدئي Principled negotiation والذي يسمى أحياناً التفاوض التكاملي على الجدوى.", "answer": false, "explanation": "خطأ حسب المقرر: التفاوض المبدئي (التكاملي) بيركّز على المصالح والمكاسب المشتركة (ربح–ربح).", "ref": {"url": "chapters/chapter-4-lesson.html#negotiation", "page": 129, "label": "التفاوض"}},
+  {book:16, "origin": "bank", "type": "tf", "question": "تشتمل مآزق التفاوض الشائعة على: أسطورة الفطيرة الثابتة، الثقة الزائدة وتجاهل احتياجات الآخر، «التكلم» كثيراً و«الاستماع» قليلاً، وساحة اللامبالاة.", "answer": false, "explanation": "خطأ حسب المقرر: ساحة اللامبالاة مو من المآزق.", "ref": {"url": "chapters/chapter-4-lesson.html#negotiation", "page": 131, "label": "التفاوض"}},
+  {book:17, "origin": "bank", "type": "tf", "question": "الوساطة والتحكيم مقاربتان منظمتان لحل النزاعات من طرف ثالث.", "answer": true, "explanation": "صح.", "ref": {"url": "chapters/chapter-4-lesson.html#negotiation", "page": 132, "label": "التفاوض"}},
+  {book:18, "origin": "bank", "type": "mcq", "question": "عندما يكون المعنى المقصود من المرسل والمعنى المفسر من قبل المستقبل هو نفسه، يكون التواصل:", "options": ["فعالاً", "مقنعاً", "انتقائياً", "مجدياً"], "answerIndex": 0, "explanation": "تطابق المعنى = تواصل فعال.", "ref": {"url": "chapters/chapter-4-lesson.html#communication", "page": 97, "label": "التواصل"}},
+  {book:19, "origin": "bank", "type": "mcq", "question": "إن إعادة التفكير بما يقال وإعادة صياغة الكلمات للوصول إلى فهم أفضل لما يقوله شخص آخر في التواصل هو سمة من سمات:", "options": ["الرسائل المختلطة", "الاستماع الفعال (الإصغاء)", "التخطيط", "النزاع الخاسر"], "answerIndex": 1, "explanation": "هاد جوهر الإصغاء الفعال.", "ref": {"url": "chapters/chapter-4-lesson.html#communication", "page": 112, "label": "التواصل"}},
+  {book:20, "origin": "bank", "type": "mcq", "question": "ما أفضل مثال على قيام المشرف بعمل ملاحظات وصفية بدلاً من التقويمية؟", "options": ["أنت مهمل", "أنت غير مسؤول", "تسبب لي الكثير من المشكلات", "لقد تأخرت عن العمل ثلاثة أيام في هذا الشهر"], "answerIndex": 3, "explanation": "الملاحظة الوصفية بتوصف سلوك محدد بدون حكم.", "ref": {"url": "chapters/chapter-4-lesson.html#communication", "page": 116, "label": "التواصل"}},
+  {book:21, "origin": "bank", "type": "mcq", "question": "عندما يستخدم المدير البريد الإلكتروني لإيصال رسالة معينة وكان من الأفضل أن يتم تسليمها وجهاً لوجه، فإن عملية الاتصال هذه تعاني من:", "options": ["مشكلة في المعنى", "الاختيار السيئ لقنوات الاتصال", "التدخلات المادية", "المعلومات الزائدة"], "answerIndex": 0, "explanation": "حسب الكتاب: مشكلة في المعنى. (الخيار ب منطقي كمان، بس المقرر اعتمد أ.)", "ref": {"url": "chapters/chapter-4-lesson.html#barriers", "page": 101, "label": "معوقات التواصل"}},
+  {book:22, "origin": "bank", "type": "mcq", "question": "إذا قام شخص بزيارة بلد أجنبي واستخدم إيماءات مألوفة في بلده الأم حتى بعد أن عرف أنها تسيء إلى سكان البلد، فهذا يعني أن الزائر:", "options": ["مستمع سلبي", "متحيز لعرق ما", "أكثر جدوى من أن يكون فعالاً", "مستمع نشط"], "answerIndex": 1, "explanation": "العرقية/الإثنية: النظر لثقافته كمتفوقة.", "ref": {"url": "chapters/chapter-4-lesson.html#barriers", "page": 144, "label": "معوقات التواصل"}},
+  {book:23, "origin": "bank", "type": "mcq", "question": "من أجل أن يكون المدير مقنعاً أثناء تواصله مع الآخرين في العمل، يجب عليه بناء المصداقية من خلال:", "options": ["التأكد من أن مكافآت الالتزام بالعمل واضحة", "التأكد من أن العقوبات المفروضة بسبب عدم الالتزام واضحة", "التأكد من أنهم يعرفون من هو الرئيس", "التأكد من إقامة علاقات عمل جيدة"], "answerIndex": 3, "explanation": "العلاقات الجيدة ضرورية للتواصل المقنع.", "ref": {"url": "chapters/chapter-4-lesson.html#communication", "page": 144, "label": "التواصل"}},
+  {book:24, "origin": "bank", "type": "mcq", "question": "إن المدير الذي يفهم أهمية التقارب proxemics (استخدام المساحات في مكان العمل) في التواصل فمن المرجح أن:", "options": ["يتجنب إرسال رسائل متباينة", "يرتب مساحات العمل لتشجيع التفاعل", "يحذر جداً في اختيار الكلمات المكتوبة والمنطوقة", "يستخدم رسائل البريد الإلكتروني بشكل متكرر"], "answerIndex": 1, "explanation": "التقارب = ترتيب المساحات لتسهيل التفاعل.", "ref": {"url": "chapters/chapter-4-lesson.html#communication", "page": 144, "label": "التواصل"}},
+  {book:25, "origin": "bank", "type": "mcq", "question": "إن اللجوء إلى وضع أهداف للمرؤوسين هو مثال على ____ وهو منهج لإدارة النزاع.", "options": ["التجنب/الانسحاب", "طريقة إعادة الهيكلة لإدارة النزاع", "النزاع المعطل للأداء", "الخدمة الذاتية"], "answerIndex": 1, "explanation": "من الطرائق الهيكلية لإدارة النزاع.", "ref": {"url": "chapters/chapter-4-lesson.html#conflict", "page": 144, "label": "إدارة النزاع"}},
+  {book:26, "origin": "bank", "type": "mcq", "question": "عندما يكون الشخص متعاوناً للغاية ولكن ليس لديه توكيد، ويترك رغبات الآخرين تحكم الموقف، يشار إلى أسلوب إدارة النزاع على أنه:", "options": ["التجنب/الانسحاب", "المتسلط", "المسايرة", "التعاون"], "answerIndex": 2, "explanation": "تعاون عالي + توكيد منخفض = مسايرة.", "ref": {"url": "chapters/chapter-4-lesson.html#conflict", "page": 144, "label": "إدارة النزاع"}},
+  {book:27, "origin": "bank", "type": "mcq", "question": "المعايير الثلاثة للتفاوض الفعال هي الجودة والتكلفة و:", "options": ["الانسجام في التفاوض", "الجدول الزمني", "الجدوى", "الفعالية"], "answerIndex": 0, "explanation": "الجودة + التكلفة + الانسجام.", "ref": {"url": "chapters/chapter-4-lesson.html#negotiation", "page": 127, "label": "التفاوض"}},
+  {book:28, "origin": "bank", "type": "mcq", "question": "في التفاوض التقليدي، يُعرَّف الفرق بين طرفي التفاوض على أنه المسافة بين الحد الأدنى لنقطة طرف واحد والنقطة القصوى للطرف الآخر باسم:", "options": ["باتنا BATNA", "ساحة اللامبالاة", "أسطورة الفطيرة الثابتة", "منطقة المساومة"], "answerIndex": 3, "explanation": "منطقة المساومة.", "ref": {"url": "chapters/chapter-4-lesson.html#negotiation", "page": 130, "label": "التفاوض"}},
+  {book:29, "origin": "bank", "type": "mcq", "question": "القاعدة الأولى لكسب الاتفاقات المتكاملة في المفاوضات هي:", "options": ["فصل الأشخاص عن المشكلة", "التركيز على المناصب", "التعامل مع الحد الأدنى من البدائل", "تجنب وضع معايير لقياس النتائج"], "answerIndex": 0, "explanation": "القاعدة الأولى للتفاوض المبدئي.", "ref": {"url": "chapters/chapter-4-lesson.html#negotiation", "page": 145, "label": "التفاوض"}}
 ];

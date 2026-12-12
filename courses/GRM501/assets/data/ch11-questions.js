@@ -8,7 +8,7 @@ const CH11_POOL = [
   "explanation": "صحيح — وهاد يضمن عينة ممثلة غير متحيزة، وليس للباحث أي دخل باختيار مفرداتها.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#sample-kinds",
+   "url": "chapters/chapter-11-lesson.html#sample-kinds", "page": 248,
    "label": "العشوائية وغير العشوائية"
   }
  },
@@ -19,7 +19,7 @@ const CH11_POOL = [
   "explanation": "خطأ — بالعكس، العينات غير العشوائية تعتمد على تقديرات ومعايير يضعها الباحث بنفسه.",
   "answer": false,
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#sample-kinds",
+   "url": "chapters/chapter-11-lesson.html#sample-kinds", "page": 248,
    "label": "العشوائية وغير العشوائية"
   }
  },
@@ -35,7 +35,7 @@ const CH11_POOL = [
   "answerIndex": 2,
   "explanation": "العينة جزء من المجتمع.",
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#population-sample",
+   "url": "chapters/chapter-11-lesson.html#population-sample", "page": 245,
    "label": "مجتمع البحث والعينة"
   }
  },
@@ -51,7 +51,7 @@ const CH11_POOL = [
   "answerIndex": 0,
   "explanation": "ملاءمة.",
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#nonrandom-samples",
+   "url": "chapters/chapter-11-lesson.html#nonrandom-samples", "page": 254,
    "label": "أنواع العينات غير العشوائية"
   }
  },
@@ -67,7 +67,7 @@ const CH11_POOL = [
   "answerIndex": 3,
   "explanation": "كلها طرق وعوامل.",
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#sample-size",
+   "url": "chapters/chapter-11-lesson.html#sample-size", "page": 257,
    "label": "حجم العينة"
   }
  },
@@ -77,7 +77,7 @@ const CH11_POOL = [
   "answer": false,
   "explanation": "خطأ: يُحدد من مشكلة البحث.",
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#population-sample",
+   "url": "chapters/chapter-11-lesson.html#population-sample", "page": 250,
    "label": "مجتمع البحث والعينة"
   }
  },
@@ -87,7 +87,7 @@ const CH11_POOL = [
   "answer": false,
   "explanation": "خطأ: تُستخدم للمجتمعات غير المتجانسة.",
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#random-samples",
+   "url": "chapters/chapter-11-lesson.html#random-samples", "page": 250,
    "label": "أنواع العينات العشوائية"
   }
  },
@@ -104,7 +104,7 @@ const CH11_POOL = [
   "answerIndex": 1,
   "explanation": "تعريف المجتمع.",
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#population-sample",
+   "url": "chapters/chapter-11-lesson.html#population-sample", "page": 245,
    "label": "مجتمع البحث والعينة"
   }
  },
@@ -115,7 +115,7 @@ const CH11_POOL = [
   "answer": true,
   "explanation": "صحيح.",
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#population-sample",
+   "url": "chapters/chapter-11-lesson.html#population-sample", "page": 245,
    "label": "مجتمع البحث والعينة"
   }
  },
@@ -126,7 +126,7 @@ const CH11_POOL = [
   "answer": false,
   "explanation": "خطأ: الحصر الشامل هو الأدق لعدم وجود أخطاء عينة.",
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#census",
+   "url": "chapters/chapter-11-lesson.html#census", "page": 245,
    "label": "الحصر الشامل مقابل العينات"
   }
  },
@@ -143,7 +143,7 @@ const CH11_POOL = [
   "answerIndex": 2,
   "explanation": "الميزانية والوقت.",
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#census",
+   "url": "chapters/chapter-11-lesson.html#census", "page": 246,
    "label": "الحصر الشامل مقابل العينات"
   }
  },
@@ -160,7 +160,7 @@ const CH11_POOL = [
   "answerIndex": 3,
   "explanation": "والمجتمع صغير متباين.",
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#census",
+   "url": "chapters/chapter-11-lesson.html#census", "page": 246,
    "label": "الحصر الشامل مقابل العينات"
   }
  },
@@ -171,7 +171,7 @@ const CH11_POOL = [
   "answer": true,
   "explanation": "صحيح.",
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#census",
+   "url": "chapters/chapter-11-lesson.html#census", "page": 246,
    "label": "الحصر الشامل مقابل العينات"
   }
  },
@@ -188,7 +188,7 @@ const CH11_POOL = [
   "answerIndex": 1,
   "explanation": "المرحلة الثانية.",
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#sampling-process",
+   "url": "chapters/chapter-11-lesson.html#sampling-process", "page": 247,
    "label": "مراحل سحب العينة"
   }
  },
@@ -205,7 +205,7 @@ const CH11_POOL = [
   "answerIndex": 2,
   "explanation": "السابعة.",
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#sampling-process",
+   "url": "chapters/chapter-11-lesson.html#sampling-process", "page": 248,
    "label": "مراحل سحب العينة"
   }
  },
@@ -222,7 +222,7 @@ const CH11_POOL = [
   "answerIndex": 2,
   "explanation": "الأولى.",
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#sampling-process",
+   "url": "chapters/chapter-11-lesson.html#sampling-process", "page": 247,
    "label": "مراحل سحب العينة"
   }
  },
@@ -233,7 +233,7 @@ const CH11_POOL = [
   "answer": true,
   "explanation": "صحيح.",
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#sampling-process",
+   "url": "chapters/chapter-11-lesson.html#sampling-process", "page": 248,
    "label": "مراحل سحب العينة"
   }
  },
@@ -250,7 +250,7 @@ const CH11_POOL = [
   "answerIndex": 0,
   "explanation": "معرفة المفردات والتجانس.",
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#random-samples",
+   "url": "chapters/chapter-11-lesson.html#random-samples", "page": 249,
    "label": "أنواع العينات العشوائية"
   }
  },
@@ -267,7 +267,7 @@ const CH11_POOL = [
   "answerIndex": 0,
   "explanation": "القطاعية.",
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#random-samples",
+   "url": "chapters/chapter-11-lesson.html#random-samples", "page": 251,
    "label": "أنواع العينات العشوائية"
   }
  },
@@ -284,7 +284,7 @@ const CH11_POOL = [
   "answerIndex": 0,
   "explanation": "في القطاعية: عينة من القطاعات فقط.",
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#random-samples",
+   "url": "chapters/chapter-11-lesson.html#random-samples", "page": 251,
    "label": "أنواع العينات العشوائية"
   }
  },
@@ -301,7 +301,7 @@ const CH11_POOL = [
   "answerIndex": 2,
   "explanation": "العشوائية البسيطة.",
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#random-samples",
+   "url": "chapters/chapter-11-lesson.html#random-samples", "page": 249,
    "label": "أنواع العينات العشوائية"
   }
  },
@@ -312,7 +312,7 @@ const CH11_POOL = [
   "answer": true,
   "explanation": "صحيح.",
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#nonrandom-samples",
+   "url": "chapters/chapter-11-lesson.html#nonrandom-samples", "page": 252,
    "label": "أنواع العينات غير العشوائية"
   }
  },
@@ -329,7 +329,7 @@ const CH11_POOL = [
   "answerIndex": 1,
   "explanation": "ملاءمة.",
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#nonrandom-samples",
+   "url": "chapters/chapter-11-lesson.html#nonrandom-samples", "page": 253,
    "label": "أنواع العينات غير العشوائية"
   }
  },
@@ -346,7 +346,7 @@ const CH11_POOL = [
   "answerIndex": 0,
   "explanation": "الحصصية.",
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#nonrandom-samples",
+   "url": "chapters/chapter-11-lesson.html#nonrandom-samples", "page": 252,
    "label": "أنواع العينات غير العشوائية"
   }
  },
@@ -357,7 +357,7 @@ const CH11_POOL = [
   "answer": true,
   "explanation": "صحيح.",
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#sample-kinds",
+   "url": "chapters/chapter-11-lesson.html#sample-kinds", "page": 249,
    "label": "العشوائية وغير العشوائية"
   }
  },
@@ -368,7 +368,7 @@ const CH11_POOL = [
   "answer": true,
   "explanation": "صحيح.",
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#sample-kinds",
+   "url": "chapters/chapter-11-lesson.html#sample-kinds", "page": 248,
    "label": "العشوائية وغير العشوائية"
   }
  },
@@ -385,7 +385,7 @@ const CH11_POOL = [
   "answerIndex": 0,
   "explanation": "تقاطع كل زائر.",
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#online-samples",
+   "url": "chapters/chapter-11-lesson.html#online-samples", "page": 254,
    "label": "العينات عبر الإنترنت"
   }
  },
@@ -396,7 +396,7 @@ const CH11_POOL = [
   "answer": true,
   "explanation": "صحيح.",
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#online-samples",
+   "url": "chapters/chapter-11-lesson.html#online-samples", "page": 254,
    "label": "العينات عبر الإنترنت"
   }
  },
@@ -413,7 +413,7 @@ const CH11_POOL = [
   "answerIndex": 3,
   "explanation": "زيادة الحجم.",
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#sample-size",
+   "url": "chapters/chapter-11-lesson.html#sample-size", "page": 256,
    "label": "حجم العينة"
   }
  },
@@ -424,7 +424,7 @@ const CH11_POOL = [
   "answer": false,
   "explanation": "خطأ: بيُزاد الحجم لتعويض عدم الاستجابة.",
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#sample-size",
+   "url": "chapters/chapter-11-lesson.html#sample-size", "page": 256,
    "label": "حجم العينة"
   }
  },
@@ -441,7 +441,7 @@ const CH11_POOL = [
   "answerIndex": 1,
   "explanation": "الدراسات المقارنة.",
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#sample-size",
+   "url": "chapters/chapter-11-lesson.html#sample-size", "page": 257,
    "label": "حجم العينة"
   }
  },
@@ -451,7 +451,7 @@ const CH11_POOL = [
   "explanation": "خطأ: هذا وصف مجتمع البحث؛ العينة جزء منه تُسحب لتمثيله.",
   "answer": false,
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#population-sample",
+   "url": "chapters/chapter-11-lesson.html#population-sample", "page": 245,
    "label": "المجتمع والعينة"
   }
  }

@@ -14,7 +14,7 @@ const CH4_POOL = [
   "answerIndex": 0,
   "explanation": "المفتاح الرئيسي قد يكون حقلاً واحداً أو مجموعة حقول، طالما يُميّز كل سجل عن غيره بلا تكرار.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#c4-primary",
+   "url": "chapters/chapter-4-lesson.html#c4-primary", "page": 136,
    "label": "المفتاح الرئيسي (Primary Key)"
   }
  },
@@ -31,7 +31,7 @@ const CH4_POOL = [
   "answerIndex": 2,
   "explanation": "وظيفة المفتاح الرئيسي هي تمييز كل سجل (سطر) عن غيره ضمن الجدول.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#c4-primary",
+   "url": "chapters/chapter-4-lesson.html#c4-primary", "page": 136,
    "label": "المفتاح الرئيسي (Primary Key)"
   }
  },
@@ -48,7 +48,7 @@ const CH4_POOL = [
   "answerIndex": 0,
   "explanation": "علاقة متعدد لمتعدد (M:N) هي الوحيدة التي تحتاج جدولاً وسيطاً لتنفيذها فعلياً في قاعدة بيانات علائقية.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#c4-many-to-many",
+   "url": "chapters/chapter-4-lesson.html#c4-many-to-many", "page": 139,
    "label": "علاقة متعدد لمتعدد"
   }
  },
@@ -65,7 +65,7 @@ const CH4_POOL = [
   "answerIndex": 1,
   "explanation": "التكامل المرجعي يضبط العلاقة بين السجلات المرتبطة عبر المفتاح الرئيسي والأجنبي، ويمنع تكوّن سجلات معزولة.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#c4-link-rule",
+   "url": "chapters/chapter-4-lesson.html#c4-link-rule", "page": 139,
    "label": "الربط بين جدولين"
   }
  },
@@ -82,7 +82,7 @@ const CH4_POOL = [
   "answerIndex": 3,
   "explanation": "المفتاح الأجنبي هو حقل يشير إلى المفتاح الرئيسي في جدول آخر لإقامة العلاقة بينهما.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#c4-foreign",
+   "url": "chapters/chapter-4-lesson.html#c4-foreign", "page": 135,
    "label": "المفتاح الأجنبي (Foreign Key)"
   }
  },
@@ -99,7 +99,7 @@ const CH4_POOL = [
   "answerIndex": 1,
   "explanation": "على عكس المفتاح الرئيسي، يُسمح لقيم المفتاح الأجنبي بالتكرار (مثل قسم واحد يتكرر لديه عدة موظفين).",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#c4-foreign",
+   "url": "chapters/chapter-4-lesson.html#c4-foreign", "page": 136,
    "label": "المفتاح الأجنبي (Foreign Key)"
   }
  },
@@ -116,7 +116,7 @@ const CH4_POOL = [
   "answerIndex": 0,
   "explanation": "قاعدة عدم ترك المفتاح فارغاً (Not Null) خاصة بالمفتاح الرئيسي تحديداً.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#c4-primary",
+   "url": "chapters/chapter-4-lesson.html#c4-primary", "page": 136,
    "label": "المفتاح الرئيسي (Primary Key)"
   }
  },
@@ -133,7 +133,7 @@ const CH4_POOL = [
   "answerIndex": 0,
   "explanation": "الإسقاط يختزل الرابطة لتحتفظ بأعمدة (صفات) معيّنة فقط من بين كل أعمدتها.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#c4-projection",
+   "url": "chapters/chapter-4-lesson.html#c4-projection", "page": 143,
    "label": "الإسقاط (Projection)"
   }
  },
@@ -150,7 +150,7 @@ const CH4_POOL = [
   "answerIndex": 0,
   "explanation": "الربط الصحيح: المفتاح الرئيسي في الجدول \"الأب\" ↔ المفتاح الأجنبي المقابل له في الجدول \"الابن\".",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#c4-link-rule",
+   "url": "chapters/chapter-4-lesson.html#c4-link-rule", "page": 139,
    "label": "الربط بين جدولين"
   }
  },
@@ -167,7 +167,7 @@ const CH4_POOL = [
   "answerIndex": 2,
   "explanation": "النموذج الترابطي يقوم أساساً على الجداول (لتخزين البيانات) والعلاقات بينها (لربطها منطقياً).",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#c4-relational-model",
+   "url": "chapters/chapter-4-lesson.html#c4-relational-model", "page": 137,
    "label": "النموذج العلائقي"
   }
  },
@@ -184,7 +184,7 @@ const CH4_POOL = [
   "answerIndex": 0,
   "explanation": "ERM = Entity-Relationship Model، أحد أهم تقنيات تصميم وتوثيق قواعد البيانات.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#c4-erm-intro",
+   "url": "chapters/chapter-4-lesson.html#c4-erm-intro", "page": 149,
    "label": "نموذج الكيان-العلاقة (ERM)"
   }
  },
@@ -201,7 +201,7 @@ const CH4_POOL = [
   "answerIndex": 3,
   "explanation": "REA = Resources, Events, Agents — الموارد والأحداث والوكلاء.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#c4-rea-intro",
+   "url": "chapters/chapter-4-lesson.html#c4-rea-intro", "page": 153,
    "label": "REA"
   }
  },
@@ -218,7 +218,7 @@ const CH4_POOL = [
   "answerIndex": 3,
   "explanation": "تسجيل متعدد من الجهتين (طالب↔مقرر) هو المثال الكلاسيكي لعلاقة M:N التي تحتاج جدولاً وسيطاً (كجدول \"التسجيل\").",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#c4-many-to-many",
+   "url": "chapters/chapter-4-lesson.html#c4-many-to-many", "page": 139,
    "label": "علاقة متعدد لمتعدد"
   }
  },
@@ -235,7 +235,7 @@ const CH4_POOL = [
   "answerIndex": 1,
   "explanation": "الانتقاء يعمل على مستوى الأسطر (السجلات) وفق شرط، بعكس الإسقاط الذي يعمل على مستوى الأعمدة.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#c4-restriction",
+   "url": "chapters/chapter-4-lesson.html#c4-restriction", "page": 143,
    "label": "الانتقاء (Restriction)"
   }
  },
@@ -252,7 +252,7 @@ const CH4_POOL = [
   "answerIndex": 3,
   "explanation": "كما ورد في الملخص، علاقة كيان المخزون (مورد) مع كيان طلب العميل (حدث) هي من نوع M:N.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#c4-rea-notes",
+   "url": "chapters/chapter-4-lesson.html#c4-rea-notes", "page": 157,
    "label": "علاقة الوكيل بالحدث"
   }
  },
@@ -263,7 +263,7 @@ const CH4_POOL = [
   "answer": true,
   "explanation": "صحيح: وهي قاعدة الكيان المتكامل.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#c4-primary",
+   "url": "chapters/chapter-4-lesson.html#c4-primary", "page": 136,
    "label": "المفتاح الرئيسي"
   }
  },
@@ -274,7 +274,7 @@ const CH4_POOL = [
   "answer": false,
   "explanation": "خطأ: المفتاح الرئيسي لا يُترك فارغاً أبداً.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#c4-primary",
+   "url": "chapters/chapter-4-lesson.html#c4-primary", "page": 136,
    "label": "المفتاح الرئيسي"
   }
  },
@@ -291,7 +291,7 @@ const CH4_POOL = [
   "answerIndex": 0,
   "explanation": "تُحدَّد في مرحلة التصميم، ويُختار منها المفتاح الرئيسي.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#c4-candidate",
+   "url": "chapters/chapter-4-lesson.html#c4-candidate", "page": 136,
    "label": "المفاتيح المرشحة"
   }
  },
@@ -302,7 +302,7 @@ const CH4_POOL = [
   "answer": true,
   "explanation": "صحيح: وبه يتم الربط بين الرابطتين.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#c4-foreign",
+   "url": "chapters/chapter-4-lesson.html#c4-foreign", "page": 137,
    "label": "المفتاح الأجنبي"
   }
  },
@@ -313,7 +313,7 @@ const CH4_POOL = [
   "answer": true,
   "explanation": "صحيح.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#c4-no-duplicate-rows",
+   "url": "chapters/chapter-4-lesson.html#c4-no-duplicate-rows", "page": 137,
    "label": "خصائص الرابطة"
   }
  },
@@ -324,7 +324,7 @@ const CH4_POOL = [
   "answer": false,
   "explanation": "خطأ: أسطر الرابطة غير مرتّبة، وتغيير ترتيبها لا يغيّر طبيعتها.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#c4-no-duplicate-rows",
+   "url": "chapters/chapter-4-lesson.html#c4-no-duplicate-rows", "page": 137,
    "label": "خصائص الرابطة"
   }
  },
@@ -335,7 +335,7 @@ const CH4_POOL = [
   "answer": false,
   "explanation": "خطأ: قيم الحقول أحادية؛ لا يجوز أكثر من قيمة بالحقل الواحد.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#c4-no-duplicate-rows",
+   "url": "chapters/chapter-4-lesson.html#c4-no-duplicate-rows", "page": 138,
    "label": "خصائص الرابطة"
   }
  },
@@ -352,7 +352,7 @@ const CH4_POOL = [
   "answerIndex": 1,
   "explanation": "درجة الرابطة = عدد أعمدتها.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#c4-relation-degree",
+   "url": "chapters/chapter-4-lesson.html#c4-relation-degree", "page": 138,
    "label": "درجة الرابطة"
   }
  },
@@ -369,7 +369,7 @@ const CH4_POOL = [
   "answerIndex": 3,
   "explanation": "Department ↔ Employee مثال 1:N.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#c4-one-to-many",
+   "url": "chapters/chapter-4-lesson.html#c4-one-to-many", "page": 139,
    "label": "علاقة واحد لمتعدد"
   }
  },
@@ -386,7 +386,7 @@ const CH4_POOL = [
   "answerIndex": 2,
   "explanation": "مثال المقرر على 1:1.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#c4-one-to-one",
+   "url": "chapters/chapter-4-lesson.html#c4-one-to-one", "page": 138,
    "label": "علاقة واحد لواحد"
   }
  },
@@ -397,7 +397,7 @@ const CH4_POOL = [
   "answer": false,
   "explanation": "خطأ: الجدول الوسيط يلزم عادةً في علاقة المتعدد لمتعدد (M:N).",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#c4-one-to-many",
+   "url": "chapters/chapter-4-lesson.html#c4-one-to-many", "page": 139,
    "label": "علاقة واحد لمتعدد"
   }
  },
@@ -414,7 +414,7 @@ const CH4_POOL = [
   "answerIndex": 1,
   "explanation": "الاجتماع يضم كل الأسطر (المشتركة + الباقي من كل رابطة).",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#c4-union",
+   "url": "chapters/chapter-4-lesson.html#c4-union", "page": 141,
    "label": "الاجتماع UNION"
   }
  },
@@ -431,7 +431,7 @@ const CH4_POOL = [
   "answerIndex": 3,
   "explanation": "التقاطع يعطي المشترك فقط.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#c4-intersection",
+   "url": "chapters/chapter-4-lesson.html#c4-intersection", "page": 141,
    "label": "التقاطع INTERSECTION"
   }
  },
@@ -448,7 +448,7 @@ const CH4_POOL = [
   "answerIndex": 2,
   "explanation": "الفرق: ما في A وليس في B.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#c4-difference",
+   "url": "chapters/chapter-4-lesson.html#c4-difference", "page": 142,
    "label": "الفرق A-B"
   }
  },
@@ -459,7 +459,7 @@ const CH4_POOL = [
   "answer": true,
   "explanation": "صحيح: هذا شرط العمليات على المجموعات.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#c4-set-operations",
+   "url": "chapters/chapter-4-lesson.html#c4-set-operations", "page": 140,
    "label": "العمليات على المجموعات"
   }
  },
@@ -476,7 +476,7 @@ const CH4_POOL = [
   "answerIndex": 0,
   "explanation": "الوصل يدمج رابطتين بعمود مشترك.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#c4-join",
+   "url": "chapters/chapter-4-lesson.html#c4-join", "page": 142,
    "label": "الوصل (Join)"
   }
  },
@@ -487,7 +487,7 @@ const CH4_POOL = [
   "answer": false,
   "explanation": "خطأ: الانتقاء يختار الأسطر التي تحقق شرطاً؛ أما الأعمدة فبالإسقاط (Projection).",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#c4-restriction",
+   "url": "chapters/chapter-4-lesson.html#c4-restriction", "page": 143,
    "label": "الانتقاء (Restriction)"
   }
  },
@@ -498,7 +498,7 @@ const CH4_POOL = [
   "answer": true,
   "explanation": "صحيح.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#c4-projection",
+   "url": "chapters/chapter-4-lesson.html#c4-projection", "page": 143,
    "label": "الإسقاط (Projection)"
   }
  },
@@ -515,7 +515,7 @@ const CH4_POOL = [
   "answerIndex": 2,
   "explanation": "ERM = Entity-Relationship Model لتصميم قواعد البيانات وتوثيقها.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#c4-erm-intro",
+   "url": "chapters/chapter-4-lesson.html#c4-erm-intro", "page": 149,
    "label": "نموذج الكيان-العلاقة"
   }
  },
@@ -532,7 +532,7 @@ const CH4_POOL = [
   "answerIndex": 3,
   "explanation": "هذا تعريف الكيان.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#c4-entity",
+   "url": "chapters/chapter-4-lesson.html#c4-entity", "page": 145,
    "label": "الكيان (Entity)"
   }
  },
@@ -549,7 +549,7 @@ const CH4_POOL = [
   "answerIndex": 1,
   "explanation": "Domain: مجموعة القيم الممكنة للصفة.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#c4-domain",
+   "url": "chapters/chapter-4-lesson.html#c4-domain", "page": 146,
    "label": "الظاهرة (Domain)"
   }
  },
@@ -566,7 +566,7 @@ const CH4_POOL = [
   "answerIndex": 1,
   "explanation": "الصفات تصف الكيان.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#c4-attributes",
+   "url": "chapters/chapter-4-lesson.html#c4-attributes", "page": 146,
    "label": "الصفات (Attributes)"
   }
  },
@@ -583,7 +583,7 @@ const CH4_POOL = [
   "answerIndex": 2,
   "explanation": "الحد الأدنى 0: الارتباط اختياري، و1: إلزامي.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#c4-min-max",
+   "url": "chapters/chapter-4-lesson.html#c4-min-max", "page": 150,
    "label": "درجة العلاقة"
   }
  },
@@ -594,7 +594,7 @@ const CH4_POOL = [
   "answer": true,
   "explanation": "صحيح.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#c4-min-max",
+   "url": "chapters/chapter-4-lesson.html#c4-min-max", "page": 150,
    "label": "درجة العلاقة"
   }
  },
@@ -611,7 +611,7 @@ const CH4_POOL = [
   "answerIndex": 2,
   "explanation": "الوكلاء: الأشخاص والمنظمات.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#c4-agents",
+   "url": "chapters/chapter-4-lesson.html#c4-agents", "page": 154,
    "label": "الوكلاء (Agents)"
   }
  },
@@ -628,7 +628,7 @@ const CH4_POOL = [
   "answerIndex": 0,
   "explanation": "الموارد: أشياء لها قيمة اقتصادية.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#c4-resources",
+   "url": "chapters/chapter-4-lesson.html#c4-resources", "page": 153,
    "label": "الموارد (Resources)"
   }
  },
@@ -645,7 +645,7 @@ const CH4_POOL = [
   "answerIndex": 1,
   "explanation": "الأحداث: أنشطة المنظمة.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#c4-events",
+   "url": "chapters/chapter-4-lesson.html#c4-events", "page": 153,
    "label": "الأحداث (Events)"
   }
  },
@@ -656,7 +656,7 @@ const CH4_POOL = [
   "answer": true,
   "explanation": "صحيح: من قواعد العلاقات في REA.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#c4-rea-rule-resource",
+   "url": "chapters/chapter-4-lesson.html#c4-rea-rule-resource", "page": 154,
    "label": "قواعد العلاقات في REA"
   }
  },
@@ -667,7 +667,7 @@ const CH4_POOL = [
   "answer": false,
   "explanation": "خطأ: كل حدث يتصل بوكيلين على الأقل.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#c4-rea-rule-resource",
+   "url": "chapters/chapter-4-lesson.html#c4-rea-rule-resource", "page": 154,
    "label": "قواعد العلاقات في REA"
   }
  },
@@ -684,7 +684,7 @@ const CH4_POOL = [
   "answerIndex": 0,
   "explanation": "العلاقة بين الوكيل والحدث دوماً 1:N.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#c4-rea-notes",
+   "url": "chapters/chapter-4-lesson.html#c4-rea-notes", "page": 157,
    "label": "علاقة الوكيل بالحدث"
   }
  },
@@ -695,7 +695,7 @@ const CH4_POOL = [
   "explanation": "صح: REA = Resources, Events, Agents.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#c4-rea",
+   "url": "chapters/chapter-4-lesson.html#c4-rea", "page": 153,
    "label": "نموذج REA"
   }
  },
@@ -706,7 +706,7 @@ const CH4_POOL = [
   "explanation": "صح: التصميم المنطقي بيحوّل واقع العمل لنموذج بيانات (تراكيب شكلية)، وبعدين التصميم الفيزيائي بيحوّلها لملفات بلغة DDL.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#c4-erd",
+   "url": "chapters/chapter-4-lesson.html#c4-erd", "page": 145,
    "label": "التصميم ونموذج الكيان-العلاقة"
   }
  },
@@ -723,7 +723,7 @@ const CH4_POOL = [
   ],
   "answerIndex": 3,
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#c4-rea",
+   "url": "chapters/chapter-4-lesson.html#c4-rea", "page": 153,
    "label": "نموذج REA"
   }
  }

@@ -30,7 +30,7 @@ const CH1_POOL = [
   "answerIndex": 3,
   "explanation": "حقوق الملكية = <b>الأصول − الالتزامات</b>، وهي الحقوق المتبقية للمالك بعد سداد الدائنين.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#equation",
+   "url": "chapters/chapter-1-lesson.html#equation", "page": 24,
    "label": "المعادلة المحاسبية"
   }
  },
@@ -47,7 +47,7 @@ const CH1_POOL = [
   "answerIndex": 3,
   "explanation": "كلها صيغ لنفس المعادلة (الأصول = الالتزامات + حقوق الملكية) بعد نقل الحدود، فالجواب: جميع ما سبق.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#equation",
+   "url": "chapters/chapter-1-lesson.html#equation", "page": 23,
    "label": "المعادلة المحاسبية"
   }
  },
@@ -64,7 +64,7 @@ const CH1_POOL = [
   "answerIndex": 0,
   "explanation": "رأس المال = الأصول اللي حطّها المالك بالمشروع (استثماراته). أما (الأصول − حقوق الملكية) فهي الالتزامات.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#equity-changes",
+   "url": "chapters/chapter-1-lesson.html#equity-changes", "page": 24,
    "label": "شو بيزيد وشو بينقص حقوق الملكية"
   }
  },
@@ -81,7 +81,7 @@ const CH1_POOL = [
   "answerIndex": 1,
   "explanation": "استثمار المالك بيزيد <b>رأس المال</b> مباشرة، ومو إيراد. الإيراد بيجي من نشاط المشروع: بيع بضاعة، خدمات، تأجير…",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#equity-changes",
+   "url": "chapters/chapter-1-lesson.html#equity-changes", "page": 64,
    "label": "شو بيزيد وشو بينقص حقوق الملكية"
   }
  },
@@ -98,7 +98,7 @@ const CH1_POOL = [
   "answerIndex": 0,
   "explanation": "حقوق الملكية بتزيد بـ<b>استثمارات المالك</b> والإيرادات، وبتنقص بالمسحوبات والمصاريف.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#equity-changes",
+   "url": "chapters/chapter-1-lesson.html#equity-changes", "page": 64,
    "label": "شو بيزيد وشو بينقص حقوق الملكية"
   }
  },
@@ -115,7 +115,7 @@ const CH1_POOL = [
   "answerIndex": 3,
   "explanation": "الصيغ التلات الأولى صحيحة. أما <b>الأصول + الالتزامات = حقوق الملكية</b> فغلط، لأن الالتزامات بتنطرح من الأصول مو بتنجمع.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#equation",
+   "url": "chapters/chapter-1-lesson.html#equation", "page": 64,
    "label": "المعادلة المحاسبية"
   }
  },
@@ -132,7 +132,7 @@ const CH1_POOL = [
   "answerIndex": 0,
   "explanation": "استثمارات المالك <b>بتزيد</b> حقوق الملكية، والباقي بينقصها.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#equity-changes",
+   "url": "chapters/chapter-1-lesson.html#equity-changes", "page": 65,
    "label": "شو بيزيد وشو بينقص حقوق الملكية"
   }
  },
@@ -149,7 +149,7 @@ const CH1_POOL = [
   "answerIndex": 2,
   "explanation": "صافي الخسارة = المصاريف أكبر من الإيرادات. والمسحوبات ما إلها علاقة بالربح والخسارة.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#equity-changes",
+   "url": "chapters/chapter-1-lesson.html#equity-changes", "page": 72,
    "label": "شو بيزيد وشو بينقص حقوق الملكية"
   }
  },
@@ -166,7 +166,7 @@ const CH1_POOL = [
   "answerIndex": 1,
   "explanation": "تغيّر الأصول = −40,000 + 30,000 = <b>−10,000</b>، يعني انخفاض 10,000.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#change-trick",
+   "url": "chapters/chapter-1-lesson.html#change-trick", "page": 65,
    "label": "سؤال: الأصول بتتغير بقديش؟"
   }
  },
@@ -183,7 +183,7 @@ const CH1_POOL = [
   "answerIndex": 0,
   "explanation": "−40,000 − 30,000 = <b>−70,000</b> ← انخفاض 70,000.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#change-trick",
+   "url": "chapters/chapter-1-lesson.html#change-trick", "page": 66,
    "label": "سؤال: الأصول بتتغير بقديش؟"
   }
  },
@@ -200,7 +200,7 @@ const CH1_POOL = [
   "answerIndex": 1,
   "explanation": "−60,000 + 30,000 = <b>−30,000</b> ← انخفاض 30,000.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#change-trick",
+   "url": "chapters/chapter-1-lesson.html#change-trick", "page": 66,
    "label": "سؤال: الأصول بتتغير بقديش؟"
   }
  },
@@ -217,7 +217,7 @@ const CH1_POOL = [
   "answerIndex": 0,
   "explanation": "−30,000 − 15,000 = <b>−45,000</b> ← انخفاض 45,000.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#change-trick",
+   "url": "chapters/chapter-1-lesson.html#change-trick", "page": 66,
    "label": "سؤال: الأصول بتتغير بقديش؟"
   }
  },
@@ -234,7 +234,7 @@ const CH1_POOL = [
   "answerIndex": 1,
   "explanation": "+9,000 − 25,000 = <b>−16,000</b> ← انخفاض 16,000.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#change-trick",
+   "url": "chapters/chapter-1-lesson.html#change-trick", "page": 66,
    "label": "سؤال: الأصول بتتغير بقديش؟"
   }
  },
@@ -251,7 +251,7 @@ const CH1_POOL = [
   "answerIndex": 3,
   "explanation": "الشراء على الحساب: أصل (المعدات) +15,000 والتزام (الدائنون) +15,000. حقوق الملكية ما بتتأثر ← 135,000 = <b>75,000</b> + 60,000.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#analysis",
+   "url": "chapters/chapter-1-lesson.html#analysis", "page": 67,
    "label": "تحليل العمليات — الميزان"
   }
  },
@@ -268,7 +268,7 @@ const CH1_POOL = [
   "answerIndex": 0,
   "explanation": "الالتزامات = الأصول − حقوق الملكية = 100,000 − 60,000 = <b>40,000</b>.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#equation",
+   "url": "chapters/chapter-1-lesson.html#equation", "page": 67,
    "label": "المعادلة المحاسبية"
   }
  },
@@ -285,7 +285,7 @@ const CH1_POOL = [
   "answerIndex": 1,
   "explanation": "الإيرادات (ومعها استثمارات المالك) بتزيد حقوق الملكية.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#equity-changes",
+   "url": "chapters/chapter-1-lesson.html#equity-changes", "page": 25,
    "label": "شو بيزيد وشو بينقص حقوق الملكية"
   }
  },
@@ -302,7 +302,7 @@ const CH1_POOL = [
   "answerIndex": 2,
   "explanation": "المصاريف (ومعها المسحوبات) بتنقص حقوق الملكية.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#equity-changes",
+   "url": "chapters/chapter-1-lesson.html#equity-changes", "page": 25,
    "label": "شو بيزيد وشو بينقص حقوق الملكية"
   }
  },
@@ -319,7 +319,7 @@ const CH1_POOL = [
   "answerIndex": 2,
   "explanation": "حتى تضل المعادلة متوازنة: يا إما الأصول بتزيد 6,000 (متل شراء بالدين)، يا إما حقوق الملكية بتنقص 6,000 (متل مصروف ما انسدّ).",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#transactions",
+   "url": "chapters/chapter-1-lesson.html#transactions", "page": 69,
    "label": "العمليات في المشروعات"
   }
  },
@@ -336,7 +336,7 @@ const CH1_POOL = [
   "answerIndex": 2,
   "explanation": "خدمات على الحساب: <b>المدينين</b> (أصل) بيزيد، و<b>إيراد الخدمات</b> بيزيد حقوق الملكية. (بأسئلة الدورات بيجي: «كيف يؤثر زيادة حساب المدينين بمبلغ 1500؟» وهاد جوابه.)",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#analysis",
+   "url": "chapters/chapter-1-lesson.html#analysis", "page": 37,
    "label": "تحليل العمليات — الميزان"
   }
  },
@@ -353,7 +353,7 @@ const CH1_POOL = [
   "answerIndex": 1,
   "explanation": "الإيراد = الزيادة الإجمالية بحقوق الملكية الناتجة عن نشاط المشروع. أما (تكلفة الأصول المستهلكة والخدمات المستخدمة) فهي تعريف المصاريف.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#equity-changes",
+   "url": "chapters/chapter-1-lesson.html#equity-changes", "page": 25,
    "label": "شو بيزيد وشو بينقص حقوق الملكية"
   }
  },
@@ -370,7 +370,7 @@ const CH1_POOL = [
   "answerIndex": 3,
   "explanation": "زيادة الأصل بيقابلها واحد من التلاتة: نقص بأصل تاني، أو زيادة بالتزام، أو زيادة بحقوق الملكية — كلها ممكنة.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#transactions",
+   "url": "chapters/chapter-1-lesson.html#transactions", "page": 69,
    "label": "العمليات في المشروعات"
   }
  },
@@ -387,7 +387,7 @@ const CH1_POOL = [
   "answerIndex": 2,
   "explanation": "المدينين (أصل) بيزيد والإيراد بيزيد حقوق الملكية. الالتزامات ما إلها علاقة.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#analysis",
+   "url": "chapters/chapter-1-lesson.html#analysis", "page": 69,
    "label": "تحليل العمليات — الميزان"
   }
  },
@@ -404,7 +404,7 @@ const CH1_POOL = [
   "answerIndex": 3,
   "explanation": "النقدية (أصل) بتنقص، والمصروف بينقص حقوق الملكية.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#analysis",
+   "url": "chapters/chapter-1-lesson.html#analysis", "page": 69,
    "label": "تحليل العمليات — الميزان"
   }
  },
@@ -421,7 +421,7 @@ const CH1_POOL = [
   "answerIndex": 2,
   "explanation": "المسحوبات بتنقص النقدية وبتنقص <b>حقوق الملكية</b>، وهي عملية عادية تماماً.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#analysis",
+   "url": "chapters/chapter-1-lesson.html#analysis", "page": 70,
    "label": "تحليل العمليات — الميزان"
   }
  },
@@ -438,7 +438,7 @@ const CH1_POOL = [
   "answerIndex": 3,
   "explanation": "القرطاسية المستخدمة صارت <b>مصروف</b>، والمصروف بينقص حقوق الملكية (والأصل قرطاسية بينقص).",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#equity-changes",
+   "url": "chapters/chapter-1-lesson.html#equity-changes", "page": 69,
    "label": "شو بيزيد وشو بينقص حقوق الملكية"
   }
  },
@@ -455,7 +455,7 @@ const CH1_POOL = [
   "answerIndex": 1,
   "explanation": "42,000 − 22,000 = <b>20,000</b>.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#equation",
+   "url": "chapters/chapter-1-lesson.html#equation", "page": 70,
    "label": "المعادلة المحاسبية"
   }
  },
@@ -472,7 +472,7 @@ const CH1_POOL = [
   "answerIndex": 1,
   "explanation": "التوظيف لحاله ما بيغيّر أي عنصر من عناصر المعادلة. لما ندفع الرواتب، وقتها منسجّل.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#transactions",
+   "url": "chapters/chapter-1-lesson.html#transactions", "page": 71,
    "label": "العمليات في المشروعات"
   }
  },
@@ -489,7 +489,7 @@ const CH1_POOL = [
   "answerIndex": 2,
   "explanation": "صافي الربح = الإيرادات − المصاريف، فبيطلع موجب لما الإيرادات أكبر.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#calc",
+   "url": "chapters/chapter-1-lesson.html#calc", "page": 71,
    "label": "حسابات الامتحان"
   }
  },
@@ -506,7 +506,7 @@ const CH1_POOL = [
   "answerIndex": 1,
   "explanation": "آخر المدة = أول المدة + صافي الربح − المسحوبات (+ أي استثمارات إضافية).",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#calc",
+   "url": "chapters/chapter-1-lesson.html#calc", "page": 71,
    "label": "حسابات الامتحان"
   }
  },
@@ -523,7 +523,7 @@ const CH1_POOL = [
   "answerIndex": 3,
   "explanation": "الميزانية = الأصول والالتزامات وحقوق الملكية بتاريخ محدد. الإيرادات والمصاريف مكانها قائمة الدخل.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#statements",
+   "url": "chapters/chapter-1-lesson.html#statements", "page": 44,
    "label": "القوائم المالية"
   }
  },
@@ -540,7 +540,7 @@ const CH1_POOL = [
   "answerIndex": 3,
   "explanation": "قائمة الدخل = الإيرادات والمصاريف عن فترة. (أ) قائمة حقوق الملكية، (ج) الميزانية.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#statements",
+   "url": "chapters/chapter-1-lesson.html#statements", "page": 40,
    "label": "القوائم المالية"
   }
  },
@@ -557,7 +557,7 @@ const CH1_POOL = [
   "answerIndex": 3,
   "explanation": "حقوق الملكية بتزيد لما (صافي الربح + الاستثمارات) أكبر من المسحوبات.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#calc",
+   "url": "chapters/chapter-1-lesson.html#calc", "page": 72,
    "label": "حسابات الامتحان"
   }
  },
@@ -574,7 +574,7 @@ const CH1_POOL = [
   "answerIndex": 0,
   "explanation": "400,000 − 300,000 = <b>100,000</b>. المسحوبات ما بتدخل بصافي الربح (فخ!).",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#calc",
+   "url": "chapters/chapter-1-lesson.html#calc", "page": 72,
    "label": "حسابات الامتحان"
   }
  },
@@ -591,7 +591,7 @@ const CH1_POOL = [
   "answerIndex": 1,
   "explanation": "صافي الربح 100,000 − المسحوبات 50,000 = زيادة <b>50,000</b>.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#calc",
+   "url": "chapters/chapter-1-lesson.html#calc", "page": 73,
    "label": "حسابات الامتحان"
   }
  },
@@ -608,7 +608,7 @@ const CH1_POOL = [
   "answerIndex": 1,
   "explanation": "صافي الربح = 110,000 ← 280,000 + 110,000 − 30,000 = <b>360,000</b>.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#calc",
+   "url": "chapters/chapter-1-lesson.html#calc", "page": 73,
    "label": "حسابات الامتحان"
   }
  },
@@ -625,7 +625,7 @@ const CH1_POOL = [
   "answerIndex": 1,
   "explanation": "555,000 − 410,000 = <b>145,000</b>. لا رأس المال ولا المسحوبات بيدخلوا بصافي الربح.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#calc",
+   "url": "chapters/chapter-1-lesson.html#calc", "page": 73,
    "label": "حسابات الامتحان"
   }
  },
@@ -642,7 +642,7 @@ const CH1_POOL = [
   "answerIndex": 1,
   "explanation": "أول المدة = 320,000 − 240,000 = 80,000. صافي الربح = 180,000. آخر المدة = 80,000 + 180,000 − 60,000 = <b>200,000</b>.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#calc",
+   "url": "chapters/chapter-1-lesson.html#calc", "page": 72,
    "label": "حسابات الامتحان"
   }
  },
@@ -659,7 +659,7 @@ const CH1_POOL = [
   "answerIndex": 1,
   "explanation": "الأصول بس: معدات 80,000 + نقدية 90,000 + قرطاسية 20,000 + أوراق قبض 70,000 = <b>260,000</b>. (أوراق الدفع التزام.)",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#calc",
+   "url": "chapters/chapter-1-lesson.html#calc", "page": 74,
    "label": "حسابات الامتحان"
   }
  },
@@ -676,7 +676,7 @@ const CH1_POOL = [
   "answerIndex": 2,
   "explanation": "صافي الربح = 340,000 − 240,000 = 100,000 ← 140,000 + 100,000 − 20,000 = <b>220,000</b>.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#calc",
+   "url": "chapters/chapter-1-lesson.html#calc", "page": 75,
    "label": "حسابات الامتحان"
   }
  },
@@ -693,7 +693,7 @@ const CH1_POOL = [
   "answerIndex": 2,
   "explanation": "الزيادة = 90,000، ورجّع المسحوبات اللي نقّصتها: 90,000 + 30,000 = <b>صافي ربح 120,000</b>.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#calc",
+   "url": "chapters/chapter-1-lesson.html#calc", "page": 76,
    "label": "حسابات الامتحان"
   }
  },
@@ -710,7 +710,7 @@ const CH1_POOL = [
   "answerIndex": 1,
   "explanation": "التغيّر = صافي الربح 12,000 + استثمارات 8,000 − مسحوبات 9,000 = <b>11,000</b>.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#calc",
+   "url": "chapters/chapter-1-lesson.html#calc", "page": 76,
    "label": "حسابات الامتحان"
   }
  },
@@ -727,7 +727,7 @@ const CH1_POOL = [
   "answerIndex": 3,
   "explanation": "اللي بيزيد حقوق الملكية بإشارة + (رأس المال، الإيرادات)، واللي بينقصها بإشارة − (المسحوبات، المصاريف).",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#equity-changes",
+   "url": "chapters/chapter-1-lesson.html#equity-changes", "page": 73,
    "label": "شو بيزيد وشو بينقص حقوق الملكية"
   }
  },
@@ -744,7 +744,7 @@ const CH1_POOL = [
   "answerIndex": 0,
   "explanation": "25,000 − 11,000 = <b>14,000</b>.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#calc",
+   "url": "chapters/chapter-1-lesson.html#calc", "page": 47,
    "label": "حسابات الامتحان"
   }
  },
@@ -761,7 +761,7 @@ const CH1_POOL = [
   "answerIndex": 1,
   "explanation": "5,000 + 14,000 − 1,000 = <b>18,000</b>.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#calc",
+   "url": "chapters/chapter-1-lesson.html#calc", "page": 47,
    "label": "حسابات الامتحان"
   }
  },
@@ -778,7 +778,7 @@ const CH1_POOL = [
   "answerIndex": 2,
   "explanation": "قرطاسية 3,000 + نقدية 15,000 + مدينين 3,000 + معدات 8,000 = <b>29,000</b> (= الالتزامات 11,000 + حقوق الملكية 18,000 ✓).",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#calc",
+   "url": "chapters/chapter-1-lesson.html#calc", "page": 47,
    "label": "حسابات الامتحان"
   }
  },
@@ -795,7 +795,7 @@ const CH1_POOL = [
   "answerIndex": 1,
   "explanation": "الإيرادات = 200,000 + 10,000 = 210,000. المصاريف = 8,000 + 5,000 + 2,000 + 5,000 = 20,000. صافي الربح = <b>190,000</b>. ⚠️ <b>الإيرادات المقبوضة مقدماً</b> لسا ما تحققت (التزام)، و<b>الرواتب واجبة السداد</b> التزام، فما بيدخلوا.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#calc",
+   "url": "chapters/chapter-1-lesson.html#calc", "page": 78,
    "label": "حسابات الامتحان"
   }
  },
@@ -813,7 +813,7 @@ const CH1_POOL = [
   "answerIndex": 3,
   "explanation": "ما في التزامات، فحقوق الملكية = مجموع الأصول = 1,000,000 + 20,000 + 10,000 = <b>1,030,000</b>. (ملاحظة: مفتاح أجوبة الكتاب كاتب (ب) 1,020,000 وهي غلطة مطبعية؛ الحساب الصحيح 1,030,000.)",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#equation",
+   "url": "chapters/chapter-1-lesson.html#equation", "page": 23,
    "label": "المعادلة المحاسبية"
   }
  },
@@ -831,7 +831,7 @@ const CH1_POOL = [
   "answerIndex": 2,
   "explanation": "الأصول 1,030,000 − القرض 500,000 = <b>530,000</b>.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#equation",
+   "url": "chapters/chapter-1-lesson.html#equation", "page": 81,
    "label": "المعادلة المحاسبية"
   }
  },
@@ -849,7 +849,7 @@ const CH1_POOL = [
   "answerIndex": 3,
   "explanation": "الأصول = 1,400,000 + 600,000 = <b>2,000,000</b>.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#equation",
+   "url": "chapters/chapter-1-lesson.html#equation", "page": 82,
    "label": "المعادلة المحاسبية"
   }
  },
@@ -867,7 +867,7 @@ const CH1_POOL = [
   "answerIndex": 2,
   "explanation": "مجموع الطرف التاني = 1,000,000 + 500,000 + 50,000 = 1,550,000 = إجمالي الأصول. الأراضي = 1,550,000 − (600,000 + 120,000 + 30,000) = <b>800,000</b>.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#equation",
+   "url": "chapters/chapter-1-lesson.html#equation", "page": 82,
    "label": "المعادلة المحاسبية"
   }
  },
@@ -884,7 +884,7 @@ const CH1_POOL = [
   "answerIndex": 0,
   "explanation": "−12,000 + 8,000 = <b>−4,000</b> ← انخفاض 4,000.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#change-trick",
+   "url": "chapters/chapter-1-lesson.html#change-trick", "page": 66,
    "label": "سؤال: الأصول بتتغير بقديش؟"
   }
  },
@@ -901,7 +901,7 @@ const CH1_POOL = [
   "answerIndex": 1,
   "explanation": "−60,000 + 80,000 = <b>+20,000</b> ← زيادة 20,000.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#change-trick",
+   "url": "chapters/chapter-1-lesson.html#change-trick", "page": 66,
    "label": "سؤال: الأصول بتتغير بقديش؟"
   }
  },
@@ -918,7 +918,7 @@ const CH1_POOL = [
   "answerIndex": 0,
   "explanation": "−50,000 − 100,000 = <b>−150,000</b>.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#change-trick",
+   "url": "chapters/chapter-1-lesson.html#change-trick", "page": 66,
    "label": "سؤال: الأصول بتتغير بقديش؟"
   }
  },
@@ -935,7 +935,7 @@ const CH1_POOL = [
   "answerIndex": 0,
   "explanation": "+70,000 − 100,000 = <b>−30,000</b> ← انخفاض 30,000.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#change-trick",
+   "url": "chapters/chapter-1-lesson.html#change-trick", "page": 66,
    "label": "سؤال: الأصول بتتغير بقديش؟"
   }
  },
@@ -952,7 +952,7 @@ const CH1_POOL = [
   "answerIndex": 1,
   "explanation": "+4,000 + 10,000 = <b>+14,000</b> ← زيادة 14,000.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#change-trick",
+   "url": "chapters/chapter-1-lesson.html#change-trick", "page": 66,
    "label": "سؤال: الأصول بتتغير بقديش؟"
   }
  },
@@ -969,7 +969,7 @@ const CH1_POOL = [
   "answerIndex": 2,
   "explanation": "تغيّر حقوق الملكية = تغيّر الأصول − تغيّر الالتزامات = −100,000 − (−150,000) = <b>زيادة 50,000</b>. وما في خيار «زيادة 50,000»، فالجواب <b>غير ذلك</b>.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#change-trick",
+   "url": "chapters/chapter-1-lesson.html#change-trick", "page": 66,
    "label": "سؤال: الأصول بتتغير بقديش؟"
   }
  },
@@ -986,7 +986,7 @@ const CH1_POOL = [
   "answerIndex": 3,
   "explanation": "25,000 − 10,000 = <b>صافي ربح 15,000</b>. (بملف الأسئلة المحلولة مأشّر على 14,000 وهاد غلط؛ الحساب الصحيح 15,000.)",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#calc",
+   "url": "chapters/chapter-1-lesson.html#calc", "page": 76,
    "label": "حسابات الامتحان"
   }
  },
@@ -1008,7 +1008,7 @@ const CH1_POOL = [
   "answer": true,
   "explanation": "صح — متل الأراضي والمباني والسيارات والآلات: ما بنشتريها لنبيعها، بنستعملها بنشاطنا لسنين.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#equation",
+   "url": "chapters/chapter-1-lesson.html#equation", "page": 23,
    "label": "المعادلة المحاسبية"
   }
  },
@@ -1025,7 +1025,7 @@ const CH1_POOL = [
   "answerIndex": 0,
   "explanation": "الأصول − الالتزامات = <b>حقوق الملكية</b>.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#equation",
+   "url": "chapters/chapter-1-lesson.html#equation", "page": 76,
    "label": "المعادلة المحاسبية"
   }
  },
@@ -1042,7 +1042,7 @@ const CH1_POOL = [
   "answerIndex": 0,
   "explanation": "<b>المدينين</b> = الزبائن اللي إلنا عليهم مصاري (أصل). الدائنين هنّي اللي إلهم علينا.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#analysis",
+   "url": "chapters/chapter-1-lesson.html#analysis", "page": 54,
    "label": "تحليل العمليات — الميزان"
   }
  },
@@ -1059,7 +1059,7 @@ const CH1_POOL = [
   "answerIndex": 0,
   "explanation": "12,000 + 3,000 − 6,000 = <b>9,000</b>.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#analysis",
+   "url": "chapters/chapter-1-lesson.html#analysis", "page": 28,
    "label": "تحليل العمليات — الميزان"
   }
  },
@@ -1074,7 +1074,7 @@ const CH1_POOL = [
   ],
   "explanation": "الأصول = الالتزامات + <b>حقوق الملكية</b>.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#equation",
+   "url": "chapters/chapter-1-lesson.html#equation", "page": 22,
    "label": "المعادلة المحاسبية"
   }
  },
@@ -1085,7 +1085,7 @@ const CH1_POOL = [
   "answer": true,
   "explanation": "صح، وهاد التعريف الأساسي بالكتاب.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#definition",
+   "url": "chapters/chapter-1-lesson.html#definition", "page": 12,
    "label": "تعريف المحاسبة"
   }
  },
@@ -1096,7 +1096,7 @@ const CH1_POOL = [
   "answer": false,
   "explanation": "خطأ، العكس: مسك الدفاتر عملية آلية وهو <b>جزء</b> من المحاسبة، والمحاسبة أشمل.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#definition",
+   "url": "chapters/chapter-1-lesson.html#definition", "page": 13,
    "label": "تعريف المحاسبة"
   }
  },
@@ -1107,7 +1107,7 @@ const CH1_POOL = [
   "answer": true,
   "explanation": "صح، لأنها اللغة اللي بتوصل فيها المعلومات المالية لكل المشروعات، حتى اللي ما بتهدف للربح.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#definition",
+   "url": "chapters/chapter-1-lesson.html#definition", "page": 11,
    "label": "تعريف المحاسبة"
   }
  },
@@ -1118,7 +1118,7 @@ const CH1_POOL = [
   "answer": true,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#users",
+   "url": "chapters/chapter-1-lesson.html#users", "page": 12,
    "label": "مستخدمي المعلومات المحاسبية"
   }
  },
@@ -1129,7 +1129,7 @@ const CH1_POOL = [
   "answer": false,
   "explanation": "خطأ، هنّي من <b>الداخليين</b> (إدارة المشروع).",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#users",
+   "url": "chapters/chapter-1-lesson.html#users", "page": 40,
    "label": "مستخدمي المعلومات المحاسبية"
   }
  },
@@ -1140,7 +1140,7 @@ const CH1_POOL = [
   "answer": false,
   "explanation": "خطأ، بتضل بتكلفة الشراء وما منعترف بالزيادة.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#principles",
+   "url": "chapters/chapter-1-lesson.html#principles", "page": 16,
    "label": "المبادئ المحاسبية"
   }
  },
@@ -1151,7 +1151,7 @@ const CH1_POOL = [
   "answer": true,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#principles",
+   "url": "chapters/chapter-1-lesson.html#principles", "page": 17,
    "label": "المبادئ المحاسبية"
   }
  },
@@ -1162,7 +1162,7 @@ const CH1_POOL = [
   "answer": true,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#principles",
+   "url": "chapters/chapter-1-lesson.html#principles", "page": 18,
    "label": "المبادئ المحاسبية"
   }
  },
@@ -1173,7 +1173,7 @@ const CH1_POOL = [
   "answer": false,
   "explanation": "خطأ، ما بتنقاس بالنقود فما بتتسجّل.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#assumptions",
+   "url": "chapters/chapter-1-lesson.html#assumptions", "page": 19,
    "label": "الفروض المحاسبية"
   }
  },
@@ -1184,7 +1184,7 @@ const CH1_POOL = [
   "answer": true,
   "explanation": "صح، حسب <b>فرض الوحدة الاقتصادية</b>. ولو دفعها من نقدية المشروع بتتسجّل (مسحوبات).",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#assumptions",
+   "url": "chapters/chapter-1-lesson.html#assumptions", "page": 19,
    "label": "الفروض المحاسبية"
   }
  },
@@ -1195,7 +1195,7 @@ const CH1_POOL = [
   "answer": true,
   "explanation": "صح، لأن المشروع مكمّل بالشغل وما ناوي يبيع أصوله.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#assumptions",
+   "url": "chapters/chapter-1-lesson.html#assumptions", "page": 20,
    "label": "الفروض المحاسبية"
   }
  },
@@ -1206,7 +1206,7 @@ const CH1_POOL = [
   "answer": false,
   "explanation": "خطأ، مسؤوليتهم <b>محدودة</b> بقيمة أسهمهم.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#business-types",
+   "url": "chapters/chapter-1-lesson.html#business-types", "page": 22,
    "label": "أنواع المشروعات"
   }
  },
@@ -1217,7 +1217,7 @@ const CH1_POOL = [
   "answer": true,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#business-types",
+   "url": "chapters/chapter-1-lesson.html#business-types", "page": 21,
    "label": "أنواع المشروعات"
   }
  },
@@ -1228,7 +1228,7 @@ const CH1_POOL = [
   "answer": true,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#equation",
+   "url": "chapters/chapter-1-lesson.html#equation", "page": 23,
    "label": "المعادلة المحاسبية"
   }
  },
@@ -1239,7 +1239,7 @@ const CH1_POOL = [
   "answer": false,
   "explanation": "خطأ، الاستثمار بيزيد رأس المال وما بيدخل بصافي الربح.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#equity-changes",
+   "url": "chapters/chapter-1-lesson.html#equity-changes", "page": 71,
    "label": "شو بيزيد وشو بينقص حقوق الملكية"
   }
  },
@@ -1250,7 +1250,7 @@ const CH1_POOL = [
   "answer": false,
   "explanation": "خطأ، المسحوبات مو مصروف وما بتطلع بقائمة الدخل؛ بتطلع بقائمة حقوق الملكية.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#equity-changes",
+   "url": "chapters/chapter-1-lesson.html#equity-changes", "page": 45,
    "label": "شو بيزيد وشو بينقص حقوق الملكية"
   }
  },
@@ -1261,7 +1261,7 @@ const CH1_POOL = [
   "answer": true,
   "explanation": "صح: النقدية بتزيد والمدينين بينقصوا بنفس المبلغ.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#analysis",
+   "url": "chapters/chapter-1-lesson.html#analysis", "page": 37,
    "label": "تحليل العمليات — الميزان"
   }
  },
@@ -1272,7 +1272,7 @@ const CH1_POOL = [
   "answer": false,
   "explanation": "خطأ، المصروف انسجل أول مرة. السداد بينقص النقدية والدائنين بس.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#analysis",
+   "url": "chapters/chapter-1-lesson.html#analysis", "page": 37,
    "label": "تحليل العمليات — الميزان"
   }
  },
@@ -1283,7 +1283,7 @@ const CH1_POOL = [
   "answer": true,
   "explanation": "صح، وبعدين رصيد حقوق الملكية آخر المدة بيروح للميزانية.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#statements",
+   "url": "chapters/chapter-1-lesson.html#statements", "page": 44,
    "label": "القوائم المالية"
   }
  },
@@ -1294,7 +1294,7 @@ const CH1_POOL = [
   "answer": false,
   "explanation": "خطأ، هي <b>قائمة الدخل</b>. الميزانية بتعرض الأصول والالتزامات وحقوق الملكية.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#statements",
+   "url": "chapters/chapter-1-lesson.html#statements", "page": 40,
    "label": "القوائم المالية"
   }
  },
@@ -1311,7 +1311,7 @@ const CH1_POOL = [
   "answerIndex": 0,
   "explanation": "هاد <b>مبدأ المقابلة</b>.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#principles",
+   "url": "chapters/chapter-1-lesson.html#principles", "page": 18,
    "label": "المبادئ المحاسبية"
   }
  },
@@ -1328,7 +1328,7 @@ const CH1_POOL = [
   "answerIndex": 1,
   "explanation": "<b>الأهمية النسبية</b>. (الإفصاح الكامل عن كل المعلومات الهامة، بس معيار «حسب الحكم المهني» للأهمية النسبية.)",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#principles",
+   "url": "chapters/chapter-1-lesson.html#principles", "page": 17,
    "label": "المبادئ المحاسبية"
   }
  },
@@ -1345,7 +1345,7 @@ const CH1_POOL = [
   "answerIndex": 0,
   "explanation": "<b>الموضوعية</b>: كل قيد إلو دليل (فاتورة، عقد…).",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#principles",
+   "url": "chapters/chapter-1-lesson.html#principles", "page": 17,
    "label": "المبادئ المحاسبية"
   }
  },
@@ -1362,7 +1362,7 @@ const CH1_POOL = [
   "answerIndex": 0,
   "explanation": "<b>الوحدة الاقتصادية</b>.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#assumptions",
+   "url": "chapters/chapter-1-lesson.html#assumptions", "page": 19,
    "label": "الفروض المحاسبية"
   }
  },
@@ -1379,7 +1379,7 @@ const CH1_POOL = [
   "answerIndex": 1,
   "explanation": "أمثلة الكتاب على <b>شركات الأشخاص (التضامن)</b>.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#business-types",
+   "url": "chapters/chapter-1-lesson.html#business-types", "page": 21,
    "label": "أنواع المشروعات"
   }
  },
@@ -1396,7 +1396,7 @@ const CH1_POOL = [
   "answerIndex": 0,
   "explanation": "الأسهم بتنتقل بسهولة، ومسؤولية المساهم محدودة بقيمة أسهمه.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#business-types",
+   "url": "chapters/chapter-1-lesson.html#business-types", "page": 22,
    "label": "أنواع المشروعات"
   }
  },
@@ -1413,7 +1413,7 @@ const CH1_POOL = [
   "answerIndex": 1,
   "explanation": "<b>قائمة حقوق الملكية</b>.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#statements",
+   "url": "chapters/chapter-1-lesson.html#statements", "page": 45,
    "label": "القوائم المالية"
   }
  },
@@ -1430,7 +1430,7 @@ const CH1_POOL = [
   "answerIndex": 0,
   "explanation": "المعدات +7,000 والنقدية −7,000: تركيب الأصول تغيّر بس الإجمالي لأ.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#analysis",
+   "url": "chapters/chapter-1-lesson.html#analysis", "page": 37,
    "label": "تحليل العمليات — الميزان"
   }
  },
@@ -1447,7 +1447,7 @@ const CH1_POOL = [
   "answerIndex": 0,
   "explanation": "الدائنون (التزام) +250، ومصروف الدعاية بينقص حقوق الملكية 250.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#analysis",
+   "url": "chapters/chapter-1-lesson.html#analysis", "page": 35,
    "label": "تحليل العمليات — الميزان"
   }
  },
@@ -1464,7 +1464,7 @@ const CH1_POOL = [
   "answerIndex": 0,
   "explanation": "المصرف <b>دائن</b> من برّا المشروع.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#users",
+   "url": "chapters/chapter-1-lesson.html#users", "page": 12,
    "label": "مستخدمي المعلومات المحاسبية"
   }
  },
@@ -1481,7 +1481,7 @@ const CH1_POOL = [
   "answerIndex": 0,
   "explanation": "أصول <b>غير ملموسة</b>: بيملكها المشروع وبتعطيه منافع، بس ما فيك تلمسها.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#equation",
+   "url": "chapters/chapter-1-lesson.html#equation", "page": 23,
    "label": "المعادلة المحاسبية"
   }
  },
@@ -1498,7 +1498,7 @@ const CH1_POOL = [
   "answerIndex": 0,
   "explanation": "العملية الداخلية بتصير جوّا المشروع، متل <b>استخدام القرطاسية</b>.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#transactions",
+   "url": "chapters/chapter-1-lesson.html#transactions", "page": 26,
    "label": "العمليات في المشروعات"
   }
  },
@@ -1515,7 +1515,7 @@ const CH1_POOL = [
   "answerIndex": 0,
   "explanation": "4,700 − 1,950 = <b>2,750</b>. المسحوبات ما بتدخل.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#statements",
+   "url": "chapters/chapter-1-lesson.html#statements", "page": 41,
    "label": "القوائم المالية"
   }
  },
@@ -1532,7 +1532,7 @@ const CH1_POOL = [
   ],
   "explanation": "<b>لوقا باشيليو</b>.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#definition",
+   "url": "chapters/chapter-1-lesson.html#definition", "page": 10,
    "label": "تعريف المحاسبة"
   }
  },
@@ -1546,7 +1546,7 @@ const CH1_POOL = [
   ],
   "explanation": "صافي الربح = الإيرادات − <b>المصاريف</b>.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#calc",
+   "url": "chapters/chapter-1-lesson.html#calc", "page": 44,
    "label": "حسابات الامتحان"
   }
  }

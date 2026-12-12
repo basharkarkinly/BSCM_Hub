@@ -8,7 +8,7 @@ const CH6_POOL = [
   "explanation": "هذا غير صحيح؛ التكنولوجيا مفهوم أوسع من ذلك بكثير.",
   "answer": false,
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#qn-6-0",
+   "url": "chapters/chapter-6-lesson.html#qn-6-0", "page": 112,
    "label": "الفصل 6"
   }
  },
@@ -19,7 +19,7 @@ const CH6_POOL = [
   "explanation": "بيرو يربط التكنولوجيا بالمعرفة تحديدًا مو الآلة فقط.",
   "answer": false,
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#perrow",
+   "url": "chapters/chapter-6-lesson.html#perrow", "page": 113,
    "label": "الفصل 6"
   }
  },
@@ -36,7 +36,7 @@ const CH6_POOL = [
   ],
   "answerIndex": 3,
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#woodward",
+   "url": "chapters/chapter-6-lesson.html#woodward", "page": 114,
    "label": "الفصل 6"
   }
  },
@@ -47,7 +47,7 @@ const CH6_POOL = [
   "explanation": "صحيح.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#perrow",
+   "url": "chapters/chapter-6-lesson.html#perrow", "page": 118,
    "label": "الفصل 6"
   }
  },
@@ -58,7 +58,7 @@ const CH6_POOL = [
   "explanation": "صحيح.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#perrow",
+   "url": "chapters/chapter-6-lesson.html#perrow", "page": 118,
    "label": "الفصل 6"
   }
  },
@@ -69,7 +69,7 @@ const CH6_POOL = [
   "explanation": "صحيح.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#perrow",
+   "url": "chapters/chapter-6-lesson.html#perrow", "page": 116,
    "label": "الفصل 6"
   }
  },
@@ -80,7 +80,7 @@ const CH6_POOL = [
   "explanation": "صحيح، من أوائل من درس هذا الموضوع.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#woodward",
+   "url": "chapters/chapter-6-lesson.html#woodward", "page": 114,
    "label": "الفصل 6"
   }
  },
@@ -96,7 +96,7 @@ const CH6_POOL = [
   ],
   "answerIndex": 1,
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#thompson",
+   "url": "chapters/chapter-6-lesson.html#thompson", "page": 119,
    "label": "الفصل 6"
   },
   "book": 5
@@ -113,7 +113,7 @@ const CH6_POOL = [
   ],
   "answerIndex": 0,
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#perrow",
+   "url": "chapters/chapter-6-lesson.html#perrow", "page": 116,
    "label": "الفصل 6"
   }
  },
@@ -124,7 +124,7 @@ const CH6_POOL = [
   "explanation": "صحيح.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#perrow",
+   "url": "chapters/chapter-6-lesson.html#perrow", "page": 117,
    "label": "الفصل 6"
   },
   "book": 4
@@ -136,7 +136,7 @@ const CH6_POOL = [
   "explanation": "صحيح.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#perrow",
+   "url": "chapters/chapter-6-lesson.html#perrow", "page": 117,
    "label": "الفصل 6"
   }
  },
@@ -147,7 +147,7 @@ const CH6_POOL = [
   "explanation": "صحيح.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#thompson",
+   "url": "chapters/chapter-6-lesson.html#thompson", "page": 119,
    "label": "الفصل 6"
   }
  },
@@ -158,7 +158,7 @@ const CH6_POOL = [
   "explanation": "العكس، هي أعمال معقدة وصعبة.",
   "answer": false,
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#perrow",
+   "url": "chapters/chapter-6-lesson.html#perrow", "page": 117,
    "label": "الفصل 6"
   },
   "book": 3
@@ -170,7 +170,7 @@ const CH6_POOL = [
   "explanation": "صحيح.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#perrow",
+   "url": "chapters/chapter-6-lesson.html#perrow", "page": 116,
    "label": "تصنيف بيرو"
   }
  },
@@ -181,7 +181,7 @@ const CH6_POOL = [
   "explanation": "صحيح: وحدات/دفعات صغيرة، إنتاج واسع، عمليات مستمرة.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#woodward",
+   "url": "chapters/chapter-6-lesson.html#woodward", "page": 114,
    "label": "دراسة وودوارد"
   }
  },
@@ -192,7 +192,7 @@ const CH6_POOL = [
   "explanation": "العلاقة موجبة؛ التكنولوجيا الروتينية تحتاج توصيف وظيفي وقواعد واضحة فترتفع الرسمية.",
   "answer": false,
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#tech-relations",
+   "url": "chapters/chapter-6-lesson.html#tech-relations", "page": 121,
    "label": "علاقة التكنولوجيا بالهيكل"
   }
  },
@@ -203,7 +203,7 @@ const CH6_POOL = [
   "explanation": "هذا وصف التكنولوجيا الروتينية؛ غير الروتينية معقدة وصعبة التنبؤ.",
   "answer": false,
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#perrow",
+   "url": "chapters/chapter-6-lesson.html#perrow", "page": 117,
    "label": "تصنيف بيرو"
   }
  },
@@ -214,7 +214,7 @@ const CH6_POOL = [
   "explanation": "صحيح.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#tech-relations",
+   "url": "chapters/chapter-6-lesson.html#tech-relations", "page": 122,
    "label": "علاقة التكنولوجيا بالهيكل"
   }
  },
@@ -230,7 +230,7 @@ const CH6_POOL = [
   ],
   "answerIndex": 2,
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#perrow",
+   "url": "chapters/chapter-6-lesson.html#perrow", "page": 117,
    "label": "تصنيف بيرو"
   }
  },
@@ -246,7 +246,7 @@ const CH6_POOL = [
   ],
   "answerIndex": 2,
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#thompson",
+   "url": "chapters/chapter-6-lesson.html#thompson", "page": 119,
    "label": "دراسة ثومبسون"
   }
  },
@@ -260,7 +260,7 @@ const CH6_POOL = [
    "قابلية التحليل"
   ],
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#perrow",
+   "url": "chapters/chapter-6-lesson.html#perrow", "page": 116,
    "label": "تصنيف بيرو"
   }
  },
@@ -276,7 +276,7 @@ const CH6_POOL = [
   ],
   "answerIndex": 1,
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#thompson",
+   "url": "chapters/chapter-6-lesson.html#thompson", "page": 119,
    "label": "دراسة ثومبسون"
   }
  },
@@ -293,7 +293,7 @@ const CH6_POOL = [
   ],
   "answerIndex": 2,
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#tech-relations",
+   "url": "chapters/chapter-6-lesson.html#tech-relations", "page": 122,
    "label": "الفصل 6"
   }
  },
@@ -310,7 +310,7 @@ const CH6_POOL = [
   ],
   "answerIndex": 0,
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#thompson",
+   "url": "chapters/chapter-6-lesson.html#thompson", "page": 119,
    "label": "الفصل 6"
   }
  },
@@ -326,7 +326,7 @@ const CH6_POOL = [
   ],
   "answerIndex": 2,
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#perrow",
+   "url": "chapters/chapter-6-lesson.html#perrow", "page": 118,
    "label": "الفصل 6"
   }
  },
@@ -337,7 +337,7 @@ const CH6_POOL = [
   "explanation": "التكنولوجيا الوسيطة (الفصل 6) تربط الزبائن من كلا الجانبين، وفيها اعتماد متبادل (مثال: البنك يحتاج مودعين ومقترضين معًا).",
   "answer": false,
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#thompson",
+   "url": "chapters/chapter-6-lesson.html#thompson", "page": 119,
    "label": "الفصل 6"
   }
  },
@@ -348,7 +348,7 @@ const CH6_POOL = [
   "explanation": "خطأ: هاد وصف التكنولوجيا غير الروتينية والمعقدة. الهندسية فيها مشاكل كتيرة بس بتنحل بطريقة منتظمة وعقلانية (مثال: وظيفة المهندس).",
   "answer": false,
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#perrow",
+   "url": "chapters/chapter-6-lesson.html#perrow", "page": 117,
    "label": "تصنيف بيرو"
   },
   "book": 1
@@ -360,7 +360,7 @@ const CH6_POOL = [
   "explanation": "صحيح، ولهيك اقترح بيرو تكنولوجيا المعرفة لتشمل كل أنواع المنظمات.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#perrow",
+   "url": "chapters/chapter-6-lesson.html#perrow", "page": 116,
    "label": "تصنيف بيرو"
   },
   "book": 2
@@ -378,7 +378,7 @@ const CH6_POOL = [
   ],
   "answerIndex": 2,
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#perrow",
+   "url": "chapters/chapter-6-lesson.html#perrow", "page": 116,
    "label": "تصنيف بيرو"
   },
   "book": 6
@@ -390,7 +390,7 @@ const CH6_POOL = [
   "explanation": "صحيح حسب تعريف المقرر.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#tech-def",
+   "url": "chapters/chapter-6-lesson.html#tech-def", "page": 113,
    "label": "تعريف التكنولوجيا"
   }
  },
@@ -407,7 +407,7 @@ const CH6_POOL = [
   ],
   "answerIndex": 1,
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#ams",
+   "url": "chapters/chapter-6-lesson.html#ams", "page": 123,
    "label": "نظم التصنيع المتقدمة"
   }
  },
@@ -424,7 +424,7 @@ const CH6_POOL = [
   ],
   "answerIndex": 0,
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#thompson",
+   "url": "chapters/chapter-6-lesson.html#thompson", "page": 120,
    "label": "دراسة ثومبسون"
   }
  }

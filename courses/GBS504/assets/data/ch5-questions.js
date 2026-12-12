@@ -14,7 +14,7 @@ const CH5_POOL = [
   "answerIndex": 1,
   "explanation": "الامتداد الحديث لملفات Access هو .accdb (بدلاً من .mdb القديم).",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#c5-extension",
+   "url": "chapters/chapter-5-lesson.html#c5-extension", "page": 175,
    "label": "امتداد ملفات Access"
   }
  },
@@ -31,7 +31,7 @@ const CH5_POOL = [
   "answerIndex": 0,
   "explanation": "يبلغ الحد الأقصى لحقل النص المختصر 255 حرفاً في Access.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#c5-short-text",
+   "url": "chapters/chapter-5-lesson.html#c5-short-text", "page": 175,
    "label": "النص المختصر (255)"
   }
  },
@@ -48,7 +48,7 @@ const CH5_POOL = [
   "answerIndex": 3,
   "explanation": "تفعيل هذا الخيار يجعل Access يُحدّث تلقائياً كل الحقول المرتبطة عند تغيير قيمة المفتاح الرئيسي.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#c5-cascade-update",
+   "url": "chapters/chapter-5-lesson.html#c5-cascade-update", "page": 178,
    "label": "تتالي تحديث الحقول"
   }
  },
@@ -65,7 +65,7 @@ const CH5_POOL = [
   "answerIndex": 1,
   "explanation": "التكامل المرجعي يمنع نشوء سجلات معزولة، فيرفض Access أي عملية حذف تنتهك هذه العلاقة دون تفعيل التتالي.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#c5-ref-integrity",
+   "url": "chapters/chapter-5-lesson.html#c5-ref-integrity", "page": 177,
    "label": "التكامل المرجعي (Referential Integrity)"
   }
  },
@@ -99,7 +99,7 @@ const CH5_POOL = [
   "answerIndex": 1,
   "explanation": "DELETE هي الأمر المخصص لحذف السجلات في استعلامات SQL.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#c5-delete-sql",
+   "url": "chapters/chapter-5-lesson.html#c5-delete-sql", "page": 192,
    "label": "DELETE"
   }
  },
@@ -116,7 +116,7 @@ const CH5_POOL = [
   "answerIndex": 0,
   "explanation": "DISTINCT يُستخدم بعد SELECT لحذف النتائج المكررة من نتيجة الاستعلام.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#c5-distinct",
+   "url": "chapters/chapter-5-lesson.html#c5-distinct", "page": 186,
    "label": "DISTINCT"
   }
  },
@@ -133,7 +133,7 @@ const CH5_POOL = [
   "answerIndex": 0,
   "explanation": "CREATE TABLE هي الصيغة القياسية لإنشاء جدول جديد.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#c5-update-sql",
+   "url": "chapters/chapter-5-lesson.html#c5-update-sql", "page": 163,
    "label": "UPDATE / DROP / CREATE"
   }
  },
@@ -184,7 +184,7 @@ const CH5_POOL = [
   "answerIndex": 2,
   "explanation": "استعلام المعلمات يطلب من المستخدم قيمة عند التشغيل، بدلاً من تحديدها ثابتة داخل نص الاستعلام.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#c5-parameter-query",
+   "url": "chapters/chapter-5-lesson.html#c5-parameter-query", "page": 190,
    "label": "استعلام المعلمات (Parameter)"
   }
  },
@@ -201,7 +201,7 @@ const CH5_POOL = [
   "answerIndex": 3,
   "explanation": "دالتا Max وMin تعملان مع الأرقام والتواريخ والنصوص (ترتيباً أبجدياً).",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#c5-aggregate",
+   "url": "chapters/chapter-5-lesson.html#c5-aggregate", "page": 220,
    "label": "الدوال التجميعية Max/Min"
   }
  },
@@ -218,7 +218,7 @@ const CH5_POOL = [
   "answerIndex": 3,
   "explanation": "SQL = Structured Query Language، لغة الاستعلام البنيوية.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#c5-sql-names",
+   "url": "chapters/chapter-5-lesson.html#c5-sql-names", "page": 181,
    "label": "SQL"
   }
  },
@@ -235,7 +235,7 @@ const CH5_POOL = [
   "answerIndex": 0,
   "explanation": "خاصية Format تتحكم بشكل عرض البيانات (كعدد الفواصل العشرية أو صيغة التاريخ) دون تغيير القيمة الفعلية.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#c5-field-properties",
+   "url": "chapters/chapter-5-lesson.html#c5-field-properties", "page": 172,
    "label": "خصائص الحقل"
   }
  },
@@ -269,7 +269,7 @@ const CH5_POOL = [
   "answerIndex": 0,
   "explanation": "ملف Access الواحد (.accdb) يمكن أن يحوي أي عدد من الجداول والاستعلامات والنماذج والتقارير.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#c5-multi-tables",
+   "url": "chapters/chapter-5-lesson.html#c5-multi-tables", "page": 209,
    "label": "أكثر من جدول"
   }
  },
@@ -303,7 +303,7 @@ const CH5_POOL = [
   "answerIndex": 2,
   "explanation": "التكامل المرجعي يُفرض على علاقات الجداول (الحقول المرتبطة)، لا على الاستعلامات كعنصر مستقل.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#c5-ri-note",
+   "url": "chapters/chapter-5-lesson.html#c5-ri-note", "page": 178,
    "label": "التكامل المرجعي والاستعلامات"
   }
  },
@@ -320,7 +320,7 @@ const CH5_POOL = [
   "answerIndex": 3,
   "explanation": "الاستعلامات أداة شاملة لمعالجة وتجميع البيانات والحصول على معلومات محددة منها.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#c5-query-ways",
+   "url": "chapters/chapter-5-lesson.html#c5-query-ways", "page": 188,
    "label": "إنشاء الاستعلام"
   }
  },
@@ -337,7 +337,7 @@ const CH5_POOL = [
   "answerIndex": 1,
   "explanation": "INNER JOIN يُظهر فقط السجلات التي لها تطابق في الحقل المشترك بين الجدولين.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#c5-inner-join",
+   "url": "chapters/chapter-5-lesson.html#c5-inner-join", "page": 194,
    "label": "INNER JOIN"
   }
  },
@@ -354,7 +354,7 @@ const CH5_POOL = [
   "answerIndex": 2,
   "explanation": "LEFT JOIN يُبقي كل سجلات الجدول الأول (الأيسر) ويُضيف المطابق فقط من الثاني.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#c5-left-join",
+   "url": "chapters/chapter-5-lesson.html#c5-left-join", "page": 197,
    "label": "LEFT JOIN"
   }
  },
@@ -371,7 +371,7 @@ const CH5_POOL = [
   "answerIndex": 3,
   "explanation": "RIGHT JOIN يُبقي كل سجلات الجدول الثاني (الأيمن) ويُضيف المطابق فقط من الأول.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#c5-right-join",
+   "url": "chapters/chapter-5-lesson.html#c5-right-join", "page": 197,
    "label": "RIGHT JOIN"
   }
  },
@@ -388,7 +388,7 @@ const CH5_POOL = [
   "answerIndex": 3,
   "explanation": "الاستعلامات الإجرائية الثلاثة الأساسية: حذف، إضافة، تحديث — وتُجري تغييراً فعلياً على البيانات.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#c5-action-query",
+   "url": "chapters/chapter-5-lesson.html#c5-action-query", "page": 191,
    "label": "استعلامات إجرائية"
   }
  },
@@ -405,7 +405,7 @@ const CH5_POOL = [
   "answerIndex": 2,
   "explanation": "كل استعلام يبدأ بـ SELECT هو استعلام تحديد، يهدف لاستعادة/عرض بيانات دون تعديلها.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#c5-select-query",
+   "url": "chapters/chapter-5-lesson.html#c5-select-query", "page": 182,
    "label": "استعلامات التحديد (Select)"
   }
  },
@@ -422,7 +422,7 @@ const CH5_POOL = [
   "answerIndex": 2,
   "explanation": "عامل IN يسمح بمطابقة القيمة مع أي قيمة ضمن قائمة محددة، وهو الأنسب هنا بدلاً من تكرار شرط OR.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#c5-in",
+   "url": "chapters/chapter-5-lesson.html#c5-in", "page": 189,
    "label": "IN"
   }
  },
@@ -456,7 +456,7 @@ const CH5_POOL = [
   "answerIndex": 3,
   "explanation": "استعلام التحديث (Update Query) يُغيّر قيم البيانات ضمن السجلات، لا بنية الجدول نفسها.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#c5-action-query",
+   "url": "chapters/chapter-5-lesson.html#c5-action-query", "page": 181,
    "label": "استعلامات إجرائية"
   }
  },
@@ -473,7 +473,7 @@ const CH5_POOL = [
   "answerIndex": 2,
   "explanation": "ميزة عرض التخطيط أن النموذج يعمل فعلياً فتظهر البيانات الحقيقية بينما نُعدّل التصميم.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#c5-layout-view",
+   "url": "chapters/chapter-5-lesson.html#c5-layout-view", "page": 207,
    "label": "عرض التخطيط (Layout)"
   }
  },
@@ -490,7 +490,7 @@ const CH5_POOL = [
   "answerIndex": 0,
   "explanation": "عرض التصميم (Design View) يوفر تحكماً تفصيلياً ببنية النموذج، لكنه لا يُشغّل النموذج فعلياً أثناء التحرير.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#c5-design-view",
+   "url": "chapters/chapter-5-lesson.html#c5-design-view", "page": 207,
    "label": "عرض التصميم (Design)"
   }
  },
@@ -507,7 +507,7 @@ const CH5_POOL = [
   "answerIndex": 1,
   "explanation": "عنصر التحكم \"المنضم\" مرتبط مباشرة بحقل حقيقي من مصدر بيانات.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#c5-bound-form",
+   "url": "chapters/chapter-5-lesson.html#c5-bound-form", "page": 199,
    "label": "نموذج مرتبط"
   }
  },
@@ -524,7 +524,7 @@ const CH5_POOL = [
   "answerIndex": 2,
   "explanation": "عنصر التحكم \"المحسوب\" يعرض نتيجة معادلة/تعبير، وقد يستخدم بيانات من حقول أخرى.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#c5-controls",
+   "url": "chapters/chapter-5-lesson.html#c5-controls", "page": 220,
    "label": "عناصر التحكم"
   }
  },
@@ -541,7 +541,7 @@ const CH5_POOL = [
   "answerIndex": 2,
   "explanation": "رأس التقرير يظهر مرة واحدة فقط في أول صفحة من التقرير.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#c5-report-header",
+   "url": "chapters/chapter-5-lesson.html#c5-report-header", "page": 213,
    "label": "رأس التقرير"
   }
  },
@@ -558,7 +558,7 @@ const CH5_POOL = [
   "answerIndex": 1,
   "explanation": "رأس المجموعة يظهر عند بداية كل تجميع جديد للسجلات (Group).",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#c5-group-header",
+   "url": "chapters/chapter-5-lesson.html#c5-group-header", "page": 213,
    "label": "رأس المجموعة"
   }
  },
@@ -575,7 +575,7 @@ const CH5_POOL = [
   "answerIndex": 1,
   "explanation": "عامل BETWEEN...AND هو الأنسب لتحديد نطاق قيم بين حدّين، وليس OR الذي كان سيُظهر كل الرواتب تقريباً بالخطأ.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#c5-between",
+   "url": "chapters/chapter-5-lesson.html#c5-between", "page": 189,
    "label": "BETWEEN"
   }
  },
@@ -609,7 +609,7 @@ const CH5_POOL = [
   "answerIndex": 2,
   "explanation": "HAVING هي العبارة الصحيحة لوضع شرط على نتيجة التجميع (بعد GROUP BY)، بخلاف WHERE التي تُطبَّق قبل التجميع على السجلات الفردية.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#c5-having",
+   "url": "chapters/chapter-5-lesson.html#c5-having", "page": 188,
    "label": "HAVING"
   }
  },
@@ -620,7 +620,7 @@ const CH5_POOL = [
   "answer": true,
   "explanation": "صحيح.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#c5-autoid",
+   "url": "chapters/chapter-5-lesson.html#c5-autoid", "page": 171,
    "label": "الحقل التلقائي «المعرّف»"
   }
  },
@@ -631,7 +631,7 @@ const CH5_POOL = [
   "answer": false,
   "explanation": "خطأ: لا تُعدّل مصدر البيانات؛ التغيير الفعلي من الاستعلامات الإجرائية.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#c5-select-query",
+   "url": "chapters/chapter-5-lesson.html#c5-select-query", "page": 191,
    "label": "استعلامات التحديد (Select)"
   }
  },
@@ -642,7 +642,7 @@ const CH5_POOL = [
   "answer": true,
   "explanation": "صحيح.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#c5-action-query",
+   "url": "chapters/chapter-5-lesson.html#c5-action-query", "page": 191,
    "label": "الاستعلامات الإجرائية"
   }
  },
@@ -659,7 +659,7 @@ const CH5_POOL = [
   "answerIndex": 0,
   "explanation": "استعلام التوحيد يضم الحقول في نتيجة واحدة.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#c5-union-query",
+   "url": "chapters/chapter-5-lesson.html#c5-union-query", "page": 198,
    "label": "استعلامات التوحيد (Union)"
   }
  },
@@ -676,7 +676,7 @@ const CH5_POOL = [
   "answerIndex": 1,
   "explanation": "طريقتان: عرض التصميم أو SQL.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#c5-query-ways",
+   "url": "chapters/chapter-5-lesson.html#c5-query-ways", "page": 181,
    "label": "طرق إنشاء الاستعلام"
   }
  },
@@ -693,7 +693,7 @@ const CH5_POOL = [
   "answerIndex": 2,
   "explanation": "ORDER BY لترتيب السجلات.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#c5-orderby",
+   "url": "chapters/chapter-5-lesson.html#c5-orderby", "page": 186,
    "label": "ORDER BY"
   }
  },
@@ -710,7 +710,7 @@ const CH5_POOL = [
   "answerIndex": 0,
   "explanation": "GROUP BY للتجميع.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#c5-groupby",
+   "url": "chapters/chapter-5-lesson.html#c5-groupby", "page": 187,
    "label": "GROUP BY"
   }
  },
@@ -721,7 +721,7 @@ const CH5_POOL = [
   "answer": false,
   "explanation": "خطأ: HAVING شرط على السجلات المجمّعة، أي بعد التجميع.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#c5-having",
+   "url": "chapters/chapter-5-lesson.html#c5-having", "page": 188,
    "label": "HAVING"
   }
  },
@@ -738,7 +738,7 @@ const CH5_POOL = [
   "answerIndex": 2,
   "explanation": "BETWEEN...AND: قيمة ضمن نطاق.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#c5-between",
+   "url": "chapters/chapter-5-lesson.html#c5-between", "page": 188,
    "label": "BETWEEN...AND"
   }
  },
@@ -755,7 +755,7 @@ const CH5_POOL = [
   "answerIndex": 2,
   "explanation": "LIKE مقارنة نمطية بعامل بحث.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#c5-like",
+   "url": "chapters/chapter-5-lesson.html#c5-like", "page": 189,
    "label": "LIKE"
   }
  },
@@ -766,7 +766,7 @@ const CH5_POOL = [
   "answer": false,
   "explanation": "خطأ: هذا RIGHT JOIN؛ أما LEFT JOIN فكل سجلات الجدول الأول + المطابقة من الثاني.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#c5-left-join",
+   "url": "chapters/chapter-5-lesson.html#c5-left-join", "page": 197,
    "label": "LEFT JOIN"
   }
  },
@@ -783,7 +783,7 @@ const CH5_POOL = [
   "answerIndex": 2,
   "explanation": "الجدول الوسيط يعمل كمعبر بينهما (غالباً في M:N).",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#c5-junction",
+   "url": "chapters/chapter-5-lesson.html#c5-junction", "page": 194,
    "label": "الجدول الوسيط"
   }
  },
@@ -794,7 +794,7 @@ const CH5_POOL = [
   "answer": true,
   "explanation": "صحيح.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#c5-relationship-basis",
+   "url": "chapters/chapter-5-lesson.html#c5-relationship-basis", "page": 176,
    "label": "أساس العلاقة بين الجداول"
   }
  },
@@ -805,7 +805,7 @@ const CH5_POOL = [
   "answer": true,
   "explanation": "صحيح.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#c5-cascade-delete",
+   "url": "chapters/chapter-5-lesson.html#c5-cascade-delete", "page": 178,
    "label": "تتالي حذف السجلات"
   }
  },
@@ -822,7 +822,7 @@ const CH5_POOL = [
   "answerIndex": 0,
   "explanation": "النموذج غير المرتبط بلا مصدر بيانات.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#c5-unbound-form",
+   "url": "chapters/chapter-5-lesson.html#c5-unbound-form", "page": 199,
    "label": "النموذج غير المرتبط"
   }
  },
@@ -839,7 +839,7 @@ const CH5_POOL = [
   "answerIndex": 2,
   "explanation": "النموذج المنقسم يمنح طريقتي عرض في آن واحد.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#c5-split-form",
+   "url": "chapters/chapter-5-lesson.html#c5-split-form", "page": 202,
    "label": "النموذج المنقسم"
   }
  },
@@ -856,7 +856,7 @@ const CH5_POOL = [
   "answerIndex": 0,
   "explanation": "النموذج الفرعي مضمّن في النموذج الرئيسي.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#c5-subform",
+   "url": "chapters/chapter-5-lesson.html#c5-subform", "page": 209,
    "label": "النموذج الفرعي"
   }
  },
@@ -867,7 +867,7 @@ const CH5_POOL = [
   "answer": true,
   "explanation": "صحيح.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#c5-controls",
+   "url": "chapters/chapter-5-lesson.html#c5-controls", "page": 212,
    "label": "عناصر التحكم"
   }
  },
@@ -884,7 +884,7 @@ const CH5_POOL = [
   "answerIndex": 1,
   "explanation": "مقطع التفصيل مرة لكل صف/سجل.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#c5-detail",
+   "url": "chapters/chapter-5-lesson.html#c5-detail", "page": 213,
    "label": "مقطع التفصيل"
   }
  },
@@ -901,7 +901,7 @@ const CH5_POOL = [
   "answerIndex": 2,
   "explanation": "رأس الصفحة يظهر أعلى كل صفحة.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#c5-page-header",
+   "url": "chapters/chapter-5-lesson.html#c5-page-header", "page": 213,
    "label": "رأس الصفحة"
   }
  },
@@ -918,7 +918,7 @@ const CH5_POOL = [
   "answerIndex": 0,
   "explanation": "التذييلات: ملخصات ومجاميع في نهاية كل مستوى.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#c5-footers",
+   "url": "chapters/chapter-5-lesson.html#c5-footers", "page": 213,
    "label": "مقاطع التذييل"
   }
  },
@@ -935,7 +935,7 @@ const CH5_POOL = [
   "answerIndex": 3,
   "explanation": "المعرّف بنوع ترقيم تلقائي.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#c5-autoid",
+   "url": "chapters/chapter-5-lesson.html#c5-autoid", "page": 171,
    "label": "الحقل التلقائي «المعرّف»"
   }
  },
@@ -946,7 +946,7 @@ const CH5_POOL = [
   "explanation": "خطأ: تتالي التحديث بيحدّث الحقول المرتبطة تلقائياً لما يتغير المفتاح الرئيسي، فهو بيحافظ على التكامل المرجعي.",
   "answer": false,
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#c5-relationships",
+   "url": "chapters/chapter-5-lesson.html#c5-relationships", "page": 178,
    "label": "العلاقات والتكامل المرجعي"
   }
  },
@@ -957,7 +957,7 @@ const CH5_POOL = [
   "explanation": "خطأ: حسب المقرر، لما ما يكون في حقل مشترك بين جدولين منضيف جدول وسيط يربطهن ومنستعلم منهن.",
   "answer": false,
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#c5-joins",
+   "url": "chapters/chapter-5-lesson.html#c5-joins", "page": 195,
    "label": "الربط بين الجداول"
   }
  },
@@ -968,7 +968,7 @@ const CH5_POOL = [
   "explanation": "خطأ: النموذج المنقسم بيعرض طريقتين بنفس الوقت: طريقة عرض النموذج وطريقة عرض ورقة البيانات، ومتزامنين مع بعض.",
   "answer": false,
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#c5-forms-reports",
+   "url": "chapters/chapter-5-lesson.html#c5-forms-reports", "page": 210,
    "label": "النماذج والتقارير"
   }
  },
@@ -979,7 +979,7 @@ const CH5_POOL = [
   "explanation": "خطأ حسب المقرر: الجدول الافتراضي بيعرض بيانات مسترجعة من الجداول بدون ما يقدر المستخدم يعدّلها أو يحذفها.",
   "answer": false,
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#c5-queries",
+   "url": "chapters/chapter-5-lesson.html#c5-queries", "page": 193,
    "label": "الاستعلامات"
   }
  },
@@ -990,7 +990,7 @@ const CH5_POOL = [
   "explanation": "صح: DISTINCT بتشيل القيم المكررة من النتيجة.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#c5-queries",
+   "url": "chapters/chapter-5-lesson.html#c5-queries", "page": 186,
    "label": "الاستعلامات"
   }
  },
@@ -1007,7 +1007,7 @@ const CH5_POOL = [
   ],
   "answerIndex": 3,
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#c5-access-basics",
+   "url": "chapters/chapter-5-lesson.html#c5-access-basics", "page": 172,
    "label": "أساسيات Access"
   }
  },
@@ -1041,7 +1041,7 @@ const CH5_POOL = [
   ],
   "answerIndex": 2,
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#c5-forms-reports",
+   "url": "chapters/chapter-5-lesson.html#c5-forms-reports", "page": 217,
    "label": "النماذج والتقارير"
   }
  },
@@ -1058,7 +1058,7 @@ const CH5_POOL = [
   ],
   "answerIndex": 1,
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#c5-queries",
+   "url": "chapters/chapter-5-lesson.html#c5-queries", "page": 209,
    "label": "الاستعلامات"
   }
  }

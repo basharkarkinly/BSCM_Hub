@@ -13,7 +13,7 @@ const CH4_POOL = [
   "answerIndex": 1,
   "explanation": "<b>بيان نطاق المشروع</b> Project Scope Statement.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#scope",
+   "url": "chapters/chapter-4-lesson.html#scope", "page": 87,
    "label": "نطاق المشروع"
   }
  },
@@ -30,7 +30,7 @@ const CH4_POOL = [
   "answerIndex": 3,
   "explanation": "<b>Work Breakdown Structure</b>: هيكل تقسيم العمل.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#wbs",
+   "url": "chapters/chapter-4-lesson.html#wbs", "page": 112,
    "label": "هيكل تقسيم العمل WBS"
   }
  },
@@ -47,7 +47,7 @@ const CH4_POOL = [
   "answerIndex": 0,
   "explanation": "<b>حزمة العمل</b>.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#work-package",
+   "url": "chapters/chapter-4-lesson.html#work-package", "page": 112,
    "label": "حزمة العمل"
   }
  },
@@ -64,7 +64,7 @@ const CH4_POOL = [
   "answerIndex": 1,
   "explanation": "OBS بيعيّن <b>الوحدات التنظيمية والأفراد المسؤولين</b> عن حزم العمل.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#obs",
+   "url": "chapters/chapter-4-lesson.html#obs", "page": 112,
    "label": "هيكل تقسيم المنظمة OBS"
   }
  },
@@ -81,7 +81,7 @@ const CH4_POOL = [
   "answerIndex": 0,
   "explanation": "بتلخّص المهام ومين المسؤول عن كل وحدة.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#responsibility",
+   "url": "chapters/chapter-4-lesson.html#responsibility", "page": 109,
    "label": "مصفوفة المسؤوليات"
   }
  },
@@ -98,7 +98,7 @@ const CH4_POOL = [
   "answerIndex": 0,
   "explanation": "<b>المتطلبات الوظيفية</b>.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#req-types",
+   "url": "chapters/chapter-4-lesson.html#req-types", "page": 89,
    "label": "أنواع المتطلبات الستة"
   }
  },
@@ -115,7 +115,7 @@ const CH4_POOL = [
   "answerIndex": 0,
   "explanation": "<b>متطلبات العمل</b>.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#req-types",
+   "url": "chapters/chapter-4-lesson.html#req-types", "page": 91,
    "label": "أنواع المتطلبات الستة"
   }
  },
@@ -126,7 +126,7 @@ const CH4_POOL = [
   "answer": true,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#scope",
+   "url": "chapters/chapter-4-lesson.html#scope", "page": 87,
    "label": "نطاق المشروع"
   }
  },
@@ -137,7 +137,7 @@ const CH4_POOL = [
   "answer": false,
   "explanation": "الكتاب بيقول: رغم إنو أساسي، <b>كتير ما بيتم تجاهلو</b> بشركات كبيرة.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#scope",
+   "url": "chapters/chapter-4-lesson.html#scope", "page": 87,
    "label": "نطاق المشروع"
   }
  },
@@ -148,7 +148,7 @@ const CH4_POOL = [
   "answer": true,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#scope",
+   "url": "chapters/chapter-4-lesson.html#scope", "page": 87,
    "label": "نطاق المشروع"
   }
  },
@@ -159,7 +159,7 @@ const CH4_POOL = [
   "answer": true,
   "explanation": "صح، وبيتضمن تعريف كل الأعمال اللازمة.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#scope-planning",
+   "url": "chapters/chapter-4-lesson.html#scope-planning", "page": 87,
    "label": "تخطيط النطاق والنواتج"
   }
  },
@@ -170,7 +170,7 @@ const CH4_POOL = [
   "answer": false,
   "explanation": "النواتج بتشمل <b>كمان</b> وثائق إدارة المشروع (خطط فنية وزمنية وموازنة).",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#scope-planning",
+   "url": "chapters/chapter-4-lesson.html#scope-planning", "page": 88,
    "label": "تخطيط النطاق والنواتج"
   }
  },
@@ -187,7 +187,7 @@ const CH4_POOL = [
   "answerIndex": 0,
   "explanation": "من وماذا وأين ومتى وكم وكيف.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#requirements",
+   "url": "chapters/chapter-4-lesson.html#requirements", "page": 88,
    "label": "متطلبات المشروع"
   }
  },
@@ -204,7 +204,7 @@ const CH4_POOL = [
   "answerIndex": 3,
   "explanation": "كلهن.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#requirements",
+   "url": "chapters/chapter-4-lesson.html#requirements", "page": 88,
    "label": "متطلبات المشروع"
   }
  },
@@ -221,7 +221,7 @@ const CH4_POOL = [
   "answerIndex": 2,
   "explanation": "ست فئات: وظيفية، غير وظيفية، فنية، عمل، مستخدم، تنظيمية.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#req-types",
+   "url": "chapters/chapter-4-lesson.html#req-types", "page": 89,
    "label": "أنواع المتطلبات الستة"
   }
  },
@@ -232,7 +232,7 @@ const CH4_POOL = [
   "answer": true,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#req-types",
+   "url": "chapters/chapter-4-lesson.html#req-types", "page": 89,
    "label": "أنواع المتطلبات الستة"
   }
  },
@@ -249,7 +249,7 @@ const CH4_POOL = [
   "answerIndex": 0,
   "explanation": "مثال الكتاب للمتطلب <b>الوظيفي</b>.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#req-types",
+   "url": "chapters/chapter-4-lesson.html#req-types", "page": 89,
    "label": "أنواع المتطلبات الستة"
   }
  },
@@ -266,7 +266,7 @@ const CH4_POOL = [
   "answerIndex": 1,
   "explanation": "قيد أداء بيحدّ من الحلول ← <b>غير وظيفي</b>.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#req-types",
+   "url": "chapters/chapter-4-lesson.html#req-types", "page": 90,
    "label": "أنواع المتطلبات الستة"
   }
  },
@@ -283,7 +283,7 @@ const CH4_POOL = [
   "answerIndex": 0,
   "explanation": "بتحدّ من عدد الحلول.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#req-types",
+   "url": "chapters/chapter-4-lesson.html#req-types", "page": 89,
    "label": "أنواع المتطلبات الستة"
   }
  },
@@ -300,7 +300,7 @@ const CH4_POOL = [
   "answerIndex": 0,
   "explanation": "أداء وتطوير.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#req-types",
+   "url": "chapters/chapter-4-lesson.html#req-types", "page": 90,
    "label": "أنواع المتطلبات الستة"
   }
  },
@@ -317,7 +317,7 @@ const CH4_POOL = [
   "answerIndex": 0,
   "explanation": "الوقت (متى التسليم)، المورد (المصاري المتاحة)، الجودة (المعايير وطرق التطوير).",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#req-types",
+   "url": "chapters/chapter-4-lesson.html#req-types", "page": 91,
    "label": "أنواع المتطلبات الستة"
   }
  },
@@ -334,7 +334,7 @@ const CH4_POOL = [
   "answerIndex": 0,
   "explanation": "<b>الفنية</b>.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#req-types",
+   "url": "chapters/chapter-4-lesson.html#req-types", "page": 91,
    "label": "أنواع المتطلبات الستة"
   }
  },
@@ -351,7 +351,7 @@ const CH4_POOL = [
   "answerIndex": 0,
   "explanation": "<b>متطلبات المستخدم</b>، وهي مدخلات لتصميم الواجهة وحالات الاختبار.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#req-types",
+   "url": "chapters/chapter-4-lesson.html#req-types", "page": 92,
    "label": "أنواع المتطلبات الستة"
   }
  },
@@ -368,7 +368,7 @@ const CH4_POOL = [
   "answerIndex": 0,
   "explanation": "<b>التنظيمية</b>.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#req-types",
+   "url": "chapters/chapter-4-lesson.html#req-types", "page": 92,
    "label": "أنواع المتطلبات الستة"
   }
  },
@@ -385,7 +385,7 @@ const CH4_POOL = [
   "answerIndex": 0,
   "explanation": "قيد على الناتج ← <b>غير وظيفي</b>.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#req-types",
+   "url": "chapters/chapter-4-lesson.html#req-types", "page": 92,
    "label": "أنواع المتطلبات الستة"
   }
  },
@@ -402,7 +402,7 @@ const CH4_POOL = [
   "answerIndex": 0,
   "explanation": "نتيجة عمومية للمنظمة ← <b>متطلب عمل</b>.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#req-types",
+   "url": "chapters/chapter-4-lesson.html#req-types", "page": 93,
    "label": "أنواع المتطلبات الستة"
   }
  },
@@ -419,7 +419,7 @@ const CH4_POOL = [
   "answerIndex": 0,
   "explanation": "تجربة المستخدم ← <b>متطلب مستخدم</b>.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#req-types",
+   "url": "chapters/chapter-4-lesson.html#req-types", "page": 92,
    "label": "أنواع المتطلبات الستة"
   }
  },
@@ -430,7 +430,7 @@ const CH4_POOL = [
   "answer": false,
   "explanation": "لازم نوثّق <b>الأسباب</b> كمان لنتجنب التكرار والعمل الضائع.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#req-docs",
+   "url": "chapters/chapter-4-lesson.html#req-docs", "page": 93,
    "label": "توثيق المتطلبات وتجميعها"
   }
  },
@@ -441,7 +441,7 @@ const CH4_POOL = [
   "answer": true,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#req-docs",
+   "url": "chapters/chapter-4-lesson.html#req-docs", "page": 93,
    "label": "توثيق المتطلبات وتجميعها"
   }
  },
@@ -452,7 +452,7 @@ const CH4_POOL = [
   "answer": false,
   "explanation": "بيستعين بكل أصحاب المصلحة، ودورو <b>تمكين العملية وتسهيلها</b>.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#req-docs",
+   "url": "chapters/chapter-4-lesson.html#req-docs", "page": 93,
    "label": "توثيق المتطلبات وتجميعها"
   }
  },
@@ -469,7 +469,7 @@ const CH4_POOL = [
   "answerIndex": 0,
   "explanation": "من <b>ميثاق المشروع</b>.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#req-docs",
+   "url": "chapters/chapter-4-lesson.html#req-docs", "page": 94,
    "label": "توثيق المتطلبات وتجميعها"
   }
  },
@@ -486,7 +486,7 @@ const CH4_POOL = [
   "answerIndex": 3,
   "explanation": "كلهن من تقنيات الإبداع الجماعي.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#req-docs",
+   "url": "chapters/chapter-4-lesson.html#req-docs", "page": 94,
    "label": "توثيق المتطلبات وتجميعها"
   }
  },
@@ -503,7 +503,7 @@ const CH4_POOL = [
   "answerIndex": 0,
   "explanation": "تقنيات القرار الجماعي.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#req-docs",
+   "url": "chapters/chapter-4-lesson.html#req-docs", "page": 95,
    "label": "توثيق المتطلبات وتجميعها"
   }
  },
@@ -520,7 +520,7 @@ const CH4_POOL = [
   "answerIndex": 0,
   "explanation": "<b>مصفوفة تتبع المتطلبات</b>.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#rtm",
+   "url": "chapters/chapter-4-lesson.html#rtm", "page": 95,
    "label": "مصفوفة تتبع المتطلبات"
   }
  },
@@ -531,7 +531,7 @@ const CH4_POOL = [
   "answer": true,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#rtm",
+   "url": "chapters/chapter-4-lesson.html#rtm", "page": 95,
    "label": "مصفوفة تتبع المتطلبات"
   }
  },
@@ -548,7 +548,7 @@ const CH4_POOL = [
   "answerIndex": 3,
   "explanation": "نشط، ملغى، مؤجل، مضاف، معتمد.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#rtm",
+   "url": "chapters/chapter-4-lesson.html#rtm", "page": 96,
    "label": "مصفوفة تتبع المتطلبات"
   }
  },
@@ -565,7 +565,7 @@ const CH4_POOL = [
   "answerIndex": 3,
   "explanation": "كلهن.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#scope-statement",
+   "url": "chapters/chapter-4-lesson.html#scope-statement", "page": 83,
    "label": "بيان النطاق وبيان العمل"
   }
  },
@@ -582,7 +582,7 @@ const CH4_POOL = [
   "answerIndex": 0,
   "explanation": "<b>بيان العمل</b>.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#scope-statement",
+   "url": "chapters/chapter-4-lesson.html#scope-statement", "page": 97,
    "label": "بيان النطاق وبيان العمل"
   }
  },
@@ -593,7 +593,7 @@ const CH4_POOL = [
   "answer": false,
   "explanation": "ما منقدر، فلازم <b>نجزّئ</b> المشروع لمكونات بنقدر نقيّمها وندير كل وحدة.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#scope-statement",
+   "url": "chapters/chapter-4-lesson.html#scope-statement", "page": 97,
    "label": "بيان النطاق وبيان العمل"
   }
  },
@@ -610,7 +610,7 @@ const CH4_POOL = [
   "answerIndex": 3,
   "explanation": "التلاتة.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#qn-4-39",
+   "url": "chapters/chapter-4-lesson.html#qn-4-39", "page": 99,
    "label": "هيكل تقسيم العمل WBS"
   }
  },
@@ -621,7 +621,7 @@ const CH4_POOL = [
   "answer": false,
   "explanation": "<b>لا</b>: التسلسل والتبعيات بيجوا بالجدول الزمني. بالـ WBS منلقط كل المهام بغض النظر عن الترتيب.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#wbs",
+   "url": "chapters/chapter-4-lesson.html#wbs", "page": 101,
    "label": "هيكل تقسيم العمل WBS"
   }
  },
@@ -632,7 +632,7 @@ const CH4_POOL = [
   "answer": true,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#wbs",
+   "url": "chapters/chapter-4-lesson.html#wbs", "page": 100,
    "label": "هيكل تقسيم العمل WBS"
   }
  },
@@ -644,7 +644,7 @@ const CH4_POOL = [
   "answerIndex": 3,
   "explanation": "يا حسب النواتج يا حسب المراحل.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#wbs",
+   "url": "chapters/chapter-4-lesson.html#wbs", "page": 104,
    "label": "هيكل تقسيم العمل WBS"
   }
  },
@@ -658,7 +658,7 @@ const CH4_POOL = [
   ],
   "explanation": "رمز الحسابات، مرتبط بمخطط حسابات الشركة.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#wbs",
+   "url": "chapters/chapter-4-lesson.html#wbs", "page": 102,
    "label": "هيكل تقسيم العمل WBS"
   }
  },
@@ -675,7 +675,7 @@ const CH4_POOL = [
   "answerIndex": 0,
   "explanation": "<b>قاعدة 100%</b>.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#rule-100",
+   "url": "chapters/chapter-4-lesson.html#rule-100", "page": 105,
    "label": "قاعدة 100% وقواعد بناء WBS"
   }
  },
@@ -686,7 +686,7 @@ const CH4_POOL = [
   "answer": true,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#rule-100",
+   "url": "chapters/chapter-4-lesson.html#rule-100", "page": 105,
    "label": "قاعدة 100% وقواعد بناء WBS"
   }
  },
@@ -697,7 +697,7 @@ const CH4_POOL = [
   "answer": false,
   "explanation": "<b>مو بالضرورة</b> متناظر.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#rule-100",
+   "url": "chapters/chapter-4-lesson.html#rule-100", "page": 105,
    "label": "قاعدة 100% وقواعد بناء WBS"
   }
  },
@@ -708,7 +708,7 @@ const CH4_POOL = [
   "answer": true,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#rule-100",
+   "url": "chapters/chapter-4-lesson.html#rule-100", "page": 106,
    "label": "قاعدة 100% وقواعد بناء WBS"
   }
  },
@@ -719,7 +719,7 @@ const CH4_POOL = [
   "answer": false,
   "explanation": "بتكون <b>منفصلة</b>.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#qn-4-48",
+   "url": "chapters/chapter-4-lesson.html#qn-4-48", "page": 106,
    "label": "قاعدة 100% وقواعد بناء WBS"
   }
  },
@@ -736,7 +736,7 @@ const CH4_POOL = [
   "answerIndex": 0,
   "explanation": "والمشرفين بيتعاملوا مع النواتج الأصغر وحزم العمل.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#rule-100",
+   "url": "chapters/chapter-4-lesson.html#rule-100", "page": 106,
    "label": "قاعدة 100% وقواعد بناء WBS"
   }
  },
@@ -753,7 +753,7 @@ const CH4_POOL = [
   "answerIndex": 1,
   "explanation": "<b>10 أيام عمل</b>، وإذا أطول منحط نقاط مراقبة كل 3 أو 5 أيام.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#work-package",
+   "url": "chapters/chapter-4-lesson.html#work-package", "page": 107,
    "label": "حزمة العمل"
   }
  },
@@ -764,7 +764,7 @@ const CH4_POOL = [
   "answer": false,
   "explanation": "الحزمة <b>ما بتتبع لأكتر من ناتج جزئي</b>، والحزم مستقلة عن بعض.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#work-package",
+   "url": "chapters/chapter-4-lesson.html#work-package", "page": 107,
    "label": "حزمة العمل"
   }
  },
@@ -775,7 +775,7 @@ const CH4_POOL = [
   "answer": true,
   "explanation": "مدتو = من بداية أول حزمة تحتو لنهاية آخر حزمة.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#work-package",
+   "url": "chapters/chapter-4-lesson.html#work-package", "page": 107,
    "label": "حزمة العمل"
   }
  },
@@ -792,7 +792,7 @@ const CH4_POOL = [
   "answerIndex": 0,
   "explanation": "من؟",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#work-package",
+   "url": "chapters/chapter-4-lesson.html#work-package", "page": 108,
    "label": "حزمة العمل"
   }
  },
@@ -809,7 +809,7 @@ const CH4_POOL = [
   "answerIndex": 0,
   "explanation": "كيف؟",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#work-package",
+   "url": "chapters/chapter-4-lesson.html#work-package", "page": 108,
    "label": "حزمة العمل"
   }
  },
@@ -820,7 +820,7 @@ const CH4_POOL = [
   "answer": true,
   "explanation": "هيك بيوضّح ملف العملي.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#work-package",
+   "url": "chapters/chapter-4-lesson.html#work-package", "page": 108,
    "label": "حزمة العمل"
   }
  },
@@ -831,7 +831,7 @@ const CH4_POOL = [
   "answer": true,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#work-package",
+   "url": "chapters/chapter-4-lesson.html#work-package", "page": 108,
    "label": "حزمة العمل"
   }
  },
@@ -848,7 +848,7 @@ const CH4_POOL = [
   "answerIndex": 0,
   "explanation": "<b>حساب الكلفة</b> (Cost Account).",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#obs",
+   "url": "chapters/chapter-4-lesson.html#obs", "page": 109,
    "label": "هيكل تقسيم المنظمة OBS"
   }
  },
@@ -865,7 +865,7 @@ const CH4_POOL = [
   "answerIndex": 0,
   "explanation": "عمودياً = <b>مصلحة الزبون</b>، وأفقياً (مسؤولية المنظمة) = مصلحة الإدارة.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#obs",
+   "url": "chapters/chapter-4-lesson.html#obs", "page": 109,
    "label": "هيكل تقسيم المنظمة OBS"
   }
  },
@@ -876,7 +876,7 @@ const CH4_POOL = [
   "answer": true,
   "explanation": "صح، وS للي بينفّذوا أو بيساعدوا.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#responsibility",
+   "url": "chapters/chapter-4-lesson.html#responsibility", "page": 109,
    "label": "مصفوفة المسؤوليات"
   }
  },
@@ -893,7 +893,7 @@ const CH4_POOL = [
   "answerIndex": 0,
   "explanation": "S = منفّذ أو مساعد.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#responsibility",
+   "url": "chapters/chapter-4-lesson.html#responsibility", "page": 109,
    "label": "مصفوفة المسؤوليات"
   }
  },
@@ -904,7 +904,7 @@ const CH4_POOL = [
   "answer": true,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#responsibility",
+   "url": "chapters/chapter-4-lesson.html#responsibility", "page": 110,
    "label": "مصفوفة المسؤوليات"
   }
  }

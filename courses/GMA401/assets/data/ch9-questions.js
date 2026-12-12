@@ -8,7 +8,7 @@ const CH9_POOL = [
   "answer": true,
   "explanation": "<b>✅ الجواب الصحيح: صح</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step\">تعريف المقرر</div></div>",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#def",
+   "url": "chapters/chapter-9-lesson.html#def", "page": 164,
    "label": "تعريف المشتق ومعناه الهندسي"
   }
  },
@@ -26,7 +26,7 @@ const CH9_POOL = [
   "answerIndex": 0,
   "explanation": "<b>✅ الجواب الصحيح: ميل المماس للمنحني عند النقطة \\(x_0\\)</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step\">\\(y'=\\tan\\alpha\\) حيث \\(\\alpha\\) زاوية المماس مع محور السينات</div></div>",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#def",
+   "url": "chapters/chapter-9-lesson.html#def", "page": 166,
    "label": "تعريف المشتق ومعناه الهندسي"
   }
  },
@@ -44,7 +44,7 @@ const CH9_POOL = [
   "answerIndex": 0,
   "explanation": "<b>✅ الجواب الصحيح: متزايد</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step\">\\(y\\) و \\(x\\) بيتغيروا بنفس الاتجاه</div></div>",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#def",
+   "url": "chapters/chapter-9-lesson.html#def", "page": 166,
    "label": "تعريف المشتق ومعناه الهندسي"
   }
  },
@@ -55,7 +55,7 @@ const CH9_POOL = [
   "answer": true,
   "explanation": "<b>✅ الجواب الصحيح: صح</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step m\">\\(\\tan\\alpha=0\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(\\alpha=0\\)</div></div>",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#def",
+   "url": "chapters/chapter-9-lesson.html#def", "page": 166,
    "label": "تعريف المشتق ومعناه الهندسي"
   }
  },
@@ -73,7 +73,7 @@ const CH9_POOL = [
   "answerIndex": 0,
   "explanation": "<b>✅ الجواب الصحيح: \\(2x-3\\)</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step m\">\\(\\Delta y=\\Delta x(2x-3+\\Delta x)\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(\\frac{\\Delta y}{\\Delta x}=2x-3+\\Delta x\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step\"><span class=\"sol-lbl\">لما \\(\\Delta x\\to0\\)</span><div class=\"m\">\\(y'=2x-3\\)</div></div></div>",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#def",
+   "url": "chapters/chapter-9-lesson.html#def", "page": 166,
    "label": "تعريف المشتق ومعناه الهندسي"
   }
  },
@@ -84,7 +84,7 @@ const CH9_POOL = [
   "answer": true,
   "explanation": "<b>✅ الجواب الصحيح: صح</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step\">\\((c)'=0\\) و \\((x)'=1\\)</div></div>",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#basic",
+   "url": "chapters/chapter-9-lesson.html#basic", "page": 176,
    "label": "مشتق الثابت والقوى والمجموع"
   }
  },
@@ -120,7 +120,7 @@ const CH9_POOL = [
   "answerIndex": 0,
   "explanation": "<b>✅ الجواب الصحيح: \\(2x-3\\)</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step\">مشتق المجموع = مجموع المشتقات</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(2x-3+0\\)</div></div>",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#basic",
+   "url": "chapters/chapter-9-lesson.html#basic", "page": 168,
    "label": "مشتق الثابت والقوى والمجموع"
   }
  },
@@ -156,7 +156,7 @@ const CH9_POOL = [
   "answerIndex": 0,
   "explanation": "<b>✅ الجواب الصحيح: \\(3+8x\\)</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step m\">\\(3+8x-0\\)</div></div>",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#basic",
+   "url": "chapters/chapter-9-lesson.html#basic", "page": 179,
    "label": "مشتق الثابت والقوى والمجموع"
   }
  },
@@ -174,7 +174,7 @@ const CH9_POOL = [
   "answerIndex": 0,
   "explanation": "<b>✅ الجواب الصحيح: \\(10x+9x^2\\)</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step m\">\\(10x+9x^2+0\\)</div></div>",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#basic",
+   "url": "chapters/chapter-9-lesson.html#basic", "page": 179,
    "label": "مشتق الثابت والقوى والمجموع"
   }
  },
@@ -192,7 +192,7 @@ const CH9_POOL = [
   "answerIndex": 0,
   "explanation": "<b>✅ الجواب الصحيح: \\(u'v+uv'\\)</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step\"><span class=\"sol-lbl\">قاعدة المقرر</span><div class=\"m\">\\(y'=v\\cdot u'+u\\cdot v'\\)</div></div></div><b>❌ انتبه:</b> مشتق الجداء مو جداء المشتقات.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#prodq",
+   "url": "chapters/chapter-9-lesson.html#prodq", "page": 170,
    "label": "مشتق الجداء والقسمة"
   }
  },
@@ -210,7 +210,7 @@ const CH9_POOL = [
   "answerIndex": 0,
   "explanation": "<b>✅ الجواب الصحيح: \\(\\frac{u'v-uv'}{v^2}\\)</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step\">البسط: «مشتق الفوقاني × التحتاني − الفوقاني × مشتق التحتاني»</div></div><b>❌ انتبه:</b> ترتيب الطرح بالبسط مهم.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#prodq",
+   "url": "chapters/chapter-9-lesson.html#prodq", "page": 170,
    "label": "مشتق الجداء والقسمة"
   }
  },
@@ -228,7 +228,7 @@ const CH9_POOL = [
   "answerIndex": 0,
   "explanation": "<b>✅ الجواب الصحيح: \\((2x-3)(2x+x^3)+(x^2-3x)(2+3x^2)\\)</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step m\">\\(u=x^2-3x\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(u'=2x-3\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(v=2x+x^3\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(v'=2+3x^2\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(y'=u'v+uv'\\)</div></div>",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#prodq",
+   "url": "chapters/chapter-9-lesson.html#prodq", "page": 170,
    "label": "مشتق الجداء والقسمة"
   }
  },
@@ -246,7 +246,7 @@ const CH9_POOL = [
   "answerIndex": 0,
   "explanation": "<b>✅ الجواب الصحيح: \\(-\\frac{3}{x^2}\\)</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step m\">\\(\\frac{0\\cdot x-1\\cdot3}{x^2}=-\\frac{3}{x^2}\\)</div></div>",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#prodq",
+   "url": "chapters/chapter-9-lesson.html#prodq", "page": 170,
    "label": "مشتق الجداء والقسمة"
   }
  },
@@ -264,7 +264,7 @@ const CH9_POOL = [
   "answerIndex": 0,
   "explanation": "<b>✅ الجواب الصحيح: \\(\\frac{5x^2+1}{x^2}\\)</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step m\">\\(\\frac{10x\\cdot x-1\\cdot(5x^2-1)}{x^2}\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(=\\frac{10x^2-5x^2+1}{x^2}=\\frac{5x^2+1}{x^2}\\)</div></div>",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#prodq",
+   "url": "chapters/chapter-9-lesson.html#prodq", "page": 170,
    "label": "مشتق الجداء والقسمة"
   }
  },
@@ -282,7 +282,7 @@ const CH9_POOL = [
   "answerIndex": 0,
   "explanation": "<b>✅ الجواب الصحيح: \\(\\frac{-3x^2+9}{(x^2+3)^2}\\)</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step m\">\\(\\frac{3(x^2+3)-2x\\cdot3x}{(x^2+3)^2}\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(=\\frac{-3x^2+9}{(x^2+3)^2}\\)</div></div>",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#prodq",
+   "url": "chapters/chapter-9-lesson.html#prodq", "page": 170,
    "label": "مشتق الجداء والقسمة"
   }
  },
@@ -300,7 +300,7 @@ const CH9_POOL = [
   "answerIndex": 0,
   "explanation": "<b>✅ الجواب الصحيح: \\(\\frac{-7x^2}{(x^2-3x)^2}\\)</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step m\">\\(\\frac{(4x+1)(x^2-3x)-(2x-3)(2x^2+x)}{(x^2-3x)^2}\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step\"><span class=\"sol-lbl\">البسط</span><div class=\"m\">\\(-7x^2\\)</div></div></div>",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#prodq",
+   "url": "chapters/chapter-9-lesson.html#prodq", "page": 170,
    "label": "مشتق الجداء والقسمة"
   }
  },
@@ -318,7 +318,7 @@ const CH9_POOL = [
   "answerIndex": 0,
   "explanation": "<b>✅ الجواب الصحيح: \\(\\frac{2}{(x+1)^2}\\)</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step m\">\\(\\frac{2(x+1)-1\\cdot2x}{(x+1)^2}=\\frac{2}{(x+1)^2}\\)</div></div>",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#prodq",
+   "url": "chapters/chapter-9-lesson.html#prodq", "page": 170,
    "label": "مشتق الجداء والقسمة"
   }
  },
@@ -336,7 +336,7 @@ const CH9_POOL = [
   "answerIndex": 0,
   "explanation": "<b>✅ الجواب الصحيح: \\(15(x^2-3x+1)^2(2x-3)\\)</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step m\">\\(y'_x=y'_z\\cdot z'_x\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step\">\\(y'_z=15z^2\\) و \\(z'_x=2x-3\\)</div></div><b>❌ انتبه:</b> لا تنسى تضرب بمشتق الداخلي.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#chain",
+   "url": "chapters/chapter-9-lesson.html#chain", "page": 171,
    "label": "مشتق التابع المركب والعكسي"
   }
  },
@@ -354,7 +354,7 @@ const CH9_POOL = [
   "answerIndex": 0,
   "explanation": "<b>✅ الجواب الصحيح: \\(n\\,f^{n-1}\\cdot f'\\)</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step\">تعميم قاعدة الجداء أو قاعدة التابع المركب</div></div>",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#chain",
+   "url": "chapters/chapter-9-lesson.html#chain", "page": 170,
    "label": "مشتق التابع المركب والعكسي"
   }
  },
@@ -372,7 +372,7 @@ const CH9_POOL = [
   "answerIndex": 0,
   "explanation": "<b>✅ الجواب الصحيح: \\(100x(5x^2+1)^9\\)</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step m\">\\(10(5x^2+1)^9\\cdot10x\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(=100x(5x^2+1)^9\\)</div></div>",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#chain",
+   "url": "chapters/chapter-9-lesson.html#chain", "page": 171,
    "label": "مشتق التابع المركب والعكسي"
   }
  },
@@ -383,7 +383,7 @@ const CH9_POOL = [
   "answer": true,
   "explanation": "<b>✅ الجواب الصحيح: صح</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step\">مشتق التابع العكسي بالمقرر</div></div>",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#chain",
+   "url": "chapters/chapter-9-lesson.html#chain", "page": 171,
    "label": "مشتق التابع المركب والعكسي"
   }
  },
@@ -401,7 +401,7 @@ const CH9_POOL = [
   "answerIndex": 0,
   "explanation": "<b>✅ الجواب الصحيح: \\(\\frac{1}{8x}\\)</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step m\">\\(y'_x=8x\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(x'_y=\\frac1{y'_x}=\\frac1{8x}\\)</div></div>",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#chain",
+   "url": "chapters/chapter-9-lesson.html#chain", "page": 171,
    "label": "مشتق التابع المركب والعكسي"
   }
  },
@@ -419,7 +419,7 @@ const CH9_POOL = [
   "answerIndex": 0,
   "explanation": "<b>✅ الجواب الصحيح: \\(\\frac{f'(x)}{f(x)}\\)</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step\">قاعدة المقرر</div></div>",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#logexp",
+   "url": "chapters/chapter-9-lesson.html#logexp", "page": 172,
    "label": "مشتق التابع اللوغاريتمي والأسي"
   }
  },
@@ -437,7 +437,7 @@ const CH9_POOL = [
   "answerIndex": 0,
   "explanation": "<b>✅ الجواب الصحيح: \\(\\frac{f'(x)}{f(x)\\ln a}\\)</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step m\">\\(\\log_a x=\\frac{\\ln x}{\\ln a}\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step\"><span class=\"sol-lbl\">نقسم على</span><div class=\"m\">\\(\\ln a\\)</div></div></div>",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#logexp",
+   "url": "chapters/chapter-9-lesson.html#logexp", "page": 168,
    "label": "مشتق التابع اللوغاريتمي والأسي"
   }
  },
@@ -473,7 +473,7 @@ const CH9_POOL = [
   "answerIndex": 0,
   "explanation": "<b>✅ الجواب الصحيح: \\(\\frac1x\\)</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step m\">\\(\\frac{3}{3x}=\\frac1x\\)</div></div>",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#logexp",
+   "url": "chapters/chapter-9-lesson.html#logexp", "page": 179,
    "label": "مشتق التابع اللوغاريتمي والأسي"
   }
  },
@@ -491,7 +491,7 @@ const CH9_POOL = [
   "answerIndex": 4,
   "explanation": "<b>✅ الجواب الصحيح: غير ذلك — القيمة الصحيحة \\(\\frac{6x-2}{3x^2-2x+1}\\)</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step m\">\\(\\frac{f'}{f}\\)</div></div><div class=\"sol-step\" style=\"margin-top:6px\">القيمة الصحيحة مو بين الخيارات الأربعة ← «غير ذلك»</div>",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#logexp",
+   "url": "chapters/chapter-9-lesson.html#logexp", "page": 179,
    "label": "مشتق التابع اللوغاريتمي والأسي"
   }
  },
@@ -509,7 +509,7 @@ const CH9_POOL = [
   "answerIndex": 0,
   "explanation": "<b>✅ الجواب الصحيح: \\(\\frac{2x}{(x^2-1)\\ln3}\\)</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step m\">\\(\\frac{f'}{f\\ln a}\\)</div></div>",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#logexp",
+   "url": "chapters/chapter-9-lesson.html#logexp", "page": 179,
    "label": "مشتق التابع اللوغاريتمي والأسي"
   }
  },
@@ -527,7 +527,7 @@ const CH9_POOL = [
   "answerIndex": 0,
   "explanation": "<b>✅ الجواب الصحيح: \\(5e^{5x-1}\\)</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step m\">\\(f'(x)e^{f(x)}\\)</div></div>",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#logexp",
+   "url": "chapters/chapter-9-lesson.html#logexp", "page": 179,
    "label": "مشتق التابع اللوغاريتمي والأسي"
   }
  },
@@ -545,7 +545,7 @@ const CH9_POOL = [
   "answerIndex": 4,
   "explanation": "<b>✅ الجواب الصحيح: غير ذلك — القيمة الصحيحة \\((2x-3)e^{x^2-3x}\\)</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step m\">\\(f'=2x-3\\)</div></div><div class=\"sol-step\" style=\"margin-top:6px\">القيمة الصحيحة مو بين الخيارات الأربعة ← «غير ذلك»</div>",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#logexp",
+   "url": "chapters/chapter-9-lesson.html#logexp", "page": 179,
    "label": "مشتق التابع اللوغاريتمي والأسي"
   }
  },
@@ -563,7 +563,7 @@ const CH9_POOL = [
   "answerIndex": 0,
   "explanation": "<b>✅ الجواب الصحيح: \\(2x\\cdot2^{x^2-1}\\ln2\\)</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step m\">\\(f'(x)\\,a^{f(x)}\\ln a\\)</div></div>",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#logexp",
+   "url": "chapters/chapter-9-lesson.html#logexp", "page": 179,
    "label": "مشتق التابع اللوغاريتمي والأسي"
   }
  },
@@ -725,7 +725,7 @@ const CH9_POOL = [
   "answerIndex": 4,
   "explanation": "<b>✅ الجواب الصحيح: غير ذلك — القيمة الصحيحة \\(\\frac{2x-3}{2\\sqrt{x^2-3x+1}}\\)</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step m\">\\((\\sqrt f)'=\\frac{f'}{2\\sqrt f}\\)</div></div><div class=\"sol-step\" style=\"margin-top:6px\">القيمة الصحيحة مو بين الخيارات الأربعة ← «غير ذلك»</div>",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#root",
+   "url": "chapters/chapter-9-lesson.html#root", "page": 166,
    "label": "مشتق التابع الأصم"
   }
  },
@@ -797,7 +797,7 @@ const CH9_POOL = [
   "answerIndex": 0,
   "explanation": "<b>✅ الجواب الصحيح: 6</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step m\">\\(y'=3x^2-8x+5\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(y''=6x-8\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(y'''=6\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(y^{(4)}=0\\)</div></div>",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#higher",
+   "url": "chapters/chapter-9-lesson.html#higher", "page": 177,
    "label": "المشتقات المتتالية والجزئية"
   }
  },
@@ -815,7 +815,7 @@ const CH9_POOL = [
   "answerIndex": 0,
   "explanation": "<b>✅ الجواب الصحيح: \\(-\\frac1{x^2}\\)</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step m\">\\(y'=\\frac1x\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(y''=-\\frac1{x^2}\\)</div></div>",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#higher",
+   "url": "chapters/chapter-9-lesson.html#higher", "page": 177,
    "label": "المشتقات المتتالية والجزئية"
   }
  },
@@ -833,7 +833,7 @@ const CH9_POOL = [
   "answerIndex": 0,
   "explanation": "<b>✅ الجواب الصحيح: \\(2xy-3y^3+3x^2y\\)</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step\">منعامل \\(y\\) كأنه ثابت ومنشتق بالنسبة لـ\\(x\\)</div></div>",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#higher",
+   "url": "chapters/chapter-9-lesson.html#higher", "page": 176,
    "label": "المشتقات المتتالية والجزئية"
   }
  },
@@ -851,7 +851,7 @@ const CH9_POOL = [
   "answerIndex": 0,
   "explanation": "<b>✅ الجواب الصحيح: \\(x^2-9xy^2+x^3\\)</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step\"><span class=\"sol-lbl\">\\(x\\) ثابت</span><div class=\"m\">\\(x^2-9xy^2+x^3\\)</div></div></div>",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#higher",
+   "url": "chapters/chapter-9-lesson.html#higher", "page": 176,
    "label": "المشتقات المتتالية والجزئية"
   }
  },
@@ -862,7 +862,7 @@ const CH9_POOL = [
   "answer": true,
   "explanation": "<b>✅ الجواب الصحيح: صح</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step\">مبرهنة بالمقرر</div></div>",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#higher",
+   "url": "chapters/chapter-9-lesson.html#higher", "page": 177,
    "label": "المشتقات المتتالية والجزئية"
   }
  }

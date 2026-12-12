@@ -13,7 +13,7 @@ const CH11_POOL = [
   "answerIndex": 3,
   "explanation": "قناة التوزيع Distribution channel.",
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#concept",
+   "url": "chapters/chapter-11-lesson.html#concept", "page": 230,
    "label": "مفهوم وأهمية قنوات التوزيع"
   }
  },
@@ -30,7 +30,7 @@ const CH11_POOL = [
   "answerIndex": 3,
   "explanation": "كلها من وظائف القناة.",
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#concept",
+   "url": "chapters/chapter-11-lesson.html#concept", "page": 230,
    "label": "مفهوم وأهمية قنوات التوزيع"
   }
  },
@@ -47,7 +47,7 @@ const CH11_POOL = [
   "answerIndex": 3,
   "explanation": "كل الخيارات من وظائف القناة.",
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#concept",
+   "url": "chapters/chapter-11-lesson.html#concept", "page": 230,
    "label": "مفهوم وأهمية قنوات التوزيع"
   }
  },
@@ -63,7 +63,7 @@ const CH11_POOL = [
   "answerIndex": 3,
   "explanation": "طول القناة.",
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#levels",
+   "url": "chapters/chapter-11-lesson.html#levels", "page": 232,
    "label": "عدد مستويات القناة"
   }
  },
@@ -80,7 +80,7 @@ const CH11_POOL = [
   "answerIndex": 0,
   "explanation": "قناة التسويق المباشر بلا وسطاء.",
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#levels",
+   "url": "chapters/chapter-11-lesson.html#levels", "page": 233,
    "label": "عدد مستويات القناة"
   }
  },
@@ -97,7 +97,7 @@ const CH11_POOL = [
   "answerIndex": 0,
   "explanation": "القناة ذات المستوى صفر.",
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#levels",
+   "url": "chapters/chapter-11-lesson.html#levels", "page": 233,
    "label": "عدد مستويات القناة"
   }
  },
@@ -114,7 +114,7 @@ const CH11_POOL = [
   "answerIndex": 3,
   "explanation": "وكمان البيع عبر الإنترنت والبيع الشخصي للمنازل.",
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#levels",
+   "url": "chapters/chapter-11-lesson.html#levels", "page": 233,
    "label": "عدد مستويات القناة"
   }
  },
@@ -131,7 +131,7 @@ const CH11_POOL = [
   "answerIndex": 3,
   "explanation": "التوزيع المزدوج Dual distribution.",
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#levels",
+   "url": "chapters/chapter-11-lesson.html#levels", "page": 235,
    "label": "عدد مستويات القناة"
   }
  },
@@ -148,7 +148,7 @@ const CH11_POOL = [
   "answerIndex": 2,
   "explanation": "قيمة وحدة المنتج من العوامل المتعلقة بالمنتج.",
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#choice",
+   "url": "chapters/chapter-11-lesson.html#choice", "page": 237,
    "label": "اختيار قنوات التوزيع"
   }
  },
@@ -165,7 +165,7 @@ const CH11_POOL = [
   "answerIndex": 2,
   "explanation": "كثافة التوزيع.",
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#intensity",
+   "url": "chapters/chapter-11-lesson.html#intensity", "page": 239,
    "label": "استراتيجيات كثافة التوزيع"
   }
  },
@@ -181,7 +181,7 @@ const CH11_POOL = [
   "answerIndex": 0,
   "explanation": "التوزيع المكثف.",
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#intensity",
+   "url": "chapters/chapter-11-lesson.html#intensity", "page": 239,
    "label": "استراتيجيات كثافة التوزيع"
   }
  },
@@ -198,7 +198,7 @@ const CH11_POOL = [
   "answerIndex": 1,
   "explanation": "التوزيع الانتقائي.",
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#intensity",
+   "url": "chapters/chapter-11-lesson.html#intensity", "page": 240,
    "label": "استراتيجيات كثافة التوزيع"
   }
  },
@@ -215,7 +215,7 @@ const CH11_POOL = [
   "answerIndex": 2,
   "explanation": "التوزيع الحصري.",
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#intensity",
+   "url": "chapters/chapter-11-lesson.html#intensity", "page": 241,
    "label": "استراتيجيات كثافة التوزيع"
   }
  },
@@ -232,7 +232,7 @@ const CH11_POOL = [
   "answerIndex": 2,
   "explanation": "التوزيع الحصري.",
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#intensity",
+   "url": "chapters/chapter-11-lesson.html#intensity", "page": 241,
    "label": "استراتيجيات كثافة التوزيع"
   }
  },
@@ -249,7 +249,7 @@ const CH11_POOL = [
   "answerIndex": 2,
   "explanation": "التوزيع الحصري. ملاحظة: المقرر بيذكر كمان إنو التوزيع الانتقائي بيخفض التكاليف التسويقية الكلية بتقليل عدد المحلات، بس \"أقل عدد ممكن من الوسطاء\" = الحصري.",
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#intensity",
+   "url": "chapters/chapter-11-lesson.html#intensity", "page": 241,
    "label": "استراتيجيات كثافة التوزيع"
   }
  },
@@ -266,7 +266,7 @@ const CH11_POOL = [
   "answerIndex": 0,
   "explanation": "التوزيع متعدد القنوات.",
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#levels",
+   "url": "chapters/chapter-11-lesson.html#levels", "page": 235,
    "label": "عدد مستويات القناة"
   }
  },
@@ -283,7 +283,7 @@ const CH11_POOL = [
   "answerIndex": 0,
   "explanation": "التوزيع المكثف.",
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#intensity",
+   "url": "chapters/chapter-11-lesson.html#intensity", "page": 240,
    "label": "استراتيجيات كثافة التوزيع"
   }
  },
@@ -300,7 +300,7 @@ const CH11_POOL = [
   "answerIndex": 0,
   "explanation": "النزاع الأفقي Horizontal conflict.",
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#conflict",
+   "url": "chapters/chapter-11-lesson.html#conflict", "page": 242,
    "label": "إدارة نزاع القنوات"
   }
  },
@@ -317,7 +317,7 @@ const CH11_POOL = [
   "answerIndex": 1,
   "explanation": "النزاع العمودي Vertical conflict.",
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#conflict",
+   "url": "chapters/chapter-11-lesson.html#conflict", "page": 242,
    "label": "إدارة نزاع القنوات"
   }
  },
@@ -334,7 +334,7 @@ const CH11_POOL = [
   "answerIndex": 3,
   "explanation": "الأسباب: عدم التوافق بالأهداف، عدم الوضوح، اختلاف الإدراك، اعتماد الوسيط على المنتج.",
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#conflict",
+   "url": "chapters/chapter-11-lesson.html#conflict", "page": 243,
    "label": "إدارة نزاع القنوات"
   }
  },
@@ -351,7 +351,7 @@ const CH11_POOL = [
   "answerIndex": 3,
   "explanation": "كلها من طرق إدارة النزاع.",
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#conflict",
+   "url": "chapters/chapter-11-lesson.html#conflict", "page": 243,
    "label": "إدارة نزاع القنوات"
   }
  },
@@ -368,7 +368,7 @@ const CH11_POOL = [
   "answerIndex": 0,
   "explanation": "السلطة على القناة Channel power.",
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#power",
+   "url": "chapters/chapter-11-lesson.html#power", "page": 244,
    "label": "الرقابة على القنوات والسلطة"
   }
  },
@@ -385,7 +385,7 @@ const CH11_POOL = [
   "answerIndex": 2,
   "explanation": "السلطة القسرية Coercive power.",
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#power",
+   "url": "chapters/chapter-11-lesson.html#power", "page": 244,
    "label": "الرقابة على القنوات والسلطة"
   }
  },
@@ -401,7 +401,7 @@ const CH11_POOL = [
   "answerIndex": 2,
   "explanation": "سؤال من أسئلة المقرر.",
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#conflict",
+   "url": "chapters/chapter-11-lesson.html#conflict", "page": 242,
    "label": "إدارة نزاع القنوات"
   }
  },
@@ -412,7 +412,7 @@ const CH11_POOL = [
   "answer": false,
   "explanation": "خطأ — الوسطاء التجاريون هم من يحصلون على الملكية، أما الوكلاء والسماسرة فيفاوضون ويرتبون نقل الملكية.",
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#concept",
+   "url": "chapters/chapter-11-lesson.html#concept", "page": 230,
    "label": "مفهوم وأهمية قنوات التوزيع"
   }
  },
@@ -429,7 +429,7 @@ const CH11_POOL = [
   "answerIndex": 1,
   "explanation": "3 + 3 = 6 بدلاً من 3 × 3 = 9 بدون وسيط.",
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#concept",
+   "url": "chapters/chapter-11-lesson.html#concept", "page": 230,
    "label": "مفهوم وأهمية قنوات التوزيع"
   }
  },
@@ -440,7 +440,7 @@ const CH11_POOL = [
   "answer": false,
   "explanation": "خطأ — تؤدي إلى تخفيض الرقابة وزيادة التعقيد.",
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#levels",
+   "url": "chapters/chapter-11-lesson.html#levels", "page": 235,
    "label": "عدد مستويات القناة"
   }
  },
@@ -457,7 +457,7 @@ const CH11_POOL = [
   "answerIndex": 1,
   "explanation": "قابلية التلف من العوامل المتعلقة بالمنتج.",
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#choice",
+   "url": "chapters/chapter-11-lesson.html#choice", "page": 237,
    "label": "اختيار قنوات التوزيع"
   }
  },
@@ -474,7 +474,7 @@ const CH11_POOL = [
   "answerIndex": 3,
   "explanation": "العوامل المتعلقة بالشركة.",
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#choice",
+   "url": "chapters/chapter-11-lesson.html#choice", "page": 238,
    "label": "اختيار قنوات التوزيع"
   }
  },
@@ -491,7 +491,7 @@ const CH11_POOL = [
   "answerIndex": 0,
   "explanation": "وتضعف حالما يمتلك الوسيط هذه الخبرة.",
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#power",
+   "url": "chapters/chapter-11-lesson.html#power", "page": 245,
    "label": "الرقابة على القنوات والسلطة"
   }
  },
@@ -508,7 +508,7 @@ const CH11_POOL = [
   "answerIndex": 0,
   "explanation": "السلطة المرجعية Referent power.",
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#power",
+   "url": "chapters/chapter-11-lesson.html#power", "page": 245,
    "label": "الرقابة على القنوات والسلطة"
   }
  },
@@ -519,7 +519,7 @@ const CH11_POOL = [
   "answer": true,
   "explanation": "صح — من أسباب النزاع بين مستويات مختلفة.",
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#conflict",
+   "url": "chapters/chapter-11-lesson.html#conflict", "page": 242,
    "label": "إدارة نزاع القنوات"
   }
  }

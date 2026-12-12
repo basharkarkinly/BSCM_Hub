@@ -14,7 +14,7 @@ const CH3_POOL = [
   ],
   "answerIndex": 3,
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#approaches3",
+   "url": "chapters/chapter-3-lesson.html#approaches3", "page": 50,
    "label": "الفصل 3"
   }
  },
@@ -30,7 +30,7 @@ const CH3_POOL = [
   ],
   "answerIndex": 0,
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#approaches3",
+   "url": "chapters/chapter-3-lesson.html#approaches3", "page": 52,
    "label": "الفصل 3"
   }
  },
@@ -41,7 +41,7 @@ const CH3_POOL = [
   "explanation": "هذا تعريف الفاعلية مش الكفاءة.",
   "answer": false,
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#effectiveness",
+   "url": "chapters/chapter-3-lesson.html#effectiveness", "page": 49,
    "label": "الفصل 3"
   }
  },
@@ -58,7 +58,7 @@ const CH3_POOL = [
   ],
   "answerIndex": 3,
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#approaches3",
+   "url": "chapters/chapter-3-lesson.html#approaches3", "page": 51,
    "label": "الفصل 3"
   }
  },
@@ -69,7 +69,7 @@ const CH3_POOL = [
   "explanation": "صحيح.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#approaches3",
+   "url": "chapters/chapter-3-lesson.html#approaches3", "page": 51,
    "label": "الفصل 3"
   }
  },
@@ -80,7 +80,7 @@ const CH3_POOL = [
   "explanation": "صحيح.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#structure-dims",
+   "url": "chapters/chapter-3-lesson.html#structure-dims", "page": 56,
    "label": "الفصل 3"
   }
  },
@@ -91,7 +91,7 @@ const CH3_POOL = [
   "explanation": "صحيح.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#structure-dims",
+   "url": "chapters/chapter-3-lesson.html#structure-dims", "page": 55,
    "label": "الفصل 3"
   }
  },
@@ -102,7 +102,7 @@ const CH3_POOL = [
   "explanation": "هذا تعريف الكفاءة؛ الفاعلية تخص مدى تحقيق الأهداف.",
   "answer": false,
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#effectiveness",
+   "url": "chapters/chapter-3-lesson.html#effectiveness", "page": 49,
    "label": "الفصل 3"
   }
  },
@@ -113,7 +113,7 @@ const CH3_POOL = [
   "explanation": "هذا وصف مدخل النظم مش مدخل القيم المتنافسة.",
   "answer": false,
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#approaches3",
+   "url": "chapters/chapter-3-lesson.html#approaches3", "page": 51,
    "label": "الفصل 3"
   }
  },
@@ -124,7 +124,7 @@ const CH3_POOL = [
   "explanation": "يفترض إرضاء طلبات الجهات الخارجية أو الأطراف المؤثرة استراتيجيًا.",
   "answer": false,
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#approaches3",
+   "url": "chapters/chapter-3-lesson.html#approaches3", "page": 52,
    "label": "الفصل 3"
   }
  },
@@ -135,7 +135,7 @@ const CH3_POOL = [
   "explanation": "صحيح.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#approaches3",
+   "url": "chapters/chapter-3-lesson.html#approaches3", "page": 52,
    "label": "الفصل 3"
   }
  },
@@ -151,7 +151,7 @@ const CH3_POOL = [
   ],
   "answerIndex": 0,
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#structure-dims",
+   "url": "chapters/chapter-3-lesson.html#structure-dims", "page": 56,
    "label": "الفصل 3"
   }
  },
@@ -162,7 +162,7 @@ const CH3_POOL = [
   "explanation": "العلاقة عكسية.",
   "answer": false,
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#structure-dims",
+   "url": "chapters/chapter-3-lesson.html#structure-dims", "page": 56,
    "label": "الفصل 3"
   }
  },
@@ -173,7 +173,7 @@ const CH3_POOL = [
   "explanation": "صحيح، هذا التعريف الدقيق لكل منهما.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#effectiveness",
+   "url": "chapters/chapter-3-lesson.html#effectiveness", "page": 49,
    "label": "الفاعلية والكفاءة"
   }
  },
@@ -184,7 +184,7 @@ const CH3_POOL = [
   "explanation": "مدخل النظم لا يلغي الأهداف، بل يؤكد أنها عنصر واحد ضمن مجموعة معقدة من معايير الفاعلية.",
   "answer": false,
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#approaches3",
+   "url": "chapters/chapter-3-lesson.html#approaches3", "page": 51,
    "label": "مداخل قياس الفعالية"
   }
  },
@@ -195,7 +195,7 @@ const CH3_POOL = [
   "explanation": "صحيح، كل ما زاد التعقيد اتجهت المنظمة نحو اللامركزية.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#structure-dims",
+   "url": "chapters/chapter-3-lesson.html#structure-dims", "page": 56,
    "label": "أبعاد الهيكل"
   }
  },
@@ -206,7 +206,7 @@ const CH3_POOL = [
   "explanation": "العلاقة غير واضحة وغير مستقرة، ممكن نلاقي رسمية عالية بتنظيمات مركزية أو لا مركزية.",
   "answer": false,
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#structure-dims",
+   "url": "chapters/chapter-3-lesson.html#structure-dims", "page": 62,
    "label": "أبعاد الهيكل"
   }
  },
@@ -223,7 +223,7 @@ const CH3_POOL = [
   ],
   "answerIndex": 1,
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#approaches3",
+   "url": "chapters/chapter-3-lesson.html#approaches3", "page": 52,
    "label": "مداخل قياس الفعالية"
   }
  },
@@ -239,7 +239,7 @@ const CH3_POOL = [
   ],
   "answerIndex": 2,
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#approaches3",
+   "url": "chapters/chapter-3-lesson.html#approaches3", "page": 52,
    "label": "مدخل القيم المتنافسة"
   }
  },
@@ -254,7 +254,7 @@ const CH3_POOL = [
    "عدد المستويات الإدارية"
   ],
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#structure-dims",
+   "url": "chapters/chapter-3-lesson.html#structure-dims", "page": 56,
    "label": "أبعاد الهيكل"
   }
  },
@@ -270,7 +270,7 @@ const CH3_POOL = [
   ],
   "answerIndex": 2,
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#approaches3",
+   "url": "chapters/chapter-3-lesson.html#approaches3", "page": 52,
    "label": "مدخل النظم"
   }
  },
@@ -286,7 +286,7 @@ const CH3_POOL = [
   ],
   "answerIndex": 0,
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#structure-dims",
+   "url": "chapters/chapter-3-lesson.html#structure-dims", "page": 47,
    "label": "أبعاد الهيكل"
   }
  },
@@ -297,7 +297,7 @@ const CH3_POOL = [
   "explanation": "المقرر ينص صراحة أنه ليس من الممكن تحقيق الفاعلية والكفاءة معًا دائمًا (الفصل 3).",
   "answer": false,
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#effectiveness",
+   "url": "chapters/chapter-3-lesson.html#effectiveness", "page": 49,
    "label": "الفصل 3"
   }
  },
@@ -325,7 +325,7 @@ const CH3_POOL = [
   "explanation": "خطأ: هاد مفهوم الكفاءة. الفاعلية بتشير لمؤشرات نوعية بتتمثل بالقدرة على تحقيق الأهداف.",
   "answer": false,
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#effectiveness",
+   "url": "chapters/chapter-3-lesson.html#effectiveness", "page": 49,
    "label": "الفاعلية والكفاءة"
   },
   "book": 1
@@ -337,7 +337,7 @@ const CH3_POOL = [
   "explanation": "خطأ: هاد مفهوم الفاعلية. الكفاءة بتشير للبعد الاقتصادي ونسبة المخرجات للمدخلات.",
   "answer": false,
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#effectiveness",
+   "url": "chapters/chapter-3-lesson.html#effectiveness", "page": 49,
    "label": "الفاعلية والكفاءة"
   },
   "book": 3
@@ -349,7 +349,7 @@ const CH3_POOL = [
   "explanation": "صحيح، هي من المشاكل الخمسة لمدخل تحقيق الأهداف.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#approaches3",
+   "url": "chapters/chapter-3-lesson.html#approaches3", "page": 51,
    "label": "مداخل قياس الفعالية"
   },
   "book": 2
@@ -361,7 +361,7 @@ const CH3_POOL = [
   "explanation": "صحيح: الأطراف اللي بتاخد منها المنظمة مواردها أو الدعم لضمان استمرارها.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#approaches3",
+   "url": "chapters/chapter-3-lesson.html#approaches3", "page": 52,
    "label": "مداخل قياس الفعالية"
   },
   "book": 4
@@ -379,7 +379,7 @@ const CH3_POOL = [
   ],
   "answerIndex": 3,
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#structure-dims",
+   "url": "chapters/chapter-3-lesson.html#structure-dims", "page": 57,
    "label": "المركزية واللامركزية"
   },
   "book": 6
@@ -397,7 +397,7 @@ const CH3_POOL = [
   ],
   "answerIndex": 3,
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#approaches3",
+   "url": "chapters/chapter-3-lesson.html#approaches3", "page": 54,
    "label": "محددات اختيار المدخل"
   }
  },
@@ -414,7 +414,7 @@ const CH3_POOL = [
   ],
   "answerIndex": 2,
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#structure-dims",
+   "url": "chapters/chapter-3-lesson.html#structure-dims", "page": 56,
    "label": "أبعاد الهيكل التنظيمي"
   },
   "book": 5

@@ -8,7 +8,7 @@ const CH13_POOL = [
   "answer": true,
   "explanation": "صح — والتفعيل مسؤولية المديرين التنفيذيين.",
   "ref": {
-   "url": "chapters/chapter-13-lesson.html#hrrole",
+   "url": "chapters/chapter-13-lesson.html#hrrole", "page": 240,
    "label": "دور HR بعلاقات الموظف وبساعات العمل والإجازات"
   }
  },
@@ -19,7 +19,7 @@ const CH13_POOL = [
   "answer": false,
   "explanation": "خطأ حسب مفتاح المقرر — المناخ الإيجابي مسؤولية مشتركة (ثقة متبادلة، فرق مشتركة…).",
   "ref": {
-   "url": "chapters/chapter-13-lesson.html#climate",
+   "url": "chapters/chapter-13-lesson.html#climate", "page": 239,
    "label": "مناخ علاقات الموظف"
   }
  },
@@ -30,7 +30,7 @@ const CH13_POOL = [
   "answer": false,
   "explanation": "خطأ — هاد العقد النفسي (غير المكتوب). عقد العمل بينظم العلاقة القانونية.",
   "ref": {
-   "url": "chapters/chapter-13-lesson.html#contract",
+   "url": "chapters/chapter-13-lesson.html#contract", "page": 245,
    "label": "العقد النفسي"
   }
  },
@@ -47,7 +47,7 @@ const CH13_POOL = [
   "answerIndex": 1,
   "explanation": "الأول التقليدي، التالت الشراكة، الرابع الشراكة في السلطة.",
   "ref": {
-   "url": "chapters/chapter-13-lesson.html#policies",
+   "url": "chapters/chapter-13-lesson.html#policies", "page": 237,
    "label": "مداخل سياسات علاقات الموظفين (أرمسترونغ)"
   }
  },
@@ -64,7 +64,7 @@ const CH13_POOL = [
   "answerIndex": 3,
   "explanation": "المرونة الوظيفية = عدة مواقع بنفس الكفاءة. والمنظمة المرنة مش مسؤولة أدبيًا عن مستقبل كل العمالة.",
   "ref": {
-   "url": "chapters/chapter-13-lesson.html#flexible",
+   "url": "chapters/chapter-13-lesson.html#flexible", "page": 249,
    "label": "المنظمة المرنة"
   }
  },
@@ -81,7 +81,7 @@ const CH13_POOL = [
   "answerIndex": 1,
   "explanation": "حسب مفتاح المقرر. والصح بالمقرر: علاقات مرضية تراعي العقد السيكولوجي، والتزام عبر الاتصالات والتوجيه المعنوي، وعلاقات تفاعلية بين المنظمة والعاملين.",
   "ref": {
-   "url": "chapters/chapter-13-lesson.html#hrrole",
+   "url": "chapters/chapter-13-lesson.html#hrrole", "page": 240,
    "label": "دور HR بعلاقات الموظف وبساعات العمل والإجازات"
   }
  },
@@ -92,7 +92,7 @@ const CH13_POOL = [
   "answer": false,
   "explanation": "خطأ — هاي علاقات الاستخدام. علاقات الموظف خدمات وظيفية واجتماعية.",
   "ref": {
-   "url": "chapters/chapter-13-lesson.html#relations",
+   "url": "chapters/chapter-13-lesson.html#relations", "page": 236,
    "label": "علاقات الموظف وعناصرها"
   }
  },
@@ -109,7 +109,7 @@ const CH13_POOL = [
   "answerIndex": 1,
   "explanation": "الشراكة = مشاركة مع احتفاظ الإدارة بحق الإدارة. الشراكة في السلطة = انخراط بالقرارات اليومية والاستراتيجية.",
   "ref": {
-   "url": "chapters/chapter-13-lesson.html#policies",
+   "url": "chapters/chapter-13-lesson.html#policies", "page": 237,
    "label": "مداخل سياسات علاقات الموظفين (أرمسترونغ)"
   }
  },
@@ -120,7 +120,7 @@ const CH13_POOL = [
   "answer": false,
   "explanation": "خطأ — المقرر بيقول إنها ليست ذات مسؤولية أدبية بتطوير مستقبل كل هالعمالة.",
   "ref": {
-   "url": "chapters/chapter-13-lesson.html#flexible",
+   "url": "chapters/chapter-13-lesson.html#flexible", "page": 240,
    "label": "المنظمة المرنة"
   }
  },
@@ -137,7 +137,7 @@ const CH13_POOL = [
   "answerIndex": 3,
   "explanation": "النواحي التلاتة: الوظيفية، بالأرقام، المالية.",
   "ref": {
-   "url": "chapters/chapter-13-lesson.html#flexible",
+   "url": "chapters/chapter-13-lesson.html#flexible", "page": 239,
    "label": "المنظمة المرنة"
   }
  },
@@ -148,7 +148,7 @@ const CH13_POOL = [
   "answer": true,
   "explanation": "صح — وهي اللي بتميز المنظمات عن بعضها.",
   "ref": {
-   "url": "chapters/chapter-13-lesson.html#culture",
+   "url": "chapters/chapter-13-lesson.html#culture", "page": 243,
    "label": "ثقافة إدارة الموارد البشرية"
   }
  }

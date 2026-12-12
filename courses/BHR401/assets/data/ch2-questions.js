@@ -8,7 +8,7 @@ const CH2_POOL = [
   "answer": true,
   "explanation": "صح حسب مفتاح إجابة المقرر.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#structure",
+   "url": "chapters/chapter-2-lesson.html#structure", "page": 32,
    "label": "موقع إدارة الموارد البشرية بالهيكل التنظيمي"
   }
  },
@@ -19,7 +19,7 @@ const CH2_POOL = [
   "answer": false,
   "explanation": "خطأ — المقرر بيحكي عن المالك الوحيد اللي ما بيحتاج هيكلة لأنه بيقدر يعمل كل الأعمال لحاله.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#structure",
+   "url": "chapters/chapter-2-lesson.html#structure", "page": 32,
    "label": "موقع إدارة الموارد البشرية بالهيكل التنظيمي"
   }
  },
@@ -30,7 +30,7 @@ const CH2_POOL = [
   "answer": false,
   "explanation": "خطأ — دعم الأعمال دور طويل المدى. القصير هو الدور التشغيلي.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#relations",
+   "url": "chapters/chapter-2-lesson.html#relations", "page": 33,
    "label": "علاقة إدارة الموارد البشرية بالإدارات الأخرى وأشكالها"
   }
  },
@@ -47,7 +47,7 @@ const CH2_POOL = [
   "answerIndex": 3,
   "explanation": "الشكل القائم على المركزية بيُستخدم عادة بالمنظمات اللي بتتميز بكثافة رأس المال. باقي الخيارات صفات الشكل القائم على الأقسام.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#relations",
+   "url": "chapters/chapter-2-lesson.html#relations", "page": 33,
    "label": "علاقة إدارة الموارد البشرية بالإدارات الأخرى وأشكالها"
   }
  },
@@ -64,7 +64,7 @@ const CH2_POOL = [
   "answerIndex": 0,
   "explanation": "الشكلان بالمقرر: القائم على الأقسام والقائم على المركزية.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#relations",
+   "url": "chapters/chapter-2-lesson.html#relations", "page": 33,
    "label": "علاقة إدارة الموارد البشرية بالإدارات الأخرى وأشكالها"
   }
  },
@@ -81,7 +81,7 @@ const CH2_POOL = [
   "answerIndex": 2,
   "explanation": "من غير المنطقي عدم إشراك إدارة الموارد البشرية عند تصميم أي مكان عمل جديد.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#design",
+   "url": "chapters/chapter-2-lesson.html#design", "page": 34,
    "label": "الموارد البشرية شريك في تصميم مكان العمل"
   }
  },
@@ -92,7 +92,7 @@ const CH2_POOL = [
   "answer": true,
   "explanation": "صح — ولهيك لازم برنامج تكيّف.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#adapt",
+   "url": "chapters/chapter-2-lesson.html#adapt", "page": 36,
    "label": "تكيّف الموظف الجديد داخل بيئة العمل"
   }
  },
@@ -109,7 +109,7 @@ const CH2_POOL = [
   "answerIndex": 3,
   "explanation": "إعداد التصاريح قبل قدومه، وشرح التعويضات ومناقشة أسلوب الإدارة باليوم الأول — كلها من الإجراءات اللازمة.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#adapt",
+   "url": "chapters/chapter-2-lesson.html#adapt", "page": 37,
    "label": "تكيّف الموظف الجديد داخل بيئة العمل"
   }
  },
@@ -120,7 +120,7 @@ const CH2_POOL = [
   "answer": false,
   "explanation": "خطأ — الشفافية وسهولة التواصل من سمات بيئة العمل المحفّزة.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#motivating",
+   "url": "chapters/chapter-2-lesson.html#motivating", "page": 39,
    "label": "بيئة العمل المحفّزة"
   }
  },
@@ -137,7 +137,7 @@ const CH2_POOL = [
   "answerIndex": 1,
   "explanation": "من طرق المساعدة: التوظيف المناسب، التدريب بطريقة صحيحة، والتركيز على العملاء.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#support",
+   "url": "chapters/chapter-2-lesson.html#support", "page": 42,
    "label": "كيف بيساعد قسم الموارد البشرية باقي الأقسام"
   }
  },
@@ -154,7 +154,7 @@ const CH2_POOL = [
   "answerIndex": 0,
   "explanation": "العوامل المؤثرة بالمقرر: الاقتصادية والقانونية والاجتماعية والتكنولوجية.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#factors",
+   "url": "chapters/chapter-2-lesson.html#factors", "page": 43,
    "label": "العوامل المؤثرة في إدارة الموارد البشرية"
   }
  }

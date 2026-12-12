@@ -13,7 +13,7 @@ const CH3_POOL = [
   "answerIndex": 1,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#marginal-utility",
+   "url": "chapters/chapter-3-lesson.html#marginal-utility", "page": 68,
    "label": "المنفعة الحدية"
   }
  },
@@ -30,7 +30,7 @@ const CH3_POOL = [
   "answerIndex": 0,
   "explanation": "35 ÷ 7 = 5.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#equilibrium",
+   "url": "chapters/chapter-3-lesson.html#equilibrium", "page": 72,
    "label": "تعظيم المنفعة وتوازن المستهلك"
   }
  },
@@ -47,7 +47,7 @@ const CH3_POOL = [
   "answerIndex": 3,
   "explanation": "(أ) تعريف المنفعة <b>الحدية</b>.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#diminishing",
+   "url": "chapters/chapter-3-lesson.html#diminishing", "page": 69,
    "label": "قانون تناقص المنفعة الحدية والمنفعة الكلية"
   }
  },
@@ -64,7 +64,7 @@ const CH3_POOL = [
   "answerIndex": 2,
   "explanation": "المطلوب منفعة حدية = 3 × 2 = <b>6</b> ← الوحدة التالتة. (حل الملف كان «الرابعة»، وحسب قاعدة الكتاب الجواب التالتة.)",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#equilibrium",
+   "url": "chapters/chapter-3-lesson.html#equilibrium", "page": 72,
    "label": "تعظيم المنفعة وتوازن المستهلك"
   }
  },
@@ -81,7 +81,7 @@ const CH3_POOL = [
   "answerIndex": 0,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#equilibrium",
+   "url": "chapters/chapter-3-lesson.html#equilibrium", "page": 72,
    "label": "تعظيم المنفعة وتوازن المستهلك"
   }
  },
@@ -98,7 +98,7 @@ const CH3_POOL = [
   "answerIndex": 3,
   "explanation": "الشرط الصح: <b>المنفعة الحدية</b> المكتسبة = المنفعة الحدية المضحى بها (مو الكلية).",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#equilibrium",
+   "url": "chapters/chapter-3-lesson.html#equilibrium", "page": 72,
    "label": "تعظيم المنفعة وتوازن المستهلك"
   }
  },
@@ -115,7 +115,7 @@ const CH3_POOL = [
   "answerIndex": 3,
   "explanation": "هو مؤشر على <b>تناقص المنفعة الحدية</b>، وما في ولا خيار بيقولها.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#marginal-utility",
+   "url": "chapters/chapter-3-lesson.html#marginal-utility", "page": 68,
    "label": "المنفعة الحدية"
   }
  },
@@ -132,7 +132,7 @@ const CH3_POOL = [
   "answerIndex": 0,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#diminishing",
+   "url": "chapters/chapter-3-lesson.html#diminishing", "page": 69,
    "label": "قانون تناقص المنفعة الحدية والمنفعة الكلية"
   }
  },
@@ -149,7 +149,7 @@ const CH3_POOL = [
   "answerIndex": 3,
   "explanation": "بعد حد الإشباع الحدية هي اللي بتصير سالبة، والكلية بتنقص بس بتضل موجبة.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#diminishing",
+   "url": "chapters/chapter-3-lesson.html#diminishing", "page": 69,
    "label": "قانون تناقص المنفعة الحدية والمنفعة الكلية"
   }
  },
@@ -160,7 +160,7 @@ const CH3_POOL = [
   "answer": true,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#marginal-utility",
+   "url": "chapters/chapter-3-lesson.html#marginal-utility", "page": 68,
    "label": "المنفعة الحدية"
   }
  },
@@ -171,7 +171,7 @@ const CH3_POOL = [
   "answer": true,
   "explanation": "الكلية بتزيد بمعدل متناقص.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#diminishing",
+   "url": "chapters/chapter-3-lesson.html#diminishing", "page": 69,
    "label": "قانون تناقص المنفعة الحدية والمنفعة الكلية"
   }
  },
@@ -188,7 +188,7 @@ const CH3_POOL = [
   "answerIndex": 0,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#equilibrium",
+   "url": "chapters/chapter-3-lesson.html#equilibrium", "page": 72,
    "label": "تعظيم المنفعة وتوازن المستهلك"
   }
  },
@@ -199,7 +199,7 @@ const CH3_POOL = [
   "answer": true,
   "explanation": "شعور بالثقة والأمان لمواجهة الطوارئ.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#equilibrium",
+   "url": "chapters/chapter-3-lesson.html#equilibrium", "page": 72,
    "label": "تعظيم المنفعة وتوازن المستهلك"
   }
  },
@@ -210,7 +210,7 @@ const CH3_POOL = [
   "answer": false,
   "explanation": "المنافع <b>مو مستقلة وما بتنجمع</b>.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#independence",
+   "url": "chapters/chapter-3-lesson.html#independence", "page": 74,
    "label": "استقلالية المنافع ومثال السلعتين"
   }
  },
@@ -221,7 +221,7 @@ const CH3_POOL = [
   "answer": false,
   "explanation": "متناقصة (قانون تناقص المنفعة الحدية).",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#diminishing",
+   "url": "chapters/chapter-3-lesson.html#diminishing", "page": 69,
    "label": "قانون تناقص المنفعة الحدية والمنفعة الكلية"
   }
  },
@@ -232,7 +232,7 @@ const CH3_POOL = [
   "answer": false,
   "explanation": "عند تساوي المنفعة <b>الحدية</b> المكتسبة مع منفعة وحدة النقود <b>× السعر</b>.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#equilibrium",
+   "url": "chapters/chapter-3-lesson.html#equilibrium", "page": 72,
    "label": "تعظيم المنفعة وتوازن المستهلك"
   }
  },
@@ -243,7 +243,7 @@ const CH3_POOL = [
   "answer": false,
   "explanation": "هاد قيد الميزانية، أما التوازن فشرطو تساوي المنافع الحدية منسوبة للأسعار.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#equilibrium",
+   "url": "chapters/chapter-3-lesson.html#equilibrium", "page": 74,
    "label": "تعظيم المنفعة وتوازن المستهلك"
   }
  },
@@ -254,7 +254,7 @@ const CH3_POOL = [
   "answer": false,
   "explanation": "بيعظّم منفعتو ضمن ميزانيتو، فغالباً ما بيوصل للإشباع الكامل من كل شي.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#budget",
+   "url": "chapters/chapter-3-lesson.html#budget", "page": 71,
    "label": "خيار المستهلك وقيد الميزانية"
   }
  },
@@ -271,7 +271,7 @@ const CH3_POOL = [
   "answerIndex": 0,
   "explanation": "12 + 9 + 7 = 28.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#diminishing",
+   "url": "chapters/chapter-3-lesson.html#diminishing", "page": 69,
    "label": "قانون تناقص المنفعة الحدية والمنفعة الكلية"
   }
  },
@@ -288,7 +288,7 @@ const CH3_POOL = [
   "answerIndex": 0,
   "explanation": "240 − 180.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#marginal-utility",
+   "url": "chapters/chapter-3-lesson.html#marginal-utility", "page": 69,
    "label": "المنفعة الحدية"
   }
  },
@@ -299,7 +299,7 @@ const CH3_POOL = [
   "answer": false,
   "explanation": "ما بتنقاس ولا بتنقارن بين شخص وتاني.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#utility",
+   "url": "chapters/chapter-3-lesson.html#utility", "page": 67,
    "label": "مفهوم المنفعة"
   }
  },
@@ -310,7 +310,7 @@ const CH3_POOL = [
   "answer": true,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#utility",
+   "url": "chapters/chapter-3-lesson.html#utility", "page": 67,
    "label": "مفهوم المنفعة"
   }
  },
@@ -327,7 +327,7 @@ const CH3_POOL = [
   "answerIndex": 0,
   "explanation": "الكلية 18 عند الرابعة، والخامسة ما زادت شي.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#diminishing",
+   "url": "chapters/chapter-3-lesson.html#diminishing", "page": 69,
    "label": "قانون تناقص المنفعة الحدية والمنفعة الكلية"
   }
  },
@@ -338,7 +338,7 @@ const CH3_POOL = [
   "answer": true,
   "explanation": "متل الوحدة السادسة بمثال الشوكولا.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#diminishing",
+   "url": "chapters/chapter-3-lesson.html#diminishing", "page": 69,
    "label": "قانون تناقص المنفعة الحدية والمنفعة الكلية"
   }
  },
@@ -349,7 +349,7 @@ const CH3_POOL = [
   "answer": false,
   "explanation": "العكس: <b>الحدية</b> هي اللي بتتناقص.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#diminishing",
+   "url": "chapters/chapter-3-lesson.html#diminishing", "page": 69,
    "label": "قانون تناقص المنفعة الحدية والمنفعة الكلية"
   }
  },
@@ -366,7 +366,7 @@ const CH3_POOL = [
   "answerIndex": 0,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#budget",
+   "url": "chapters/chapter-3-lesson.html#budget", "page": 71,
    "label": "خيار المستهلك وقيد الميزانية"
   }
  },
@@ -383,7 +383,7 @@ const CH3_POOL = [
   "answerIndex": 0,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#equilibrium",
+   "url": "chapters/chapter-3-lesson.html#equilibrium", "page": 72,
    "label": "تعظيم المنفعة وتوازن المستهلك"
   }
  },
@@ -400,7 +400,7 @@ const CH3_POOL = [
   "answerIndex": 0,
   "explanation": "MUx/Px = MUy/Py = MUm.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#equilibrium",
+   "url": "chapters/chapter-3-lesson.html#equilibrium", "page": 74,
    "label": "تعظيم المنفعة وتوازن المستهلك"
   }
  },
@@ -411,7 +411,7 @@ const CH3_POOL = [
   "answer": true,
   "explanation": "وهاد الافتراض مو دايماً واقعي.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#independence",
+   "url": "chapters/chapter-3-lesson.html#independence", "page": 74,
    "label": "استقلالية المنافع ومثال السلعتين"
   }
  },
@@ -428,7 +428,7 @@ const CH3_POOL = [
   "answerIndex": 0,
   "explanation": "النسبة 4/10 للتنتين والمنفعة الكلية 13.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#independence",
+   "url": "chapters/chapter-3-lesson.html#independence", "page": 74,
    "label": "استقلالية المنافع ومثال السلعتين"
   }
  },
@@ -445,7 +445,7 @@ const CH3_POOL = [
   "answerIndex": 0,
   "explanation": "90 + 10 = 100.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#budget",
+   "url": "chapters/chapter-3-lesson.html#budget", "page": 71,
    "label": "خيار المستهلك وقيد الميزانية"
   }
  }

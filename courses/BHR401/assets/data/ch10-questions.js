@@ -8,7 +8,7 @@ const CH10_POOL = [
   "answer": true,
   "explanation": "صح حسب مفتاح المقرر.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#concept",
+   "url": "chapters/chapter-10-lesson.html#concept", "page": 186,
    "label": "مفهوم المسار الوظيفي والتعاقب"
   }
  },
@@ -19,7 +19,7 @@ const CH10_POOL = [
   "answer": false,
   "explanation": "خطأ — هاد تعريف الترقية، مو المسار الوظيفي.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#concept",
+   "url": "chapters/chapter-10-lesson.html#concept", "page": 190,
    "label": "مفهوم المسار الوظيفي والتعاقب"
   }
  },
@@ -30,7 +30,7 @@ const CH10_POOL = [
   "answer": false,
   "explanation": "خطأ — أول متطلب للترقية الجدارة، والأقدمية بتصلح لوظائف القاعدة.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#promotion",
+   "url": "chapters/chapter-10-lesson.html#promotion", "page": 195,
    "label": "الترقية: تعريفها ومتطلباتها وعناصرها"
   }
  },
@@ -47,7 +47,7 @@ const CH10_POOL = [
   "answerIndex": 2,
   "explanation": "الدماء الجديدة بتجي من الاستقطاب الخارجي، مو من الترقية.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#benefits",
+   "url": "chapters/chapter-10-lesson.html#benefits", "page": 198,
    "label": "فوائد الترقية وطرقها وأنواعها"
   }
  },
@@ -64,7 +64,7 @@ const CH10_POOL = [
   "answerIndex": 0,
   "explanation": "التاني بداية المسار، التالت المسار المتأخر، الرابع نهاية المسار.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#stages",
+   "url": "chapters/chapter-10-lesson.html#stages", "page": 189,
    "label": "مراحل المسار الوظيفي الخمس"
   }
  },
@@ -81,7 +81,7 @@ const CH10_POOL = [
   "answerIndex": 2,
   "explanation": "باقي الخيارات أهمية المسار للمنظمة.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#importance",
+   "url": "chapters/chapter-10-lesson.html#importance", "page": 187,
    "label": "أهمية المسار الوظيفي"
   }
  },
@@ -115,7 +115,7 @@ const CH10_POOL = [
   "answerIndex": 2,
   "explanation": "الأقدمية المطلقة للقاعدة، الأقدمية مع الكفاءة للوسطى، المطلقة للعليا.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#benefits",
+   "url": "chapters/chapter-10-lesson.html#benefits", "page": 195,
    "label": "فوائد الترقية وطرقها وأنواعها"
   }
  },
@@ -126,7 +126,7 @@ const CH10_POOL = [
   "answer": true,
   "explanation": "صح — حسب المقرر.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#concept",
+   "url": "chapters/chapter-10-lesson.html#concept", "page": 186,
    "label": "مفهوم المسار الوظيفي والتعاقب"
   }
  },
@@ -137,7 +137,7 @@ const CH10_POOL = [
   "answer": false,
   "explanation": "خطأ — بتقلل احتمالات الصراع.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#features",
+   "url": "chapters/chapter-10-lesson.html#features", "page": 187,
    "label": "خصائص المسار الوظيفي"
   }
  },
@@ -154,7 +154,7 @@ const CH10_POOL = [
   "answerIndex": 3,
   "explanation": "المتطلبات الأربعة: الجدارة، استقطاب الأكفاء، تقييم حديث، سجل منشور.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#promotion",
+   "url": "chapters/chapter-10-lesson.html#promotion", "page": 191,
    "label": "الترقية: تعريفها ومتطلباتها وعناصرها"
   }
  }

@@ -8,7 +8,7 @@ const CH8_POOL = [
   "explanation": "صحيح.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#directing-definition-principles",
+   "url": "chapters/chapter-8-lesson.html#directing-definition-principles", "page": 164,
    "label": "تعريف التوجيه"
   }
  },
@@ -19,7 +19,7 @@ const CH8_POOL = [
   "explanation": "صحيح.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#directing-definition-principles",
+   "url": "chapters/chapter-8-lesson.html#directing-definition-principles", "page": 164,
    "label": "تعريف التوجيه"
   }
  },
@@ -30,7 +30,7 @@ const CH8_POOL = [
   "explanation": "المبدأ الصحيح هو وحدة الرئاسة، لا تعددها.",
   "answer": false,
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#directing-definition-principles",
+   "url": "chapters/chapter-8-lesson.html#directing-definition-principles", "page": 164,
    "label": "تعريف التوجيه"
   }
  },
@@ -41,7 +41,7 @@ const CH8_POOL = [
   "explanation": "صحيح.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#directing-manager-role",
+   "url": "chapters/chapter-8-lesson.html#directing-manager-role", "page": 164,
    "label": "دور المدير بالتوجيه"
   }
  },
@@ -52,7 +52,7 @@ const CH8_POOL = [
   "explanation": "صحيح.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#directing-manager-role",
+   "url": "chapters/chapter-8-lesson.html#directing-manager-role", "page": 164,
    "label": "دور المدير بالتوجيه"
   }
  },
@@ -63,7 +63,7 @@ const CH8_POOL = [
   "explanation": "تعاريف القيادة متعددة، وليست موحّدة.",
   "answer": false,
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#leadership-definition-styles",
+   "url": "chapters/chapter-8-lesson.html#leadership-definition-styles", "page": 165,
    "label": "القيادة وأنماطها"
   }
  },
@@ -74,7 +74,7 @@ const CH8_POOL = [
   "explanation": "صحيح.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#leadership-definition-styles",
+   "url": "chapters/chapter-8-lesson.html#leadership-definition-styles", "page": 165,
    "label": "القيادة وأنماطها"
   }
  },
@@ -85,7 +85,7 @@ const CH8_POOL = [
   "explanation": "هناك خمسة أنماط: ديكتاتورية، أوتوقراطية، مشاركة، ديمقراطية، حرة طليقة.",
   "answer": false,
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#leadership-definition-styles",
+   "url": "chapters/chapter-8-lesson.html#leadership-definition-styles", "page": 166,
    "label": "القيادة وأنماطها"
   }
  },
@@ -96,7 +96,7 @@ const CH8_POOL = [
   "explanation": "صحيح.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#leadership-definition-styles",
+   "url": "chapters/chapter-8-lesson.html#leadership-definition-styles", "page": 166,
    "label": "القيادة وأنماطها"
   }
  },
@@ -107,7 +107,7 @@ const CH8_POOL = [
   "explanation": "صحيح.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#leadership-definition-styles",
+   "url": "chapters/chapter-8-lesson.html#leadership-definition-styles", "page": 167,
    "label": "القيادة وأنماطها"
   }
  },
@@ -118,7 +118,7 @@ const CH8_POOL = [
   "explanation": "صحيح.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#leader-vs-manager",
+   "url": "chapters/chapter-8-lesson.html#leader-vs-manager", "page": 168,
    "label": "القائد مقابل المدير"
   }
  },
@@ -129,7 +129,7 @@ const CH8_POOL = [
   "explanation": "صحيح، القيادة إحدى الوظائف الإدارية للمدير، لا كل مدير يمتلك مقومات القيادة.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#leader-vs-manager",
+   "url": "chapters/chapter-8-lesson.html#leader-vs-manager", "page": 167,
    "label": "القائد مقابل المدير"
   }
  },
@@ -140,7 +140,7 @@ const CH8_POOL = [
   "explanation": "الإنذار الشفوي من الحوافز السلبية، لا الإيجابية.",
   "answer": false,
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#motivation",
+   "url": "chapters/chapter-8-lesson.html#motivation", "page": 174,
    "label": "التحفيز والدافعية"
   }
  },
@@ -151,7 +151,7 @@ const CH8_POOL = [
   "explanation": "صحيح.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#motivation",
+   "url": "chapters/chapter-8-lesson.html#motivation", "page": 172,
    "label": "التحفيز والدافعية"
   }
  },
@@ -162,7 +162,7 @@ const CH8_POOL = [
   "explanation": "الاتصال من الركائز الأساسية، لا الثانوية.",
   "answer": false,
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#communication",
+   "url": "chapters/chapter-8-lesson.html#communication", "page": 175,
    "label": "الاتصال"
   }
  },
@@ -173,7 +173,7 @@ const CH8_POOL = [
   "explanation": "الاتصال وسيلة لتحقيق أهداف أخرى، لا غاية بحد ذاته.",
   "answer": false,
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#communication",
+   "url": "chapters/chapter-8-lesson.html#communication", "page": 176,
    "label": "الاتصال"
   }
  },
@@ -184,7 +184,7 @@ const CH8_POOL = [
   "explanation": "صحيح.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#communication",
+   "url": "chapters/chapter-8-lesson.html#communication", "page": 176,
    "label": "الاتصال"
   }
  },
@@ -195,7 +195,7 @@ const CH8_POOL = [
   "explanation": "صحيح، كل مستوى إضافي يزيد فرصة تحريف المعلومة.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#communication",
+   "url": "chapters/chapter-8-lesson.html#communication", "page": 179,
    "label": "الاتصال"
   }
  },
@@ -212,7 +212,7 @@ const CH8_POOL = [
   ],
   "answerIndex": 3,
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#leader-vs-manager",
+   "url": "chapters/chapter-8-lesson.html#leader-vs-manager", "page": 167,
    "label": "القائد مقابل المدير"
   }
  },
@@ -229,7 +229,7 @@ const CH8_POOL = [
   ],
   "answerIndex": 1,
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#leadership-definition-styles",
+   "url": "chapters/chapter-8-lesson.html#leadership-definition-styles", "page": 161,
    "label": "القيادة وأنماطها"
   }
  },
@@ -240,7 +240,7 @@ const CH8_POOL = [
   "answer": true,
   "explanation": "صحيح.",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#directing-definition-principles",
+   "url": "chapters/chapter-8-lesson.html#directing-definition-principles", "page": 164,
    "label": "تعريف التوجيه ومبادئه"
   }
  },
@@ -251,7 +251,7 @@ const CH8_POOL = [
   "answer": true,
   "explanation": "صحيح.",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#directing-definition-principles",
+   "url": "chapters/chapter-8-lesson.html#directing-definition-principles", "page": 164,
    "label": "تعريف التوجيه ومبادئه"
   }
  },
@@ -262,7 +262,7 @@ const CH8_POOL = [
   "answer": true,
   "explanation": "صحيح.",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#directing-manager-role",
+   "url": "chapters/chapter-8-lesson.html#directing-manager-role", "page": 165,
    "label": "دور المدير بالتوجيه"
   }
  },
@@ -273,7 +273,7 @@ const CH8_POOL = [
   "answer": true,
   "explanation": "صحيح.",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#leadership-definition-styles",
+   "url": "chapters/chapter-8-lesson.html#leadership-definition-styles", "page": 167,
    "label": "القيادة وأنماطها"
   }
  },
@@ -284,7 +284,7 @@ const CH8_POOL = [
   "answer": false,
   "explanation": "خطأ: هذا النمط الديكتاتوري. الحرة حرية كاملة للمرؤوسين.",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#leadership-definition-styles",
+   "url": "chapters/chapter-8-lesson.html#leadership-definition-styles", "page": 167,
    "label": "القيادة وأنماطها"
   }
  },
@@ -295,7 +295,7 @@ const CH8_POOL = [
   "answer": true,
   "explanation": "صحيح.",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#leader-vs-manager",
+   "url": "chapters/chapter-8-lesson.html#leader-vs-manager", "page": 167,
    "label": "الفرق بين القائد والمدير"
   }
  },
@@ -306,7 +306,7 @@ const CH8_POOL = [
   "answer": true,
   "explanation": "صحيح.",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#motivation",
+   "url": "chapters/chapter-8-lesson.html#motivation", "page": 172,
    "label": "التحفيز والدافعية"
   }
  },
@@ -317,7 +317,7 @@ const CH8_POOL = [
   "answer": false,
   "explanation": "خطأ: النازل من الأعلى للأدنى. الصاعد من الأدنى للأعلى.",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#communication",
+   "url": "chapters/chapter-8-lesson.html#communication", "page": 177,
    "label": "الاتصال"
   }
  },
@@ -334,7 +334,7 @@ const CH8_POOL = [
   "answerIndex": 3,
   "explanation": "حرية كاملة للمرؤوسين.",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#leadership-definition-styles",
+   "url": "chapters/chapter-8-lesson.html#leadership-definition-styles", "page": 167,
    "label": "القيادة وأنماطها"
   }
  },
@@ -351,7 +351,7 @@ const CH8_POOL = [
   "answerIndex": 3,
   "explanation": "نازل، صاعد، أفقي.",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#communication",
+   "url": "chapters/chapter-8-lesson.html#communication", "page": 177,
    "label": "الاتصال"
   }
  },
@@ -362,7 +362,7 @@ const CH8_POOL = [
   "explanation": "خطأ: الشق التاني هو مبدأ تجانس الأهداف (مبدأ غرض التوجيه). وحدة الرئاسة بتعني إنو يكون للمرؤوس رئيس واحد.",
   "answer": false,
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#directing-definition-principles",
+   "url": "chapters/chapter-8-lesson.html#directing-definition-principles", "page": 164,
    "label": "مبادئ التوجيه"
   }
  },
@@ -373,7 +373,7 @@ const CH8_POOL = [
   "explanation": "صحيح، بس الأوتوقراطي متابع وفعال وبيحط إنجاز العمل بالمقدمة.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#leadership-definition-styles",
+   "url": "chapters/chapter-8-lesson.html#leadership-definition-styles", "page": 166,
    "label": "أنماط القيادة"
   }
  },
@@ -384,7 +384,7 @@ const CH8_POOL = [
   "explanation": "خطأ: بتشتغل لإنجاز حاجات وأهداف العاملين وكمان لتحقيق أهداف المنظمة ورسالتها.",
   "answer": false,
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#leader-vs-manager",
+   "url": "chapters/chapter-8-lesson.html#leader-vs-manager", "page": 171,
    "label": "القيادة الخدماتية"
   }
  },
@@ -395,7 +395,7 @@ const CH8_POOL = [
   "explanation": "صحيح حسب المقرر.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#leader-vs-manager",
+   "url": "chapters/chapter-8-lesson.html#leader-vs-manager", "page": 167,
    "label": "القائد والمدير"
   }
  },
@@ -412,7 +412,7 @@ const CH8_POOL = [
   ],
   "answerIndex": 3,
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#leadership-definition-styles",
+   "url": "chapters/chapter-8-lesson.html#leadership-definition-styles", "page": 167,
    "label": "أنماط القيادة"
   }
  },
@@ -429,7 +429,7 @@ const CH8_POOL = [
   ],
   "answerIndex": 3,
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#motivation",
+   "url": "chapters/chapter-8-lesson.html#motivation", "page": 172,
    "label": "التحفيز"
   }
  },
@@ -446,7 +446,7 @@ const CH8_POOL = [
   ],
   "answerIndex": 0,
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#communication",
+   "url": "chapters/chapter-8-lesson.html#communication", "page": 176,
    "label": "عناصر الاتصال"
   }
  },
@@ -457,7 +457,7 @@ const CH8_POOL = [
   "explanation": "صحيح، وعيوبو البطء وتراكم الأوراق واحتمال الفهم الخاطئ.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#communication",
+   "url": "chapters/chapter-8-lesson.html#communication", "page": 178,
    "label": "طرائق الاتصال"
   }
  },
@@ -468,7 +468,7 @@ const CH8_POOL = [
   "explanation": "خطأ: العكس؛ الدافعية قوى داخلية، والحافز شي خارجي بتقدمو المنظمة وبيخفف الحاجة.",
   "answer": false,
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#motivation",
+   "url": "chapters/chapter-8-lesson.html#motivation", "page": 172,
    "label": "التحفيز"
   }
  },
@@ -479,7 +479,7 @@ const CH8_POOL = [
   "explanation": "صحيح، وهاد بيناقض نظرية القائد العظيم.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#leader-vs-manager",
+   "url": "chapters/chapter-8-lesson.html#leader-vs-manager", "page": 171,
    "label": "القيادة ببيئة العمل الجديدة"
   }
  },
@@ -496,7 +496,7 @@ const CH8_POOL = [
   ],
   "answerIndex": 3,
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#leader-vs-manager",
+   "url": "chapters/chapter-8-lesson.html#leader-vs-manager", "page": 168,
    "label": "المهارات القيادية"
   }
  },
@@ -507,7 +507,7 @@ const CH8_POOL = [
   "explanation": "خطأ: العكس؛ الإدارة بتتعامل مع التعقيد، والقيادة مع التغيير.",
   "answer": false,
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#leader-vs-manager",
+   "url": "chapters/chapter-8-lesson.html#leader-vs-manager", "page": 167,
    "label": "القائد والمدير"
   }
  }

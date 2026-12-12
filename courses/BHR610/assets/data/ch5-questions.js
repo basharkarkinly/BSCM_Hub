@@ -8,7 +8,7 @@ const CH5_POOL = [
   "answer": true,
   "explanation": "صحيح.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#morale",
+   "url": "chapters/chapter-5-lesson.html#morale", "page": 181,
    "label": "الروح المعنوية"
   }
  },
@@ -19,7 +19,7 @@ const CH5_POOL = [
   "answer": false,
   "explanation": "خطأ: أيضاً المشاركة في وفر التكاليف وتمليك الفرق أسهماً.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#incentive-methods",
+   "url": "chapters/chapter-5-lesson.html#incentive-methods", "page": 188,
    "label": "طرق التحفيز الجماعي"
   }
  },
@@ -30,7 +30,7 @@ const CH5_POOL = [
   "answer": true,
   "explanation": "صحيح، مع بقاء المسؤولية على القائد.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#delegation",
+   "url": "chapters/chapter-5-lesson.html#delegation", "page": 189,
    "label": "التفويض"
   }
  },
@@ -41,7 +41,7 @@ const CH5_POOL = [
   "answer": false,
   "explanation": "خطأ: رأسية وأفقية، ومع الفرق يُعتمد على الاتصال الأفقي الفعال.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#communication",
+   "url": "chapters/chapter-5-lesson.html#communication", "page": 195,
    "label": "مهارات التواصل داخل الفريق"
   }
  },
@@ -52,7 +52,7 @@ const CH5_POOL = [
   "answer": true,
   "explanation": "صحيح.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#change",
+   "url": "chapters/chapter-5-lesson.html#change", "page": 197,
    "label": "التغيير"
   }
  },
@@ -63,7 +63,7 @@ const CH5_POOL = [
   "answer": true,
   "explanation": "صحيح.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#respond-change",
+   "url": "chapters/chapter-5-lesson.html#respond-change", "page": 203,
    "label": "أساليب الاستجابة للتغيير"
   }
  },
@@ -74,7 +74,7 @@ const CH5_POOL = [
   "answer": false,
   "explanation": "خطأ: حسب المقرر «تنقسم إلى ثلاث مراحل أساسية»: ما قبل انعقاد الاجتماع، أثناء الاجتماع، ما بعد الاجتماع. (بفقرة أخرى بالمقرر ذُكرت «أربع مراحل» بإضافة التوثيق والتقييم — بس الجواب المعتمد بالتقسيم الرسمي ثلاث مراحل).",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#meeting-phases",
+   "url": "chapters/chapter-5-lesson.html#meeting-phases", "page": 210,
    "label": "مراحل إدارة الاجتماعات"
   }
  },
@@ -85,7 +85,7 @@ const CH5_POOL = [
   "answer": true,
   "explanation": "صحيح.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#progress",
+   "url": "chapters/chapter-5-lesson.html#progress", "page": 212,
    "label": "متابعة تقدم الفريق"
   }
  },
@@ -96,7 +96,7 @@ const CH5_POOL = [
   "answer": false,
   "explanation": "خطأ: المشاركة في وفر التكاليف.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#cost-savings",
+   "url": "chapters/chapter-5-lesson.html#cost-savings", "page": 187,
    "label": "المشاركة في وفر التكاليف"
   }
  },
@@ -107,7 +107,7 @@ const CH5_POOL = [
   "answer": false,
   "explanation": "خطأ: تحت سيطرة فريق العمل.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#cost-savings",
+   "url": "chapters/chapter-5-lesson.html#cost-savings", "page": 187,
    "label": "المشاركة في وفر التكاليف"
   }
  },
@@ -124,7 +124,7 @@ const CH5_POOL = [
   "answerIndex": 2,
   "explanation": "حسب تعريف المقرر: الاجتماعات الفعالة «هي التي تحقق الأهداف المرجوة منها في أقل وقت ممكن وترضي غالبية الأعضاء».",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#effective-meeting",
+   "url": "chapters/chapter-5-lesson.html#effective-meeting", "page": 206,
    "label": "الاجتماع الفعال"
   }
  },
@@ -141,7 +141,7 @@ const CH5_POOL = [
   "answerIndex": 3,
   "explanation": "حسب مفتاح المقرر (ص222): «جميع الأجوبة صحيحة» — التحفيز والمشاركة في اتخاذ القرار هما أسلوبا الاستجابة، والتحفيز بيرفع الروح المعنوية للأعضاء.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#respond-change",
+   "url": "chapters/chapter-5-lesson.html#respond-change", "page": 203,
    "label": "أساليب الاستجابة للتغيير"
   }
  },
@@ -158,7 +158,7 @@ const CH5_POOL = [
   "answerIndex": 3,
   "explanation": "حسب المقرر يتطلب من القائد: فهم وصياغة رؤية حول وجهة سير الفريق، وإشراك الأعضاء في هذه الرؤية، وإيجاد بيئة يشعر فيها الأعضاء أنهم يعملون لتجسيدها.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#change",
+   "url": "chapters/chapter-5-lesson.html#change", "page": 200,
    "label": "التغيير"
   }
  },
@@ -175,7 +175,7 @@ const CH5_POOL = [
   "answerIndex": 2,
   "explanation": "التفويض يرتقي بقدرات الفريق، ويقلل معدل الاستقالة لا العكس.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#delegation-benefits",
+   "url": "chapters/chapter-5-lesson.html#delegation-benefits", "page": 192,
    "label": "فوائد التفويض"
   }
  },
@@ -192,7 +192,7 @@ const CH5_POOL = [
   "answerIndex": 1,
   "explanation": "الغائبون والقرارات والمنفذون من محتوى المحضر الذي يُعدّ بعد الاجتماع.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#before-meeting",
+   "url": "chapters/chapter-5-lesson.html#before-meeting", "page": 209,
    "label": "قبل الاجتماع"
   }
  },
@@ -209,7 +209,7 @@ const CH5_POOL = [
   "answerIndex": 1,
   "explanation": "Join.me للتقاسم الفوري للشاشة، وEverytimezone لفروق التوقيت.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#virtual-meetings",
+   "url": "chapters/chapter-5-lesson.html#virtual-meetings", "page": 216,
    "label": "اجتماعات الفرق الافتراضية"
   }
  },
@@ -220,7 +220,7 @@ const CH5_POOL = [
   "answer": true,
   "explanation": "صحيح.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#respond-change",
+   "url": "chapters/chapter-5-lesson.html#respond-change", "page": 203,
    "label": "أساليب الاستجابة للتغيير"
   }
  },
@@ -231,7 +231,7 @@ const CH5_POOL = [
   "answer": true,
   "explanation": "صحيح.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#motivation",
+   "url": "chapters/chapter-5-lesson.html#motivation", "page": 179,
    "label": "تحفيز فرق العمل"
   }
  },
@@ -242,7 +242,7 @@ const CH5_POOL = [
   "answer": true,
   "explanation": "صحيح.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#motivation",
+   "url": "chapters/chapter-5-lesson.html#motivation", "page": 180,
    "label": "تحفيز فرق العمل"
   }
  },
@@ -253,7 +253,7 @@ const CH5_POOL = [
   "answer": false,
   "explanation": "خطأ: لا يلزم اكتمالها، وانخفاض أحدها لا يؤدي بالضرورة إلى انخفاض الروح الكلية.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#morale",
+   "url": "chapters/chapter-5-lesson.html#morale", "page": 181,
    "label": "الروح المعنوية"
   }
  },
@@ -264,7 +264,7 @@ const CH5_POOL = [
   "answer": true,
   "explanation": "صحيح، إضافة إلى هوية الوظيفة.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#job-traits",
+   "url": "chapters/chapter-5-lesson.html#job-traits", "page": 182,
    "label": "صفات الوظيفة"
   }
  },
@@ -275,7 +275,7 @@ const CH5_POOL = [
   "answer": false,
   "explanation": "خطأ: تُربط بالإنجاز الجيد وليس بالمعايير الوظيفية والأقدمية.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#group-incentives",
+   "url": "chapters/chapter-5-lesson.html#group-incentives", "page": 185,
    "label": "الحوافز الجماعية"
   }
  },
@@ -286,7 +286,7 @@ const CH5_POOL = [
   "answer": true,
   "explanation": "صحيح.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#group-incentives",
+   "url": "chapters/chapter-5-lesson.html#group-incentives", "page": 183,
    "label": "الحوافز الجماعية"
   }
  },
@@ -297,7 +297,7 @@ const CH5_POOL = [
   "answer": true,
   "explanation": "صحيح.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#motivation-barriers",
+   "url": "chapters/chapter-5-lesson.html#motivation-barriers", "page": 184,
    "label": "معوقات التحفيز الجماعي"
   }
  },
@@ -308,7 +308,7 @@ const CH5_POOL = [
   "answer": true,
   "explanation": "صحيح.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#profit-sharing",
+   "url": "chapters/chapter-5-lesson.html#profit-sharing", "page": 187,
    "label": "المشاركة في الأرباح"
   }
  },
@@ -319,7 +319,7 @@ const CH5_POOL = [
   "answer": true,
   "explanation": "صحيح: لأن النسبة من وفورات التكلفة وليس من الأرباح.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#cost-savings",
+   "url": "chapters/chapter-5-lesson.html#cost-savings", "page": 187,
    "label": "المشاركة في وفر التكاليف"
   }
  },
@@ -330,7 +330,7 @@ const CH5_POOL = [
   "answer": true,
   "explanation": "صحيح.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#equity",
+   "url": "chapters/chapter-5-lesson.html#equity", "page": 188,
    "label": "تمليك الأسهم"
   }
  },
@@ -341,7 +341,7 @@ const CH5_POOL = [
   "answer": false,
   "explanation": "خطأ: المسؤولية تظل على كتفي القائد.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#delegation",
+   "url": "chapters/chapter-5-lesson.html#delegation", "page": 189,
    "label": "التفويض"
   }
  },
@@ -352,7 +352,7 @@ const CH5_POOL = [
   "answer": true,
   "explanation": "صحيح.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#delegation-reasons",
+   "url": "chapters/chapter-5-lesson.html#delegation-reasons", "page": 191,
    "label": "أسباب عدم التفويض"
   }
  },
@@ -363,7 +363,7 @@ const CH5_POOL = [
   "answer": true,
   "explanation": "صحيح.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#delegation-benefits",
+   "url": "chapters/chapter-5-lesson.html#delegation-benefits", "page": 192,
    "label": "فوائد التفويض"
   }
  },
@@ -374,7 +374,7 @@ const CH5_POOL = [
   "answer": true,
   "explanation": "صحيح.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#communication",
+   "url": "chapters/chapter-5-lesson.html#communication", "page": 196,
    "label": "مهارات التواصل داخل الفريق"
   }
  },
@@ -385,7 +385,7 @@ const CH5_POOL = [
   "answer": true,
   "explanation": "صحيح.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#change",
+   "url": "chapters/chapter-5-lesson.html#change", "page": 199,
    "label": "التغيير"
   }
  },
@@ -396,7 +396,7 @@ const CH5_POOL = [
   "answer": true,
   "explanation": "صحيح.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#meetings",
+   "url": "chapters/chapter-5-lesson.html#meetings", "page": 206,
    "label": "إدارة اجتماعات الفرق"
   }
  },
@@ -407,7 +407,7 @@ const CH5_POOL = [
   "answer": false,
   "explanation": "خطأ: كلما قل عدد المشاركين كان أفضل.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#before-meeting",
+   "url": "chapters/chapter-5-lesson.html#before-meeting", "page": 208,
    "label": "قبل الاجتماع"
   }
  },
@@ -418,7 +418,7 @@ const CH5_POOL = [
   "answer": true,
   "explanation": "صحيح.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#after-meeting",
+   "url": "chapters/chapter-5-lesson.html#after-meeting", "page": 211,
    "label": "بعد الاجتماع"
   }
  },
@@ -429,7 +429,7 @@ const CH5_POOL = [
   "answer": true,
   "explanation": "صحيح.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#during-meeting",
+   "url": "chapters/chapter-5-lesson.html#during-meeting", "page": 210,
    "label": "أثناء الاجتماع"
   }
  },
@@ -440,7 +440,7 @@ const CH5_POOL = [
   "answer": true,
   "explanation": "صحيح.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#virtual-meetings",
+   "url": "chapters/chapter-5-lesson.html#virtual-meetings", "page": 216,
    "label": "اجتماعات الفرق الافتراضية"
   }
  },
@@ -457,7 +457,7 @@ const CH5_POOL = [
   "answerIndex": 2,
   "explanation": "المشاركة في الأرباح، وفي وفر التكاليف، وتمليك الأسهم.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#incentive-methods",
+   "url": "chapters/chapter-5-lesson.html#incentive-methods", "page": 188,
    "label": "طرق التحفيز الجماعي"
   }
  },
@@ -474,7 +474,7 @@ const CH5_POOL = [
   "answerIndex": 3,
   "explanation": "الخيارات الأخرى هي عوامل مشجعة.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#motivation-barriers",
+   "url": "chapters/chapter-5-lesson.html#motivation-barriers", "page": 184,
    "label": "معوقات التحفيز الجماعي"
   }
  },
@@ -491,7 +491,7 @@ const CH5_POOL = [
   "answerIndex": 0,
   "explanation": "(1) رؤية مشتركة، (2) دع الفريق يوجد الرؤية، (3) توضيح القيم.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#vision-steps",
+   "url": "chapters/chapter-5-lesson.html#vision-steps", "page": 201,
    "label": "خطوات توجيه الفريق نحو رؤية"
   }
  },
@@ -508,7 +508,7 @@ const CH5_POOL = [
   "answerIndex": 1,
   "explanation": "مرحلة ما بعد الاجتماع.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#after-meeting",
+   "url": "chapters/chapter-5-lesson.html#after-meeting", "page": 211,
    "label": "بعد الاجتماع"
   }
  },
@@ -519,7 +519,7 @@ const CH5_POOL = [
   "answer": false,
   "explanation": "خطأ: يُعتمد على الاتصال الأفقي الفعال.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#communication",
+   "url": "chapters/chapter-5-lesson.html#communication", "page": 195,
    "label": "مهارات التواصل داخل الفريق"
   }
  },
@@ -530,7 +530,7 @@ const CH5_POOL = [
   "answer": false,
   "explanation": "خطأ: المسؤولية تظل على القائد.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#delegation",
+   "url": "chapters/chapter-5-lesson.html#delegation", "page": 189,
    "label": "التفويض"
   }
  },
@@ -541,7 +541,7 @@ const CH5_POOL = [
   "answer": false,
   "explanation": "خطأ: تُعقد بشكل منتظم لتقييم تقدم الفريق.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#progress",
+   "url": "chapters/chapter-5-lesson.html#progress", "page": 177,
    "label": "متابعة تقدم الفريق"
   }
  },
@@ -552,7 +552,7 @@ const CH5_POOL = [
   "answer": false,
   "explanation": "خطأ: تُرسل قبل الموعد بوقت كافٍ ويُرفق بها جدول الأعمال.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#before-meeting",
+   "url": "chapters/chapter-5-lesson.html#before-meeting", "page": 210,
    "label": "قبل الاجتماع"
   }
  }

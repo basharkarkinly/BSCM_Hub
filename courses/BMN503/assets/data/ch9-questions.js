@@ -14,7 +14,7 @@ const CH9_POOL = [
   ],
   "answerIndex": 1,
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#qn-9-0",
+   "url": "chapters/chapter-9-lesson.html#qn-9-0", "page": 171,
    "label": "الفصل 9"
   }
  },
@@ -30,7 +30,7 @@ const CH9_POOL = [
   ],
   "answerIndex": 1,
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#design-dims",
+   "url": "chapters/chapter-9-lesson.html#design-dims", "page": 180,
    "label": "الفصل 9"
   }
  },
@@ -46,7 +46,7 @@ const CH9_POOL = [
   ],
   "answerIndex": 2,
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#design-dims",
+   "url": "chapters/chapter-9-lesson.html#design-dims", "page": 175,
    "label": "الفصل 9"
   }
  },
@@ -57,7 +57,7 @@ const CH9_POOL = [
   "explanation": "هذا من مرتكزات هيكلة الأدوار مش هيكلة العلاقات.",
   "answer": false,
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#design-dims",
+   "url": "chapters/chapter-9-lesson.html#design-dims", "page": 176,
    "label": "الفصل 9"
   },
   "book": 3
@@ -69,7 +69,7 @@ const CH9_POOL = [
   "explanation": "صحيح.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#design-dims",
+   "url": "chapters/chapter-9-lesson.html#design-dims", "page": 169,
    "label": "الفصل 9"
   }
  },
@@ -86,7 +86,7 @@ const CH9_POOL = [
   ],
   "answerIndex": 0,
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#traditional",
+   "url": "chapters/chapter-9-lesson.html#traditional", "page": 187,
    "label": "الفصل 9"
   }
  },
@@ -102,7 +102,7 @@ const CH9_POOL = [
   ],
   "answerIndex": 2,
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#traditional",
+   "url": "chapters/chapter-9-lesson.html#traditional", "page": 184,
    "label": "الفصل 9"
   }
  },
@@ -118,7 +118,7 @@ const CH9_POOL = [
   ],
   "answerIndex": 2,
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#traditional",
+   "url": "chapters/chapter-9-lesson.html#traditional", "page": 184,
    "label": "الفصل 9"
   }
  },
@@ -134,7 +134,7 @@ const CH9_POOL = [
   ],
   "answerIndex": 0,
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#traditional",
+   "url": "chapters/chapter-9-lesson.html#traditional", "page": 187,
    "label": "الفصل 9"
   }
  },
@@ -151,7 +151,7 @@ const CH9_POOL = [
   ],
   "answerIndex": 3,
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#contemporary",
+   "url": "chapters/chapter-9-lesson.html#contemporary", "page": 190,
    "label": "الفصل 9"
   },
   "book": 7
@@ -169,7 +169,7 @@ const CH9_POOL = [
   ],
   "answerIndex": 1,
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#contemporary",
+   "url": "chapters/chapter-9-lesson.html#contemporary", "page": 190,
    "label": "الفصل 9"
   }
  },
@@ -185,7 +185,7 @@ const CH9_POOL = [
   ],
   "answerIndex": 2,
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#traditional",
+   "url": "chapters/chapter-9-lesson.html#traditional", "page": 190,
    "label": "الفصل 9"
   }
  },
@@ -196,7 +196,7 @@ const CH9_POOL = [
   "explanation": "صحيح، هذا سبب ظهور الهياكل المعاصرة.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#contemporary",
+   "url": "chapters/chapter-9-lesson.html#contemporary", "page": 187,
    "label": "الفصل 9"
   }
  },
@@ -213,7 +213,7 @@ const CH9_POOL = [
   ],
   "answerIndex": 3,
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#design-dims",
+   "url": "chapters/chapter-9-lesson.html#design-dims", "page": 176,
    "label": "الفصل 9"
   }
  },
@@ -241,7 +241,7 @@ const CH9_POOL = [
   "explanation": "صحيح.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#qn-9-15",
+   "url": "chapters/chapter-9-lesson.html#qn-9-15", "page": 180,
    "label": "أبعاد التصميم"
   }
  },
@@ -252,7 +252,7 @@ const CH9_POOL = [
   "explanation": "هذا من مرتكزات هيكلة الأدوار، مو هيكلة العلاقات.",
   "answer": false,
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#design-dims",
+   "url": "chapters/chapter-9-lesson.html#design-dims", "page": 176,
    "label": "هيكلة الأدوار"
   }
  },
@@ -263,7 +263,7 @@ const CH9_POOL = [
   "explanation": "صحيح.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#traditional",
+   "url": "chapters/chapter-9-lesson.html#traditional", "page": 187,
    "label": "الهياكل التقليدية"
   }
  },
@@ -274,7 +274,7 @@ const CH9_POOL = [
   "explanation": "الهيكل الشبكي من الهياكل المعاصرة مع هيكل الفريق والهيكل الافتراضي.",
   "answer": false,
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#contemporary",
+   "url": "chapters/chapter-9-lesson.html#contemporary", "page": 190,
    "label": "الهياكل المعاصرة"
   }
  },
@@ -285,7 +285,7 @@ const CH9_POOL = [
   "explanation": "صحيح.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#design-dims",
+   "url": "chapters/chapter-9-lesson.html#design-dims", "page": 167,
    "label": "تصميم الهيكل"
   },
   "book": 2
@@ -302,7 +302,7 @@ const CH9_POOL = [
   ],
   "answerIndex": 2,
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#design-dims",
+   "url": "chapters/chapter-9-lesson.html#design-dims", "page": 169,
    "label": "أبعاد التصميم"
   }
  },
@@ -319,7 +319,7 @@ const CH9_POOL = [
   ],
   "answerIndex": 3,
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#traditional",
+   "url": "chapters/chapter-9-lesson.html#traditional", "page": 186,
    "label": "الهياكل التقليدية"
   }
  },
@@ -332,7 +332,7 @@ const CH9_POOL = [
    "الوظيفي"
   ],
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#traditional",
+   "url": "chapters/chapter-9-lesson.html#traditional", "page": 186,
    "label": "الهياكل التقليدية"
   }
  },
@@ -348,7 +348,7 @@ const CH9_POOL = [
   ],
   "answerIndex": 0,
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#contemporary",
+   "url": "chapters/chapter-9-lesson.html#contemporary", "page": 189,
    "label": "الهياكل المعاصرة"
   }
  },
@@ -365,7 +365,7 @@ const CH9_POOL = [
   ],
   "answerIndex": 2,
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#contemporary",
+   "url": "chapters/chapter-9-lesson.html#contemporary", "page": 190,
    "label": "الفصل 9"
   }
  },
@@ -376,7 +376,7 @@ const CH9_POOL = [
   "explanation": "خطأ: هاد بعد التحكم. التكامل بيتعلق بتحديد نوع آليات التكامل بين أجزاء المنظمة.",
   "answer": false,
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#design-dims",
+   "url": "chapters/chapter-9-lesson.html#design-dims", "page": 169,
    "label": "أبعاد تصميم الهيكل"
   },
   "book": 1
@@ -388,7 +388,7 @@ const CH9_POOL = [
   "explanation": "صحيح حسب أبعاد شايلد.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#design-dims",
+   "url": "chapters/chapter-9-lesson.html#design-dims", "page": 169,
    "label": "أبعاد تصميم الهيكل"
   },
   "book": 4
@@ -406,7 +406,7 @@ const CH9_POOL = [
   ],
   "answerIndex": 1,
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#contemporary",
+   "url": "chapters/chapter-9-lesson.html#contemporary", "page": 188,
    "label": "الهياكل المعاصرة"
   },
   "book": 5
@@ -424,7 +424,7 @@ const CH9_POOL = [
   ],
   "answerIndex": 2,
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#contemporary",
+   "url": "chapters/chapter-9-lesson.html#contemporary", "page": 189,
    "label": "الهياكل المعاصرة"
   },
   "book": 6
@@ -436,7 +436,7 @@ const CH9_POOL = [
   "explanation": "صحيح حسب المقرر.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#design-models",
+   "url": "chapters/chapter-9-lesson.html#design-models", "page": 167,
    "label": "النماذج المفسرة"
   }
  },
@@ -447,7 +447,7 @@ const CH9_POOL = [
   "explanation": "خطأ: الهياكل العمودية للكفاءة (ثبات، رسمية، سيطرة)، والأفقية للتنسيق والتعلم والإبداع والمرونة.",
   "answer": false,
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#structure-options",
+   "url": "chapters/chapter-9-lesson.html#structure-options", "page": 181,
    "label": "مناهج تصميم الهيكل"
   }
  },
@@ -464,7 +464,7 @@ const CH9_POOL = [
   ],
   "answerIndex": 2,
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#traditional",
+   "url": "chapters/chapter-9-lesson.html#traditional", "page": 187,
    "label": "الهياكل التقليدية"
   },
   "book": 8
@@ -482,7 +482,7 @@ const CH9_POOL = [
   ],
   "answerIndex": 3,
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#design-dims",
+   "url": "chapters/chapter-9-lesson.html#design-dims", "page": 178,
    "label": "أبعاد التصميم"
   },
   "book": 9

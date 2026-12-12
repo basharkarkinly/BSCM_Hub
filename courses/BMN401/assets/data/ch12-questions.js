@@ -8,7 +8,7 @@ const CH12_POOL = [
   "explanation": "خطأ: الرأي العام هو المادة الخام لعمل العلاقات العامة، وهو من مرتكزاتها.",
   "answer": false,
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#pr-pillars",
+   "url": "chapters/chapter-12-lesson.html#pr-pillars", "page": 309,
    "label": "مرتكزات العلاقات العامة"
   }
  },
@@ -19,7 +19,7 @@ const CH12_POOL = [
   "explanation": "صحيح حسب المقرر.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#pr",
+   "url": "chapters/chapter-12-lesson.html#pr", "page": 308,
    "label": "خصائص العلاقات العامة"
   }
  },
@@ -30,7 +30,7 @@ const CH12_POOL = [
   "explanation": "خطأ: هذا تعريف المعلومات؛ البيانات هي المادة الخام المجردة من المعنى.",
   "answer": false,
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#mis",
+   "url": "chapters/chapter-12-lesson.html#mis", "page": 313,
    "label": "البيانات والمعلومات"
   }
  },
@@ -41,7 +41,7 @@ const CH12_POOL = [
   "explanation": "صحيح، وهو الهدف الثالث بالمقرر.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#mis",
+   "url": "chapters/chapter-12-lesson.html#mis", "page": 313,
    "label": "أهداف نظام المعلومات"
   }
  },
@@ -60,7 +60,7 @@ const CH12_POOL = [
   ],
   "answerIndex": 5,
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#finance-functions",
+   "url": "chapters/chapter-12-lesson.html#finance-functions", "page": 301,
    "label": "وظائف الإدارة المالية"
   }
  },
@@ -78,7 +78,7 @@ const CH12_POOL = [
   ],
   "answerIndex": 2,
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#rd",
+   "url": "chapters/chapter-12-lesson.html#rd", "page": 304,
    "label": "أنواع البحث والتطوير"
   }
  },
@@ -89,7 +89,7 @@ const CH12_POOL = [
   "explanation": "صحيح، فلا يمارس أي نشاط بدون أموال.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#finance",
+   "url": "chapters/chapter-12-lesson.html#finance", "page": 299,
    "label": "الإدارة المالية"
   }
  },
@@ -106,7 +106,7 @@ const CH12_POOL = [
   ],
   "answerIndex": 1,
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#finance",
+   "url": "chapters/chapter-12-lesson.html#finance", "page": 300,
    "label": "أهداف الإدارة المالية"
   }
  },
@@ -123,7 +123,7 @@ const CH12_POOL = [
   ],
   "answerIndex": 2,
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#finance",
+   "url": "chapters/chapter-12-lesson.html#finance", "page": 300,
    "label": "أهداف الإدارة المالية"
   }
  },
@@ -134,7 +134,7 @@ const CH12_POOL = [
   "explanation": "صحيح؛ المحاسبة يرأسها مدير الحسابات، والخزينة يرأسها الأمين.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#finance-functions",
+   "url": "chapters/chapter-12-lesson.html#finance-functions", "page": 301,
    "label": "موقع الإدارة المالية"
   }
  },
@@ -151,7 +151,7 @@ const CH12_POOL = [
   ],
   "answerIndex": 0,
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#finance-functions",
+   "url": "chapters/chapter-12-lesson.html#finance-functions", "page": 301,
    "label": "موقع الإدارة المالية"
   }
  },
@@ -168,7 +168,7 @@ const CH12_POOL = [
   ],
   "answerIndex": 2,
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#finance-functions",
+   "url": "chapters/chapter-12-lesson.html#finance-functions", "page": 301,
    "label": "موقع الإدارة المالية"
   }
  },
@@ -179,7 +179,7 @@ const CH12_POOL = [
   "explanation": "صحيح حسب المقرر.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#rd",
+   "url": "chapters/chapter-12-lesson.html#rd", "page": 302,
    "label": "البحث والتطوير"
   }
  },
@@ -196,7 +196,7 @@ const CH12_POOL = [
   ],
   "answerIndex": 0,
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#rd",
+   "url": "chapters/chapter-12-lesson.html#rd", "page": 303,
    "label": "أنواع البحث والتطوير"
   }
  },
@@ -213,7 +213,7 @@ const CH12_POOL = [
   ],
   "answerIndex": 1,
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#rd",
+   "url": "chapters/chapter-12-lesson.html#rd", "page": 304,
    "label": "أنواع البحث والتطوير"
   }
  },
@@ -224,7 +224,7 @@ const CH12_POOL = [
   "explanation": "صحيح، والانتقال إلى مرحلة e-R&D.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#rd",
+   "url": "chapters/chapter-12-lesson.html#rd", "page": 304,
    "label": "البحث والتطوير والإنترنت"
   }
  },
@@ -235,7 +235,7 @@ const CH12_POOL = [
   "explanation": "صحيح، وهي الخطوة الثالثة.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#rd-activate",
+   "url": "chapters/chapter-12-lesson.html#rd-activate", "page": 305,
    "label": "تفعيل البحث والتطوير"
   }
  },
@@ -246,7 +246,7 @@ const CH12_POOL = [
   "explanation": "صحيح حسب المقرر.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#pr",
+   "url": "chapters/chapter-12-lesson.html#pr", "page": 306,
    "label": "مفهوم العلاقات العامة"
   }
  },
@@ -257,7 +257,7 @@ const CH12_POOL = [
   "explanation": "خطأ: هي نظام مفتوح على البيئة المحيطة.",
   "answer": false,
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#pr",
+   "url": "chapters/chapter-12-lesson.html#pr", "page": 309,
    "label": "خصائص العلاقات العامة"
   }
  },
@@ -274,7 +274,7 @@ const CH12_POOL = [
   ],
   "answerIndex": 1,
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#pr-pillars",
+   "url": "chapters/chapter-12-lesson.html#pr-pillars", "page": 309,
    "label": "مرتكزات العلاقات العامة"
   }
  },
@@ -291,7 +291,7 @@ const CH12_POOL = [
   ],
   "answerIndex": 0,
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#pr-pillars",
+   "url": "chapters/chapter-12-lesson.html#pr-pillars", "page": 311,
    "label": "خطوات العلاقات العامة"
   }
  },
@@ -308,7 +308,7 @@ const CH12_POOL = [
   ],
   "answerIndex": 2,
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#pr-pillars",
+   "url": "chapters/chapter-12-lesson.html#pr-pillars", "page": 311,
    "label": "خطوات العلاقات العامة"
   }
  },
@@ -319,7 +319,7 @@ const CH12_POOL = [
   "explanation": "خطأ: نشاط ذو اتجاهين، من الخارج للداخل ومن الداخل للخارج.",
   "answer": false,
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#pr",
+   "url": "chapters/chapter-12-lesson.html#pr", "page": 308,
    "label": "خصائص العلاقات العامة"
   }
  },
@@ -330,7 +330,7 @@ const CH12_POOL = [
   "explanation": "صحيح حسب المقرر.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#pr-pillars",
+   "url": "chapters/chapter-12-lesson.html#pr-pillars", "page": 310,
    "label": "أسباب الاهتمام بالعلاقات العامة"
   }
  },
@@ -347,7 +347,7 @@ const CH12_POOL = [
   ],
   "answerIndex": 2,
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#mis-components",
+   "url": "chapters/chapter-12-lesson.html#mis-components", "page": 315,
    "label": "مكونات نظام المعلومات"
   }
  },
@@ -364,7 +364,7 @@ const CH12_POOL = [
   ],
   "answerIndex": 0,
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#mis-components",
+   "url": "chapters/chapter-12-lesson.html#mis-components", "page": 315,
    "label": "مكونات نظام المعلومات"
   }
  },
@@ -375,7 +375,7 @@ const CH12_POOL = [
   "explanation": "صحيح، إلى جانب تنظيم المعلومات ووعي المستفيدين.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#mis-components",
+   "url": "chapters/chapter-12-lesson.html#mis-components", "page": 314,
    "label": "العوامل المؤثرة"
   }
  },
@@ -386,7 +386,7 @@ const CH12_POOL = [
   "explanation": "صحيح حسب المقرر.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#mis",
+   "url": "chapters/chapter-12-lesson.html#mis", "page": 313,
    "label": "البيانات والمعلومات"
   }
  },
@@ -403,7 +403,7 @@ const CH12_POOL = [
   ],
   "answerIndex": 1,
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#mis",
+   "url": "chapters/chapter-12-lesson.html#mis", "page": 312,
    "label": "نظم المعلومات الإدارية"
   }
  },
@@ -414,7 +414,7 @@ const CH12_POOL = [
   "explanation": "صحيح حسب المقرر.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#mis-components",
+   "url": "chapters/chapter-12-lesson.html#mis-components", "page": 315,
    "label": "مكونات نظام المعلومات"
   }
  }

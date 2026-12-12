@@ -14,7 +14,7 @@ const CH8_POOL = [
   "answerIndex": 0,
   "explanation": "تعريف المنتج حسب المقرر.",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#product",
+   "url": "chapters/chapter-8-lesson.html#product", "page": 164,
    "label": "تعريف المنتج وتصنيفه"
   }
  },
@@ -31,7 +31,7 @@ const CH8_POOL = [
   "answerIndex": 0,
   "explanation": "المنتجات الميسرة Convenience products.",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#consumer",
+   "url": "chapters/chapter-8-lesson.html#consumer", "page": 164,
    "label": "تصنيف المنتجات الاستهلاكية"
   }
  },
@@ -48,7 +48,7 @@ const CH8_POOL = [
   "answerIndex": 3,
   "explanation": "كلها أمثلة المقرر على المنتجات الميسرة.",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#consumer",
+   "url": "chapters/chapter-8-lesson.html#consumer", "page": 166,
    "label": "تصنيف المنتجات الاستهلاكية"
   }
  },
@@ -65,7 +65,7 @@ const CH8_POOL = [
   "answerIndex": 1,
   "explanation": "منتجات التسوق لا تُشترى إلا بعد مقارنة العروض، وتكلفتها أعلى من الميسرة.",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#consumer",
+   "url": "chapters/chapter-8-lesson.html#consumer", "page": 165,
    "label": "تصنيف المنتجات الاستهلاكية"
   }
  },
@@ -82,7 +82,7 @@ const CH8_POOL = [
   "answerIndex": 2,
   "explanation": "الأسبرين منتج ميسّر. ملاحظة: بعض نماذج الدورات حطّت \"إصلاح السيارات\" كجواب، بس المقرر بيذكر إصلاح السيارات صراحةً كخدمة تسوّق.",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#consumer",
+   "url": "chapters/chapter-8-lesson.html#consumer", "page": 166,
    "label": "تصنيف المنتجات الاستهلاكية"
   }
  },
@@ -98,7 +98,7 @@ const CH8_POOL = [
   "answerIndex": 1,
   "explanation": "المنتجات الخاصة Specialty products.",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#consumer",
+   "url": "chapters/chapter-8-lesson.html#consumer", "page": 166,
    "label": "تصنيف المنتجات الاستهلاكية"
   }
  },
@@ -115,7 +115,7 @@ const CH8_POOL = [
   "answerIndex": 1,
   "explanation": "المنتجات الخاصة.",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#consumer",
+   "url": "chapters/chapter-8-lesson.html#consumer", "page": 166,
    "label": "تصنيف المنتجات الاستهلاكية"
   }
  },
@@ -132,7 +132,7 @@ const CH8_POOL = [
   "answerIndex": 3,
   "explanation": "المنتجات غير المطلوبة Unsought products.",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#consumer",
+   "url": "chapters/chapter-8-lesson.html#consumer", "page": 167,
    "label": "تصنيف المنتجات الاستهلاكية"
   }
  },
@@ -149,7 +149,7 @@ const CH8_POOL = [
   "answerIndex": 1,
   "explanation": "الإنشاءات (التركيبات) Installations.",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#business",
+   "url": "chapters/chapter-8-lesson.html#business", "page": 168,
    "label": "تصنيف منتجات منظمات الأعمال"
   }
  },
@@ -166,7 +166,7 @@ const CH8_POOL = [
   "answerIndex": 2,
   "explanation": "المواد والأجزاء المصنعة.",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#business",
+   "url": "chapters/chapter-8-lesson.html#business", "page": 168,
    "label": "تصنيف منتجات منظمات الأعمال"
   }
  },
@@ -183,7 +183,7 @@ const CH8_POOL = [
   "answerIndex": 3,
   "explanation": "المعدات المساعدة Accessory equipment.",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#business",
+   "url": "chapters/chapter-8-lesson.html#business", "page": 169,
    "label": "تصنيف منتجات منظمات الأعمال"
   }
  },
@@ -199,7 +199,7 @@ const CH8_POOL = [
   "answerIndex": 0,
   "explanation": "المواد المساعدة Supplies.",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#business",
+   "url": "chapters/chapter-8-lesson.html#business", "page": 170,
    "label": "تصنيف منتجات منظمات الأعمال"
   }
  },
@@ -215,7 +215,7 @@ const CH8_POOL = [
   "answerIndex": 0,
   "explanation": "مزيج المنتجات Product mix.",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#mix",
+   "url": "chapters/chapter-8-lesson.html#mix", "page": 171,
    "label": "مزيج المنتجات"
   }
  },
@@ -232,7 +232,7 @@ const CH8_POOL = [
   "answerIndex": 3,
   "explanation": "الوظائف الأربع حسب المقرر.",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#brand",
+   "url": "chapters/chapter-8-lesson.html#brand", "page": 176,
    "label": "العلامة التجارية وأهميتها"
   }
  },
@@ -249,7 +249,7 @@ const CH8_POOL = [
   "answerIndex": 3,
   "explanation": "اسم أو عبارة أو إشارة أو رمز أو مزيج منها.",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#brand",
+   "url": "chapters/chapter-8-lesson.html#brand", "page": 176,
    "label": "العلامة التجارية وأهميتها"
   }
  },
@@ -266,7 +266,7 @@ const CH8_POOL = [
   "answerIndex": 0,
   "explanation": "التوسع بالخط Line Extension.",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#brand-strategies",
+   "url": "chapters/chapter-8-lesson.html#brand-strategies", "page": 178,
    "label": "استراتيجيات العلامة التجارية"
   }
  },
@@ -283,7 +283,7 @@ const CH8_POOL = [
   "answerIndex": 1,
   "explanation": "العلامات التجارية المتعددة (مثل P&G).",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#brand-strategies",
+   "url": "chapters/chapter-8-lesson.html#brand-strategies", "page": 179,
    "label": "استراتيجيات العلامة التجارية"
   }
  },
@@ -299,7 +299,7 @@ const CH8_POOL = [
   "answerIndex": 2,
   "explanation": "توسيع العلامة التجارية Brand extension (مثال Bic).",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#brand-strategies",
+   "url": "chapters/chapter-8-lesson.html#brand-strategies", "page": 178,
    "label": "استراتيجيات العلامة التجارية"
   }
  },
@@ -316,7 +316,7 @@ const CH8_POOL = [
   "answerIndex": 2,
   "explanation": "الامتياز Brand Licensing.",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#brand-strategies",
+   "url": "chapters/chapter-8-lesson.html#brand-strategies", "page": 181,
    "label": "استراتيجيات العلامة التجارية"
   }
  },
@@ -333,7 +333,7 @@ const CH8_POOL = [
   "answerIndex": 3,
   "explanation": "العلامة التجارية المشتركة Co-branding.",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#brand-strategies",
+   "url": "chapters/chapter-8-lesson.html#brand-strategies", "page": 180,
    "label": "استراتيجيات العلامة التجارية"
   }
  },
@@ -344,7 +344,7 @@ const CH8_POOL = [
   "answer": true,
   "explanation": "صح — يكون مستعداً لقبول أي علامة متاحة.",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#consumer",
+   "url": "chapters/chapter-8-lesson.html#consumer", "page": 165,
    "label": "تصنيف المنتجات الاستهلاكية"
   }
  },
@@ -355,7 +355,7 @@ const CH8_POOL = [
   "answer": false,
   "explanation": "خطأ — تُعرض في نقاط بيع محدودة لأن المستهلك مستعد لبذل جهد كبير للحصول عليها.",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#consumer",
+   "url": "chapters/chapter-8-lesson.html#consumer", "page": 167,
    "label": "تصنيف المنتجات الاستهلاكية"
   }
  },
@@ -366,7 +366,7 @@ const CH8_POOL = [
   "answer": true,
   "explanation": "صح حسب المقرر.",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#consumer",
+   "url": "chapters/chapter-8-lesson.html#consumer", "page": 167,
    "label": "تصنيف المنتجات الاستهلاكية"
   }
  },
@@ -383,7 +383,7 @@ const CH8_POOL = [
   "answerIndex": 0,
   "explanation": "المواد الأولية (الخام) Raw materials.",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#business",
+   "url": "chapters/chapter-8-lesson.html#business", "page": 167,
    "label": "تصنيف منتجات منظمات الأعمال"
   }
  },
@@ -400,7 +400,7 @@ const CH8_POOL = [
   "answerIndex": 0,
   "explanation": "خدمات الأعمال Business services — منتجات غير ملموسة.",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#business",
+   "url": "chapters/chapter-8-lesson.html#business", "page": 171,
    "label": "تصنيف منتجات منظمات الأعمال"
   }
  },
@@ -411,7 +411,7 @@ const CH8_POOL = [
   "answer": false,
   "explanation": "خطأ — لا تصبح جزءاً من المنتج النهائي، وحياتها أقصر من حياة الإنشاءات.",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#business",
+   "url": "chapters/chapter-8-lesson.html#business", "page": 169,
    "label": "تصنيف منتجات منظمات الأعمال"
   }
  },
@@ -428,7 +428,7 @@ const CH8_POOL = [
   "answerIndex": 0,
   "explanation": "عرض المزيج (التنوع) — مثل 4 خطوط لدى Colgate-Palmolive.",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#mix",
+   "url": "chapters/chapter-8-lesson.html#mix", "page": 172,
    "label": "مزيج المنتجات"
   }
  },
@@ -445,7 +445,7 @@ const CH8_POOL = [
   "answerIndex": 1,
   "explanation": "عمق خط المنتجات.",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#mix",
+   "url": "chapters/chapter-8-lesson.html#mix", "page": 172,
    "label": "مزيج المنتجات"
   }
  },
@@ -462,7 +462,7 @@ const CH8_POOL = [
   "answerIndex": 2,
   "explanation": "المستوى الثالث (تغليف النقل).",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#packaging",
+   "url": "chapters/chapter-8-lesson.html#packaging", "page": 174,
    "label": "التغليف"
   }
  },
@@ -479,7 +479,7 @@ const CH8_POOL = [
   "answerIndex": 0,
   "explanation": "المستوى الأول — على تماس مباشر مع وحدة المنتج.",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#packaging",
+   "url": "chapters/chapter-8-lesson.html#packaging", "page": 174,
    "label": "التغليف"
   }
  },
@@ -490,7 +490,7 @@ const CH8_POOL = [
   "answer": true,
   "explanation": "صح — من الوظائف الترويجية للتغليف.",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#packaging",
+   "url": "chapters/chapter-8-lesson.html#packaging", "page": 175,
    "label": "التغليف"
   }
  },
@@ -501,7 +501,7 @@ const CH8_POOL = [
   "answer": true,
   "explanation": "صح حسب المقرر.",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#brand",
+   "url": "chapters/chapter-8-lesson.html#brand", "page": 177,
    "label": "العلامة التجارية وأهميتها"
   }
  },
@@ -512,7 +512,7 @@ const CH8_POOL = [
   "answer": true,
   "explanation": "صح — من مخاطر العلامة المشتركة.",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#brand-strategies",
+   "url": "chapters/chapter-8-lesson.html#brand-strategies", "page": 180,
    "label": "استراتيجيات العلامة التجارية"
   }
  }

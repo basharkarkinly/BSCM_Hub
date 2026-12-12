@@ -8,7 +8,7 @@ const CH5_POOL = [
   "answer": true,
   "explanation": "صح ✔️ — هاد التعريف القانوني لعقد الشركة.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#concept",
+   "url": "chapters/chapter-5-lesson.html#concept", "page": 128,
    "label": "مفهوم الشركة وعقد الشركة"
   }
  },
@@ -19,7 +19,7 @@ const CH5_POOL = [
   "answer": false,
   "explanation": "خطأ — عقد الشركة <b>لازم يكون مكتوب</b> وما بيصح إثباته أمام المحكمة بغير ذلك.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#formal",
+   "url": "chapters/chapter-5-lesson.html#formal", "page": 135,
    "label": "الأركان الشكلية"
   }
  },
@@ -36,7 +36,7 @@ const CH5_POOL = [
   "answerIndex": 0,
   "explanation": "الجواب: <b>موضوعية عامة + موضوعية خاصة + شكلية</b>.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#concept",
+   "url": "chapters/chapter-5-lesson.html#concept", "page": 128,
    "label": "مفهوم الشركة وعقد الشركة"
   }
  },
@@ -53,7 +53,7 @@ const CH5_POOL = [
   "answerIndex": 0,
   "explanation": "الجواب: <b>الأهلية، الرضى، المحل، السبب</b> (متل أي عقد). التانية = الأركان الخاصة، والتالتة = الشكلية.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#general",
+   "url": "chapters/chapter-5-lesson.html#general", "page": 128,
    "label": "الأركان الموضوعية العامة"
   }
  },
@@ -64,7 +64,7 @@ const CH5_POOL = [
   "answer": true,
   "explanation": "صح ✔️ — وهو من عيوب الرضى مع الغلط والإكراه والاستغلال.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#general",
+   "url": "chapters/chapter-5-lesson.html#general", "page": 129,
    "label": "الأركان الموضوعية العامة"
   }
  },
@@ -81,7 +81,7 @@ const CH5_POOL = [
   "answerIndex": 0,
   "explanation": "الجواب: <b>الغلط</b> (وهم بدون خداع من حدا). التدليس = خديعة <b>مقصودة</b>. الإكراه = ضغط ورهبة. الاستغلال = تفاوت كبير ناشئ عن استغلال المتعاقد.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#general",
+   "url": "chapters/chapter-5-lesson.html#general", "page": 129,
    "label": "الأركان الموضوعية العامة"
   }
  },
@@ -98,7 +98,7 @@ const CH5_POOL = [
   "answerIndex": 3,
   "explanation": "الجواب: <b>جميع ما سبق</b> — والاستغلال كمان.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#general",
+   "url": "chapters/chapter-5-lesson.html#general", "page": 129,
    "label": "الأركان الموضوعية العامة"
   }
  },
@@ -109,7 +109,7 @@ const CH5_POOL = [
   "answer": false,
   "explanation": "خطأ — لازم يكون <b>محل الشركة محدد</b>، ومشروع (مو مخالف للنظام العام)، وممكن (مو مستحيل).",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#general",
+   "url": "chapters/chapter-5-lesson.html#general", "page": 130,
    "label": "الأركان الموضوعية العامة"
   }
  },
@@ -120,7 +120,7 @@ const CH5_POOL = [
   "answer": true,
   "explanation": "صح ✔️",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#qn-5-8",
+   "url": "chapters/chapter-5-lesson.html#qn-5-8", "page": 130,
    "label": "الأركان الموضوعية العامة"
   }
  },
@@ -137,7 +137,7 @@ const CH5_POOL = [
   "answerIndex": 0,
   "explanation": "الجواب: <b>تعدد الشركاء، الحصص، اقتسام الأرباح والخسائر، نية المشاركة</b>.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#special",
+   "url": "chapters/chapter-5-lesson.html#special", "page": 124,
    "label": "الأركان الموضوعية الخاصة"
   }
  },
@@ -154,7 +154,7 @@ const CH5_POOL = [
   "answerIndex": 0,
   "explanation": "الجواب: <b>المحدودة المسؤولية</b> — الاستثناء الوحيد من شرط تعدد الشركاء.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#special",
+   "url": "chapters/chapter-5-lesson.html#special", "page": 131,
    "label": "الأركان الموضوعية الخاصة"
   }
  },
@@ -171,7 +171,7 @@ const CH5_POOL = [
   "answerIndex": 0,
   "explanation": "الجواب: <b>نقدية، عينية، حق شخصي (دين بذمة الغير)، حق فكري (براءة، علامة، رخصة)، عمل</b>.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#special",
+   "url": "chapters/chapter-5-lesson.html#special", "page": 133,
    "label": "الأركان الموضوعية الخاصة"
   }
  },
@@ -182,7 +182,7 @@ const CH5_POOL = [
   "answer": true,
   "explanation": "صح ✔️",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#special",
+   "url": "chapters/chapter-5-lesson.html#special", "page": 132,
    "label": "الأركان الموضوعية الخاصة"
   }
  },
@@ -193,7 +193,7 @@ const CH5_POOL = [
   "answer": false,
   "explanation": "خطأ — حصة العمل لازم تكون <b>عمل فني</b> (خبرة فنية أو علمية)، ما بيجوز العمل الإداري أو التنظيمي.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#special",
+   "url": "chapters/chapter-5-lesson.html#special", "page": 133,
    "label": "الأركان الموضوعية الخاصة"
   }
  },
@@ -204,7 +204,7 @@ const CH5_POOL = [
   "answer": false,
   "explanation": "خطأ — ما بيجوز حرمان شريك من الأرباح أو إعفاؤه من الخسائر، <b>إلا الشريك اللي ما قدم إلا عمله</b> فبيجوز إعفاؤه.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#special",
+   "url": "chapters/chapter-5-lesson.html#special", "page": 134,
    "label": "الأركان الموضوعية الخاصة"
   }
  },
@@ -221,7 +221,7 @@ const CH5_POOL = [
   "answerIndex": 0,
   "explanation": "الجواب: <b>نية المشاركة</b> — هي اللي بتفرّق الشركة عن <b>الشيوع</b> (متل الورثة بالتركة).",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#special",
+   "url": "chapters/chapter-5-lesson.html#special", "page": 134,
    "label": "الأركان الموضوعية الخاصة"
   }
  },
@@ -238,7 +238,7 @@ const CH5_POOL = [
   "answerIndex": 0,
   "explanation": "الجواب: <b>الكتابة والشهر</b>.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#formal",
+   "url": "chapters/chapter-5-lesson.html#formal", "page": 124,
    "label": "الأركان الشكلية"
   }
  },
@@ -249,7 +249,7 @@ const CH5_POOL = [
   "answer": true,
   "explanation": "صح ✔️ — المحاصة شركة مستترة مؤقتة.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#formal",
+   "url": "chapters/chapter-5-lesson.html#formal", "page": 135,
    "label": "الأركان الشكلية"
   }
  },
@@ -266,7 +266,7 @@ const CH5_POOL = [
   "answerIndex": 0,
   "explanation": "الجواب: <b>خلال الـ30 يوم</b> اللي بتلي التأسيس، والشركة ما بتكتسب شخصيتها الاعتبارية إلا بشهرها.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#formal",
+   "url": "chapters/chapter-5-lesson.html#formal", "page": 136,
    "label": "الأركان الشكلية"
   }
  },
@@ -283,7 +283,7 @@ const CH5_POOL = [
   "answerIndex": 0,
   "explanation": "الجواب: <b>طبيعة الأعمال اللي بتزاولها</b> — إلا المساهمة المغفلة والمحدودة المسؤولية، تجارية بشكلها أياً كان موضوعها.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#types",
+   "url": "chapters/chapter-5-lesson.html#types", "page": 139,
    "label": "أنواع الشركات"
   }
  },
@@ -294,7 +294,7 @@ const CH5_POOL = [
   "answer": true,
   "explanation": "صح ✔️",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#types",
+   "url": "chapters/chapter-5-lesson.html#types", "page": 139,
    "label": "أنواع الشركات"
   }
  },
@@ -311,7 +311,7 @@ const CH5_POOL = [
   "answerIndex": 0,
   "explanation": "الجواب: <b>المشتركة</b>.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#types",
+   "url": "chapters/chapter-5-lesson.html#types", "page": 138,
    "label": "أنواع الشركات"
   }
  },
@@ -322,7 +322,7 @@ const CH5_POOL = [
   "answer": true,
   "explanation": "صح ✔️",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#types",
+   "url": "chapters/chapter-5-lesson.html#types", "page": 138,
    "label": "أنواع الشركات"
   }
  },
@@ -339,7 +339,7 @@ const CH5_POOL = [
   "answerIndex": 0,
   "explanation": "الجواب: <b>الشركة الخارجية</b>. (سؤال من أسئلة الفصل بالمقرر)",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#types",
+   "url": "chapters/chapter-5-lesson.html#types", "page": 139,
    "label": "أنواع الشركات"
   }
  },
@@ -356,7 +356,7 @@ const CH5_POOL = [
   "answerIndex": 0,
   "explanation": "الجواب: <b>مساهمة مغفلة</b> عملها مقتصر على تملك حصص وأسهم بشركات تانية أو تأسيسها وإدارتها.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#types",
+   "url": "chapters/chapter-5-lesson.html#types", "page": 139,
    "label": "أنواع الشركات"
   }
  },
@@ -373,7 +373,7 @@ const CH5_POOL = [
   "answerIndex": 0,
   "explanation": "الجواب: <b>المساهمة المملوكة بالكامل للدولة</b> — وما بيجوز طرح أسهمها للتداول إلا بموافقة مجلس الوزراء.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#types",
+   "url": "chapters/chapter-5-lesson.html#types", "page": 138,
    "label": "أنواع الشركات"
   }
  },
@@ -384,7 +384,7 @@ const CH5_POOL = [
   "answer": true,
   "explanation": "صح ✔️",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#types",
+   "url": "chapters/chapter-5-lesson.html#types", "page": 138,
    "label": "أنواع الشركات"
   }
  },
@@ -401,7 +401,7 @@ const CH5_POOL = [
   "answerIndex": 0,
   "explanation": "الجواب: <b>التضامن، التوصية، المحاصة</b>.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#persons",
+   "url": "chapters/chapter-5-lesson.html#persons", "page": 140,
    "label": "شركات الأشخاص وشركات الأموال"
   }
  },
@@ -418,7 +418,7 @@ const CH5_POOL = [
   "answerIndex": 0,
   "explanation": "الجواب: <b>المساهمة المغفلة</b>.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#persons",
+   "url": "chapters/chapter-5-lesson.html#persons", "page": 141,
    "label": "شركات الأشخاص وشركات الأموال"
   }
  },
@@ -435,7 +435,7 @@ const CH5_POOL = [
   "answerIndex": 0,
   "explanation": "الجواب: <b>المحدودة المسؤولية</b>.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#persons",
+   "url": "chapters/chapter-5-lesson.html#persons", "page": 141,
    "label": "شركات الأشخاص وشركات الأموال"
   }
  },
@@ -446,7 +446,7 @@ const CH5_POOL = [
   "answer": true,
   "explanation": "صح ✔️ — بتشبه شركات الأشخاص بإنو ما بيجوز طرح حصصها على الاكتتاب العام، وبتشبه شركات الأموال بمحدودية المسؤولية.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#persons",
+   "url": "chapters/chapter-5-lesson.html#persons", "page": 141,
    "label": "شركات الأشخاص وشركات الأموال"
   }
  },
@@ -457,7 +457,7 @@ const CH5_POOL = [
   "answer": false,
   "explanation": "خطأ — الموصون مسؤولين بقدر حصتهم، <b>ما بيكتسبوا صفة التاجر</b>، وما بيحقلهم يشتركوا بالإدارة.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#persons",
+   "url": "chapters/chapter-5-lesson.html#persons", "page": 140,
    "label": "شركات الأشخاص وشركات الأموال"
   }
  },
@@ -474,7 +474,7 @@ const CH5_POOL = [
   "answerIndex": 0,
   "explanation": "الجواب: <b>كيان مستقل عن الشركاء ومماثل لشخصية الإنسان</b> — بيتمتع بكل الحقوق إلا الملازمة لصفة الإنسان الطبيعية.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#legal",
+   "url": "chapters/chapter-5-lesson.html#legal", "page": 147,
    "label": "الشخصية الاعتبارية للشركة"
   }
  },
@@ -485,7 +485,7 @@ const CH5_POOL = [
   "answer": true,
   "explanation": "صح ✔️",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#legal",
+   "url": "chapters/chapter-5-lesson.html#legal", "page": 135,
    "label": "الشخصية الاعتبارية للشركة"
   }
  },
@@ -502,7 +502,7 @@ const CH5_POOL = [
   "answerIndex": 0,
   "explanation": "الجواب: <b>الشخصية القانونية</b>.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#legal",
+   "url": "chapters/chapter-5-lesson.html#legal", "page": 141,
    "label": "الشخصية الاعتبارية للشركة"
   }
  },
@@ -519,7 +519,7 @@ const CH5_POOL = [
   "answerIndex": 3,
   "explanation": "الجواب: <b>خلال حياتها + طيلة فترة التصفية</b> بالقدر اللازم لمصالح الدائنين.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#legal",
+   "url": "chapters/chapter-5-lesson.html#legal", "page": 143,
    "label": "الشخصية الاعتبارية للشركة"
   }
  },
@@ -530,7 +530,7 @@ const CH5_POOL = [
   "answer": false,
   "explanation": "خطأ — بالتحول الشركة <b>بتحتفظ بنفس شخصيتها الاعتبارية</b> وبكل حقوقها والتزاماتها. اللي بينهي الشخصية هو <b>الاندماج</b>.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#legal",
+   "url": "chapters/chapter-5-lesson.html#legal", "page": 145,
    "label": "الشخصية الاعتبارية للشركة"
   }
  },
@@ -547,7 +547,7 @@ const CH5_POOL = [
   "answerIndex": 2,
   "explanation": "الجواب: <b>تنقضي الشركتان وتزول شخصيتهما</b> — هاد الدمج بطريق <b>المزج</b>. (سؤال من أسئلة الفصل بالمقرر)",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#legal",
+   "url": "chapters/chapter-5-lesson.html#legal", "page": 145,
    "label": "الشخصية الاعتبارية للشركة"
   }
  },
@@ -558,7 +558,7 @@ const CH5_POOL = [
   "answer": true,
   "explanation": "صح ✔️",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#legal",
+   "url": "chapters/chapter-5-lesson.html#legal", "page": 145,
    "label": "الشخصية الاعتبارية للشركة"
   }
  },
@@ -575,7 +575,7 @@ const CH5_POOL = [
   "answerIndex": 0,
   "explanation": "الجواب: <b>شركة توصية</b> (أو العكس). المحدودة ← مساهمة أو تضامن أو توصية، والمساهمة الخاصة ← محدودة.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#legal",
+   "url": "chapters/chapter-5-lesson.html#legal", "page": 144,
    "label": "الشخصية الاعتبارية للشركة"
   }
  },
@@ -586,7 +586,7 @@ const CH5_POOL = [
   "answer": true,
   "explanation": "صح ✔️ — وبتطلع من ملك الشريك، فما إله إلا نصيب بالأرباح وبأموال الشركة بعد التصفية. (سؤال من أسئلة الفصل بالمقرر)",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#patrimony",
+   "url": "chapters/chapter-5-lesson.html#patrimony", "page": 152,
    "label": "الذمة المالية المستقلة ونتائجها"
   }
  },
@@ -597,7 +597,7 @@ const CH5_POOL = [
   "answer": false,
   "explanation": "خطأ — بتنتقل <b>لذمة الشركة</b>.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#patrimony",
+   "url": "chapters/chapter-5-lesson.html#patrimony", "page": 152,
    "label": "الذمة المالية المستقلة ونتائجها"
   }
  },
@@ -608,7 +608,7 @@ const CH5_POOL = [
   "answer": false,
   "explanation": "خطأ — <b>ما بيجوز</b>، لأن دينه مو بذمة الشركة. المقاصة ما بتقع إلا بين شخصين كل واحد دائن ومدين للتاني. (سؤال من أسئلة الفصل بالمقرر)",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#patrimony",
+   "url": "chapters/chapter-5-lesson.html#patrimony", "page": 153,
    "label": "الذمة المالية المستقلة ونتائجها"
   }
  },
@@ -625,7 +625,7 @@ const CH5_POOL = [
   "answerIndex": 0,
   "explanation": "الجواب: <b>ما في مقاصة بالاتجاهين</b> — نتيجة لاستقلال ذمة الشركة.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#patrimony",
+   "url": "chapters/chapter-5-lesson.html#patrimony", "page": 153,
    "label": "الذمة المالية المستقلة ونتائجها"
   }
  },
@@ -642,7 +642,7 @@ const CH5_POOL = [
   "answerIndex": 3,
   "explanation": "الجواب: <b>جميع ما سبق</b>.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#patrimony",
+   "url": "chapters/chapter-5-lesson.html#patrimony", "page": 151,
    "label": "الذمة المالية المستقلة ونتائجها"
   }
  },
@@ -653,7 +653,7 @@ const CH5_POOL = [
   "answer": true,
   "explanation": "صح ✔️ — بسبب مسؤوليتهم الشخصية والتضامنية.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#patrimony",
+   "url": "chapters/chapter-5-lesson.html#patrimony", "page": 153,
    "label": "الذمة المالية المستقلة ونتائجها"
   }
  }

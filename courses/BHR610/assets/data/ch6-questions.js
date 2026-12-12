@@ -8,7 +8,7 @@ const CH6_POOL = [
   "answer": true,
   "explanation": "صحيح.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#leadership-role",
+   "url": "chapters/chapter-6-lesson.html#leadership-role", "page": 229,
    "label": "دور القيادة في فاعلية الفرق"
   }
  },
@@ -19,7 +19,7 @@ const CH6_POOL = [
   "answer": true,
   "explanation": "صحيح.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#coordinator",
+   "url": "chapters/chapter-6-lesson.html#coordinator", "page": 233,
    "label": "تحول دور القائد إلى منسّق"
   }
  },
@@ -30,7 +30,7 @@ const CH6_POOL = [
   "answer": true,
   "explanation": "صحيح.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#acceptance",
+   "url": "chapters/chapter-6-lesson.html#acceptance", "page": 255,
    "label": "مرحلة القبول"
   }
  },
@@ -41,7 +41,7 @@ const CH6_POOL = [
   "answer": false,
   "explanation": "خطأ: يجب مناقشة التقييم مع الموظف، ولا يُرسل للإدارة دون مناقشته.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#evaluation-rules",
+   "url": "chapters/chapter-6-lesson.html#evaluation-rules", "page": 243,
    "label": "قواعد التقييم"
   }
  },
@@ -52,7 +52,7 @@ const CH6_POOL = [
   "answer": true,
   "explanation": "صحيح.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#positive-environment",
+   "url": "chapters/chapter-6-lesson.html#positive-environment", "page": 249,
    "label": "بيئة العمل الإيجابية"
   }
  },
@@ -63,7 +63,7 @@ const CH6_POOL = [
   "answer": false,
   "explanation": "خطأ: هي مسؤولية الجميع.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#positive-environment",
+   "url": "chapters/chapter-6-lesson.html#positive-environment", "page": 249,
    "label": "بيئة العمل الإيجابية"
   }
  },
@@ -74,7 +74,7 @@ const CH6_POOL = [
   "answer": false,
   "explanation": "خطأ: الخطأ أن يعمل كمشرف تقليدي.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#leader-mistakes",
+   "url": "chapters/chapter-6-lesson.html#leader-mistakes", "page": 248,
    "label": "الأخطاء الرئيسية في قيادة الفريق"
   }
  },
@@ -85,7 +85,7 @@ const CH6_POOL = [
   "answer": false,
   "explanation": "خطأ: الخطأ هو التعامل معهم كأفراد منفصلين.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#leader-mistakes",
+   "url": "chapters/chapter-6-lesson.html#leader-mistakes", "page": 248,
    "label": "الأخطاء الرئيسية في قيادة الفريق"
   }
  },
@@ -102,7 +102,7 @@ const CH6_POOL = [
   "answerIndex": 1,
   "explanation": "يوجد تقاطع بين قيادة الفريق وقيادة الأفراد.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#leadership-role",
+   "url": "chapters/chapter-6-lesson.html#leadership-role", "page": 229,
    "label": "دور القيادة في فاعلية الفرق"
   }
  },
@@ -119,7 +119,7 @@ const CH6_POOL = [
   "answerIndex": 3,
   "explanation": "حسب مفتاح المقرر (ص266): «كل ما سبق صحيح» — من أغراض التقييم تحديد البنود ذات الأهمية القصوى، ويُفضّل أن يكون بذاكرة المدير المباشر أداء الموظف بالسنوات السابقة، ويُناقش الرئيس المباشر نتائج التقييم مع الموظف.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#evaluation",
+   "url": "chapters/chapter-6-lesson.html#evaluation", "page": 242,
    "label": "تقييم أداء الأعضاء"
   }
  },
@@ -136,7 +136,7 @@ const CH6_POOL = [
   "answerIndex": 0,
   "explanation": "الخطأ الأول يُصحَّح إلى «مشرف تقليدي»، والثاني إلى «كأفراد منفصلين».",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#leader-mistakes",
+   "url": "chapters/chapter-6-lesson.html#leader-mistakes", "page": 248,
    "label": "الأخطاء الرئيسية في قيادة الفريق"
   }
  },
@@ -153,7 +153,7 @@ const CH6_POOL = [
   "answerIndex": 2,
   "explanation": "الدعم يشمل التشجيع حتى عند الاختلاف.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#leader-behaviors",
+   "url": "chapters/chapter-6-lesson.html#leader-behaviors", "page": 230,
    "label": "سلوكيات القيادة السبعة"
   }
  },
@@ -170,7 +170,7 @@ const CH6_POOL = [
   "answerIndex": 1,
   "explanation": "الثانية مرحلة دخول الفريق، والثالثة مرحلة القبول.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#expectations",
+   "url": "chapters/chapter-6-lesson.html#expectations", "page": 255,
    "label": "مرحلة التوقعات"
   }
  },
@@ -181,7 +181,7 @@ const CH6_POOL = [
   "answer": true,
   "explanation": "صحيح.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#leadership-role",
+   "url": "chapters/chapter-6-lesson.html#leadership-role", "page": 230,
    "label": "دور القيادة في فاعلية الفرق"
   }
  },
@@ -192,7 +192,7 @@ const CH6_POOL = [
   "answer": false,
   "explanation": "خطأ: لا تثق به إذا لم تتطابق أقواله مع أفعاله.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#leadership-role",
+   "url": "chapters/chapter-6-lesson.html#leadership-role", "page": 230,
    "label": "دور القيادة في فاعلية الفرق"
   }
  },
@@ -203,7 +203,7 @@ const CH6_POOL = [
   "answer": true,
   "explanation": "صحيح.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#leader-behaviors",
+   "url": "chapters/chapter-6-lesson.html#leader-behaviors", "page": 230,
    "label": "سلوكيات القيادة السبعة"
   }
  },
@@ -214,7 +214,7 @@ const CH6_POOL = [
   "answer": true,
   "explanation": "صحيح.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#leader-behaviors",
+   "url": "chapters/chapter-6-lesson.html#leader-behaviors", "page": 231,
    "label": "سلوكيات القيادة السبعة"
   }
  },
@@ -225,7 +225,7 @@ const CH6_POOL = [
   "answer": true,
   "explanation": "صحيح.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#destructive-roles",
+   "url": "chapters/chapter-6-lesson.html#destructive-roles", "page": 232,
    "label": "الأدوار المدمّرة"
   }
  },
@@ -236,7 +236,7 @@ const CH6_POOL = [
   "answer": false,
   "explanation": "خطأ: المسيطر يركّز على أولوياته الشخصية وقليل الاهتمام بأهداف المجموعة.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#destructive-roles",
+   "url": "chapters/chapter-6-lesson.html#destructive-roles", "page": 232,
    "label": "الأدوار المدمّرة"
   }
  },
@@ -247,7 +247,7 @@ const CH6_POOL = [
   "answer": true,
   "explanation": "صحيح.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#coordinator",
+   "url": "chapters/chapter-6-lesson.html#coordinator", "page": 234,
    "label": "تحول دور القائد إلى منسّق"
   }
  },
@@ -258,7 +258,7 @@ const CH6_POOL = [
   "answer": false,
   "explanation": "خطأ: مخرجات الفريق ليست دائماً ملموسة أو موضوعية.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#effectiveness-dimensions",
+   "url": "chapters/chapter-6-lesson.html#effectiveness-dimensions", "page": 235,
    "label": "أبعاد فاعلية الفريق"
   }
  },
@@ -269,7 +269,7 @@ const CH6_POOL = [
   "answer": true,
   "explanation": "صحيح.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#effectiveness-dimensions",
+   "url": "chapters/chapter-6-lesson.html#effectiveness-dimensions", "page": 236,
    "label": "أبعاد فاعلية الفريق"
   }
  },
@@ -280,7 +280,7 @@ const CH6_POOL = [
   "answer": true,
   "explanation": "صحيح.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#evaluation-rules",
+   "url": "chapters/chapter-6-lesson.html#evaluation-rules", "page": 243,
    "label": "قواعد التقييم"
   }
  },
@@ -291,7 +291,7 @@ const CH6_POOL = [
   "answer": true,
   "explanation": "صحيح.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#evaluation",
+   "url": "chapters/chapter-6-lesson.html#evaluation", "page": 240,
    "label": "تقييم أداء الأعضاء"
   }
  },
@@ -302,7 +302,7 @@ const CH6_POOL = [
   "answer": false,
   "explanation": "خطأ: الخلاف المثمر خلاف الأفكار، ويُفصل بين العملي والشخصي.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#leader-mistakes",
+   "url": "chapters/chapter-6-lesson.html#leader-mistakes", "page": 249,
    "label": "الأخطاء الرئيسية في قيادة الفريق"
   }
  },
@@ -313,7 +313,7 @@ const CH6_POOL = [
   "answer": true,
   "explanation": "صحيح.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#leader-mistakes",
+   "url": "chapters/chapter-6-lesson.html#leader-mistakes", "page": 248,
    "label": "الأخطاء الرئيسية في قيادة الفريق"
   }
  },
@@ -324,7 +324,7 @@ const CH6_POOL = [
   "answer": true,
   "explanation": "صحيح.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#env-factors",
+   "url": "chapters/chapter-6-lesson.html#env-factors", "page": 250,
    "label": "عوامل بيئة العمل الإيجابية"
   }
  },
@@ -335,7 +335,7 @@ const CH6_POOL = [
   "answer": false,
   "explanation": "خطأ: التركيز على نوعية الأفكار لا عددها.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#env-factors",
+   "url": "chapters/chapter-6-lesson.html#env-factors", "page": 252,
    "label": "عوامل بيئة العمل الإيجابية"
   }
  },
@@ -346,7 +346,7 @@ const CH6_POOL = [
   "answer": true,
   "explanation": "صحيح.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#team-charter",
+   "url": "chapters/chapter-6-lesson.html#team-charter", "page": 253,
    "label": "ميثاق الفريق"
   }
  },
@@ -357,7 +357,7 @@ const CH6_POOL = [
   "answer": false,
   "explanation": "خطأ: تحدث قبل دخوله.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#expectations",
+   "url": "chapters/chapter-6-lesson.html#expectations", "page": 255,
    "label": "مرحلة التوقعات"
   }
  },
@@ -374,7 +374,7 @@ const CH6_POOL = [
   "answerIndex": 1,
   "explanation": "السيطرة هي التحكم، والرفض هو التعبير بقسوة، والتحليل هو الوصف.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#destructive-roles",
+   "url": "chapters/chapter-6-lesson.html#destructive-roles", "page": 232,
    "label": "الأدوار المدمّرة"
   }
  },
@@ -391,7 +391,7 @@ const CH6_POOL = [
   "answerIndex": 0,
   "explanation": "الرفض يقتل ما هو صحيح في الفكرة.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#destructive-roles",
+   "url": "chapters/chapter-6-lesson.html#destructive-roles", "page": 232,
    "label": "الأدوار المدمّرة"
   }
  },
@@ -408,7 +408,7 @@ const CH6_POOL = [
   "answerIndex": 2,
   "explanation": "أحد سلوكيات القيادة السبعة.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#leader-behaviors",
+   "url": "chapters/chapter-6-lesson.html#leader-behaviors", "page": 231,
    "label": "سلوكيات القيادة السبعة"
   }
  },
@@ -425,7 +425,7 @@ const CH6_POOL = [
   "answerIndex": 1,
   "explanation": "إضافة إلى إمكانية الدخول بعضوية فرق أخرى بنفس الأعضاء.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#effectiveness-dimensions",
+   "url": "chapters/chapter-6-lesson.html#effectiveness-dimensions", "page": 236,
    "label": "أبعاد فاعلية الفريق"
   }
  },
@@ -442,7 +442,7 @@ const CH6_POOL = [
   "answerIndex": 1,
   "explanation": "من طرق المحافظة على روح الفريق.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#evaluation",
+   "url": "chapters/chapter-6-lesson.html#evaluation", "page": 240,
    "label": "تقييم أداء الأعضاء"
   }
  },
@@ -453,7 +453,7 @@ const CH6_POOL = [
   "answer": false,
   "explanation": "خطأ: الرفض من الأدوار المدمّرة.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#destructive-roles",
+   "url": "chapters/chapter-6-lesson.html#destructive-roles", "page": 232,
    "label": "الأدوار المدمّرة"
   }
  },
@@ -464,7 +464,7 @@ const CH6_POOL = [
   "answer": false,
   "explanation": "خطأ: أكثر المجموعات فاعلية بين خمسة وتسعة أعضاء.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#coordinator",
+   "url": "chapters/chapter-6-lesson.html#coordinator", "page": 233,
    "label": "القائد كمنسّق"
   }
  },
@@ -475,7 +475,7 @@ const CH6_POOL = [
   "answer": false,
   "explanation": "خطأ: لا يجب ذلك؛ يقيّم نفسه ويناقش مع رئيسه.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#evaluation-rules",
+   "url": "chapters/chapter-6-lesson.html#evaluation-rules", "page": 243,
    "label": "قواعد التقييم"
   }
  },
@@ -486,7 +486,7 @@ const CH6_POOL = [
   "answer": false,
   "explanation": "خطأ: هذه مرحلة التوقعات. مرحلة دخول الفريق يبدأ فيها العضو أنشطته اليومية.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#entry",
+   "url": "chapters/chapter-6-lesson.html#entry", "page": 255,
    "label": "مرحلة دخول الفريق"
   }
  }

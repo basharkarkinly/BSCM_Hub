@@ -8,7 +8,7 @@ const CH1_POOL = [
   "answer": false,
   "explanation": "خطأ: مهاراتهم متكاملة وليست متساوية.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#team",
+   "url": "chapters/chapter-1-lesson.html#team", "page": 16,
    "label": "الفريق"
   }
  },
@@ -19,7 +19,7 @@ const CH1_POOL = [
   "answer": true,
   "explanation": "صحيح: نظرية النشاطات.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#formation-theories",
+   "url": "chapters/chapter-1-lesson.html#formation-theories", "page": 19,
    "label": "نظريات تكوّن الجماعة"
   }
  },
@@ -30,7 +30,7 @@ const CH1_POOL = [
   "answer": false,
   "explanation": "خطأ: خمس أفكار: التقدير والتحفيز والصلة وقياس الأداء والعلاقات بين الأشخاص.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#five-ideas",
+   "url": "chapters/chapter-1-lesson.html#five-ideas", "page": 30,
    "label": "خمس أفكار لبناء فريق متماسك"
   }
  },
@@ -41,7 +41,7 @@ const CH1_POOL = [
   "answer": true,
   "explanation": "صحيح.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#importance",
+   "url": "chapters/chapter-1-lesson.html#importance", "page": 39,
    "label": "أهمية فريق العمل"
   }
  },
@@ -52,7 +52,7 @@ const CH1_POOL = [
   "answer": false,
   "explanation": "خطأ: بمصطلحات «هم» و«نحن».",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#social-identification",
+   "url": "chapters/chapter-1-lesson.html#social-identification", "page": 42,
    "label": "التعريف الاجتماعي"
   }
  },
@@ -63,7 +63,7 @@ const CH1_POOL = [
   "answer": true,
   "explanation": "صحيح: التوازن بين تقدير الفرد والفريق.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#appreciation",
+   "url": "chapters/chapter-1-lesson.html#appreciation", "page": 31,
    "label": "التقدير"
   }
  },
@@ -74,7 +74,7 @@ const CH1_POOL = [
   "answer": true,
   "explanation": "صحيح: الإنتاجية عالية مع التماسك العالي وتأييد الإدارة.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#productivity-norms",
+   "url": "chapters/chapter-1-lesson.html#productivity-norms", "page": 25,
    "label": "معايير الإنتاجية"
   }
  },
@@ -85,7 +85,7 @@ const CH1_POOL = [
   "answer": false,
   "explanation": "خطأ: لا يمكن؛ الفريق له خصائص إضافية (مهارات متكاملة، هدف مشترك، تمكين).",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#team",
+   "url": "chapters/chapter-1-lesson.html#team", "page": 16,
    "label": "الفريق"
   }
  },
@@ -96,7 +96,7 @@ const CH1_POOL = [
   "answer": true,
   "explanation": "صحيح.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#social-exchange",
+   "url": "chapters/chapter-1-lesson.html#social-exchange", "page": 20,
    "label": "نظرية التبادل الاجتماعي"
   }
  },
@@ -107,7 +107,7 @@ const CH1_POOL = [
   "answer": true,
   "explanation": "صحيح: من أفكار «الصلة»، ويجب إعلان الهدف من البداية.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#relevance",
+   "url": "chapters/chapter-1-lesson.html#relevance", "page": 33,
    "label": "الصلة (مشاركة الهدف)"
   }
  },
@@ -118,7 +118,7 @@ const CH1_POOL = [
   "answer": false,
   "explanation": "خطأ: هو الدور المتوقع. المدرك هو ما يفهمه العاملون أنه يجب أن يؤدوه.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#roles",
+   "url": "chapters/chapter-1-lesson.html#roles", "page": 27,
    "label": "الأدوار"
   }
  },
@@ -129,7 +129,7 @@ const CH1_POOL = [
   "answer": false,
   "explanation": "خطأ: تظهر في السلوك وليس في الكلمات.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#social-representations",
+   "url": "chapters/chapter-1-lesson.html#social-representations", "page": 44,
    "label": "التمثيلات الاجتماعية"
   }
  },
@@ -146,7 +146,7 @@ const CH1_POOL = [
   "answerIndex": 3,
   "explanation": "كلها أنواع أداء يمكن قياسها، إضافة لمساهمة الفرد وسلوك الفرد وسلوك المجموعة.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#performance",
+   "url": "chapters/chapter-1-lesson.html#performance", "page": 36,
    "label": "قياس الأداء"
   }
  },
@@ -163,7 +163,7 @@ const CH1_POOL = [
   "answerIndex": 1,
   "explanation": "معايير الإنتاجية، إضافة للملابس والمناداة ومرونة الوقت.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#productivity-norms",
+   "url": "chapters/chapter-1-lesson.html#productivity-norms", "page": 25,
    "label": "معايير الإنتاجية"
   }
  },
@@ -180,7 +180,7 @@ const CH1_POOL = [
   "answerIndex": 3,
   "explanation": "حسب جدول الفرق بين المجموعات وفرق العمل بالمقرر: بالفريق «تتخذ القرارات بناءً على رأي أعضاء الفريق»، أما اتخاذ القرار من الرئيس بمفرده فهو أسلوب مجموعات العمل التقليدية.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#team-vs-group",
+   "url": "chapters/chapter-1-lesson.html#team-vs-group", "page": 21,
    "label": "الفرق بين الفريق والمجموعة"
   }
  },
@@ -197,7 +197,7 @@ const CH1_POOL = [
   "answerIndex": 3,
   "explanation": "التقارب المكاني، النشاطات (هومانز)، التبادل الاجتماعي، والتوازن.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#formation-theories",
+   "url": "chapters/chapter-1-lesson.html#formation-theories", "page": 20,
    "label": "نظريات تكوّن الجماعة"
   }
  },
@@ -214,7 +214,7 @@ const CH1_POOL = [
   "answerIndex": 2,
   "explanation": "نظرية التبادل الاجتماعي.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#social-exchange",
+   "url": "chapters/chapter-1-lesson.html#social-exchange", "page": 20,
    "label": "نظرية التبادل الاجتماعي"
   }
  },
@@ -231,7 +231,7 @@ const CH1_POOL = [
   "answerIndex": 3,
   "explanation": "بمجموعات العمل التقليدية تعدّها المنظمة، أما بالفريق فيعدّها الأعضاء.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#team-vs-group",
+   "url": "chapters/chapter-1-lesson.html#team-vs-group", "page": 21,
    "label": "الفرق بين الفريق والمجموعة"
   }
  },
@@ -248,7 +248,7 @@ const CH1_POOL = [
   "answerIndex": 1,
   "explanation": "من القائد للفريق ومن الفريق للقائد وبين الأعضاء.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#team-vs-group",
+   "url": "chapters/chapter-1-lesson.html#team-vs-group", "page": 21,
    "label": "الفرق بين الفريق والمجموعة"
   }
  },
@@ -265,7 +265,7 @@ const CH1_POOL = [
   "answerIndex": 1,
   "explanation": "غموض الدور: عدم وضوح المهام والواجبات والاختصاصات والسلطات. أما تعارض الدور فهو الصراع بين ما يشعر الفرد أنه يجب أن يؤديه وطريقة العمل الفعلية.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#role-ambiguity",
+   "url": "chapters/chapter-1-lesson.html#role-ambiguity", "page": 27,
    "label": "غموض الدور وتعارضه"
   }
  },
@@ -282,7 +282,7 @@ const CH1_POOL = [
   "answerIndex": 0,
   "explanation": "هما السببان الرئيسيان لتكوّن الجماعات.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#formation-reasons",
+   "url": "chapters/chapter-1-lesson.html#formation-reasons", "page": 18,
    "label": "أسباب تكوّن الجماعات"
   }
  },
@@ -293,7 +293,7 @@ const CH1_POOL = [
   "answer": true,
   "explanation": "صحيح.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#group",
+   "url": "chapters/chapter-1-lesson.html#group", "page": 17,
    "label": "الجماعة"
   }
  },
@@ -304,7 +304,7 @@ const CH1_POOL = [
   "answer": true,
   "explanation": "صحيح.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#norms",
+   "url": "chapters/chapter-1-lesson.html#norms", "page": 18,
    "label": "معايير الجماعة"
   }
  },
@@ -315,7 +315,7 @@ const CH1_POOL = [
   "answer": true,
   "explanation": "صحيح.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#balance",
+   "url": "chapters/chapter-1-lesson.html#balance", "page": 20,
    "label": "نظرية التوازن"
   }
  },
@@ -326,7 +326,7 @@ const CH1_POOL = [
   "answer": false,
   "explanation": "خطأ: الجماعات صغيرة الحجم أقوى تأثيراً.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#cohesion",
+   "url": "chapters/chapter-1-lesson.html#cohesion", "page": 24,
    "label": "تماسك الجماعة"
   }
  },
@@ -337,7 +337,7 @@ const CH1_POOL = [
   "answer": true,
   "explanation": "صحيح: مثل المخاطر المهنية أو عدم عدالة ظروف العمل أو ظهور رئيس جديد.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#cohesion",
+   "url": "chapters/chapter-1-lesson.html#cohesion", "page": 24,
    "label": "تماسك الجماعة"
   }
  },
@@ -348,7 +348,7 @@ const CH1_POOL = [
   "answer": true,
   "explanation": "صحيح.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#productivity-norms",
+   "url": "chapters/chapter-1-lesson.html#productivity-norms", "page": 25,
    "label": "معايير الإنتاجية"
   }
  },
@@ -359,7 +359,7 @@ const CH1_POOL = [
   "answer": true,
   "explanation": "صحيح.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#role-ambiguity",
+   "url": "chapters/chapter-1-lesson.html#role-ambiguity", "page": 28,
    "label": "غموض الدور وتعارضه"
   }
  },
@@ -370,7 +370,7 @@ const CH1_POOL = [
   "answer": true,
   "explanation": "صحيح.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#cohesion-negative",
+   "url": "chapters/chapter-1-lesson.html#cohesion-negative", "page": 29,
    "label": "نتائج سلبية لتماسك الجماعة"
   }
  },
@@ -381,7 +381,7 @@ const CH1_POOL = [
   "answer": false,
   "explanation": "خطأ: هذه مجموعات العمل التقليدية. القائد بالفريق يسهّل العمل.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#team-vs-group",
+   "url": "chapters/chapter-1-lesson.html#team-vs-group", "page": 21,
    "label": "الفرق بين الفريق والمجموعة"
   }
  },
@@ -392,7 +392,7 @@ const CH1_POOL = [
   "answer": true,
   "explanation": "صحيح.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#relevance",
+   "url": "chapters/chapter-1-lesson.html#relevance", "page": 33,
    "label": "الصلة (مشاركة الهدف)"
   }
  },
@@ -403,7 +403,7 @@ const CH1_POOL = [
   "answer": true,
   "explanation": "صحيح، أما الصراعات الشخصية فهي هدامة.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#relations",
+   "url": "chapters/chapter-1-lesson.html#relations", "page": 38,
    "label": "العلاقات بين الأشخاص"
   }
  },
@@ -414,7 +414,7 @@ const CH1_POOL = [
   "answer": false,
   "explanation": "خطأ: هذه النظرية Y. مديرو X يعتبرونهم كسالى.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#theory-xy",
+   "url": "chapters/chapter-1-lesson.html#theory-xy", "page": 46,
    "label": "النظرية X والنظرية Y"
   }
  },
@@ -425,7 +425,7 @@ const CH1_POOL = [
   "answer": true,
   "explanation": "صحيح.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#psychology",
+   "url": "chapters/chapter-1-lesson.html#psychology", "page": 45,
    "label": "الأبعاد النفسية لعمل الفرق"
   }
  },
@@ -436,7 +436,7 @@ const CH1_POOL = [
   "answer": false,
   "explanation": "خطأ: الخلاف ليس حتمياً ويعتمد على كيفية إدارة الفرق.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#social-identification",
+   "url": "chapters/chapter-1-lesson.html#social-identification", "page": 43,
    "label": "التعريف الاجتماعي"
   }
  },
@@ -453,7 +453,7 @@ const CH1_POOL = [
   "answerIndex": 1,
   "explanation": "المتوقع من الوصف الوظيفي، والمدرك ما يفهمه العاملون، والمعمول به هو الفعلي.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#roles",
+   "url": "chapters/chapter-1-lesson.html#roles", "page": 27,
    "label": "الأدوار"
   }
  },
@@ -470,7 +470,7 @@ const CH1_POOL = [
   "answerIndex": 0,
   "explanation": "التقدير والتحفيز والصلة وقياس الأداء والعلاقات بين الأشخاص.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#five-ideas",
+   "url": "chapters/chapter-1-lesson.html#five-ideas", "page": 30,
    "label": "خمس أفكار لبناء فريق متماسك"
   }
  },
@@ -487,7 +487,7 @@ const CH1_POOL = [
   "answerIndex": 0,
   "explanation": "التعريف الاجتماعي ينبع من التصنيف ومن الحاجة لاحترام ذاتي إيجابي.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#social-identification",
+   "url": "chapters/chapter-1-lesson.html#social-identification", "page": 43,
    "label": "التعريف الاجتماعي"
   }
  },
@@ -504,7 +504,7 @@ const CH1_POOL = [
   "answerIndex": 0,
   "explanation": "الرابط (الشخص الراعي).",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#relevance",
+   "url": "chapters/chapter-1-lesson.html#relevance", "page": 34,
    "label": "الصلة (مشاركة الهدف)"
   }
  },
@@ -515,7 +515,7 @@ const CH1_POOL = [
   "answer": false,
   "explanation": "خطأ: هذه صفات مجموعات العمل التقليدية. في الفريق يضع الأعضاء الأهداف ويسهّل القائد العمل.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#team-vs-group",
+   "url": "chapters/chapter-1-lesson.html#team-vs-group", "page": 21,
    "label": "الفرق بين الفريق والمجموعة"
   }
  },
@@ -526,7 +526,7 @@ const CH1_POOL = [
   "answer": false,
   "explanation": "خطأ: هذا الدور المتوقع. المعمول به هو المهام الفعلية التي يؤديها الفرد.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#roles",
+   "url": "chapters/chapter-1-lesson.html#roles", "page": 27,
    "label": "الأدوار"
   }
  },
@@ -537,7 +537,7 @@ const CH1_POOL = [
   "answer": false,
   "explanation": "خطأ: بجميع الاتجاهات.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#team-vs-group",
+   "url": "chapters/chapter-1-lesson.html#team-vs-group", "page": 21,
    "label": "الفرق بين الفريق والمجموعة"
   }
  },
@@ -548,7 +548,7 @@ const CH1_POOL = [
   "answer": false,
   "explanation": "خطأ: تظهر بالسلوك وليس بالكلمات.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#social-representations",
+   "url": "chapters/chapter-1-lesson.html#social-representations", "page": 44,
    "label": "التمثيلات الاجتماعية"
   }
  },
@@ -559,7 +559,7 @@ const CH1_POOL = [
   "answer": true,
   "explanation": "صحيح: حسب المقرر يفيد صاحب العمل والعاملين بزيادة الجودة والمرونة والتنسيق، وتقليل الغياب، وتحسين اتجاهات العاملين بالمنظمة.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#importance",
+   "url": "chapters/chapter-1-lesson.html#importance", "page": 40,
    "label": "أهمية فريق العمل"
   }
  }

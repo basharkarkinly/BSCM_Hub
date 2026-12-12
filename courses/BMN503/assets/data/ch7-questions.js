@@ -272,7 +272,7 @@ const CH7_POOL = [
   ],
   "answerIndex": 3,
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#size", "page": 133,
+   "url": "chapters/chapter-7-lesson.html#size",
    "label": "الفصل 7"
   }
  },

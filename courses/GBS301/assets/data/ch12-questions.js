@@ -358,7 +358,7 @@ const CH12_POOL = [
   "answerIndex": 0,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#svu-quality", "page": 230,
+   "url": "chapters/chapter-12-lesson.html#svu-quality",
    "label": "مرتكزات الجودة بالجامعة الافتراضية"
   }
  },
@@ -397,7 +397,7 @@ const CH12_POOL = [
   "answer": false,
   "explanation": "<b>ما بيأثّر</b> طالما التسجيل متاح.",
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#set", "page": 225,
+   "url": "chapters/chapter-12-lesson.html#set",
    "label": "شروط الجودة واستبيان SET"
   }
  },

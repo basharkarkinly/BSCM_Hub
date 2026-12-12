@@ -906,7 +906,7 @@ const CH4_POOL = [
   ],
   "answerIndex": 0,
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#classified", "page": 282,
+   "url": "chapters/chapter-4-lesson.html#classified",
    "label": "الميزانية المبوّبة"
   }
  },

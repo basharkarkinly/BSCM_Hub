@@ -314,7 +314,7 @@ const CH3_POOL = [
   ],
   "answerIndex": 3,
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#structure-dims", "page": 56,
+   "url": "chapters/chapter-3-lesson.html#structure-dims",
    "label": "الفصل 3"
   }
  },

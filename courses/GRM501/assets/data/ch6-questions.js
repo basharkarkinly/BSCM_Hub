@@ -186,7 +186,7 @@ const CH6_POOL = [
   "answer": true,
   "explanation": "صحيح.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#phone", "page": 120,
+   "url": "chapters/chapter-6-lesson.html#phone",
    "label": "الاستقصاء بالتلفون"
   }
  },

@@ -247,7 +247,7 @@ const CH1_POOL = [
   "answerIndex": 1,
   "explanation": "الندرة وقلة القراءة من مساوئ السيرة الوظيفية، لا من مزايا الإلكترونية.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#types", "page": 17,
+   "url": "chapters/chapter-1-lesson.html#types",
    "label": "أنواع السيرة الذاتية"
   }
  },

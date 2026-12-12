@@ -111,7 +111,7 @@ const CH8_POOL = [
   ],
   "answerIndex": 3,
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#coordination", "page": 154,
+   "url": "chapters/chapter-8-lesson.html#coordination",
    "label": "الفصل 8"
   }
  },
@@ -236,7 +236,7 @@ const CH8_POOL = [
   "explanation": "القمة الاستراتيجية تضع الاستراتيجيات وتدير البيئة، بينما الهيكل الفني (محللون ومهندسون) يصمم العمل ويضع معايير — وظيفتان مختلفتان (الفصلين 8 و10).",
   "answer": false,
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#parts", "page": 155,
+   "url": "chapters/chapter-8-lesson.html#parts",
    "label": "الفصل 8"
   }
  },
@@ -247,7 +247,7 @@ const CH8_POOL = [
   "explanation": "مصادر القوة والنفوذ تخص كيف يكتسب الأفراد تأثيرًا (مركز وظيفي، موارد، علاقات)، بينما الأجزاء الأساسية تخص البنية الوظيفية للمنظمة (قمة استراتيجية، خط وسط، إلخ) — مفهومان مختلفان.",
   "answer": false,
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#parts", "page": 155,
+   "url": "chapters/chapter-8-lesson.html#parts",
    "label": "الفصل 8"
   }
  },

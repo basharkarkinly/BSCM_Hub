@@ -7,7 +7,7 @@ const CH7_POOL = [
   "answer": false,
   "explanation": "المسح = الاستبيان + جمع الردود وتحليلها.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#concept", "page": 134,
+   "url": "chapters/chapter-7-lesson.html#concept",
    "label": "مفهوم الاستبيان والمسح الاستبياني"
   }
  },
@@ -40,7 +40,7 @@ const CH7_POOL = [
   "answer": true,
   "explanation": "أحادي الإجابة.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#closed", "page": 115,
+   "url": "chapters/chapter-7-lesson.html#closed",
    "label": "الأسئلة المغلقة ومقياس ليكرت"
   }
  },
@@ -62,7 +62,7 @@ const CH7_POOL = [
   "answer": false,
   "explanation": "تجنّب الطويل: 5–20 دقيقة كحد أعظمي.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#rules", "page": 115,
+   "url": "chapters/chapter-7-lesson.html#rules",
    "label": "قواعد ونصائح تصميم الاستبيان"
   }
  },
@@ -108,7 +108,7 @@ const CH7_POOL = [
   "answer": true,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#concept", "page": 134,
+   "url": "chapters/chapter-7-lesson.html#concept",
    "label": "مفهوم الاستبيان والمسح الاستبياني"
   }
  },
@@ -136,7 +136,7 @@ const CH7_POOL = [
   "answerIndex": 0,
   "explanation": "ويسمى الدراسة الاستقصائية.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#concept", "page": 134,
+   "url": "chapters/chapter-7-lesson.html#concept",
    "label": "مفهوم الاستبيان والمسح الاستبياني"
   }
  },
@@ -153,7 +153,7 @@ const CH7_POOL = [
   "answerIndex": 0,
   "explanation": "والأوراق بتنحط بصناديق مخصّصة.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#tools", "page": 134,
+   "url": "chapters/chapter-7-lesson.html#tools",
    "label": "أدوات المسح الاستبياني"
   }
  },
@@ -175,7 +175,7 @@ const CH7_POOL = [
   "answer": true,
   "explanation": "وبتختصر الوقت.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#closed", "page": 115,
+   "url": "chapters/chapter-7-lesson.html#closed",
    "label": "الأسئلة المغلقة ومقياس ليكرت"
   }
  },
@@ -192,7 +192,7 @@ const CH7_POOL = [
   "answerIndex": 0,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#closed", "page": 115,
+   "url": "chapters/chapter-7-lesson.html#closed",
    "label": "الأسئلة المغلقة ومقياس ليكرت"
   }
  },
@@ -271,7 +271,7 @@ const CH7_POOL = [
   "answer": true,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#open-mixed", "page": 136,
+   "url": "chapters/chapter-7-lesson.html#open-mixed",
    "label": "المفتوحة والمزدوجة والمصورة"
   }
  },
@@ -282,7 +282,7 @@ const CH7_POOL = [
   "answer": false,
   "explanation": "بيتطلّب وقت وجهد كبير للتبويب والتصنيف.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#open-mixed", "page": 136,
+   "url": "chapters/chapter-7-lesson.html#open-mixed",
    "label": "المفتوحة والمزدوجة والمصورة"
   }
  },
@@ -299,7 +299,7 @@ const CH7_POOL = [
   "answerIndex": 0,
   "explanation": "بس ممكن ياخد وقت وجهد إضافي مقارنة بالمغلق.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#open-mixed", "page": 136,
+   "url": "chapters/chapter-7-lesson.html#open-mixed",
    "label": "المفتوحة والمزدوجة والمصورة"
   }
  },
@@ -333,7 +333,7 @@ const CH7_POOL = [
   "answerIndex": 0,
   "explanation": "أسئلة على شكل صور وأشكال.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#open-mixed", "page": 136,
+   "url": "chapters/chapter-7-lesson.html#open-mixed",
    "label": "المفتوحة والمزدوجة والمصورة"
   }
  },
@@ -395,7 +395,7 @@ const CH7_POOL = [
   "answerIndex": 0,
   "explanation": "لأنو المجيب بيقدر يستفسر.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#rules", "page": 115,
+   "url": "chapters/chapter-7-lesson.html#rules",
    "label": "قواعد ونصائح تصميم الاستبيان"
   }
  },
@@ -412,7 +412,7 @@ const CH7_POOL = [
   "answerIndex": 0,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#rules", "page": 115,
+   "url": "chapters/chapter-7-lesson.html#rules",
    "label": "قواعد ونصائح تصميم الاستبيان"
   }
  },
@@ -429,7 +429,7 @@ const CH7_POOL = [
   "answerIndex": 0,
   "explanation": "كحد أعظمي.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#rules", "page": 115,
+   "url": "chapters/chapter-7-lesson.html#rules",
    "label": "قواعد ونصائح تصميم الاستبيان"
   }
  },
@@ -451,7 +451,7 @@ const CH7_POOL = [
   "answer": true,
   "explanation": "مجال للأجوبة الحيادية.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#rules", "page": 115,
+   "url": "chapters/chapter-7-lesson.html#rules",
    "label": "قواعد ونصائح تصميم الاستبيان"
   }
  },
@@ -464,7 +464,7 @@ const CH7_POOL = [
   ],
   "explanation": "متل «استبيان حول الدراسة في الجامعة الافتراضية السورية».",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#rules", "page": 115,
+   "url": "chapters/chapter-7-lesson.html#rules",
    "label": "قواعد ونصائح تصميم الاستبيان"
   }
  },
@@ -475,7 +475,7 @@ const CH7_POOL = [
   "answer": false,
   "explanation": "بالعكس: من <b>السهلة والممتعة</b> للصعبة والحساسة.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#sequence", "page": 125,
+   "url": "chapters/chapter-7-lesson.html#sequence",
    "label": "تسلسل الأسئلة والأجوبة ومظهر الاستبيان"
   }
  },
@@ -492,7 +492,7 @@ const CH7_POOL = [
   "answerIndex": 0,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#sequence", "page": 125,
+   "url": "chapters/chapter-7-lesson.html#sequence",
    "label": "تسلسل الأسئلة والأجوبة ومظهر الاستبيان"
   }
  },

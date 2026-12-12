@@ -445,7 +445,7 @@ const CH12_POOL = [
   "answerIndex": 0,
   "explanation": "<bdi dir=\"ltr\">8Q = 196</bdi>؛ الكتاب بياخدها 24 والسعر 104 والربح 2380.",
   "ref": {
-   "url": "chapters/chapter-12-lesson.html#decision", "page": 273,
+   "url": "chapters/chapter-12-lesson.html#decision",
    "label": "قرار الإنتاج: MR = MC"
   }
  },

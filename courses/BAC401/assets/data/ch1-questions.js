@@ -13,7 +13,7 @@ const CH1_POOL = [
   "answerIndex": 0,
   "explanation": "حسب <b>مبدأ التكلفة التاريخية</b> الأصل بيتسجّل بتكلفته يوم الشراء (200 مليون) حتى لو صار سعره بالسوق 600.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#principles", "page": 16,
+   "url": "chapters/chapter-1-lesson.html#principles",
    "label": "المبادئ المحاسبية"
   }
  },
@@ -997,7 +997,7 @@ const CH1_POOL = [
   "answer": false,
   "explanation": "خطأ. المحاسبة مستعملة من حوالي <b>4000 سنة</b>، والقيد المزدوج انكتب عنه سنة <b>1494</b>.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#definition", "page": 12,
+   "url": "chapters/chapter-1-lesson.html#definition",
    "label": "تعريف المحاسبة"
   }
  },

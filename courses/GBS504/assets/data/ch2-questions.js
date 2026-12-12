@@ -280,7 +280,7 @@ const CH2_POOL = [
   "answerIndex": 3,
   "explanation": "تثبيت العمود والسطر معاً بعلامتَي $ يجعل المرجع مطلقاً بالكامل: مثل $A$1.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#c2-ref-absolute", "page": 81,
+   "url": "chapters/chapter-2-lesson.html#c2-ref-absolute",
    "label": "مطلق"
   }
  },
@@ -314,7 +314,7 @@ const CH2_POOL = [
   "answerIndex": 0,
   "explanation": "ظهور # يعني أن عرض الخلية غير كافٍ لعرض المحتوى (أرقام/تواريخ) وليس بالضرورة خطأً حسابياً.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#c2-wildcards", "page": 77,
+   "url": "chapters/chapter-2-lesson.html#c2-wildcards",
    "label": "الرموز البديلة (* ? #)"
   }
  },
@@ -331,7 +331,7 @@ const CH2_POOL = [
   "answerIndex": 3,
   "explanation": "* يمثل عدداً غير محدد من الحروف/الأرقام المجهولة.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#c2-wildcards", "page": 77,
+   "url": "chapters/chapter-2-lesson.html#c2-wildcards",
    "label": "الرموز البديلة (* ? #)"
   }
  },
@@ -416,7 +416,7 @@ const CH2_POOL = [
   "answerIndex": 0,
   "explanation": "أول تاريخ في نظام Excel هو 1900/1/1 وقيمته الرقمية (Serial Number) هي 1.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#c2-dates", "page": 83,
+   "url": "chapters/chapter-2-lesson.html#c2-dates",
    "label": "التواريخ في Excel"
   }
  },
@@ -484,7 +484,7 @@ const CH2_POOL = [
   "answerIndex": 0,
   "explanation": "دالة IF تحتوي فقط الوسائط الثلاثة: شرط منطقي، القيمة عند التحقق، القيمة عند عدم التحقق — لا يوجد وسيط باسم Certain.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#c2-bool", "page": 80,
+   "url": "chapters/chapter-2-lesson.html#c2-bool",
    "label": "الدوال والقيم المنطقية"
   }
  },
@@ -637,7 +637,7 @@ const CH2_POOL = [
   "answerIndex": 1,
   "explanation": "هذا هو الترتيب الرسمي والمهم جداً بامتحانات هذه المادة.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#c2-order-ops", "page": 80,
+   "url": "chapters/chapter-2-lesson.html#c2-order-ops",
    "label": "ترتيب العمليات الحسابية"
   }
  },
@@ -892,7 +892,7 @@ const CH2_POOL = [
   "answerIndex": 1,
   "explanation": "النطاق المتصل بين خليتين يُكتب بنقطتين رأسيتين : بين الخليتين، وليس بفاصلة أو نقطة.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#c2-sum", "page": 77,
+   "url": "chapters/chapter-2-lesson.html#c2-sum",
    "label": "SUM"
   }
  },
@@ -1249,7 +1249,7 @@ const CH2_POOL = [
   "answerIndex": 1,
   "explanation": "الأقواس أولاً: 2+3=5، ثم القوة: 2^2=4، ثم الضرب: 5*4=20.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#c2-order-ops", "page": 80,
+   "url": "chapters/chapter-2-lesson.html#c2-order-ops",
    "label": "ترتيب العمليات الحسابية"
   }
  },
@@ -1334,7 +1334,7 @@ const CH2_POOL = [
   "answerIndex": 0,
   "explanation": "كل ? يمثل حرفاً مجهولاً واحداً، فوجود علامتين يعني حرفين مجهولين بالضبط.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#c2-wildcards", "page": 77,
+   "url": "chapters/chapter-2-lesson.html#c2-wildcards",
    "label": "الرموز البديلة (* ? #)"
   }
  },
@@ -1351,7 +1351,7 @@ const CH2_POOL = [
   "answerIndex": 2,
   "explanation": "؟ في البداية والنهاية = حرف مجهول واحد بكل طرف، و* بينهما تعني أي عدد من المحارف (قد يكون صفراً) — فالحد الأدنى للطول هو حرفان.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#c2-wildcards", "page": 77,
+   "url": "chapters/chapter-2-lesson.html#c2-wildcards",
    "label": "الرموز البديلة (* ? #)"
   }
  },
@@ -1379,7 +1379,7 @@ const CH2_POOL = [
   "answer": true,
   "explanation": "صحيح: وضع $ قبل العمود فقط أو السطر فقط ينتج مرجعاً مختلطاً.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#c2-ref-mixed", "page": 81,
+   "url": "chapters/chapter-2-lesson.html#c2-ref-mixed",
    "label": "المرجع المختلط"
   }
  },
@@ -1491,7 +1491,7 @@ const CH2_POOL = [
   "answerIndex": 0,
   "explanation": "الرفع إلى قوة قبل الجمع: 2^3=8 ثم 8+1=9.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#c2-order-ops", "page": 80,
+   "url": "chapters/chapter-2-lesson.html#c2-order-ops",
    "label": "ترتيب العمليات الحسابية"
   }
  },
@@ -1546,7 +1546,7 @@ const CH2_POOL = [
   "explanation": "خطأ: زر لون الخط من شريط أدوات التنسيق (Formatting) مو القياسي (Standard).",
   "answer": false,
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#c2-cell-file", "page": 63,
+   "url": "chapters/chapter-2-lesson.html#c2-cell-file",
    "label": "الخلية وملف العمل"
   }
  },
@@ -1585,7 +1585,7 @@ const CH2_POOL = [
   ],
   "answerIndex": 0,
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#c2-financial", "page": 47,
+   "url": "chapters/chapter-2-lesson.html#c2-financial",
    "label": "الدوال المالية"
   }
  },
@@ -1636,7 +1636,7 @@ const CH2_POOL = [
   ],
   "answerIndex": 1,
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#c2-cell-file", "page": 63,
+   "url": "chapters/chapter-2-lesson.html#c2-cell-file",
    "label": "الخلية وملف العمل"
   }
  },

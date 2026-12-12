@@ -19,7 +19,7 @@ const CH2_POOL = [
   "answer": false,
   "explanation": "خطأ: المرحلة الأولى هي التشكيل. الترتيب: التشكيل، العاصفة، التنميط، الإنجاز، الانتهاء.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#stages", "page": 71,
+   "url": "chapters/chapter-2-lesson.html#stages",
    "label": "دورة حياة الفريق"
   }
  },
@@ -97,7 +97,7 @@ const CH2_POOL = [
   "answerIndex": 1,
   "explanation": "التشكيل، العاصفة، التنميط، الإنجاز، الانتهاء.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#stages", "page": 71,
+   "url": "chapters/chapter-2-lesson.html#stages",
    "label": "دورة حياة الفريق"
   }
  },

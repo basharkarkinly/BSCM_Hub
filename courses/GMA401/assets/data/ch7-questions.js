@@ -232,7 +232,7 @@ const CH7_POOL = [
   "answerIndex": 0,
   "explanation": "<b>✅ الجواب الصحيح: \\(\\tfrac{3}{5}\\)</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step m\">\\(\\Delta=5\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step\">عنصر \\((3,2)\\) بالمقلوب = عنصر \\((2,3)\\) بالمرافقات ÷ \\(\\Delta\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(a^c_{23}=3\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(\\frac35\\)</div></div>",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#inv3", "page": 114,
+   "url": "chapters/chapter-7-lesson.html#inv3",
    "label": "مقلوب مصفوفة من المرتبة الثالثة (المصغرات والمرافقات والمساعدة)"
   }
  },
@@ -268,7 +268,7 @@ const CH7_POOL = [
   "answerIndex": 0,
   "explanation": "<b>✅ الجواب الصحيح: \\(-4\\)</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step\">\\(M(a_{12})\\): نحذف السطر 1 والعمود 2</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(\\begin{vmatrix}1&1\\\\1&-3\\end{vmatrix}=-3-1=-4\\)</div></div>",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#inv3", "page": 114,
+   "url": "chapters/chapter-7-lesson.html#inv3",
    "label": "مقلوب مصفوفة من المرتبة الثالثة (المصغرات والمرافقات والمساعدة)"
   }
  },
@@ -286,7 +286,7 @@ const CH7_POOL = [
   "answerIndex": 2,
   "explanation": "<b>✅ الجواب الصحيح: \\(-5\\)</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step m\">\\(M(a_{21})=\\begin{vmatrix}-1&-2\\\\1&-3\\end{vmatrix}=3+2=5\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step\">\\(2+1\\) فردي</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step\"><span class=\"sol-lbl\">المرافق</span><div class=\"m\">\\(=-5\\)</div></div></div>",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#inv3", "page": 114,
+   "url": "chapters/chapter-7-lesson.html#inv3",
    "label": "مقلوب مصفوفة من المرتبة الثالثة (المصغرات والمرافقات والمساعدة)"
   }
  },
@@ -304,7 +304,7 @@ const CH7_POOL = [
   "answerIndex": 3,
   "explanation": "<b>✅ الجواب الصحيح: \\(-8\\)</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step m\">\\(Adj_{33}=a^c_{33}\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(M(a_{33})=\\begin{vmatrix}3&-1\\\\1&-3\\end{vmatrix}=-9+1=-8\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step\">\\(3+3\\) زوجي</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(-8\\)</div></div>",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#inv3", "page": 114,
+   "url": "chapters/chapter-7-lesson.html#inv3",
    "label": "مقلوب مصفوفة من المرتبة الثالثة (المصغرات والمرافقات والمساعدة)"
   }
  },
@@ -322,7 +322,7 @@ const CH7_POOL = [
   "answerIndex": 3,
   "explanation": "<b>✅ الجواب الصحيح: \\(- \\tfrac{5}{12}\\)</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step m\">\\(\\Delta=12\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step\">عنصر \\((2,3)\\) بالمقلوب = \\(\\frac{a^c_{32}}{\\Delta}\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(M(a_{32})=\\begin{vmatrix}3&-2\\\\1&1\\end{vmatrix}=5\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step\"><span class=\"sol-lbl\">المرافق</span><div class=\"m\">\\(-5\\)</div></div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(\\frac{-5}{12}\\)</div></div>",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#inv3", "page": 114,
+   "url": "chapters/chapter-7-lesson.html#inv3",
    "label": "مقلوب مصفوفة من المرتبة الثالثة (المصغرات والمرافقات والمساعدة)"
   }
  },

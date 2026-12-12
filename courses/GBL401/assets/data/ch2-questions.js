@@ -136,7 +136,7 @@ const CH2_POOL = [
   "answerIndex": 3,
   "explanation": "الجواب: <b>جميع ما سبق</b> — ومعهم: اكتساب صفة التاجر، تضامن المدينين، الإفلاس، المهلة القضائية، الاختصاص القضائي، الإعذار، وتنفيذ الرهن التجاري. (الشعار <b>مو</b> منها)",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#diff", "page": 32,
+   "url": "chapters/chapter-2-lesson.html#diff",
    "label": "شو بيميّز العمل التجاري عن المدني"
   }
  },
@@ -147,7 +147,7 @@ const CH2_POOL = [
   "answer": false,
   "explanation": "خطأ — الشعار من عناصر المتجر. ما يميز العمل التجاري: حرية الإثبات، اكتساب صفة التاجر، تضامن المدينين، الفائدة القانونية، الإفلاس، المهلة القضائية، الاختصاص القضائي، الإعذار، تقليص مدة التقادم، تنفيذ الرهن التجاري.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#diff", "page": 32,
+   "url": "chapters/chapter-2-lesson.html#diff",
    "label": "شو بيميّز العمل التجاري عن المدني"
   }
  },
@@ -707,7 +707,7 @@ const CH2_POOL = [
   "answer": false,
   "explanation": "خطأ — اسمها <b>مشروع وكالة الأشغال</b>. (سؤال من أسئلة الفصل بالمقرر)",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#projects", "page": 70,
+   "url": "chapters/chapter-2-lesson.html#projects",
    "label": "المشاريع التجارية"
   }
  },
@@ -758,7 +758,7 @@ const CH2_POOL = [
   "answerIndex": 0,
   "explanation": "الجواب: <b>مدني للكاتب</b> — نتاج فكره مو مسبوق بشراء.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#projects", "page": 70,
+   "url": "chapters/chapter-2-lesson.html#projects",
    "label": "المشاريع التجارية"
   }
  },

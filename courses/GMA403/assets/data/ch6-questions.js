@@ -51,7 +51,7 @@ const CH6_POOL = [
   "answerIndex": 0,
   "explanation": "<b>✅ الجواب الصحيح: 25</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step m\">\\(TR=10Q-0.2Q^2\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(TR'=10-0.4Q=0\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(Q=25\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step\">\\(TR''=-0.4\\lt0\\) ✔️ عظمى</div></div><b>❌ انتبه:</b> بملف الدورات مكتوب \\(Q=10-0.2p\\) — هيك 25 بتطلع <b>السعر</b> مو الكمية؛ بالمقرر والملخص التابع \\(P=10-0.2Q\\) والجواب \\(Q=25\\).",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#optimum", "page": 169,
+   "url": "chapters/chapter-6-lesson.html#optimum",
    "label": "النهايات الحدية والحل الأمثل"
   }
  },
@@ -299,7 +299,7 @@ const CH6_POOL = [
   "answerIndex": 4,
   "explanation": "<b>✅ الجواب الصحيح: غير ذلك</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step m\">\\(TC=3Q^3+2Q^2-5Q+100\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(MC=9Q^2+4Q-5\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(MC(2)=36+8-5=39\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step\">39 مو بالخيارات</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step\">غير ذلك</div></div><b>❌ انتبه:</b> لا تشتق AC مباشرة (بتطلع 21 تقريباً بأخطاء الإشارة) — أول شي \\(TC=AC\\times Q\\).",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#marginal", "page": 172,
+   "url": "chapters/chapter-6-lesson.html#marginal",
    "label": "التوابع الحدية"
   }
  },

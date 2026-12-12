@@ -498,7 +498,7 @@ const CH4_POOL = [
   ],
   "answerIndex": 2,
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#collaboration", "page": 108,
+   "url": "chapters/chapter-4-lesson.html#collaboration",
    "label": "التغذية الراجعة البناءة"
   }
  },

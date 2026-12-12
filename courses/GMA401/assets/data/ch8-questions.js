@@ -95,7 +95,7 @@ const CH8_POOL = [
   "answerIndex": 0,
   "explanation": "<b>✅ الجواب الصحيح: \\(\\log_a x\\)</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step m\">\\(y=a^x\\iff x=\\log_a y\\)</div></div>",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#types", "page": 141,
+   "url": "chapters/chapter-8-lesson.html#types",
    "label": "أنواع التوابع"
   }
  },
@@ -225,7 +225,7 @@ const CH8_POOL = [
   "answerIndex": 0,
   "explanation": "<b>✅ الجواب الصحيح: \\(a\\gt0,\\ a\\ne1\\)</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step\"><span class=\"sol-lbl\">وقيمه دائماً موجبة</span><div class=\"m\">\\(y\\in\\mathbb{R}^+\\)</div></div></div>",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#types", "page": 141,
+   "url": "chapters/chapter-8-lesson.html#types",
    "label": "أنواع التوابع"
   }
  },
@@ -297,7 +297,7 @@ const CH8_POOL = [
   "answerIndex": 4,
   "explanation": "<b>✅ الجواب الصحيح: غير ذلك — القيمة الصحيحة \\([\\frac32,\\infty[\\)</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step\"><span class=\"sol-lbl\">جذر تربيعي (مو بالمقام)</span><div class=\"m\">\\(2x-3\\ge0\\)</div></div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(x\\ge\\frac32\\)</div></div><div class=\"sol-step\" style=\"margin-top:6px\">القيمة الصحيحة مو بين الخيارات الأربعة ← «غير ذلك»</div>",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#domain", "page": 158,
+   "url": "chapters/chapter-8-lesson.html#domain",
    "label": "مجموعة تعريف التابع"
   }
  },
@@ -405,7 +405,7 @@ const CH8_POOL = [
   "answerIndex": 0,
   "explanation": "<b>✅ الجواب الصحيح: \\(]-4,4[\\)</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step m\">\\(\\frac{4+x}{4-x}\\gt0\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step\">جدول إشارة: الجذور \\(-4\\) و \\(4\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step\">موجب بين الجذرين</div></div>",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#domain", "page": 158,
+   "url": "chapters/chapter-8-lesson.html#domain",
    "label": "مجموعة تعريف التابع"
   }
  },
@@ -416,7 +416,7 @@ const CH8_POOL = [
   "answer": true,
   "explanation": "<b>✅ الجواب الصحيح: صح</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step\">نتيجة المقرر بعد مثال 16-8</div></div>",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#domain", "page": 158,
+   "url": "chapters/chapter-8-lesson.html#domain",
    "label": "مجموعة تعريف التابع"
   }
  },

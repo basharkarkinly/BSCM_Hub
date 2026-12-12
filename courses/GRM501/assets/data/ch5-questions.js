@@ -31,7 +31,7 @@ const CH5_POOL = [
   ],
   "answerIndex": 1,
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#in-depth", "page": 101,
+   "url": "chapters/chapter-5-lesson.html#in-depth",
    "label": "المقابلات المعمقة"
   }
  },
@@ -300,7 +300,7 @@ const CH5_POOL = [
   "answer": false,
   "explanation": "خطأ: نتائجها مدخل لبحث كمي لاحق ولا ترفع كتوصيات.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#focus-characteristics", "page": 101,
+   "url": "chapters/chapter-5-lesson.html#focus-characteristics",
    "label": "خصائص مجموعات التركيز"
   }
  },
@@ -345,7 +345,7 @@ const CH5_POOL = [
   "answer": true,
   "explanation": "صحيح.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#focus-characteristics", "page": 101,
+   "url": "chapters/chapter-5-lesson.html#focus-characteristics",
    "label": "خصائص مجموعات التركيز"
   }
  },

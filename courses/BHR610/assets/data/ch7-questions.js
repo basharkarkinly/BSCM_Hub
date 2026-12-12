@@ -96,7 +96,7 @@ const CH7_POOL = [
   "answer": false,
   "explanation": "خطأ: خمس استراتيجيات.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#thomas-kilmann", "page": 291,
+   "url": "chapters/chapter-7-lesson.html#thomas-kilmann",
    "label": "نموذج توماس وكيلمان"
   }
  },

@@ -627,7 +627,7 @@ const CH9_POOL = [
   "answer": true,
   "explanation": "بجدول الكتاب الحدية بتنزل لحد Q = 5 والوسطية بتضل تنزل لحد Q = 9.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#average-cost", "page": 227,
+   "url": "chapters/chapter-9-lesson.html#average-cost",
    "label": "التكاليف الوسطية والحدية"
   }
  },

@@ -74,7 +74,7 @@ const CH5_POOL = [
   "answer": true,
   "explanation": "صحيح.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#qa", "page": 154,
+   "url": "chapters/chapter-5-lesson.html#qa",
    "label": "الأسئلة والإجابة"
   }
  },
@@ -85,7 +85,7 @@ const CH5_POOL = [
   "answer": false,
   "explanation": "خطأ: قل بصدق «لا أعرف» أو اترك الجمهور يفكر بالإجابة.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#qa", "page": 154,
+   "url": "chapters/chapter-5-lesson.html#qa",
    "label": "الأسئلة والإجابة"
   }
  },
@@ -96,7 +96,7 @@ const CH5_POOL = [
   "answer": false,
   "explanation": "خطأ: السرعة الكبيرة من مشاكل الصوت أثناء التقديم.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#delivery", "page": 158,
+   "url": "chapters/chapter-5-lesson.html#delivery",
    "label": "تقديم العرض"
   }
  },
@@ -118,7 +118,7 @@ const CH5_POOL = [
   "answer": false,
   "explanation": "خطأ: الأسئلة المفتوحة قد تسبب إزعاجاً بسبب تداخل الإجابات، وطلب رفع الأيدي يتجنب ذلك.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#planning", "page": 151,
+   "url": "chapters/chapter-5-lesson.html#planning",
    "label": "تخطيط العرض"
   }
  },
@@ -169,7 +169,7 @@ const CH5_POOL = [
   "answerIndex": 1,
   "explanation": "الطرائق: رواية الطرف، رواية الفكاهات، واستخدام الأسئلة.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#planning", "page": 151,
+   "url": "chapters/chapter-5-lesson.html#planning",
    "label": "تخطيط العرض"
   }
  },
@@ -308,7 +308,7 @@ const CH5_POOL = [
   "answer": false,
   "explanation": "خطأ: 25% لصاحب السؤال و75% لباقي الجمهور.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#qa", "page": 154,
+   "url": "chapters/chapter-5-lesson.html#qa",
    "label": "الأسئلة والإجابة"
   }
  },
@@ -453,7 +453,7 @@ const CH5_POOL = [
   "explanation": "صحيح، فذلك يعطيك وقتاً أكثر للتفكير.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#delivery", "page": 158,
+   "url": "chapters/chapter-5-lesson.html#delivery",
    "label": "تفاصيل التقديم"
   }
  },

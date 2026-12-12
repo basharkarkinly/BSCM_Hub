@@ -8,7 +8,7 @@ const CH7_POOL = [
   "answer": false,
   "explanation": "خطأ — هذا وصف المقابلة غير المخططة. المخططة أسئلتها معدّة مسبقًا ومطبوعة.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#interview", "page": 126,
+   "url": "chapters/chapter-7-lesson.html#interview",
    "label": "أنواع المقابلات وأخطاؤها"
   }
  },
@@ -19,7 +19,7 @@ const CH7_POOL = [
   "answer": true,
   "explanation": "صح — وهي أبرز سلبياتها.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#interview", "page": 126,
+   "url": "chapters/chapter-7-lesson.html#interview",
    "label": "أنواع المقابلات وأخطاؤها"
   }
  },
@@ -114,7 +114,7 @@ const CH7_POOL = [
   "answerIndex": 2,
   "explanation": "الموجهة بتوفر «مرونة»، أما غير المخططة «قدرًا كبيرًا من المرونة» ومعلومات متنوعة.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#interview", "page": 126,
+   "url": "chapters/chapter-7-lesson.html#interview",
    "label": "أنواع المقابلات وأخطاؤها"
   }
  },

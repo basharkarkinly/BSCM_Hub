@@ -328,7 +328,7 @@ const CH5_POOL = [
   "answerIndex": 0,
   "explanation": "نصيبه = 1,100,000 × 3/5 = <b>660,000</b> (والثاني 1,100,000 × 2/5 = 440,000).",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#liquidation", "page": 154,
+   "url": "chapters/chapter-5-lesson.html#liquidation",
    "label": "توزيع خسارة التصفية"
   }
  },

@@ -19,7 +19,7 @@ const CH3_POOL = [
   "explanation": "صحيح.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#mbo-definition", "page": 50,
+   "url": "chapters/chapter-3-lesson.html#mbo-definition",
    "label": "مدخل الإدارة بالأهداف"
   }
  },
@@ -85,7 +85,7 @@ const CH3_POOL = [
   "explanation": "العكس صحيح: Objectives محددة بفترة، وGoals هي الأهم والأعم.",
   "answer": false,
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#goals-objectives", "page": 51,
+   "url": "chapters/chapter-3-lesson.html#goals-objectives",
    "label": "Goals مقابل Objectives"
   }
  },
@@ -102,7 +102,7 @@ const CH3_POOL = [
   ],
   "answerIndex": 0,
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#goals-objectives", "page": 51,
+   "url": "chapters/chapter-3-lesson.html#goals-objectives",
    "label": "Goals مقابل Objectives"
   }
  },
@@ -130,7 +130,7 @@ const CH3_POOL = [
   "answer": true,
   "explanation": "صحيح: هي الفكرة الجوهرية لهذا الأسلوب.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#mbo-definition", "page": 50,
+   "url": "chapters/chapter-3-lesson.html#mbo-definition",
    "label": "مدخل الإدارة بالأهداف"
   }
  },
@@ -152,7 +152,7 @@ const CH3_POOL = [
   "answer": true,
   "explanation": "صحيح.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#mbo-definition", "page": 50,
+   "url": "chapters/chapter-3-lesson.html#mbo-definition",
    "label": "مدخل الإدارة بالأهداف"
   }
  },
@@ -163,7 +163,7 @@ const CH3_POOL = [
   "answer": false,
   "explanation": "خطأ: يشارك الرئيس والمرؤوس بكافة المستويات الإدارية.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#mbo-definition", "page": 50,
+   "url": "chapters/chapter-3-lesson.html#mbo-definition",
    "label": "مدخل الإدارة بالأهداف"
   }
  },
@@ -218,7 +218,7 @@ const CH3_POOL = [
   "answer": true,
   "explanation": "صحيح، أما Goals فأهداف عامة.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#goals-objectives", "page": 51,
+   "url": "chapters/chapter-3-lesson.html#goals-objectives",
    "label": "Goals مقابل Objectives"
   }
  },
@@ -229,7 +229,7 @@ const CH3_POOL = [
   "answer": false,
   "explanation": "خطأ: هذا Objectives. أما Goals فأهداف عامة وأشمل.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#goals-objectives", "page": 51,
+   "url": "chapters/chapter-3-lesson.html#goals-objectives",
    "label": "Goals مقابل Objectives"
   }
  },
@@ -263,7 +263,7 @@ const CH3_POOL = [
   "answerIndex": 1,
   "explanation": "الأساس هو التفاوض والمشاركة وليس الفرض.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#mbo-definition", "page": 50,
+   "url": "chapters/chapter-3-lesson.html#mbo-definition",
    "label": "مدخل الإدارة بالأهداف"
   }
  },

@@ -92,7 +92,7 @@ const CH1_POOL = [
   "answer": true,
   "explanation": "<b>✅ الجواب الصحيح: صح</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step m\">\\(\\frac ab\\div\\frac cd=\\frac ab\\times\\frac dc\\)</div></div>",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#numbers", "page": 10,
+   "url": "chapters/chapter-1-lesson.html#numbers",
    "label": "الأعداد الحقيقية وقواعد الحساب"
   }
  },
@@ -147,7 +147,7 @@ const CH1_POOL = [
   "answerIndex": 1,
   "explanation": "<b>✅ الجواب الصحيح: 72</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step\">\\(2^3=8\\) ، \\(3^2=9\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(8\\times9=72\\)</div></div><b>❌ انتبه:</b> لا تضرب الأسس ببعض ولا الأساسات: الأساسين مختلفين.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#powers", "page": 14,
+   "url": "chapters/chapter-1-lesson.html#powers",
    "label": "الأسس والجذور واللوغاريتم (تذكير)"
   }
  },
@@ -230,7 +230,7 @@ const CH1_POOL = [
   "answer": false,
   "explanation": "<b>✅ الجواب الصحيح: خطأ</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step\">\\(f'=0\\) و \\(f''\\lt0\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step\">تقعر للأسفل</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step\">نهاية <b>عظمى</b></div></div>",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#deriv", "page": 21,
+   "url": "chapters/chapter-1-lesson.html#deriv",
    "label": "تذكير بالمشتق: التزايد والتقعر"
   }
  },
@@ -246,7 +246,7 @@ const CH1_POOL = [
   {book:17, "origin": "bank", "type": "mcq", "question": "حاصل قسمة الكسر \\(\\frac{c}{d}\\) على العدد \\(a\\) (حيث \\(a\\neq0\\)) هو:", "options": ["\\(\\frac{c}{a\\,d}\\)", "\\(a\\,c\\,d\\)", "\\(\\frac{c\\,a}{d}\\)", "جميع الأجوبة خاطئة"], "answerIndex": 0, "explanation": "القسمة على \\(a\\) = الضرب بمقلوبه: \\(\\frac{c}{d}\\times\\frac1a=\\frac{c}{a\\,d}\\).", "ref": {"url": "chapters/chapter-1-lesson.html#numbers", "page": 7, "label": "الأعداد والعمليات"}},
   {book:19, "origin": "bank", "type": "mcq", "question": "القيمة المطلقة للعدد \\(-5\\) هي:", "options": ["العدد \\(-5\\)", "العدد \\(5\\)", "العددان \\(5\\) أو \\(-5\\)", "جميع الأجوبة خاطئة"], "answerIndex": 1, "explanation": "القيمة المطلقة دايماً موجبة: 5.", "ref": {"url": "chapters/chapter-1-lesson.html#numbers", "page": 10, "label": "الأعداد والعمليات"}},
   {book:20, "origin": "bank", "type": "mcq", "question": "حلول المعادلة \\(x^2-4=0\\) في \\(\\mathbb R\\) هي:", "options": ["ليس لها حلول في \\(\\mathbb R\\)", "\\(x=-2\\) أو \\(x=+2\\)", "\\(x=0\\) أو \\(x=4\\)", "جميع الأجوبة السابقة خاطئة"], "answerIndex": 1, "explanation": "\\(x^2=4\\Rightarrow x=\\pm2\\).", "ref": {"url": "chapters/chapter-1-lesson.html#numbers", "page": 43, "label": "الأعداد والعمليات"}},
-  {book:21, "origin": "bank", "type": "mcq", "question": "حلول المتراجحة \\(4x<20\\) في \\(\\mathbb R\\) هي:", "options": ["ليس لها حلول في \\(\\mathbb R\\)", "\\(x>5\\)", "\\(x<5\\)", "جميع الأجوبة السابقة خاطئة"], "answerIndex": 2, "explanation": "منقسم على 4 (موجب) فما بيتغير الاتجاه: \\(x<5\\).", "ref": {"url": "chapters/chapter-1-lesson.html#numbers", "page": 10, "label": "الأعداد والعمليات"}},
+  {book:21, "origin": "bank", "type": "mcq", "question": "حلول المتراجحة \\(4x<20\\) في \\(\\mathbb R\\) هي:", "options": ["ليس لها حلول في \\(\\mathbb R\\)", "\\(x>5\\)", "\\(x<5\\)", "جميع الأجوبة السابقة خاطئة"], "answerIndex": 2, "explanation": "منقسم على 4 (موجب) فما بيتغير الاتجاه: \\(x<5\\).", "ref": {"url": "chapters/chapter-1-lesson.html#numbers", "label": "الأعداد والعمليات"}},
   {book:22, "origin": "bank", "type": "mcq", "question": "المتراجحة \\(x^2+1>0\\) هي:", "options": ["غير محققة في \\(\\mathbb R\\)", "محققة وغير محققة حسب قيم \\(x\\)", "دوماً محققة في \\(\\mathbb R\\)", "جميع الأجوبة السابقة خاطئة"], "answerIndex": 2, "explanation": "\\(x^2\\ge0\\) فـ \\(x^2+1\\ge1>0\\) دايماً.", "ref": {"url": "chapters/chapter-1-lesson.html#numbers", "page": 11, "label": "الأعداد والعمليات"}},
   {book:25, "origin": "bank", "type": "mcq", "question": "حاصل الجداء \\(2^3\\times3^2\\) هو:", "options": ["72", "36", "لا يمكن حسابه", "جميع الأجوبة خاطئة"], "answerIndex": 0, "explanation": "\\(8\\times9=72\\).", "ref": {"url": "chapters/chapter-1-lesson.html#powers", "page": 14, "label": "القوى والجذور"}},
   {book:26, "origin": "bank", "type": "mcq", "question": "الحد الأعلى للتابع \\(F(x)=2\\sin x+4\\) هو:", "options": ["2", "6", "غير معرّف", "جميع الأجوبة السابقة خاطئة"], "answerIndex": 1, "explanation": "أكبر قيمة لـ \\(\\sin x\\) هي 1، فالحد الأعلى \\(2+4=6\\).", "ref": {"url": "chapters/chapter-1-lesson.html#deriv", "page": 21, "label": "التوابع والمشتقات"}},

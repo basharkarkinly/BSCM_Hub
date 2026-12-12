@@ -245,7 +245,7 @@ const CH2_POOL = [
   "explanation": "نطاق الرقابة من مرتكزات المدرسة التقليدية؛ السلوكية مرتكزاتها نظريات الدافعية والاتصالات والقيادة.",
   "answer": false,
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#approaches", "page": 22,
+   "url": "chapters/chapter-2-lesson.html#approaches",
    "label": "المدارس الفكرية"
   }
  },
@@ -256,7 +256,7 @@ const CH2_POOL = [
   "explanation": "صحيح.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#approaches", "page": 22,
+   "url": "chapters/chapter-2-lesson.html#approaches",
    "label": "المدارس الفكرية"
   }
  },

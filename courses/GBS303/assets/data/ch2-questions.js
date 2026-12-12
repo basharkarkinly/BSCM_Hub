@@ -85,7 +85,7 @@ const CH2_POOL = [
   "answer": true,
   "explanation": "صحيح، وكذلك المهام والمسؤوليات وقوانين الدوام والخطوات اللاحقة.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#ask", "page": 54,
+   "url": "chapters/chapter-2-lesson.html#ask",
    "label": "الأسئلة بنهاية المقابلة"
   }
  },
@@ -332,7 +332,7 @@ const CH2_POOL = [
   "answer": true,
   "explanation": "صحيح.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#stress", "page": 36,
+   "url": "chapters/chapter-2-lesson.html#stress",
    "label": "مقابلة الإجهاد"
   }
  },
@@ -376,7 +376,7 @@ const CH2_POOL = [
   "answer": true,
   "explanation": "صحيح: Situation, Task, Actions, Results.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#behavioral", "page": 57,
+   "url": "chapters/chapter-2-lesson.html#behavioral",
    "label": "المقابلة السلوكية"
   }
  },
@@ -387,7 +387,7 @@ const CH2_POOL = [
   "answer": true,
   "explanation": "صحيح: Context, Actions, Results, Learning.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#behavioral", "page": 57,
+   "url": "chapters/chapter-2-lesson.html#behavioral",
    "label": "المقابلة السلوكية"
   }
  },
@@ -437,7 +437,7 @@ const CH2_POOL = [
   "answerIndex": 2,
   "explanation": "حالة افتراضية بصيغة المستقبل = مقابلة موقفية.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#situational", "page": 36,
+   "url": "chapters/chapter-2-lesson.html#situational",
    "label": "المقابلة الموقفية"
   }
  },
@@ -694,7 +694,7 @@ const CH2_POOL = [
   ],
   "answerIndex": 3,
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#behavioral", "page": 57,
+   "url": "chapters/chapter-2-lesson.html#behavioral",
    "label": "المقابلة السلوكية"
   }
  },
@@ -765,7 +765,7 @@ const CH2_POOL = [
   {book:5, "origin": "bank", "type": "tf", "question": "يؤثر التواصل البصري الجيد بشكل إيجابي على الانطباع الأولي.", "answer": true, "explanation": "صح.", "ref": {"url": "chapters/chapter-2-lesson.html#impression", "page": 43, "label": "الانطباع الأول"}},
   {book:7, "origin": "bank", "type": "tf", "question": "الابتسام والتحدث بصوت واضح يتركان انطباعات أولية إيجابية.", "answer": true, "explanation": "صح.", "ref": {"url": "chapters/chapter-2-lesson.html#impression", "page": 43, "label": "الانطباع الأول"}},
   {book:10, "origin": "bank", "type": "mcq", "question": "يقوم المقابِل في هذا النوع من المقابلات بجعل المتقدم ينتظر مدة زمنية طويلة نسبياً:", "options": ["المقابلة الهاتفية", "المقابلة التقليدية", "مقابلة الإجهاد", "جميع الأجوبة صحيحة"], "answerIndex": 2, "explanation": "مقابلة الإجهاد بتختبر ردة فعلك تحت الضغط.", "ref": {"url": "chapters/chapter-2-lesson.html#types", "page": 46, "label": "أنواع المقابلات"}},
-  {book:11, "origin": "bank", "type": "mcq", "question": "«لنفرض أنك مشرف القسم وحصل نزاع ما بين موظفين اثنين لديك، كيف ستتصرف؟» هذا النوع من الأسئلة هو من أسئلة:", "options": ["المقابلة التقليدية", "المقابلة الافتراضية", "مقابلة الإجهاد", "المقابلة السلوكية"], "answerIndex": 1, "explanation": "موقف افتراضي «لنفرض…كيف ستتصرف» = مقابلة افتراضية.", "ref": {"url": "chapters/chapter-2-lesson.html#techniques", "page": 47, "label": "أساليب المقابلة"}},
+  {book:11, "origin": "bank", "type": "mcq", "question": "«لنفرض أنك مشرف القسم وحصل نزاع ما بين موظفين اثنين لديك، كيف ستتصرف؟» هذا النوع من الأسئلة هو من أسئلة:", "options": ["المقابلة التقليدية", "المقابلة الافتراضية", "مقابلة الإجهاد", "المقابلة السلوكية"], "answerIndex": 1, "explanation": "موقف افتراضي «لنفرض…كيف ستتصرف» = مقابلة افتراضية.", "ref": {"url": "chapters/chapter-2-lesson.html#techniques", "label": "أساليب المقابلة"}},
   {book:12, "origin": "bank", "type": "mcq", "question": "«حدثني عن موقف اضطررت فيه إلى التعامل مع زبون غاضب بدأ في الصراخ عليك»، هذا النوع من الأسئلة هو من أسئلة:", "options": ["المقابلة التقليدية", "المقابلة الافتراضية", "مقابلة الإجهاد", "المقابلة السلوكية"], "answerIndex": 3, "explanation": "سؤال عن موقف حقيقي صار معك = مقابلة سلوكية.", "ref": {"url": "chapters/chapter-2-lesson.html#techniques", "page": 47, "label": "أساليب المقابلة"}},
  {
   "origin": "gen",

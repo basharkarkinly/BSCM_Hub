@@ -758,7 +758,7 @@ const CH9_POOL = [
   "answer": false,
   "explanation": "خطأ — HLOOKUP <b>أفقي</b> (بالسطر الأول). العمودي <b>VLOOKUP</b> (بالعمود الأول).",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#lookup", "page": 202,
+   "url": "chapters/chapter-9-lesson.html#lookup",
    "label": "دوال البحث والدوال المنطقية ودوال المعلومات"
   }
  },
@@ -825,7 +825,7 @@ const CH9_POOL = [
   "answerIndex": 0,
   "explanation": "IF(logical_test, value_if_true, value_if_false).",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#lookup", "page": 202,
+   "url": "chapters/chapter-9-lesson.html#lookup",
    "label": "دوال البحث والدوال المنطقية ودوال المعلومات"
   }
  },

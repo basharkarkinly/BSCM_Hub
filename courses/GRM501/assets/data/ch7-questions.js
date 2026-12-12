@@ -457,7 +457,7 @@ const CH7_POOL = [
   ],
   "answerIndex": 3,
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#methods", "page": 148,
+   "url": "chapters/chapter-7-lesson.html#methods",
    "label": "أساليب تنفيذ الملاحظة"
   }
  },

@@ -52,7 +52,7 @@ const CH7_POOL = [
   "explanation": "صحيح.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#org-types-formal-informal", "page": 133,
+   "url": "chapters/chapter-7-lesson.html#org-types-formal-informal",
    "label": "رسمي مقابل غير رسمي"
   }
  },
@@ -63,7 +63,7 @@ const CH7_POOL = [
   "explanation": "صحيح.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#org-types-formal-informal", "page": 133,
+   "url": "chapters/chapter-7-lesson.html#org-types-formal-informal",
    "label": "رسمي مقابل غير رسمي"
   }
  },

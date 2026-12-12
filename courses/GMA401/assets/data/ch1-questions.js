@@ -222,7 +222,7 @@ const CH1_POOL = [
   "answerIndex": 2,
   "explanation": "<b>✅ الجواب الصحيح: \\(a\\lt x\\lt b\\)</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step\">القوس المعكوس يعني الطرف مو داخل</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(]a,b[=\\{x:\\ a\\lt x\\lt b\\}\\)</div></div>",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#intervals", "page": 17,
+   "url": "chapters/chapter-1-lesson.html#intervals",
    "label": "المجالات والجوار"
   }
  },
@@ -240,7 +240,7 @@ const CH1_POOL = [
   "answerIndex": 1,
   "explanation": "<b>✅ الجواب الصحيح: \\(]-\\infty,5]\\)</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step\">ارسم المجالين على محور الأعداد</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step\">الاجتماع = كل نقطة موجودة بواحد منهم على الأقل</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step\">من \\(-\\infty\\) لحد 5 (مع 5)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(]-\\infty,5]\\)</div></div><b>❌ انتبه:</b> \\(]-1,4[\\) هو التقاطع \\(B\\cap C\\)، مو الاجتماع.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#intervals", "page": 17,
+   "url": "chapters/chapter-1-lesson.html#intervals",
    "label": "المجالات والجوار"
   }
  },
@@ -258,7 +258,7 @@ const CH1_POOL = [
   "answerIndex": 0,
   "explanation": "<b>✅ الجواب الصحيح: \\(]-1,4[\\)</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step\">التقاطع = الجزء المشترك بين المجالين</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step\">بيبلّش بعد \\(-1\\) (مفتوح) وبيخلص قبل 4 (مفتوح)</div></div>",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#intervals", "page": 17,
+   "url": "chapters/chapter-1-lesson.html#intervals",
    "label": "المجالات والجوار"
   }
  },
@@ -294,7 +294,7 @@ const CH1_POOL = [
   "answerIndex": 1,
   "explanation": "<b>✅ الجواب الصحيح: \\([0,6]\\)</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step\">المشترك بيبلّش من 0 (مغلق بالمجال التاني)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step\">وبيخلص عند 6 (مغلق بالأول)</div></div><b>❌ انتبه:</b> \\([-4,8[\\) هو الاجتماع.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#intervals", "page": 17,
+   "url": "chapters/chapter-1-lesson.html#intervals",
    "label": "المجالات والجوار"
   }
  },
@@ -312,7 +312,7 @@ const CH1_POOL = [
   "answerIndex": 0,
   "explanation": "<b>✅ الجواب الصحيح: \\([2,6]\\)</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step\">المشترك من 2 (مغلق) لحد 6 (مغلق)</div></div>",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#intervals", "page": 17,
+   "url": "chapters/chapter-1-lesson.html#intervals",
    "label": "المجالات والجوار"
   }
  },
@@ -330,7 +330,7 @@ const CH1_POOL = [
   "answerIndex": 1,
   "explanation": "<b>✅ الجواب الصحيح: \\(]-2,1[\\)</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step\">المجالين متداخلين، فالاجتماع من أصغر بداية \\(-2\\) لأكبر نهاية 1</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step\">الطرفين مفتوحين</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(]-2,1[\\)</div></div><b>❌ انتبه:</b> \\(]-1,0[\\) هو التقاطع.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#intervals", "page": 17,
+   "url": "chapters/chapter-1-lesson.html#intervals",
    "label": "المجالات والجوار"
   }
  },
@@ -348,7 +348,7 @@ const CH1_POOL = [
   "answerIndex": 0,
   "explanation": "<b>✅ الجواب الصحيح: \\(]-1,0[\\)</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step\">الجزء المشترك بين \\(-1\\) و 0، والطرفين مفتوحين</div></div>",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#intervals", "page": 17,
+   "url": "chapters/chapter-1-lesson.html#intervals",
    "label": "المجالات والجوار"
   }
  },
@@ -366,7 +366,7 @@ const CH1_POOL = [
   "answerIndex": 4,
   "explanation": "<b>✅ الجواب الصحيح: غير ذلك — الصحيح \\(-3\\lt x\\lt 0\\)</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step\">القوسين معكوسين</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step\">الطرفين مفتوحين</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(]-3,0[=\\{x:\\ -3\\lt x\\lt 0\\}\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step\">وهالكتابة مو موجودة بين الخيارات الأربعة</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step\">«غير ذلك»</div></div>",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#intervals", "page": 17,
+   "url": "chapters/chapter-1-lesson.html#intervals",
    "label": "المجالات والجوار"
   }
  },
@@ -402,7 +402,7 @@ const CH1_POOL = [
   "answerIndex": 1,
   "explanation": "<b>✅ الجواب الصحيح: \\([-5,\\infty[\\)</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step m\">\\(\\ge\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step\">\\(-5\\) داخل المجال (مغلق)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step\">واللانهاية دايماً مفتوحة</div></div><b>❌ انتبه:</b> ما في قوس مغلق عند \\(\\infty\\).",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#intervals", "page": 17,
+   "url": "chapters/chapter-1-lesson.html#intervals",
    "label": "المجالات والجوار"
   }
  },
@@ -420,7 +420,7 @@ const CH1_POOL = [
   "answerIndex": 0,
   "explanation": "<b>✅ الجواب الصحيح: المركز 5 ونصف القطر 3</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step\"><span class=\"sol-lbl\">المركز</span><div class=\"m\">\\(\\alpha=\\frac{a+b}{2}=\\frac{2+8}{2}=5\\)</div></div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step\"><span class=\"sol-lbl\">نصف القطر</span><div class=\"m\">\\(\\varepsilon=b-\\alpha=8-5=3\\)</div></div></div><b>❌ انتبه:</b> طول المجال 6، ونصف القطر نصّه.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#intervals", "page": 17,
+   "url": "chapters/chapter-1-lesson.html#intervals",
    "label": "المجالات والجوار"
   }
  },
@@ -449,7 +449,7 @@ const CH1_POOL = [
   "answer": true,
   "explanation": "<b>✅ الجواب الصحيح: صح</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step\">\\(|9|=9\\) و \\(|-9|=-(-9)=9\\)</div></div>",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#abs", "page": 20,
+   "url": "chapters/chapter-1-lesson.html#abs",
    "label": "القيمة المطلقة وخواصها"
   }
  },
@@ -485,7 +485,7 @@ const CH1_POOL = [
   "answerIndex": 1,
   "explanation": "<b>✅ الجواب الصحيح: \\(\\sqrt{2}-1\\)</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step m\">\\(\\sqrt{2}\\approx1.41\\gt1\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(1-\\sqrt{2}\\lt0\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step\"><span class=\"sol-lbl\">العدد سالب فمنضربه بـ\\(-1\\)</span><div class=\"m\">\\(-(1-\\sqrt{2})=\\sqrt{2}-1\\)</div></div></div><b>❌ انتبه:</b> \\(1-\\sqrt{2}\\) سالب، فما بيصير يكون قيمة مطلقة.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#abs", "page": 20,
+   "url": "chapters/chapter-1-lesson.html#abs",
    "label": "القيمة المطلقة وخواصها"
   }
  },
@@ -503,7 +503,7 @@ const CH1_POOL = [
   "answerIndex": 1,
   "explanation": "<b>✅ الجواب الصحيح: 2</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step\">\\(|-6|=6\\) و \\(|-4|=4\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(|6-4|=|2|=2\\)</div></div>",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#abs", "page": 20,
+   "url": "chapters/chapter-1-lesson.html#abs",
    "label": "القيمة المطلقة وخواصها"
   }
  },
@@ -521,7 +521,7 @@ const CH1_POOL = [
   "answerIndex": 2,
   "explanation": "<b>✅ الجواب الصحيح: 1</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step m\">\\(\\frac{-5}{5}=-1\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(|-1|=1\\)</div></div>",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#abs", "page": 20,
+   "url": "chapters/chapter-1-lesson.html#abs",
    "label": "القيمة المطلقة وخواصها"
   }
  },
@@ -539,7 +539,7 @@ const CH1_POOL = [
   "answerIndex": 1,
   "explanation": "<b>✅ الجواب الصحيح: \\(\\pi-3\\)</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step m\">\\(\\pi\\approx3.14\\gt3\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(\\pi-3\\gt0\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step\">العدد موجب فبيضل متل ما هو</div></div>",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#abs", "page": 20,
+   "url": "chapters/chapter-1-lesson.html#abs",
    "label": "القيمة المطلقة وخواصها"
   }
  },
@@ -557,7 +557,7 @@ const CH1_POOL = [
   "answerIndex": 4,
   "explanation": "<b>✅ الجواب الصحيح: غير ذلك — الناتج \\(-1\\)</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step\"><span class=\"sol-lbl\">من جوّا لبرّا</span><div class=\"m\">\\(|-1|=1\\)</div></div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(|1-1|=|0|=0\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(-1-0=-1\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step\">مو موجود بالخيارات</div></div>",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#abs", "page": 20,
+   "url": "chapters/chapter-1-lesson.html#abs",
    "label": "القيمة المطلقة وخواصها"
   }
  },
@@ -575,7 +575,7 @@ const CH1_POOL = [
   "answerIndex": 1,
   "explanation": "<b>✅ الجواب الصحيح: 6</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step m\">\\(|-3|=3\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(|-2\\cdot3|=|-6|=6\\)</div></div>",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#abs", "page": 20,
+   "url": "chapters/chapter-1-lesson.html#abs",
    "label": "القيمة المطلقة وخواصها"
   }
  },
@@ -593,7 +593,7 @@ const CH1_POOL = [
   "answerIndex": 1,
   "explanation": "<b>✅ الجواب الصحيح: 5</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step m\">\\(-\\frac{1}{3}\\cdot(-15)=5\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(|5|=5\\)</div></div>",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#abs", "page": 20,
+   "url": "chapters/chapter-1-lesson.html#abs",
    "label": "القيمة المطلقة وخواصها"
   }
  },
@@ -615,7 +615,7 @@ const CH1_POOL = [
   "answer": true,
   "explanation": "<b>✅ الجواب الصحيح: صح</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step\"><span class=\"sol-lbl\">مبرهنة (1-4) بالمقرر، ومعها</span><div class=\"m\">\\(\\left|\\frac{x}{y}\\right|=\\frac{|x|}{|y|}\\)</div></div></div>",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#abs", "page": 20,
+   "url": "chapters/chapter-1-lesson.html#abs",
    "label": "القيمة المطلقة وخواصها"
   }
  },
@@ -644,7 +644,7 @@ const CH1_POOL = [
   "answerIndex": 1,
   "explanation": "<b>✅ الجواب الصحيح: \\([-3,3]\\)</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step m\">\\(|x|\\le c \\iff -c\\le x\\le c\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(-3\\le x\\le3\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\([-3,3]\\)</div></div><b>❌ انتبه:</b> \\(]-\\infty,-3]\\cup[3,\\infty[\\) هو حل \\(|x|\\ge3\\).",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#abs", "page": 20,
+   "url": "chapters/chapter-1-lesson.html#abs",
    "label": "القيمة المطلقة وخواصها"
   }
  },
@@ -680,7 +680,7 @@ const CH1_POOL = [
   "answerIndex": 4,
   "explanation": "<b>✅ الجواب الصحيح: غير ذلك — القيمة الصحيحة 9</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step m\">\\(\\sqrt{x^2}=|x|\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(\\sqrt{(-9)^2}=|-9|=9\\)</div></div><div class=\"sol-step\" style=\"margin-top:6px\">القيمة الصحيحة مو بين الخيارات الأربعة ← «غير ذلك»</div>",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#abs", "page": 20,
+   "url": "chapters/chapter-1-lesson.html#abs",
    "label": "القيمة المطلقة وخواصها"
   }
  },

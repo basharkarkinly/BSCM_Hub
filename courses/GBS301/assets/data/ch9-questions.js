@@ -62,7 +62,7 @@ const CH9_POOL = [
   "answerIndex": 3,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#services", "page": 183,
+   "url": "chapters/chapter-9-lesson.html#services",
    "label": "خدمات أنظمة إدارة الامتحانات"
   }
  },
@@ -306,7 +306,7 @@ const CH9_POOL = [
   "answer": true,
   "explanation": "بيتفرّع منها فصول ومواد.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#banks", "page": 166,
+   "url": "chapters/chapter-9-lesson.html#banks",
    "label": "بنية المناهج وبنك الأسئلة والامتحانات"
   }
  },
@@ -328,7 +328,7 @@ const CH9_POOL = [
   "answer": false,
   "explanation": "تبعاً <b>لعدة مستويات</b> (الصعوبة، المهارات…).",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#banks", "page": 166,
+   "url": "chapters/chapter-9-lesson.html#banks",
    "label": "بنية المناهج وبنك الأسئلة والامتحانات"
   }
  },
@@ -351,7 +351,7 @@ const CH9_POOL = [
   "answerIndex": 3,
   "explanation": "يدوي (المعلم بيختار) وعشوائي (النظام بيختار حسب قيود المدرّس).",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#banks", "page": 166,
+   "url": "chapters/chapter-9-lesson.html#banks",
    "label": "بنية المناهج وبنك الأسئلة والامتحانات"
   }
  },
@@ -384,7 +384,7 @@ const CH9_POOL = [
   "answer": true,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#services", "page": 183,
+   "url": "chapters/chapter-9-lesson.html#services",
    "label": "خدمات أنظمة إدارة الامتحانات"
   }
  },
@@ -406,7 +406,7 @@ const CH9_POOL = [
   "answer": false,
   "explanation": "صارت <b>مؤتمتة</b>.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#services", "page": 183,
+   "url": "chapters/chapter-9-lesson.html#services",
    "label": "خدمات أنظمة إدارة الامتحانات"
   }
  },
@@ -535,7 +535,7 @@ const CH9_POOL = [
   "answer": true,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#services", "page": 183,
+   "url": "chapters/chapter-9-lesson.html#services",
    "label": "خدمات أنظمة إدارة الامتحانات"
   }
  },
@@ -605,7 +605,7 @@ const CH9_POOL = [
   "answerIndex": 0,
   "explanation": "والأسئلة والامتحانات بتنحط على مستواها.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#banks", "page": 166,
+   "url": "chapters/chapter-9-lesson.html#banks",
    "label": "بنية المناهج وبنك الأسئلة والامتحانات"
   }
  },
@@ -633,7 +633,7 @@ const CH9_POOL = [
   "answerIndex": 0,
   "explanation": "متل الصعوبة والزمن والعلامة العظمى.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#banks", "page": 166,
+   "url": "chapters/chapter-9-lesson.html#banks",
    "label": "بنية المناهج وبنك الأسئلة والامتحانات"
   }
  },
@@ -695,7 +695,7 @@ const CH9_POOL = [
   "answerIndex": 0,
   "explanation": "صح.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#exam-types", "page": 185,
+   "url": "chapters/chapter-9-lesson.html#exam-types",
    "label": "أنواع الامتحانات"
   }
  },

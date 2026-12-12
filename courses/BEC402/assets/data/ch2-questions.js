@@ -387,7 +387,7 @@ const CH2_POOL = [
   "answerIndex": 0,
   "explanation": "حالة محلولة بالتمارين.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#shifts", "page": 51,
+   "url": "chapters/chapter-2-lesson.html#shifts",
    "label": "انتقال التوازن وفجوات العرض والطلب"
   }
  },
@@ -421,7 +421,7 @@ const CH2_POOL = [
   "answerIndex": 0,
   "explanation": "حالة محلولة.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#shifts", "page": 51,
+   "url": "chapters/chapter-2-lesson.html#shifts",
    "label": "انتقال التوازن وفجوات العرض والطلب"
   }
  },

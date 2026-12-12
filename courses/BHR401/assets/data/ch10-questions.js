@@ -98,7 +98,7 @@ const CH10_POOL = [
   "answerIndex": 0,
   "explanation": "الأهداف المجردة = رغبة عامة بدون موقع محدد.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#objectives", "page": 189,
+   "url": "chapters/chapter-10-lesson.html#objectives",
    "label": "أهداف المسار الوظيفي"
   }
  },

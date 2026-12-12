@@ -230,7 +230,7 @@ const CH9_POOL = [
   ],
   "answerIndex": 3,
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#design-dims", "page": 180,
+   "url": "chapters/chapter-9-lesson.html#design-dims",
    "label": "الفصل 9"
   }
  },

@@ -13,7 +13,7 @@ const CH7_POOL = [
   "answerIndex": 1,
   "explanation": "الكمية المطلوبة من المستهلكين <b>بتنخفض</b> من Qe لـ Q، والحكومة بتشتري الفرق (Qc − Q). الباقي صحيح: السوق السوداء بترتبط بالسقف مو بالحد الأدنى.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#floor", "page": 171,
+   "url": "chapters/chapter-7-lesson.html#floor",
    "label": "تطبيقات: الحد الأدنى وضريبة الاستيراد"
   }
  },
@@ -30,7 +30,7 @@ const CH7_POOL = [
   "answerIndex": 0,
   "explanation": "عند 30: المطلوب 15 والمعروض محلياً 6 ← المستوردات <bdi dir=\"ltr\">15 − 6 = 9</bdi>.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#floor", "page": 171,
+   "url": "chapters/chapter-7-lesson.html#floor",
    "label": "تطبيقات: الحد الأدنى وضريبة الاستيراد"
   }
  },
@@ -47,7 +47,7 @@ const CH7_POOL = [
   "answerIndex": 0,
   "explanation": "من الجدول.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#floor", "page": 171,
+   "url": "chapters/chapter-7-lesson.html#floor",
    "label": "تطبيقات: الحد الأدنى وضريبة الاستيراد"
   }
  },
@@ -64,7 +64,7 @@ const CH7_POOL = [
   "answerIndex": 0,
   "explanation": "المطلوب 13 والمحلي 10 ← المستوردات 3 ← <bdi dir=\"ltr\">3 × 4 = 12</bdi>.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#floor", "page": 171,
+   "url": "chapters/chapter-7-lesson.html#floor",
    "label": "تطبيقات: الحد الأدنى وضريبة الاستيراد"
   }
  },

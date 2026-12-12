@@ -719,7 +719,7 @@ const CH1_POOL = [
   "explanation": "خطأ: قاعدة البيانات هي مجموعة البيانات المترابطة نفسها، أما نظام قاعدة البيانات فبيشمل البيانات مع البرمجيات (DBMS) والأجهزة والمستخدمين.",
   "answer": false,
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#c1-software", "page": 30,
+   "url": "chapters/chapter-1-lesson.html#c1-software",
    "label": "البرمجيات وأنواعها"
   }
  },

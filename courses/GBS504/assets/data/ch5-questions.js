@@ -82,7 +82,7 @@ const CH5_POOL = [
   "answerIndex": 1,
   "explanation": "SQL Server هو نظام قواعد بيانات فعلي يعتمد لغة SQL، بخلاف باقي البرامج المكتبية.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#c5-sql-names", "page": 181,
+   "url": "chapters/chapter-5-lesson.html#c5-sql-names",
    "label": "SQL"
   }
  },
@@ -150,7 +150,7 @@ const CH5_POOL = [
   "answerIndex": 0,
   "explanation": "Validation Rule هي الخاصية التي تحدد الشرط الذي يجب أن تحققه البيانات المُدخلة.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#c5-field-properties", "page": 172,
+   "url": "chapters/chapter-5-lesson.html#c5-field-properties",
    "label": "خصائص الحقل"
   }
  },
@@ -167,7 +167,7 @@ const CH5_POOL = [
   "answerIndex": 2,
   "explanation": "Validation Text هي النص الذي يظهر كرسالة خطأ عند مخالفة شرط Validation Rule.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#c5-field-properties", "page": 172,
+   "url": "chapters/chapter-5-lesson.html#c5-field-properties",
    "label": "خصائص الحقل"
   }
  },
@@ -252,7 +252,7 @@ const CH5_POOL = [
   "answerIndex": 2,
   "explanation": "لتخفيض السعر إلى (وليس بمقدار) 50% من قيمته، نضربه في 50%: price = price * 50%.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#c5-update-sql", "page": 163,
+   "url": "chapters/chapter-5-lesson.html#c5-update-sql",
    "label": "UPDATE / DROP / CREATE"
   }
  },
@@ -286,7 +286,7 @@ const CH5_POOL = [
   "answerIndex": 0,
   "explanation": "DROP TABLE هي الصيغة القياسية لحذف جدول كامل من قاعدة البيانات.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#c5-update-sql", "page": 163,
+   "url": "chapters/chapter-5-lesson.html#c5-update-sql",
    "label": "UPDATE / DROP / CREATE"
   }
  },
@@ -439,7 +439,7 @@ const CH5_POOL = [
   "answerIndex": 3,
   "explanation": "خاصية Caption تُظهر تسمية بديلة للحقل في واجهة عرض البيانات دون تعديل اسم الحقل الفعلي في التصميم.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#c5-field-properties", "page": 172,
+   "url": "chapters/chapter-5-lesson.html#c5-field-properties",
    "label": "خصائص الحقل"
   }
  },
@@ -592,7 +592,7 @@ const CH5_POOL = [
   "answerIndex": 3,
   "explanation": "GROUP BY مع دالة تجميعية (COUNT) هو الأسلوب الصحيح لحساب عدد السجلات لكل فئة من فئات عمود معيّن.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#c5-groupby", "page": 187,
+   "url": "chapters/chapter-5-lesson.html#c5-groupby",
    "label": "GROUP BY"
   }
  },
@@ -1024,7 +1024,7 @@ const CH5_POOL = [
   ],
   "answerIndex": 0,
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#c5-access-basics", "page": 172,
+   "url": "chapters/chapter-5-lesson.html#c5-access-basics",
    "label": "أساسيات Access"
   }
  },

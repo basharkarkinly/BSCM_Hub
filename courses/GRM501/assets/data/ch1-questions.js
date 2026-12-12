@@ -379,7 +379,7 @@ const CH1_POOL = [
   "answer": false,
   "explanation": "خطأ: لازم يكون في هدف واضح من وراء البحث، يعني اكتشاف شي محدد.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#what-is-research", "page": 9,
+   "url": "chapters/chapter-1-lesson.html#what-is-research",
    "label": "شو هو البحث الإداري؟"
   }
  },
@@ -602,7 +602,7 @@ const CH1_POOL = [
   "answer": false,
   "explanation": "خطأ: نتائجها أولية وهي نقطة انطلاق وليست قراراً جاهزاً.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#six-steps", "page": 14,
+   "url": "chapters/chapter-1-lesson.html#six-steps",
    "label": "خطوات البحث الإداري الست"
   }
  },

@@ -99,7 +99,7 @@ const CH2_POOL = [
   "answerIndex": 3,
   "explanation": "الأهداف الذكية SMART: محددة، قابلة للقياس (كمية)، طموحة، واقعية، محددة بزمن. \"نوعية\" ليست منها.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#objectives",
+   "url": "chapters/chapter-2-lesson.html#objectives", "page": 27,
    "label": "تحديد أهداف المنظمة"
   }
  },
@@ -167,7 +167,7 @@ const CH2_POOL = [
   "answerIndex": 3,
   "explanation": "وكمان القدرات المتميزة للمنظمة خصوصاً قدرات الأفراد ومواهبهم.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#mission",
+   "url": "chapters/chapter-2-lesson.html#mission", "page": 27,
    "label": "تحديد مهمة المنظمة"
   }
  },
@@ -679,7 +679,7 @@ const CH2_POOL = [
   "answer": false,
   "explanation": "خطأ — لا يجب أن يكون واسعاً لدرجة تخلق مشاكل (مثال Levi's) ولا ضيقاً لدرجة تقيّد نشاط الشركة.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#mission",
+   "url": "chapters/chapter-2-lesson.html#mission", "page": 27,
    "label": "تحديد مهمة المنظمة"
   }
  },
@@ -832,6 +832,34 @@ const CH2_POOL = [
   "ref": {
    "url": "chapters/chapter-2-lesson.html#plan", "page": 49,
    "label": "الخطة التسويقية ومكوناتها"
+  }
+ },
+ {
+  "origin": "gen",
+  "type": "mcq",
+  "question": "سوق جاذبيتو منخفضة والشركة مركزها التنافسي فيه ضعيف. حسب مصفوفة جنرال إلكتريك الاستراتيجية المناسبة:",
+  "options": [
+   "احصد أو استبعد",
+   "استثمر من أجل النمو",
+   "حافظ على مركزك واسعَ للنمو",
+   "ضاعف الإعلان"
+  ],
+  "answerIndex": 0,
+  "explanation": "المنطقة (3): جاذبية منخفضة + مركز ضعيف ← احصد أو استبعد. الاستثمار للنمو للمنطقة (1).",
+  "ref": {
+   "url": "chapters/chapter-2-lesson.html#ge-matrix", "page": 39,
+   "label": "مصفوفة جاذبية السوق"
+  }
+ },
+ {
+  "origin": "gen",
+  "type": "tf",
+  "question": "بيان مهمة شركة ملابس «نحنا بنسعد الناس» بيعتبر بيان مهمة جيد لأنو شامل.",
+  "answer": false,
+  "explanation": "البيان لازم ما يكون واسع كتير ولا ضيق كتير، و«بنسعد الناس» واسع لدرجة ما بيحدد العملاء والمنتجات.",
+  "ref": {
+   "url": "chapters/chapter-2-lesson.html#mission", "page": 27,
+   "label": "مهمة المنظمة"
   }
  }
 ];

@@ -522,5 +522,22 @@ const CH11_POOL = [
    "url": "chapters/chapter-11-lesson.html#conflict", "page": 242,
    "label": "إدارة نزاع القنوات"
   }
+ },
+ {
+  "origin": "gen",
+  "type": "mcq",
+  "question": "معمل بيبيع لتاجر جملة، والتاجر للدكاكين، والدكاكين للمستهلك. طول القناة:",
+  "options": [
+   "مستويين",
+   "مستوى صفر",
+   "مستوى واحد",
+   "تلات مستويات"
+  ],
+  "answerIndex": 0,
+  "explanation": "طول القناة = عدد مستويات الوسطاء. هون في وسيطين (جملة وتجزئة) ← مستويين.",
+  "ref": {
+   "url": "chapters/chapter-11-lesson.html#levels", "page": 232,
+   "label": "مستويات القناة"
+  }
  }
 ];

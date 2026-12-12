@@ -136,6 +136,8 @@
     ".sidebar-link.scs-lk{cursor:pointer}.sidebar-link.scs-lk .scs-free{font-size:.72rem;padding:0 7px}",
     ".scs-strip{display:block;width:100%;flex:0 0 100%;box-sizing:border-box;background:#E7F7EF;border:1px solid #BDE8D2;color:#14583D;border-radius:14px;padding:12px 16px;margin:16px 0 4px;font-size:.95rem;line-height:1.8;font-family:inherit}",
     ".scs-strip a{color:#0E6B4A;font-weight:800}",
+    ".scs-print-ch{display:inline-flex;align-items:center;gap:4px;margin-top:10px;padding:6px 14px;border-radius:999px;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.35);color:#fff;font-size:.86rem;font-weight:700;text-decoration:none}",
+    ".scs-print-ch:hover{background:rgba(255,255,255,.22)}",
     ".scs-gold{box-sizing:border-box;background:#FFF8EC;border:1px solid #FFD79A;border-inline-start:5px solid #FF9F1C;color:#3A2A08;border-radius:14px;padding:12px 16px;margin:0 0 16px;font-size:.93rem;line-height:1.9;font-family:inherit;text-align:start}",
     ".scs-gold b{color:#8A5300}",
     ".hero .scs-gold{background:rgba(255,255,255,.1);border-color:rgba(255,255,255,.22);border-inline-start-color:#FF9F1C;color:inherit;margin:16px 0 0;max-width:640px}",
@@ -269,6 +271,26 @@
     if (q && q.parentNode && !q.parentNode.querySelector(".scs-gold")) q.parentNode.insertBefore(box(), q);
     var cta = document.querySelector(".hero .cta-row");
     if (cta && document.querySelector(".chapters-grid") && !cta.parentNode.querySelector(".scs-gold")) cta.parentNode.insertBefore(box(), cta.nextSibling);
+  }
+  /* 🖨 نسخة للطباعة (print.html + print.js): زر «اطبع المقرر» بصفحة المادة، و«اطبع هالفصل» براس كل درس أو جزء */
+  function printButtons() {
+    var m = /\/courses\/([A-Za-z0-9_\-]+)\/(.*)$/.exec(location.pathname);
+    if (!m || !HUB || m[1] === "ENG_PT" || document.querySelector(".scs-print")) return;
+    var code = m[1], rest = decodeURIComponent(m[2]);
+    var url = HUB + "print.html?c=" + encodeURIComponent(code);
+    var cta = document.querySelector(".hero .cta-row");
+    if (cta && document.querySelector(".chapters-grid") && /^(index\.html)?$/.test(rest)) {
+      var a = document.createElement("a"); a.className = "btn btn-ghost scs-print"; a.href = url; a.target = "_blank"; a.rel = "noopener";
+      a.textContent = "🖨 اطبع المقرر"; a.title = "نسخة ورقية: الشرح والأمثلة المحلولة، وأسئلة كل فصل مع أجوبتها ورقم الصفحة";
+      cta.appendChild(a);
+      return;
+    }
+    var ch = /^chapters\/chapter-(\d+)-(lesson|part-\d+)\.html$/.exec(rest);
+    var head = document.querySelector(".lesson-header .wrap") || document.querySelector(".lesson-header");
+    if (!ch || !head) return;
+    var b = document.createElement("a"); b.className = "scs-print scs-print-ch"; b.href = url + "&ch=" + ch[1]; b.target = "_blank"; b.rel = "noopener";
+    b.textContent = "🖨 اطبع هالفصل"; b.title = "نسخة ورقية للفصل كامل مع أسئلتو وأجوبتها";
+    head.appendChild(b);
   }
   function setupMore() {
     var root = document.documentElement;
@@ -673,7 +695,7 @@
   function init(opts) {
     opts = opts || {};
     onDom(function () {
-      if (isCoursePage()) { setupMore(); refHighlight(); goldenRule(); }
+      if (isCoursePage()) { setupMore(); refHighlight(); goldenRule(); printButtons(); }
       var open = opts.guest || isTrialPage();
       if (open && window.SCAuth) {
         var s0 = SCAuth.getSession();

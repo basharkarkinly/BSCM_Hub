@@ -1,0 +1,124 @@
+/* Support Channel — نسخة للطباعة (print.html). بتنحمّل بعد تنسيقات المقرر وبتحوّلها لورق أبيض وأسود واضح. */
+
+/* ---------- على الشاشة: معاينة متل الورق ---------- */
+body.pv-body{ background:#e9ecef; }
+.pv-tools{ position:sticky; top:0; z-index:50; background:#fff; border-bottom:1px solid #d5d9de; box-shadow:0 2px 8px rgba(0,0,0,.06); padding:10px 16px; }
+.pv-tools-in{ max-width:820px; margin:0 auto; display:flex; flex-wrap:wrap; align-items:center; gap:10px 18px; font-size:.95rem; }
+.pv-tools-in b{ flex:1 1 100%; font-size:1.02rem; }
+.pv-tools label{ display:inline-flex; gap:6px; align-items:center; cursor:pointer; }
+.pv-tools input:disabled + *{ opacity:.5; }
+.pv-print{ display:inline-block; margin-inline-start:auto; background:#1F3A5F; color:#fff !important; border:0; border-radius:10px; padding:9px 18px; font:inherit; font-weight:700; cursor:pointer; text-decoration:none; }
+.pv-print:disabled{ opacity:.5; cursor:wait; }
+.pv-tip{ max-width:820px; margin:6px auto 0; font-size:.82rem; color:#555; }
+.pv-status{ max-width:820px; margin:40px auto; text-align:center; font-size:1.05rem; line-height:2.2; }
+.pv-status[hidden]{ display:none; }
+.pv-status a{ margin:0 6px; }
+
+.pv-sheet{ display:table; width:100%; max-width:820px; margin:18px auto 60px; background:#fff; border-collapse:collapse; box-shadow:0 2px 14px rgba(0,0,0,.12); }
+.pv-sheet[hidden]{ display:none; }
+.pv-sheet > thead td, .pv-sheet > tfoot td, .pv-sheet > tbody > tr > td{ padding:0 26px; border:0; }
+.pv-head{ display:flex; align-items:center; gap:10px; padding:12px 0 8px; border-bottom:1.5px solid #222; margin-bottom:10px; }
+.pv-head img{ height:30px; width:auto; }
+.pv-site{ font-weight:800; font-size:1rem; color:#000; }
+.pv-course{ margin-inline-start:auto; font-size:.8rem; color:#333; }
+.pv-foot{ display:flex; justify-content:space-between; gap:10px; border-top:1px solid #999; padding:6px 0 10px; margin-top:12px; font-size:.7rem; color:#333; direction:rtl; }
+
+/* ---------- الورقة نفسها: أبيض وأسود ---------- */
+#pv-doc{ color:#111; font-size:14.5px; line-height:1.85; }
+#pv-doc *{ color:#111 !important; background:transparent !important; box-shadow:none !important; text-shadow:none !important; animation:none !important; transition:none !important; }
+#pv-doc .block{ margin:0 0 14px; padding:0; border:0; border-radius:0; max-width:none; }
+#pv-doc .block h2{ font-size:1.18rem; margin:18px 0 8px; padding-bottom:4px; border-bottom:1px solid #bbb; break-after:avoid; }
+#pv-doc h3{ font-size:1.02rem; margin:12px 0 6px; break-after:avoid; }
+#pv-doc .idx{ display:inline-flex; align-items:center; justify-content:center; min-width:26px; height:26px; border:1.5px solid #111; border-radius:50%; font-size:.85rem; margin-inline-end:6px; }
+#pv-doc .simple, #pv-doc .idea-ex, #pv-doc .example, #pv-doc .callout, #pv-doc .chapter-intro-box,
+#pv-doc .quick-card, #pv-doc .sol, #pv-doc .accordion, #pv-doc .syllabus-note, #pv-doc .memo-box{
+  border:1px solid #9a9a9a !important; border-radius:8px; padding:8px 12px; margin:8px 0;
+}
+#pv-doc .simple{ border-inline-start:4px solid #444 !important; }
+#pv-doc .idea-ex{ border-inline-start:4px double #444 !important; }
+#pv-doc .example{ border-style:dashed !important; }
+#pv-doc .simple-tag, #pv-doc .idea-tag, #pv-doc .sum-tag, #pv-doc .sf-tag, #pv-doc .tag{ display:inline-block; font-weight:800; font-size:.82rem; border:1px solid #777; border-radius:20px; padding:0 8px; margin:0 0 4px 6px; }
+#pv-doc .keyword-chip{ display:inline-block; border:1px solid #888; border-radius:14px; padding:0 8px; margin:2px; font-size:.82rem; }
+#pv-doc .quick-grid{ display:grid; grid-template-columns:repeat(auto-fit,minmax(200px,1fr)); gap:8px; }
+#pv-doc .quick-card{ margin:0; }
+#pv-doc table{ border-collapse:collapse; width:100%; margin:6px 0; }
+#pv-doc table td, #pv-doc table th{ border:1px solid #888; padding:4px 8px; }
+#pv-doc table tr.h td, #pv-doc table th{ font-weight:800; border-bottom:2px solid #333; }
+#pv-doc .tbl-wrap{ overflow:visible; }
+#pv-doc .m.calc, #pv-doc .calc{ border:1px solid #bbb; border-radius:6px; padding:2px 8px; white-space:normal; }
+#pv-doc .pv-details{ display:block; border:1px solid #aaa; border-radius:8px; padding:6px 10px; margin:8px 0; }
+#pv-doc .pv-summary{ display:flex; gap:8px; font-weight:800; cursor:default; }
+#pv-doc .pv-summary::after, #pv-doc .pv-summary::before{ display:none !important; content:none !important; }
+#pv-doc .pv-details > .sol{ margin:8px 0 0; }
+#pv-doc img{ max-width:100%; height:auto; }
+#pv-doc a{ text-decoration:none; }
+#pv-doc .timeline{ padding-inline-start:0; }
+#pv-doc .timeline li{ list-style:none; border-inline-start:2px solid #777; padding-inline-start:12px; margin:4px 0; }
+#pv-doc .marker{ display:inline-block; min-width:20px; border:1px solid #111; border-radius:50%; text-align:center; font-size:.75rem; margin-inline-end:6px; }
+#pv-doc .flow4{ display:flex; flex-wrap:wrap; align-items:center; gap:6px; }
+#pv-doc .flow4 > div{ border:1px solid #888; border-radius:8px; padding:4px 10px; }
+
+/* الغلاف */
+.pv-cover{ text-align:center; padding:50px 10px 20px; }
+.pv-cover-logo{ width:220px; max-width:60%; height:auto; }
+.pv-cover-site{ font-size:1.7rem; font-weight:900; margin-top:4px; }
+.pv-cover-slogan{ font-size:.92rem; margin-top:4px; }
+.pv-cover h1{ font-size:1.7rem; margin:34px 0 6px; border:2px solid #111; border-radius:12px; display:inline-block; padding:10px 26px; }
+.pv-cover-sub{ font-size:.95rem; }
+.pv-toc{ text-align:start; max-width:480px; margin:26px auto 0; padding:0; columns:1; }
+.pv-toc li{ list-style:none; border-bottom:1px dotted #999; padding:4px 2px; }
+.pv-toc li span{ display:inline-block; min-width:72px; font-weight:800; }
+.pv-cover-note{ margin-top:30px; font-size:.85rem; line-height:1.9; border:1px dashed #999; border-radius:10px; padding:8px 12px; }
+
+/* رأس الفصل */
+.pv-chapter{ padding-top:6px; }
+.pv-ch-head{ border:2px solid #111; border-radius:12px; padding:10px 16px; margin:6px 0 12px; }
+.pv-ch-n{ font-size:.85rem; font-weight:700; }
+.pv-ch-head h1{ font-size:1.5rem; margin:2px 0 0; }
+.pv-intro{ font-size:.95rem; margin:0 0 10px; }
+.pv-part{ font-size:1.25rem !important; margin:22px 0 10px !important; padding:6px 12px; border:1.5px solid #333 !important; border-radius:8px; break-after:avoid; }
+
+/* الأسئلة */
+.pv-qs{ margin-top:18px; }
+.pv-qs-title{ font-size:1.25rem; border-top:2px solid #111; border-bottom:2px solid #111; padding:6px 0; margin:0 0 6px; }
+.pv-qs-title small{ font-size:.8rem; font-weight:400; }
+.pv-qs-note{ font-size:.85rem; margin:0 0 10px; }
+.pv-qlist{ padding-inline-start:26px; margin:0; }
+.pv-q{ margin:0 0 10px; padding-bottom:8px; border-bottom:1px dotted #bbb; break-inside:avoid; }
+.pv-qt{ font-weight:700; }
+.pv-tf{ font-weight:400; font-size:.85rem; }
+.pv-opts{ list-style:none; padding:0; margin:3px 0; display:grid; grid-template-columns:1fr 1fr; gap:1px 16px; }
+.pv-opts li{ padding:1px 4px; }
+.pv-opts li.ok{ font-weight:800; border:1.5px solid #111; border-radius:6px; }
+.pv-l{ font-weight:700; }
+.pv-ans{ margin-top:3px; font-size:.92rem; }
+.pv-page{ display:inline-block; margin-inline-start:10px; border:1px solid #777; border-radius:12px; padding:0 8px; font-size:.8rem; font-weight:700; }
+.pv-why{ font-size:.88rem; margin-top:2px; }
+.pv-key{ margin-top:14px; border:1.5px solid #333; border-radius:10px; padding:8px 14px; }
+.pv-key h3{ margin:0 0 6px; font-size:1.05rem; }
+.pv-klist{ padding-inline-start:26px; margin:0; font-size:.9rem; }
+.pv-klist li{ margin-bottom:4px; break-inside:avoid; }
+
+/* صِل بخط */
+.pv-mround{ margin:12px 0 18px; break-inside:avoid; }
+.pv-mround h3{ font-size:1.05rem; margin:0 0 6px; }
+.pv-mtable{ width:100%; border-collapse:separate !important; border-spacing:0 6px; }
+.pv-mtable td{ border:0 !important; padding:4px 6px !important; vertical-align:middle; font-size:.92rem; }
+.pv-ml, .pv-mr{ width:42%; border:1px solid #999 !important; border-radius:8px; }
+.pv-gap{ width:12%; }
+.pv-dot{ width:2%; font-size:.7rem; text-align:center; }
+
+/* ---------- الطباعة ---------- */
+@page{ size:A4; margin:10mm 11mm 10mm; }
+@media print{
+  html, body, body.pv-body{ background:#fff !important; margin:0; padding:0; }
+  body > *:not(.pv-sheet){ display:none !important; }
+  .pv-sheet{ max-width:none; margin:0; box-shadow:none; }
+  .pv-sheet > thead td, .pv-sheet > tfoot td, .pv-sheet > tbody > tr > td{ padding:0; }
+  #pv-doc{ font-size:12.5px; line-height:1.75; }
+  .pv-cover{ break-after:page; padding-top:70px; }
+  .pv-chapter{ break-before:page; }
+  .pv-cover + .pv-chapter{ break-before:auto; }
+  #pv-doc .simple, #pv-doc .idea-ex, #pv-doc .example, #pv-doc .quick-card, #pv-doc tr, #pv-doc .sol-step, #pv-doc .timeline li{ break-inside:avoid; }
+  #pv-doc h2, #pv-doc h3, #pv-doc .pv-ch-head{ break-after:avoid; }
+}

@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>نسخة للطباعة — Support Channel</title>
+<meta name="robots" content="noindex">
+<link rel="icon" type="image/png" sizes="192x192" href="assets/img/favicon.png">
+<style>.guard{visibility:hidden}</style>
+<link rel="stylesheet" href="assets/style.css?v=20261201b">
+<link rel="stylesheet" href="assets/print.css?v=20261212a">
+<!-- تنسيقات المقرر نفسو بتنضاف من print.js (لحتى الشرح يطلع متل ما هو) -->
+</head>
+<body class="guard pv-body">
+
+<div class="topbar">
+  <a class="brand" href="index.html" style="text-decoration:none;"><img src="assets/img/support-channel-logo.png" alt="Support Channel" class="brand-logo"> Support Channel</a>
+</div>
+
+<div class="pv-tools" id="pv-tools">
+  <div class="pv-tools-in">
+    <b id="pv-what">🖨 نسخة للطباعة</b>
+    <label><input type="checkbox" id="pv-q" checked> أسئلة الفصل وأجوبتها</label>
+    <label><input type="checkbox" id="pv-key"> الأجوبة بآخر كل فصل (مو تحت السؤال)</label>
+    <button type="button" class="pv-print" id="pv-print" disabled>🖨 اطبع / احفظ PDF</button>
+  </div>
+  <div class="pv-tip">💡 من نافذة الطباعة فيك تختار «حفظ كـ PDF» بدل الطابعة، وفيك تختار صفحات معيّنة بس.</div>
+</div>
+
+<div class="pv-status" id="pv-status">⏳ عم نجهّز الصفحات…</div>
+
+<table class="pv-sheet" id="pv-sheet" hidden>
+  <thead><tr><td>
+    <div class="pv-head">
+      <img src="assets/img/support-channel-logo.png" alt="Support Channel">
+      <span class="pv-site">Support Channel</span>
+      <span class="pv-course" id="pv-head-course"></span>
+    </div>
+  </td></tr></thead>
+  <tbody><tr><td id="pv-doc"></td></tr></tbody>
+  <tfoot><tr><td>
+    <div class="pv-foot">
+      <span>basharkarkinly.github.io/BSCM_Hub</span>
+      <span>للمراجعة · ما بيغني عن الكتاب</span>
+      <span>📢 t.me/karkinlysupportchannel</span>
+    </div>
+  </td></tr></tfoot>
+</table>
+
+<script src="assets/config.js"></script>
+<script src="assets/auth.js"></script>
+<script src="assets/shell.js"></script>
+<script src="assets/print.js?v=20261212a"></script>
+</body>
+</html>

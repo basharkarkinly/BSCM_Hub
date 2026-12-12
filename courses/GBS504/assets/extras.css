@@ -283,3 +283,7 @@ details.fn-more summary .fn-num{ background:var(--teal); }
 table.npv-t{ font-size:.82rem; }
 table.npv-t th, table.npv-t td{ padding:6px 6px; }
 .npv-n{ direction:ltr; unicode-bidi:isolate; text-align:left !important; white-space:nowrap; font-variant-numeric:tabular-nums; }
+.sqlx{ margin:10px 0; }
+.sqlx .fn-syntax{ margin-bottom:4px; }
+.sqlx-r{ background:var(--success-bg); border:1px solid #BDEBD9; border-radius:10px; padding:6px 12px; font-size:.9rem; font-weight:700; }
+.story{ line-height:1.9; }

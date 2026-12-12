@@ -96,7 +96,7 @@ const CH7_POOL = [
   "answer": false,
   "explanation": "خطأ: خمس استراتيجيات.",
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#thomas-kilmann",
+   "url": "chapters/chapter-7-lesson.html#thomas-kilmann", "page": 291,
    "label": "نموذج توماس وكيلمان"
   }
  },
@@ -544,6 +544,74 @@ const CH7_POOL = [
   "ref": {
    "url": "chapters/chapter-7-lesson.html#conflict-importance", "page": 277,
    "label": "أهمية ومزايا إدارة الصراع"
+  }
+ },
+ {
+  "origin": "gen",
+  "type": "mcq",
+  "question": "مدير عام أنهى خلاف بين موظفين بقرار «الكل إيميل، وخلص». الأسلوب حسب توماس وكيلمان:",
+  "options": [
+   "التنافس (القوة)",
+   "التعاون",
+   "الحل الوسط",
+   "التنازل"
+  ],
+  "answerIndex": 0,
+  "explanation": "غير متعاون وحازم واستخدام السلطة لإنهاء الصراع بسرعة = التنافس.",
+  "ref": {
+   "url": "chapters/chapter-7-lesson.html#thomas-kilmann", "page": 291,
+   "label": "نموذج توماس وكيلمان"
+  }
+ },
+ {
+  "origin": "gen",
+  "type": "mcq",
+  "question": "موظف قال لزميلو «خلص، متل ما بدك» ليحافظ عالعلاقة. الأسلوب:",
+  "options": [
+   "التنازل",
+   "التجنب",
+   "التعاون",
+   "التنافس"
+  ],
+  "answerIndex": 0,
+  "explanation": "متعاون وغير حازم، إعطاء الأفضلية لمصلحة الغير = التنازل (الإيثار).",
+  "ref": {
+   "url": "chapters/chapter-7-lesson.html#thomas-kilmann", "page": 291,
+   "label": "نموذج توماس وكيلمان"
+  }
+ },
+ {
+  "origin": "gen",
+  "type": "mcq",
+  "question": "قائد مسؤول عن رضا العملاء بس ما عندو أي صلاحية على السائقين يلي بيسببوا التأخير. سبب الصراع هون:",
+  "options": [
+   "عدم تكافؤ السلطة والمسؤولية",
+   "اختلاف الثقافة",
+   "الصراع الوظيفي على التمويل",
+   "الرضا الوظيفي"
+  ],
+  "answerIndex": 0,
+  "explanation": "مسؤولية بلا سلطة موازية = عدم تكافؤ السلطة والمسؤولية.",
+  "ref": {
+   "url": "chapters/chapter-7-lesson.html#conflict-causes", "page": 278,
+   "label": "أسباب الصراع"
+  }
+ },
+ {
+  "origin": "gen",
+  "type": "mcq",
+  "question": "خلاف بين موظفين على «تلفون ولا إيميل للرد؟» طلّع حل أحسن. نوع الصراع:",
+  "options": [
+   "بنّاء",
+   "هدّام",
+   "شخصي",
+   "هيكلي"
+  ],
+  "answerIndex": 0,
+  "explanation": "الصراع على الآليات والخطط (صراع مهام) بنّاء وإيجابي.",
+  "ref": {
+   "url": "chapters/chapter-7-lesson.html#conflict-types", "page": 284,
+   "label": "أنواع الصراع"
   }
  }
 ];

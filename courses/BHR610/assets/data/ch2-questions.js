@@ -19,7 +19,7 @@ const CH2_POOL = [
   "answer": false,
   "explanation": "خطأ: المرحلة الأولى هي التشكيل. الترتيب: التشكيل، العاصفة، التنميط، الإنجاز، الانتهاء.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#stages",
+   "url": "chapters/chapter-2-lesson.html#stages", "page": 71,
    "label": "دورة حياة الفريق"
   }
  },
@@ -97,7 +97,7 @@ const CH2_POOL = [
   "answerIndex": 1,
   "explanation": "التشكيل، العاصفة، التنميط، الإنجاز، الانتهاء.",
   "ref": {
-   "url": "chapters/chapter-2-lesson.html#stages",
+   "url": "chapters/chapter-2-lesson.html#stages", "page": 71,
    "label": "دورة حياة الفريق"
   }
  },
@@ -506,6 +506,68 @@ const CH2_POOL = [
   "ref": {
    "url": "chapters/chapter-2-lesson.html#norming", "page": 74,
    "label": "مرحلة التنميط"
+  }
+ },
+ {
+  "origin": "gen",
+  "type": "mcq",
+  "question": "بفريق مشروع، صار خلاف حاد بين عضوين مين بيقرر الصيغة، والقائد منع التجريح ورجّعن للهدف. الفريق بأي مرحلة؟",
+  "options": [
+   "العاصفة (الاضطراب)",
+   "التشكيل",
+   "التنميط والمعايرة",
+   "الانتهاء"
+  ],
+  "answerIndex": 0,
+  "explanation": "كتير نزاعات وتنافس = مرحلة العاصفة، والقائد بيدعم وما بيسمح بالإهانات.",
+  "ref": {
+   "url": "chapters/chapter-2-lesson.html#stages", "page": 71,
+   "label": "دورة حياة الفريق"
+  }
+ },
+ {
+  "origin": "gen",
+  "type": "mcq",
+  "question": "قائد عمل جدول «مين بيعمل شو» ليوضّح الأدوار والتوقعات. هاد منهج:",
+  "options": [
+   "تعريف الدور",
+   "ما بين الأشخاص",
+   "القيم",
+   "الكينونة الاجتماعية"
+  ],
+  "answerIndex": 0,
+  "explanation": "منهج تعريف الدور بيركّز على توضيح الأدوار والتوقعات، على ما يفعله الناس مو مشاعرهم.",
+  "ref": {
+   "url": "chapters/chapter-2-lesson.html#approaches", "page": 62,
+   "label": "مناهج بناء فرق العمل"
+  }
+ },
+ {
+  "origin": "gen",
+  "type": "mcq",
+  "question": "لحملة «أفكار جديدة» القائد جاب ناس من أقسام مختلفة بدل ناس متشابهين. ليش؟",
+  "options": [
+   "لأنو الإبداع بيحتاج تنوع",
+   "لأنو الفريق المتجانس أسرع بالإبداع",
+   "لأنو التنوع بيلغي الصراع",
+   "لأنو الإدارة العليا لازم تختار"
+  ],
+  "answerIndex": 0,
+  "explanation": "الفريق المتجانس أفضل للسرعة والسرية، بس مو للأعمال الإبداعية لأنها بتحتاج تنوع.",
+  "ref": {
+   "url": "chapters/chapter-2-lesson.html#selection", "page": 59,
+   "label": "معايير اختيار أعضاء الفريق"
+  }
+ },
+ {
+  "origin": "gen",
+  "type": "tf",
+  "question": "إذا لاحظ القائد إنو مستوى الهدر بالقسم نزل، فهاد مؤشر إنو القسم بحاجة لبناء فريق.",
+  "answer": false,
+  "explanation": "المؤشر هو ارتفاع الهدر مو انخفاضه.",
+  "ref": {
+   "url": "chapters/chapter-2-lesson.html#indicators", "page": 58,
+   "label": "مؤشرات الحاجة لبناء الفرق"
   }
  }
 ];

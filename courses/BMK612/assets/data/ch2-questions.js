@@ -1885,5 +1885,22 @@ const CH2_POOL = [
     "early adopters": "المتبنّين الأوائل"
    }
   }
+ },
+ {
+  "origin": "gen",
+  "type": "mcq",
+  "question": "إعلان قهوة بيبيّن العيلة كلها مجتمعة لأنو البلد ثقافتو:",
+  "options": [
+   "جماعية Collectivist",
+   "فردية Individualist",
+   "ذكورية",
+   "قصيرة الأمد"
+  ],
+  "answerIndex": 0,
+  "explanation": "بالثقافة الجماعية الكل جوّا مجموعات متماسكة، فالرسالة بتركّز على المجموعة.",
+  "ref": {
+   "url": "chapters/chapter-2-lesson.html#hofstede", "page": 41,
+   "label": "أبعاد هوفستيد"
+  }
  }
 ];

@@ -1333,5 +1333,22 @@ const CH4_POOL = [
     "All of the above": "جميع ما سبق"
    }
   }
+ },
+ {
+  "origin": "gen",
+  "type": "mcq",
+  "question": "استبيان انترجم للغة الهدف، ومترجم تاني رجّعو للغة الأصلية ليتأكدوا من المعنى. هالطريقة:",
+  "options": [
+   "Back translation",
+   "Parallel translation",
+   "Online survey",
+   "Focus group"
+  ],
+  "answerIndex": 0,
+  "explanation": "Back translation بتزيد الفهم والصدق: مترجم تاني بيرجّع الترجمة للغة الأصلية.",
+  "ref": {
+   "url": "chapters/chapter-4-lesson.html#methods", "page": 80,
+   "label": "طرق جمع البيانات"
+  }
  }
 ];

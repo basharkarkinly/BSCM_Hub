@@ -1135,5 +1135,22 @@ const CH7_POOL = [
     "manufacturing alliances": "تحالفات التصنيع"
    }
   }
+ },
+ {
+  "origin": "gen",
+  "type": "mcq",
+  "question": "شركة عمّرت معمل جديد من الصفر ببلد تاني بملكية 100%. هاد:",
+  "options": [
+   "Green-field investment",
+   "Acquisition",
+   "Joint venture",
+   "Licensing"
+  ],
+  "answerIndex": 0,
+  "explanation": "Green-field = تأسيس جديد كشكل من أشكال FDI والملكية الكاملة.",
+  "ref": {
+   "url": "chapters/chapter-7-lesson.html#investment", "page": 133,
+   "label": "الاستثمار"
+  }
  }
 ];

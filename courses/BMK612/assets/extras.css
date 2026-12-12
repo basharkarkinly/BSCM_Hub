@@ -287,3 +287,8 @@ ul.mini li{ margin-bottom:4px; }
 .pe-t tr.off td{ color:var(--muted); text-decoration:line-through; }
 .pe-t tr.off td:nth-child(2){ text-decoration:none; }
 .pe-res{ margin:10px 0; padding:12px 14px; border-radius:12px; background:#FFF4E0; font-size:1.05rem; }
+.idea-ex{ background:#FFF8EE; border:1px solid #F3D9B1; border-right:5px solid #8B5A2B; border-radius:12px; padding:10px 14px; margin:10px 0; line-height:1.95; }
+b.ltr, .ltr{ direction:ltr; unicode-bidi:isolate; display:inline-block; }
+.m.calc{ direction:ltr; unicode-bidi:isolate; text-align:center; font-weight:700; font-size:1rem; padding:6px 4px; overflow-x:auto; white-space:nowrap; }
+.sol-note{ font-size:.86rem; color:var(--muted); line-height:1.8; margin-top:2px; }
+.idea-ex .m.calc{ background:#fff; border-radius:8px; margin:4px 0; }

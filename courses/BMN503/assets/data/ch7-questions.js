@@ -272,7 +272,7 @@ const CH7_POOL = [
   ],
   "answerIndex": 3,
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#size",
+   "url": "chapters/chapter-7-lesson.html#size", "page": 133,
    "label": "الفصل 7"
   }
  },
@@ -346,5 +346,22 @@ const CH7_POOL = [
    "label": "طرق قياس حجم المنظمة"
   },
   "book": 6
+ },
+ {
+  "origin": "gen",
+  "type": "mcq",
+  "question": "فني وحيد بيعرف يصلّح آلة الإنتاج الرئيسية، والكل بيسمع كلمتو. مصدر قوتو:",
+  "options": [
+   "امتلاك موارد نادرة (معرفة)",
+   "المركز الوظيفي",
+   "شبكة العلاقات",
+   "السلطة الرسمية"
+  ],
+  "answerIndex": 0,
+  "explanation": "امتلاك المعرفة أو المهارة النادرة يلي بتعتمد عليها المنظمة بيعطي قدرة حتى بلا منصب.",
+  "ref": {
+   "url": "chapters/chapter-7-lesson.html#power", "page": 137,
+   "label": "مصادر القوة"
+  }
  }
 ];

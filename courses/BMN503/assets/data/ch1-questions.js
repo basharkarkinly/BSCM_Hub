@@ -310,7 +310,7 @@ const CH1_POOL = [
   ],
   "answerIndex": 0,
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#components-causes",
+   "url": "chapters/chapter-1-lesson.html#components-causes", "page": 10,
    "label": "مسببات التكوين"
   }
  },
@@ -355,7 +355,7 @@ const CH1_POOL = [
    "عمليات التحويل"
   ],
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#role",
+   "url": "chapters/chapter-1-lesson.html#role", "page": 9,
    "label": "دور المنظمة"
   }
  },

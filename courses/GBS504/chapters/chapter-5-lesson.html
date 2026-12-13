@@ -20,7 +20,7 @@
 <link rel="apple-touch-icon" href="../../../assets/img/favicon.png">
 <style>.guard{visibility:hidden}</style>
 <link rel="stylesheet" href="../assets/style.css?v=20261212p">
-<link rel="stylesheet" href="../assets/extras.css?v=20261212b">
+<link rel="stylesheet" href="../assets/extras.css?v=20261213a">
 </head>
 <body class="guard">
 
@@ -41,6 +41,9 @@
 
   <div class="block" id="c5-access-basics">
     <h2><span class="idx">1</span> أساسيات Access</h2>
+<div class="simple" id="c5-zero-access"><span class="simple-tag">💬 أول مرة بتسمع فيها؟</span><p style="margin:4px 0 8px"><b>قاعدة البيانات</b> = «مجموعة من المعلومات ذات الصلة»، متل دفاتر رامي بسلّة الحارة بس بملف واحد عالحاسوب. و<b>Access</b> هو البرنامج يلي بيديرها. فيه <b>4 كائنات رئيسية</b>:</p><div class="tbl-wrap"><table class="cmp"><tr><th>الكائن</th><th>شو بيعمل</th><th>مثال بسلّة الحارة</th></tr><tr><td><b>الجداول</b></td><td><b>بتخزّن</b> البيانات</td><td>جدول الزبائن، جدول المنتجات</td></tr><tr><td><b>الاستعلامات</b></td><td><b>بتسأل أسئلة</b> عن البيانات المخزّنة</td><td>«مين زبائن دمشق؟»</td></tr><tr><td><b>النماذج</b></td><td><b>بتعرض</b> البيانات بأشكال مختلفة حسب الحاجة</td><td>شاشة «بطاقة زبون» للكاشير</td></tr><tr><td><b>التقارير</b></td><td><b>بتطبع</b> البيانات أو نتائج الاستعلامات</td><td>تقرير مبيعات الشهر</td></tr></table></div></div>
+<div class="simple" id="c5-zero-tables"><span class="simple-tag">💬 ليش منبلّش بالجداول؟</span><ol><li>الجداول هي <b>الكائنات الأساسية</b>: فيها كل البيانات، وكل شي تاني بيعتمد عليها.</li><li>فالقاعدة بالكتاب: <b>منعمل كل الجداول أول، وبعدين باقي العناصر</b>.</li><li>قبل ما تبني: بتراجع المتطلبات وبتحدد <b>كل الجداول</b> يلي بدك ياها.</li><li>بقاعدة مصممة منيح: <b>كل موضوع بجدول مستقل</b> (الموظفين لحال، المنتجات لحال).</li><li>الجدول = <b>سجلات</b> (أسطر، كل سطر زبون) + <b>حقول</b> (أعمدة: الاسم، المدينة، الهاتف).</li></ol></div>
+
 <ul>
       <li id="c5-extension">امتداد ملفات Access: <span class="mono">.accdb</span></li>
       <li id="c5-autoid">إن لم يُحدَّد مفتاح رئيسي، ينشئ Access تلقائياً حقلاً باسم "المعرّف" بنوع "ترقيم تلقائي".</li>
@@ -49,6 +52,7 @@
     </ul>
   <div class="callout" id="c5-extra-props"><span class="tag">📌 من أسئلة الدورات السابقة</span><p id="c5-field-properties"><b>خصائص الحقل:</b> <b>Format</b> يحدد شكل ظهور البيانات في الحقل · <b>Caption</b> اسم بديل يظهر للحقل دون تغيير اسمه · <b>Validation Rule</b> شرط على البيانات المسموح إدخالها · <b>Validation Text</b> رسالة التنبيه عند مخالفة الشرط.</p></div>
   
+<div class="simple" id="c5-zero-field"><span class="simple-tag">💬 الحقل: شو إلو وكيف منعملو</span><p style="margin:4px 0 8px">كل معلومة بدك تتابعها بتنحط ب<b>حقل</b>. وكل حقل إلو 3 أشيا:</p><div class="tbl-wrap"><table class="cmp"><tr><th>الصفة</th><th>شو يعني</th><th>مثال</th></tr><tr><td><b>الاسم</b></td><td>بيميّز الحقل جوّا الجدول</td><td>Name ، City</td></tr><tr><td><b>نوع البيانات</b></td><td>طبيعة المعلومة: نص، رقم، تاريخ… بيتعيّن ب<b>شبكة تصميم الجدول</b> وهو يلي <b>بيحدد باقي الخصائص</b></td><td>City = نص مختصر</td></tr><tr><td><b>الخصائص</b></td><td>بتتحكم بشكل الحقل وسلوكو</td><td>Format، Caption، Validation Rule</td></tr></table></div><p style="margin:10px 0 4px"><b>3 قواعد من الكتاب:</b></p><div class="tbl-wrap"><table class="cmp"><tr><th>القاعدة</th><th>الشرح</th><th>مثال</th></tr><tr><td>قسّم لأصغر جزء مفيد</td><td>إذا ناوي تفرز أو تبحث أو تحسب على عنصر، حطّو بحقل لحالو</td><td>بدل «الاسم الكامل»: «اسم العائلة» + «الاسم الأول»</td></tr><tr><td>Access بيخمّن النوع</td><td>إذا كتبت بعمود جديد بـ<b>ورقة البيانات</b> بيختار النوع من القيمة، وإذا ما عرف بيحطو <b>نص</b></td><td>كتبت 12/5/2020 ← تاريخ/وقت</td></tr><tr><td>النوع الدقيق أحسن</td><td>«نص مختصر» بيقبل أي شي، بس النوع الصح بيخلّيك تستفيد من التحقق والدوال وبيحسّن الدقة</td><td>الرصيد = عملة، مو نص</td></tr></table></div></div>
 <h3 id="c5-types">أنواع البيانات بـ Access (الجدول 5-1 بالكتاب)</h3>
 <div class="tbl-wrap"><table class="cmp"><tr><th>النوع</th><th>الاستخدام</th><th>الحجم</th><th>مثال بجدول العملاء</th></tr>
 <tr><td>نص مختصر</td><td>أبجدية رقمية (أسماء، عناوين)</td><td>حتى 255 حرف</td><td>اسم العميل</td></tr>
@@ -62,10 +66,18 @@
 <tr><td>ارتباط تشعبي</td><td>عنوان مستند أو موقع</td><td>حتى 8192</td><td>موقع العميل</td></tr></table></div>
 <div class="idea-ex"><b>✍️ خصائص الحقل بمثال:</b> حقل «الرصيد» نوعو عملة: <b>Format</b> = عملة (بيبيّن 1,500.00 ل.س)، <b>Caption</b> = «رصيد العميل» (اسم بيظهر بدل Balance)، <b>Validation Rule</b> = <b class="ltr">&gt;=0</b>، <b>Validation Text</b> = «الرصيد ما بيكون سالب». إذا حدا كتب −50 بتطلع الرسالة. وإذا ما حددنا مفتاح رئيسي، Access بيعمل حقل «المعرّف» ترقيم تلقائي.<br>
 <b>الاستيراد:</b> منقدر نجيب جدول من Excel أو XML أو Access تاني؛ بينعمل <b>نسخة</b>، فالتعديل بالمصدر ما بيأثر عالنسخة وبالعكس.</div>
+<div class="lab l5-lab" id="act-l5-valid"><h4>🧪 جرّب بإيدك: قاعدة التحقق Validation Rule</h4><p class="lab-hint">حدد الشرط والرسالة بنفسك، وبعدين جرّب تدخل قيمة بتخالفو.</p><div id="l5-valid"></div></div>
+
+<div class="simple" id="c5-zero-pk"><span class="simple-tag">💬 المفتاح الأساسي</span><p style="margin:4px 0 8px">الكتاب بيقلك: <b>لازم تحدد مفتاح أساسي لكل جدول</b>. ليش؟</p><div class="tbl-wrap"><table class="cmp"><tr><th>شو بيعمل Access</th><th>ليش مهم</th></tr><tr><td>بيعمل <b>فهرس</b> للمفتاح</td><td>البحث بيصير أسرع</td></tr><tr><td>بيتأكد إنو <b>كل سجل فيه قيمة</b> بالمفتاح</td><td>ما في زبون «بلا رقم»</td></tr><tr><td>بيتأكد إنو القيمة <b>فريدة دايماً</b></td><td>لو في «أحمد» تنين بنفس المدينة، الرقم بيفرّق بيناتن</td></tr><tr><td>جدول جديد بورقة البيانات ← بيعمل لحالو حقل <b>«المعرّف»</b> نوعو <b>ترقيم تلقائي</b></td><td>ما بتنسى المفتاح</td></tr></table></div><p style="margin:10px 0 4px"><b>لتغيّرو:</b></p><ol><li>افتح الجدول ب<b>عرض التصميم</b>.</li><li>حدد الحقل (أو كذا حقل مع <b>CTRL</b>).</li><li>تبويب تصميم ← <b>مفتاح أساسي</b> ← بيطلع رمز 🔑 جنب الحقل.</li></ol></div>
+<div class="simple" id="c5-zero-import-link"><span class="simple-tag">💬 استيراد ولّا ارتباط؟</span><p style="margin:4px 0 8px">منقدر نجيب جدول من برّا Access (Excel، SharePoint، XML، Access تاني، Outlook) بطريقتين:</p><div class="tbl-wrap"><table class="cmp"><tr><th></th><th><b>استيراد</b></th><th><b>ارتباط</b></th></tr><tr><td>شو بيصير</td><td>بينعمل <b>نسخة</b> بجدول جديد</td><td>بينعمل جدول هو <b>شبّاك</b> عالمصدر</td></tr><tr><td>غيّرت المصدر؟</td><td>نسختك <b>ما بتتغيّر</b></td><td>التغيير <b>بيبيّن عندك</b></td></tr><tr><td>غيّرت عندك؟</td><td>المصدر <b>ما بيتغيّر</b></td><td><b>بيتغيّر المصدر</b></td></tr><tr><td>لازم تكون متصل؟</td><td>لأ</td><td><b>إي</b>، كل ما تستعملو</td></tr><tr><td>فيك تغيّر التصميم؟</td><td>إي</td><td><b>لأ</b></td></tr><tr><td>مثال</td><td>رامي استورد أسعار Excel ← المحاسب غيّرها ← Access عالقديم</td><td>رامي ربطها ← بيشوف الأسعار الجديدة دغري</td></tr></table></div></div>
+
 </div>
 
   <div class="block" id="c5-relationships">
     <h2><span class="idx">2</span> العلاقات والتكامل المرجعي</h2>
+<div class="simple" id="c5-zero-rel"><span class="simple-tag">💬 ليش منقسّم البيانات وبعدين منربطها؟</span><ol><li>كل جدول بيحكي عن <b>موضوع واحد</b> (عملاء، منتجات).</li><li>الهدف: <b>نقلّل تكرار البيانات</b> (عنوان الزبون مرة وحدة، مو بكل فاتورة).</li><li>بس وقت السؤال «هالفاتورة لمين؟» لازم نرجع نجمع ← منحتاج <b>علاقة</b> = «اتصال منطقي بين جدولين بيحدد الحقول المشتركة».</li><li>منضيف لجدول الفواتير حقل <b>مفتاح أجنبي</b> مقابل للمفتاح الأساسي بجدول العملاء، ومنعمل علاقة بين المفتاحين.</li><li>Access بياخد القيمة من الجدول التاني وبيدوّر على المطابقة إلها بالأول ← <b>تناظر القيم بين حقول المفاتيح هو أساس العلاقة</b>.</li></ol><div class="tbl-wrap"><table class="cmp"><tr><th>جدول العملاء</th><th>جدول الفواتير</th></tr><tr><td>CustNr 🔑 (مفتاح أساسي)</td><td>InvNr 🔑 + <b>CustNr</b> (مفتاح أجنبي)</td></tr><tr><td>1 · أبو خالد</td><td>فاتورة 10 · CustNr = 1 ← فاتورة أبو خالد</td></tr></table></div></div>
+<div class="simple" id="c5-zero-orphan"><span class="simple-tag">💬 شو يعني «سجل معزول»؟</span><div class="tbl-wrap"><table class="cmp"><tr><th>الخطوة</th><th>شو صار (مثال الكتاب)</th></tr><tr><td>1</td><td>علاقة 1:N بين <b>شركات الشحن</b> و<b>الطلبات</b></td></tr><tr><td>2</td><td>حذفنا شركة شحن وإلها طلبات</td></tr><tr><td>3</td><td>الطلبات لسا فيها «معرّف شركة الشحن» بس الرقم <b>ما بيأشّر لشي</b> ← طلبات <b>معزولة</b></td></tr><tr><td>الحل</td><td><b>التكامل المرجعي</b>: بيمنع هالشي، وAccess بيرفض أي عملية بتكسر العلاقة</td></tr></table></div></div>
+
 <p id="c5-relationship-basis">أساس علاقة الجدول هو تناظر القيم بين حقول المفاتيح (الرئيسي في جدول والأجنبي في آخر).</p>
     <div class="callout"><span class="tag">📌 ملاحظة</span><p id="c5-ref-integrity"><b>التكامل المرجعي (Referential Integrity):</b> يمنع السجلات المعزولة ويحافظ على تزامن المراجع. بعد فرضه، <b>يرفض Access</b> أي عملية تنتهك علاقة الجدول (مثل حذف سجل رئيسي مرتبط بسجلات فرعية، دون تفعيل التتالي).</p></div>
     <div class="tbl-wrap"><table class="cmp">
@@ -79,10 +91,15 @@
 <ul><li>بدك تدخل فاتورة لعميل رقم 9 مو موجود ← <b>Access بيرفض</b> (ما في سجلات معزولة).</li>
 <li>بدك تحذف العميل 1 وعندو فواتير ← <b>بيرفض</b>، إلا إذا فعّلت <b>تتالي حذف السجلات المرتبطة</b> فبينحذف العميل وكل فواتيرو.</li>
 <li>غيّرت رقم العميل 1 لـ 100 مع <b>تتالي تحديث الحقول المرتبطة</b> ← كل فواتيرو بتصير CustNr = 100 لحالها.</li></ul></div>
+<div class="lab l5-lab" id="act-l5-ri"><h4>🧪 جرّب بإيدك: التكامل المرجعي</h4><p class="lab-hint">شغّل وطفّي المربعات، وجرّب الحركات التلاتة. الأحمر = سجل معزول.</p><div id="l5-ri"></div></div>
+
 </div>
 
   <div class="block" id="c5-queries">
     <h2><span class="idx">3</span> الاستعلامات (Queries)</h2>
+<div class="simple" id="c5-zero-query"><span class="simple-tag">💬 أول مرة بتسمع كلمة «استعلام»؟</span><p style="margin:4px 0 8px">الاستعلام = <b>سؤال بتسألو لقاعدة البيانات</b>، وبيجاوبك بجدول صغير فيه الجواب بس. الكتاب: «أدوات تحليل للبيانات المخزنة».</p><div class="tbl-wrap"><table class="cmp"><tr><th>بنستعملو لـ</th><th>مثال</th></tr><tr><td><b>نعرض</b> أو <b>نلخّص</b> بيانات</td><td>عملاء دمشق · مجموع المبيعات</td></tr><tr><td><b>نغيّر</b> البيانات (إضافة، حذف، تحديث)</td><td>زيادة كل الأسعار 10%</td></tr><tr><td><b>نجمع</b> من <b>كذا جدول</b></td><td>الدفعة + اسم صاحبها</td></tr><tr><td><b>مصدر</b> للنماذج والتقارير</td><td>تقرير مبنيّ على استعلام</td></tr></table></div><p style="margin:10px 0 4px"><b>طريقتين لنعملو:</b></p><div class="tbl-wrap"><table class="cmp"><tr><th>الطريقة</th><th>كيف</th></tr><tr><td><b>عرض التصميم</b></td><td>بالكبس والاختيار</td></tr><tr><td><b>SQL</b></td><td>كتابة، وهي «اللغة المعيارية» لقواعد البيانات الترابطية. المستخدم مو مضطر يفهم شو بيصير من جوّا</td></tr></table></div><p style="margin:10px 0 4px"><b>أوامر SQL نوعين:</b></p><div class="tbl-wrap"><table class="cmp"><tr><th>النوع</th><th>شو بيعمل</th></tr><tr><td>أوامر <b>تعريف</b></td><td>جداول، علاقات، جداول افتراضية، مفاتيح، فهارس، حذف جداول وإعادة هيكلتها</td></tr><tr><td>أوامر <b>معالجة واسترجاع</b></td><td>تجيب معلومات من جدول أو أكتر، وتعدّل البيانات</td></tr></table></div></div>
+<div class="simple" id="c5-zero-wizard"><span class="simple-tag">💬 معالج الاستعلامات البسيطة (بلا SQL)</span><ol><li>تبويب <b>إنشاء</b> ← <b>معالج الاستعلامات</b> ← <b>معالج الاستعلامات البسيطة</b> ← موافق.</li><li>اختار الجدول، وانقل الحقول (نقرة مزدوجة، أو » للكل).</li><li>إذا في حقل رقمي بيسأل: <b>تفاصيل</b> (كل سجل) ولّا <b>ملخص</b>؟</li><li>مع الملخص: لكل حقل رقمي <b>Sum</b> مجموع · <b>Avg</b> متوسط · <b>Min</b> أصغر · <b>Max</b> أكبر، وفيك تطلب <b>عدد السجلات</b>.</li><li>إذا في حقل تاريخ: بتختار التجميع لكل <b>يوم / شهر / ربع سنة / سنة</b>.</li><li>آخر صفحة: اسم للاستعلام، وبتختار <b>تفتحو</b> (ورقة البيانات) أو <b>تعدّلو</b> (عرض التصميم).</li></ol></div>
+
 <p id="c5-query-ways">طريقتان لإنشائها: <b>عرض التصميم (Design View)</b> أو <b>SQL</b>.</p>
     <div class="tbl-wrap"><table class="cmp">
       <tr><th>النوع</th><th>الوظيفة</th></tr>
@@ -91,9 +108,13 @@
       <tr id="c5-parameter-query"><td><b>استعلام المعلمات (Parameter)</b></td><td>يعرض مربع حوار يطلب من المستخدم معلومات تُعامل كمعايير بحث، دون تعديل نص الاستعلام.</td></tr>
       <tr id="c5-union-query"><td><b>استعلامات التوحيد (Union)</b></td><td>تضم حقولاً من جدولين/استعلامين أو أكثر في نتيجة واحدة.</td></tr>
     </table></div>
+<div class="simple" id="c5-zero-types"><span class="simple-tag">💬 كل نوع استعلام بالتفصيل</span><div class="kcards"><div class="kcard"><div class="kcard-h"><b>التحديد</b></div><div><b>شو بيعمل:</b> بيجيب بيانات ويعمل حسابات</div><div><b>انتبه:</b> نتيجة الحساب <b>ما بتنخزّن</b>، بتنحسب من جديد كل تشغيل ← دايماً على أحدث بيانات</div><div><b>مثال:</b> عملاء دمشق</div></div><div class="kcard"><div class="kcard-h"><b>المعلمات</b></div><div><b>شو بيعمل:</b> بيطلّع <b>مربع حوار</b> بيطلب قيمة وبيستعملها كشرط</div><div><b>انتبه:</b> النص بين <b>[ ]</b> هو السؤال يلي بيطلع. بتغيّر القيمة <b>بلا ما تعدّل الاستعلام</b>. فيه يطلب أكتر من قيمة (تاريخين). أساس ممتاز لنموذج أو تقرير</div><div><b>مثال:</b> <span class="mono">[Input the number of product]</span> ← 103</div></div><div class="kcard"><div class="kcard-h"><b>الحذف</b></div><div><b>شو بيعمل:</b> بيحذف مجموعة سجلات</div><div><b>انتبه:</b> بيحذف <b>سجلات كاملة</b>، مو حقول منها</div><div><b>مثال:</b> منتجات وقف إنتاجها</div></div><div class="kcard"><div class="kcard-h"><b>الإضافة</b></div><div><b>شو بيعمل:</b> بيضيف سجلات لآخر جدول</div><div><b>مثال:</b> فاتورة 200 للعميل 1234</div></div><div class="kcard"><div class="kcard-h"><b>التحديث</b></div><div><b>شو بيعمل:</b> بيعدّل مجموعة سجلات</div><div><b>انتبه:</b> فيك تحط شرط بعد WHERE</div><div><b>مثال:</b> رفع الأسعار 10%</div></div><div class="kcard"><div class="kcard-h"><b>الفرعي</b></div><div><b>شو بيعمل:</b> SELECT جوّا SELECT</div><div><b>انتبه:</b> <b>الداخلي بيتنفّذ أول</b>، وممكن عدة مستويات</div><div><b>مثال:</b> المنتج الأكتر مبيعاً</div></div><div class="kcard"><div class="kcard-h"><b>الجدول الافتراضي</b> (View)</div><div><b>شو بيعمل:</b> «جدول وهمي» <b>بلا بيانات</b>: أسماء + خطة استرجاع للجداول الأصلية</div><div><b>انتبه:</b> بيغيّر الشكل بلا ما يلمس الأصل · <b>أمن وسرية</b> (بيشوف بلا ما يعدّل) · أسماء أعمدة أوضح · بيوحّد قواعد مختلفة</div><div><b>مثال:</b> CustomerLocal (Name, City)</div></div></div></div>
+<div class="lab l5-lab" id="act-l5-param"><h4>🧪 جرّب بإيدك: استعلام المعلمات (مثال الكتاب)</h4><p class="lab-hint">متل Access بالضبط: بتشغّل الاستعلام، بيطلعلك مربع بيسألك، بتكتب، وبيطلع الجواب.</p><div id="l5-param"></div></div>
     <div id="c5-sql-structure">
 <h3>بنية استعلام SQL أساسي</h3>
     <p class="mono" style="display:block;background:var(--paper-2);padding:10px 14px;border-radius:8px;">SELECT حقل1, حقل2 FROM الجدول WHERE شرط ORDER BY حقل;</p>
+<div class="simple" id="c5-zero-sql-words"><span class="simple-tag">💬 نقرا الجملة كلمة كلمة</span><div class="tbl-wrap"><table class="cmp"><tr><th>الكلمة</th><th>معناها بالعربي</th><th>ملاحظة</th></tr><tr><td><span class="mono">SELECT</span></td><td>جيبلي…</td><td>بعدها الحقول بينها فاصلة، أو <span class="mono">*</span> = كل الحقول</td></tr><tr><td><span class="mono">FROM</span></td><td>من جدول…</td><td></td></tr><tr><td><span class="mono">WHERE</span></td><td>بشرط…</td><td>بتقبل AND و OR</td></tr><tr><td><span class="mono">ORDER BY</span></td><td>ورتّبلي حسب…</td><td>إذا ما كتبتها: الترتيب حسب <b>المفتاح الرئيسي</b></td></tr><tr><td><span class="mono">;</span></td><td>خلص الاستعلام</td><td>بآخر كل جملة</td></tr></table></div><p style="margin:10px 0 0">جرّب تقراها: <span class="mono">SELECT Name FROM Customer WHERE City="Damascus" ORDER BY Name;</span> = «جيبلي <b>الأسماء</b> من جدول <b>العملاء</b>، <b>بس</b> ساكنين دمشق، و<b>رتّبن</b> أبجدياً».</p></div>
+
     <ul>
       <li id="c5-distinct"><span class="mono">DISTINCT</span> — لحذف النتائج المكررة بعد SELECT.</li>
       <li id="c5-orderby"><span class="mono">ORDER BY</span> — لترتيب السجلات وفق معيار محدد.</li>
@@ -127,6 +148,8 @@ WHERE Paydate
   BETWEEN #1/1/2020#
   AND #29/2/2020#;</div><div class="sqlx-r">⬅ النتيجة: الدفعات يلي تاريخها ضمن كانون التاني وشباط 2020</div></div><div class="sqlx"><div class="fn-syntax" style="white-space:pre;text-align:left">SELECT MAX(Quantity)
 FROM Line;</div><div class="sqlx-r">⬅ النتيجة: 40</div></div>
+<div class="lab l5-lab" id="act-l5-builder"><h4>🧪 جرّب بإيدك: ابني استعلامك بالكبس</h4><p class="lab-hint">اختار الحقول والشرط والترتيب، وشوف جملة SQL عم تنكتب لحالها وجنبها ترجمتها والنتيجة.</p><div id="l5-builder"></div></div>
+<div class="lab l5-lab" id="act-l5-group"><h4>🧪 جرّب بإيدك: GROUP BY وHAVING خطوة خطوة</h4><p class="lab-hint">كل لون منتج. اكبس الخطوات بالترتيب وشوف كيف الأسطر بتصير مجموعات، وبعدين كيف HAVING بتفلتر المجموعات.</p><div id="l5-group"></div></div>
 <div class="example"><span class="tag">⚠️ انتبه</span><p>بمثال HAVING بالكتاب، النص بيقول «أكثر من 50 وحدة» بس الاستعلام مكتوب بإشارة أصغر:</p>
 <div class="fn-syntax" style="text-align:left">HAVING SUM(Quantity) &lt; 50</div>
 <p>والصح لـ«أكثر من 50» هو:</p>
@@ -135,8 +158,16 @@ FROM Line;</div><div class="sqlx-r">⬅ النتيجة: 40</div></div>
 <div class="idea-ex"><b>✍️ أنواع الاستعلامات بمثال:</b> <b>تحديد:</b> «جيبلي عملاء دمشق» (ما بيغيّر شي). <b>إجرائي:</b> <b class="ltr">UPDATE Products SET Price = Price * 50%</b> (بينزّل كل الأسعار للنص فعلياً) أو DELETE. <b>معلمات:</b> بيطلع مربع «اكتب اسم المدينة:» وكل مرة بتكتب مدينة غير بدون ما تعدّل الاستعلام. <b>توحيد Union:</b> قائمة وحدة فيها أسماء العملاء وأسماء الموردين.<br><b>استعلام فرعي:</b> SELECT جوّا SELECT، الداخلي بينفّذ أول (متل «المنتج الأكتر مبيعاً»).</div>
 </div>
 
+<div class="block" id="c5-labs-more"><h2><span class="idx">🧪</span> جرّب بإيدك: الفرعي والإجرائية والجدول الافتراضي</h2>
+<div class="lab l5-lab" id="act-l5-sub"><h4>🧪 جرّب بإيدك: الاستعلام الفرعي</h4><p class="lab-hint">مين بيتنفّذ أول؟</p><div id="l5-sub"></div></div>
+<div class="lab l5-lab" id="act-l5-action"><h4>🧪 جرّب بإيدك: الاستعلامات الإجرائية (أمثلة الكتاب)</h4><p class="lab-hint">حذف Ahmad، إضافة الفاتورة 200، وإضافة 011 لهواتف دمشق.</p><div id="l5-action"></div></div>
+<div class="lab l5-lab" id="act-l5-view"><h4>🧪 جرّب بإيدك: الجدول الافتراضي View</h4><p class="lab-hint">الـView شبّاك عالجدول، مو نسخة منو.</p><div id="l5-view"></div></div>
+</div>
+
   <div class="block" id="c5-joins">
     <h2><span class="idx">4</span> طرق الوصل بين الجداول (JOIN)</h2>
+<div class="simple" id="c5-zero-join"><span class="simple-tag">💬 ليش منحتاج نوصل جدولين؟</span><div class="tbl-wrap"><table class="cmp"><tr><th>جدول الدفعات Payment فيه</th><th>المستخدم بدو</th><th>الحل</th></tr><tr><td>PayNr، المبلغ، <b>CustNr</b> بس</td><td><b>اسم</b> العميل و<b>عنوانو</b></td><td>نروح لجدول <b>Customer</b> ونجيبهن بدلالة CustNr</td></tr></table></div><ol><li>قسّمنا البيانات لنمنع التكرار ← جدول واحد غالباً <b>ما بيكفي</b> للجواب.</li><li>Access لازم يعرف <b>مين بيمشي مع مين</b> ← الجداول لازم تكون موصولة بـ<b>سطر وصل</b> على الحقل المشترك، وإلا ما بيعرف أي سجلات بتنتمي لبعض.</li><li>بالـSQL: اسم الجدول + نقطة + اسم الحقل <b>بلا فراغ</b>: <span class="mono">Customer.CustNr = Payment.CustNr</span> (لأنو نفس الاسم بالجدولين).</li></ol></div>
+
 <div class="tbl-wrap"><table class="cmp">
       <tr><th>النوع</th><th>النتيجة</th></tr>
       <tr id="c5-inner-join"><td class="mono">INNER JOIN</td><td>السجلات المتطابقة فقط بين الجدولين (قيمة مشتركة بالحقل المشترك)</td></tr>
@@ -153,6 +184,9 @@ FROM Line;</div><div class="sqlx-r">⬅ النتيجة: 40</div></div>
 
   <div class="block" id="c5-forms-reports">
     <h2><span class="idx">5</span> النماذج (Forms) والتقارير (Reports)</h2>
+<div class="simple" id="c5-zero-forms"><span class="simple-tag">💬 جدول ولّا نموذج ولّا تقرير؟</span><div class="tbl-wrap"><table class="cmp"><tr><th></th><th>شو هو</th><th>لمين/ليش</th></tr><tr><td><b>الجدول</b></td><td>مكان تخزين البيانات</td><td>طويل ومتعب للموظف</td></tr><tr><td><b>النموذج</b></td><td><b>الشبّاك</b> يلي الناس بيشوفوا منو القاعدة</td><td>بس الحقول يلي بيحتاجها المستخدم + أزرار للشغل المتكرر ← أسرع وأغلاط أقل</td></tr><tr><td><b>التقرير</b></td><td><b>عرض وتنسيق وتلخيص</b> البيانات</td><td>طباعة، توزيع، أرشفة (أرقام الهواتف، المبيعات حسب المنطقة)</td></tr></table></div></div>
+<div class="simple" id="c5-zero-form-tools"><span class="simple-tag">💬 أدوات عمل النموذج (من الكتاب)</span><div class="tbl-wrap"><table class="cmp"><tr><th>الأداة</th><th>شو بتعمل</th><th>متى بتستعملها</th></tr><tr><td><b>نموذج</b></td><td>بكبسة وحدة بتحط <b>كل الحقول</b>. وإذا في جدول مرتبط 1:N بتزيد <b>ورقة بيانات</b> بالسجلات المرتبطة</td><td>بدك نموذج سريع</td></tr><tr><td><b>نموذج منقسم</b></td><td>نموذج + ورقة بيانات لنفس المصدر <b>متزامنين</b></td><td>تلاقي السجل بسرعة وتعدّلو</td></tr><tr><td><b>عناصر متعددة</b></td><td>كذا سجل بنفس الوقت، مع رسومات وأزرار</td><td>بدك قائمة أحلى من ورقة البيانات</td></tr><tr><td><b>معالج النماذج</b></td><td>بتختار الحقول بالضبط، ولو من <b>كذا جدول</b> (إذا العلاقات معرّفة)</td><td>بدك تحكّم أكتر</td></tr><tr><td><b>نموذج فارغ</b></td><td>بتبني من الصفر وبتسحب الحقول</td><td>حقول قليلة بس</td></tr><tr><td><b>نموذج فرعي</b></td><td>نموذج جوّا نموذج رئيسي: الرئيسي جهة «واحد»، الفرعي جهة «متعدد»</td><td>العميل وتحتو فواتيرو</td></tr></table></div></div>
+
 <ul>
       <li id="c5-bound-form"><b>نموذج مرتبط:</b> متصل مباشرة بمصدر بيانات (جدول/استعلام).</li>
       <li id="c5-unbound-form"><b>نموذج غير مرتبط:</b> لا يرتبط بمصدر بيانات، يحوي أزرار/عناصر تحكم فقط.</li>
@@ -164,7 +198,9 @@ FROM Line;</div><div class="sqlx-r">⬅ النتيجة: 40</div></div>
       <tr id="c5-layout-view"><td>عرض التخطيط (Layout)</td><td>الأكثر بديهية للتعديل — النموذج يعمل فعلياً فترى البيانات الحقيقية أثناء التعديل</td></tr>
       <tr id="c5-design-view"><td>عرض التصميم (Design)</td><td>أكثر تفصيلاً لبنية النموذج (رأس/تفصيل/تذييل) — لا يعمل النموذج فعلياً أثناء التعديل</td></tr>
     </table></div>
+<div class="simple" id="c5-zero-controls"><span class="simple-tag">💬 شو يعني «عنصر تحكم»؟</span><p style="margin:4px 0 8px">القطع يلي منبني فيها النموذج أو التقرير، لـ<b>إدخال البيانات أو تحريرها أو عرضها</b>:</p><div class="tbl-wrap"><table class="cmp"><tr><th>العنصر</th><th>شو بيعمل</th></tr><tr><td>مربع نص</td><td>بيعرض نص وأرقام وتواريخ، وممكن ينربط بحقل</td></tr><tr><td>تسمية</td><td>نص ثابت (عنوان)</td></tr><tr><td>زر أمر</td><td>بيشغّل ماكرو أو إجراء</td></tr><tr><td>مربع تحرير وسرد</td><td>قائمة قيم + مربع للكتابة</td></tr><tr><td>خانة اختيار / زر تبديل</td><td>نعم/لا، تشغيل/إيقاف</td></tr><tr><td>علامات جدولة</td><td>صفحات بتبويبات</td></tr><tr><td>خط / مستطيل</td><td>لتحسين الشكل</td></tr></table></div></div>
     <p id="c5-controls"><b>عناصر التحكم:</b> <span class="mono">منضم</span> (مصدره حقل من جدول/استعلام) — <span class="mono">غير منضم</span> (لا مصدر بيانات، كالتسميات) — <span class="mono">محسوب</span> (مصدره تعبير/معادلة).</p>
+<div class="simple" id="c5-zero-reports"><span class="simple-tag">💬 كيف بنعمل تقرير؟</span><ol><li>اختار <b>مصدر السجلات</b>: جدول أو استعلام فيه كل البيانات يلي بدك تعرضها.</li><li>اختار أداة من مجموعة <b>التقارير</b> (الجدول تحت).</li><li>نسّق: غيّر حجم الحقول، انقلها، ادمج أو اقسم.</li><li>زيد <b>تجميع أو فرز أو إجماليات</b>: كبسة يمين عالحقل، أو جزء «التجميع والفرز والإجمالي».</li><li><b>معاينة الطباعة</b>: حجم الصفحة، تكبير، كذا صفحة، تحديث البيانات، تصدير لملف تاني.</li></ol><div class="tbl-wrap"><table class="cmp"><tr><th>الأداة</th><th>شو بتعمل</th></tr><tr><td>تقرير</td><td>تقرير جدولي بسيط فيه كل الحقول</td></tr><tr><td>تصميم التقرير</td><td>تقرير فارغ بعرض التصميم</td></tr><tr><td>تقرير فارغ</td><td>بعرض التخطيط مع قائمة الحقول</td></tr><tr><td>معالج التقارير</td><td>حقول + مستويات تجميع/فرز + تخطيط</td></tr><tr><td>التسميات</td><td>ملصقات بأحجام قياسية أو مخصصة</td></tr></table></div><p style="margin:10px 0 0"><b>ليش تفهم المقاطع؟</b> لأنو <b>مكان العنصر المحسوب بيحدد كيف بينحسب</b>: «المجموع» بتذييل المجموعة = مجموع كل مجموعة، وبتذييل التقرير = المجموع الكلي.</p></div>
     <div id="c5-report-sections">
 <h3>مقاطع التقرير</h3>
     <div class="tbl-wrap"><table class="cmp">
@@ -241,6 +277,7 @@ FROM Line;</div><div class="sqlx-r">⬅ النتيجة: 40</div></div>
 <script src="../assets/app.js?v=20261212p"></script>
 <script src="../assets/data/course-manifest.js"></script>
 <script src="../assets/extras.js?v=20261212a"></script>
+<script src="../assets/labs5.js?v=20261213a"></script>
 <script>
 
 (function(){

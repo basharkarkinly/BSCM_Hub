@@ -756,17 +756,79 @@ function buildMatchRound(container, pairs, o){
  * renderFlashcards
  * @param {string} containerId
  * @param {Array} cards - [{front:"...", back:"..."}]
+ * كل نقطة مفصولة بـ « · » بتطلع بسطر لحالها، والصيغ والأرقام اللاتينية
+ * (MR = MC، (110 − 100) ÷ 100…) بتنعزل باتجاه يسار←يمين حتى ما تتلخبط مع العربي.
  */
+const FC_AR = /[؀-ۿ]/;
+const FC_RUN = /[A-Za-z0-9Ͱ-Ͽ₀-ₜ⁰-ⁿ̄′√∛∑Σ∆Δ%^(\[{][A-Za-z0-9Ͱ-Ͽ₀-ₜ⁰-ⁿ̄′√∛∑Σ∆Δ%^()\[\]{}.,:;/·×÷+\-−–=≠≈≤≥<>|'’&… ]*[A-Za-z0-9Ͱ-Ͽ₀-ₜ⁰-ⁿ̄′%)\]}…]/g;
+const FC_OP = /[=≠≈≤≥<>×÷+\-−–/^·%√∛Σ∆Δ]|\d\s*[A-Za-z]|[A-Za-z]\s*\(/;
+function fcIsolate(root){
+  const walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT);
+  const nodes = [];
+  while(walker.nextNode()) nodes.push(walker.currentNode);
+  nodes.forEach(node => {
+    if(node.parentElement && node.parentElement.closest(".katex,.fc-ltr")) return;
+    // ما منلمس الصيغ المكتوبة بـ \( … \) — KaTeX بيرسمها بعدين
+    const parts = node.nodeValue.split(/(\\\([\s\S]*?\\\)|\$\$[\s\S]*?\$\$)/);
+    let changed = false;
+    const frag = document.createDocumentFragment();
+    parts.forEach((part, k) => {
+      if(k % 2 === 1){ frag.appendChild(document.createTextNode(part)); return; }
+      let last = 0;
+      part.replace(FC_RUN, (m, at) => {
+        const run = m.replace(/[\s.,:;]+$/, "");
+        const opens = (run.match(/[(\[]/g) || []).length, closes = (run.match(/[)\]]/g) || []).length;
+        if(!FC_OP.test(run) || opens !== closes || !/[A-Za-z0-9]/.test(run)) return m;
+        let before = part.slice(last, at);
+        // علامة قبل الصيغة («المدة × (1 + r)») بتلزق فيها وما بتنفصل بآخر السطر
+        const op = before.match(/[×÷=≈≤≥<>+−]\s*$/);
+        if(op) before = before.slice(0, op.index);
+        // حرف عربي ملزوق بالصيغة («وMPS») منبعّده شعرة حتى ينقرا واضح
+        if(/[\u0600-\u06FF]$/.test(before)) before += "\u200A";
+        frag.appendChild(document.createTextNode(before));
+        const s = document.createElement("bdi");
+        s.className = "fc-ltr" + (run.length <= 34 ? " fc-nowrap" : "");
+        s.dir = "ltr";
+        // (1 + r)^n ← أس مرفوع بدل علامة ^
+        s.innerHTML = run.replace(/[&<>]/g, ch => ({"&":"&amp;","<":"&lt;",">":"&gt;"}[ch]))
+          .replace(/\^\(([^()]*)\)/g, "<sup>$1</sup>")
+          .replace(/\^([−\-]?[A-Za-z0-9.α-ω]+)/g, "<sup>$1</sup>");
+        if(op){
+          const g = document.createElement("span");
+          g.className = "fc-glue";
+          g.appendChild(document.createTextNode(op[0].trim() + "\u00A0"));
+          g.appendChild(s);
+          frag.appendChild(g);
+        } else frag.appendChild(s);
+        last = at + run.length;
+        changed = true;
+        return m;
+      });
+      frag.appendChild(document.createTextNode(part.slice(last)));
+    });
+    if(changed) node.parentNode.replaceChild(frag, node);
+  });
+}
+function fcFace(html){
+  const lines = String(html).split(/\s+·\s+/).filter(s => s.trim());
+  const many = lines.length > 1;
+  return `<div class="flash-txt${many ? " fc-list" : ""}">` + lines.map(l => {
+    const plain = l.replace(/<[^>]*>/g, "").replace(/\\\([\s\S]*?\\\)/g, "");
+    const dir = FC_AR.test(plain) ? "rtl" : (/[A-Za-z]/.test(plain) ? "ltr" : "rtl");
+    return `<div class="fc-line" dir="${dir}">${l}</div>`;
+  }).join("") + `</div>`;
+}
 function renderFlashcards(containerId, cards){
   const container = document.getElementById(containerId);
   container.innerHTML = `<div class="flash-grid">${cards.map((c,i) => `
     <div class="flash-card" id="${containerId}-c${i}">
       <div class="flash-inner">
-        <div class="flash-face flash-front">${c.front}</div>
-        <div class="flash-face flash-back">${c.back}</div>
+        <div class="flash-face flash-front">${fcFace(c.front)}</div>
+        <div class="flash-face flash-back">${fcFace(c.back)}</div>
       </div>
     </div>
   `).join("")}</div>`;
+  container.querySelectorAll(".fc-line").forEach(l => { if(l.dir === "rtl") fcIsolate(l); });
   cards.forEach((c,i) => {
     document.getElementById(`${containerId}-c${i}`).addEventListener("click", function(){
       this.classList.toggle("flipped");

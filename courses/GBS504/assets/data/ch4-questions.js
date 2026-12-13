@@ -862,5 +862,59 @@ const CH4_POOL = [
    "url": "chapters/chapter-4-lesson.html#c4-rea", "page": 153,
    "label": "مثال دورة الإيرادات"
   }
+ },
+ {
+  "origin": "bank",
+  "type": "mcq",
+  "question": "بنظام دخول، كل مستخدم إلو كلمة مرور وحدة، وكل كلمة مرور لمستخدم واحد. شو نوع العلاقة؟",
+  "options": [
+   "<bdi dir=\"ltr\">1:1</bdi>",
+   "<bdi dir=\"ltr\">1:N</bdi>",
+   "<bdi dir=\"ltr\">M:N</bdi>",
+   "ما في علاقة"
+  ],
+  "answerIndex": 0,
+  "explanation": "كل سجل بالجدول الأول بيقابلو سجل واحد بس بالتاني وبالعكس ← واحد لواحد.",
+  "ref": {
+   "url": "chapters/chapter-4-lesson.html#c4-one-to-one",
+   "page": 138,
+   "label": "علاقة واحد لواحد"
+  }
+ },
+ {
+  "origin": "bank",
+  "type": "mcq",
+  "question": "الكتب والمؤلفين: الكتاب ممكن يكتبو أكتر من مؤلف، والمؤلف ممكن يكتب أكتر من كتاب. شو نوع العلاقة؟",
+  "options": [
+   "<bdi dir=\"ltr\">1:1</bdi>",
+   "<bdi dir=\"ltr\">1:N</bdi>",
+   "<bdi dir=\"ltr\">M:N</bdi>",
+   "<bdi dir=\"ltr\">N:1</bdi> بس"
+  ],
+  "answerIndex": 2,
+  "explanation": "متعدد من الطرفين ← M:N، وبتحتاج جدول وسيط.",
+  "ref": {
+   "url": "chapters/chapter-4-lesson.html#c4-many-to-many",
+   "page": 139,
+   "label": "علاقة متعدد لمتعدد"
+  }
+ },
+ {
+  "origin": "bank",
+  "type": "mcq",
+  "question": "المستخدم بيسجّل دخول كتير مرات، وكل سجل دخول بيخص مستخدم واحد. شو نوع العلاقة؟",
+  "options": [
+   "<bdi dir=\"ltr\">1:1</bdi>",
+   "<bdi dir=\"ltr\">1:N</bdi>",
+   "<bdi dir=\"ltr\">M:N</bdi>",
+   "ما بتنمثّل"
+  ],
+  "answerIndex": 1,
+  "explanation": "مستخدم واحد ← سجلات دخول كتير، والسجل لمستخدم واحد ← واحد لمتعدد.",
+  "ref": {
+   "url": "chapters/chapter-4-lesson.html#c4-one-to-many",
+   "page": 139,
+   "label": "علاقة واحد لمتعدد"
+  }
  }
 ];

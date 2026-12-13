@@ -434,3 +434,32 @@ table.npv-t th, table.npv-t td{ padding:6px 6px; }
 .l4-chip{ font:inherit; font-size:.88rem; min-height:40px; border-radius:10px; border:1.5px dashed #9FB3C8; background:#fff; cursor:pointer; padding:6px 10px; }
 .l4-chip.on{ border-style:solid; font-weight:800; }
 .l4-chip.res.on{ border-color:#1E88E5; background:#E3F2FD; } .l4-chip.ev.on{ border-color:#FB8C00; background:#FFF3E0; } .l4-chip.ag.on{ border-color:#8E24AA; background:#F3E5F5; }
+
+/* ===== مختبرات الفصل 3 ===== */
+.l3-two{ display:grid; grid-template-columns:1fr 1fr; gap:10px; margin:8px 0; }
+@media (max-width:640px){ .l3-two{ grid-template-columns:1fr; } }
+.l3-file{ border:1.5px solid #DCE3EE; border-radius:12px; padding:8px; background:#F7F9FB; }
+.l3-file.l3-view{ border-style:dashed; border-color:#64B5F6; background:#F3F9FF; }
+.l3-file-h{ font-weight:800; font-size:.88rem; margin-bottom:4px; }
+.l5t td.l3-bad{ background:#FDE2E2 !important; color:#9B1C1C; font-weight:800; }
+.l3-core{ text-align:center; background:#1F4E79; color:#fff; border-radius:12px; padding:10px; font-size:.9rem; }
+.l3-stats{ display:flex; gap:10px; flex-wrap:wrap; font-size:.88rem; margin-top:6px; }
+.l3-stats span{ background:#F3F6FB; border:1px solid #DCE3EE; border-radius:8px; padding:4px 10px; }
+.l3-levels{ display:flex; gap:6px; flex-wrap:wrap; margin-bottom:8px; }
+.l3-lv{ font:inherit; flex:1 1 140px; min-height:44px; border-radius:10px; border:1.5px solid #DCE3EE; background:#fff; cursor:pointer; font-weight:700; }
+.l3-lv.on{ background:#1F4E79; color:#fff; border-color:#1F4E79; }
+.l3-rel{ text-align:center; font-size:.88rem; color:#1F4E79; margin:6px 0; font-weight:700; }
+.l3-phys{ display:grid; gap:6px; background:#263238; color:#ECEFF1; border-radius:12px; padding:12px; font-size:.9rem; }
+.l3-phys .mono{ color:#80DEEA; }
+.l3-prog{ display:flex; gap:6px; margin-bottom:6px; flex-wrap:wrap; }
+.l3-prog span{ width:28px; height:28px; border-radius:50%; display:inline-flex; align-items:center; justify-content:center; background:#EEF1F5; font-size:.8rem; font-weight:700; color:#6B7280; }
+.l3-prog span.done{ background:#2E7D32; color:#fff; } .l3-prog span.cur{ background:#FB8C00; color:#fff; }
+.lab-btn.l3-no{ background:#FDECEC; border-color:#E57373; color:#9B1C1C; }
+.l3-none{ border:1.5px dashed #C9D3DF; border-radius:10px; padding:16px; text-align:center; color:#9CA3AF; font-size:.9rem; }
+.l3-cards{ display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:10px; }
+.l3-card{ border:1.5px solid #DCE3EE; border-radius:12px; padding:10px; background:#fff; }
+.l3-card-h{ font-weight:800; margin-bottom:6px; }
+.l3-who{ display:grid; grid-template-columns:repeat(auto-fit,minmax(280px,1fr)); gap:10px; }
+.l3-wq{ border:1.5px solid #DCE3EE; border-radius:12px; padding:10px; background:#fff; font-size:.9rem; }
+.l3-wq.y{ border-color:#66BB6A; background:#F1F8F2; } .l3-wq.n{ border-color:#E57373; background:#FFF5F5; }
+.l3-wq .lab-btn{ font-size:.8rem; padding:6px 8px; min-height:36px; }

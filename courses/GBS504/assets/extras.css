@@ -404,3 +404,33 @@ table.npv-t th, table.npv-t td{ padding:6px 6px; }
 .l2-form-f label{ grid-template-columns:120px minmax(0,1fr); }
 .l2-area .l5-in{ width:100%; min-width:0; box-sizing:border-box; }
 @media (max-width:640px){ .l2-form-b{ grid-template-columns:minmax(0,1fr); } .l2-form-f label{ grid-template-columns:96px minmax(0,1fr); } .l2-cons{ grid-template-columns:72px 1fr 92px; } .l2-sl{ grid-template-columns:90px 1fr 56px; } }
+
+/* ===== مختبرات الفصل 4 ===== */
+.l5t th.l4-key,.l5t td.l4-key{ background:#FFF4CC !important; font-weight:700; }
+.l5t th.l4-common,.l5t td.l4-common{ background:#E3F2FD; }
+.l5t tr.l4-done td{ opacity:.55; }
+.l4-checks{ display:grid; gap:6px; margin:8px 0; font-size:.9rem; }
+.l4-checks div{ padding:6px 10px; border-radius:8px; background:#F3F6FB; border:1px solid #DCE3EE; }
+.l4-checks div.y{ background:#E8F5E9; border-color:#A5D6A7; } .l4-checks div.n{ background:#FDECEC; border-color:#E8A3A3; }
+.l4-deg{ display:inline-block; background:#EEF6FF; border:1px solid #C7DDF5; border-radius:8px; padding:4px 10px; font-size:.9rem; margin:4px 0; }
+.l4-three{ display:grid; grid-template-columns:1fr 1.3fr 1fr; gap:10px; align-items:start; }
+@media (max-width:700px){ .l4-three{ grid-template-columns:1fr; } }
+.l4-grid td,.l4-grid th{ text-align:center; }
+.l4-tg{ font:inherit; min-width:44px; min-height:40px; border-radius:10px; border:1.5px dashed #9FB3C8; background:#fff; cursor:pointer; font-weight:800; color:#6B7280; }
+.l4-tg.on{ border-style:solid; border-color:#2E7D32; background:#E8F5E9; color:#1B5E20; }
+.l4-rels{ display:grid; grid-template-columns:repeat(auto-fit,minmax(250px,1fr)); gap:10px; margin:6px 0 12px; }
+.l4-rel{ border:1.5px solid #DCE3EE; border-radius:12px; padding:10px; background:#fff; }
+.l4-rel.y{ border-color:#66BB6A; background:#F1F8F2; } .l4-rel.n{ border-color:#E57373; background:#FFF5F5; }
+.l4-ents{ display:flex; align-items:center; justify-content:center; gap:6px; margin-bottom:6px; }
+.l4-ent{ border:2px solid #1F4E79; border-radius:4px; padding:4px 10px; font-weight:800; background:#fff; font-size:.9rem; }
+.l4-dia{ color:#1F4E79; font-size:1.3rem; }
+.l4-why{ font-size:.82rem; color:#374151; margin-top:6px; line-height:1.7; }
+.l4-rea{ display:grid; grid-template-columns:1fr 1.2fr 1fr; gap:10px; margin:8px 0; }
+@media (max-width:640px){ .l4-rea{ grid-template-columns:1fr; } }
+.l4-col{ display:flex; flex-direction:column; gap:6px; background:#F7F9FB; border:1px solid #DCE3EE; border-radius:12px; padding:8px; }
+.l4-h{ font-weight:800; font-size:.85rem; text-align:center; padding:4px; border-radius:6px; }
+.l4-h.res{ background:#E3F2FD; color:#0D47A1; } .l4-h.ev{ background:#FFF3E0; color:#E65100; } .l4-h.ag{ background:#F3E5F5; color:#6A1B9A; }
+.l4-evbox{ background:#FB8C00; color:#fff; font-weight:800; text-align:center; padding:10px; border-radius:10px; }
+.l4-chip{ font:inherit; font-size:.88rem; min-height:40px; border-radius:10px; border:1.5px dashed #9FB3C8; background:#fff; cursor:pointer; padding:6px 10px; }
+.l4-chip.on{ border-style:solid; font-weight:800; }
+.l4-chip.res.on{ border-color:#1E88E5; background:#E3F2FD; } .l4-chip.ev.on{ border-color:#FB8C00; background:#FFF3E0; } .l4-chip.ag.on{ border-color:#8E24AA; background:#F3E5F5; }

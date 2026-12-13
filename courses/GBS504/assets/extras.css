@@ -321,3 +321,86 @@ table.npv-t th, table.npv-t td{ padding:6px 6px; }
 .l5-dlg-p{ direction:ltr; text-align:left; margin-bottom:8px; font-size:.95rem; }
 .l5-dlg-i{ width:100%; box-sizing:border-box; font:inherit; padding:8px; border:1.5px solid #888; border-radius:4px; min-height:40px; }
 .l5-dlg-f{ display:flex; gap:8px; justify-content:flex-start; padding:0 14px 14px; direction:ltr; }
+
+/* ===== مختبرات الفصل 2 (Excel) ===== */
+.l2t th.l2-rn,.l2-crit th.l2-rn,.l5t th.l2-rn{ background:#EEF1F5; color:#6B7280; font-weight:600; font-size:.78rem; width:30px; text-align:center; }
+.l2t td.l2-num,.l5t td.l2-num{ direction:ltr; text-align:right; font-variant-numeric:tabular-nums; }
+.l2-dlg.xl{ border-color:#217346; } .l2-dlg.xl .l5-dlg-t{ background:#217346; }
+.l2-dlg.xl .l5-dlg-p{ direction:rtl; text-align:right; white-space:pre-line; line-height:1.9; }
+.l2-dlg.xl .l5-dlg-f{ direction:rtl; }
+.l2-ic{ font-size:1.4rem; margin-left:8px; vertical-align:middle; }
+.l2-win,.l2-form{ border:1px solid #C9D3DF; border-radius:10px; background:#fff; overflow:hidden; margin:6px 0 10px; }
+.l2-win-t{ background:#217346; color:#fff; font-size:.85rem; padding:6px 12px; font-weight:700; }
+.l2-win-b{ padding:10px 12px; }
+.l2-tabs{ display:flex; gap:2px; background:#F1F4F8; padding:6px 8px 0; border-bottom:1px solid #C9D3DF; overflow-x:auto; }
+.l2-tabs button{ font:inherit; font-size:.85rem; border:1px solid transparent; border-bottom:none; background:transparent; padding:7px 12px; border-radius:8px 8px 0 0; cursor:pointer; color:#4B5563; white-space:nowrap; min-height:38px; }
+.l2-tabs button.on{ background:#fff; border-color:#C9D3DF; color:#111; font-weight:700; margin-bottom:-1px; }
+.l2-entry{ align-items:flex-end; }
+.l2-cellbox{ display:inline-flex; flex-direction:column; gap:3px; }
+.l2-tip{ position:absolute; top:100%; right:0; margin-top:6px; z-index:5; background:#FFFDE7; border:1px solid #B8A94A; color:#333; font-size:.82rem; padding:6px 10px; border-radius:6px; box-shadow:0 4px 12px rgba(0,0,0,.12); min-width:200px; line-height:1.7; }
+.l2-form-b{ display:grid; grid-template-columns:1fr auto; gap:12px; padding:12px; background:#F7F9FB; }
+.l2-form-f{ display:grid; gap:6px; }
+.l2-form-f label{ display:grid; grid-template-columns:120px 1fr; align-items:center; gap:6px; font-size:.85rem; }
+.l2-form-f .l5-in{ min-height:34px; padding:4px 8px; }
+.l2-form-btns{ display:flex; flex-direction:column; gap:6px; min-width:130px; }
+.l2-form-btns .lab-btn{ width:100%; }
+.l2-cnt{ text-align:center; font-size:.85rem; color:#374151; font-weight:700; padding:4px 0; }
+@media (max-width:640px){ .l2-form-b{ grid-template-columns:1fr; } .l2-form-btns{ flex-direction:row; flex-wrap:wrap; } .l2-form-btns .lab-btn{ width:auto; flex:1 1 40%; } .l2-cnt{ width:100%; } .l2-form-f label{ grid-template-columns:100px 1fr; } }
+.l2-ev{ display:flex; flex-wrap:wrap; gap:6px; margin:6px 0; }
+.l2-ev span{ background:#EEF6FF; border:1px solid #C7DDF5; border-radius:8px; padding:3px 8px; font-size:.85rem; }
+.l2-res{ font-weight:800; font-size:1.05rem; color:var(--teal-dark); margin:4px 0; }
+.l2-steps{ margin:6px 0; padding-inline-start:22px; line-height:1.9; font-size:.9rem; }
+.l2-wild{ display:flex; flex-wrap:wrap; gap:6px; align-items:center; margin:8px 0; }
+.l2-wild span{ border-radius:20px; padding:3px 10px; font-size:.85rem; border:1px solid; }
+.l2-wild span.y{ background:#DFF5E6; border-color:#3BA55C; font-weight:700; }
+.l2-wild span.n{ background:#F3F4F6; border-color:#D1D5DB; color:#9CA3AF; text-decoration:line-through; }
+.l2-wild em{ font-style:normal; font-size:.8rem; color:var(--muted); width:100%; }
+.l2-crit-wrap{ display:flex; gap:12px; align-items:stretch; flex-wrap:wrap; }
+.l2-crit-wrap .xl-wrap{ flex:1 1 420px; }
+.l2-crit td{ padding:2px !important; }
+.l2-ci{ width:100%; min-width:70px; box-sizing:border-box; font:inherit; font-size:.85rem; border:1px solid transparent; background:#FFFDF2; padding:6px; min-height:36px; border-radius:4px; }
+.l2-ci:focus{ outline:2px solid #217346; background:#fff; }
+.l2-rule{ display:flex; flex-direction:column; gap:6px; justify-content:center; font-size:.85rem; }
+.l2-rule div{ background:#F3F6FB; border:1px dashed #9FB3C8; border-radius:8px; padding:6px 10px; }
+.l2-dot{ display:inline-block; width:9px; height:9px; border-radius:50%; margin-left:4px; }
+.l2-dot.d0,tr.l2-r0 td{ background:#E3F2FD; } .l2-dot.d0{ background:#1E88E5; }
+.l2-dot.d1,tr.l2-r1 td{ background:#FFF3E0; } .l2-dot.d1{ background:#FB8C00; }
+.l2-dot.d2,tr.l2-r2 td{ background:#F3E5F5; } .l2-dot.d2{ background:#8E24AA; }
+.l2-crit tr.l2-r0 td,.l2-crit tr.l2-r1 td,.l2-crit tr.l2-r2 td{ background:transparent; }
+.l2-sortbox{ background:#F7F9FB; border:1px solid #DCE3EE; border-radius:10px; padding:8px 10px; margin-bottom:8px; }
+.l2t tr.l2-st td{ background:#EAF5EE; } .l2t tr.l2-gt td,.l2-pv tr.l2-gt td,.l2-pv tr.l2-gt th{ background:#D6EEDD; font-weight:800; }
+.l2t tr.l2-hid td{ opacity:.4; background:repeating-linear-gradient(45deg,#fff,#fff 6px,#F1F1F1 6px,#F1F1F1 12px); }
+.l2-f{ display:inline-block; unicode-bidi:isolate; font-size:.75rem; color:#4B5563; margin-inline-start:6px; }
+.l2-hcol{ font-size:.75rem; }
+.l2-pv-areas{ display:grid; grid-template-columns:repeat(auto-fit,minmax(150px,1fr)); gap:8px; margin:6px 0; }
+.l2-area{ display:flex; flex-direction:column; gap:4px; background:#F7F9FB; border:1px dashed #9FB3C8; border-radius:10px; padding:8px; font-size:.82rem; font-weight:700; color:#374151; }
+.l2-pv td{ text-align:right; direction:ltr; cursor:pointer; font-variant-numeric:tabular-nums; }
+.l2-pv td:hover{ background:#FFF0B3; }
+.l2-pv th{ background:#EAF0F7; font-size:.85rem; }
+.l2-pv td.l2-tot{ font-weight:700; background:#F3F8F4; }
+.l2-src{ margin:8px 0; font-size:.88rem; } .l2-src summary{ cursor:pointer; color:var(--teal-dark); font-weight:700; }
+.l2-chart{ position:relative; background:#fff; border:1px solid #DCE3EE; border-radius:10px; padding:6px; }
+.l2-chart svg{ width:100%; height:auto; display:block; direction:ltr; }
+.l2-chart text{ font-size:11px; fill:#6B7280; }
+.l2-chart .g{ stroke:#EEF1F5; } .l2-chart .ax{ stroke:#9CA3AF; }
+.l2-chart .pt{ fill:#1E88E5; } .l2-chart .fc{ fill:#fff; stroke:#E53935; stroke-width:2.5; }
+.l2-chart .tl{ fill:none; stroke:#E53935; stroke-width:2; stroke-dasharray:6 4; }
+.l2-eq{ position:absolute; bottom:64px; right:22px; background:rgba(255,255,255,.92); border:1px solid #F3C1C0; border-radius:8px; padding:4px 8px; font-size:.78rem; color:#B71C1C; line-height:1.6; }
+.l2-r2{ display:flex; gap:10px; align-items:center; margin:8px 0; font-size:.9rem; flex-wrap:wrap; }
+.l2-r2-bar{ flex:0 0 160px; height:12px; background:#EEF1F5; border-radius:6px; overflow:hidden; }
+.l2-r2-bar span{ display:block; height:100%; background:linear-gradient(90deg,#F9A825,#2E7D32); }
+.l2-solver{ display:grid; grid-template-columns:1.4fr 1fr; gap:14px; margin:6px 0; }
+@media (max-width:640px){ .l2-solver{ grid-template-columns:1fr; } }
+.l2-sl{ display:grid; grid-template-columns:110px 1fr 70px; gap:8px; align-items:center; font-size:.88rem; margin:4px 0; }
+.l2-sl input{ width:100%; }
+.l2-goal{ font-size:1.8rem; font-weight:900; color:#1B5E20; background:#E8F5E9; border:2px solid #66BB6A; border-radius:12px; padding:6px 12px; text-align:center; direction:ltr; }
+.l2-goal.bad{ color:#B71C1C; background:#FDECEC; border-color:#E57373; }
+.l2-cons{ display:grid; grid-template-columns:90px 1fr 110px; gap:8px; align-items:center; font-size:.86rem; margin:5px 0; }
+.l2-cons em{ grid-column:2 / 4; font-style:normal; font-size:.78rem; color:#4B5563; margin-top:-3px; }
+.l2-bar{ height:14px; background:#EEF1F5; border-radius:7px; overflow:hidden; }
+.l2-bar span{ display:block; height:100%; background:#64B5F6; }
+.l2-bar.bind span{ background:#FB8C00; } .l2-bar.over span{ background:#E53935; }
+.l2-form-f .l5-in{ width:100%; min-width:0; box-sizing:border-box; }
+.l2-form-f label{ grid-template-columns:120px minmax(0,1fr); }
+.l2-area .l5-in{ width:100%; min-width:0; box-sizing:border-box; }
+@media (max-width:640px){ .l2-form-b{ grid-template-columns:minmax(0,1fr); } .l2-form-f label{ grid-template-columns:96px minmax(0,1fr); } .l2-cons{ grid-template-columns:72px 1fr 92px; } .l2-sl{ grid-template-columns:90px 1fr 56px; } }

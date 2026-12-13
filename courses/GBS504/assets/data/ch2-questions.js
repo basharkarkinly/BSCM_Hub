@@ -2187,5 +2187,292 @@ const CH2_POOL = [
    "url": "chapters/chapter-2-lesson.html#c2-history",
    "label": "لمحة تاريخية"
   }
+ },
+ {
+  "origin": "bank",
+  "type": "mcq",
+  "question": "ما نتيجة <span class=\"mono\">=3&lt;&gt;3</span> ؟",
+  "options": [
+   "<span class=\"mono\">TRUE</span>",
+   "<span class=\"mono\">FALSE</span>",
+   "0",
+   "3"
+  ],
+  "answerIndex": 1,
+  "explanation": "&lt;&gt; يعني «لا يساوي». 3 لا تساوي 3؟ غلط ← FALSE.",
+  "ref": {
+   "url": "chapters/chapter-2-lesson.html#c2-order-ops",
+   "page": 81,
+   "label": "ترتيب العمليات الحسابية"
+  }
+ },
+ {
+  "origin": "bank",
+  "type": "mcq",
+  "question": "ما نتيجة <span class=\"mono\">=5&gt;9-3</span> ؟",
+  "options": [
+   "<span class=\"mono\">TRUE</span>",
+   "6",
+   "<span class=\"mono\">FALSE</span>",
+   "0"
+  ],
+  "answerIndex": 2,
+  "explanation": "الطرح قبل المقارنة: 9−3=6، وبعدين 5&gt;6؟ غلط ← FALSE.",
+  "ref": {
+   "url": "chapters/chapter-2-lesson.html#c2-order-ops",
+   "page": 81,
+   "label": "ترتيب العمليات الحسابية"
+  }
+ },
+ {
+  "origin": "bank",
+  "type": "mcq",
+  "question": "ما نتيجة <span class=\"mono\">=3&amp;21*2</span> ؟",
+  "options": [
+   "342",
+   "3212",
+   "426",
+   "6"
+  ],
+  "answerIndex": 0,
+  "explanation": "الضرب قبل الضمّ: 21×2=42، وبعدين \"3\" &amp; \"42\" = 342.",
+  "ref": {
+   "url": "chapters/chapter-2-lesson.html#c2-order-ops",
+   "page": 81,
+   "label": "ترتيب العمليات الحسابية"
+  }
+ },
+ {
+  "origin": "bank",
+  "type": "mcq",
+  "question": "ما نتيجة <span class=\"mono\">=1+5&amp;12*3+1</span> ؟",
+  "options": [
+   "637",
+   "1537",
+   "6361",
+   "43"
+  ],
+  "answerIndex": 0,
+  "explanation": "الضمّ آخر شي: الطرف الأول 1+5=6، والتاني 12×3+1=37، فالناتج \"6\" &amp; \"37\" = 637.",
+  "ref": {
+   "url": "chapters/chapter-2-lesson.html#c2-order-ops",
+   "page": 81,
+   "label": "ترتيب العمليات الحسابية"
+  }
+ },
+ {
+  "origin": "bank",
+  "type": "mcq",
+  "question": "ما نتيجة <span class=\"mono\">=12/3&amp;8/2&amp;3^2</span> ؟",
+  "options": [
+   "4432",
+   "449",
+   "4486",
+   "17"
+  ],
+  "answerIndex": 1,
+  "explanation": "كل طرف بينحسب لحالو: 12/3=4، 8/2=4، 3^2=9، وبعدين بينضمّوا: 449.",
+  "ref": {
+   "url": "chapters/chapter-2-lesson.html#c2-order-ops",
+   "page": 81,
+   "label": "ترتيب العمليات الحسابية"
+  }
+ },
+ {
+  "origin": "bank",
+  "type": "mcq",
+  "question": "ما نتيجة <span class=\"mono\">=6^2/4+3</span> ؟",
+  "options": [
+   "12",
+   "9",
+   "5.14",
+   "45"
+  ],
+  "answerIndex": 0,
+  "explanation": "الرفع لقوة أولاً: 6^2=36، بعدين القسمة 36/4=9، بعدين الجمع 9+3=12.",
+  "ref": {
+   "url": "chapters/chapter-2-lesson.html#c2-order-ops",
+   "page": 81,
+   "label": "ترتيب العمليات الحسابية"
+  }
+ },
+ {
+  "origin": "bank",
+  "type": "mcq",
+  "question": "ما نتيجة <span class=\"mono\">=6^2/(1+3)</span> ؟",
+  "options": [
+   "39",
+   "12",
+   "9",
+   "4"
+  ],
+  "answerIndex": 2,
+  "explanation": "الأقواس أولاً: 1+3=4، بعدين 6^2=36، و36/4=9.",
+  "ref": {
+   "url": "chapters/chapter-2-lesson.html#c2-order-ops",
+   "page": 81,
+   "label": "ترتيب العمليات الحسابية"
+  }
+ },
+ {
+  "origin": "bank",
+  "type": "mcq",
+  "question": "ما نتيجة <span class=\"mono\">=9+(1&amp;6)/4*(7-3)</span> ؟",
+  "options": [
+   "25",
+   "13",
+   "16",
+   "20"
+  ],
+  "answerIndex": 0,
+  "explanation": "الأقواس: (1&amp;6)=16 و(7−3)=4. بعدين القسمة والضرب من اليسار: 16/4=4، و4×4=16. وآخر شي 9+16=25.",
+  "ref": {
+   "url": "chapters/chapter-2-lesson.html#c2-order-ops",
+   "page": 81,
+   "label": "ترتيب العمليات الحسابية"
+  }
+ },
+ {
+  "origin": "bank",
+  "type": "mcq",
+  "question": "ما نتيجة <span class=\"mono\">=4&amp;(15+2&amp;6/3&amp;1)</span> ؟",
+  "options": [
+   "41721",
+   "4172",
+   "17214",
+   "42131"
+  ],
+  "answerIndex": 0,
+  "explanation": "جوّا القوس: 15+2=17 و6/3=2، فبيصير \"17\"&amp;\"2\"&amp;\"1\" = 1721. وبعدين \"4\"&amp;\"1721\" = 41721.",
+  "ref": {
+   "url": "chapters/chapter-2-lesson.html#c2-order-ops",
+   "page": 81,
+   "label": "ترتيب العمليات الحسابية"
+  }
+ },
+ {
+  "origin": "bank",
+  "type": "mcq",
+  "question": "ما نتيجة <span class=\"mono\">=2&amp;4&amp;6&amp;3*5+8/4</span> ؟",
+  "options": [
+   "24617",
+   "24615",
+   "2461582",
+   "24622"
+  ],
+  "answerIndex": 0,
+  "explanation": "الحساب قبل الضمّ: 3×5=15 و8/4=2، فـ15+2=17. وبعدين \"2\"&amp;\"4\"&amp;\"6\"&amp;\"17\" = 24617.",
+  "ref": {
+   "url": "chapters/chapter-2-lesson.html#c2-order-ops",
+   "page": 81,
+   "label": "ترتيب العمليات الحسابية"
+  }
+ },
+ {
+  "origin": "bank",
+  "type": "mcq",
+  "question": "ما نتيجة <span class=\"mono\">=INT(7.8)</span> ؟",
+  "options": [
+   "8",
+   "7",
+   "7.8",
+   "7.5"
+  ],
+  "answerIndex": 1,
+  "explanation": "INT بترجّع الرقم لأدنى قيمة صحيحة (بلا كسور)، فما بتدوّر لفوق: 7.",
+  "ref": {
+   "url": "chapters/chapter-2-lesson.html#c2-int",
+   "page": 69,
+   "label": "INT"
+  }
+ },
+ {
+  "origin": "bank",
+  "type": "mcq",
+  "question": "<div class=\"tbl-wrap q-data\"><table class=\"cmp\"><tr><th>A1</th><th>A2</th><th>A3</th><th>A4</th><th>A5</th><th>A6</th><th>A7</th><th>A8</th></tr><tr><td>أحمد</td><td>-5</td><td>20</td><td>25</td><td>TRUE</td><td>(فارغة)</td><td>TRUE</td><td>FALSE</td></tr></table></div>ما نتيجة <span class=\"mono\">=MAX(A1:A8)</span> ؟",
+  "options": [
+   "25",
+   "<span class=\"mono\">TRUE</span>",
+   "40",
+   "20"
+  ],
+  "answerIndex": 0,
+  "explanation": "MAX بتتجاهل النص والقيم المنطقية بالنطاق، وبتاخد أكبر رقم: 25.",
+  "ref": {
+   "url": "chapters/chapter-2-lesson.html#c2-minmax",
+   "label": "MIN / MAX"
+  }
+ },
+ {
+  "origin": "gen",
+  "type": "mcq",
+  "question": "<div class=\"tbl-wrap q-data\"><table class=\"cmp\"><tr><th>A1</th><th>A2</th><th>A3</th><th>A4</th><th>A5</th><th>A6</th><th>A7</th><th>A8</th></tr><tr><td>أحمد</td><td>-5</td><td>20</td><td>25</td><td>TRUE</td><td>(فارغة)</td><td>TRUE</td><td>FALSE</td></tr></table></div>ما نتيجة <span class=\"mono\">=PRODUCT(A2:A4)</span> ؟",
+  "options": [
+   "40",
+   "-2500",
+   "2500",
+   "-100"
+  ],
+  "answerIndex": 1,
+  "explanation": "PRODUCT بتضرب الأرقام: −5 × 20 × 25 = −2500.",
+  "ref": {
+   "url": "chapters/chapter-2-lesson.html#c2-subtotal-table",
+   "page": 86,
+   "label": "دوال الإجمالي الفرعي"
+  }
+ },
+ {
+  "origin": "gen",
+  "type": "mcq",
+  "question": "بدالة الإجمالي الفرعي، أي دالة بتحسب الانحراف المعياري <b>للمجتمع كلو</b> (حصر شامل لكل الموظفين)؟",
+  "options": [
+   "<span class=\"mono\">STDEV</span>",
+   "<span class=\"mono\">STDEVP</span>",
+   "<span class=\"mono\">VAR</span>",
+   "<span class=\"mono\">VARP</span>"
+  ],
+  "answerIndex": 1,
+  "explanation": "STDEVP (رقمها 8) للمجتمع، وSTDEV (رقمها 7) لعيّنة ممثلة للمجتمع. VAR وVARP للتباين.",
+  "ref": {
+   "url": "chapters/chapter-2-lesson.html#c2-subtotal-table",
+   "page": 86,
+   "label": "دوال الإجمالي الفرعي"
+  }
+ },
+ {
+  "origin": "gen",
+  "type": "mcq",
+  "question": "حسب الجدول <bdi dir=\"ltr\">2-3</bdi> بالكتاب، شو رقم دالة PRODUCT (حاصل الضرب) بالإجمالي الفرعي إذا بدنا نتجاهل الأسطر المخفية؟",
+  "options": [
+   "6",
+   "106",
+   "109",
+   "9"
+  ],
+  "answerIndex": 1,
+  "explanation": "PRODUCT رقمها 6، والرقم +100 (يعني 106) بيتجاهل المخفي.",
+  "ref": {
+   "url": "chapters/chapter-2-lesson.html#c2-subtotal-table",
+   "page": 86,
+   "label": "دوال الإجمالي الفرعي"
+  }
+ },
+ {
+  "origin": "gen",
+  "type": "mcq",
+  "question": "الدالة VAR بالإجمالي الفرعي بتحسب:",
+  "options": [
+   "التباين (مربع الانحراف المعياري) لعيّنة",
+   "الانحراف المعياري للمجتمع",
+   "التباين للمجتمع كلو",
+   "عدد القيم غير الفارغة"
+  ],
+  "answerIndex": 0,
+  "explanation": "VAR = التباين لعيّنة ممثلة، وVARP = التباين للمجتمع كلو.",
+  "ref": {
+   "url": "chapters/chapter-2-lesson.html#c2-subtotal-table",
+   "page": 86,
+   "label": "دوال الإجمالي الفرعي"
+  }
  }
 ];

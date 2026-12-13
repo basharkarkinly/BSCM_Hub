@@ -463,3 +463,29 @@ table.npv-t th, table.npv-t td{ padding:6px 6px; }
 .l3-wq{ border:1.5px solid #DCE3EE; border-radius:12px; padding:10px; background:#fff; font-size:.9rem; }
 .l3-wq.y{ border-color:#66BB6A; background:#F1F8F2; } .l3-wq.n{ border-color:#E57373; background:#FFF5F5; }
 .l3-wq .lab-btn{ font-size:.8rem; padding:6px 8px; min-height:36px; }
+
+/* ===== GBS504 ف1: مختبرات الحاسوب والحزم (l1-*) ===== */
+.l1-pc{ display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:10px; margin:10px 0; }
+@media (max-width:640px){ .l1-pc{ grid-template-columns:minmax(0,1fr); } }
+.l1-unit{ border:2px solid #DCE3EE; border-radius:14px; padding:10px; background:#F8FAFC; transition:.2s; }
+.l1-unit.hot{ border-color:#1FB5A6; background:#E8F8F6; box-shadow:0 0 0 3px rgba(31,181,166,.15); }
+.l1-unit-h{ font-weight:800; font-size:.9rem; margin-bottom:8px; }
+.l1-parts{ display:flex; flex-wrap:wrap; gap:6px; }
+.l1-part{ border:1.5px solid #DCE3EE; border-radius:10px; padding:6px 9px; font-size:.82rem; background:#fff; }
+.l1-part.hot{ background:#FF9800; border-color:#FF9800; color:#fff; font-weight:800; }
+.l1-part.dim{ color:#94A3B8; border-style:dashed; }
+.l1-term{ display:inline-block; background:#FFF7E6; border:1.5px solid #FFCC80; border-radius:10px; padding:6px 10px; font-size:.88rem; margin:4px 0 8px; }
+.l1-pipe{ display:flex; flex-wrap:wrap; align-items:center; gap:6px; margin:8px 0 12px; }
+.l1-st{ border:2px dashed #CBD5E1; border-radius:12px; padding:8px 12px; min-width:92px; text-align:center; font-size:.9rem; color:#64748B; }
+.l1-st.ok{ border-style:solid; border-color:#66BB6A; background:#F1F8F2; color:#1B5E20; font-weight:700; }
+.l1-paper{ background:#fff; border:1px solid #E2E8F0; border-radius:8px; padding:8px 12px; font-size:.88rem; line-height:1.9; margin:8px 0; box-shadow:0 2px 6px rgba(0,0,0,.06); }
+.l1-files{ display:flex; flex-wrap:wrap; gap:6px; margin:6px 0 10px; }
+.l1-files span{ background:#EEF2F7; border-radius:8px; padding:4px 8px; font-size:.82rem; }
+.l1-con{ font-size:.8rem; line-height:1.7; text-align:left; margin:8px 0; }
+.l1-code{ line-height:2; }
+.l1-code > div{ border-radius:6px; padding:0 6px; }
+.l1-code .l1-ok{ background:rgba(102,187,106,.25); } .l1-code .l1-bad{ background:rgba(229,115,115,.45); }
+.l1-ln{ display:inline-block; width:1.6em; color:#94A3B8; }
+.l1-badge{ background:#EEF2F7; border-radius:10px; padding:6px 10px; font-size:.84rem; }
+.l1-gone{ border:2px dashed #E57373; border-radius:12px; padding:14px; text-align:center; color:#C62828; margin:8px 0; }
+.l5-lab .lab-btn:disabled{ opacity:.4; cursor:not-allowed; }

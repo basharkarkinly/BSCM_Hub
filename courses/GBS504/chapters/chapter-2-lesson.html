@@ -20,7 +20,7 @@
 <link rel="apple-touch-icon" href="../../../assets/img/favicon.png">
 <style>.guard{visibility:hidden}</style>
 <link rel="stylesheet" href="../assets/style.css?v=20261214fc">
-<link rel="stylesheet" href="../assets/extras.css?v=20261214d">
+<link rel="stylesheet" href="../assets/extras.css?v=20261214e">
 </head>
 <body class="guard">
 
@@ -38,6 +38,8 @@
 </div>
 
 <div class="wrap content">
+
+  <div class="block" id="c2-top"><h2><span class="idx">🎯</span> أهم أفكار الفصل للامتحان</h2><p>رتّبناها حسب عدد مرات ورودها بأسئلة الدورات وقناة المراجعة. اكبس عالعنوان لتروح عالفكرة دغري:</p><div class="tbl-wrap"><table class="cmp c2-top"><tr><th></th><th>الفكرة</th><th>قديش بتجي</th><th>جرّب بإيدك</th></tr><tr><td>🔥🔥🔥</td><td><a href="#c2-order-ops">ترتيب العمليات وTRUE/FALSE</a></td><td>29 سؤال دورات + 25 بقناة المراجعة</td><td><a href="#act-l2-ops">🧪 حاسبة الخطوات</a></td></tr><tr><td>🔥🔥🔥</td><td><a href="#c2-stat-functions">الدوال على جدول: SUM، COUNT، COUNTA، MIN، MINA، AVERAGE، AVERAGEA</a></td><td>21 سؤال دورات + 45 بقناة المراجعة</td><td><a href="#act-l2-fx">🧪 مختبر عمود A</a></td></tr><tr><td>🔥🔥</td><td><a href="#c2-references">المرجع النسبي والمطلق والمختلط ($)</a></td><td>8 أسئلة دورات</td><td><a href="#act-lab-refs">🧪 مختبر النسخ</a></td></tr><tr><td>🔥🔥</td><td><a href="#c2-wildcards">رموز البحث (* ? #) والفرز والتصفية والتصفية المتقدمة</a></td><td>15 سؤال دورات</td><td>—</td></tr><tr><td>🔥</td><td><a href="#c2-cell-file">أساسيات الخلية: اسم الخلية، شريط الصيغ، الحفظ والتاريخ</a></td><td>9 أسئلة دورات</td><td>—</td></tr><tr><td>🔥</td><td><a href="#c2-database">شروط قاعدة بيانات Excel</a></td><td>4 أسئلة دورات</td><td>—</td></tr><tr><td>📦</td><td><a href="#c2-more">الدوال المالية (PV، FV، NPV…) والأدوات المتقدمة (Solver، المحوري، خط الاتجاه، هورويز)</a></td><td>~15 سؤال دورات بالمجموع</td><td>—</td></tr></table></div></div>
 
   <div class="block" id="c2-why-excel">
 <h2><span class="idx">1</span> شو هو جدول البيانات وليش Excel مهم؟</h2>
@@ -82,80 +84,32 @@
     </table></div>
     <div class="callout"><span class="tag">📌 ملاحظة</span><p id="c2-ref-example">مثال: <span class="mono">$A$2+A1</span> — الجزء <span class="mono">A1</span> فقط نسبي، فيتغيّر عند النقل، بينما <span class="mono">$A$2</span> ثابت لا يتغيّر.</p></div>
   <div class="callout" id="c2-extra-fill"><span class="tag">📌 من أسئلة الدورات السابقة</span><p id="c2-autofill"><b>Auto Fill (التعبئة التلقائية):</b> بسحب مقبض التعبئة نحصل على أرقام أو تواريخ متسلسلة تلقائياً.</p></div>
-  </div>
-
-  <div class="block" id="c2-wildcards">
-    <h2><span class="idx">4</span> رموز البحث والتصفية النصية</h2>
-<div class="tbl-wrap"><table class="cmp">
-      <tr><th>الرمز</th><th>الدلالة</th></tr>
-      <tr><td class="mono">#</td><td>حروف وأرقام لا تتسع في الخلية</td></tr>
-      <tr><td class="mono">*</td><td>حروف وأرقام مجهولة (بعدد غير محدد)</td></tr>
-      <tr><td class="mono">?</td><td>حرف أو رقم مجهول واحد فقط</td></tr>
-    </table></div>
-  
-<div class="idea-ex"><b>✍️ مثال الكتاب:</b> بالتصفية المخصصة على عمود الاسم كتبنا «يساوي <b class="ltr">سا*</b>» ← طلع موظفين اسمهن <b>سامر</b>، لأنو <b>*</b> بتحل محل أي عدد أحرف بعد «سا». أما <b class="ltr">سا?ر</b> فبتطابق «سامر» و«ساجر» بس (حرف واحد مكان ?). و<b>####</b> بالخلية معناها الرقم ما عم يساع: كبّر العمود.</div>
+  <div class="lab l5-lab" id="act-lab-refs"><h4>🧪 جرّب بإيدك: شو بيتغيّر لما ننسخ الصيغة؟</h4><p class="lab-hint">اختر نوع المرجع الموجود بصيغة الخلية <b>C3</b> (المرجع إلى A1)، وشوف شو بيصير بالصيغة لما تنسخها لليمين أو للأسفل أو بشكل مائل.</p><div id="lab-refs"></div></div>
 </div>
 
-  <div class="block" id="c2-database">
-    <h2><span class="idx">5</span> قاعدة بيانات Excel — الشروط الواجب توافرها</h2>
-<div class="simple" id="c2-zero-db"><span class="simple-tag">💬 أول مرة بتسمع فيها؟</span><p style="margin:4px 0 8px">«قاعدة بيانات» بـExcel مو برنامج تاني: هي <b>جدول مرتّب بطريقة معيّنة</b> على نفس الورقة. الكلمات الجديدة:</p><div class="tbl-wrap"><table class="cmp"><tr><th>الكلمة</th><th>شو يعني بالجدول</th><th>مثال من جدول الموظفين</th></tr><tr><td><b>اسم الحقل</b> Field Name</td><td>العنوان بالسطر الأول، وكل عنوان <b>مختلف</b> عن غيرو</td><td>«الاسم»، «الكنية»، «الراتب عند التعيين»</td></tr><tr><td><b>الحقل</b> Field</td><td><b>عمود</b> كامل، فيه نوع واحد من المعلومات</td><td>عمود الرواتب كلو أرقام</td></tr><tr><td><b>السجل</b> Record</td><td><b>سطر</b> كامل = موظف واحد بكل معلوماتو</td><td>أحمد صباغ، ذكر، مدير، إنتاج، 34,250</td></tr><tr><td><b>الفرز</b></td><td>ترتيب السجلات</td><td>من الراتب الأعلى للأقل</td></tr><tr><td><b>التصفية</b></td><td>إظهار سجلات معيّنة <b>وإخفاء</b> الباقي (بلا حذف)</td><td>بس موظفين المشتريات</td></tr></table></div></div>
+  <div class="block" id="c2-order-ops">
+    <h2><span class="idx">4</span> ترتيب العمليات الحسابية (أولوية التنفيذ)</h2>
+<div class="simple" id="c2-zero-ops"><span class="simple-tag">💬 أول مرة بتسمع فيها؟</span><p style="margin:4px 0 8px">Excel ما بيحسب من اليسار لليمين عالعمياني: عندو <b>سلّم أولويات</b>. الأعلى بالجدول بينحسب أول. (هالترتيب مو مشروح بالكتاب، بس هو ترتيب Excel الرسمي وبيجي كتير بأسئلة الدورات.)</p><div class="tbl-wrap"><table class="cmp"><tr><th>الدور</th><th>الرمز</th><th>شو بيعمل</th><th>مثال</th></tr><tr><td>1</td><td><b class="ltr">( )</b></td><td>الأقواس: يلي جوّاتها بينحسب أول</td><td><bdi dir="ltr"><b class="ltr">=(2+3)*2 = 10</b></bdi></td></tr><tr><td>2</td><td><b class="ltr">-</b> (سالب)</td><td>إشارة السالب قبل الرقم</td><td><bdi dir="ltr"><b class="ltr">=-3^2 = 9</b></bdi> (السالب قبل القوة!)</td></tr><tr><td>3</td><td><b class="ltr">%</b></td><td>النسبة المئوية: بتقسم عـ100</td><td><bdi dir="ltr"><b class="ltr">=50%*8 = 4</b></bdi></td></tr><tr><td>4</td><td><b class="ltr">^</b></td><td>الرفع لقوة</td><td><bdi dir="ltr"><b class="ltr">=2^3 = 8</b></bdi></td></tr><tr><td>5</td><td><b class="ltr">* /</b></td><td>الضرب والقسمة (نفس الدرجة)</td><td><bdi dir="ltr"><b class="ltr">=24/4/2 = 3</b></bdi></td></tr><tr><td>6</td><td><b class="ltr">+ -</b></td><td>الجمع والطرح (نفس الدرجة)</td><td><bdi dir="ltr"><b class="ltr">=10-4+2 = 8</b></bdi></td></tr><tr><td>7</td><td><b class="ltr">&amp;</b></td><td>الضمّ: بيلزق القيم جنب بعض كنص</td><td><bdi dir="ltr"><b class="ltr">=5&amp;12 = 512</b></bdi></td></tr><tr><td>8</td><td><b class="ltr">= &lt;&gt; &lt; &gt; &lt;= &gt;=</b></td><td>المقارنة: الجواب <bdi dir="ltr"><b class="ltr">TRUE</b></bdi> أو <bdi dir="ltr"><b class="ltr">FALSE</b></bdi></td><td><bdi dir="ltr"><b class="ltr">=7&gt;6 = TRUE</b></bdi></td></tr></table></div><div class="kcards"><div class="kcard"><div class="kcard-h">↔️ نفس الدرجة؟</div><div><b>شو بيعمل:</b> منمشي <b>من اليسار لليمين</b></div><div><b>انتبه:</b> الضرب ما إلو أولوية عالقسمة، ولا الجمع عالطرح</div><div><b>مثال:</b> <bdi dir="ltr"><b class="ltr">=24/4/2</b></bdi> ← <bdi dir="ltr"><b class="ltr">24÷4=6</b></bdi> ← <bdi dir="ltr"><b class="ltr">6÷2=3</b></bdi></div></div><div class="kcard"><div class="kcard-h">🔢 TRUE و FALSE بالحساب</div><div><b>شو بيعمل:</b> <b>TRUE = 1</b> و<b>FALSE = 0</b></div><div><b>انتبه:</b> بس إذا دخلوا بعملية حسابية</div><div><b>مثال:</b> <bdi dir="ltr"><b class="ltr">=TRUE+TRUE*3 = 1+3 = 4</b></bdi></div></div><div class="kcard"><div class="kcard-h">⚖️ المقارنة</div><div><b>شو بيعمل:</b> بتسأل سؤال وجوابو <bdi dir="ltr"><b class="ltr">TRUE</b></bdi> أو <bdi dir="ltr"><b class="ltr">FALSE</b></bdi></div><div><b>انتبه:</b> هي <b>آخر</b> شي بينحسب، إلا إذا كانت جوّا قوس</div><div><b>مثال:</b> <bdi dir="ltr"><b class="ltr">=7&gt;2*3</b></bdi> ← <bdi dir="ltr"><b class="ltr">2×3=6</b></bdi> ← <bdi dir="ltr"><b class="ltr">7&gt;6 → TRUE</b></bdi></div></div><div class="kcard"><div class="kcard-h">🔗 الضمّ &amp;</div><div><b>شو بيعمل:</b> بيلزق: <bdi dir="ltr"><b class="ltr">5&amp;24 = "524"</b></bdi></div><div><b>انتبه:</b> بينحسب <b>بعد</b> كل الحساب، والناتج <b>نص</b></div><div><b>مثال:</b> <bdi dir="ltr"><b class="ltr">=5&amp;12*2</b></bdi> ← <bdi dir="ltr"><b class="ltr">12×2=24</b></bdi> ← <bdi dir="ltr"><b class="ltr">"524"</b></bdi></div></div></div></div>
 
-<ul>
-      <li id="c2-db-rules">السطر الأول لأسماء الحقول (Field Names) — كل اسم مميز.</li>
-      <li>كل عمود يحتوي نفس نوع البيانات.</li>
-      <li>عمود مستقل لكل نوع معلومة نريد الفرز أو البحث فيها.</li>
-      <li>عدم ترك أعمدة أو أسطر فارغة ضمن القاعدة.</li>
-      <li>عند وجود قاعدة بيانات وبيانات أخرى بنفس الورقة: نفصل بسطر وعمود فارغين.</li>
-    </ul>
-    <p id="c2-data-entry">إدخال البيانات: مباشرة من لوحة المفاتيح، من نافذة نموذج (Form)، من قائمة منسدلة، أو باستخدام الصيغ للأعمدة المحسوبة.</p>
-    <p id="c2-validation"><b>Data Validation:</b> تقييد نوع/قيمة البيانات المُدخلة + إظهار رسالة خطأ أو رسالة إرشادية.</p>
+<p class="mono" style="font-size:16px;display:block;text-align:center;background:var(--paper-2);padding:10px;border-radius:8px;">() → ^ → * / → + − → & (الضم) → المقارنة (= &lt; &gt;)</p>
+    <p>الأقواس أولاً، ثم الرفع لقوة، ثم الضرب والقسمة، ثم الجمع والطرح، ثم عمليات الضمّ (&)، وأخيراً المقارنة.</p>
   
-<p>قاعدة البيانات: <b>تجمع منظم لكمية من البيانات المترابطة</b>. بـ Excel منبني جدول: كل سطر = <b>سجل Record</b>، كل عمود = <b>حقل Field</b> إلو عنوان فريد بالسطر الأول. وقبل البناء منخطط: إذا المستخدم بدو يرتّب مرة حسب الاسم ومرة حسب الكنية ← لازم <b>حقلين منفصلين</b>.</p>
-<div class="xl-wrap"><table class="xl"><caption>قاعدة بيانات الموظفين (مختصرة عن الشكل 3-12 بالكتاب)</caption><tr class="xl-cols"><th></th><th>A</th><th>B</th><th>C</th><th>D</th><th>E</th></tr><tr><th>1</th><td><b>الاسم</b></td><td><b>الكنية</b></td><td><b>مجال الوظيفة</b></td><td><b>سنوات الدراسة</b></td><td><b>الراتب</b></td></tr><tr><th>2</th><td>محمد</td><td>علواني</td><td>مشتريات</td><td>14</td><td>36000</td></tr><tr><th>3</th><td>سامر</td><td>حداد</td><td>إنتاج</td><td>12</td><td>31000</td></tr><tr><th>4</th><td>سمية</td><td>نجار</td><td>تسويق</td><td>16</td><td>38500</td></tr><tr><th>5</th><td>سامر</td><td>خوري</td><td>مشتريات</td><td>10</td><td>27000</td></tr><tr><th>6</th><td>رنا</td><td>علواني</td><td>إنتاج</td><td>9</td><td>33000</td></tr></table></div>
-<div class="idea-ex"><b>✍️ طرق الإدخال الأربعة على هالجدول:</b>
-<ul><li><b>مباشرة:</b> بتكتب بـ A7 وبتكبس Enter (للخلية تحت) أو Tab (للخلية جنبها)، وShift+Enter وShift+Tab للرجوع.</li>
-<li><b>نموذج Form:</b> نافذة فيها كل الحقول؛ «جديد» لسجل جديد، و«استعادة» للتراجع قبل الإغلاق، و«حذف» للحذف، و«معيار» للبحث.</li>
-<li><b>قائمة منسدلة:</b> على عمود المجال: بيانات ← التحقق من صحة البيانات ← السماح: قائمة ← المصدر: <b class="ltr">إنتاج;تسويق;مشتريات</b>.</li>
-<li><b>صيغ للأعمدة المحسوبة:</b> الاسم الكامل <b class="ltr">=A2&amp;" "&amp;B2</b> (أو <b class="ltr">=CONCATENATE(A2;" ";B2)</b>) ← «محمد علواني». والعمر من تاريخ الميلاد بـ E2: <b class="ltr">=INT((TODAY()-E2)/365.25)</b>.</li></ul></div>
-<div class="idea-ex"><b>✍️ التحقق من صحة البيانات (مثال الكتاب):</b> بدنا الراتب عند التعيين ما يقل عن 25,000: السماح ← مخصص ← الصيغة <b class="ltr">=I2&gt;=25000</b>. وبتبويب <b>تنبيه إلى الخطأ</b> منكتب «خطأ في الراتب / الراتب غير صالح»، والنمط <b>إيقاف</b> بيمنع نهائياً و<b>تحذير</b> بيخيّر المستخدم. وبتبويب <b>رسالة إدخال</b> منكتب «يبدأ الراتب عند التعيين من 25000» لتطلع أول ما يكبس عالخلية. فإذا حدا كتب 20000 ← بتطلع رسالة الخطأ.</div>
-<div class="lab l5-lab" id="act-l2-valid"><h4>🧪 جرّب بإيدك: التحقق من صحة البيانات والقائمة المنسدلة (مثال الكتاب)</h4><p class="lab-hint">متل نافذة Excel: حدد الشرط والرسائل، وبعدين جرّب تدخّل راتب أقل من 25,000.</p><div id="l2-valid"></div></div>
-<div class="lab l5-lab" id="act-l2-form"><h4>🧪 جرّب بإيدك: نافذة النموذج Form</h4><p class="lab-hint">سجل واحد بكل مرة: جديد، حذف، استعادة، بحث عن السابق/التالي، ومعيار للبحث. (جدول الموظفين كامل من الشكل 12-3)</p><div id="l2-form"></div></div>
-<div class="lab l5-lab" id="act-l2-calc"><h4>🧪 جرّب بإيدك: الأعمدة المحسوبة: الاسم الكامل والعمر</h4><p class="lab-hint">اختار موظف وشوف كيف الصيغة بتنحسب خطوة خطوة.</p><div id="l2-calc"></div></div>
-</div>
-
-  <div class="block" id="c2-sort-filter">
-    <h2><span class="idx">6</span> الفرز والتصفية</h2>
-<div class="simple" id="c2-zero-sortfilter"><span class="simple-tag">💬 أول مرة بتسمع فيها؟</span><p style="margin:4px 0 8px">أربع أدوات بتشتغل على نفس الجدول، والفرق بينهن مهم بالامتحان:</p><div class="kcards"><div class="kcard"><div class="kcard-h">🔃 الفرز Sort</div><div><b>شو بيعمل:</b> بيغيّر <b>ترتيب</b> السجلات، وما بيخبّي شي</div><div><b>انتبه:</b> إذا تساوى سجلين بالعمود الأول، بتحتاج <b>مستوى تاني</b></div><div><b>مثال:</b> رتّب حسب المجال، وجوّا كل مجال حسب الوظيفة</div></div><div class="kcard"><div class="kcard-h">🔽 التصفية التلقائية AutoFilter</div><div><b>شو بيعمل:</b> سهم بجانب كل عنوان، بتختار منو قيمة ← الباقي <b>بيختفي</b></div><div><b>انتبه:</b> المخفي <b>ما انحذف</b>: «(الكل)» بيرجّعو</div><div><b>مثال:</b> بس موظفين «مشتريات»</div></div><div class="kcard"><div class="kcard-h">🎚️ التصفية المخصصة</div><div><b>شو بيعمل:</b> <b>معيارين لعمود واحد</b> مربوطين بـ «و» أو «أو»، وفيها الرموز * و ?</div><div><b>انتبه:</b> بتشتغل على عمود واحد بس</div><div><b>مثال:</b> راتب أكبر من 30000 <b>و</b> أصغر من 35000</div></div><div class="kcard"><div class="kcard-h">🧩 التصفية المتقدمة</div><div><b>شو بيعمل:</b> معايير أعقد (<b>أكتر من معيارين ولأكتر من عمود</b>) بتكتبها بنطاق منفصل</div><div><b>انتبه:</b> نفس السطر = <b>و</b> · سطر تاني = <b>أو</b></div><div><b>مثال:</b> (محمد أو سامر) و دراسة أكتر من 10</div></div></div></div>
-
-<ul>
-      <li id="c2-sort"><b>الفرز (Sort):</b> إعادة ترتيب الصفوف حسب محتوى عمود واحد أو أكثر — أمر Sort يظهر في قائمة Data.</li>
-      <li id="c2-filter"><b>التصفية (Filter):</b> إظهار السجلات المطابقة لمعيار معين وإخفاء الباقي — أمر Filter يظهر في قائمة Data.</li>
-      <li><b>التصفية المتقدمة:</b> تسمح بمعايير أكثر تعقيداً (أكثر من معيارين وعمود).</li>
-    </ul>
-  <div class="callout" id="c2-extra-find"><span class="tag">📌 من أسئلة الدورات السابقة</span><p id="c2-find-replace"><b>البحث والاستبدال (Find &amp; Replace):</b> عند استبدال كلمة (مثل «محمد») بأخرى، فتحديد خيار <b>مطابقة كل محتوى الحقل/الخلية (Match entire cell contents)</b> يمنع تغيير الخلايا التي تحتوي الكلمة ضمن نص أطول مثل «محمد أمين».</p></div>
-  
-<div class="idea-ex"><b>✍️ أمثلة على جدول الموظفين فوق:</b>
-<ul><li><b>فرز بمستويات:</b> بيانات ← فرز: «مجال الوظيفة» أول، وبعدين «إضافة مستوى» للوظيفة، ثم الجنس، ثم التسلسل ← بيرتّب حسب المجال، وجوّا كل مجال حسب الوظيفة…</li>
-<li><b>تصفية تلقائية:</b> سهم «مجال الوظيفة» ← مشتريات ← بيبيّن محمد وسامر خوري بس، والباقي بيختفي (ما بينحذف). و«الكل» بيرجّعهن.</li>
-<li><b>تصفية مخصصة بمعيارين لعمود واحد:</b> الراتب «أكبر من 30000» <b>و</b> «أصغر من 35000» ← سامر حداد (31000) ورنا (33000).</li>
-<li><b>بحث بالنموذج:</b> «معيار» ← الاسم محمد والمجال مشتريات ← «بحث عن التالي» ← بيطلع سجل محمد علواني.</li></ul></div>
-<div class="lab l5-lab" id="act-l2-sort"><h4>🧪 جرّب بإيدك: الفرز بمستويات (مثال الكتاب)</h4><p class="lab-hint">اختار عمود الفرز الأول، وزيد مستويات. الألوان = مجموعات المستوى الأول.</p><div id="l2-sort"></div></div>
-<div class="lab l5-lab" id="act-l2-filter"><h4>🧪 جرّب بإيدك: التصفية التلقائية والمخصصة والرموز الشاملة</h4><p class="lab-hint">اكبس على قيم المجال، جرّب «سا*» بالاسم، وحط معيارين عالراتب.</p><div id="l2-filter"></div></div>
-<h3 id="c2-adv-filter">التصفية المتقدمة: نطاق المعايير (AND / OR)</h3>
-<p>منكتب المعايير بنطاق منفصل (عنوان عمود + الشرط تحته)، وبنافذة «تصفية متقدمة» منحدد نطاق القائمة ونطاق المعيار، ومنختار التصفية مكانها أو <b>النسخ إلى موقع آخر</b>. <b>القاعدة الذهبية:</b> نفس السطر = <b>و AND</b>، أسطر مختلفة = <b>أو OR</b>.</p>
-<div class="tbl-wrap"><table class="cmp"><tr><th>نطاق المعايير</th><th>المعنى</th><th>النتيجة من جدولنا</th></tr>
-<tr><td>الاسم: <b>محمد</b><br>الاسم: <b>سمية</b> (بسطر تحته)</td><td>محمد <b>أو</b> سمية</td><td>محمد علواني، سمية نجار</td></tr>
-<tr><td>الاسم: <b>محمد</b> &nbsp;|&nbsp; الكنية (بسطر تاني): <b>علواني</b></td><td>اسمو محمد <b>أو</b> كنيتو علواني</td><td>محمد علواني، رنا علواني</td></tr>
-<tr><td>الاسم: <b>محمد</b> &nbsp;|&nbsp; سنوات الدراسة: <b class="ltr">&gt;10</b> (بنفس السطر)</td><td>محمد <b>و</b> دراستو أكتر من 10</td><td>محمد علواني (14)</td></tr>
-<tr><td>سطر: محمد | <b class="ltr">&gt;10</b><br>سطر: سامر | <b class="ltr">&gt;10</b></td><td>(محمد أو سامر) <b>و</b> دراسة أكتر من 10</td><td>محمد علواني، سامر حداد (12). سامر خوري (10) لأ</td></tr>
-<tr><td>صيغة: <b class="ltr">=E2&gt;AVERAGE($E$2:$E$6)</b> بعنوان مو اسم عمود</td><td>راتب أكبر من المتوسط (33,100)</td><td>محمد، سمية</td></tr></table></div>
-<p>⚠️ بالصيغة كمعيار: المراجع <b>جوّا</b> القاعدة نسبية (E2)، والمراجع <b>برّا</b> القاعدة مطلقة، والنتيجة لازم تكون TRUE أو FALSE، والعنوان ما بيكون اسم عمود من القاعدة.</p>
-<div class="simple" id="c2-zero-adv"><span class="simple-tag">💬 كيف تقرا نطاق المعايير؟</span><ol><li>السطر الأول بالنطاق = <b>أسماء أعمدة</b> نفس يلي بالجدول (الاسم، سنوات الدراسة…).</li><li>تحت كل عنوان بتكتب <b>الشرط</b>: كلمة (محمد) أو مقارنة (<span class="mono">&gt;10</span>، <span class="mono">&lt;=27000</span>).</li><li>الشروط يلي <b>بنفس السطر</b> لازم <b>كلها</b> تتحقق سوا = <b>و AND</b>.</li><li>كل <b>سطر جديد</b> = فرصة تانية: يكفي سطر واحد يتحقق = <b>أو OR</b>.</li><li>بدك شرطين على نفس العمود بنفس السطر (بين قيمتين)؟ بتكرر العنوان مرتين (<span class="mono">الراتب | الراتب</span>).</li></ol></div>
-<div class="lab l5-lab" id="act-l2-adv"><h4>🧪 جرّب بإيدك: ابني نطاق المعايير بإيدك</h4><p class="lab-hint">اكتب بالخلايا الصفرا أو اختار مثال من الكتاب. كل لون = سطر بالمعايير، ولون السجل بالنتيجة بيقلك أي سطر طابقو.</p><div id="l2-adv"></div></div>
+<div class="idea-ex"><b>✍️ مثال محلول خطوة خطوة:</b> شو ناتج <b class="ltr">=2+3*2^2</b>؟
+<div class="m calc"><bdi dir="ltr">2^2 = 4</bdi></div><div class="l2x-why">الرفع لقوة أول</div><div class="m calc"><bdi dir="ltr">3*4 = 12</bdi></div><div class="l2x-why">بعدين الضرب</div><div class="m calc"><bdi dir="ltr">2+12 = 14</bdi></div><div class="l2x-why">آخر شي الجمع</div>
+وإذا بدك الجمع أول لازم أقواس: <b class="ltr">=(2+3)*2^2 = 20</b>.</div>
+<div class="idea-ex"><b>✍️ مثال 1: ضرب وقسمة وجمع</b><div class="m calc"><bdi dir="ltr">=17-1+4/4</bdi></div><div class="m calc"><bdi dir="ltr">4/4 = 1</bdi></div><div class="l2x-why">القسمة أعلى من الجمع والطرح</div><div class="m calc"><bdi dir="ltr">17-1 = 16</bdi></div><div class="l2x-why">بعدين من اليسار: الطرح</div><div class="m calc"><bdi dir="ltr">16+1 = 17</bdi></div></div>
+<div class="idea-ex"><b>✍️ مثال 2: مقارنة لحالها</b><div class="m calc"><bdi dir="ltr">=(4=8/4)</bdi></div><div class="m calc"><bdi dir="ltr">8/4 = 2</bdi></div><div class="l2x-why">الحساب قبل المقارنة</div><div class="m calc"><bdi dir="ltr">4 = 2 → FALSE</bdi></div><div class="l2x-why">هل 4 بتساوي 2؟ لأ، غلط</div></div>
+<div class="idea-ex"><b>✍️ مثال 3: مقارنة جوّا قوس وبعدين حساب</b><div class="m calc"><bdi dir="ltr">=(3*3=9)+11</bdi></div><div class="m calc"><bdi dir="ltr">3*3 = 9</bdi></div><div class="l2x-why">جوّا القوس: الضرب أول</div><div class="m calc"><bdi dir="ltr">9 = 9 → TRUE</bdi></div><div class="l2x-why">صح</div><div class="m calc"><bdi dir="ltr">TRUE + 11 = 1 + 11 = 12</bdi></div><div class="l2x-why">TRUE بالحساب = 1</div><div style="margin-top:4px">ولو كانت المقارنة غلط ← FALSE = 0، والناتج بيصير 11.</div></div>
+<div class="idea-ex"><b>✍️ مثال 4: الضمّ مع الحساب</b><div class="m calc"><bdi dir="ltr">=10&10+1</bdi></div><div class="m calc"><bdi dir="ltr">10+1 = 11</bdi></div><div class="l2x-why">الجمع أعلى من الضمّ</div><div class="m calc"><bdi dir="ltr">10 & 11 = "1011"</bdi></div><div class="l2x-why">لزقناهن جنب بعض</div></div>
+<div class="idea-ex"><b>✍️ مثال 5: قوس فيه ضمّ</b><div class="m calc"><bdi dir="ltr">=4+(8&8)/2*(6-3)</bdi></div><div class="m calc"><bdi dir="ltr">(8&8) = 88  ,</bdi></div><div class="l2x-why">6-3) = 3   (الأقواس أول</div><div class="m calc"><bdi dir="ltr">88/2 = 44</bdi></div><div class="l2x-why">من اليسار: القسمة</div><div class="m calc"><bdi dir="ltr">44*3 = 132</bdi></div><div class="l2x-why">بعدين الضرب</div><div class="m calc"><bdi dir="ltr">4+132 = 136</bdi></div></div>
+<div class="idea-ex"><b>✍️ مثال 6: ضمّ متسلسل</b><div class="m calc"><bdi dir="ltr">=1&3&4&5*6+4/2</bdi></div><div class="m calc"><bdi dir="ltr">5*6 = 30  ,  4/2 = 2</bdi></div><div class="l2x-why">الضرب والقسمة أول</div><div class="m calc"><bdi dir="ltr">30+2 = 32</bdi></div><div class="l2x-why">كل الحساب قبل أي ضمّ</div><div class="m calc"><bdi dir="ltr">"1"&"3"&"4"&"32" = "13432"</bdi></div></div>
+<div class="idea-ex"><b>✍️ مثال 7: الرفع لقوة مع وبلا أقواس</b><div class="m calc"><bdi dir="ltr">=5^2/3+2  →  25/3 = 8.333  →  8.333+2 = 10.333</bdi></div><div class="l2x-why">^ أول، بعدين القسمة، بعدين الجمع</div><div class="m calc"><bdi dir="ltr">=5^2/(3+2)  →</bdi></div><div class="l2x-why">3+2) = 5  →  25/5 = 5   (القوس غيّر الترتيب</div></div>
+<div class="idea-ex"><b>✍️ مثال 8: أقواس متداخلة فيها ضمّ</b><div class="m calc"><bdi dir="ltr">=2&(22+3&4/2&3)</bdi></div><div class="m calc"><bdi dir="ltr">22+3 = 25  ,  4/2 = 2</bdi></div><div class="l2x-why">جوّا القوس: الحساب قبل الضمّ</div><div class="m calc"><bdi dir="ltr">"25"&"2"&"3" = "2523"</bdi></div><div class="m calc"><bdi dir="ltr">"2"&"2523" = "22523"</bdi></div></div>
+<div class="lab l5-lab" id="act-l2-ops"><h4>🧪 جرّب بإيدك: حاسبة الخطوات: احزر وشوف الحل</h4><p class="lab-hint">اختار صيغة أو اكتب وحدة من عندك، احزر الناتج، وشوف Excel كيف بيحلها خطوة خطوة (العملية الملوّنة هي يلي عم تنحسب).</p><div id="l2-ops"></div></div>
 </div>
 
   <div class="block" id="c2-stat-functions">
-    <h2><span class="idx">7</span> الدوال الإحصائية الأساسية</h2>
+    <h2><span class="idx">5</span> الدوال الإحصائية الأساسية</h2>
 <div class="simple" id="c2-zero-fx"><span class="simple-tag">💬 أول مرة بتسمع فيها؟</span><p style="margin:4px 0 8px">كل الدوال بتشتغل على <b>نطاق</b> متل <bdi dir="ltr"><b class="ltr">A1:A8</b></bdi> (من A1 لـ A8). السؤال الوحيد يلي لازم تعرفو: <b>شو بتعمل الدالة بكل نوع خلية؟</b></p><div class="tbl-wrap"><table class="cmp"><tr><th>الدالة</th><th>رقم</th><th>نص (أحمد)</th><th>TRUE / FALSE بالنطاق</th><th>خلية فاضية</th></tr><tr><td><bdi dir="ltr"><b class="ltr">SUM</b></bdi> · <bdi dir="ltr"><b class="ltr">PRODUCT</b></bdi></td><td>✅</td><td>❌ تجاهل</td><td>❌ تجاهل</td><td>❌ تجاهل</td></tr><tr><td><bdi dir="ltr"><b class="ltr">COUNT</b></bdi></td><td>✅ بتعدّو</td><td>❌ تجاهل</td><td>❌ تجاهل</td><td>❌ تجاهل</td></tr><tr><td><bdi dir="ltr"><b class="ltr">COUNTA</b></bdi></td><td>✅ بتعدّو</td><td>✅ بتعدّو</td><td>✅ بتعدّو</td><td>❌ تجاهل</td></tr><tr><td><bdi dir="ltr"><b class="ltr">MIN</b></bdi> · <bdi dir="ltr"><b class="ltr">MAX</b></bdi> · <bdi dir="ltr"><b class="ltr">AVERAGE</b></bdi></td><td>✅</td><td>❌ تجاهل</td><td>❌ تجاهل</td><td>❌ تجاهل</td></tr><tr><td><bdi dir="ltr"><b class="ltr">MINA</b></bdi> · <bdi dir="ltr"><b class="ltr">MAXA</b></bdi> · <bdi dir="ltr"><b class="ltr">AVERAGEA</b></bdi></td><td>✅</td><td>✅ = <b>0</b></td><td>✅ TRUE = <b>1</b> · FALSE = <b>0</b></td><td>❌ تجاهل</td></tr></table></div><div class="kcards"><div class="kcard"><div class="kcard-h">🅰️ الدوال يلي آخرها A</div><div><b>شو بيعمل:</b> بتحسب <b>كل شي مو فاضي</b></div><div><b>انتبه:</b> النص = 0، وTRUE = 1، وFALSE = 0</div><div><b>مثال:</b> <bdi dir="ltr"><b class="ltr">AVERAGEA</b></bdi> بتقسم على عدد الخلايا <b>مو الفاضية</b></div></div><div class="kcard"><div class="kcard-h">✍️ قيمة مكتوبة جوّا الدالة</div><div><b>شو بيعمل:</b> لما تكتب <bdi dir="ltr"><b class="ltr">TRUE</b></bdi> مباشرة كوسيط، بتنحسب <b>1</b></div><div><b>انتبه:</b> بس إذا كانت بخلية بالنطاق، <bdi dir="ltr"><b class="ltr">SUM</b></bdi> بتتجاهلها</div><div><b>مثال:</b> <bdi dir="ltr"><b class="ltr">=SUM(A1:A5,TRUE)</b></bdi> = مجموع الأرقام + 1</div></div><div class="kcard"><div class="kcard-h">🧮 COUNT ولّا COUNTA؟</div><div><b>شو بيعمل:</b> COUNT: الأرقام بس</div><div><b>انتبه:</b> COUNTA: كل شي مو فاضي</div><div><b>مثال:</b> بجدول فيه 3 أرقام ونص و3 منطقية وخلية فاضية: COUNT=3 وCOUNTA=7</div></div></div></div>
 
 <div class="tbl-wrap"><table class="cmp">
@@ -189,27 +143,77 @@ COUNT عدّ الأرقام بس (2)، وCOUNTA عدّ كل شي مو فاضي (
 <div class="idea-ex"><b>✍️ IF:</b> <b class="ltr">=IF(E2&gt;=35000;"مرتفع";"عادي")</b> ← logical_test = E2&gt;=35000، value_if_true = "مرتفع"، value_if_false = "عادي". لمحمد (36000) ← «مرتفع».</div>
 </div>
 
-  <div class="block" id="c2-order-ops">
-    <h2><span class="idx">8</span> ترتيب العمليات الحسابية (أولوية التنفيذ)</h2>
-<div class="simple" id="c2-zero-ops"><span class="simple-tag">💬 أول مرة بتسمع فيها؟</span><p style="margin:4px 0 8px">Excel ما بيحسب من اليسار لليمين عالعمياني: عندو <b>سلّم أولويات</b>. الأعلى بالجدول بينحسب أول. (هالترتيب مو مشروح بالكتاب، بس هو ترتيب Excel الرسمي وبيجي كتير بأسئلة الدورات.)</p><div class="tbl-wrap"><table class="cmp"><tr><th>الدور</th><th>الرمز</th><th>شو بيعمل</th><th>مثال</th></tr><tr><td>1</td><td><b class="ltr">( )</b></td><td>الأقواس: يلي جوّاتها بينحسب أول</td><td><bdi dir="ltr"><b class="ltr">=(2+3)*2 = 10</b></bdi></td></tr><tr><td>2</td><td><b class="ltr">-</b> (سالب)</td><td>إشارة السالب قبل الرقم</td><td><bdi dir="ltr"><b class="ltr">=-3^2 = 9</b></bdi> (السالب قبل القوة!)</td></tr><tr><td>3</td><td><b class="ltr">%</b></td><td>النسبة المئوية: بتقسم عـ100</td><td><bdi dir="ltr"><b class="ltr">=50%*8 = 4</b></bdi></td></tr><tr><td>4</td><td><b class="ltr">^</b></td><td>الرفع لقوة</td><td><bdi dir="ltr"><b class="ltr">=2^3 = 8</b></bdi></td></tr><tr><td>5</td><td><b class="ltr">* /</b></td><td>الضرب والقسمة (نفس الدرجة)</td><td><bdi dir="ltr"><b class="ltr">=24/4/2 = 3</b></bdi></td></tr><tr><td>6</td><td><b class="ltr">+ -</b></td><td>الجمع والطرح (نفس الدرجة)</td><td><bdi dir="ltr"><b class="ltr">=10-4+2 = 8</b></bdi></td></tr><tr><td>7</td><td><b class="ltr">&amp;</b></td><td>الضمّ: بيلزق القيم جنب بعض كنص</td><td><bdi dir="ltr"><b class="ltr">=5&amp;12 = 512</b></bdi></td></tr><tr><td>8</td><td><b class="ltr">= &lt;&gt; &lt; &gt; &lt;= &gt;=</b></td><td>المقارنة: الجواب <bdi dir="ltr"><b class="ltr">TRUE</b></bdi> أو <bdi dir="ltr"><b class="ltr">FALSE</b></bdi></td><td><bdi dir="ltr"><b class="ltr">=7&gt;6 = TRUE</b></bdi></td></tr></table></div><div class="kcards"><div class="kcard"><div class="kcard-h">↔️ نفس الدرجة؟</div><div><b>شو بيعمل:</b> منمشي <b>من اليسار لليمين</b></div><div><b>انتبه:</b> الضرب ما إلو أولوية عالقسمة، ولا الجمع عالطرح</div><div><b>مثال:</b> <bdi dir="ltr"><b class="ltr">=24/4/2</b></bdi> ← <bdi dir="ltr"><b class="ltr">24÷4=6</b></bdi> ← <bdi dir="ltr"><b class="ltr">6÷2=3</b></bdi></div></div><div class="kcard"><div class="kcard-h">🔢 TRUE و FALSE بالحساب</div><div><b>شو بيعمل:</b> <b>TRUE = 1</b> و<b>FALSE = 0</b></div><div><b>انتبه:</b> بس إذا دخلوا بعملية حسابية</div><div><b>مثال:</b> <bdi dir="ltr"><b class="ltr">=TRUE+TRUE*3 = 1+3 = 4</b></bdi></div></div><div class="kcard"><div class="kcard-h">⚖️ المقارنة</div><div><b>شو بيعمل:</b> بتسأل سؤال وجوابو <bdi dir="ltr"><b class="ltr">TRUE</b></bdi> أو <bdi dir="ltr"><b class="ltr">FALSE</b></bdi></div><div><b>انتبه:</b> هي <b>آخر</b> شي بينحسب، إلا إذا كانت جوّا قوس</div><div><b>مثال:</b> <bdi dir="ltr"><b class="ltr">=7&gt;2*3</b></bdi> ← <bdi dir="ltr"><b class="ltr">2×3=6</b></bdi> ← <bdi dir="ltr"><b class="ltr">7&gt;6 → TRUE</b></bdi></div></div><div class="kcard"><div class="kcard-h">🔗 الضمّ &amp;</div><div><b>شو بيعمل:</b> بيلزق: <bdi dir="ltr"><b class="ltr">5&amp;24 = "524"</b></bdi></div><div><b>انتبه:</b> بينحسب <b>بعد</b> كل الحساب، والناتج <b>نص</b></div><div><b>مثال:</b> <bdi dir="ltr"><b class="ltr">=5&amp;12*2</b></bdi> ← <bdi dir="ltr"><b class="ltr">12×2=24</b></bdi> ← <bdi dir="ltr"><b class="ltr">"524"</b></bdi></div></div></div></div>
-
-<p class="mono" style="font-size:16px;display:block;text-align:center;background:var(--paper-2);padding:10px;border-radius:8px;">() → ^ → * / → + − → & (الضم) → المقارنة (= &lt; &gt;)</p>
-    <p>الأقواس أولاً، ثم الرفع لقوة، ثم الضرب والقسمة، ثم الجمع والطرح، ثم عمليات الضمّ (&)، وأخيراً المقارنة.</p>
+  <div class="block" id="c2-wildcards">
+    <h2><span class="idx">6</span> رموز البحث والتصفية النصية</h2>
+<div class="tbl-wrap"><table class="cmp">
+      <tr><th>الرمز</th><th>الدلالة</th></tr>
+      <tr><td class="mono">#</td><td>حروف وأرقام لا تتسع في الخلية</td></tr>
+      <tr><td class="mono">*</td><td>حروف وأرقام مجهولة (بعدد غير محدد)</td></tr>
+      <tr><td class="mono">?</td><td>حرف أو رقم مجهول واحد فقط</td></tr>
+    </table></div>
   
-<div class="idea-ex"><b>✍️ مثال محلول خطوة خطوة:</b> شو ناتج <b class="ltr">=2+3*2^2</b>؟
-<div class="m calc"><bdi dir="ltr">2^2 = 4</bdi></div><div class="l2x-why">الرفع لقوة أول</div><div class="m calc"><bdi dir="ltr">3*4 = 12</bdi></div><div class="l2x-why">بعدين الضرب</div><div class="m calc"><bdi dir="ltr">2+12 = 14</bdi></div><div class="l2x-why">آخر شي الجمع</div>
-وإذا بدك الجمع أول لازم أقواس: <b class="ltr">=(2+3)*2^2 = 20</b>.</div>
-<div class="idea-ex"><b>✍️ مثال 1: ضرب وقسمة وجمع</b><div class="m calc"><bdi dir="ltr">=17-1+4/4</bdi></div><div class="m calc"><bdi dir="ltr">4/4 = 1</bdi></div><div class="l2x-why">القسمة أعلى من الجمع والطرح</div><div class="m calc"><bdi dir="ltr">17-1 = 16</bdi></div><div class="l2x-why">بعدين من اليسار: الطرح</div><div class="m calc"><bdi dir="ltr">16+1 = 17</bdi></div></div>
-<div class="idea-ex"><b>✍️ مثال 2: مقارنة لحالها</b><div class="m calc"><bdi dir="ltr">=(4=8/4)</bdi></div><div class="m calc"><bdi dir="ltr">8/4 = 2</bdi></div><div class="l2x-why">الحساب قبل المقارنة</div><div class="m calc"><bdi dir="ltr">4 = 2 → FALSE</bdi></div><div class="l2x-why">هل 4 بتساوي 2؟ لأ، غلط</div></div>
-<div class="idea-ex"><b>✍️ مثال 3: مقارنة جوّا قوس وبعدين حساب</b><div class="m calc"><bdi dir="ltr">=(3*3=9)+11</bdi></div><div class="m calc"><bdi dir="ltr">3*3 = 9</bdi></div><div class="l2x-why">جوّا القوس: الضرب أول</div><div class="m calc"><bdi dir="ltr">9 = 9 → TRUE</bdi></div><div class="l2x-why">صح</div><div class="m calc"><bdi dir="ltr">TRUE + 11 = 1 + 11 = 12</bdi></div><div class="l2x-why">TRUE بالحساب = 1</div><div style="margin-top:4px">ولو كانت المقارنة غلط ← FALSE = 0، والناتج بيصير 11.</div></div>
-<div class="idea-ex"><b>✍️ مثال 4: الضمّ مع الحساب</b><div class="m calc"><bdi dir="ltr">=10&10+1</bdi></div><div class="m calc"><bdi dir="ltr">10+1 = 11</bdi></div><div class="l2x-why">الجمع أعلى من الضمّ</div><div class="m calc"><bdi dir="ltr">10 & 11 = "1011"</bdi></div><div class="l2x-why">لزقناهن جنب بعض</div></div>
-<div class="idea-ex"><b>✍️ مثال 5: قوس فيه ضمّ</b><div class="m calc"><bdi dir="ltr">=4+(8&8)/2*(6-3)</bdi></div><div class="m calc"><bdi dir="ltr">(8&8) = 88  ,</bdi></div><div class="l2x-why">6-3) = 3   (الأقواس أول</div><div class="m calc"><bdi dir="ltr">88/2 = 44</bdi></div><div class="l2x-why">من اليسار: القسمة</div><div class="m calc"><bdi dir="ltr">44*3 = 132</bdi></div><div class="l2x-why">بعدين الضرب</div><div class="m calc"><bdi dir="ltr">4+132 = 136</bdi></div></div>
-<div class="idea-ex"><b>✍️ مثال 6: ضمّ متسلسل</b><div class="m calc"><bdi dir="ltr">=1&3&4&5*6+4/2</bdi></div><div class="m calc"><bdi dir="ltr">5*6 = 30  ,  4/2 = 2</bdi></div><div class="l2x-why">الضرب والقسمة أول</div><div class="m calc"><bdi dir="ltr">30+2 = 32</bdi></div><div class="l2x-why">كل الحساب قبل أي ضمّ</div><div class="m calc"><bdi dir="ltr">"1"&"3"&"4"&"32" = "13432"</bdi></div></div>
-<div class="idea-ex"><b>✍️ مثال 7: الرفع لقوة مع وبلا أقواس</b><div class="m calc"><bdi dir="ltr">=5^2/3+2  →  25/3 = 8.333  →  8.333+2 = 10.333</bdi></div><div class="l2x-why">^ أول، بعدين القسمة، بعدين الجمع</div><div class="m calc"><bdi dir="ltr">=5^2/(3+2)  →</bdi></div><div class="l2x-why">3+2) = 5  →  25/5 = 5   (القوس غيّر الترتيب</div></div>
-<div class="idea-ex"><b>✍️ مثال 8: أقواس متداخلة فيها ضمّ</b><div class="m calc"><bdi dir="ltr">=2&(22+3&4/2&3)</bdi></div><div class="m calc"><bdi dir="ltr">22+3 = 25  ,  4/2 = 2</bdi></div><div class="l2x-why">جوّا القوس: الحساب قبل الضمّ</div><div class="m calc"><bdi dir="ltr">"25"&"2"&"3" = "2523"</bdi></div><div class="m calc"><bdi dir="ltr">"2"&"2523" = "22523"</bdi></div></div>
-<div class="lab l5-lab" id="act-l2-ops"><h4>🧪 جرّب بإيدك: حاسبة الخطوات: احزر وشوف الحل</h4><p class="lab-hint">اختار صيغة أو اكتب وحدة من عندك، احزر الناتج، وشوف Excel كيف بيحلها خطوة خطوة (العملية الملوّنة هي يلي عم تنحسب).</p><div id="l2-ops"></div></div>
+<div class="idea-ex"><b>✍️ مثال الكتاب:</b> بالتصفية المخصصة على عمود الاسم كتبنا «يساوي <b class="ltr">سا*</b>» ← طلع موظفين اسمهن <b>سامر</b>، لأنو <b>*</b> بتحل محل أي عدد أحرف بعد «سا». أما <b class="ltr">سا?ر</b> فبتطابق «سامر» و«ساجر» بس (حرف واحد مكان ?). و<b>####</b> بالخلية معناها الرقم ما عم يساع: كبّر العمود.</div>
 </div>
 
+  <div class="block" id="c2-database">
+    <h2><span class="idx">7</span> قاعدة بيانات Excel — الشروط الواجب توافرها</h2>
+<div class="simple" id="c2-zero-db"><span class="simple-tag">💬 أول مرة بتسمع فيها؟</span><p style="margin:4px 0 8px">«قاعدة بيانات» بـExcel مو برنامج تاني: هي <b>جدول مرتّب بطريقة معيّنة</b> على نفس الورقة. الكلمات الجديدة:</p><div class="tbl-wrap"><table class="cmp"><tr><th>الكلمة</th><th>شو يعني بالجدول</th><th>مثال من جدول الموظفين</th></tr><tr><td><b>اسم الحقل</b> Field Name</td><td>العنوان بالسطر الأول، وكل عنوان <b>مختلف</b> عن غيرو</td><td>«الاسم»، «الكنية»، «الراتب عند التعيين»</td></tr><tr><td><b>الحقل</b> Field</td><td><b>عمود</b> كامل، فيه نوع واحد من المعلومات</td><td>عمود الرواتب كلو أرقام</td></tr><tr><td><b>السجل</b> Record</td><td><b>سطر</b> كامل = موظف واحد بكل معلوماتو</td><td>أحمد صباغ، ذكر، مدير، إنتاج، 34,250</td></tr><tr><td><b>الفرز</b></td><td>ترتيب السجلات</td><td>من الراتب الأعلى للأقل</td></tr><tr><td><b>التصفية</b></td><td>إظهار سجلات معيّنة <b>وإخفاء</b> الباقي (بلا حذف)</td><td>بس موظفين المشتريات</td></tr></table></div></div>
+
+<ul>
+      <li id="c2-db-rules">السطر الأول لأسماء الحقول (Field Names) — كل اسم مميز.</li>
+      <li>كل عمود يحتوي نفس نوع البيانات.</li>
+      <li>عمود مستقل لكل نوع معلومة نريد الفرز أو البحث فيها.</li>
+      <li>عدم ترك أعمدة أو أسطر فارغة ضمن القاعدة.</li>
+      <li>عند وجود قاعدة بيانات وبيانات أخرى بنفس الورقة: نفصل بسطر وعمود فارغين.</li>
+    </ul>
+    <p id="c2-data-entry">إدخال البيانات: مباشرة من لوحة المفاتيح، من نافذة نموذج (Form)، من قائمة منسدلة، أو باستخدام الصيغ للأعمدة المحسوبة.</p>
+    <p id="c2-validation"><b>Data Validation:</b> تقييد نوع/قيمة البيانات المُدخلة + إظهار رسالة خطأ أو رسالة إرشادية.</p>
+  
+<p>قاعدة البيانات: <b>تجمع منظم لكمية من البيانات المترابطة</b>. بـ Excel منبني جدول: كل سطر = <b>سجل Record</b>، كل عمود = <b>حقل Field</b> إلو عنوان فريد بالسطر الأول. وقبل البناء منخطط: إذا المستخدم بدو يرتّب مرة حسب الاسم ومرة حسب الكنية ← لازم <b>حقلين منفصلين</b>.</p>
+<div class="xl-wrap"><table class="xl"><caption>قاعدة بيانات الموظفين (مختصرة عن الشكل 3-12 بالكتاب)</caption><tr class="xl-cols"><th></th><th>A</th><th>B</th><th>C</th><th>D</th><th>E</th></tr><tr><th>1</th><td><b>الاسم</b></td><td><b>الكنية</b></td><td><b>مجال الوظيفة</b></td><td><b>سنوات الدراسة</b></td><td><b>الراتب</b></td></tr><tr><th>2</th><td>محمد</td><td>علواني</td><td>مشتريات</td><td>14</td><td>36000</td></tr><tr><th>3</th><td>سامر</td><td>حداد</td><td>إنتاج</td><td>12</td><td>31000</td></tr><tr><th>4</th><td>سمية</td><td>نجار</td><td>تسويق</td><td>16</td><td>38500</td></tr><tr><th>5</th><td>سامر</td><td>خوري</td><td>مشتريات</td><td>10</td><td>27000</td></tr><tr><th>6</th><td>رنا</td><td>علواني</td><td>إنتاج</td><td>9</td><td>33000</td></tr></table></div>
+<div class="idea-ex"><b>✍️ طرق الإدخال الأربعة على هالجدول:</b>
+<ul><li><b>مباشرة:</b> بتكتب بـ A7 وبتكبس Enter (للخلية تحت) أو Tab (للخلية جنبها)، وShift+Enter وShift+Tab للرجوع.</li>
+<li><b>نموذج Form:</b> نافذة فيها كل الحقول؛ «جديد» لسجل جديد، و«استعادة» للتراجع قبل الإغلاق، و«حذف» للحذف، و«معيار» للبحث.</li>
+<li><b>قائمة منسدلة:</b> على عمود المجال: بيانات ← التحقق من صحة البيانات ← السماح: قائمة ← المصدر: <b class="ltr">إنتاج;تسويق;مشتريات</b>.</li>
+<li><b>صيغ للأعمدة المحسوبة:</b> الاسم الكامل <b class="ltr">=A2&amp;" "&amp;B2</b> (أو <b class="ltr">=CONCATENATE(A2;" ";B2)</b>) ← «محمد علواني». والعمر من تاريخ الميلاد بـ E2: <b class="ltr">=INT((TODAY()-E2)/365.25)</b>.</li></ul></div>
+<div class="idea-ex"><b>✍️ التحقق من صحة البيانات (مثال الكتاب):</b> بدنا الراتب عند التعيين ما يقل عن 25,000: السماح ← مخصص ← الصيغة <b class="ltr">=I2&gt;=25000</b>. وبتبويب <b>تنبيه إلى الخطأ</b> منكتب «خطأ في الراتب / الراتب غير صالح»، والنمط <b>إيقاف</b> بيمنع نهائياً و<b>تحذير</b> بيخيّر المستخدم. وبتبويب <b>رسالة إدخال</b> منكتب «يبدأ الراتب عند التعيين من 25000» لتطلع أول ما يكبس عالخلية. فإذا حدا كتب 20000 ← بتطلع رسالة الخطأ.</div>
+<div class="lab l5-lab" id="act-l2-valid"><h4>🧪 جرّب بإيدك: التحقق من صحة البيانات والقائمة المنسدلة (مثال الكتاب)</h4><p class="lab-hint">متل نافذة Excel: حدد الشرط والرسائل، وبعدين جرّب تدخّل راتب أقل من 25,000.</p><div id="l2-valid"></div></div>
+<div class="lab l5-lab" id="act-l2-form"><h4>🧪 جرّب بإيدك: نافذة النموذج Form</h4><p class="lab-hint">سجل واحد بكل مرة: جديد، حذف، استعادة، بحث عن السابق/التالي، ومعيار للبحث. (جدول الموظفين كامل من الشكل 12-3)</p><div id="l2-form"></div></div>
+<div class="lab l5-lab" id="act-l2-calc"><h4>🧪 جرّب بإيدك: الأعمدة المحسوبة: الاسم الكامل والعمر</h4><p class="lab-hint">اختار موظف وشوف كيف الصيغة بتنحسب خطوة خطوة.</p><div id="l2-calc"></div></div>
+</div>
+
+  <div class="block" id="c2-sort-filter">
+    <h2><span class="idx">8</span> الفرز والتصفية</h2>
+<div class="simple" id="c2-zero-sortfilter"><span class="simple-tag">💬 أول مرة بتسمع فيها؟</span><p style="margin:4px 0 8px">أربع أدوات بتشتغل على نفس الجدول، والفرق بينهن مهم بالامتحان:</p><div class="kcards"><div class="kcard"><div class="kcard-h">🔃 الفرز Sort</div><div><b>شو بيعمل:</b> بيغيّر <b>ترتيب</b> السجلات، وما بيخبّي شي</div><div><b>انتبه:</b> إذا تساوى سجلين بالعمود الأول، بتحتاج <b>مستوى تاني</b></div><div><b>مثال:</b> رتّب حسب المجال، وجوّا كل مجال حسب الوظيفة</div></div><div class="kcard"><div class="kcard-h">🔽 التصفية التلقائية AutoFilter</div><div><b>شو بيعمل:</b> سهم بجانب كل عنوان، بتختار منو قيمة ← الباقي <b>بيختفي</b></div><div><b>انتبه:</b> المخفي <b>ما انحذف</b>: «(الكل)» بيرجّعو</div><div><b>مثال:</b> بس موظفين «مشتريات»</div></div><div class="kcard"><div class="kcard-h">🎚️ التصفية المخصصة</div><div><b>شو بيعمل:</b> <b>معيارين لعمود واحد</b> مربوطين بـ «و» أو «أو»، وفيها الرموز * و ?</div><div><b>انتبه:</b> بتشتغل على عمود واحد بس</div><div><b>مثال:</b> راتب أكبر من 30000 <b>و</b> أصغر من 35000</div></div><div class="kcard"><div class="kcard-h">🧩 التصفية المتقدمة</div><div><b>شو بيعمل:</b> معايير أعقد (<b>أكتر من معيارين ولأكتر من عمود</b>) بتكتبها بنطاق منفصل</div><div><b>انتبه:</b> نفس السطر = <b>و</b> · سطر تاني = <b>أو</b></div><div><b>مثال:</b> (محمد أو سامر) و دراسة أكتر من 10</div></div></div></div>
+
+<ul>
+      <li id="c2-sort"><b>الفرز (Sort):</b> إعادة ترتيب الصفوف حسب محتوى عمود واحد أو أكثر — أمر Sort يظهر في قائمة Data.</li>
+      <li id="c2-filter"><b>التصفية (Filter):</b> إظهار السجلات المطابقة لمعيار معين وإخفاء الباقي — أمر Filter يظهر في قائمة Data.</li>
+      <li><b>التصفية المتقدمة:</b> تسمح بمعايير أكثر تعقيداً (أكثر من معيارين وعمود).</li>
+    </ul>
+  <div class="callout" id="c2-extra-find"><span class="tag">📌 من أسئلة الدورات السابقة</span><p id="c2-find-replace"><b>البحث والاستبدال (Find &amp; Replace):</b> عند استبدال كلمة (مثل «محمد») بأخرى، فتحديد خيار <b>مطابقة كل محتوى الحقل/الخلية (Match entire cell contents)</b> يمنع تغيير الخلايا التي تحتوي الكلمة ضمن نص أطول مثل «محمد أمين».</p></div>
+  
+<div class="idea-ex"><b>✍️ أمثلة على جدول الموظفين فوق:</b>
+<ul><li><b>فرز بمستويات:</b> بيانات ← فرز: «مجال الوظيفة» أول، وبعدين «إضافة مستوى» للوظيفة، ثم الجنس، ثم التسلسل ← بيرتّب حسب المجال، وجوّا كل مجال حسب الوظيفة…</li>
+<li><b>تصفية تلقائية:</b> سهم «مجال الوظيفة» ← مشتريات ← بيبيّن محمد وسامر خوري بس، والباقي بيختفي (ما بينحذف). و«الكل» بيرجّعهن.</li>
+<li><b>تصفية مخصصة بمعيارين لعمود واحد:</b> الراتب «أكبر من 30000» <b>و</b> «أصغر من 35000» ← سامر حداد (31000) ورنا (33000).</li>
+<li><b>بحث بالنموذج:</b> «معيار» ← الاسم محمد والمجال مشتريات ← «بحث عن التالي» ← بيطلع سجل محمد علواني.</li></ul></div>
+<div class="lab l5-lab" id="act-l2-sort"><h4>🧪 جرّب بإيدك: الفرز بمستويات (مثال الكتاب)</h4><p class="lab-hint">اختار عمود الفرز الأول، وزيد مستويات. الألوان = مجموعات المستوى الأول.</p><div id="l2-sort"></div></div>
+<div class="lab l5-lab" id="act-l2-filter"><h4>🧪 جرّب بإيدك: التصفية التلقائية والمخصصة والرموز الشاملة</h4><p class="lab-hint">اكبس على قيم المجال، جرّب «سا*» بالاسم، وحط معيارين عالراتب.</p><div id="l2-filter"></div></div>
+<h3 id="c2-adv-filter">التصفية المتقدمة: نطاق المعايير (AND / OR)</h3>
+<p>منكتب المعايير بنطاق منفصل (عنوان عمود + الشرط تحته)، وبنافذة «تصفية متقدمة» منحدد نطاق القائمة ونطاق المعيار، ومنختار التصفية مكانها أو <b>النسخ إلى موقع آخر</b>. <b>القاعدة الذهبية:</b> نفس السطر = <b>و AND</b>، أسطر مختلفة = <b>أو OR</b>.</p>
+<div class="tbl-wrap"><table class="cmp"><tr><th>نطاق المعايير</th><th>المعنى</th><th>النتيجة من جدولنا</th></tr>
+<tr><td>الاسم: <b>محمد</b><br>الاسم: <b>سمية</b> (بسطر تحته)</td><td>محمد <b>أو</b> سمية</td><td>محمد علواني، سمية نجار</td></tr>
+<tr><td>الاسم: <b>محمد</b> &nbsp;|&nbsp; الكنية (بسطر تاني): <b>علواني</b></td><td>اسمو محمد <b>أو</b> كنيتو علواني</td><td>محمد علواني، رنا علواني</td></tr>
+<tr><td>الاسم: <b>محمد</b> &nbsp;|&nbsp; سنوات الدراسة: <b class="ltr">&gt;10</b> (بنفس السطر)</td><td>محمد <b>و</b> دراستو أكتر من 10</td><td>محمد علواني (14)</td></tr>
+<tr><td>سطر: محمد | <b class="ltr">&gt;10</b><br>سطر: سامر | <b class="ltr">&gt;10</b></td><td>(محمد أو سامر) <b>و</b> دراسة أكتر من 10</td><td>محمد علواني، سامر حداد (12). سامر خوري (10) لأ</td></tr>
+<tr><td>صيغة: <b class="ltr">=E2&gt;AVERAGE($E$2:$E$6)</b> بعنوان مو اسم عمود</td><td>راتب أكبر من المتوسط (33,100)</td><td>محمد، سمية</td></tr></table></div>
+<p>⚠️ بالصيغة كمعيار: المراجع <b>جوّا</b> القاعدة نسبية (E2)، والمراجع <b>برّا</b> القاعدة مطلقة، والنتيجة لازم تكون TRUE أو FALSE، والعنوان ما بيكون اسم عمود من القاعدة.</p>
+<div class="simple" id="c2-zero-adv"><span class="simple-tag">💬 كيف تقرا نطاق المعايير؟</span><ol><li>السطر الأول بالنطاق = <b>أسماء أعمدة</b> نفس يلي بالجدول (الاسم، سنوات الدراسة…).</li><li>تحت كل عنوان بتكتب <b>الشرط</b>: كلمة (محمد) أو مقارنة (<span class="mono">&gt;10</span>، <span class="mono">&lt;=27000</span>).</li><li>الشروط يلي <b>بنفس السطر</b> لازم <b>كلها</b> تتحقق سوا = <b>و AND</b>.</li><li>كل <b>سطر جديد</b> = فرصة تانية: يكفي سطر واحد يتحقق = <b>أو OR</b>.</li><li>بدك شرطين على نفس العمود بنفس السطر (بين قيمتين)؟ بتكرر العنوان مرتين (<span class="mono">الراتب | الراتب</span>).</li></ol></div>
+<div class="lab l5-lab" id="act-l2-adv"><h4>🧪 جرّب بإيدك: ابني نطاق المعايير بإيدك</h4><p class="lab-hint">اكتب بالخلايا الصفرا أو اختار مثال من الكتاب. كل لون = سطر بالمعايير، ولون السجل بالنتيجة بيقلك أي سطر طابقو.</p><div id="l2-adv"></div></div>
+</div>
+
+<details class="c2-more" id="c2-more"><summary>📦 <b>أقل تكرار بالامتحان:</b> الدوال المالية والأدوات التحليلية المتقدمة (Solver، الجدول المحوري، خط الاتجاه، هورويز) <span>اكبس لتفتح</span></summary>
   <div class="block" id="c2-financial">
     <h2><span class="idx">9</span> الدوال المالية — كل دالة مع مثال محلول</h2>
 <div class="simple"><span class="simple-tag">💬 الفكرة ببساطة</span>Excel فيه دوال جاهزة بتحسبلك قيمة المصاري عبر الزمن: قديش بتسوى دفعات جاية <b>اليوم</b> (PV)، قديش بيصير مبلغ <b>بعد سنين</b> (FV)، وهل الاستثمار <b>مربح</b> ولّا لأ (NPV). ما بدك تحفظ رياضيات: بتحط الأرقام بخلايا، وبتكتب الدالة، وExcel بيحسب. المهم تعرف <b>أي دالة</b> لأي سؤال، و<b>شو تحط بكل وسيط</b>.</div>
@@ -310,18 +314,7 @@ COUNT عدّ الأرقام بس (2)، وCOUNTA عدّ كل شي مو فاضي (
 <div class="lab l5-lab" id="act-l2-hurwicz"><h4>🧪 جرّب بإيدك: معيار الواقعية: حرّك معامل التفاؤل</h4><p class="lab-hint">نفس مثال الكتاب، بس α بإيدك.</p><div id="l2-hurwicz"></div></div>
 </div>
 
-  <div class="block" id="act-lab-refs">
-    <h2><span class="idx">🧪</span> مختبر المراجع: ما الذي يتغيّر عند النسخ؟</h2>
-    <div class="lab"><p class="lab-hint">اختر نوع المرجع الموجود بصيغة الخلية <b>C3</b> (المرجع إلى A1)، وشوف شو بيصير بالصيغة لما تنسخها لليمين أو للأسفل أو بشكل مائل.</p><div id="lab-refs"></div></div>
-  </div>
-  <div class="block" id="act-lab-fn">
-    <h2><span class="idx">🔬</span> مختبر الدوال على العمود A (A1:A8)</h2>
-    <div class="lab"><p class="lab-hint">اختر الدالة والنطاق، وشوف أي الخلايا انحسبت وأيها انتجاهلت وليش. (النص = <b>أحمد</b>، <b>TRUE/FALSE</b> منطقية، A6 فارغة.)</p><div id="lab-fn"></div></div>
-  </div>
-  <div class="block" id="act-lab-ops">
-    <h2><span class="idx">🧮</span> ترتيب العمليات خطوة بخطوة</h2>
-    <div class="lab"><p class="lab-hint">اختر صيغة واضغط «الخطوة التالية» لتشوف الترتيب الفعلي لحساب Excel.</p><div id="lab-ops"></div></div>
-  </div>
+</details>
   <div class="block" id="flash">
     <h2><span class="idx">🃏</span> بطاقات المصطلحات (اضغط للقلب)</h2>
     <div id="activity-flash"></div>
@@ -370,7 +363,7 @@ COUNT عدّ الأرقام بس (2)، وCOUNTA عدّ كل شي مو فاضي (
 <script src="../assets/data/course-manifest.js"></script>
 <script src="../assets/extras.js?v=20261212a"></script>
 <script src="../assets/labs2.js?v=20261213b"></script>
-<script src="../assets/labs2x.js?v=20261214a"></script>
+<script src="../assets/labs2x.js?v=20261214b"></script>
 <script>
 
 (function(){
@@ -385,66 +378,6 @@ COUNT عدّ الأرقام بس (2)، وCOUNTA عدّ كل شي مو فاضي (
   <div class="lab-copy"><div><b>C3 (الأصل)</b><span class="mono">=${ref}</span></div><div><b>D3 (نسخ لليمين)</b><span class="mono">=${shift(ref,1,0)}</span></div><div><b>C4 (نسخ للأسفل)</b><span class="mono">=${shift(ref,0,1)}</span></div><div><b>D4 (نسخ مائل)</b><span class="mono">=${shift(ref,1,1)}</span></div></div>
   <div class="lab-msg">${sel===0?"كل المرجع تحرّك مع النسخ (العمود والسطر).":sel===1?"ما تغيّر شي: المرجع المطلق ثابت دائماً.":sel===2?"العمود ثابت ($A) والسطر يتحرّك.":"السطر ثابت ($1) والعمود يتحرّك."}</div>`;
   root.querySelectorAll("[data-i]").forEach(b=>b.onclick=()=>{sel=+b.dataset.i;draw();});
- }
- draw();
-})();
-(function(){
- /* ---- مختبر الدوال ---- */
- const root=document.getElementById("lab-fn");
- const D=[{v:"أحمد",t:"text"},{v:-5,t:"num"},{v:20,t:"num"},{v:25,t:"num"},{v:true,t:"bool"},{v:null,t:"empty"},{v:true,t:"bool"},{v:false,t:"bool"}];
- const F={
-  SUM:{a:false,note:"تجمع الأرقام فقط وتتجاهل النص والمنطقية داخل النطاق."},
-  COUNT:{a:false,note:"تعدّ الخلايا الرقمية فقط."},
-  COUNTA:{a:true,note:"تعدّ كل الخلايا غير الفارغة (نص ومنطقية وأرقام)."},
-  MIN:{a:false,note:"أصغر رقم؛ تتجاهل النص والمنطقية."},
-  MAX:{a:false,note:"أكبر رقم؛ تتجاهل النص والمنطقية."},
-  MINA:{a:true,note:"تُدخل النص كـ 0 والمنطقية كـ 1/0 وتتجاهل الفارغ."},
-  MAXA:{a:true,note:"تُدخل النص كـ 0 والمنطقية كـ 1/0 وتتجاهل الفارغ."},
-  AVERAGE:{a:false,note:"متوسط الأرقام فقط."},
-  AVERAGEA:{a:true,note:"متوسط كل الخلايا غير الفارغة: النص 0 والمنطقية 1/0."}
- };
- let fn="SUM",from=1,to=5;
- function val(c,isA){ if(c.t==="num")return c.v; if(!isA)return null; if(c.t==="bool")return c.v?1:0; if(c.t==="text")return 0; return null; }
- function calc(){
-  const isA=F[fn].a, used=[], vals=[];
-  for(let i=from-1;i<to;i++){const x=val(D[i],isA); if(x!==null){used.push(i);vals.push(x);}}
-  let r; const n=vals.length, s=vals.reduce((a,b)=>a+b,0);
-  if(fn==="SUM")r=s; else if(fn==="COUNT"||fn==="COUNTA")r=n; else if(fn==="MIN"||fn==="MINA")r=n?Math.min(...vals):0; else if(fn==="MAX"||fn==="MAXA")r=n?Math.max(...vals):0; else r=n?(Math.round(s/n*100)/100):"#DIV/0!";
-  return {used,vals,r};
- }
- function draw(){
-  if(to<from)to=from;
-  const c=calc(), isA=F[fn].a;
-  const opts=k=>[1,2,3,4,5,6,7,8].map(i=>`<option value="${i}" ${i===k?"selected":""}>A${i}</option>`).join("");
-  root.innerHTML=`<div class="lab-row"><select id="lf-fn">${Object.keys(F).map(k=>`<option ${k===fn?"selected":""}>${k}</option>`).join("")}</select><span>من</span><select id="lf-from">${opts(from)}</select><span>إلى</span><select id="lf-to">${opts(to)}</select></div>
-  <div class="lab-cells">${D.map((d,i)=>{const inR=i>=from-1&&i<to;const u=c.used.includes(i);const show=d.t==="empty"?"(فارغة)":(d.t==="bool"?(d.v?"TRUE":"FALSE"):d.v);const x=val(d,isA);
-   return `<div class="lab-cell ${inR?(u?"used":"skip"):""}" style="${inR?"":"opacity:.45"}"><b>A${i+1}</b><br>${show}<small>${inR?(u?("تُحسب: "+x):"متجاهلة"):"خارج النطاق"}</small></div>`;}).join("")}</div>
-  <div class="lab-out"><div class="lab-ltr lab-result">=${fn}(A${from}:A${to}) → ${c.r}</div><div class="lab-msg">${F[fn].note}</div></div>`;
-  root.querySelector("#lf-fn").onchange=e=>{fn=e.target.value;draw();};
-  root.querySelector("#lf-from").onchange=e=>{from=+e.target.value;draw();};
-  root.querySelector("#lf-to").onchange=e=>{to=+e.target.value;draw();};
- }
- draw();
-})();
-(function(){
- /* ---- ترتيب العمليات ---- */
- const root=document.getElementById("lab-ops");
- const E=[
-  {f:"=8+8/4",steps:["القسمة قبل الجمع: 8/4 = 2","ثم الجمع: 8 + 2 = 10"],res:"10"},
-  {f:"=(2+3)*2^2",steps:["الأقواس أولاً: (2+3) = 5","ثم الرفع إلى قوة: 2^2 = 4","ثم الضرب: 5 * 4 = 20"],res:"20"},
-  {f:"=10&10+1",steps:["الجمع قبل الضمّ (&): 10+1 = 11","ثم الضمّ: \"10\" & \"11\" = \"1011\""],res:"1011"},
-  {f:"=(3*3=9/2)+11",steps:["الضرب والقسمة أولاً: 3*3 = 9 و 9/2 = 4.5","ثم المقارنة: 9 = 4.5 ← FALSE (يساوي 0 بالحساب)","ثم الجمع: 0 + 11 = 11"],res:"11"},
-  {f:"=17-1+4/4",steps:["القسمة أولاً: 4/4 = 1","ثم من اليسار: 17 - 1 = 16","ثم 16 + 1 = 17"],res:"17"}
- ];
- let k=0,s=0;
- function draw(){
-  const e=E[k];
-  root.innerHTML=`<div class="lab-row">${E.map((x,i)=>`<button class="lab-btn ${i===k?"on":""}" data-i="${i}"><span class="mono">${x.f}</span></button>`).join("")}</div>
-  <div class="lab-out">${e.steps.slice(0,s).map((t,i)=>`<div>${i+1}) ${t}</div>`).join("")||"<div>اضغط «الخطوة التالية» للبدء.</div>"}${s>=e.steps.length?`<div class="lab-msg ok">الناتج: <span class="mono">${e.res}</span></div>`:""}</div>
-  <div class="lab-row"><button class="lab-btn go" id="lo-next">الخطوة التالية ▶</button><button class="lab-btn" id="lo-reset">من البداية</button></div>`;
-  root.querySelectorAll("[data-i]").forEach(b=>b.onclick=()=>{k=+b.dataset.i;s=0;draw();});
-  root.querySelector("#lo-next").onclick=()=>{if(s<e.steps.length){s++;draw();}};
-  root.querySelector("#lo-reset").onclick=()=>{s=0;draw();};
  }
  draw();
 })();

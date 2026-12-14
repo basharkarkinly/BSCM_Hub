@@ -509,3 +509,12 @@ table.npv-t th, table.npv-t td{ padding:6px 6px; }
 .l2x-formula{ font-size:1rem; margin:8px 0; }
 .l2x-say{ font-size:.88rem; color:#334155; margin-top:2px; }
 .l2x-why{ font-size:.8rem; color:#92400E; margin:-2px 0 6px; text-align:center; }
+
+/* ===== GBS504 ف2: أهم الأفكار + صندوق «أقل تكرار» ===== */
+.c2-top td:first-child{ white-space:nowrap; text-align:center; }
+.c2-top td a{ font-weight:700; }
+details.c2-more{ border:2px dashed #CBD5E1; border-radius:16px; padding:6px 12px; margin:18px 0; background:#FAFBFC; }
+details.c2-more > summary{ cursor:pointer; padding:10px 4px; font-size:1rem; list-style:none; }
+details.c2-more > summary::-webkit-details-marker{ display:none; }
+details.c2-more > summary span{ display:inline-block; margin-inline-start:8px; font-size:.8rem; background:#E2E8F0; border-radius:999px; padding:2px 10px; color:#475569; }
+details.c2-more[open] > summary span{ display:none; }

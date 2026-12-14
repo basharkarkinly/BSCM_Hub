@@ -363,5 +363,47 @@ const CH7_POOL = [
    "url": "chapters/chapter-7-lesson.html#power", "page": 137,
    "label": "مصادر القوة"
   }
+ },
+ {
+  "origin": "bank",
+  "type": "tf",
+  "question": "في منظمات كبيرة بتعتمد التخصص الاجتماعي الواسع بدل التخصص المهني الوظيفي الضيق. (نمط امتحاني متكرر)",
+  "answer": true,
+  "explanation": "صح، حسب المقرر (ص137).",
+  "ref": {
+   "url": "chapters/chapter-7-lesson.html#size-big",
+   "page": 137,
+   "label": "المنظمات الكبيرة"
+  }
+ },
+ {
+  "origin": "bank",
+  "type": "mcq",
+  "question": "منظمة عم تنتقل من حجم صغير لحجم كبير. حسب المقرر هيكلها: (نمط امتحاني متكرر)",
+  "options": [
+   "افتراضي",
+   "هجين بأبعادو وخصائصو",
+   "آلي بحت",
+   "عضوي بحت"
+  ],
+  "answerIndex": 1,
+  "explanation": "لما تنتقل المنظمة بين الأحجام بيكون هيكلها <b>هجين</b> ليواكب التغير.",
+  "ref": {
+   "url": "chapters/chapter-7-lesson.html#size-big",
+   "page": 137,
+   "label": "المنظمات الكبيرة"
+  }
+ },
+ {
+  "origin": "bank",
+  "type": "tf",
+  "question": "بيفضّل أصحاب النفوذ المركزية ليتجنبوا وقوع المرؤوسين بأخطاء جسيمة بالقرارات المهمة. (نمط امتحاني متكرر)",
+  "answer": true,
+  "explanation": "صح (ص139)، وخاصة بالقرارات النوعية ووقت الأزمات.",
+  "ref": {
+   "url": "chapters/chapter-7-lesson.html#power-structure",
+   "page": 139,
+   "label": "تأثير أصحاب النفوذ"
+  }
  }
 ];

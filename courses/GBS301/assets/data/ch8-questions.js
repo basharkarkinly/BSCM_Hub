@@ -743,5 +743,47 @@ const CH8_POOL = [
    "url": "chapters/chapter-8-lesson.html#types", "page": 158,
    "label": "أنماط LMS"
   }
+ },
+ {
+  "origin": "bank",
+  "type": "tf",
+  "question": "AICC هي لجنة التدريب المعتمد على الحاسب بصناعة الطيران، ومعاييرها بتخلّي المحتوى الإلكتروني قابل للتداول، بس المطورين بيشتكوا من صعوبتها. (نمط امتحاني متكرر)",
+  "answer": true,
+  "explanation": "صح، حسب الكتاب.",
+  "ref": {
+   "url": "chapters/chapter-8-lesson.html#content-tools",
+   "page": 160,
+   "label": "أدوات إنشاء المحتوى التعليمي"
+  }
+ },
+ {
+  "origin": "bank",
+  "type": "tf",
+  "question": "إنترنت الأشياء IoT بيشمل حتى الإنسان، وإنترنت جميع الأشياء IoE أضيق منو. (نمط امتحاني متكرر)",
+  "answer": false,
+  "explanation": "خطأ، بالعكس: <b>IoE</b> تطوّر لـIoT وبيشمل كل شي <b>حتى الإنسان</b>. أما IoT فهو ربط أي جهاز بجهاز تاني عبر الإنترنت.",
+  "ref": {
+   "url": "chapters/chapter-8-lesson.html#future",
+   "page": 168,
+   "label": "مستقبل أنظمة إدارة التعلم"
+  }
+ },
+ {
+  "origin": "bank",
+  "type": "mcq",
+  "question": "ربط أي جهاز بجهاز تاني عبر الإنترنت (موبايل، مصباح، غسالة، آلة قهوة) والتحكم فيه، هو مفهوم: (نمط امتحاني متكرر)",
+  "options": [
+   "الواقع الافتراضي",
+   "إنترنت الأشياء IoT",
+   "إنترنت جميع الأشياء IoE",
+   "SCORM"
+  ],
+  "answerIndex": 1,
+  "explanation": "هاد <b>إنترنت الأشياء</b>. وIoE تطوّرو اللي بيشمل حتى الإنسان وبيخلّي الأشياء تتخاطب وتحلل البيانات فيما بينها.",
+  "ref": {
+   "url": "chapters/chapter-8-lesson.html#future",
+   "page": 168,
+   "label": "مستقبل أنظمة إدارة التعلم"
+  }
  }
 ];

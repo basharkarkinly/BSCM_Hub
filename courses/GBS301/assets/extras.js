@@ -373,3 +373,84 @@ function renderSurveyFix(containerId, cfg){
   }
   draw();
 }
+
+/* ============================================================
+   🧩 مثال شامل: قصة وحدة بتمرّ على أفكار الفصل خطوة خطوة
+   cfg = {title, scenario, steps:[{q, options[], answer, hint, explain, result:{label, value}}], finish?}
+   ============================================================ */
+function renderMegaExample(containerId, cfg){
+  const root = document.getElementById(containerId);
+  if(!root) return;
+  let idx, clean;
+  function start(){ idx = 0; clean = 0; draw(); }
+  function draw(){
+    root.innerHTML = `
+      <div class="gp">
+        <div class="gp-head"><span class="gp-tag">${cfg.tag || "🧩 مثال شامل"}</span><h4>${cfg.title}</h4></div>
+        <div class="gp-scenario">${cfg.scenario}</div>
+        <div class="gp-board" id="${containerId}-board"></div>
+        <div class="gp-step" id="${containerId}-step"></div>
+      </div>`;
+    drawStep();
+  }
+  function drawStep(){
+    if(idx >= cfg.steps.length) return finish();
+    const s = cfg.steps[idx], total = cfg.steps.length;
+    const box = document.getElementById(`${containerId}-step`);
+    let wrong = false, done = false, picked = -1;
+    box.innerHTML = `
+      <div class="gp-prog"><span>الخطوة <b>${idx + 1}</b> من <b>${total}</b></span><div class="x-sort-bar"><div style="width:${(idx / total) * 100}%"></div></div></div>
+      <div class="gp-q">${s.q}</div>
+      <div class="gp-input"><div class="gp-opts">${s.options.map((o, i) => `<button type="button" class="gp-opt" data-i="${i}">${o}</button>`).join("")}</div></div>
+      <div class="gp-msg"></div>
+      <div class="gp-actions">
+        <button class="btn btn-teal" data-a="check">تحقق ✓</button>
+        <button class="btn btn-ghost" data-a="hint">💡 تلميح</button>
+        <button class="btn btn-ghost" data-a="show">👁️ ورجيني الحل</button>
+      </div>`;
+    const inEl = box.querySelector(".gp-input"), msg = box.querySelector(".gp-msg");
+    const btn = a => box.querySelector(`[data-a="${a}"]`);
+    inEl.querySelectorAll(".gp-opt").forEach(b => b.addEventListener("click", () => {
+      if(done) return;
+      picked = Number(b.dataset.i);
+      inEl.querySelectorAll(".gp-opt").forEach(x => x.classList.toggle("sel", x === b));
+    }));
+    function complete(usedHelp){
+      done = true;
+      if(!usedHelp && !wrong) clean++;
+      inEl.querySelectorAll(".gp-opt").forEach((x, i) => { x.disabled = true; x.classList.toggle("right", i === s.answer); });
+      ["check","hint","show"].forEach(a => btn(a).style.display = "none");
+      msg.className = "gp-msg ok";
+      msg.innerHTML = (usedHelp ? "👁️ هيك الحل:" : wrong ? "✓ صح بالنهاية!" : "✓ صح!") + `<div class="gp-explain">${s.explain}</div>`;
+      document.getElementById(`${containerId}-board`).insertAdjacentHTML("beforeend",
+        `<div class="gp-chip"><b>${s.result.label}</b><span>${s.result.value}</span></div>`);
+      const a = document.createElement("div");
+      a.className = "gp-actions";
+      a.innerHTML = `<button class="btn btn-primary">${idx + 1 >= total ? "شوف النتيجة 🎯" : "الخطوة التالية ←"}</button>`;
+      a.querySelector("button").addEventListener("click", () => { idx++; drawStep(); });
+      box.appendChild(a);
+    }
+    btn("check").addEventListener("click", () => {
+      if(done || picked < 0) return;
+      if(picked === s.answer) return complete(false);
+      wrong = true;
+      msg.className = "gp-msg no";
+      msg.innerHTML = (s.wrong && s.wrong[picked]) || "مو هيك، جرّب تاني أو اطلب تلميح.";
+    });
+    btn("hint").addEventListener("click", () => { msg.className = "gp-msg hint"; msg.innerHTML = "💡 " + (s.hint || "راجع الفقرة بالدرس."); });
+    btn("show").addEventListener("click", () => { if(!done) complete(true); });
+  }
+  function finish(){
+    const total = cfg.steps.length;
+    document.getElementById(`${containerId}-step`).innerHTML = `
+      <div class="gp-final">
+        <div class="big">${clean} / ${total}</div>
+        <p>${clean === total ? "ممتاز! جاوبت كل الخطوات من أول محاولة 🔥" : clean >= total - 1 ? "قريب كتير! 👏" : "شفت الحل خطوة خطوة؛ أعد المثال وجرّب لحالك 💪"}</p>
+        ${cfg.finish || ""}
+        <button class="btn btn-ghost" id="${containerId}-again">🔄 أعد المثال</button>
+      </div>`;
+    document.getElementById(`${containerId}-again`).addEventListener("click", start);
+    if(clean === total && typeof launchConfetti === "function") launchConfetti();
+  }
+  start();
+}

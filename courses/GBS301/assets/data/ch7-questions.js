@@ -670,5 +670,17 @@ const CH7_POOL = [
    "url": "chapters/chapter-7-lesson.html#rules", "page": 115,
    "label": "قواعد تصميم الاستبيان"
   }
+ },
+ {
+  "origin": "bank",
+  "type": "tf",
+  "question": "Google Forms وSurvey Monkey من المواقع اللي بتساعد بتصميم الاستبيان ونشرو وجمع نتايجو. (نمط امتحاني متكرر)",
+  "answer": true,
+  "explanation": "صح، وفيها قوالب جاهزة وبتبعت الرابط بالإيميل أو الشبكات.",
+  "ref": {
+   "url": "chapters/chapter-7-lesson.html#google-forms",
+   "page": 125,
+   "label": "بناء الاستبيان على Google Forms"
+  }
  }
 ];

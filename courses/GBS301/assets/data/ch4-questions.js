@@ -603,5 +603,35 @@ const CH4_POOL = [
    "url": "chapters/chapter-4-lesson.html#mistakes", "page": 74,
    "label": "أخطاء تصميم العروض"
   }
+ },
+ {
+  "origin": "bank",
+  "type": "tf",
+  "question": "الشريحة Slide هي صفحة العمل اللي بيتم جوّاتها تصميم العرض التقديمي. (نمط امتحاني متكرر)",
+  "answer": true,
+  "explanation": "صح، حسب تعريف الكتاب.",
+  "ref": {
+   "url": "chapters/chapter-4-lesson.html#definition",
+   "page": 62,
+   "label": "تعريف العرض التقديمي"
+  }
+ },
+ {
+  "origin": "bank",
+  "type": "mcq",
+  "question": "واحد من هدول مو من إمكانيات برنامج PowerPoint: (نمط امتحاني متكرر)",
+  "options": [
+   "أدوات للتحكم بالصور والرسوم والأشكال",
+   "عرض البيانات على شكل مخططات",
+   "تنسيق الشرائح بأشكال متعددة بسهولة",
+   "الإفراط باستخدام الصور والرسومات البيانية"
+  ],
+  "answerIndex": 3,
+  "explanation": "<b>الإفراط بالصور والرسومات</b> من الأخطاء الشائعة بتصميم العروض، مو ميزة. الباقي من إمكانيات PowerPoint.",
+  "ref": {
+   "url": "chapters/chapter-4-lesson.html#powerpoint",
+   "page": 76,
+   "label": "برنامج PowerPoint"
+  }
  }
 ];

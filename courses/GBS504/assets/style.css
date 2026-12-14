@@ -627,3 +627,8 @@ details.accordion .accordion-body{ padding:16px 18px; }
   .mg-card.ok::before{ width:17px; height:17px; line-height:17px; font-size:.66rem; inset-inline-start:4px; }
   .mg-howto{ font-size:.84rem; padding:10px; }
 }
+
+/* مقابل الفصل بالكتاب (ترقيم الموقع مختلف عن الكتاب) */
+.book-ref{ display:inline-block; font-size:.8rem; font-weight:600; color:var(--muted); background:#FFF4E2; border:1px solid #FFD9A3; border-radius:12px; padding:3px 10px; margin:6px 0 2px; line-height:1.6; }
+.book-ref .pg{ white-space:nowrap; }
+.lesson-header .book-ref{ background:rgba(255,159,28,.14); border-color:rgba(255,159,28,.45); color:inherit; margin:0 0 10px; }

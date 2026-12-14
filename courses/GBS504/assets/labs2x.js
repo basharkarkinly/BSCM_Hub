@@ -194,6 +194,17 @@ function labFx(root){
  draw();
 }
 
+
+/* لينك لفكرة جوّا صندوق مطوي: منفتح كل الصناديق يلي فوقها ومننزل عليها */
+function openForHash(){
+ const id=decodeURIComponent(location.hash.slice(1)); if(!id) return;
+ const el=document.getElementById(id); if(!el) return;
+ let d=el.closest("details"); let changed=false;
+ while(d){ if(!d.open){d.open=true;changed=true;} d=d.parentElement&&d.parentElement.closest("details"); }
+ if(el.tagName==="DETAILS"&&!el.open){el.open=true;changed=true;}
+ if(changed) setTimeout(()=>el.scrollIntoView({block:"start"}),30);
+}
+window.addEventListener("hashchange",openForHash); openForHash();
 window.GBS504_solve=solve; // للاختبار
 const LABS={"l2-ops":labOps,"l2-fx":labFx};
 Object.keys(LABS).forEach(id=>{const el=document.getElementById(id); if(el) try{LABS[id](el);}catch(e){console.error(id,e);}});

@@ -20,7 +20,7 @@
 <link rel="apple-touch-icon" href="../../../assets/img/favicon.png">
 <style>.guard{visibility:hidden}</style>
 <link rel="stylesheet" href="../assets/style.css?v=20261214fc">
-<link rel="stylesheet" href="../assets/extras.css?v=20261212b">
+<link rel="stylesheet" href="../assets/extras.css?v=20261214m">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
 </head>
 <body class="guard">
@@ -54,6 +54,8 @@
         </ul>
       </div>
 
+      <div class="block" id="top-ideas"><h2><span class="idx">🎯</span> أهم أفكار الفصل للامتحان</h2><p>مرتّبة حسب قديش بتجي بأسئلة الدورات والنماذج. اكبس عالفكرة لتروح عليها دغري:</p><div class="tbl-wrap"><table class="cmp top-ideas"><tr><th>قديش بتجي</th><th>الفكرة</th></tr><tr><td><span class="t-fire">🔥🔥🔥</span><span class="t-freq">كتير كتير</span></td><td><a href="#basic">مشتق القوى وكثير الحدود</a></td></tr><tr><td><span class="t-fire">🔥🔥🔥</span><span class="t-freq">كتير كتير</span></td><td><a href="#logexp">مشتق الأسي واللوغاريتمي (ومسائل k)</a></td></tr><tr><td><span class="t-fire">🔥🔥</span><span class="t-freq">كتير</span></td><td><a href="#prodq">مشتق الجداء والقسمة</a></td></tr><tr><td><span class="t-fire">🔥🔥</span><span class="t-freq">كتير</span></td><td><a href="#root">مشتق الجذر</a></td></tr><tr><td><span class="t-fire">🔥🔥</span><span class="t-freq">كتير</span></td><td><a href="#chain">مشتق المركّب</a></td></tr><tr><td><span class="t-fire">🔥</span><span class="t-freq">أحياناً</span></td><td><a href="#higher">المشتقات المتتالية</a></td></tr><tr><td><span class="t-fire">🔥</span><span class="t-freq">أحياناً</span></td><td><a href="#def">تعريف المشتق وميل المماس</a></td></tr><tr><td><span class="t-fire">🧩</span><span class="t-freq">بالآخر</span></td><td><a href="#mega">مثال شامل بيجمع أفكار الفصل بمسألة وحدة</a></td></tr></table></div></div>
+
       <div class="block" id="def">
         <h2><span class="idx">1</span> تعريف المشتق ومعناه الهندسي</h2>
         $$y'=f'(x)=\lim_{\Delta x\to0}\frac{\Delta y}{\Delta x}=\lim_{\Delta x\to0}\frac{f(x+\Delta x)-f(x)}{\Delta x}$$
@@ -86,7 +88,20 @@
           <tr><td>\(f_1+f_2+\dots+f_n\)</td><td>\(f_1'+f_2'+\dots+f_n'\)</td></tr>
         </table>
       <div class="idea-ex"><b>✍️ مثال محلول:</b> المطلوب مشتق \(f(x)=4x^3+5x-7\).$$f^{\prime}(x) = 4\cdot3x^{2} + 5\cdot1 - 0$$$$f^{\prime}(x) = 12x^{2}+5$$كل حد اشتقيناه لحالو (مشتق المجموع)، والثابت \(-7\) مشتقو صفر.</div>
-</div>
+<!--gma-bot-simplify-->
+<details class="accordion sol-v2">
+<summary><span class="sum-body">
+<span class="sum-tag">✍️ نمط امتحاني: بسّط قبل ما تشتق</span>
+<span class="sum-q">شو مشتق \(y=\dfrac{x^3}{2x}\)؟</span>
+<span class="sol-hint">اضغط لتشوف الحل خطوة خطوة ⬇</span></span></summary>
+<div class="sol">
+<div class="sol-step"><div class="sol-why"><span class="sol-n">①</span>منختصر \(x\) من البسط والمقام أول شي</div><div class="m">\(\displaystyle y=\frac{x^3}{2x}=\frac{x^2}{2}\)</div></div>
+<div class="sol-arrow">⬇</div>
+<div class="sol-step"><div class="sol-why"><span class="sol-n">②</span>هلق مشتق قوة عادي</div><div class="m">\(\displaystyle y'=\frac{2x}{2}\)</div></div>
+<div class="sol-ans"><span class="sol-lbl">✅ الجواب</span><div class="m">\(\displaystyle y'=x\)</div></div>
+</div></details>
+<div class="example"><span class="tag">⚠️ فخ امتحان</span><p>إذا اشتقيت الكسر بقانون القسمة بتوصل لنفس الجواب بس بخطوات أكتر وغلط أكتر. <b>اختصر أول</b>.</p></div>
+      </div>
 
       <div class="block" id="prodq">
         <h2><span class="idx">3</span> مشتق الجداء والقسمة</h2>
@@ -179,6 +194,20 @@
           <p>\(a^x\) مو قوة: \((2^x)'\ne x\,2^{x-1}\). ولا تنسى \(\ln a\) بالأساس غير \(e\).</p>
         </div>
         <div id="activity-sort" style="margin-top:16px;"></div>
+      <!--gma-bot-k-->
+<details class="accordion sol-v2">
+<summary><span class="sum-body">
+<span class="sum-tag">✍️ نمط امتحاني: \(k\) مع أسّين</span>
+<span class="sum-q">ليكن \(f(x)=\dfrac{e^{x+2}}{4e^{3x}}\) ومشتقه \(f^{\prime}(x)=k\,e^{-2x+2}\). <b>شو قيمة \(k\)؟</b></span>
+<span class="sol-hint">اضغط لتشوف الحل خطوة خطوة ⬇</span></span></summary>
+<div class="sol">
+<div class="sol-step"><div class="sol-why"><span class="sol-n">①</span>منقسم الأسّين: الأسس بتنطرح</div><div class="m">\(\displaystyle f(x)=\frac14\,e^{(x+2)-3x}=\frac14\,e^{-2x+2}\)</div></div>
+<div class="sol-arrow">⬇</div>
+<div class="sol-step"><div class="sol-why"><span class="sol-n">②</span>مشتق \(e^{u}\) هو \(u^{\prime}e^{u}\)، و \(u^{\prime}=-2\)</div><div class="m">\(\displaystyle f'(x)=\frac14\times(-2)\,e^{-2x+2}\)</div></div>
+<div class="sol-arrow">⬇</div>
+<div class="sol-step"><div class="sol-why"><span class="sol-n">③</span>منقارن مع \(k\,e^{-2x+2}\)</div><div class="m">\(\displaystyle f'(x)=-\frac12\,e^{-2x+2}\)</div></div>
+<div class="sol-ans"><span class="sol-lbl">✅ الجواب</span><div class="m">\(\displaystyle k=-\frac12\)</div></div>
+</div></details>
       </div>
 
       <div class="block" id="root">
@@ -207,6 +236,7 @@
       </div>
 
       <div id="case-study-mount"></div>
+      <div id="mega" style="margin-top:18px;"></div>
 
       <div class="block" id="flash">
         <h2><span class="idx">🗂️</span> بطاقات فلاش — اضغط على البطاقة لتقلبها</h2>
@@ -246,7 +276,7 @@
 <script src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"></script>
 <script src="../assets/math.js"></script>
-<script src="../assets/extras.js"></script>
+<script src="../assets/extras.js?v=20261214m"></script>
 <script src="../assets/data/ch9-flashcards.js"></script>
 <script>
 renderSortGame("activity-sort", {
@@ -285,6 +315,125 @@ renderMathProblem("case-study-mount", {
   finish: "<p>بأسئلة \\(k\\): <b>اشتق كامل، وقارن مع الصيغة المعطاة</b>.</p>"
 });
 
+/*MEGA*/
+renderMathProblem("mega", {
+ "title": "مثال شامل: تابع داخلي واحد وكل القواعد",
+ "scenario": "خلّي \\(u=x^2-3x\\). رح نشتق كذا تابع مبني عليه.",
+ "steps": [
+  {
+   "type": "choice",
+   "q": "\\(u'\\) =",
+   "options": [
+    "\\(2x-3\\)",
+    "\\(x-3\\)",
+    "\\(2x^2-3\\)",
+    "\\(2x\\)"
+   ],
+   "answer": 0,
+   "hint": "مشتق القوة.",
+   "explain": "\\((x^2)'-(3x)'=2x-3\\)",
+   "result": {
+    "label": "\\(u'\\)",
+    "value": "\\(2x-3\\)"
+   }
+  },
+  {
+   "type": "num",
+   "q": "ميل المماس لـ \\(u\\) عند \\(x=2\\) =",
+   "answer": 1,
+   "hint": "الميل = قيمة المشتق بالنقطة.",
+   "explain": "\\(2\\times2-3=1\\)",
+   "result": {
+    "label": "الميل",
+    "value": "\\(1\\)"
+   },
+   "shown": "1"
+  },
+  {
+   "type": "choice",
+   "q": "مشتق \\(e^{x^2-3x}\\):",
+   "options": [
+    "\\(e^{x^2-3x}\\)",
+    "\\((2x-3)\\,e^{x^2-3x}\\)",
+    "\\((x^2-3x)\\,e^{2x-3}\\)",
+    "\\(e^{2x-3}\\)"
+   ],
+   "answer": 1,
+   "hint": "\\((e^u)'=u'e^u\\)",
+   "explain": "\\((2x-3)\\,e^{x^2-3x}\\)",
+   "result": {
+    "label": "\\((e^u)'\\)",
+    "value": "\\((2x-3)\\,e^{x^2-3x}\\)"
+   }
+  },
+  {
+   "type": "choice",
+   "q": "مشتق \\(\\ln(x^2-3x)\\):",
+   "options": [
+    "\\(\\frac{1}{x^2-3x}\\)",
+    "\\(\\frac{2x-3}{x}\\)",
+    "\\(\\frac{2x-3}{x^2-3x}\\)",
+    "\\((2x-3)\\ln(x^2-3x)\\)"
+   ],
+   "answer": 2,
+   "hint": "\\((\\ln u)'=\\frac{u'}{u}\\)",
+   "explain": "\\(\\frac{2x-3}{x^2-3x}\\)",
+   "result": {
+    "label": "\\((\\ln u)'\\)",
+    "value": "\\(\\frac{2x-3}{x^2-3x}\\)"
+   }
+  },
+  {
+   "type": "choice",
+   "q": "مشتق \\(\\sqrt{x^2-3x}\\):",
+   "options": [
+    "\\(\\frac{2x-3}{2\\sqrt{x^2-3x}}\\)",
+    "\\(\\frac{1}{2\\sqrt{x^2-3x}}\\)",
+    "\\(2\\sqrt{2x-3}\\)",
+    "\\(\\frac{2x-3}{\\sqrt{x^2-3x}}\\)"
+   ],
+   "answer": 0,
+   "hint": "\\((\\sqrt u)'=\\frac{u'}{2\\sqrt u}\\)",
+   "explain": "\\(\\frac{2x-3}{2\\sqrt{x^2-3x}}\\)",
+   "result": {
+    "label": "\\((\\sqrt u)'\\)",
+    "value": "\\(\\frac{2x-3}{2\\sqrt{x^2-3x}}\\)"
+   }
+  },
+  {
+   "type": "choice",
+   "q": "مشتق \\((x^2-3x)^3\\):",
+   "options": [
+    "\\(3(x^2-3x)^2\\)",
+    "\\(3(2x-3)^2\\)",
+    "\\((x^2-3x)^2(2x-3)\\)",
+    "\\(3(x^2-3x)^2(2x-3)\\)"
+   ],
+   "answer": 3,
+   "hint": "\\((u^n)'=n\\,u^{n-1}u'\\)",
+   "explain": "\\(3(x^2-3x)^2(2x-3)\\)",
+   "result": {
+    "label": "\\((u^3)'\\)",
+    "value": "\\(3(x^2-3x)^2(2x-3)\\)"
+   }
+  },
+  {
+   "type": "num",
+   "q": "المشتق التاني \\(u''\\) =",
+   "answer": 2,
+   "hint": "اشتق \\(2x-3\\).",
+   "explain": "\\(u''=2\\)",
+   "result": {
+    "label": "\\(u''\\)",
+    "value": "\\(2\\)"
+   },
+   "shown": "2"
+  }
+ ],
+ "finish": "<p>كل القواعد فيها نفس الفكرة: <b>اشتق البرّاني واضرب بمشتق الجوّاني \\(u'\\)</b>.</p>",
+ "tag": "🧩 مثال شامل"
+});
+/*ENDMEGA*/
 renderFlashcards("activity-flash", CH9_FLASHCARDS);
 </script>
 </body>

@@ -20,7 +20,7 @@
 <link rel="apple-touch-icon" href="../../../assets/img/favicon.png">
 <style>.guard{visibility:hidden}</style>
 <link rel="stylesheet" href="../assets/style.css?v=20261214fc">
-<link rel="stylesheet" href="../assets/extras.css?v=20261212b">
+<link rel="stylesheet" href="../assets/extras.css?v=20261214m">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
 </head>
 <body class="guard">
@@ -54,6 +54,8 @@
           <li>تحسب النهاية عند اللانهاية للتوابع الكسرية</li>
         </ul>
       </div>
+
+      <div class="block" id="top-ideas"><h2><span class="idx">🎯</span> أهم أفكار الفصل للامتحان</h2><p>مرتّبة حسب قديش بتجي بأسئلة الدورات والنماذج. اكبس عالفكرة لتروح عليها دغري:</p><div class="tbl-wrap"><table class="cmp top-ideas"><tr><th>قديش بتجي</th><th>الفكرة</th></tr><tr><td><span class="t-fire">🔥🔥🔥</span><span class="t-freq">كتير كتير</span></td><td><a href="#domain">مجموعة تعريف التابع (كسر، جذر، ln/log)</a></td></tr><tr><td><span class="t-fire">🔥🔥🔥</span><span class="t-freq">كتير كتير</span></td><td><a href="#liminf">النهايات عند اللانهاية</a></td></tr><tr><td><span class="t-fire">🔥🔥</span><span class="t-freq">كتير</span></td><td><a href="#lim">النهايات وحالة \(\frac00\)</a></td></tr><tr><td><span class="t-fire">🔥</span><span class="t-freq">أحياناً</span></td><td><a href="#parity">الزوجية والفردية والمركّب</a></td></tr><tr><td><span class="t-fire">🔥</span><span class="t-freq">أحياناً</span></td><td><a href="#cont">الاستمرار</a></td></tr><tr><td><span class="t-fire">🔥</span><span class="t-freq">أحياناً</span></td><td><a href="#ops">العمليات على التوابع</a></td></tr><tr><td><span class="t-fire">📦</span><span class="t-freq">قليل</span></td><td><a href="#types">أنواع التوابع</a></td></tr><tr><td><span class="t-fire">🧩</span><span class="t-freq">بالآخر</span></td><td><a href="#mega">مثال شامل بيجمع أفكار الفصل بمسألة وحدة</a></td></tr></table></div></div>
 
       <div class="block" id="def">
         <h2><span class="idx">1</span> تعريف التابع والتوابع وحيدة الطرد والعكسية</h2>
@@ -127,6 +129,19 @@
           <p>اللوغاريتم ما بيقبل الصفر: \([-4,4]\) غلط. و\(\frac1{x^2+1}\) معرف على كل \(\mathbb{R}\) لأن المقام ما بيصفر.</p>
         </div>
         <div id="activity-sort" style="margin-top:16px;"></div>
+      <!--gma-bot-poly-->
+<details class="accordion sol-v2">
+<summary><span class="sum-body">
+<span class="sum-tag">✍️ نمط امتحاني: كثير حدود مكتوب «= 0»</span>
+<span class="sum-q">شو مجموعة تعريف \(f(x)=4x^3-x+7\)؟ (حتى لو انكتب بالسؤال \(=0\))</span>
+<span class="sol-hint">اضغط لتشوف الحل خطوة خطوة ⬇</span></span></summary>
+<div class="sol">
+<div class="sol-step"><div class="sol-why"><span class="sol-n">①</span>ما في مقام ولا جذر زوجي ولا لوغاريتم</div><div class="m">\(\displaystyle f(x)=4x^3-x+7\)</div></div>
+<div class="sol-arrow">⬇</div>
+<div class="sol-step"><div class="sol-why"><span class="sol-n">②</span>كثير الحدود معرّف لكل الأعداد الحقيقية</div><div class="m">\(\displaystyle D_f=\mathbb{R}\)</div></div>
+<div class="sol-ans"><span class="sol-lbl">✅ الجواب</span><div class="m">\(\displaystyle \mathbb{R}=]-\infty,+\infty[\)</div></div>
+</div></details>
+<div class="example"><span class="tag">⚠️ فخ امتحان</span><p>«\(=0\)» بالسؤال ما بتغيّر مجموعة التعريف. لا تحل المعادلة! الجواب \(\mathbb{R}\).</p></div>
       </div>
 
       <div class="block" id="parity">
@@ -192,10 +207,11 @@
           <div class="quick-card"><b>2️⃣ الخاصة التانية</b>إذا تغيرت إشارته بين الطرفين بينعدم بنقطة \(c\) جوّا المجال.</div>
           <div class="quick-card"><b>3️⃣ الخاصة التالتة</b>بياخد قيمة عظمى وقيمة صغرى على \([a,b]\).</div>
         </div>
+        <div class="idea-ex"><b>✍️ مثال على الخاصة التانية:</b> \(f(x)=x^3-2\) مستمر (كثير حدود). \(f(1)=-1\lt0\) و\(f(2)=6\gt0\): الإشارة تغيّرت، إذن في \(c\) بين 1 و2 بيكون \(f(c)=0\) (فعلاً \(c=\sqrt[3]2\approx1.26\)).</div>
       </div>
 
-      <div id="case-study-mount"><div class="idea-ex"><b>✍️ مثال على الخاصة التانية:</b> \(f(x)=x^3-2\) مستمر (كثير حدود). \(f(1)=-1\lt0\) و\(f(2)=6\gt0\): الإشارة تغيّرت، إذن في \(c\) بين 1 و2 بيكون \(f(c)=0\) (فعلاً \(c=\sqrt[3]2\approx1.26\)).</div>
-</div>
+      <div id="case-study-mount"></div>
+      <div id="mega" style="margin-top:18px;"></div>
 
       <div class="block" id="flash">
         <h2><span class="idx">🗂️</span> بطاقات فلاش — اضغط على البطاقة لتقلبها</h2>
@@ -235,7 +251,7 @@
 <script src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"></script>
 <script src="../assets/math.js"></script>
-<script src="../assets/extras.js"></script>
+<script src="../assets/extras.js?v=20261214m"></script>
 <script src="../assets/data/ch8-flashcards.js"></script>
 <script>
 renderSortGame("activity-sort", {
@@ -273,6 +289,86 @@ renderMathProblem("case-study-mount", {
   finish: "<p>القاعدة: <b>\\(\\frac00\\) ← حلّل واختصر ← عوّض</b>.</p>"
 });
 
+/*MEGA*/
+renderMathProblem("mega", {
+ "title": "مثال شامل: تابع واحد من التعريف للاستمرار",
+ "scenario": "\\(g(x)=\\dfrac{2x^2-8}{x^2-2x}\\)",
+ "steps": [
+  {
+   "type": "choice",
+   "q": "مجموعة تعريف \\(g\\):",
+   "options": [
+    "\\(\\mathbb{R}\\setminus\\{2\\}\\)",
+    "\\(\\mathbb{R}\\setminus\\{\\pm2\\}\\)",
+    "\\(\\mathbb{R}\\)",
+    "\\(\\mathbb{R}\\setminus\\{0,2\\}\\)"
+   ],
+   "answer": 3,
+   "hint": "المقام ≠ 0.",
+   "explain": "\\(x^2-2x=x(x-2)\\neq0\\) ← \\(x\\neq0\\) و \\(x\\neq2\\)",
+   "result": {
+    "label": "التعريف",
+    "value": "\\(\\mathbb{R}\\setminus\\{0,2\\}\\)"
+   }
+  },
+  {
+   "type": "num",
+   "q": "\\(g(1)\\) =",
+   "answer": 6,
+   "hint": "عوّض مباشرة.",
+   "explain": "\\(\\frac{2-8}{1-2}=\\frac{-6}{-1}=6\\)",
+   "result": {
+    "label": "\\(g(1)\\)",
+    "value": "\\(6\\)"
+   },
+   "shown": "6"
+  },
+  {
+   "type": "num",
+   "q": "\\(\\lim_{x\\to2}g(x)\\) =",
+   "answer": 4,
+   "hint": "بيطلع \\(\\frac00\\) ← حلّل واختصر.",
+   "explain": "\\(\\frac{2(x-2)(x+2)}{x(x-2)}=\\frac{2(x+2)}{x}\\) ← \\(\\frac{2\\times4}{2}=4\\)",
+   "result": {
+    "label": "النهاية عند 2",
+    "value": "\\(4\\)"
+   },
+   "shown": "4"
+  },
+  {
+   "type": "num",
+   "q": "\\(\\lim_{x\\to+\\infty}g(x)\\) =",
+   "answer": 2,
+   "hint": "نفس الدرجة فوق وتحت ← قسمة الأمثال الكبيرة.",
+   "explain": "\\(\\frac{2x^2}{x^2}=2\\)",
+   "result": {
+    "label": "النهاية باللانهاية",
+    "value": "\\(2\\)"
+   },
+   "shown": "2"
+  },
+  {
+   "type": "choice",
+   "q": "هل \\(g\\) مستمر عند \\(x=2\\)؟",
+   "options": [
+    "إي، لأن النهاية موجودة",
+    "لا، لأنو مو معرّف عند 2",
+    "إي، لأنو كسر",
+    "لا، لأن النهاية لانهاية"
+   ],
+   "answer": 1,
+   "hint": "الاستمرار بدو التابع معرّف بالنقطة.",
+   "explain": "\\(2\\notin D_g\\) ← مو مستمر رغم إنو النهاية 4",
+   "result": {
+    "label": "الاستمرار",
+    "value": "لا"
+   }
+  }
+ ],
+ "finish": "<p>مع أي تابع: <b>التعريف أول</b>، بعدين النهايات، وبالآخر الاستمرار.</p>",
+ "tag": "🧩 مثال شامل"
+});
+/*ENDMEGA*/
 renderFlashcards("activity-flash", CH8_FLASHCARDS);
 </script>
 </body>

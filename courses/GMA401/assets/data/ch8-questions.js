@@ -935,5 +935,43 @@ const CH8_POOL = [
    "url": "chapters/chapter-8-lesson.html#cont", "page": 159,
    "label": "الاستمرار"
   }
+ },
+ {
+  "origin": "bank",
+  "type": "mcq",
+  "question": "مجموعة تعريف التابع \\(f(x)=3x^4-2x+9\\) هي (نمط امتحاني متكرر):",
+  "options": [
+   "\\(\\mathbb{R}\\)",
+   "\\(]0,+\\infty[\\)",
+   "\\(\\mathbb{R}\\setminus\\{0\\}\\)",
+   "\\([3,+\\infty[\\)",
+   "غير ذلك"
+  ],
+  "answerIndex": 0,
+  "explanation": "<b>✅ الجواب الصحيح: \\(\\mathbb{R}\\)</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step m\">كثير حدود: ما في مقام ولا جذر ولا لوغاريتم</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(D_f=\\mathbb{R}\\)</div></div><br><b>⚠️ الغلطة الشائعة:</b> تحاول تحل المعادلة \\(f(x)=0\\) بدل ما تدوّر عالشروط.",
+  "ref": {
+   "url": "chapters/chapter-8-lesson.html#domain",
+   "page": 137,
+   "label": "مجموعة تعريف التابع"
+  }
+ },
+ {
+  "origin": "bank",
+  "type": "mcq",
+  "question": "مجموعة تعريف التابع \\(f(x)=\\ln\\dfrac{x-3}{x+2}\\) هي (نمط امتحاني متكرر):",
+  "options": [
+   "\\(]-2,\\ 3[\\)",
+   "\\(]-\\infty,-2[\\cup]3,+\\infty[\\)",
+   "\\(]3,+\\infty[\\)",
+   "\\(\\mathbb{R}\\setminus\\{-2\\}\\)",
+   "غير ذلك"
+  ],
+  "answerIndex": 1,
+  "explanation": "<b>✅ الجواب الصحيح: \\(]-\\infty,-2[\\cup]3,+\\infty[\\)</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step m\">\\(\\frac{x-3}{x+2}\\gt0\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">الكسر موجب لما البسط والمقام بنفس الإشارة</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(x\\lt-2\\) أو \\(x\\gt3\\)</div></div><br><b>⚠️ الغلطة الشائعة:</b> تاخد بس \\(x\\gt3\\) وتنسى إنو الاتنين سالبين كمان بيعطوا موجب.",
+  "ref": {
+   "url": "chapters/chapter-8-lesson.html#domain",
+   "page": 137,
+   "label": "مجموعة تعريف التابع"
+  }
  }
 ];

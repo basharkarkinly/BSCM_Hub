@@ -20,7 +20,7 @@
 <link rel="apple-touch-icon" href="../../../assets/img/favicon.png">
 <style>.guard{visibility:hidden}</style>
 <link rel="stylesheet" href="../assets/style.css?v=20261214fc">
-<link rel="stylesheet" href="../assets/extras.css?v=20261212b">
+<link rel="stylesheet" href="../assets/extras.css?v=20261214m">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
 </head>
 <body class="guard">
@@ -54,6 +54,8 @@
           <li>توجد المدور وتحلل مصفوفة لمتناظرة ومتعاكسة التناظر</li>
         </ul>
       </div>
+
+      <div class="block" id="top-ideas"><h2><span class="idx">🎯</span> أهم أفكار الفصل للامتحان</h2><p>مرتّبة حسب قديش بتجي بأسئلة الدورات والنماذج. اكبس عالفكرة لتروح عليها دغري:</p><div class="tbl-wrap"><table class="cmp top-ideas"><tr><th>قديش بتجي</th><th>الفكرة</th></tr><tr><td><span class="t-fire">🔥🔥🔥</span><span class="t-freq">كتير كتير</span></td><td><a href="#mult">ضرب مصفوفة بمصفوفة</a></td></tr><tr><td><span class="t-fire">🔥🔥</span><span class="t-freq">كتير</span></td><td><a href="#add">الجمع والضرب بعدد</a></td></tr><tr><td><span class="t-fire">🔥</span><span class="t-freq">أحياناً</span></td><td><a href="#trans">المنقول والمتناظرة</a></td></tr><tr><td><span class="t-fire">🔥</span><span class="t-freq">أحياناً</span></td><td><a href="#types">أشكال المصفوفات</a></td></tr><tr><td><span class="t-fire">📦</span><span class="t-freq">قليل</span></td><td><a href="#def">تعريف المصفوفة ومرتبتها</a></td></tr><tr><td><span class="t-fire">🧩</span><span class="t-freq">بالآخر</span></td><td><a href="#mega">مثال شامل بيجمع أفكار الفصل بمسألة وحدة</a></td></tr></table></div></div>
 
       <div class="block" id="def">
         <h2><span class="idx">1</span> تعريف المصفوفة</h2>
@@ -149,10 +151,11 @@
           <div class="quick-card"><b>📐 خواص المدور</b>\((X+Y)^T=X^T+Y^T\) · \((\alpha X)^T=\alpha X^T\) · \((XY)^T=Y^TX^T\) · \((X^T)^T=X\)</div>
           <div class="quick-card"><b>🔁 التحليل</b>كل مربعة \(M=S+A\): \(S=\frac12(M+M^T)\) متناظرة و \(A=\frac12(M-M^T)\) متعاكسة التناظر.</div>
         </div>
+        <div class="idea-ex"><b>✍️ مثال محلول:</b> المطلوب \(A^T\) لـ:$$A_{(2,3)}=\begin{bmatrix}1&2&3\\4&5&6\end{bmatrix}\ \Rightarrow\ A^T_{(3,2)}=\begin{bmatrix}1&4\\2&5\\3&6\end{bmatrix}$$السطر الأول (1، 2، 3) صار العمود الأول، والمرتبة صارت \((3,2)\). ومثال متناظرة: \(\begin{bmatrix}2&7\\7&5\end{bmatrix}\) لأنو \(M^T=M\).</div>
       </div>
 
-      <div id="case-study-mount"><div class="idea-ex"><b>✍️ مثال محلول:</b> المطلوب \(A^T\) لـ:$$A_{(2,3)}=\begin{bmatrix}1&2&3\\4&5&6\end{bmatrix}\ \Rightarrow\ A^T_{(3,2)}=\begin{bmatrix}1&4\\2&5\\3&6\end{bmatrix}$$السطر الأول (1، 2، 3) صار العمود الأول، والمرتبة صارت \((3,2)\). ومثال متناظرة: \(\begin{bmatrix}2&7\\7&5\end{bmatrix}\) لأنو \(M^T=M\).</div>
-</div>
+      <div id="case-study-mount"></div>
+      <div id="mega" style="margin-top:18px;"></div>
 
       <div class="block" id="flash">
         <h2><span class="idx">🗂️</span> بطاقات فلاش — اضغط على البطاقة لتقلبها</h2>
@@ -192,7 +195,7 @@
 <script src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"></script>
 <script src="../assets/math.js"></script>
-<script src="../assets/extras.js"></script>
+<script src="../assets/extras.js?v=20261214m"></script>
 <script src="../assets/data/ch5-flashcards.js"></script>
 <script>
 renderSortGame("activity-sort", {
@@ -234,6 +237,130 @@ renderMathProblem("case-study-mount", {
   finish: "<p>جرّب تحسب \\(Q\\cdot P\\) لحالك: رح يطلع \\(\\begin{bmatrix}5&2\\\\2&2\\end{bmatrix}\\) — الضرب مو تبديلي.</p>"
 });
 
+/*MEGA*/
+renderMathProblem("mega", {
+ "title": "مثال شامل: كل العمليات على نفس المصفوفات",
+ "scenario": "\\(P=\\begin{bmatrix}1&2\\\\0&-1\\end{bmatrix}\\)، \\(Q=\\begin{bmatrix}3&1\\\\2&4\\end{bmatrix}\\)، و \\(R=\\begin{bmatrix}1&0&2\\\\-1&3&1\\end{bmatrix}\\).",
+ "steps": [
+  {
+   "type": "choice",
+   "q": "\\(2P-Q\\) =",
+   "options": [
+    "\\(\\begin{bmatrix}-1&3\\\\-2&-6\\end{bmatrix}\\)",
+    "\\(\\begin{bmatrix}-1&3\\\\2&-6\\end{bmatrix}\\)",
+    "\\(\\begin{bmatrix}5&5\\\\2&2\\end{bmatrix}\\)",
+    "\\(\\begin{bmatrix}-2&1\\\\-2&-5\\end{bmatrix}\\)"
+   ],
+   "answer": 0,
+   "hint": "اضرب كل عنصر من \\(P\\) بـ 2 وبعدين اطرح عنصر بعنصر.",
+   "explain": "\\(\\begin{bmatrix}2-3&4-1\\\\0-2&-2-4\\end{bmatrix}\\)",
+   "result": {
+    "label": "\\(2P-Q\\)",
+    "value": "\\(\\begin{bmatrix}-1&3\\\\-2&-6\\end{bmatrix}\\)"
+   }
+  },
+  {
+   "type": "num",
+   "q": "عنصر السطر الأول والعمود التاني من \\(P\\cdot Q\\) =",
+   "answer": 9,
+   "hint": "السطر الأول من \\(P\\) × العمود التاني من \\(Q\\).",
+   "explain": "\\(1\\times1+2\\times4=9\\)",
+   "result": {
+    "label": "\\(c_{12}\\)",
+    "value": "\\(9\\)"
+   },
+   "shown": "9"
+  },
+  {
+   "type": "choice",
+   "q": "\\(P\\cdot Q\\) كاملة:",
+   "options": [
+    "\\(\\begin{bmatrix}3&5\\\\2&0\\end{bmatrix}\\)",
+    "\\(\\begin{bmatrix}7&9\\\\-2&-4\\end{bmatrix}\\)",
+    "\\(\\begin{bmatrix}3&2\\\\0&-4\\end{bmatrix}\\)",
+    "\\(\\begin{bmatrix}7&9\\\\2&4\\end{bmatrix}\\)"
+   ],
+   "answer": 1,
+   "hint": "كل سطر × كل عمود.",
+   "explain": "\\(\\begin{bmatrix}3+4&1+8\\\\0-2&0-4\\end{bmatrix}\\)",
+   "result": {
+    "label": "\\(PQ\\)",
+    "value": "\\(\\begin{bmatrix}7&9\\\\-2&-4\\end{bmatrix}\\)"
+   }
+  },
+  {
+   "type": "choice",
+   "q": "\\(Q\\cdot P\\) =",
+   "options": [
+    "نفس \\(P\\cdot Q\\)",
+    "\\(\\begin{bmatrix}3&5\\\\2&0\\end{bmatrix}\\)",
+    "\\(\\begin{bmatrix}7&9\\\\-2&-4\\end{bmatrix}\\)",
+    "ما بتنضرب"
+   ],
+   "answer": 1,
+   "hint": "الضرب مو تبديلي، احسبها من جديد.",
+   "explain": "\\(\\begin{bmatrix}3+0&6-1\\\\2+0&4-4\\end{bmatrix}\\) ← \\(QP\\neq PQ\\)",
+   "result": {
+    "label": "\\(QP\\)",
+    "value": "\\(\\begin{bmatrix}3&5\\\\2&0\\end{bmatrix}\\)"
+   }
+  },
+  {
+   "type": "choice",
+   "q": "منقول \\(P\\):",
+   "options": [
+    "\\(\\begin{bmatrix}1&0\\\\2&-1\\end{bmatrix}\\)",
+    "\\(\\begin{bmatrix}-1&2\\\\0&1\\end{bmatrix}\\)",
+    "\\(\\begin{bmatrix}1&2\\\\0&-1\\end{bmatrix}\\)",
+    "\\(\\begin{bmatrix}0&1\\\\-1&2\\end{bmatrix}\\)"
+   ],
+   "answer": 0,
+   "hint": "الأسطر بتصير أعمدة.",
+   "explain": "السطر \\((1,2)\\) صار العمود الأول",
+   "result": {
+    "label": "\\(P^T\\)",
+    "value": "\\(\\begin{bmatrix}1&0\\\\2&-1\\end{bmatrix}\\)"
+   }
+  },
+  {
+   "type": "choice",
+   "q": "مرتبة \\(P\\cdot R\\):",
+   "options": [
+    "\\((3,2)\\)",
+    "\\((2,2)\\)",
+    "\\((2,3)\\)",
+    "ما بتنضرب"
+   ],
+   "answer": 2,
+   "hint": "\\((2,\\underline{2})\\times(\\underline{2},3)\\)",
+   "explain": "الداخليين متساويين ← الناتج \\((2,3)\\)",
+   "result": {
+    "label": "\\(PR\\)",
+    "value": "\\((2,3)\\)"
+   }
+  },
+  {
+   "type": "choice",
+   "q": "و \\(R\\cdot P\\)؟",
+   "options": [
+    "\\((3,3)\\)",
+    "ما بتنضرب",
+    "\\((2,2)\\)",
+    "\\((2,3)\\)"
+   ],
+   "answer": 1,
+   "hint": "\\((2,\\underline{3})\\times(\\underline{2},2)\\)",
+   "explain": "أعمدة \\(R\\) (3) ≠ أسطر \\(P\\) (2) ← ما بتنضرب",
+   "result": {
+    "label": "\\(RP\\)",
+    "value": "ما بتنضرب"
+   }
+  }
+ ],
+ "finish": "<p>قبل أي ضرب <b>شيك المرتبة</b>، وتذكّر إنو <b>\\(AB\\neq BA\\)</b>.</p>",
+ "tag": "🧩 مثال شامل"
+});
+/*ENDMEGA*/
 renderFlashcards("activity-flash", CH5_FLASHCARDS);
 </script>
 </body>

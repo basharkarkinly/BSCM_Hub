@@ -143,7 +143,7 @@ function renderMathProblem(containerId, cfg){
   function draw(){
     root.innerHTML = `
       <div class="gp">
-        <div class="gp-head"><span class="gp-tag">🧩 حلها معي</span><h4>${cfg.title}</h4></div>
+        <div class="gp-head"><span class="gp-tag">${cfg.tag || "🧩 حلها معي"}</span><h4>${cfg.title}</h4></div>
         <div class="gp-scenario">${cfg.scenario}</div>
         <div class="gp-board" id="${containerId}-board"></div>
         <div class="gp-step" id="${containerId}-step"></div>

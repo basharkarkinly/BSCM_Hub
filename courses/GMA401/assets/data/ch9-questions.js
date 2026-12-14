@@ -882,5 +882,62 @@ const CH9_POOL = [
    "url": "chapters/chapter-9-lesson.html#basic", "page": 176,
    "label": "المشتقات الأساسية"
   }
+ },
+ {
+  "origin": "bank",
+  "type": "mcq",
+  "question": "مشتق التابع \\(y=\\dfrac{x^3}{4x}\\) هو (نمط امتحاني متكرر):",
+  "options": [
+   "\\(\\frac{x}{2}\\)",
+   "\\(\\frac{3x^2}{4}\\)",
+   "\\(\\frac{x^2}{4}\\)",
+   "\\(\\frac{1}{4}\\)",
+   "غير ذلك"
+  ],
+  "answerIndex": 0,
+  "explanation": "<b>✅ الجواب الصحيح: \\(\\frac{x}{2}\\)</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step m\">\\(y=\\frac{x^2}{4}\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(y'=\\frac{2x}{4}=\\frac x2\\)</div></div><br><b>⚠️ الغلطة الشائعة:</b> تشتق البسط والمقام كل واحد لحالو.",
+  "ref": {
+   "url": "chapters/chapter-9-lesson.html#basic",
+   "page": 176,
+   "label": "المشتقات الأساسية"
+  }
+ },
+ {
+  "origin": "bank",
+  "type": "mcq",
+  "question": "ليكن \\(f(x)=\\dfrac{e^{x+3}}{2e^{3x}}\\) ومشتقه \\(f^{\\prime}(x)=k\\,e^{-2x+3}\\). قيمة \\(k\\) (نمط امتحاني متكرر):",
+  "options": [
+   "\\(-2\\)",
+   "\\(\\frac12\\)",
+   "\\(-1\\)",
+   "\\(1\\)",
+   "غير ذلك"
+  ],
+  "answerIndex": 2,
+  "explanation": "<b>✅ الجواب الصحيح: \\(-1\\)</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step m\">\\(f(x)=\\frac12e^{-2x+3}\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(f'(x)=\\frac12\\times(-2)\\,e^{-2x+3}=-e^{-2x+3}\\)</div></div>",
+  "ref": {
+   "url": "chapters/chapter-9-lesson.html#logexp",
+   "page": 179,
+   "label": "مشتق التابع اللوغاريتمي والأسي"
+  }
+ },
+ {
+  "origin": "bank",
+  "type": "mcq",
+  "question": "مشتق التابع \\(y=\\sqrt{x^5}\\) هو (نمط امتحاني متكرر):",
+  "options": [
+   "\\(\\frac52x\\sqrt{x}\\)",
+   "\\(\\frac{5}{2\\sqrt{x^5}}\\)",
+   "\\(5x^4\\)",
+   "\\(\\frac25x\\sqrt x\\)",
+   "غير ذلك"
+  ],
+  "answerIndex": 0,
+  "explanation": "<b>✅ الجواب الصحيح: \\(\\frac52x\\sqrt{x}\\)</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step m\">\\(y=x^{\\frac52}\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(y'=\\frac52x^{\\frac32}=\\frac52x\\sqrt x\\)</div></div><br><b>⚠️ الغلطة الشائعة:</b> تنسى تضرب بمشتق اللي جوّا الجذر.",
+  "ref": {
+   "url": "chapters/chapter-9-lesson.html#root",
+   "page": 166,
+   "label": "مشتق التابع الأصم"
+  }
  }
 ];

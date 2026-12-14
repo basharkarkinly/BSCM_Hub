@@ -902,5 +902,62 @@ const CH4_POOL = [
    "url": "chapters/chapter-4-lesson.html#gprob", "page": 78,
    "label": "مسائل على المتتالية الهندسية"
   }
+ },
+ {
+  "origin": "bank",
+  "type": "mcq",
+  "question": "متتالية هندسية حدها التالت 18 وحدها السادس 486، حدها الأول (نمط امتحاني متكرر):",
+  "options": [
+   "\\(2\\)",
+   "\\(6\\)",
+   "\\(3\\)",
+   "\\(9\\)",
+   "غير ذلك"
+  ],
+  "answerIndex": 0,
+  "explanation": "<b>✅ الجواب الصحيح: \\(2\\)</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step m\">\\(a_1r^2=18\\qquad a_1r^5=486\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(r^3=27\\Rightarrow r=3\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(9a_1=18\\Rightarrow a_1=2\\)</div></div>",
+  "ref": {
+   "url": "chapters/chapter-4-lesson.html#geo",
+   "page": 71,
+   "label": "المتتالية الهندسية: أنواعها والحد النوني"
+  }
+ },
+ {
+  "origin": "bank",
+  "type": "mcq",
+  "question": "تلات حدود متتالية من متتالية حسابية مجموعها 63، حدها الأوسط (نمط امتحاني متكرر):",
+  "options": [
+   "\\(21\\)",
+   "\\(31.5\\)",
+   "\\(63\\)",
+   "\\(7\\)",
+   "غير ذلك"
+  ],
+  "answerIndex": 0,
+  "explanation": "<b>✅ الجواب الصحيح: \\(21\\)</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step m\">\\((a-r)+a+(a+r)=63\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(3a=63\\Rightarrow a=21\\)</div></div><br><b>⚠️ الغلطة الشائعة:</b> تقسم على 2 بدل 3، أو تفكر إنو ناقصك الأساس.",
+  "ref": {
+   "url": "chapters/chapter-4-lesson.html#arith",
+   "page": 65,
+   "label": "المتتالية الحسابية: الحد العام وخواصها"
+  }
+ },
+ {
+  "origin": "bank",
+  "type": "mcq",
+  "question": "متتالية حسابية متزايدة: مجموع حديها التالت والسادس يزيد عن حدها التامن بـ 9، وحدها العاشر يزيد عن حدها السادس بـ 16. حدها الثاني عشر (نمط امتحاني متكرر):",
+  "options": [
+   "\\(53\\)",
+   "\\(49\\)",
+   "\\(57\\)",
+   "\\(45\\)",
+   "غير ذلك"
+  ],
+  "answerIndex": 0,
+  "explanation": "<b>✅ الجواب الصحيح: \\(53\\)</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step m\">\\(a_{10}-a_6=4r=16\\Rightarrow r=4\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\((a+2r)+(a+5r)-(a+7r)=a=9\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(a_{12}=9+11\\times4=53\\)</div></div>",
+  "ref": {
+   "url": "chapters/chapter-4-lesson.html#aprob",
+   "page": 81,
+   "label": "مسائل على المتتالية الحسابية"
+  }
  }
 ];

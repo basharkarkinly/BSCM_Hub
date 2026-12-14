@@ -775,5 +775,62 @@ const CH7_POOL = [
    "url": "chapters/chapter-7-lesson.html#consist", "page": 128,
    "label": "توافق الجملة"
   }
+ },
+ {
+  "origin": "bank",
+  "type": "mcq",
+  "question": "لدينا الجملة \\(x+2y-z=1,\\ 2x-y+z=3,\\ 3x+y+2z=8\\). محدد مصفوفة الأمثال (نمط امتحاني متكرر):",
+  "options": [
+   "\\(10\\)",
+   "\\(-10\\)",
+   "\\(-14\\)",
+   "\\(6\\)",
+   "غير ذلك"
+  ],
+  "answerIndex": 1,
+  "explanation": "<b>✅ الجواب الصحيح: \\(-10\\)</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step m\">\\(1(-2-1)-2(4-3)+(-1)(2+3)\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(=-3-2-5=-10\\)</div></div>",
+  "ref": {
+   "url": "chapters/chapter-7-lesson.html#sys",
+   "page": 118,
+   "label": "حل جملة معادلات خطية بمقلوب مصفوفة الأمثال"
+  }
+ },
+ {
+  "origin": "bank",
+  "type": "mcq",
+  "question": "بنفس الجملة \\(x+2y-z=1,\\ 2x-y+z=3,\\ 3x+y+2z=8\\): المرافق \\(C_{21}\\) بمصفوفة الأمثال (نمط امتحاني متكرر):",
+  "options": [
+   "\\(5\\)",
+   "\\(-3\\)",
+   "\\(-5\\)",
+   "\\(3\\)",
+   "غير ذلك"
+  ],
+  "answerIndex": 2,
+  "explanation": "<b>✅ الجواب الصحيح: \\(-5\\)</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step m\">\\(M_{21}=\\begin{vmatrix}2&-1\\\\1&2\\end{vmatrix}=5\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step\"><span class=\"sol-lbl\">الإشارة</span><div class=\"m\">\\((-1)^{2+1}=-\\)</div></div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(C_{21}=-5\\)</div></div><br><b>⚠️ الغلطة الشائعة:</b> تنسى إشارة المرافق (−) بالمواقع الفردية.",
+  "ref": {
+   "url": "chapters/chapter-7-lesson.html#inv3",
+   "page": 114,
+   "label": "مقلوب مصفوفة من المرتبة الثالثة (المصغرات والمرافقات والمساعدة)"
+  }
+ },
+ {
+  "origin": "bank",
+  "type": "mcq",
+  "question": "بنفس الجملة \\(x+2y-z=1,\\ 2x-y+z=3,\\ 3x+y+2z=8\\): قيمة \\(x\\) (نمط امتحاني متكرر):",
+  "options": [
+   "\\(-1\\)",
+   "\\(2\\)",
+   "\\(1\\)",
+   "\\(10\\)",
+   "غير ذلك"
+  ],
+  "answerIndex": 2,
+  "explanation": "<b>✅ الجواب الصحيح: \\(1\\)</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step m\">\\(\\Delta_x=\\begin{vmatrix}1&2&-1\\\\3&-1&1\\\\8&1&2\\end{vmatrix}=-10\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(x=\\frac{\\Delta_x}{\\Delta}=\\frac{-10}{-10}=1\\)</div></div>",
+  "ref": {
+   "url": "chapters/chapter-7-lesson.html#sys",
+   "page": 118,
+   "label": "حل جملة معادلات خطية بمقلوب مصفوفة الأمثال"
+  }
  }
 ];

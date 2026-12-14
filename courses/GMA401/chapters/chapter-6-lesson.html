@@ -20,7 +20,7 @@
 <link rel="apple-touch-icon" href="../../../assets/img/favicon.png">
 <style>.guard{visibility:hidden}</style>
 <link rel="stylesheet" href="../assets/style.css?v=20261214fc">
-<link rel="stylesheet" href="../assets/extras.css?v=20261212b">
+<link rel="stylesheet" href="../assets/extras.css?v=20261214m">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
 </head>
 <body class="guard">
@@ -53,6 +53,8 @@
           <li>تحسب معين من المرتبة التالتة بالنشر وبساروس، ومن المرتبة \(n\) بالنشر</li>
         </ul>
       </div>
+
+      <div class="block" id="top-ideas"><h2><span class="idx">🎯</span> أهم أفكار الفصل للامتحان</h2><p>مرتّبة حسب قديش بتجي بأسئلة الدورات والنماذج. اكبس عالفكرة لتروح عليها دغري:</p><div class="tbl-wrap"><table class="cmp top-ideas"><tr><th>قديش بتجي</th><th>الفكرة</th></tr><tr><td><span class="t-fire">🔥🔥🔥</span><span class="t-freq">كتير كتير</span></td><td><a href="#bezout">معين المرتبة التالتة بالنشر (المصغّر والمرافق)</a></td></tr><tr><td><span class="t-fire">🔥🔥</span><span class="t-freq">كتير</span></td><td><a href="#det2">معين المرتبة التانية</a></td></tr><tr><td><span class="t-fire">🔥🔥</span><span class="t-freq">كتير</span></td><td><a href="#sarrus">طريقة ساروس</a></td></tr><tr><td><span class="t-fire">🔥</span><span class="t-freq">أحياناً</span></td><td><a href="#props">خواص المعينات</a></td></tr><tr><td><span class="t-fire">📦</span><span class="t-freq">قليل</span></td><td><a href="#detn">المعين من المرتبة n</a></td></tr><tr><td><span class="t-fire">🧩</span><span class="t-freq">بالآخر</span></td><td><a href="#mega">مثال شامل بيجمع أفكار الفصل بمسألة وحدة</a></td></tr></table></div></div>
 
       <div class="block" id="det2">
         <h2><span class="idx">1</span> المعين من المرتبة الثانية</h2>
@@ -189,6 +191,7 @@
       </div>
 
       <div id="case-study-mount"></div>
+      <div id="mega" style="margin-top:18px;"></div>
 
       <div class="block" id="flash">
         <h2><span class="idx">🗂️</span> بطاقات فلاش — اضغط على البطاقة لتقلبها</h2>
@@ -228,7 +231,7 @@
 <script src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"></script>
 <script src="../assets/math.js"></script>
-<script src="../assets/extras.js"></script>
+<script src="../assets/extras.js?v=20261214m"></script>
 <script src="../assets/data/ch6-flashcards.js"></script>
 <script>
 renderSortGame("activity-sort", {
@@ -267,6 +270,88 @@ renderMathProblem("case-study-mount", {
   finish: "<p>نفس هالجملة رح نكمّل فيها بالفصل 7: المرافقات، المقلوب، والحل \\(x=1,\\ y=-1,\\ z=-1\\).</p>"
 });
 
+/*MEGA*/
+renderMathProblem("mega", {
+ "title": "مثال شامل: معين وحدة وكل خواصها",
+ "scenario": "\\(A=\\begin{bmatrix}2&1&-1\\\\0&3&2\\\\1&-2&4\\end{bmatrix}\\)",
+ "steps": [
+  {
+   "type": "num",
+   "q": "المصغّر \\(M_{11}\\) (احذف السطر 1 والعمود 1) =",
+   "answer": 16,
+   "hint": "\\(\\begin{vmatrix}3&2\\\\-2&4\\end{vmatrix}\\)",
+   "explain": "\\(3\\times4-2\\times(-2)=16\\)",
+   "result": {
+    "label": "\\(M_{11}\\)",
+    "value": "\\(16\\)"
+   },
+   "shown": "16"
+  },
+  {
+   "type": "num",
+   "q": "المرافق \\(C_{31}\\) =",
+   "answer": 5,
+   "hint": "الإشارة \\((-1)^{3+1}=+\\)",
+   "explain": "\\(+\\begin{vmatrix}1&-1\\\\3&2\\end{vmatrix}=2+3=5\\)",
+   "result": {
+    "label": "\\(C_{31}\\)",
+    "value": "\\(5\\)"
+   },
+   "shown": "5"
+  },
+  {
+   "type": "num",
+   "q": "\\(|A|\\) بالنشر وفق العمود الأول =",
+   "answer": 37,
+   "hint": "\\(a_{11}C_{11}+a_{21}C_{21}+a_{31}C_{31}\\) والعنصر 0 بيوفّر شغل.",
+   "explain": "\\(2\\times16+0+1\\times5=37\\)",
+   "result": {
+    "label": "\\(|A|\\)",
+    "value": "\\(37\\)"
+   },
+   "shown": "37"
+  },
+  {
+   "type": "num",
+   "q": "\\(|A^T|\\) =",
+   "answer": 37,
+   "hint": "المنقول ما بيغيّر المعين.",
+   "explain": "\\(|A^T|=|A|=37\\)",
+   "result": {
+    "label": "\\(|A^T|\\)",
+    "value": "\\(37\\)"
+   },
+   "shown": "37"
+  },
+  {
+   "type": "num",
+   "q": "إذا بدّلنا السطر الأول بالتاني، المعين الجديد =",
+   "answer": -37,
+   "hint": "التبديل بيقلب الإشارة.",
+   "explain": "\\(-37\\)",
+   "result": {
+    "label": "تبديل سطرين",
+    "value": "\\(-37\\)"
+   },
+   "shown": "-37"
+  },
+  {
+   "type": "num",
+   "q": "إذا ضربنا السطر التالت بـ 3، المعين الجديد =",
+   "answer": 111,
+   "hint": "ضرب سطر بعدد بيضرب المعين بنفس العدد.",
+   "explain": "\\(3\\times37=111\\)",
+   "result": {
+    "label": "ضرب سطر",
+    "value": "\\(111\\)"
+   },
+   "shown": "111"
+  }
+ ],
+ "finish": "<p>انشر وفق <b>السطر أو العمود اللي فيه أصفار</b>، وانتبه لإشارة المرافق.</p>",
+ "tag": "🧩 مثال شامل"
+});
+/*ENDMEGA*/
 renderFlashcards("activity-flash", CH6_FLASHCARDS);
 </script>
 </body>

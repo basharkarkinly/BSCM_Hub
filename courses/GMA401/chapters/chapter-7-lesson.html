@@ -20,7 +20,7 @@
 <link rel="apple-touch-icon" href="../../../assets/img/favicon.png">
 <style>.guard{visibility:hidden}</style>
 <link rel="stylesheet" href="../assets/style.css?v=20261214fc">
-<link rel="stylesheet" href="../assets/extras.css?v=20261212b">
+<link rel="stylesheet" href="../assets/extras.css?v=20261214m">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
 </head>
 <body class="guard">
@@ -53,6 +53,8 @@
           <li>تحسب الرتبة وتعرف إذا الجملة متوافقة</li>
         </ul>
       </div>
+
+      <div class="block" id="top-ideas"><h2><span class="idx">🎯</span> أهم أفكار الفصل للامتحان</h2><p>مرتّبة حسب قديش بتجي بأسئلة الدورات والنماذج. اكبس عالفكرة لتروح عليها دغري:</p><div class="tbl-wrap"><table class="cmp top-ideas"><tr><th>قديش بتجي</th><th>الفكرة</th></tr><tr><td><span class="t-fire">🔥🔥🔥</span><span class="t-freq">كتير كتير</span></td><td><a href="#inv3">مقلوب 3×3: المصغرات ← المرافقات ← المساعدة ← المقلوب</a></td></tr><tr><td><span class="t-fire">🔥🔥🔥</span><span class="t-freq">كتير كتير</span></td><td><a href="#sys">حل الجملة بالمقلوب أو بكرامر</a></td></tr><tr><td><span class="t-fire">🔥🔥</span><span class="t-freq">كتير</span></td><td><a href="#inv2">مقلوب 2×2</a></td></tr><tr><td><span class="t-fire">🔥</span><span class="t-freq">أحياناً</span></td><td><a href="#rank">رتبة المصفوفة</a></td></tr><tr><td><span class="t-fire">🔥</span><span class="t-freq">أحياناً</span></td><td><a href="#consist">توافق الجملة</a></td></tr><tr><td><span class="t-fire">📦</span><span class="t-freq">قليل</span></td><td><a href="#invp">خواص المقلوب</a></td></tr><tr><td><span class="t-fire">🧩</span><span class="t-freq">بالآخر</span></td><td><a href="#mega">مثال شامل بيجمع أفكار الفصل بمسألة وحدة</a></td></tr></table></div></div>
 
       <div class="block" id="inv2">
         <h2><span class="idx">1</span> مقلوب مصفوفة من المرتبة الثانية</h2>
@@ -172,10 +174,11 @@
           <tr><td>\(r(A)=r(A|B)=r\lt n\)</td><td>متوافقة، <b>حلول لا نهائية</b> بـ\(n-r\) مجهول اختياري</td></tr>
           <tr><td>\(r(A)\ne r(A|B)\)</td><td><b>مستحيلة الحل</b></td></tr>
         </table>
+        <div class="idea-ex"><b>✍️ مثال:</b> الجملة \(x+y=3,\ 2x+2y=6\): المصفوفة \(\begin{bmatrix}1&1\\2&2\end{bmatrix}\) رتبتها 1، والموسّعة \(\begin{bmatrix}1&1&3\\2&2&6\end{bmatrix}\) رتبتها 1 كمان، وعدد المجاهيل 2. إذن \(r(A)=r(A|B)=1\lt2\) ← <b>حلول لا نهائية</b> بمجهول اختياري واحد. لو كانت \(2x+2y=7\): الموسّعة رتبتها 2 ≠ 1 ← <b>مستحيلة</b>.</div>
       </div>
 
-      <div id="case-study-mount"><div class="idea-ex"><b>✍️ مثال:</b> الجملة \(x+y=3,\ 2x+2y=6\): المصفوفة \(\begin{bmatrix}1&1\\2&2\end{bmatrix}\) رتبتها 1، والموسّعة \(\begin{bmatrix}1&1&3\\2&2&6\end{bmatrix}\) رتبتها 1 كمان، وعدد المجاهيل 2. إذن \(r(A)=r(A|B)=1\lt2\) ← <b>حلول لا نهائية</b> بمجهول اختياري واحد. لو كانت \(2x+2y=7\): الموسّعة رتبتها 2 ≠ 1 ← <b>مستحيلة</b>.</div>
-</div>
+      <div id="case-study-mount"></div>
+      <div id="mega" style="margin-top:18px;"></div>
 
       <div class="block" id="flash">
         <h2><span class="idx">🗂️</span> بطاقات فلاش — اضغط على البطاقة لتقلبها</h2>
@@ -215,7 +218,7 @@
 <script src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"></script>
 <script src="../assets/math.js"></script>
-<script src="../assets/extras.js"></script>
+<script src="../assets/extras.js?v=20261214m"></script>
 <script src="../assets/data/ch7-flashcards.js"></script>
 <script>
 renderSortGame("activity-sort", {
@@ -254,6 +257,105 @@ renderMathProblem("case-study-mount", {
   finish: "<p>بالنموذج الحقيقي ما كان \\(\\frac{39}{12}\\) بين الخيارات، فالجواب كان <b>«غير ذلك»</b>.</p>"
 });
 
+/*MEGA*/
+renderMathProblem("mega", {
+ "title": "مثال شامل: جملة وحدة من المحدد لكرامر",
+ "scenario": "الجملة: \\(2x+y-z=3\\)، \\(x-y+2z=1\\)، \\(x+2y+z=6\\). مصفوفة الأمثال \\(A=\\begin{bmatrix}2&1&-1\\\\1&-1&2\\\\1&2&1\\end{bmatrix}\\). هيك سؤال بيجي بالامتحان مقسوم لكذا سؤال ورا بعض.",
+ "steps": [
+  {
+   "type": "num",
+   "q": "محدد مصفوفة الأمثال \\(|A|\\) =",
+   "answer": -12,
+   "hint": "انشر وفق السطر الأول.",
+   "explain": "\\(2(-1-4)-1(1-2)+(-1)(2+1)=-10+1-3=-12\\)",
+   "result": {
+    "label": "\\(|A|\\)",
+    "value": "\\(-12\\)"
+   },
+   "shown": "-12"
+  },
+  {
+   "type": "num",
+   "q": "المصغّر \\(M_{23}\\) (احذف السطر 2 والعمود 3) =",
+   "answer": 3,
+   "hint": "\\(\\begin{vmatrix}2&1\\\\1&2\\end{vmatrix}\\)",
+   "explain": "\\(4-1=3\\)",
+   "result": {
+    "label": "\\(M_{23}\\)",
+    "value": "\\(3\\)"
+   },
+   "shown": "3"
+  },
+  {
+   "type": "num",
+   "q": "المرافق \\(C_{23}\\) =",
+   "answer": -3,
+   "hint": "الإشارة \\((-1)^{2+3}=-\\)",
+   "explain": "\\(-3\\)",
+   "result": {
+    "label": "\\(C_{23}\\)",
+    "value": "\\(-3\\)"
+   },
+   "shown": "-3"
+  },
+  {
+   "type": "num",
+   "q": "عنصر المصفوفة المساعدة بالسطر 3 والعمود 2 =",
+   "answer": -3,
+   "hint": "المساعدة = منقول المرافقات ← عنصر (3،2) هو \\(C_{23}\\).",
+   "explain": "\\(\\text{adj}_{32}=C_{23}=-3\\)",
+   "result": {
+    "label": "المساعدة",
+    "value": "\\(-3\\)"
+   },
+   "shown": "-3"
+  },
+  {
+   "type": "num",
+   "q": "عنصر المقلوب بالسطر 3 والعمود 2 =",
+   "answer": 0.25,
+   "hint": "\\(A^{-1}=\\frac{1}{|A|}\\,\\text{adj}A\\)",
+   "explain": "\\(\\frac{-3}{-12}=\\frac14\\)",
+   "result": {
+    "label": "المقلوب",
+    "value": "\\(\\frac14\\)"
+   },
+   "shown": "1/4"
+  },
+  {
+   "type": "num",
+   "q": "قيمة \\(x\\) بكرامر (\\(\\Delta_x=-12\\)) =",
+   "answer": 1,
+   "hint": "\\(x=\\frac{\\Delta_x}{\\Delta}\\)، و \\(\\Delta_x\\) منبدّل فيه عمود \\(x\\) بالحدود المطلقة.",
+   "explain": "\\(\\Delta_x=\\begin{vmatrix}3&1&-1\\\\1&-1&2\\\\6&2&1\\end{vmatrix}=-12\\) ← \\(x=\\frac{-12}{-12}=1\\)",
+   "result": {
+    "label": "\\(x\\)",
+    "value": "\\(1\\)"
+   },
+   "shown": "1"
+  },
+  {
+   "type": "choice",
+   "q": "الحل الكامل \\((x,y,z)\\):",
+   "options": [
+    "\\((1,1,2)\\)",
+    "\\((2,1,1)\\)",
+    "\\((1,2,1)\\)",
+    "\\((-1,2,1)\\)"
+   ],
+   "answer": 2,
+   "hint": "عوّض كل خيار بالمعادلات التلاتة.",
+   "explain": "\\(2+2-1=3\\)، \\(1-2+2=1\\)، \\(1+4+1=6\\ \\checkmark\\)",
+   "result": {
+    "label": "الحل",
+    "value": "\\((1,2,1)\\)"
+   }
+  }
+ ],
+ "finish": "<p>الترتيب يلي لازم تحفظه: <b>المحدد ← المصغرات ← المرافقات (بالإشارة) ← المساعدة (منقول) ← المقلوب (÷ المحدد) ← الحل</b>.</p>",
+ "tag": "🧩 مثال شامل"
+});
+/*ENDMEGA*/
 renderFlashcards("activity-flash", CH7_FLASHCARDS);
 </script>
 </body>

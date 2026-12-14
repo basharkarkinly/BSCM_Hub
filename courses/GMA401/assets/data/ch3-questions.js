@@ -1235,5 +1235,138 @@ const CH3_POOL = [
    "url": "chapters/chapter-3-lesson.html#logq",
    "label": "المعادلات اللوغاريتمية"
   }
+ },
+ {
+  "origin": "bank",
+  "type": "mcq",
+  "question": "مجموعة حلول المعادلة \\(|3x-2|=|x+6|\\) هي (نمط امتحاني متكرر):",
+  "options": [
+   "\\(\\{4,\\ -1\\}\\)",
+   "\\(\\{-4,\\ 1\\}\\)",
+   "\\(\\{4,\\ 1\\}\\)",
+   "\\(\\{2,\\ -1\\}\\)",
+   "غير ذلك"
+  ],
+  "answerIndex": 0,
+  "explanation": "<b>✅ الجواب الصحيح: \\(\\{4,\\ -1\\}\\)</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step\"><span class=\"sol-lbl\">الحالة الأولى</span><div class=\"m\">\\(3x-2=x+6\\Rightarrow 2x=8\\Rightarrow x=4\\)</div></div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step\"><span class=\"sol-lbl\">الحالة التانية</span><div class=\"m\">\\(3x-2=-x-6\\Rightarrow 4x=-4\\Rightarrow x=-1\\)</div></div></div><br><b>⚠️ الغلطة الشائعة:</b> تنسى الحالة التانية (واحد عكس التاني).",
+  "ref": {
+   "url": "chapters/chapter-3-lesson.html#absq",
+   "page": 58,
+   "label": "معادلات القيمة المطلقة"
+  }
+ },
+ {
+  "origin": "bank",
+  "type": "mcq",
+  "question": "مجموعة حلول المعادلة \\(|5x+1|=|2x-8|\\) هي (نمط امتحاني متكرر):",
+  "options": [
+   "\\(\\{3,\\ -1\\}\\)",
+   "\\(\\{-3,\\ 1\\}\\)",
+   "\\(\\{-3,\\ -1\\}\\)",
+   "\\(\\{3,\\ 1\\}\\)",
+   "غير ذلك"
+  ],
+  "answerIndex": 1,
+  "explanation": "<b>✅ الجواب الصحيح: \\(\\{-3,\\ 1\\}\\)</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step\"><span class=\"sol-lbl\">الحالة الأولى</span><div class=\"m\">\\(5x+1=2x-8\\Rightarrow 3x=-9\\Rightarrow x=-3\\)</div></div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step\"><span class=\"sol-lbl\">الحالة التانية</span><div class=\"m\">\\(5x+1=-2x+8\\Rightarrow 7x=7\\Rightarrow x=1\\)</div></div></div>",
+  "ref": {
+   "url": "chapters/chapter-3-lesson.html#absq",
+   "page": 58,
+   "label": "معادلات القيمة المطلقة"
+  }
+ },
+ {
+  "origin": "bank",
+  "type": "mcq",
+  "question": "حل المعادلة \\(\\dfrac{3^{2x+1}}{9^{3x-2}}=1\\) هو (نمط امتحاني متكرر):",
+  "options": [
+   "\\(x=\\frac54\\)",
+   "\\(x=\\frac34\\)",
+   "\\(x=-\\frac54\\)",
+   "\\(x=\\frac38\\)",
+   "غير ذلك"
+  ],
+  "answerIndex": 0,
+  "explanation": "<b>✅ الجواب الصحيح: \\(x=\\frac54\\)</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step m\">\\(3^{2x+1}=9^{3x-2}=3^{6x-4}\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(2x+1=6x-4\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(4x=5\\Rightarrow x=\\frac54\\)</div></div><br><b>⚠️ الغلطة الشائعة:</b> تساوي الأسس قبل ما توحّد الأساس (9 = 3²).",
+  "ref": {
+   "url": "chapters/chapter-3-lesson.html#expq",
+   "page": 56,
+   "label": "المعادلات الأسية"
+  }
+ },
+ {
+  "origin": "bank",
+  "type": "mcq",
+  "question": "حلول المعادلة \\(\\dfrac{e^{-7x+12}}{e^{-x^2}}=1\\) هي (نمط امتحاني متكرر):",
+  "options": [
+   "\\(\\{-3,\\ -4\\}\\)",
+   "\\(\\{3,\\ 4\\}\\)",
+   "\\(\\{2,\\ 6\\}\\)",
+   "\\(\\{-2,\\ 6\\}\\)",
+   "غير ذلك"
+  ],
+  "answerIndex": 1,
+  "explanation": "<b>✅ الجواب الصحيح: \\(\\{3,\\ 4\\}\\)</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step m\">\\(-7x+12=-x^2\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(x^2-7x+12=0\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\((x-3)(x-4)=0\\)</div></div>",
+  "ref": {
+   "url": "chapters/chapter-3-lesson.html#expq",
+   "page": 56,
+   "label": "المعادلات الأسية"
+  }
+ },
+ {
+  "origin": "bank",
+  "type": "mcq",
+  "question": "مجموعة حلول المعادلة \\(4\\log\\sqrt{x}=\\log(-3x+10)\\) هي (نمط امتحاني متكرر):",
+  "options": [
+   "\\(\\{2,\\ -5\\}\\)",
+   "\\(\\{-2,\\ 5\\}\\)",
+   "\\(\\{2,\\ 5\\}\\)",
+   "\\(\\{-2,\\ -5\\}\\)",
+   "غير ذلك"
+  ],
+  "answerIndex": 4,
+  "explanation": "<b>✅ الجواب الصحيح: غير ذلك</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step m\">\\(\\log x^2=\\log(-3x+10)\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(x^2+3x-10=0\\Rightarrow(x-2)(x+5)=0\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step\"><span class=\"sol-lbl\">الشرط \\(x\\gt0\\)</span><div class=\"m\">\\(x=-5\\ \\times\\qquad x=2\\ \\checkmark\\)</div></div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">الجواب \\(\\{2\\}\\) بس، وما في خيار هيك ← غير ذلك</div></div><br><b>⚠️ الغلطة الشائعة:</b> تختار الزوج \\(\\{2,-5\\}\\) وتنسى ترفض السالب.",
+  "ref": {
+   "url": "chapters/chapter-3-lesson.html#logq",
+   "page": 59,
+   "label": "المعادلات اللوغاريتمية"
+  }
+ },
+ {
+  "origin": "bank",
+  "type": "mcq",
+  "question": "مجموعة حلول المعادلة \\(6\\log\\sqrt{x}=\\log(4x^2-x-6)\\) هي (نمط امتحاني متكرر):",
+  "options": [
+   "\\(\\{-1,\\ 2,\\ 3\\}\\)",
+   "\\(\\{2,\\ 3\\}\\)",
+   "\\(\\{1,\\ 2,\\ 3\\}\\)",
+   "\\(\\{3\\}\\)",
+   "غير ذلك"
+  ],
+  "answerIndex": 1,
+  "explanation": "<b>✅ الجواب الصحيح: \\(\\{2,\\ 3\\}\\)</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step m\">\\(6\\log\\sqrt x=3\\log x=\\log x^3\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(x^3-4x^2+x+6=0\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\((x+1)(x-2)(x-3)=0\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step\"><span class=\"sol-lbl\">الشرط \\(x\\gt0\\)</span><div class=\"m\">\\(-1\\) مرفوض، و 2 و 3 بيحققوا \\(4x^2-x-6\\gt0\\)</div></div></div><br><b>⚠️ الغلطة الشائعة:</b> تاخد جذور التكعيبية التلاتة بدون ما ترجع للشرط.",
+  "ref": {
+   "url": "chapters/chapter-3-lesson.html#logq",
+   "page": 59,
+   "label": "المعادلات اللوغاريتمية"
+  }
+ },
+ {
+  "origin": "bank",
+  "type": "mcq",
+  "question": "حلول المتراجحة \\(-3x+12\\gt0\\) هي (نمط امتحاني متكرر):",
+  "options": [
+   "\\(]4,\\ +\\infty[\\)",
+   "\\(]-\\infty,\\ 4[\\)",
+   "\\([4,\\ +\\infty[\\)",
+   "\\(]-\\infty,\\ -4[\\)",
+   "غير ذلك"
+  ],
+  "answerIndex": 1,
+  "explanation": "<b>✅ الجواب الصحيح: \\(]-\\infty,\\ 4[\\)</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step m\">\\(-3x\\gt-12\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">منقسم على \\(-3\\) ← بتنقلب الإشارة</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(x\\lt4\\)</div></div><br><b>⚠️ الغلطة الشائعة:</b> ما تقلب الإشارة لما تقسم على عدد سالب.",
+  "ref": {
+   "url": "chapters/chapter-3-lesson.html#deg1",
+   "page": 45,
+   "label": "المتراجحات ذات المجهول الواحد"
+  }
  }
 ];

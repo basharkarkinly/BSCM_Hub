@@ -20,7 +20,7 @@
 <link rel="apple-touch-icon" href="../../../assets/img/favicon.png">
 <style>.guard{visibility:hidden}</style>
 <link rel="stylesheet" href="../assets/style.css?v=20261214fc">
-<link rel="stylesheet" href="../assets/extras.css?v=20261212b">
+<link rel="stylesheet" href="../assets/extras.css?v=20261214m">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
 </head>
 <body class="guard">
@@ -55,6 +55,8 @@
           <li>تحسب لوغاريتمات وتستخدم خواصها</li>
         </ul>
       </div>
+
+      <div class="block" id="top-ideas"><h2><span class="idx">🎯</span> أهم أفكار الفصل للامتحان</h2><p>مرتّبة حسب قديش بتجي بأسئلة الدورات والنماذج. اكبس عالفكرة لتروح عليها دغري:</p><div class="tbl-wrap"><table class="cmp top-ideas"><tr><th>قديش بتجي</th><th>الفكرة</th></tr><tr><td><span class="t-fire">🔥🔥🔥</span><span class="t-freq">كتير كتير</span></td><td><a href="#powers">القوى (الأسس) وقواعدها</a></td></tr><tr><td><span class="t-fire">🔥🔥</span><span class="t-freq">كتير</span></td><td><a href="#intervals">المجالات: المركز ونصف القطر والجوار</a></td></tr><tr><td><span class="t-fire">🔥🔥</span><span class="t-freq">كتير</span></td><td><a href="#abs">القيمة المطلقة وخواصها</a></td></tr><tr><td><span class="t-fire">🔥🔥</span><span class="t-freq">كتير</span></td><td><a href="#roots">الجذور والأسس الكسرية</a></td></tr><tr><td><span class="t-fire">🔥🔥</span><span class="t-freq">كتير</span></td><td><a href="#logs">اللوغاريتمات وخواصها (log 1 = 0، ‏log 0 مو معرّف)</a></td></tr><tr><td><span class="t-fire">🔥</span><span class="t-freq">أحياناً</span></td><td><a href="#sets">مجموعات الأعداد</a></td></tr><tr><td><span class="t-fire">📦</span><span class="t-freq">قليل</span></td><td><a href="#symbols">الرموز والأحرف الرياضية</a></td></tr><tr><td><span class="t-fire">🧩</span><span class="t-freq">بالآخر</span></td><td><a href="#mega">مثال شامل بيجمع أفكار الفصل بمسألة وحدة</a></td></tr></table></div></div>
 
       <div class="block" id="symbols">
         <h2><span class="idx">1</span> الرموز والأحرف الرياضية</h2>
@@ -280,6 +282,7 @@
       </div>
 
       <div id="case-study-mount"></div>
+      <div id="mega" style="margin-top:18px;"></div>
 
       <div class="block" id="flash">
         <h2><span class="idx">🗂️</span> بطاقات فلاش — اضغط على البطاقة لتقلبها</h2>
@@ -319,7 +322,7 @@
 <script src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"></script>
 <script src="../assets/math.js"></script>
-<script src="../assets/extras.js"></script>
+<script src="../assets/extras.js?v=20261214m"></script>
 <script src="../assets/data/ch1-flashcards.js"></script>
 <script>
 renderSortGame("activity-sort", {
@@ -361,6 +364,98 @@ renderMathProblem("case-study-mount", {
   finish: "<p>ممكن كمان تجمعهم بلوغاريتم واحد: \\(A=\\log_2\\frac{32\\sqrt8}{4}=\\log_2(8\\sqrt8)=\\log_2 2^{9/2}=\\frac92\\). نفس الجواب ✅</p>"
 });
 
+/*MEGA*/
+renderMathProblem("mega", {
+ "title": "مثال شامل: مجال وأسس ولوغاريتم",
+ "scenario": "عنا المجال \\(]-1,\\ 7[\\) والعدد \\(8\\). رح نمرق على أفكار الفصل كلها بنفس المعطيات.",
+ "steps": [
+  {
+   "type": "num",
+   "q": "مركز المجال \\(]-1,7[\\):",
+   "answer": 3,
+   "hint": "\\(\\alpha=\\frac{a+b}{2}\\)",
+   "explain": "\\(\\alpha=\\frac{-1+7}{2}=3\\)",
+   "result": {
+    "label": "المركز",
+    "value": "\\(3\\)"
+   },
+   "shown": "3"
+  },
+  {
+   "type": "num",
+   "q": "نصف قطر المجال:",
+   "answer": 4,
+   "hint": "\\(\\varepsilon=b-\\alpha\\)",
+   "explain": "\\(\\varepsilon=7-3=4\\)",
+   "result": {
+    "label": "نصف القطر",
+    "value": "\\(4\\)"
+   },
+   "shown": "4"
+  },
+  {
+   "type": "choice",
+   "q": "نفس المجال بالقيمة المطلقة:",
+   "options": [
+    "\\(|x+3|\\lt4\\)",
+    "\\(|x-3|\\lt4\\)",
+    "\\(|x-4|\\lt3\\)",
+    "\\(|x-3|\\gt4\\)"
+   ],
+   "answer": 1,
+   "hint": "\\(|x-\\alpha|\\lt\\varepsilon\\)",
+   "explain": "\\(|x-3|\\lt4\\iff -4\\lt x-3\\lt4\\iff -1\\lt x\\lt7\\)",
+   "result": {
+    "label": "بالقيمة المطلقة",
+    "value": "\\(|x-3|\\lt4\\)"
+   }
+  },
+  {
+   "type": "num",
+   "q": "قيمة \\(8^{\\frac23}\\):",
+   "answer": 4,
+   "hint": "المقام جذر والبسط أس.",
+   "explain": "\\(8^{\\frac23}=(\\sqrt[3]8)^2=2^2=4\\)",
+   "result": {
+    "label": "القوة الكسرية",
+    "value": "\\(4\\)"
+   },
+   "shown": "4"
+  },
+  {
+   "type": "num",
+   "q": "قيمة \\(\\log_2 8+\\log_2\\frac12\\):",
+   "answer": 2,
+   "hint": "\\(8=2^3\\) و \\(\\frac12=2^{-1}\\)",
+   "explain": "\\(3+(-1)=2\\)",
+   "result": {
+    "label": "اللوغاريتم",
+    "value": "\\(2\\)"
+   },
+   "shown": "2"
+  },
+  {
+   "type": "choice",
+   "q": "قيمة \\(\\log_2 0\\):",
+   "options": [
+    "0",
+    "1",
+    "\\(-1\\)",
+    "مو معرّف"
+   ],
+   "answer": 3,
+   "hint": "اللوغاريتم بس للأعداد الموجبة.",
+   "explain": "ما في قوة لـ 2 بتعطي صفر ← \\(\\log 0\\) مو معرّف",
+   "result": {
+    "label": "log 0",
+    "value": "مو معرّف"
+   }
+  }
+ ],
+ "finish": "<p>بنفس المعطيات مرقنا على: <b>المركز ونصف القطر، القيمة المطلقة، القوى الكسرية، واللوغاريتم</b>.</p>",
+ "tag": "🧩 مثال شامل"
+});
+/*ENDMEGA*/
 renderFlashcards("activity-flash", CH1_FLASHCARDS);
 </script>
 </body>

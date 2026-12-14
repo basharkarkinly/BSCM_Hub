@@ -831,5 +831,62 @@ const CH2_POOL = [
    "url": "chapters/chapter-2-lesson.html#multi", "page": 34,
    "label": "المعادلات المتعددة المجهول"
   }
+ },
+ {
+  "origin": "bank",
+  "type": "mcq",
+  "question": "الحلول الحقيقية للمعادلة \\(x^3-x^2+2x-8=0\\) هي (نمط امتحاني متكرر):",
+  "options": [
+   "\\(\\{2\\}\\)",
+   "\\(\\{2,-1,4\\}\\)",
+   "\\(\\{-2\\}\\)",
+   "\\(\\{1,2,4\\}\\)",
+   "غير ذلك"
+  ],
+  "answerIndex": 0,
+  "explanation": "<b>✅ الجواب الصحيح: \\(\\{2\\}\\)</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step m\">\\(x=2:\\ 8-4+4-8=0\\ \\checkmark\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\((x-2)(x^2+x+4)=0\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step\"><span class=\"sol-lbl\">مميز التربيعية</span><div class=\"m\">\\(\\Delta=1-16=-15\\lt0\\)</div></div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">التربيعية ما إلها حلول حقيقية ← حل وحيد</div></div><br><b>⚠️ الغلطة الشائعة:</b> تكتب تلات جذور تلقائياً. إذا المميز سالب في جذر حقيقي واحد بس.",
+  "ref": {
+   "url": "chapters/chapter-2-lesson.html#degn",
+   "page": 32,
+   "label": "المعادلة من الدرجة n (بيزوت والجذور الكسرية)"
+  }
+ },
+ {
+  "origin": "bank",
+  "type": "mcq",
+  "question": "مجموعة حلول المعادلة \\(x^3+2x^2-5x-6=0\\) هي (نمط امتحاني متكرر):",
+  "options": [
+   "\\(\\{1,-2,3\\}\\)",
+   "\\(\\{-1,2,-3\\}\\)",
+   "\\(\\{-1,-2,3\\}\\)",
+   "\\(\\{1,2,3\\}\\)",
+   "غير ذلك"
+  ],
+  "answerIndex": 1,
+  "explanation": "<b>✅ الجواب الصحيح: \\(\\{-1,2,-3\\}\\)</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step m\">\\(x=-1:\\ -1+2+5-6=0\\ \\checkmark\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\((x+1)(x^2+x-6)=0\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\((x+1)(x-2)(x+3)=0\\)</div></div><br><b>⚠️ الغلطة الشائعة:</b> تقلب الإشارات: الجذر \\(-1\\) يعني العامل \\((x+1)\\).",
+  "ref": {
+   "url": "chapters/chapter-2-lesson.html#degn",
+   "page": 32,
+   "label": "المعادلة من الدرجة n (بيزوت والجذور الكسرية)"
+  }
+ },
+ {
+  "origin": "bank",
+  "type": "mcq",
+  "question": "مميز المعادلة \\(x^2-5x=14\\) هو (نمط امتحاني متكرر):",
+  "options": [
+   "\\(\\Delta=81\\)",
+   "\\(\\Delta=-31\\)",
+   "\\(\\Delta=9\\)",
+   "\\(\\Delta=31\\)",
+   "غير ذلك"
+  ],
+  "answerIndex": 0,
+  "explanation": "<b>✅ الجواب الصحيح: \\(\\Delta=81\\)</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step m\">\\(x^2-5x-14=0\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step m\">\\(\\Delta=(-5)^2-4(1)(-14)=25+56=81\\)</div></div><br><b>⚠️ الغلطة الشائعة:</b> تحسب المميز قبل ما تنقل الـ 14 للطرف التاني.",
+  "ref": {
+   "url": "chapters/chapter-2-lesson.html#deg2",
+   "page": 30,
+   "label": "المعادلة من الدرجة الثانية"
+  }
  }
 ];

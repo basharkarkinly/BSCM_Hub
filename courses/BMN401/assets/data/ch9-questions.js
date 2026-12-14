@@ -455,5 +455,113 @@ const CH9_POOL = [
    "url": "chapters/chapter-9-lesson.html#control-steps", "page": 196,
    "label": "مقارنة النتائج"
   }
+ },
+ {
+  "origin": "bank",
+  "type": "tf",
+  "question": "الرقابة وسيلة وغاية بنفس الوقت. (نمط امتحاني متكرر)",
+  "answer": false,
+  "explanation": "غلط. الرقابة <b>وسيلة وليست غاية</b> لتحسين أداء المنظمة (ص192).",
+  "ref": {
+   "url": "chapters/chapter-9-lesson.html#control-definition-goals",
+   "page": 192,
+   "label": "تعريف الرقابة"
+  }
+ },
+ {
+  "origin": "bank",
+  "type": "tf",
+  "question": "العملية الرقابية فيها تلات مراحل متسلسلة بتبلش بقياس الأداء الفعلي وبتنتهي بالإجراء التصحيحي. (نمط امتحاني متكرر)",
+  "answer": false,
+  "explanation": "غلط. فيها <b>أربع</b> مراحل، وبتبلش <b>بتحديد المعايير</b> (ص194–196).",
+  "ref": {
+   "url": "chapters/chapter-9-lesson.html#control-steps",
+   "page": 196,
+   "label": "خطوات العملية الرقابية"
+  }
+ },
+ {
+  "origin": "bank",
+  "type": "mcq",
+  "question": "معيار بيحدد مواصفات العمل المطلوب من الفرد وجودتو مقارنة مع مثيلو عند المنافسين: (نمط امتحاني متكرر)",
+  "options": [
+   "معيار كمي",
+   "معيار نوعي",
+   "معيار زمني",
+   "معيار تكلفة"
+  ],
+  "answerIndex": 1,
+  "explanation": "<b>النوعي</b>. الكمي بيحدد كمية العمل بمدة (ص195).",
+  "ref": {
+   "url": "chapters/chapter-9-lesson.html#control-steps",
+   "page": 195,
+   "label": "أنواع المعايير"
+  }
+ },
+ {
+  "origin": "bank",
+  "type": "mcq",
+  "question": "رقابة بتركز على المدخلات وبتحاول تتجنب الانحراف قبل ما يصير: (نمط امتحاني متكرر)",
+  "options": [
+   "الرقابة المتزامنة مع التنفيذ",
+   "الرقابة بعد التنفيذ (Feedback)",
+   "الرقابة قبل التنفيذ (Feed Forward)",
+   "الرقابة المالية"
+  ],
+  "answerIndex": 2,
+  "explanation": "<b>قبل التنفيذ</b> وقائية على المدخلات؛ المتزامنة على العمليات؛ وبعد التنفيذ على المخرجات (ص198–199).",
+  "ref": {
+   "url": "chapters/chapter-9-lesson.html#control-types-tools",
+   "page": 198,
+   "label": "أنواع الرقابة"
+  }
+ },
+ {
+  "origin": "bank",
+  "type": "mcq",
+  "question": "رقابة بتهتم بكيفية إنجاز عناصر الهيكل التنظيمي لوظائفها، متل تدقيق نسب الإنفاق الإداري: (نمط امتحاني متكرر)",
+  "options": [
+   "الرقابة الهيكلية",
+   "الرقابة على العمليات",
+   "الرقابة المالية",
+   "الرقابة الاستراتيجية"
+  ],
+  "answerIndex": 0,
+  "explanation": "<b>الهيكلية</b> (ص198).",
+  "ref": {
+   "url": "chapters/chapter-9-lesson.html#control-types-tools",
+   "page": 198,
+   "label": "أنواع الرقابة"
+  }
+ },
+ {
+  "origin": "bank",
+  "type": "mcq",
+  "question": "الوسيلة الأكثر رسمية للحصول على معلومات عن الأداء الفعلي للأفراد: (نمط امتحاني متكرر)",
+  "options": [
+   "التقارير الإدارية",
+   "الشكاوى",
+   "المتابعة",
+   "الإشراف الإداري"
+  ],
+  "answerIndex": 0,
+  "explanation": "<b>التقارير الإدارية</b>، وهي الأقدم والأهم (ص202).",
+  "ref": {
+   "url": "chapters/chapter-9-lesson.html#control-tools",
+   "page": 202,
+   "label": "وسائل الرقابة"
+  }
+ },
+ {
+  "origin": "bank",
+  "type": "tf",
+  "question": "التوقيت بالنظام الرقابي بيعني السرعة بتقديم المعلومات قبل أي شي. (نمط امتحاني متكرر)",
+  "answer": false,
+  "explanation": "غلط. التوقيت <b>مو السرعة</b>، بل إنو المعلومات توصل بالوقت المناسب وللجهة المستفيدة (ص204).",
+  "ref": {
+   "url": "chapters/chapter-9-lesson.html#control-traits",
+   "page": 204,
+   "label": "خصائص النظام الرقابي"
+  }
  }
 ];

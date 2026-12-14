@@ -198,3 +198,64 @@
 .sf-nav{display:flex;justify-content:space-between;gap:8px;margin-top:12px}
 .idea-ex{ background:#FFF8EE; border:1px solid #F3D9B1; border-right:5px solid #8B5A2B; border-radius:12px; padding:10px 14px; margin:10px 0; line-height:1.95; }
 b.ltr, .ltr{ direction:ltr; unicode-bidi:isolate; display:inline-block; }
+
+/* ============================================================
+   🧩 مثال شامل بآخر كل فصل (خطوات اختيار من متعدد) + 🎯 أهم أفكار الفصل
+   ============================================================ */
+.gp{ background:var(--card); border:1px solid var(--border); border-radius:var(--radius); padding:16px; box-shadow:var(--shadow-sm); }
+.gp-head{ display:flex; align-items:center; gap:10px; flex-wrap:wrap; margin-bottom:8px; }
+.gp-head h4{ margin:0; font-size:1.02rem; }
+.gp-tag{ background:var(--teal); color:#fff; font-size:.72rem; font-weight:800; padding:3px 10px; border-radius:99px; }
+.gp-scenario{ background:#FFF9EE; border-right:4px solid var(--amber); border-radius:10px; padding:10px 14px; font-size:.92rem; margin-bottom:12px; line-height:1.9; overflow-x:auto; }
+.gp-scenario table{ width:100%; min-width:340px; border-collapse:collapse; margin-top:8px; font-size:.86rem; background:#fff; border-radius:8px; }
+.gp-scenario td, .gp-scenario th{ border:1px solid var(--border); padding:5px 8px; text-align:right; }
+.gp-scenario th{ background:#F1F5F9; }
+.gp-scenario td.n{ direction:ltr; text-align:left; white-space:nowrap; }
+
+.gp-board{ display:flex; flex-direction:column; gap:10px; margin-bottom:12px; }
+.gp-board:empty{ display:none; }
+.gp-chip{ display:flex; gap:10px; align-items:center; background:var(--success-bg); color:#08694A; border-radius:10px; padding:8px 12px; font-size:.9rem; animation:gpIn .3s ease; flex-wrap:wrap; }
+.gp-chip b{ font-weight:800; }
+.gp-board-item{ animation:gpIn .3s ease; }
+@keyframes gpIn{ from{ opacity:0; transform:translateY(8px);} to{ opacity:1; transform:none;} }
+
+
+.gp-step{ border-top:1px dashed var(--border); padding-top:12px; }
+.gp-prog{ display:flex; align-items:center; gap:10px; font-size:.82rem; color:var(--muted); margin-bottom:8px; }
+.gp-q{ font-weight:700; line-height:1.9; margin-bottom:10px; }
+.gp-input{ margin-bottom:8px; }
+.gp-opts{ display:grid; gap:8px; }
+.gp-opt{ font-family:inherit; text-align:right; padding:10px 12px; border:2px solid var(--border); border-radius:10px; background:#fff; cursor:pointer; font-size:.92rem; line-height:1.7; }
+.gp-opt:hover{ border-color:var(--teal); }
+.gp-opt.sel{ border-color:var(--teal); background:#F1FBFA; }
+.gp-opt.right{ border-color:var(--success); background:var(--success-bg); }
+.gp-actions{ display:flex; gap:8px; flex-wrap:wrap; margin-top:10px; }
+.gp-msg{ margin-top:8px; font-size:.9rem; }
+.gp-msg.no{ color:var(--danger); font-weight:700; }
+.gp-msg.hint{ background:#FFF9EE; border-radius:10px; padding:8px 12px; }
+.gp-msg.ok{ color:#08694A; font-weight:700; }
+.gp-explain{ font-weight:400; color:var(--ink); background:#F7FBF9; border-right:4px solid var(--success); border-radius:10px; padding:10px 14px; margin-top:8px; line-height:1.9; }
+.gp-final{ text-align:center; }
+.gp-final .big{ font-size:2rem; font-weight:900; color:var(--teal-dark); }
+.gp-final .btn{ margin-top:12px; }
+.gp-actions .btn-ghost,
+.gp-final .btn-ghost{
+  background:#fff;
+  color:var(--ink);
+  border:2px solid var(--border);
+}
+.gp-actions .btn-ghost:hover,
+.gp-final .btn-ghost:hover{
+  background:#F7F9FC;
+  border-color:var(--teal);
+  color:var(--teal-dark);
+}
+.top-ideas td:first-child{ white-space:nowrap; text-align:center; width:1%; }
+.top-ideas .t-fire{ display:block; }
+.top-ideas .t-freq{ display:block; font-size:.85em; color:#64748b; margin-top:2px; }
+.top-ideas td a{ font-weight:700; }
+@media (max-width:560px){ .top-ideas{ font-size:.92em; } .top-ideas td,.top-ideas th{ padding:8px 6px; } }
+#mega .gp-tag{ background:#7c3aed; color:#fff; }
+.tbl-wrap{ overflow-x:auto; }
+.top-ideas th:first-child{ white-space:nowrap; }
+.gp-scenario b{ color:var(--ink); }

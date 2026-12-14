@@ -118,7 +118,7 @@
     "@keyframes scpF{from{opacity:0}to{opacity:1}}",
     "@keyframes scpU{from{opacity:0;transform:translateY(26px) scale(.96)}to{opacity:1;transform:none}}",
     "@keyframes scpS{to{transform:rotate(360deg)}}",
-    ".scp{outline:none;position:relative;width:100%;max-width:430px;max-height:calc(100vh - 32px);overflow:auto;border-radius:26px;background:#fff;box-shadow:0 40px 80px -30px rgba(0,0,0,.6);animation:scpU .55s cubic-bezier(.2,.9,.3,1.2)}",
+    ".scp{outline:none;position:relative;width:100%;max-width:430px;max-height:calc(100vh - 24px);max-height:calc(100dvh - 24px);overflow:auto;overscroll-behavior:contain;border-radius:26px;background:#fff;box-shadow:0 40px 80px -30px rgba(0,0,0,.6);animation:scpU .55s cubic-bezier(.2,.9,.3,1.2)}",
     ".scp-x{position:absolute;top:12px;left:12px;z-index:3;width:36px;height:36px;border-radius:50%;border:0;background:rgba(255,255,255,.14);color:#fff;font-size:1.3rem;line-height:1;cursor:pointer}",
     ".scp-top{position:relative;overflow:hidden;padding:30px 24px 26px;text-align:center;color:#fff;background:radial-gradient(120% 90% at 50% 0%,#24507F 0%,#17304F 45%,#0F1C2E 100%)}",
     ".scp-top::before{content:'';position:absolute;left:50%;top:38%;width:520px;height:520px;margin:-260px 0 0 -260px;background:repeating-conic-gradient(from 0deg,rgba(255,191,71,.10) 0 8deg,transparent 8deg 22deg);animation:scpS 40s linear infinite;pointer-events:none}",
@@ -146,7 +146,7 @@
     ".scp-ql{display:inline-block;font-size:.72rem;font-weight:800;color:#12897E;background:#E9F8F6;border-radius:999px;padding:2px 10px}",
     ".scp-qs{margin:8px 0 0;font-size:1.12rem;font-weight:900;line-height:1.7;color:#0F1C2E}",
     ".scp-qn{margin:10px 0 0;padding-top:10px;border-top:1px dashed #D5DBE6;font-size:.86rem;font-weight:600;line-height:1.8;color:#5B6478}",
-    ".scp-row{display:flex;gap:8px;margin:18px 0 0}",
+    ".scp-row{display:flex;gap:8px;margin:18px 0 0;position:sticky;bottom:0;z-index:2;background:#fff;padding:10px 0 2px;box-shadow:0 -12px 14px -10px rgba(255,255,255,1)}",
     ".scp-b{flex:1;border:0;border-radius:14px;padding:12px 10px;font:inherit;font-weight:800;font-size:.92rem;cursor:pointer;text-align:center;text-decoration:none}",
     ".scp-p{background:linear-gradient(180deg,#FFAE3D,#FF9F1C);color:#2B1A00;box-shadow:0 8px 18px -8px rgba(255,159,28,.8)}",
     ".scp-g{background:#EEF1F7;color:#1D2E45;flex:0 0 auto;padding-inline:16px}",
@@ -156,6 +156,13 @@
     ".scp-hero{padding-top:6px}.scp-av{width:80px;height:80px;font-size:2.2rem}.scp-who h3{font-size:1.4rem}.scp-stats{margin-top:12px}",
     ".scp-st{padding:9px 8px}.scp-st b{font-size:1.45rem}.scp-quote{margin-top:12px;padding:10px 12px}.scp-qs{font-size:1.02rem;margin-top:6px}",
     ".scp-qn{font-size:.8rem;margin-top:8px;padding-top:8px}.scp-row{margin-top:14px}.scp-b{padding:11px 10px}}",
+    "@media (max-width:380px){.scp-bg{padding:10px}.scp-who h3{font-size:1.25rem}.scp-av{width:68px;height:68px;font-size:1.9rem}.scp-hero{gap:14px}}",
+    "@media (max-height:880px){.scp-bg{padding:10px}.scp{max-height:calc(100vh - 20px);max-height:calc(100dvh - 20px)}.scp-top{padding:14px 16px 12px}.scp-logo{width:32px;height:32px;border-radius:9px;padding:3px}",
+    ".scp-kick{display:none}.scp-num{font-size:3.2rem;margin-top:4px}.scp-unit{font-size:1rem;margin-top:2px}.scp-sub{font-size:.8rem;margin-top:4px;line-height:1.6}.scp-road{margin-top:8px}",
+    ".scp-bot{padding:12px 14px 12px}.scp-hero{padding-top:14px;gap:12px}.scp-av{width:62px;height:62px;font-size:1.7rem}.scp-av::after{top:-22px;font-size:1.3rem}.scp-who h3{font-size:1.25rem}.scp-tag{font-size:.72rem;padding:3px 10px;margin-bottom:4px}",
+    ".scp-stats{margin-top:10px;gap:8px}.scp-st{padding:7px 6px;border-radius:12px}.scp-st b{font-size:1.25rem}.scp-st span{font-size:.72rem}",
+    ".scp-quote{margin-top:10px;padding:8px 10px}.scp-ql{font-size:.66rem}.scp-qs{font-size:.92rem;margin-top:4px;line-height:1.6}.scp-qn{font-size:.74rem;margin-top:6px;padding-top:6px;line-height:1.6}",
+    ".scp-row{margin-top:10px;padding-top:8px}.scp-b{padding:10px 8px;font-size:.88rem}}",
     "@media (prefers-reduced-motion:reduce){.scp-bg,.scp,.scp-top::before{animation:none}}"
   ].join("");
 
@@ -182,7 +189,7 @@
                  '<div class="scp-who"><span class="scp-tag">' + h.badge + '</span><h3>' + h.title + '</h3></div></div>' +
                '<div class="scp-stats">' +
                  '<div class="scp-st s1"><b><bdi dir="ltr">' + h.stars + '</bdi> ⭐</b><span>نجمة جمّعتها</span></div>' +
-                 '<div class="scp-st s2"><b><bdi dir="ltr">' + h.invites + '</bdi> 🤝</b><span>صديق دعتهن للمنصة</span></div>' +
+                 '<div class="scp-st s2"><b><bdi dir="ltr">' + h.invites + '</bdi> 🤝</b><span>صديق دعتهن</span></div>' +
                '</div>' +
                '<div class="scp-quote"><span class="scp-ql">شعار منصّتنا</span>' +
                  '<p class="scp-qs">خبرتك بتفيد حدا،<br>وخبرة حدا بتفيدك</p>' +

@@ -863,6 +863,7 @@ function renderChapterGrid(gridId, chapters){
       <${cardTag} class="chapter-card ${locked ? "locked" : "active"}" ${hrefAttr} style="text-decoration:none; color:inherit;">
         <span class="num">الفصل ${ch.num}</span>
         <h3>${ch.title}</h3>
+        ${ch.book ? `<span class="book-ref">📖 بالكتاب: ${ch.book}</span>` : ""}
         <div class="meta">
           <span class="stamp ${stampClass}">${stampLabel}</span>
           ${scoreLabel}

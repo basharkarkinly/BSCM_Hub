@@ -467,5 +467,77 @@ const CH10_POOL = [
    "url": "chapters/chapter-10-lesson.html#decision-types", "page": 235,
    "label": "أنواع القرارات"
   }
+ },
+ {
+  "origin": "bank",
+  "type": "tf",
+  "question": "عملية حل المشكلة بتمر بأربع مراحل. (نمط امتحاني متكرر)",
+  "answer": false,
+  "explanation": "غلط. بتمر <b>بخمس</b> مراحل: تحديد المشكلة، وضع البدائل، الاختيار، التنفيذ، والمتابعة والتقييم (ص228).",
+  "ref": {
+   "url": "chapters/chapter-10-lesson.html#decision-definition-stages",
+   "page": 228,
+   "label": "مراحل حل المشكلة"
+  }
+ },
+ {
+  "origin": "bank",
+  "type": "tf",
+  "question": "قرارات الإدارة الدنيا بتكون غالباً شبه مهيكلة. (نمط امتحاني متكرر)",
+  "answer": false,
+  "explanation": "غلط. الدنيا <b>مهيكلة</b>، والوسطى شبه مهيكلة، والعليا غير مهيكلة (ص232).",
+  "ref": {
+   "url": "chapters/chapter-10-lesson.html#decision-types",
+   "page": 232,
+   "label": "أنواع القرارات"
+  }
+ },
+ {
+  "origin": "bank",
+  "type": "mcq",
+  "question": "قرار بتشارك فيه السلطات التشريعية والتنفيذية والقضائية حسب الدستور، متل رفع أسعار المحروقات: (نمط امتحاني متكرر)",
+  "options": [
+   "قرار مهيكل",
+   "قرار فردي",
+   "قرار مجتمعي",
+   "قرار دولي"
+  ],
+  "answerIndex": 2,
+  "explanation": "<b>المجتمعي</b>. والدولي حسب القانون الدولي (الأمم المتحدة مثلاً) (ص235).",
+  "ref": {
+   "url": "chapters/chapter-10-lesson.html#decision-types",
+   "page": 235,
+   "label": "أنواع القرارات"
+  }
+ },
+ {
+  "origin": "bank",
+  "type": "tf",
+  "question": "معيار لابلاس بيفترض إنو البيئة ما بتشتغل لصالح متخذ القرار، فبيختار البديل اللي بيجنّبو أكبر خسارة. (نمط امتحاني متكرر)",
+  "answer": false,
+  "explanation": "غلط. هاد معيار <b>التشاؤم</b>. لابلاس بيفترض <b>احتمالات متساوية</b> لحالات الطبيعة (ص238).",
+  "ref": {
+   "url": "chapters/chapter-10-lesson.html#decision-states",
+   "page": 238,
+   "label": "حالات ومعايير القرار"
+  }
+ },
+ {
+  "origin": "bank",
+  "type": "mcq",
+  "question": "حالة فيها عدة بدائل ولكل بديل نتائج متعددة احتمالاتها معروفة أو ممكن حسابها: (نمط امتحاني متكرر)",
+  "options": [
+   "حالة عدم التأكد",
+   "حالة التأكد",
+   "معيار التفاؤل",
+   "حالة المخاطرة"
+  ],
+  "answerIndex": 3,
+  "explanation": "<b>المخاطرة</b>، ومنستعمل فيها نظرية الاحتمالات والقيمة المتوقعة (ص239).",
+  "ref": {
+   "url": "chapters/chapter-10-lesson.html#decision-states",
+   "page": 239,
+   "label": "حالات ومعايير القرار"
+  }
  }
 ];

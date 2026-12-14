@@ -544,5 +544,101 @@ const CH8_POOL = [
    "url": "chapters/chapter-8-lesson.html#communication", "page": 175,
    "label": "الاتصال"
   }
+ },
+ {
+  "origin": "bank",
+  "type": "tf",
+  "question": "مبدأ تجانس الأهداف هو مبدأ عملية التوجيه، ومبدأ وحدة الرئاسة هو مبدأ غرض التوجيه. (نمط امتحاني متكرر)",
+  "answer": false,
+  "explanation": "غلط، مقلوبة: <b>وحدة الرئاسة</b> مبدأ عملية التوجيه، و<b>تجانس الأهداف</b> مبدأ غرض التوجيه (ص164).",
+  "ref": {
+   "url": "chapters/chapter-8-lesson.html#directing-definition-principles",
+   "page": 164,
+   "label": "مبادئ التوجيه"
+  }
+ },
+ {
+  "origin": "bank",
+  "type": "mcq",
+  "question": "نمط قيادة فيه الرئيس بيثق بمرؤوسيه ثقة كبيرة بس مو كاملة، ولسا بدو يسيطر عالقرارات: (نمط امتحاني متكرر)",
+  "options": [
+   "القيادة الأوتوقراطية",
+   "القيادة المشاركة",
+   "القيادة الديمقراطية",
+   "القيادة الحرة الطليقة"
+  ],
+  "answerIndex": 1,
+  "explanation": "<b>المشاركة</b>. بالديمقراطية ما بيصدر قرار إلا بعد نقاشو مع المعنيين (ص166).",
+  "ref": {
+   "url": "chapters/chapter-8-lesson.html#leadership-definition-styles",
+   "page": 166,
+   "label": "أنماط القيادة"
+  }
+ },
+ {
+  "origin": "bank",
+  "type": "tf",
+  "question": "فهم الذات هي مشاركة القائد لأتباعو بالتأثير والسيطرة واتخاذ القرارات المتعلقة بعمل الجماعة. (نمط امتحاني متكرر)",
+  "answer": false,
+  "explanation": "غلط. هاد <b>التمكين</b>. فهم الذات = معرفة القائد لمواطن قوتو وضعفو (ص168).",
+  "ref": {
+   "url": "chapters/chapter-8-lesson.html#leader-skills",
+   "page": 168,
+   "label": "المهارات القيادية"
+  }
+ },
+ {
+  "origin": "bank",
+  "type": "mcq",
+  "question": "قدرة القائد على تشخيص الموقف وتوقع التغيرات المحتملة والإقدام على المخاطرة وبناء الثقة اسمها: (نمط امتحاني متكرر)",
+  "options": [
+   "التوفيق بين القيم",
+   "التمكين",
+   "الحدس أو البديهة",
+   "فهم الذات"
+  ],
+  "answerIndex": 2,
+  "explanation": "<b>الحدس أو البديهة</b> (ص168).",
+  "ref": {
+   "url": "chapters/chapter-8-lesson.html#leader-skills",
+   "page": 168,
+   "label": "المهارات القيادية"
+  }
+ },
+ {
+  "origin": "bank",
+  "type": "tf",
+  "question": "القيادة الافتراضية بتشتغل لإنجاز حاجات وأهداف العاملين وكمان للوصول لأهداف المنظمة وتحقيق رسالتها. (نمط امتحاني متكرر)",
+  "answer": false,
+  "explanation": "غلط. هاد تعريف القيادة <b>الخدماتية (الداعمة)</b>. الافتراضية = قيادة عاملين عن بعد (ص171).",
+  "ref": {
+   "url": "chapters/chapter-8-lesson.html#new-leadership",
+   "page": 171,
+   "label": "القيادة ببيئة العمل الجديدة"
+  }
+ },
+ {
+  "origin": "bank",
+  "type": "tf",
+  "question": "أهم صفة لقادة المستوى الخامس التواضع وغياب الأنانية، وهاد بيناقض نظرية القائد العظيم. (نمط امتحاني متكرر)",
+  "answer": true,
+  "explanation": "صح، حسب دراسات Jim Collins (ص171).",
+  "ref": {
+   "url": "chapters/chapter-8-lesson.html#new-leadership",
+   "page": 171,
+   "label": "القيادة ببيئة العمل الجديدة"
+  }
+ },
+ {
+  "origin": "bank",
+  "type": "tf",
+  "question": "حسب جون كوتر، الإدارة بتعنى بالتعامل مع التغيير، والقيادة بتعنى بالتعامل مع التعقيد. (نمط امتحاني متكرر)",
+  "answer": false,
+  "explanation": "غلط، مقلوبة: الإدارة ← <b>التعقيد</b>، والقيادة ← <b>التغيير</b> (ص167).",
+  "ref": {
+   "url": "chapters/chapter-8-lesson.html#leader-vs-manager",
+   "page": 167,
+   "label": "الفرق بين القائد والمدير"
+  }
  }
 ];

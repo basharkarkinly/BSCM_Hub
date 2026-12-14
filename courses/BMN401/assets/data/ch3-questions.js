@@ -445,5 +445,77 @@ const CH3_POOL = [
    "url": "chapters/chapter-3-lesson.html#mbo-drucker", "page": 51,
    "label": "دعائم الإدارة بالأهداف"
   }
+ },
+ {
+  "origin": "bank",
+  "type": "tf",
+  "question": "الإدارة اللي بتعتنق نظرية X هي المؤهلة لتطبيق أسلوب الإدارة بالأهداف. (نمط امتحاني متكرر)",
+  "answer": false,
+  "explanation": "غلط. المؤهلة هي اللي بتعتنق <b>Y</b>، لأنو الأسلوب بدو انضباط وتحفيز ذاتي وقبول تطوعي للمسؤولية (ص50).",
+  "ref": {
+   "url": "chapters/chapter-3-lesson.html#mbo-pillars",
+   "page": 50,
+   "label": "دعائم الإدارة بالأهداف"
+  }
+ },
+ {
+  "origin": "bank",
+  "type": "tf",
+  "question": "فلسفة الإدارة بالأهداف بتتفق مع باقي النظريات الإدارية بنظرتها للقيادة. (نمط امتحاني متكرر)",
+  "answer": false,
+  "explanation": "غلط. بتختلف: القائد عضو بفريق متكامل والعلاقة أخذ وعطاء (ص51).",
+  "ref": {
+   "url": "chapters/chapter-3-lesson.html#mbo-pillars",
+   "page": 51,
+   "label": "دعائم الإدارة بالأهداف"
+  }
+ },
+ {
+  "origin": "bank",
+  "type": "mcq",
+  "question": "حسب نظرية Z، المسار الوظيفي بيكون: (نمط امتحاني متكرر)",
+  "options": [
+   "غير متخصص أبداً",
+   "حسب الأقدمية",
+   "متخصص بشكل معتدل",
+   "متخصص جداً"
+  ],
+  "answerIndex": 2,
+  "explanation": "بالأمريكي متخصص، بالياباني غير متخصص، وبـ<b>Z متخصص بشكل معتدل</b> (ص55).",
+  "ref": {
+   "url": "chapters/chapter-3-lesson.html#theory-z",
+   "page": 55,
+   "label": "نظرية Z"
+  }
+ },
+ {
+  "origin": "bank",
+  "type": "mcq",
+  "question": "المسؤولية بنظرية Z بتكون: (نمط امتحاني متكرر)",
+  "options": [
+   "جماعية",
+   "فردية",
+   "ما في مسؤولية محددة",
+   "مشتركة بين الإدارة والنقابة"
+  ],
+  "answerIndex": 1,
+  "explanation": "<b>Z</b> بتاخد المسؤولية <b>الفردية</b> من الأمريكي، مع قرار بالمشاركة والإجماع (ص55).",
+  "ref": {
+   "url": "chapters/chapter-3-lesson.html#theory-z",
+   "page": 55,
+   "label": "نظرية Z"
+  }
+ },
+ {
+  "origin": "bank",
+  "type": "tf",
+  "question": "آليات الرقابة بالتنظيم الأمريكي صريحة (خارجية). (نمط امتحاني متكرر)",
+  "answer": true,
+  "explanation": "صح. وبالياباني ضمنية (ذاتية)، وبـZ ضمنية غير رسمية بمقاييس صريحة (ص55).",
+  "ref": {
+   "url": "chapters/chapter-3-lesson.html#theory-z",
+   "page": 55,
+   "label": "نظرية Z"
+  }
  }
 ];

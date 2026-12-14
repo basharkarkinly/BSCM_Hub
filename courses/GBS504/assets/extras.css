@@ -489,3 +489,23 @@ table.npv-t th, table.npv-t td{ padding:6px 6px; }
 .l1-badge{ background:#EEF2F7; border-radius:10px; padding:6px 10px; font-size:.84rem; }
 .l1-gone{ border:2px dashed #E57373; border-radius:12px; padding:14px; text-align:center; color:#C62828; margin:8px 0; }
 .l5-lab .lab-btn:disabled{ opacity:.4; cursor:not-allowed; }
+
+/* ===== GBS504 ف2: حاسبة الخطوات وعمود A (l2x-*) ===== */
+.l2x-pre .lab-btn{ font-family:monospace; font-size:.82rem; padding:6px 9px; min-height:34px; }
+.l2x-f{ flex:1; min-width:0; font-family:monospace; font-size:1rem; }
+.l2x-steps{ list-style:none; counter-reset:st; padding:0; margin:10px 0; display:grid; gap:8px; }
+.l2x-steps li{ counter-increment:st; border:1.5px solid #DCE3EE; border-radius:12px; padding:8px 44px 8px 12px; background:#fff; position:relative; }
+.l2x-steps li::before{ content:counter(st); position:absolute; right:10px; top:9px; width:24px; height:24px; border-radius:50%; background:#1FB5A6; color:#fff; font-weight:800; font-size:.8rem; display:flex; align-items:center; justify-content:center; }
+.l2x-rule{ font-size:.8rem; color:#64748B; font-weight:700; }
+.l2x-ex{ font-family:monospace; font-size:1.02rem; margin:4px 0; text-align:left; overflow-x:auto; white-space:nowrap; }
+.l2x-hl{ background:#FFE0B2; color:#E65100; border-radius:5px; padding:0 3px; font-weight:800; }
+.l2x-do{ font-family:monospace; font-size:.95rem; color:#0F766E; text-align:left; }
+.l2x-note{ font-size:.82rem; color:#92400E; background:#FFF7E6; border-radius:8px; padding:3px 8px; margin-top:4px; display:inline-block; }
+.l2x-col th{ font-size:.78rem; } .l2x-col td{ padding:4px; text-align:center; }
+.l2x-cell{ width:100%; min-width:52px; border:1px solid #DCE3EE; border-radius:6px; padding:5px 4px; text-align:center; font-size:.85rem; background:transparent; }
+.l2x-in{ background:#E8F5E9; } .l2x-skip{ background:#F1F5F9; color:#94A3B8; } .l2x-skip.l2x-lab{ text-decoration:line-through; }
+.l2x-out{ background:#fff; color:#CBD5E1; } .l2x-out .l2x-cell{ color:#94A3B8; }
+.l2x-lab{ font-size:.72rem; line-height:1.3; direction:ltr; }
+.l2x-formula{ font-size:1rem; margin:8px 0; }
+.l2x-say{ font-size:.88rem; color:#334155; margin-top:2px; }
+.l2x-why{ font-size:.8rem; color:#92400E; margin:-2px 0 6px; text-align:center; }

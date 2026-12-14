@@ -20,7 +20,7 @@
 <link rel="apple-touch-icon" href="../../../assets/img/favicon.png">
 <style>.guard{visibility:hidden}</style>
 <link rel="stylesheet" href="../assets/style.css?v=20261214fc">
-<link rel="stylesheet" href="../assets/extras.css?v=20261212b">
+<link rel="stylesheet" href="../assets/extras.css?v=20261214r">
 </head>
 <body class="guard">
 
@@ -43,6 +43,8 @@
     <span class="tag">🎓 حكاية الفصل</span>
     <p>مدير رنا طلب منها ترسل رسالة لمورّد عن طلبية ناقصة، وتكتب تقرير عن الاجتماع. هون رنا بتتعلم كيف تكتب مراسلة تجارية محترمة وتستخدم Outlook صح.</p>
   </div>
+
+  <div class="block" id="top-ideas"><h2><span class="idx">🎯</span> أهم أفكار الفصل للامتحان</h2><p>مرتّبة حسب قديش بتجي بأسئلة الدورات والمقرر وبوتات المراجعة. اكبس عالفكرة لتروح عليها دغري:</p><div class="tbl-wrap"><table class="cmp top-ideas"><tr><th>قديش بتجي</th><th>الفكرة</th></tr><tr><td><span class="t-fire">🔥🔥🔥</span><span class="t-freq">كتير كتير</span></td><td><a href="#letter-types">أنواع الرسائل: شخصية، رسمية، تجارية، شبه رسمية</a></td></tr><tr><td><span class="t-fire">🔥🔥🔥</span><span class="t-freq">كتير كتير</span></td><td><a href="#outlook-keys">أوامر Outlook: CC، BCC، Reply all، Forward، Recall</a></td></tr><tr><td><span class="t-fire">🔥🔥</span><span class="t-freq">كتير</span></td><td><a href="#email">البريد الإلكتروني وعنوانو</a></td></tr><tr><td><span class="t-fire">🔥🔥</span><span class="t-freq">كتير</span></td><td><a href="#dos-donts">الطريقة الاحترافية بكتابة الإيميل</a></td></tr><tr><td><span class="t-fire">🔥🔥</span><span class="t-freq">كتير</span></td><td><a href="#documents">الوثائق التجارية (Invoice، Credit Note…)</a></td></tr><tr><td><span class="t-fire">🔥</span><span class="t-freq">أحياناً</span></td><td><a href="#other-types">المذكرة × التعميم، التقرير، المحضر</a></td></tr><tr><td><span class="t-fire">🔥</span><span class="t-freq">أحياناً</span></td><td><a href="#components">أجزاء الرسالة التجارية</a></td></tr><tr><td><span class="t-fire">🔥</span><span class="t-freq">أحياناً</span></td><td><a href="#features">خصائص رسالة الأعمال الناجحة</a></td></tr><tr><td><span class="t-fire">📦</span><span class="t-freq">قليل</span></td><td><a href="#types">أنواع المراسلات من الأكتر رسمية</a></td></tr><tr><td><span class="t-fire">📦</span><span class="t-freq">قليل</span></td><td><a href="#usage">استخدامات المراسلات التجارية</a></td></tr><tr><td><span class="t-fire">🧩</span><span class="t-freq">بالآخر</span></td><td><a href="#mega">مثال شامل بيجمع أفكار الفصل بقصة وحدة</a></td></tr></table></div></div>
 
   <div class="block" id="types">
     <h2><span class="idx">1</span> أنواع المراسلات التجارية الأساسية</h2>
@@ -187,6 +189,8 @@
   <div class="idea-ex"><b>✍️ مثال:</b> رنا بعتت لـ 3 موردين «نرجو تزويدنا بعرض سعر لـ 200 خلاط» (<b>طلب عروض أسعار</b>) ← اختاروا الأرخص وبعتولو طلبية (<b>إنشاء طلبية</b>) ← وصلت ناقصة فبعتت <b>شكوى</b> ← وبآخر السنة كتبت <b>دعوة</b> لحفل الشركة.</div>
 </div>
 
+  <div class="block" id="mega-block"><h2><span class="idx">🧩</span> مثال شامل: رنا بتجمع أفكار الفصل</h2><div id="mega"></div></div>
+
   <div class="block" id="activity-sort-block">
     <h2><span class="idx">🎮</span> لعبة: أي زر بـ Outlook؟</h2>
     <div id="activity-sort"></div>
@@ -228,7 +232,7 @@
 <script>window.SITE_PREFIX = "../";</script>
 <script src="../assets/app.js?v=20261214fc"></script>
 <script src="../assets/data/course-manifest.js"></script>
-<script src="../assets/extras.js"></script>
+<script src="../assets/extras.js?v=20261214r"></script>
 <script>
   renderSortGame("activity-sort", {
     buckets:[
@@ -247,7 +251,10 @@
     ]
   });
 
-  renderFlashcards("activity-flash", [
+  /*MEGA*/
+renderMegaExample("mega", {"title": "رنا بتتابع طلبية ناقصة", "scenario": "وصلت طلبية <b>100 كرتونة خلاطات</b> لشركة «النور» ناقصة 20 كرتونة، و5 كراتين معطوبة. المدير طلب من رنا تتابع الموضوع كتابياً. كل خطوة فكرة من الفصل.", "steps": [{"q": "أول شي كتاب رسمي للمورد على ورقة مروّسة بشكوى عن النقص. شو نوع هالرسالة؟", "options": ["شخصية", "شبه رسمية", "رسمية حكومية", "تجارية"], "answer": 3, "hint": "موقف أعمال: شكوى على طلبية.", "explain": "<b>التجارية</b>: بموقف أعمال لإنجاز صفقات: استعلام، أوامر شراء، طلبيات، <b>شكاوى</b>. الرسمية (الحكومية) بتكتبها الوزارات والدوائر.", "result": {"label": "النوع", "value": "تجارية"}}, {"q": "كيف بتكتب التاريخ بالكتاب؟", "options": ["ما بتكتب تاريخ", "12/10/2026", "10 كانون الأول 2026 (الشهر كتابة)", "بالأرقام بالطريقة الأمريكية"], "answer": 2, "hint": "لتجنّب اللبس.", "explain": "بالكتاب: <b>الشهر كتابة مو رقم</b>، لأنو الأمريكي شهر/يوم والبريطاني يوم/شهر. والتاريخ بأعلى الزاوية اليمنى، والمرجع على نفس الخط يسار.", "result": {"label": "التاريخ", "value": "الشهر كتابة"}}, {"q": "نسيت تذكر رقم الطلبية وعدد الكراتين الناقصة. أي خاصية خسرت الرسالة؟", "options": ["الإيجاز", "الكمال", "اللباقة", "الوضوح"], "answer": 1, "hint": "نقاط مهمة ناقصة.", "explain": "<b>الكمال</b>: كل النقاط المهمة موجودة (أسوأ رسالة هي اللي بتنسى السعر). والدقة بالأرقام والمرجع.", "result": {"label": "الخاصية", "value": "الكمال"}}, {"q": "بالإيميل للمورد، بدها مديرها يوصلو نسخة والمورد يشوفو. وين بتحطو؟", "options": ["CC: نسخة ظاهرة", "Recall", "Forward", "BCC دايماً"], "answer": 0, "hint": "BCC بس إذا طلب المدير.", "explain": "<b>CC</b> نسخة ظاهرة. <b>BCC</b> نسخة مخفية، والكتاب بيقول لا تستخدمها إلا إذا طلب مديرك المباشر. وRecall ما بيرجّع إيميل لبرا مخدمات الشركة.", "result": {"label": "الإيميل", "value": "CC"}}, {"q": "بعتت لقسم المستودع سطرين «رجاءً عدّوا الكراتين قبل الاستلام» بلا توقيع. شو هاد؟", "options": ["تقرير", "مذكرة Memo", "محضر اجتماع", "تعميم"], "answer": 1, "hint": "قصيرة وغير رسمية وبلا توقيع.", "explain": "<b>المذكرة</b>: قصيرة غير رسمية داخل الشركة، <b>التوقيع مو مطلوب</b>. <b>التعميم</b> رسمي وطويل نسبياً من جهة أعلى، والتوقيع مطلوب.", "result": {"label": "الداخلي", "value": "مذكرة"}}, {"q": "رجّعت الشركة الـ5 كراتين المعطوبة. شو الوثيقة اللي بيبعتها المورد؟", "options": ["Invoice", "Bill of Lading", "Credit Note", "Debit Note"], "answer": 2, "hint": "إشعار بكميات مسموح فيها للزبون.", "explain": "<b>Credit Note</b>: إشعار للزبون بكميات يسمح بها متل <b>مرتجع البضاعة</b>. Debit Note إقرار بدين، وBill of Lading بوليصة شحن.", "result": {"label": "الوثيقة", "value": "Credit Note"}}], "tag": "🧩 مثال شامل"});
+/*ENDMEGA*/
+renderFlashcards("activity-flash", [
     {front:"الرسالة التجارية", back:"كتاب بموقف أعمال لإنجاز صفقات تجارية: استعلام، أوامر شراء، شكاوى..."},
     {front:"خصائص رسالة الأعمال الناجحة", back:"الوضوح · الإيجاز · الكمال · اللباقة · الدقة."},
     {front:"المرجع", back:"بالجهة اليسرى على خط التاريخ نفسه؛ بيساعد بالأرشفة والتصنيف."},

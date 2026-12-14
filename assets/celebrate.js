@@ -8,6 +8,9 @@
  *   ولا لمين مفعّل «تقليل الحركة» بجهازو.
  * - الشريط: بالصفحة الرئيسية للهب بس (index.html)، فوق المحتوى، وبيتسكّر (بينحفظ بالجهاز).
  *   العضو: زر «ادعِ رفيقك» (share.js). الزائر: «سجّل وكون منّا».
+ * - النافذة (إذا في C.popup بدل الشريط): بطاقة بنص الشاشة بأول صفحة بيفوتها الشخص، مرة وحدة بكل جهاز
+ *   (sc_celeb_pop_<id>)، مع الألعاب النارية. بتتسكّر بـ × أو بالكبس برّا أو بـ Esc أو بالأزرار، وما بترجع.
+ *   ما بتطلع بصفحات الامتحان ولا بصفحة الدخول. C.popup.hero (اختياري): بطاقة تهنئة لشخص (اسم + نجوم + دعوات).
  */
 (function () {
   var C = (window.SC_CONFIG || {}).CELEBRATION;
@@ -27,7 +30,7 @@
     if (window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches) return;
     var cv = document.createElement("canvas");
     cv.setAttribute("aria-hidden", "true");
-    cv.style.cssText = "position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:97";
+    cv.style.cssText = "position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:99";
     document.body.appendChild(cv);
     var ctx = cv.getContext("2d"), dpr = Math.min(2, window.devicePixelRatio || 1), W, H;
     function size() { W = innerWidth; H = innerHeight; cv.width = W * dpr; cv.height = H * dpr; ctx.setTransform(dpr, 0, 0, dpr, 0, 0); }
@@ -109,7 +112,114 @@
     };
   }
 
+  /* ---------- النافذة (احتفال + تهنئة) ---------- */
+  var pcss = [
+    ".scp-bg{position:fixed;inset:0;z-index:98;background:rgba(9,16,28,.62);-webkit-backdrop-filter:blur(5px);backdrop-filter:blur(5px);display:flex;align-items:center;justify-content:center;padding:16px;direction:rtl;font-family:'Alexandria',system-ui,sans-serif;animation:scpF .35s ease}",
+    "@keyframes scpF{from{opacity:0}to{opacity:1}}",
+    "@keyframes scpU{from{opacity:0;transform:translateY(26px) scale(.96)}to{opacity:1;transform:none}}",
+    "@keyframes scpS{to{transform:rotate(360deg)}}",
+    ".scp{outline:none;position:relative;width:100%;max-width:430px;max-height:calc(100vh - 32px);overflow:auto;border-radius:26px;background:#fff;box-shadow:0 40px 80px -30px rgba(0,0,0,.6);animation:scpU .55s cubic-bezier(.2,.9,.3,1.2)}",
+    ".scp-x{position:absolute;top:12px;left:12px;z-index:3;width:36px;height:36px;border-radius:50%;border:0;background:rgba(255,255,255,.14);color:#fff;font-size:1.3rem;line-height:1;cursor:pointer}",
+    ".scp-top{position:relative;overflow:hidden;padding:30px 24px 26px;text-align:center;color:#fff;background:radial-gradient(120% 90% at 50% 0%,#24507F 0%,#17304F 45%,#0F1C2E 100%)}",
+    ".scp-top::before{content:'';position:absolute;left:50%;top:38%;width:520px;height:520px;margin:-260px 0 0 -260px;background:repeating-conic-gradient(from 0deg,rgba(255,191,71,.10) 0 8deg,transparent 8deg 22deg);animation:scpS 40s linear infinite;pointer-events:none}",
+    ".scp-top>*{position:relative}",
+    ".scp-logo{width:46px;height:46px;border-radius:12px;background:#fff;padding:4px;box-shadow:0 6px 16px -6px rgba(0,0,0,.5)}",
+    ".scp-kick{margin:12px 0 0;font-size:.8rem;font-weight:700;color:#9FC3E8}",
+    ".scp-num{margin:2px 0 0;font-size:5.4rem;font-weight:900;line-height:1;background:linear-gradient(180deg,#FFE3A3 0%,#FFB547 55%,#FF8A00 100%);-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 6px 18px rgba(255,159,28,.45))}",
+    ".scp-unit{margin:4px 0 0;font-size:1.15rem;font-weight:800}",
+    ".scp-sub{margin:10px auto 0;color:#C9D3E3;font-size:.9rem;line-height:1.75}",
+    ".scp-road{display:flex;align-items:center;justify-content:center;gap:6px;margin:14px 0 0;font-size:.75rem;font-weight:700;color:#9FC3E8}",
+    ".scp-road i{display:inline-block;width:26px;height:2px;background:linear-gradient(90deg,#FF9F1C,#9FC3E8);border-radius:2px}",
+    ".scp-road b{color:#FFB547}.scp-road .now{background:#FF9F1C;color:#2B1A00;border-radius:999px;padding:2px 9px}",
+    ".scp-bot{padding:22px 22px 20px}",
+    ".scp-tag{display:inline-flex;align-items:center;gap:6px;margin:0 0 6px;padding:4px 12px;border-radius:999px;background:#FFF4E3;color:#B35F00;font-size:.78rem;font-weight:800}",
+    ".scp-hero{display:flex;align-items:center;gap:18px;padding-top:10px}",
+    ".scp-av{flex:0 0 auto;position:relative;width:92px;height:92px;border-radius:50%;display:grid;place-items:center;font-size:2.6rem;color:#fff;background:linear-gradient(135deg,#1FB6A8,#12897E);box-shadow:0 0 0 4px #fff,0 0 0 7px #FFB547,0 10px 22px -8px rgba(224,127,0,.6)}",
+    ".scp-av::after{content:'👑';position:absolute;top:-28px;font-size:1.7rem;transform:rotate(-14deg)}",
+    ".scp-who h3{margin:0;font-size:1.7rem;font-weight:900;line-height:1.3;color:#0F1C2E;white-space:nowrap}",
+    ".scp-stats{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:16px 0 0}",
+    ".scp-st{border-radius:16px;padding:12px 10px;text-align:center;border:1.5px solid #E3E7F0}",
+    ".scp-st b{display:block;font-size:1.65rem;font-weight:900;line-height:1.2}.scp-st span{font-size:.78rem;font-weight:700;color:#5B6478}",
+    ".scp-st.s1{background:#FFF8EC;border-color:#FFE1B0}.scp-st.s1 b{color:#E07F00}",
+    ".scp-st.s2{background:#E9F8F6;border-color:#BFEAE4}.scp-st.s2 b{color:#12897E}",
+    ".scp-quote{margin:16px 0 0;padding:12px 14px;text-align:center;background:#F5F7FB;border-radius:14px}",
+    ".scp-ql{display:inline-block;font-size:.72rem;font-weight:800;color:#12897E;background:#E9F8F6;border-radius:999px;padding:2px 10px}",
+    ".scp-qs{margin:8px 0 0;font-size:1.12rem;font-weight:900;line-height:1.7;color:#0F1C2E}",
+    ".scp-qn{margin:10px 0 0;padding-top:10px;border-top:1px dashed #D5DBE6;font-size:.86rem;font-weight:600;line-height:1.8;color:#5B6478}",
+    ".scp-row{display:flex;gap:8px;margin:18px 0 0}",
+    ".scp-b{flex:1;border:0;border-radius:14px;padding:12px 10px;font:inherit;font-weight:800;font-size:.92rem;cursor:pointer;text-align:center;text-decoration:none}",
+    ".scp-p{background:linear-gradient(180deg,#FFAE3D,#FF9F1C);color:#2B1A00;box-shadow:0 8px 18px -8px rgba(255,159,28,.8)}",
+    ".scp-g{background:#EEF1F7;color:#1D2E45;flex:0 0 auto;padding-inline:16px}",
+    ".scp-x:focus-visible,.scp-b:focus-visible{outline:3px solid #FF9F1C;outline-offset:2px}",
+    "@media (max-width:420px){.scp-top{padding:18px 18px 16px}.scp-num{font-size:4rem}.scp-logo{width:38px;height:38px}.scp-kick{margin-top:8px}",
+    ".scp-unit{font-size:1.05rem}.scp-sub{font-size:.84rem;margin-top:6px}.scp-road{margin-top:10px}.scp-bot{padding:18px 16px 16px}",
+    ".scp-hero{padding-top:6px}.scp-av{width:80px;height:80px;font-size:2.2rem}.scp-who h3{font-size:1.4rem}.scp-stats{margin-top:12px}",
+    ".scp-st{padding:9px 8px}.scp-st b{font-size:1.45rem}.scp-quote{margin-top:12px;padding:10px 12px}.scp-qs{font-size:1.02rem;margin-top:6px}",
+    ".scp-qn{font-size:.8rem;margin-top:8px;padding-top:8px}.scp-row{margin-top:14px}.scp-b{padding:11px 10px}}",
+    "@media (prefers-reduced-motion:reduce){.scp-bg,.scp,.scp-top::before{animation:none}}"
+  ].join("");
+
+  function isLogin() { return /login\.html$/.test(location.pathname); }
+
+  function popup() {
+    var P = C.popup, h = P.hero;
+    var st = document.createElement("style"); st.textContent = pcss; document.head.appendChild(st);
+    var member = !!(window.SCAuth && SCAuth.getSession() && SCAuth.getSession().token);
+    var bg = document.createElement("div"); bg.className = "scp-bg";
+    bg.innerHTML =
+      '<div class="scp" tabindex="-1" role="dialog" aria-modal="true" aria-label="' + (P.label || "احتفال") + '">' +
+        '<button type="button" class="scp-x" aria-label="سكّر">×</button>' +
+        '<div class="scp-top">' +
+          '<img class="scp-logo" src="' + HUB + 'assets/img/support-channel-logo.png" alt="Support Channel">' +
+          (P.kick ? '<p class="scp-kick">' + P.kick + '</p>' : '') +
+          '<p class="scp-num"><bdi dir="ltr">' + P.num + '</bdi></p>' +
+          '<p class="scp-unit">' + (P.title || "") + '</p>' +
+          (P.sub ? '<p class="scp-sub">' + P.sub + '</p>' : '') +
+          (P.road ? '<div class="scp-road">' + P.road + '</div>' : '') +
+        '</div>' +
+        '<div class="scp-bot">' +
+          (h ? '<div class="scp-hero"><div class="scp-av" aria-hidden="true">🌟</div>' +
+                 '<div class="scp-who"><span class="scp-tag">' + h.badge + '</span><h3>' + h.title + '</h3></div></div>' +
+               '<div class="scp-stats">' +
+                 '<div class="scp-st s1"><b><bdi dir="ltr">' + h.stars + '</bdi> ⭐</b><span>نجمة جمّعتها</span></div>' +
+                 '<div class="scp-st s2"><b><bdi dir="ltr">' + h.invites + '</bdi> 🤝</b><span>صديق دعتهن للمنصة</span></div>' +
+               '</div>' +
+               '<div class="scp-quote"><span class="scp-ql">شعار منصّتنا</span>' +
+                 '<p class="scp-qs">خبرتك بتفيد حدا،<br>وخبرة حدا بتفيدك</p>' +
+                 (h.note ? '<p class="scp-qn">' + h.note + '</p>' : '') + '</div>' : '') +
+          '<div class="scp-row">' +
+            (member ? '<button type="button" class="scp-b scp-p scp-inv">📤 ادعِ رفيقك</button><button type="button" class="scp-b scp-g scp-ok">يلا نكمّل</button>'
+                    : '<a class="scp-b scp-p" href="' + HUB + 'login.html">سجّل مجاناً وكون منّا</a><button type="button" class="scp-b scp-g scp-ok">بعدين</button>') +
+          '</div>' +
+        '</div>' +
+      '</div>';
+    document.body.appendChild(bg);
+    var prevFocus = document.activeElement;
+    function close() {
+      removeEventListener("keydown", onKey);
+      bg.remove();
+      try { if (prevFocus && prevFocus.focus) prevFocus.focus(); } catch (e) {}
+    }
+    function onKey(e) { if (e.key === "Escape") close(); }
+    addEventListener("keydown", onKey);
+    bg.addEventListener("click", function (e) { if (e.target === bg) close(); });
+    bg.querySelector(".scp-x").onclick = close;
+    bg.querySelector(".scp-ok").onclick = close;
+    var inv = bg.querySelector(".scp-inv");
+    if (inv) inv.onclick = function () {
+      close();
+      if (window.SCShare) SCShare.open({ path: "index.html", title: "Support Channel", text: C.share || "" });
+    };
+    try { bg.querySelector(".scp").focus({ preventScroll: true }); } catch (e) {}
+  }
+
   function run() {
+    if (C.popup) {
+      if (isExam() || isLogin() || ls("sc_celeb_pop_" + C.id) === "1") return;
+      ls("sc_celeb_pop_" + C.id, "1");
+      setTimeout(function () { popup(); fireworks(4200); }, 600);
+      return;
+    }
     banner();
     if (!isExam() && ls("sc_celeb_" + C.id) !== "1") {
       ls("sc_celeb_" + C.id, "1");

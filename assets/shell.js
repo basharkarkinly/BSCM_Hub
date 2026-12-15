@@ -140,7 +140,13 @@
     ".scs-gold b{color:#8A5300}",
     ".hero .scs-gold{background:rgba(255,255,255,.1);border-color:rgba(255,255,255,.22);border-inline-start-color:#FF9F1C;color:inherit;margin:16px 0 0;max-width:640px}",
     ".hero .scs-gold b{color:#FFC163}",
-    ".scs-gx{position:absolute;top:10px;left:10px;width:34px;height:34px;border-radius:50%;border:1px solid #E3E7F0;background:#F5F7FB;font-size:1.1rem;cursor:pointer;color:inherit}"
+    ".scs-gx{position:absolute;top:10px;left:10px;width:34px;height:34px;border-radius:50%;border:1px solid #E3E7F0;background:#F5F7FB;font-size:1.1rem;cursor:pointer;color:inherit}",
+    /* موبايل: ولا شي بيعرّض الصفحة أكتر من الشاشة (ما في شريط أبيض عالطرف).
+       الجدول العريض بينسحب لحالو جوّا مكانه (fitWide تحت)، وهاد حماية أخيرة لأي شي تاني */
+    "html,body{overflow-x:clip}",
+    ".scs-tw{max-width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch}",
+    ".idea-ex span.m.calc{max-width:100%;white-space:normal}",
+    "@media (max-width:600px){table.cmp th,table.cmp td,table.memo th,table.memo td{padding:8px 7px}}"
   ].join("\n");
   var st = document.createElement("style"); st.textContent = css; document.head.appendChild(st);
 
@@ -258,6 +264,21 @@
   }
 
   /* صفحات المقررات: مقدمة الدرس (سطرين) ووصف المقرر (3 أسطر) بينطووا، وزر «اقرأ المزيد» بيفتحهن */
+  /* جدول أعرض من الشاشة (متل جداول المقارنة بـ4 أعمدة عالموبايل): منلفّه بإطار بينسحب أفقياً لحالو،
+     بدل ما يعرّض الصفحة كلها ويطلع شريط أبيض عالطرف */
+  function fitWide() {
+    var ts = document.querySelectorAll("table");
+    for (var i = 0; i < ts.length; i++) {
+      var t = ts[i], p = t.parentElement, ok = false;
+      for (var e = p; e && e !== document.body; e = e.parentElement) {
+        var ox = getComputedStyle(e).overflowX;
+        if (ox === "auto" || ox === "scroll") { ok = true; break; }
+      }
+      if (ok) continue;
+      var w = document.createElement("div"); w.className = "scs-tw";
+      p.insertBefore(w, t); w.appendChild(t);
+    }
+  }
   function isCoursePage() { return /\/courses\/[^\/]+\//.test(location.pathname); }
   /* 🥈 القاعدة الذهبية التانية — بكل المواد (إلا اختبار تحديد المستوى):
      بالصفحة الرئيسية للمادة تحت أزرار الهيرو، وفوق كل تدريب وامتحان وفحص نهائي */
@@ -674,6 +695,7 @@
     opts = opts || {};
     onDom(function () {
       if (isCoursePage()) { setupMore(); refHighlight(); goldenRule(); }
+      try { fitWide(); } catch (e) {}
       var open = opts.guest || isTrialPage();
       if (open && window.SCAuth) {
         var s0 = SCAuth.getSession();

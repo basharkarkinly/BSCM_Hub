@@ -271,7 +271,7 @@ ul.mini li{ margin-bottom:4px; }
 .pg-c span{ font-size:.84rem; } .pg-c small{ font-size:.76rem; color:var(--muted); }
 .pg-c.ok{ border-color:var(--success); background:var(--success-bg); } .pg-c.no{ border-color:var(--danger); background:var(--danger-bg); }
 .pg-task{ margin-top:10px; }
-@media (max-width:640px){ .pg-grid{ grid-template-columns:60px 1fr 1fr; } .pg-c{ min-height:90px; padding:8px; } .pg-c span{ display:none; } }
+@media (max-width:640px){ .pg-grid{ grid-template-columns:60px minmax(0,1fr) minmax(0,1fr); } .pg-wrap{ min-width:0; } .pg-c{ min-height:90px; padding:8px; min-width:0; overflow-wrap:anywhere; } .pg-h{ min-width:0; overflow-wrap:anywhere; } .pg-c span{ display:none; } }
 
 /* ---------- picker (ch5/10/12) ---------- */
 .pk-opts{ display:flex; flex-wrap:wrap; gap:8px; margin:10px 0; }

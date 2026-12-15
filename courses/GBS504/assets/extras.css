@@ -232,7 +232,8 @@
 .lab tr.dim td{ opacity:.35; text-decoration:line-through; }
 .lab td.dim,.lab th.dim{ opacity:.35; background:#eef1f7; }
 .lab td.nul{ color:var(--danger); font-style:italic; }
-.lab-two{ display:grid; grid-template-columns:1fr; gap:10px; }
+.lab-two{ display:grid; grid-template-columns:minmax(0,1fr); gap:10px; }
+.lab-two>*{ min-width:0; }
 @media(min-width:640px){ .lab-two{ grid-template-columns:1fr 1fr; } .lab-cells{ grid-template-columns:repeat(8,1fr); } }
 
 /* ---------- الدوال المالية: أمثلة محلولة + ورقة Excel مصغّرة (12/12/2026) ---------- */

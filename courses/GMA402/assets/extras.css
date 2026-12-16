@@ -605,3 +605,9 @@ span.ltr{ direction:ltr; unicode-bidi:isolate; display:inline-block; }
 .fl-tabs{ margin-top:10px; }
 .fl-reset{ align-self:flex-end; padding:7px 12px; }
 .lab-out .m.calc{ white-space:normal; }
+/* ف5 مختبر الحوادث */
+.ev-row{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:8px 0}
+.ev-l{font-weight:800;min-width:26px;text-align:center;direction:ltr}
+.ev-b{min-width:44px;padding:8px 10px;border-radius:10px;border:1.5px solid #cbd5e1;background:#fff;font:inherit;font-weight:700;cursor:pointer;direction:ltr}
+.ev-b.on{background:#0f766e;color:#fff;border-color:#0f766e}
+.ev-t td{white-space:normal;min-width:70px}

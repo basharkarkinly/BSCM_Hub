@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>الفصل 5 — التجربة والحادث | GMA402</title>
+<!-- og -->
+<meta name="description" content="شرح مبسّط، تدريب وامتحانات تفاعلية لمقرر GMA402 — مجاناً على Support Channel.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Support Channel">
+<meta property="og:title" content="الفصل 5 — التجربة والحادث | GMA402">
+<meta property="og:description" content="شرح مبسّط، تدريب وامتحانات تفاعلية لمقرر GMA402 — مجاناً على Support Channel.">
+<meta property="og:url" content="https://basharkarkinly.github.io/BSCM_Hub/courses/GMA402/chapters/chapter-5-lesson.html">
+<meta property="og:image" content="https://basharkarkinly.github.io/BSCM_Hub/assets/img/og-cover.jpg?v=2">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="ar_AR">
+<meta name="twitter:card" content="summary_large_image">
+<!-- /og -->
+<link rel="icon" type="image/png" sizes="192x192" href="../../../assets/img/favicon.png">
+<link rel="apple-touch-icon" href="../../../assets/img/favicon.png">
+<style>.guard{visibility:hidden}</style>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" integrity="sha384-nB0miv6/jRmo5UMMR1wu3Gz6NLsoTkbqJghGIsx//Rlm+ZU03BU6SQNC66uf4l5+" crossorigin="anonymous">
+<link rel="stylesheet" href="../assets/style.css?v=20261216a">
+<link rel="stylesheet" href="../assets/extras.css?v=20261216a">
+</head>
+<body class="guard">
+<div class="topbar">
+  <div class="brand"><a href="../../../index.html" title="الصفحة الرئيسية" style="display:flex;"><img src="../assets/img/support-channel-logo.png" alt="Support Channel" class="brand-logo"></a><a href="../index.html" style="text-decoration:none;">GMA402 — الإحصاء والاحتمالات</a></div>
+  <nav><a href="../index.html">خارطة المقرر</a></nav>
+</div>
+<div class="lesson-header">
+  <div class="wrap">
+    <div class="eyebrow">الفصل الخامس</div>
+    <h1>التجربة والحادث</h1>
+    <p>هون منبلّش بالاحتمالات. قبل ما نحسب «قديش الفرصة»، لازم نعرف شو هي <b>التجربة</b>، وشو هو <b>فضاء العينة</b> (كل النتائج الممكنة)، وشو يعني <b>حادث</b>، وأنواع الحوادث (متنافية، متتامة، مستقلة، شرطية…) والعمليات عليها (اجتماع، تقاطع، فرق).</p>
+  </div>
+</div>
+
+<div class="wrap content">
+<div class="chapter-intro-box">
+<h4>🔑 كلمات مفتاحية</h4>
+<div><span class="keyword-chip">التجربة العشوائية</span><span class="keyword-chip">فضاء العينة Ω</span><span class="keyword-chip">الحادث</span><span class="keyword-chip">حادث بسيط ومركب</span><span class="keyword-chip">الحادث الأكيد</span><span class="keyword-chip">الحادث المستحيل Φ</span><span class="keyword-chip">متنافية</span><span class="keyword-chip">متتامة</span><span class="keyword-chip">متكافئة</span><span class="keyword-chip">مستقلة</span><span class="keyword-chip">شرطية</span><span class="keyword-chip">اجتماع ∪</span><span class="keyword-chip">تقاطع ∩</span><span class="keyword-chip">فرق</span><span class="keyword-chip">تجزيء</span></div>
+<h4 style="margin-top:14px;">🎯 بعد هالفصل لازم تقدر:</h4>
+<ul><li>تميّز بين التجربة ونتائجها وتكتب فضاء العينة</li><li>تفرّق بين الحادث البسيط والمركب والأكيد والمستحيل</li><li>تميّز الحوادث المتنافية والمتتامة والمتكافئة والمستقلة والشرطية</li><li>تحسب اجتماع وتقاطع وفرق حادثين والحادث المتمم</li><li>تعرف إيمتى مجموعة حوادث بتشكّل تجزيء لفضاء العينة</li></ul>
+</div>
+<div class="block" id="top-ideas"><h2><span class="idx">🎯</span> أهم أفكار الفصل للامتحان</h2><p>مرتّبة حسب قديش بتجي بأسئلة الدورات والبوتات. اكبس عالفكرة لتروح عليها دغري:</p><div class="tbl-wrap"><table class="cmp top-ideas"><tr><th>قديش بتجي</th><th>الفكرة</th></tr><tr><td><span class="t-fire">🔥🔥</span><span class="t-freq">كتير</span></td><td><a href="#types">متنافية ولا مستقلة؟ (والمؤكد والمستحيل)</a></td></tr><tr><td><span class="t-fire">🔥🔥</span><span class="t-freq">كتير</span></td><td><a href="#indep">المستقلة والشرطية: السحب مع إعادة وبدون إعادة</a></td></tr><tr><td><span class="t-fire">🔥</span><span class="t-freq">أحياناً</span></td><td><a href="#ops">الاجتماع والتقاطع والفرق والمتمم</a></td></tr><tr><td><span class="t-fire">🔥</span><span class="t-freq">أحياناً</span></td><td><a href="#omega">فضاء العينة وعدد عناصره</a></td></tr><tr><td><span class="t-fire">📦</span><span class="t-freq">قليل</span></td><td><a href="#equal">الحوادث المتكافئة</a></td></tr><tr><td><span class="t-fire">📦</span><span class="t-freq">قليل</span></td><td><a href="#partition">تجزيء فضاء العينة</a></td></tr><tr><td><span class="t-fire">🧩</span><span class="t-freq">بالآخر</span></td><td><a href="#mega">مثال شامل بيجمع أفكار الفصل بمسألة وحدة</a></td></tr></table></div></div>
+<div class="block" id="omega">
+<h2><span class="idx">1</span> التجربة العشوائية وفضاء العينة</h2>
+<div class="simple"><span class="simple-tag">💬 الفكرة ببساطة</span><b>التجربة العشوائية</b> = أي عملية منعملها لندرس ظاهرة وبتوصّلنا لمجموعة نتائج (منعرف النتائج الممكنة بس ما منعرف شو رح يطلع). و<b>فضاء العينة Ω</b> = مجموعة <b>كل النتائج الممكنة</b> للتجربة.</div><div class="idea-ex"><span class="idea-tag">🥔 بمعمل قرمشني</span><b>رنيم بتفحص كيس</b><div>النتيجتين الممكنتين: «سليم» أو «تالف». فـ <bdi dir=ltr>Ω =</bdi> {سليم، تالف}، متل ما الكتاب بيفحص مصباح: جيد أو تالف.</div></div><div class="tbl-wrap"><table class="cmp"><tr><th>التجربة</th><th>فضاء العينة</th><th>عدد العناصر</th></tr><tr><td><b>رمي قطعة نقود</b></td><td><bdi dir=ltr>Ω = {H, T}</bdi></td><td>2</td></tr><tr><td><b>رمي حجر نرد (الرقم الظاهر)</b></td><td><bdi dir=ltr>Ω = {1, 2, 3, 4, 5, 6}</bdi></td><td>6</td></tr><tr><td><b>نرد، بس بيهمنا زوجي أو فردي</b></td><td><bdi dir=ltr>Ω =</bdi> {زوجي، فردي}</td><td>2</td></tr><tr><td><b>رمي قطعتين (أو قطعة مرتين)</b></td><td><bdi dir=ltr>Ω = {HH, HT, TH, TT}</bdi></td><td>4</td></tr><tr><td><b>رمي حجري نرد متمايزين</b></td><td><bdi dir=ltr>Ω = {(1,1), (1,2), …, (6,6)}</bdi></td><td>36</td></tr></table></div><p>لاحظ: نفس التجربة (رمي النرد) فضاؤها بيختلف حسب <b>شو بيهمنا</b> (الرقم نفسه ولا صفته زوجي/فردي).</p><details class="accordion sol-v2">
+<summary><span class="sum-body">
+<span class="sum-tag">✍️ بنمط تمارين الكتاب</span>
+<span class="sum-q">رنيم بتسحب كيسين ورا بعض وبتسجّل كل واحد سليم (G) أو تالف (D). <b>اكتب فضاء العينة وعدد عناصره</b>.</span>
+<span class="sol-hint">اضغط لتشوف الحل خطوة خطوة ⬇</span></span></summary>
+<div class="sol">
+<div class="sol-step"><div class="sol-why"><span class="sol-n">①</span>كل كيس إلو نتيجتين، والترتيب مهم</div><div class="m calc">2 × 2 = 4</div></div>
+<div class="sol-arrow">⬇</div>
+<div class="sol-step"><div class="sol-why"><span class="sol-n">②</span>منكتب كل الثنائيات</div><div class="m calc"><bdi dir=ltr>Ω = {GG, GD, DG, DD}</bdi></div></div>
+<div class="sol-ans"><span class="sol-lbl">✅ الجواب</span><div class="calc-t">4 عناصر</div></div>
+</div></details>
+<div class="example"><b>⚠️ فخ امتحان:</b> الكتاب كاتب فضاء حجري النرد <bdi dir=ltr>{(0,0), …, (5,5)}</bdi> وهي غلطة طباعة، النرد وجوهه من 1 لـ 6، والمهم إنو العدد <b>36</b> ثنائية.</div>
+</div>
+<div class="block" id="events">
+<h2><span class="idx">2</span> الحادث وأنواعه: بسيط، مركب، أكيد، مستحيل</h2>
+<div class="simple"><span class="simple-tag">💬 الفكرة ببساطة</span><b>الحادث</b> = <b>مجموعة جزئية</b> من فضاء العينة، ومنرمزله بحروف كبيرة A، B… ومنقول إنو الحادث <b>وقع</b> إذا النتيجة يلي طلعت من عناصره.</div><div class="tbl-wrap"><table class="cmp"><tr><th>النوع</th><th>معناه</th><th>مثال (نرد)</th></tr><tr><td><b>بسيط (ابتدائي)</b></td><td>إلو <b>عنصر وحيد</b>، ما بيتجزّأ لأبسط منه</td><td><bdi dir=ltr>{4}</bdi></td></tr><tr><td><b>مركب</b></td><td>مؤلف من عدة حوادث بسيطة</td><td>ظهور زوجي <bdi dir=ltr>A = {2, 4, 6}</bdi></td></tr><tr><td><b>الأكيد (المؤكد)</b></td><td>فضاء العينة <b>Ω</b> نفسه: <b>بيقع دايماً</b></td><td><bdi dir=ltr>{1, …, 6}</bdi></td></tr><tr><td><b>المستحيل</b></td><td>المجموعة الخالية <b>Φ</b>: <b>ما بيقع أبداً</b></td><td>ظهور 7 على نرد</td></tr></table></div><details class="accordion sol-v2">
+<summary><span class="sum-body">
+<span class="sum-tag">✍️ مثال الكتاب (ص102)</span>
+<span class="sum-q">رمينا نرد وطلع <b>4</b>. <b>أي حوادث من هدول وقعت؟</b> <bdi dir=ltr>A = {2, 4, 6}</bdi>، <bdi dir=ltr>B = {3, 4}</bdi>، <bdi dir=ltr>C = {4}</bdi>، <bdi dir=ltr>D = {1, 3, 5}</bdi>.</span>
+<span class="sol-hint">اضغط لتشوف الحل خطوة خطوة ⬇</span></span></summary>
+<div class="sol">
+<div class="sol-step"><div class="sol-why"><span class="sol-n">①</span>الحادث بيقع إذا 4 من عناصره</div><div class="m calc">A ⁨و⁩B ⁨و⁩C ⁨وقعوا، وكمان⁩ Ω</div></div>
+<div class="sol-arrow">⬇</div>
+<div class="sol-step"><div class="sol-why"><span class="sol-n">②</span>D ما فيه 4</div><div class="m calc">D ⁨ما وقع⁩</div></div>
+<div class="sol-ans"><span class="sol-lbl">✅ الجواب</span><div class="calc-t">A وB وC (وΩ دايماً)</div><div class="sol-ans-txt">Ω بيقع بكل الأحوال لهيك اسمو الأكيد، وΦ ما بيقع أبداً.</div></div>
+</div></details>
+<div class="example"><b>⚠️ فخ امتحان:</b> Ω نفسها حادث (لأنها مجموعة جزئية من حالها)، وكمان Φ حادث. لا تنسى إنو الاتنين محسوبين حوادث.</div>
+</div>
+<div class="block" id="types">
+<h2><span class="idx">3</span> الحوادث المتنافية والمتتامة</h2>
+<div class="tbl-wrap"><table class="cmp"><tr><th>النوع</th><th>معناه</th><th>شرطه</th><th>مثال (نرد)</th></tr><tr><td><b>متنافيان</b></td><td><b>مستحيل يقعوا سوا</b></td><td><bdi dir=ltr>A ∩ B = Φ</bdi></td><td>فردي <bdi dir=ltr>{1,3,5}</bdi> و<bdi dir=ltr>{2,4}</bdi></td></tr><tr><td><b>متتامان</b></td><td>واحد بيقع <b>إذا وفقط إذا</b> ما وقع التاني</td><td><bdi dir=ltr>A ∩ B = Φ ، A ∪ B = Ω</bdi></td><td>فردي <bdi dir=ltr>{1,3,5}</bdi> وزوجي <bdi dir=ltr>{2,4,6}</bdi></td></tr></table></div><p>الحادث المتمم لـ A منكتبه <b>Ā</b> وهو <bdi dir=ltr>Ā = Ω − A</bdi>. وبتقدر ترسم الحوادث بـ<b>مخططات فن Venn</b>: Ω مستطيل والحوادث دواير جوّاه.</p><div class="simple"><span class="simple-tag">💬 الفكرة ببساطة</span><b>كل متتامين متنافيين</b>، بس <b>مو كل متنافيين متتامين</b>: <bdi dir=ltr>{1,3,5}</bdi> و<bdi dir=ltr>{2,4}</bdi> ما بيلتقوا، بس اجتماعهن ما بيعطي كل Ω (ناقص 6).</div><div class="idea-ex"><span class="idea-tag">🥔 بمعمل قرمشني</span><b>طعمات الكيس</b><div>إذا الكيس يا ملح يا حار يا جبنة، فـ«ملح» و«حار» <b>متنافيين</b> (ما في كيس الطعمتين)، بس <b>مو متتامين</b> لأنو في جبنة. أما «سليم» و«تالف» متتامين.</div></div><div id="sort-ev"></div><div id="lab-ev"></div>
+</div>
+<div class="block" id="equal">
+<h2><span class="idx">4</span> الحوادث المتكافئة وغير المتكافئة</h2>
+<div class="simple"><span class="simple-tag">💬 الفكرة ببساطة</span><b>المتكافئة</b> = إلها <b>نفس الفرصة</b> بالوقوع. و<b>غير المتكافئة</b> = فرصها مختلفة.</div><div class="tbl-wrap"><table class="cmp"><tr><th>النوع</th><th>مثال الكتاب (ص104)</th></tr><tr><td><b>متكافئة</b></td><td>صورة وكتابة بقطعة نقود متوازنة · حمرا وسودا من صندوق فيه نفس العدد من كل لون</td></tr><tr><td><b>غير متكافئة</b></td><td>حمرا وسودا من صندوق فيه <b>20 حمرا و5 سودا</b></td></tr></table></div><div class="idea-ex"><span class="idea-tag">🥔 بمعمل قرمشني</span><b>خط التعبئة</b><div>إذا بالمستودع 300 كيس ملح و300 حار، سحب كيس ملح وسحب كيس حار <b>متكافئين</b>. وإذا 500 ملح و100 حار <b>غير متكافئين</b>.</div></div>
+</div>
+<div class="block" id="indep">
+<h2><span class="idx">5</span> الحوادث المستقلة والشرطية</h2>
+<div class="tbl-wrap"><table class="cmp"><tr><th>النوع</th><th>معناه</th><th>أمثلة الكتاب</th></tr><tr><td><b>مستقلة</b></td><td>وقوع واحد <b>ما بيأثر ولا بيتأثر</b> بالتاني</td><td>سحب <b>مع إعادة</b> · رميتين لقطعة نقود · 5 على نرد وH على قطعة · النجاح بالإحصاء وبالجغرافيا · حادث سيارة بدمشق وتاني بحمص</td></tr><tr><td><b>شرطية (غير مستقلة)</b></td><td>وقوع واحد <b>بيأثر وبيتأثر</b> بالتاني</td><td>سحب كرتين <b>بدون إعادة</b> · المطر والغيوم والرياح</td></tr></table></div><div class="idea-ex"><span class="idea-tag">🥔 بمعمل قرمشني</span><b>رنيم بتسحب كيسين</b><div>إذا رجّعت الكيس الأول للكرتونة قبل ما تسحب التاني ← <b>مستقلين</b> (الكرتونة متل ما هي). إذا ما رجّعته ← <b>شرطيين</b> (تغيّر يلي ضل بالكرتونة).</div></div><div class="example"><b>⚠️ فخ امتحان:</b> صورة وكتابة <b>بنفس الرمية</b> متنافيين، وحسب الكتاب <b>مو مستقلين</b> (ظهور الصورة بينفي ظهور الكتابة). يعني <b>متنافي ≠ مستقل</b>، والمتنافيين ما بيكونوا مستقلين.</div><p id="indep-coins">أما H على <b>قطعة</b> وH على <b>قطعة تانية</b> ← مستقلين، لأنو وحدة ما بتنفي التانية ولا بتتعلّق فيها.</p>
+</div>
+<div class="block" id="ops">
+<h2><span class="idx">6</span> العمليات على الحوادث: اجتماع، تقاطع، فرق</h2>
+<div class="tbl-wrap"><table class="cmp"><tr><th>العملية</th><th>الرمز</th><th>بتقع إيمتى</th></tr><tr><td><b>الاجتماع</b></td><td>A ∪ B</td><td>وقع واحد منهن <b>على الأقل</b> (A أو B أو الاتنين)</td></tr><tr><td><b>التقاطع</b></td><td>A ∩ B</td><td>وقعوا الاتنين <b>سوا</b></td></tr><tr><td><b>الفرق</b></td><td>A − B</td><td>وقع A <b>وما وقع</b> B</td></tr><tr><td><b>الفرق</b></td><td>B − A</td><td>وقع B وما وقع A</td></tr><tr><td><b>المتمم</b></td><td>Ā</td><td>ما وقع A</td></tr></table></div><p>وبشكل عام: <b>اجتماع عدة حوادث</b> بيقع إذا وقع واحد منها على الأقل، و<b>تقاطعها</b> بيقع إذا وقعت كلها سوا. و<b>تقاطع الحوادث المتنافية = Φ</b>.</p><details class="accordion sol-v2">
+<summary><span class="sum-body">
+<span class="sum-tag">✍️ مثال الكتاب (ص105–106)</span>
+<span class="sum-q">A = إصابة الهدف بالطلقة الأولى، وB = إصابته بالطلقة التانية. <b>اشرح معنى</b> <bdi dir=ltr>A ∪ B</bdi> و<bdi dir=ltr>A ∩ B</bdi> و<bdi dir=ltr>A − B</bdi>.</span>
+<span class="sol-hint">اضغط لتشوف الحل خطوة خطوة ⬇</span></span></summary>
+<div class="sol">
+<div class="sol-step"><div class="sol-why"><span class="sol-n">①</span><bdi dir=ltr>A ∪ B</bdi></div><div class="m calc">⁨انصاب الهدف بطلقة وحدة⁩ <b>⁨على الأقل⁩</b></div></div>
+<div class="sol-arrow">⬇</div>
+<div class="sol-step"><div class="sol-why"><span class="sol-n">②</span><bdi dir=ltr>A ∩ B</bdi></div><div class="m calc">⁨انصاب⁩ <b>⁨بالطلقتين⁩</b></div></div>
+<div class="sol-arrow">⬇</div>
+<div class="sol-step"><div class="sol-why"><span class="sol-n">③</span><bdi dir=ltr>A − B</bdi></div><div class="m calc">⁨انصاب بالأولى⁩ <b>⁨وما انصاب⁩</b> ⁨بالتانية⁩</div></div>
+<div class="sol-ans"><span class="sol-lbl">✅ الجواب</span><div class="calc-t">على الأقل وحدة ، الاتنين ، الأولى بس</div></div>
+</div></details>
+<details class="accordion sol-v2">
+<summary><span class="sum-body">
+<span class="sum-tag">✍️ بنمط تمارين الكتاب</span>
+<span class="sum-q">رمينا نرد: <bdi dir=ltr>A = {2, 4, 6}</bdi> (زوجي) و<bdi dir=ltr>B = {4, 5, 6}</bdi> (أكبر من 3). <b>أوجد الاجتماع والتقاطع والفرق والمتمم</b>.</span>
+<span class="sol-hint">اضغط لتشوف الحل خطوة خطوة ⬇</span></span></summary>
+<div class="sol">
+<div class="sol-step"><div class="sol-why"><span class="sol-n">①</span>الاجتماع</div><div class="m calc"><bdi dir=ltr>A ∪ B = {2, 4, 5, 6}</bdi></div></div>
+<div class="sol-arrow">⬇</div>
+<div class="sol-step"><div class="sol-why"><span class="sol-n">②</span>التقاطع</div><div class="m calc"><bdi dir=ltr>A ∩ B = {4, 6}</bdi></div></div>
+<div class="sol-arrow">⬇</div>
+<div class="sol-step"><div class="sol-why"><span class="sol-n">③</span>الفرق</div><div class="m calc"><bdi dir=ltr>A − B = {2}</bdi></div><div class="m calc"><bdi dir=ltr>B − A = {5}</bdi></div></div>
+<div class="sol-arrow">⬇</div>
+<div class="sol-step"><div class="sol-why"><span class="sol-n">④</span>المتمم</div><div class="m calc"><bdi dir=ltr>Ā = {1, 3, 5}</bdi></div></div>
+<div class="sol-ans"><span class="sol-lbl">✅ الجواب</span><div class="calc-t"><bdi dir=ltr>A ∩ B = {4, 6}</bdi> وهكذا</div><div class="sol-ans-txt">وبما إنو التقاطع مو فاضي، A وB مو متنافيين.</div></div>
+</div></details>
+
+</div>
+<div class="block" id="partition">
+<h2><span class="idx">7</span> تجزيء حادث (تجزيء فضاء العينة)</h2>
+<div class="simple"><span class="simple-tag">💬 الفكرة ببساطة</span>الحوادث <bdi dir=ltr>B1, B2, …, Bn</bdi> بتشكّل <b>تجزيء</b> لـ Ω إذا تحقق شرطين: <b>①</b> متنافية <b>مثنى مثنى</b> (كل اتنين ما بيلتقوا) و<b>②</b> اجتماعها = <b>الحادث الأكيد Ω</b>.</div><details class="accordion sol-v2">
+<summary><span class="sum-body">
+<span class="sum-tag">✍️ مثال الكتاب (ص107)</span>
+<span class="sum-q"><b>هل أوجه حجر النرد</b> <bdi dir=ltr>{1}, {2}, …, {6}</bdi> <b>بتشكّل تجزيء؟</b></span>
+<span class="sol-hint">اضغط لتشوف الحل خطوة خطوة ⬇</span></span></summary>
+<div class="sol">
+<div class="sol-step"><div class="sol-why"><span class="sol-n">①</span>كل وجهين متنافيين</div><div class="m calc">⁨ما في رمية بيطلع فيها وجهين⁩</div></div>
+<div class="sol-arrow">⬇</div>
+<div class="sol-step"><div class="sol-why"><span class="sol-n">②</span>واجتماعها</div><div class="m calc"><bdi dir=ltr>{1} ∪ … ∪ {6} = Ω</bdi></div></div>
+<div class="sol-ans"><span class="sol-lbl">✅ الجواب</span><div class="calc-t">نعم، تجزيء</div><div class="sol-ans-txt">وكمان اختيار صندوق من بين 4 صناديق مختلفة (كل واحد فيه منتج) بيشكّل تجزيء.</div></div>
+</div></details>
+<div class="idea-ex"><span class="idea-tag">🥔 بمعمل قرمشني</span><b>طعمات قرمشني</b><div>إذا المعمل بيعمل 3 طعمات بس، فالحوادث «ملح» و«حار» و«جبنة» تجزيء: ما في كيس طعمتين، وكل كيس واحد منهن.</div></div>
+</div>
+<div class="block" id="mega-block"><h2><span class="idx">🧩</span> مثال شامل — كل الفصل بمسألة وحدة</h2><div id="mega"></div></div>
+
+<div id="case-study-mount"></div>
+
+<div class="block" id="flash"><h2><span class="idx">🗂️</span> بطاقات فلاش — اضغط على البطاقة لتقلبها</h2><div id="activity-flash"></div></div>
+
+<div class="next-actions">
+  <a href="chapter-5-practice.html" class="btn btn-teal">🧠 تدريب حر (بلا قفل)</a>
+  <a href="chapter-5-exam.html" class="btn btn-primary">📝 امتحان الفصل (يفتح الفصل السادس)</a>
+  <a href="../index.html" class="btn btn-ghost">رجوع لخارطة المقرر</a>
+</div>
+</div>
+
+<div class="wrap" style="margin-bottom:28px"><div id="comments"></div></div>
+
+<footer class="site-footer">
+  <img src="../assets/img/support-channel-logo.png" alt="Support Channel" class="footer-logo">
+  <div class="footer-brand">Support Channel</div>
+  <div class="footer-links">
+    <a href="https://t.me/karkinlysupportchannel" target="_blank" rel="noopener">📢 قناة التلغرام</a>
+    <a href="https://t.me/karkinlySupportGroup" target="_blank" rel="noopener">💬 غروب النقاش</a>
+    <a href="https://t.me/SVU_BSCM_BOT" target="_blank" rel="noopener">🎥 بوت المحاضرات المسجلة</a>
+  </div>
+  <div class="prepared-by">Prepared by: Bashar Karkinly</div>
+  <div class="copyright">كلن ع تلغرام 🔵 · جميع الحقوق محفوظة لقناة Support Channel</div>
+</footer>
+
+<script src="../../../assets/config.js"></script>
+<script src="../../../assets/auth.js"></script>
+<script src="../../../assets/shell.js"></script>
+<script>SCShell.init();</script>
+<script src="../../../assets/comments.js"></script>
+<script>SCComments.mount(document.getElementById("comments"),{course_id:"GMA402",chapter_id:"5",lazy:true});</script>
+<script>window.SITE_PREFIX = "../";</script>
+<script src="../assets/app.js?v=20261216a"></script>
+<script src="../assets/data/course-manifest.js?v=20261216a"></script>
+<script src="../assets/extras.js?v=20261216a"></script>
+<script src="../assets/data/ch5-flashcards.js?v=20261216a"></script>
+<script>
+
+renderSortGame("sort-ev", {
+  hint: "كل زوج حوادث من أي نوع؟",
+  buckets: [ {key:"x", label:"متنافيين"}, {key:"i", label:"مستقلين"}, {key:"c", label:"شرطيين (غير مستقلين)"} ],
+  items: [
+    {text:"صورة وكتابة برمية وحدة لقطعة نقود", bucket:"x", why:"ما بيقعوا سوا (وحسب الكتاب مو مستقلين)."},
+    {text:"كيس حمرا بالسحبة الأولى وبالتانية مع إعادة", bucket:"i", why:"الإعادة بترجّع الكرتونة متل ما كانت."},
+    {text:"كيس تالف بالسحبة الأولى وبالتانية بدون إعادة", bucket:"c", why:"السحبة الأولى غيّرت يلي ضل."},
+    {text:"5 على نرد وH على قطعة نقود", bucket:"i", why:"وحدة ما إلها علاقة بالتانية."},
+    {text:"ظهور 1 وظهور 6 برمية نرد وحدة", bucket:"x", why:"وجه واحد بيطلع."},
+    {text:"هطول المطر ووجود الغيوم", bucket:"c", why:"المطر مرتبط بالغيوم."},
+    {text:"النجاح بالإحصاء والنجاح بالجغرافيا", bucket:"i", why:"مثال الكتاب للمستقلة."}
+  ]
+});
+renderEventLab("lab-ev", {title:"جرّب بإيدك: حوادث رمي نرد", note:"رمينا حجر نرد.", omega:[1,2,3,4,5,6], A:[2,4,6], B:[4,5,6]});
+renderCaseStudy("case-study-mount", {
+  title: "رنيم وكيسين من الكرتونة",
+  scenario: "بكرتونة 20 كيس فيها 3 تالفين. رنيم سحبت كيس، شافته، و<b>ما رجّعته</b>، بعدين سحبت كيس تاني.",
+  question: "حسب الكتاب، الحادثين «الأول تالف» و«التاني تالف» شو نوعهن؟",
+  options: ["شرطيين (غير مستقلين)", "مستقلين", "متنافيين", "متتامين"],
+  answerIndex: 0,
+  explanation: "السحب <b>بدون إعادة</b>: نتيجة الأول بتغيّر يلي ضل بالكرتونة (إذا كان تالف بيضل 2 تالفين من 19). فالحادثين <b>شرطيين</b>. لو رجّعت الكيس كانوا مستقلين. وما هنن متنافيين لأنو ممكن الاتنين يطلعوا تالفين."
+});
+renderMathProblem("mega", {
+  tag: "🧩 مثال شامل",
+  title: "رنيم بتفحص كيسين",
+  scenario: "رنيم بتسحب كيسين ورا بعض <b>مع إعادة</b> وبتسجّل كل واحد سليم (G) أو تالف (D). الحادث <b>A</b> = الكيس الأول تالف، والحادث <b>B</b> = الكيس التاني تالف.",
+  steps: [
+    {type:"num", q:"قديش عدد عناصر <b>فضاء العينة</b> Ω؟", answer:4, hint:"كل كيس نتيجتين، والترتيب مهم.", explain:"Ω = {GG, GD, DG, DD} ← 4", result:{label:"|Ω|", value:"4"}},
+    {type:"mcq", q:"شو عناصر الحادث <b>A</b> (الأول تالف)؟", options:["{DG, DD}","{GD, DD}","{DD}","{GG, GD}"], answer:0, hint:"الحرف الأول D.", explain:"الأول D: DG وDD.", result:{label:"A", value:"{DG, DD}"}},
+    {type:"num", q:"قديش عنصر بـ <b>A ∪ B</b> (تالف واحد على الأقل)؟", answer:3, hint:"كل شي إلا GG.", explain:"{GD, DG, DD} ← 3", result:{label:"|A ∪ B|", value:"3"}},
+    {type:"mcq", q:"شو هو <b>A ∩ B</b>؟", options:["{DD}","{DG, GD}","Φ","{GG}"], answer:0, hint:"الاتنين تالفين.", explain:"بس DD.", result:{label:"A ∩ B", value:"{DD}"}},
+    {type:"mcq", q:"شو هو <b>A − B</b>؟", options:["{DG}","{GD}","{DD}","{DG, DD}"], answer:0, hint:"الأول تالف والتاني سليم.", explain:"DG بس.", result:{label:"A − B", value:"{DG}"}},
+    {type:"mcq", q:"هل A وB <b>متنافيين</b>؟", options:["لا، لأن A ∩ B مو فاضي","إي، لأنهن حادثين مختلفين","إي، لأن A ∪ B = Ω"], answer:0, hint:"شوف التقاطع.", explain:"A ∩ B = {DD} ≠ Φ ← مو متنافيين.", result:{label:"متنافيين؟", value:"لا"}},
+    {type:"mcq", q:"والسحب <b>مع إعادة</b>، فـ A وB:", options:["مستقلين","شرطيين","متتامين"], answer:0, hint:"الإعادة بترجّع الكرتونة متل ما كانت.", explain:"مع إعادة ← <b>مستقلين</b>.", result:{label:"النوع", value:"مستقلين"}}
+  ]
+});
+
+renderFlashcards("activity-flash", CH5_FLASHCARDS);
+</script>
+<script src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js" integrity="sha384-7zkQWkzuo3B5mTepMUcHkMB5jZaolc2xDwL6VFqjFALcbeS9Ggm/Yr2r3Dy4lfFg" crossorigin="anonymous"></script>
+<script src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js" integrity="sha384-43gviWU0YVjaDtb/GhzOouOXtZMP/7XUzwPTstBeZFe/+rCMvRwr4yROQP43s0Xk" crossorigin="anonymous"></script>
+<script src="../assets/math.js?v=20261216a"></script>
+</body>
+</html>

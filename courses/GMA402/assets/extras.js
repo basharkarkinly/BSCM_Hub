@@ -573,3 +573,37 @@ function renderDispLab(containerId, cfg){
   root.querySelectorAll("textarea").forEach(t => t.addEventListener("input", run));
   run();
 }
+
+/* ---------- ف5: مختبر الحوادث (اجتماع/تقاطع/فرق/متمم) ---------- */
+function renderEventLab(containerId, cfg){
+  const root = document.getElementById(containerId);
+  const om = cfg.omega, A = new Set(cfg.A || []), B = new Set(cfg.B || []);
+  const B_ = x => `<bdi dir="ltr">${x}</bdi>`, set = s => B_("{" + om.filter(x => s.has(x)).join(", ") + "}"), emp = s => s.size ? set(s) : B_("Φ");
+  root.innerHTML = `
+  <div class="lab">
+    <div class="lab-head"><span class="lab-tag">🧪 مختبر الحوادث</span><b>${cfg.title}</b></div>
+    <p class="lab-list">${cfg.note || ""} فضاء العينة ${B_("Ω = {" + om.join(", ") + "}")}. اكبس على العناصر لتحطها بالحادث A أو B:</p>
+    <div class="ev-row"><span class="ev-l">A</span>${om.map(x => `<button class="ev-b" data-e="A" data-x="${x}">${x}</button>`).join("")}</div>
+    <div class="ev-row"><span class="ev-l">B</span>${om.map(x => `<button class="ev-b" data-e="B" data-x="${x}">${x}</button>`).join("")}</div>
+    <div class="lab-out" data-o="o"></div>
+  </div>`;
+  root.querySelectorAll(".ev-b").forEach(b => b.addEventListener("click", () => {
+    const S = b.dataset.e === "A" ? A : B, x = om.find(v => String(v) === b.dataset.x);
+    S.has(x) ? S.delete(x) : S.add(x); run(); }));
+  function run(){
+    root.querySelectorAll(".ev-b").forEach(b => { const S = b.dataset.e === "A" ? A : B; b.classList.toggle("on", S.has(om.find(v => String(v) === b.dataset.x))); });
+    const U = new Set(om.filter(x => A.has(x) || B.has(x))), I = new Set(om.filter(x => A.has(x) && B.has(x)));
+    const AmB = new Set(om.filter(x => A.has(x) && !B.has(x))), BmA = new Set(om.filter(x => B.has(x) && !A.has(x))), Ac = new Set(om.filter(x => !A.has(x)));
+    const excl = I.size === 0, comp = excl && U.size === om.length;
+    const row = (k, v, w) => `<tr><td>${B_(k)}</td><td>${v}</td><td>${w}</td></tr>`;
+    root.querySelector('[data-o="o"]').innerHTML = `<div class="tbl-wrap"><table class="cmp lab-t ev-t"><tr><th>العملية</th><th>النتيجة</th><th>بتقع إيمتى؟</th></tr>
+      ${row("A", emp(A), "")}${row("B", emp(B), "")}
+      ${row("A ∪ B", emp(U), "إذا وقع واحد منهن <b>على الأقل</b>")}
+      ${row("A ∩ B", emp(I), "إذا وقعوا <b>سوا</b>")}
+      ${row("A − B", emp(AmB), "إذا وقع A <b>وما وقع</b> B")}
+      ${row("B − A", emp(BmA), "إذا وقع B وما وقع A")}
+      ${row("Ā", emp(Ac), "إذا <b>ما وقع</b> A")}</table></div>
+      <div class="lab-list">${excl ? "✅ A وB <b>متنافيين</b> لأن " + B_("A ∩ B = Φ") : "❌ A وB <b>مو متنافيين</b> لأن بيناتهن عناصر مشتركة"}${comp ? "، وكمان <b>متتامين</b> لأن " + B_("A ∪ B = Ω") + " (يعني B = Ā)" : (excl ? "، بس <b>مو متتامين</b> لأن اجتماعهن ما بيعطي كل Ω" : "")}.</div>`;
+  }
+  run();
+}

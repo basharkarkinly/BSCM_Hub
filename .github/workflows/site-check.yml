@@ -1,0 +1,53 @@
+# فحص تلقائي لكل PR: روابط محلية مكسورة + أغلاط HTML + أغلاط JS + تذكير بـ ?v=
+name: فحص الموقع
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: 🔗 الروابط المحلية (كل الصفحات)
+        run: node tools/check-links.js
+
+      - name: 📄 أغلاط HTML (كل الصفحات)
+        run: npx --yes html-validate@9 "**/*.html"
+
+      - name: 🧩 أغلاط JavaScript (الملفات يلي تغيّرت بس)
+        if: github.event_name == 'pull_request'
+        run: |
+          fail=0
+          for f in $(git diff --name-only --diff-filter=AM origin/${{ github.base_ref }}...HEAD -- '*.js'); do
+            node --check "$f" || { echo "::error file=$f::غلط بالكود"; fail=1; }
+          done
+          exit $fail
+
+      - name: 🔢 تذكير برقم النسخة ?v=
+        if: github.event_name == 'pull_request'
+        run: |
+          base=origin/${{ github.base_ref }}
+          changed=$(git diff --name-only --diff-filter=M $base...HEAD -- '*.css' '*.js' | grep -v '^tools/' | grep -v '^\.github/' || true)
+          [ -z "$changed" ] && { echo "ما تغيّر CSS/JS"; exit 0; }
+          fail=0
+          for f in $changed; do
+            name=$(basename "$f")
+            if ! git diff $base...HEAD -- '*.html' '*.js' | grep -E "^\+.*${name}\?v=" >/dev/null; then
+              echo "::error file=$f::تعدّل $f بس ما تغيّر رقم ${name}?v= بأي صفحة"
+              fail=1
+            fi
+          done
+          exit $fail

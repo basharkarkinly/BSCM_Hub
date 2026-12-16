@@ -217,3 +217,19 @@ details.sol-v2 .sol-step .m{ margin-top:4px; padding:4px 0; overflow-x:auto; ove
 .def-box{ background:#FFF7E6; border:1px solid #F0D9A8; border-right:5px solid #D97706; border-radius:12px; padding:10px 14px; margin:10px 0; line-height:1.95; }
 .def-box .def-tag{ display:inline-block; font-weight:800; color:#92400E; font-size:.85rem; margin-left:6px; }
 .idea-ex .idea-tag{ display:inline-block; font-size:.78rem; font-weight:800; color:#fff; background:#8B5A2B; border-radius:99px; padding:1px 10px; margin-bottom:4px; }
+
+/* BQM502 (2026-12-17): منع الفيض الأفقي، دوائر الخط الزمني، لعبة وصل مدمجة، عمود الحفظ */
+html,body{ overflow-x:hidden; }
+.wrap,.wrap-wide{ max-width:100%; box-sizing:border-box; }
+img,svg,video{ max-width:100%; }
+.tbl-wrap{ max-width:100%; overflow-x:auto; -webkit-overflow-scrolling:touch; }
+table.cmp th,table.cmp td{ overflow-wrap:anywhere; }
+table.cmp.mem td:last-child{ background:#F3EFFF; font-weight:600; }
+.quick-grid{ grid-template-columns:repeat(auto-fill,minmax(min(240px,100%),1fr)); }
+.flash-grid{ grid-template-columns:repeat(auto-fill,minmax(min(240px,100%),1fr)); }
+.timeline .marker{ font-size:.68rem; font-weight:800; line-height:1.1; text-align:center; padding:0 2px; box-sizing:border-box; }
+.mg-grid{ grid-template-columns:minmax(0,1fr) minmax(0,1fr); }
+.mg-card{ overflow-wrap:anywhere; min-height:42px; padding:8px; }
+.mg-howto{ padding:8px 10px; font-size:.86rem; line-height:1.7; }
+.keyword-chip{ max-width:100%; overflow-wrap:anywhere; }
+.callout div[dir="ltr"]{ overflow-x:auto; max-width:100%; }

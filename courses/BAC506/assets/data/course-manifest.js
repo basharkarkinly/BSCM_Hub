@@ -20,20 +20,14 @@ const COURSE_EXTRA_LINKS = [
   {title:"🧮 المرجع السريع والقوانين", href:"pages/quick-reference.html"}
 ];
 
-/* يحسب حالة الفتح لكل فصل بالترتيب (فتح متسلسل: كل فصل بينفتح بعد ما يخلص الطالب امتحان الفصل اللي قبلو) */
+/* يحسب حالة كل فصل. المسجّل: كل الفصول والامتحانات مفتوحة وقت ما بدو (بلا فتح متسلسل).
+   الزائر (بلا حساب): الفصل الأول بس، والباقي بيطلعلو «🔑 سجّل دخول · مجاناً» (shell.js) */
 function computeChapterUnlockStatus(){
-  let unlocked = true;
-  return COURSE_CHAPTERS.map(ch => {
-    const withActive = { ...ch, active: unlocked };
-    if(unlocked){
-      const state = getChapterState(ch.key);
-      withActive.passed = !!state.passed;
-      withActive.attempted = state.attempts > 0;
-      // الفصل اللي بعدو بينفتح أول ما الطالب يخلّص امتحان هالفصل (أي علامة)، و90%+ = إتقان
-      unlocked = !!state.passed || state.attempts > 0;
-    } else {
-      withActive.passed = false;
-    }
-    return withActive;
+  let member = false;
+  try { const s = window.SCAuth && SCAuth.getSession(); member = !!(s && s.token); } catch(e){}
+  return COURSE_CHAPTERS.map((ch, i) => {
+    const state = getChapterState(ch.key);
+    const active = member || i === 0;
+    return { ...ch, active, passed: active && !!state.passed, attempted: active && state.attempts > 0 };
   });
 }

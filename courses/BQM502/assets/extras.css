@@ -220,7 +220,7 @@ details.sol-v2 .sol-step .m{ margin-top:4px; padding:4px 0; overflow-x:auto; ove
 
 /* BQM502 (2026-12-17): منع الفيض الأفقي، دوائر الخط الزمني، لعبة وصل مدمجة، عمود الحفظ */
 html,body{ overflow-x:hidden; }
-.wrap,.wrap-wide{ max-width:100%; box-sizing:border-box; }
+.wrap,.wrap-wide{ box-sizing:border-box; } /* لا نلمس max-width: عرض القراءة 920/1180 من style.css متل باقي المقررات */
 img,svg,video{ max-width:100%; }
 .tbl-wrap{ max-width:100%; overflow-x:auto; -webkit-overflow-scrolling:touch; }
 table.cmp th,table.cmp td{ overflow-wrap:anywhere; }
@@ -233,3 +233,34 @@ table.cmp.mem td:last-child{ background:#F3EFFF; font-weight:600; }
 .mg-howto{ padding:8px 10px; font-size:.86rem; line-height:1.7; }
 .keyword-chip{ max-width:100%; overflow-wrap:anywhere; }
 .callout div[dir="ltr"]{ overflow-x:auto; max-width:100%; }
+
+/* BQM502 (2026-12-17): عرض الموبايل — حشوات أضيق وجداول 3 أعمدة مقروءة بلا فيض */
+@media (max-width:640px){
+  .wrap,.wrap-wide{ padding:0 12px; }
+  .block{ padding:18px 14px; }
+  .chapter-intro-box{ padding:16px 14px; }
+  .topbar{ padding:12px 14px; flex-wrap:wrap; gap:6px 12px; }
+  .topbar nav{ gap:12px; font-size:.86rem; flex-wrap:wrap; }
+  .hero{ padding:36px 0 44px; }
+  .hero-inner > div{ min-width:0 !important; }
+  table.cmp{ font-size:.84rem; line-height:1.7; }
+  table.cmp th,table.cmp td{ padding:7px 6px; }
+  table.cmp.mem{ table-layout:fixed; }
+  table.cmp.mem th:nth-child(1){ width:26%; }
+  table.cmp.mem th:nth-child(2){ width:37%; }
+  table.cmp.mem th:nth-child(3){ width:37%; }
+  .simple,.idea-ex,.def-box{ padding:10px 12px; }
+  .timeline li{ padding-inline-start:38px; }
+  .timeline .marker{ font-size:.6rem; letter-spacing:-.02em; }
+  .x-sort{ padding:14px 12px; }
+  .x-sort-btns{ grid-template-columns:repeat(3,minmax(0,1fr)); gap:8px; }
+  .x-sort-btns button{ padding:10px 4px; font-size:.84rem; line-height:1.5; overflow-wrap:anywhere; }
+  .x-sort-buckets{ grid-template-columns:minmax(0,1fr) minmax(0,1fr); }
+  .gp{ padding:14px 12px; }
+  .gp-actions .btn{ padding:10px 14px; }
+  .next-actions .btn{ flex:1 1 160px; justify-content:center; text-align:center; }
+}
+@media (max-width:380px){
+  table.cmp{ font-size:.8rem; }
+  .x-sort-btns button{ font-size:.8rem; }
+}

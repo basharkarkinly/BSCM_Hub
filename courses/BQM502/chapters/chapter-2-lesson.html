@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>الفصل 2 — البرمجة الخطية والحل البياني | BQM502</title>
+<!-- og -->
+<meta name="description" content="شرح مبسّط، تدريب وامتحانات تفاعلية لمقرر BQM502 بحوث العمليات — مجاناً على Support Channel.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Support Channel">
+<meta property="og:title" content="الفصل 2 — البرمجة الخطية والحل البياني | BQM502">
+<meta property="og:description" content="شرح مبسّط، تدريب وامتحانات تفاعلية لمقرر BQM502 بحوث العمليات — مجاناً على Support Channel.">
+<meta property="og:url" content="https://basharkarkinly.github.io/BSCM_Hub/courses/BQM502/chapters/chapter-2-lesson.html">
+<meta property="og:image" content="https://basharkarkinly.github.io/BSCM_Hub/assets/img/og-cover.jpg?v=2">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="ar_AR">
+<meta name="twitter:card" content="summary_large_image">
+<!-- /og -->
+<link rel="icon" type="image/png" sizes="192x192" href="../../../assets/img/favicon.png">
+<link rel="apple-touch-icon" href="../../../assets/img/favicon.png">
+<style>.guard{visibility:hidden}</style>
+<link rel="stylesheet" href="../assets/style.css?v=20261217bqm6">
+<link rel="stylesheet" href="../assets/extras.css?v=20261217bqm6">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" integrity="sha384-nB0miv6/jRmo5UMMR1wu3Gz6NLsoTkbqJghGIsx//Rlm+ZU03BU6SQNC66uf4l5+" crossorigin="anonymous">
+</head>
+<body class="guard">
+<div class="topbar">
+  <div class="brand"><a href="../../../index.html" title="الصفحة الرئيسية" style="display:flex;"><img src="../../../assets/img/support-channel-logo.png" alt="Support Channel" class="brand-logo"></a><a href="../index.html" style="text-decoration:none;">BQM502 — بحوث العمليات</a></div>
+  <nav><a href="../index.html">خارطة المقرر</a></nav>
+</div>
+<div class="lesson-header"><div class="wrap">
+<div class="eyebrow">الفصل الثاني</div><h1>البرمجة الخطية والحل البياني</h1>
+<p>عندك موارد قليلة وبدائل كتيرة؟ منحوّل المشكلة لمعادلات خطية، ومنرسمها، ومنشوف بعيننا وين أحسن حل. هاد الفصل هو أساس كل يلي جاي بعده.</p>
+</div></div>
+<div class="wrap content">
+
+<div class="chapter-intro-box">
+  <h4>🔑 كلمات الفصل</h4>
+  <div>
+    <span class="keyword-chip">البرمجة الرياضية</span><span class="keyword-chip">البرمجة الخطية</span>
+    <span class="keyword-chip">المنطقة المقبولة</span><span class="keyword-chip">الحل الأمثل</span>
+    <span class="keyword-chip">الحل البياني</span><span class="keyword-chip">فرضيات البرمجة الخطية</span>
+  </div>
+  <p style="margin-top:10px;">⭐ أسئلة الفصل بنهاية الكتاب (ص101–105) كلها ببنك الأسئلة هون، وهي التركيز. ومسائل الحل البياني بتجي بالدورات دايماً.</p>
+</div>
+
+<div class="block" id="top-ideas"><h2><span class="idx">🎯</span> أهم أفكار الفصل للامتحان</h2>
+<div class="tbl-wrap"><table class="cmp top-ideas"><tr><th>قديش بتجي</th><th>الفكرة</th></tr>
+<tr><td><span class="t-fire">🔥🔥🔥</span><span class="t-freq">كتير كتير</span></td><td><a href="#optimal">الحل البياني: الذرى وقيمة Z عند كل ذروة</a></td></tr>
+<tr><td><span class="t-fire">🔥🔥🔥</span><span class="t-freq">كتير كتير</span></td><td><a href="#formulation">صياغة المشكلة: متغيرات وهدف وقيود</a></td></tr>
+<tr><td><span class="t-fire">🔥🔥</span><span class="t-freq">كتير</span></td><td><a href="#assumptions">الفرضيات الخمسة للبرمجة الخطية</a></td></tr>
+<tr><td><span class="t-fire">🔥🔥</span><span class="t-freq">كتير</span></td><td><a href="#graphical">رسم القيود والمنطقة المقبولة</a></td></tr>
+<tr><td><span class="t-fire">🔥🔥</span><span class="t-freq">كتير</span></td><td><a href="#special">الحالات الخاصة الأربع</a></td></tr>
+<tr><td><span class="t-fire">🔥</span><span class="t-freq">أحياناً</span></td><td><a href="#concept">البرمجة الرياضية ومتطلباتها</a></td></tr>
+<tr><td><span class="t-fire">🧩</span><span class="t-freq">بالآخر</span></td><td><a href="#mega">مثال شامل بيجمع الفصل بقصة وحدة</a></td></tr>
+</table></div></div>
+<div class="block" id="concept"><h2><span class="idx">1</span> البرمجة الرياضية… والخطية جزء منها</h2>
+<div class="simple"><span class="simple-tag">💬 الفكرة ببساطة</span>«برمجة» هون مو برمجة كمبيوتر! معناها <strong>تخطيط</strong>: كيف نوزّع موارد قليلة على شغل كتير بأحسن طريقة. والخطية يعني كل العلاقات خطوط مستقيمة، بلا تربيع وبلا ضرب متغير بمتغير.</div>
+<div class="def-box"><span class="def-tag">📌 تعريف بينحفظ</span><strong>البرنامج الرياضي <span dir='ltr'>Mathematical Program</span></strong>: نمذجة المشكلة بصيغ رياضية تتكون من <strong>متغيرات قرار</strong> تأخذ قيماً عددية، و<strong>تابع هدف</strong> من نمط تعظيم أو تصغير، و<strong>قيود</strong> على شكل معادلات أو متراجحات تعبّر عن حدود الموارد.</div>
+<div class="idea-ex"><span class="idea-tag">🚚 عند مصباح كومبلكس — شركة «النقلة النوعية»</span>مصباح عندو 5 شاحنات وخطوط الشام–حلب والشام–حمص والشام–اللاذقية. كل يوم نفس السؤال: كم رحلة لكل خط حتى يكون الربح أكبر؟ هي مشكلة برمجة خطية بعينها.</div>
+<h3>متطلبات البرمجة الرياضية ⭐</h3>
+<div class="tbl-wrap"><table class="cmp mem"><thead><tr><th>الفكرة</th><th>افهمها هيك</th><th>🧠 احفظا هيك</th></tr></thead><tbody><tr><td><strong>هدف محدد</strong></td><td data-label="افهمها هيك">في شي بدنا نكبّرو (ربح) أو نصغّرو (تكلفة)</td><td data-label="🧠 احفظا هيك">بلا هدف، ما في «أحسن»</td></tr><tr><td><strong>موارد/متغيرات محدودة</strong></td><td data-label="افهمها هيك">الشاحنات والساعات والمصاري إلها سقف</td><td data-label="🧠 احفظا هيك">لو الموارد لا نهائية، خد يلي بدك وخلص</td></tr><tr><td><strong>بدائل متعددة</strong></td><td data-label="افهمها هيك">أكتر من طريقة لتوزيع الموارد</td><td data-label="🧠 احفظا هيك">بديل واحد = ما في قرار</td></tr><tr><td><strong>علاقات خطية</strong></td><td data-label="افهمها هيك">الهدف والقيود بصيغ خطية بالبرمجة الخطية</td><td data-label="🧠 احفظا هيك">خط مستقيم، مو منحنى</td></tr></tbody></table></div>
+<p>النماذج بتختلف حسب <strong>طبيعة متغيرات القرار وشكل تابع الهدف والقيود</strong>: خطية، غير خطية، بأعداد صحيحة، احتمالية… والبرمجة الخطية هي الأشهر لأنها بتنحل بسهولة وبتكفي أغلب المشاكل العملية. ونماذج البرمجة الرياضية هي <strong>نماذج صناعة قرارات</strong>.</p>
+<div class="def-box"><span class="def-tag">📌 تعريف بينحفظ</span><strong>الأمثلة <span dir='ltr'>Optimization</span></strong>: البحث عن القيمة المثلى لتابع متعدد المتغيرات تحت قيود محددة. و<strong>الحل الأمثل</strong> هو أفضل الحلول المقبولة: أكبر قيمة للهدف بالتعظيم، أو أصغرها بالتصغير.</div>
+<div class="example"><span class="tag">⚠️ فخ امتحان</span> «بحوث العمليات مجموعة من النماذج الرياضية <strong>حصراً</strong> لطرح المشكلة وحلها» ← <strong>خطأ</strong>. كلمة «حصراً» هي الفخ. وكمان: «لا فرق بين الأهداف والقيود» ← <strong>خطأ</strong>، وما فينا نبدّل بيناتهن.</div>
+</div>
+<div class="block" id="assumptions"><h2><span class="idx">2</span> الفرضيات الخمسة ⭐</h2>
+<div class="simple"><span class="simple-tag">💬 الفكرة ببساطة</span>قبل ما نرسم ونحل، لازم المشكلة تحترم خمس قواعد. إذا وحدة انكسرت، النموذج الخطي بيكذب علينا.</div>
+<div class="tbl-wrap"><table class="cmp mem"><thead><tr><th>الفكرة</th><th>افهمها هيك</th><th>🧠 احفظا هيك</th></tr></thead><tbody><tr><td><strong>1. التأكد التام Certainty</strong></td><td data-label="افهمها هيك">كل المعاملات معروفة ومؤكدة: الربح والتكلفة والموارد أرقام ثابتة</td><td data-label="🧠 احفظا هيك">الأرقام ما بتتغير بنص اللعبة</td></tr><tr><td><strong>2. الطردية/النسبية Proportionality</strong></td><td data-label="افهمها هيك">مساهمة كل متغير بتتناسب طرداً مع قيمتو: رحلة وحدة 5 وحدات بنزين، عشر رحلات 50</td><td data-label="🧠 احفظا هيك">الضعف بالكمية = الضعف بالاستهلاك</td></tr><tr><td><strong>3. الجمع Additivity</strong></td><td data-label="افهمها هيك">قيمة الهدف مجموع مساهمات المتغيرات، وكل متغير مستقل عن التاني</td><td data-label="🧠 احفظا هيك">الكل = مجموع الأجزاء، بلا تداخل</td></tr><tr><td><strong>4. قابلية التجزئة Divisibility</strong></td><td data-label="افهمها هيك">المتغير بياخد أي قيمة حقيقية، حتى كسرية متل 10.5</td><td data-label="🧠 احفظا هيك">النص مسموح بالحساب</td></tr><tr><td><strong>5. اللاسلبية Non-Negativity</strong></td><td data-label="افهمها هيك">المتغيرات ≥ 0 لأنها مقادير اقتصادية: ما في إنتاج سالب</td><td data-label="🧠 احفظا هيك">ما في ناقص شاحنة</td></tr></tbody></table></div>
+<div class="idea-ex"><span class="idea-tag">🚚 عند مصباح كومبلكس — شركة «النقلة النوعية»</span>عند مصباح: رحلة حلب بتربح 40 ألف وبتستهلك وحدتين وقت، ورحلة حمص بتربح 30 وبتستهلك وحدة. عشر رحلات حلب = عشر أضعاف الربح والاستهلاك (طردية)، ومجموع الربحين هو الربح الكلي (جمع).</div>
+<div class="example"><span class="tag">⚠️ فخ امتحان</span> صيغة متل \(Z = x + y + x \cdot y\) مو خطية رغم إنها خطية بكل متغير لحالو، لأنو فيها ضرب متغيرين (بتكسر الجمع). وسؤال «من أهم فرضيات البرمجة الخطية» جوابو غالباً: التأكد والطردية والتجزئة <strong>كلها</strong>.</div>
+</div>
+<div class="block" id="formulation"><h2><span class="idx">3</span> الصياغة: من كلام الناس لمعادلات 🔥</h2>
+<div class="simple"><span class="simple-tag">💬 الفكرة ببساطة</span>الصياغة هي ترجمة: منقرأ المشكلة بالعربي، ومنكتبها بثلاثة أسطر رياضيات. هي المهارة يلي عليها علامات المسائل بالدورات.</div>
+<p><strong>الوصفة بأربع خطوات:</strong> ① حدّد متغيرات القرار وسمّيها. ② اكتب تابع الهدف: Max للربح وMin للتكلفة. ③ اكتب قيد لكل مورد: الاستهلاك ≤ المتاح (أو ≥ للمطلوب الأدنى). ④ لا تنسى قيود اللاسلبية.</p>
+<h3>✍️ مثال مصباح (مثالنا الجاري)</h3>
+<p>«النقلة النوعية» عندها <strong>5 شاحنات</strong>، كل شاحنة رحلة وحدة باليوم. رحلة الشام–حلب بتربح <strong>40</strong> ألف وبتاخد وحدتين من وقت السائقين، ورحلة الشام–حمص بتربح <strong>30</strong> ألف وبتاخد وحدة وحدة. وقت السائقين المتاح <strong>8</strong> وحدات باليوم. كم رحلة لكل خط؟</p>
+<p>① المتغيرات: \(x\) رحلات حلب، \(y\) رحلات حمص باليوم.</p>
+<p>② الهدف تعظيم الربح:</p>
+<div dir="ltr" style="text-align:center;margin:6px 0;">\(\text{{Max }} Z = 40x + 30y\)</div>
+<p>③ القيود: الشاحنات الخمسة، وبعدين وقت السائقين:</p>
+<div dir="ltr" style="text-align:center;margin:6px 0;">\(x + y \le 5 \qquad 2x + y \le 8\)</div>
+<p>④ اللاسلبية:</p>
+<div dir="ltr" style="text-align:center;margin:6px 0;">\(x \ge 0,\; y \ge 0\)</div>
+<div class="callout"><span class="tag">✅ الصياغة كاملة</span> هدف وقيود ولاسلبية. هيك أي مشكلة بتصير برنامج خطي جاهز للحل البياني.</div>
+<h3>✍️ مثال الكتاب (ص67): النجار</h3>
+<p>نجار عندو 24 متر خشب و60 ساعة عمل. طاولة A بدها 3 أمتار و6 ساعات وبتنباع بـ200، وطاولة B بدها مترين و10 ساعات وبتنباع بـ150:</p>
+<div dir="ltr" style="text-align:center;margin:6px 0;">\(\text{{Max }} Z = 200x + 150y \quad;\quad 3x + 2y \le 24 \quad;\quad 6x + 10y \le 60 \quad;\quad x,y \ge 0\)</div>
+<div class="example"><span class="tag">⚠️ فخ امتحان</span> اتجاه المتراجحة هو الفخ الأول بالصياغة: مورد متاح (خشب، وقت، ميزانية) ← <strong>≤</strong>. مطلب أدنى (طلبية لازم تتسلم، مواصفة لازم تتحقق) ← <strong>≥</strong>. وانتبه: الهدف Max أو Min بينكتب مرة وحدة بس.</div>
+</div>
+<div class="block" id="graphical"><h2><span class="idx">4</span> رسم القيود والمنطقة المقبولة</h2>
+<div class="simple"><span class="simple-tag">💬 الفكرة ببساطة</span>كل قيد بيقسم المستوي لنصين: نص مسموح ونص ممنوع. المنطقة يلي بتحقق كل القيود سوا هي <strong>المنطقة المقبولة</strong>، وجوّاتها بس بندوّر عالحل.</div>
+<div class="def-box"><span class="def-tag">📌 تعريف بينحفظ</span><strong>المنطقة المقبولة <span dir='ltr'>Feasible Region</span></strong>: مجموعة الحلول القابلة للتنفيذ، أي كل النقاط التي تحقق <strong>جميع القيود في الوقت نفسه</strong>، وتحددها مجموعة القيود على الشكل البياني.</div>
+<p><strong>خطوات رسم كل قيد:</strong> ① حوّل المتراجحة لمعادلة وارسم الخط بنقطتين (تقاطعو مع المحورين). ② جرّب نقطة اختبار سهلة متل الأصل \((0,0)\): إذا حققت المتراجحة، فالنص يلي فيه الأصل هو المسموح. ③ كرّر لكل قيد، والتقاطع المشترك هو المنطقة المقبولة.</p>
+<p>بمثال مصباح: قيد الشاحنات \(x+y \le 5\) خطو بيمر بـ\((5,0)\) و\((0,5)\)، وقيد الوقت \(2x+y \le 8\) بيمر بـ\((4,0)\) و\((0,8)\). مع اللاسلبية، المنطقة المقبولة مضلع ذراه: \((0,0)\)، \((4,0)\)، \((3,2)\)، \((0,5)\).</p>
+<div class="tbl-wrap"><table class="cmp mem"><thead><tr><th>الفكرة</th><th>افهمها هيك</th><th>🧠 احفظا هيك</th></tr></thead><tbody><tr><td><strong>قيد ≤</strong></td><td data-label="افهمها هيك">المنطقة المسموحة تحت الخط (باتجاه الأصل غالباً)</td><td data-label="🧠 احفظا هيك">سقف: ما بتطلع فوقو</td></tr><tr><td><strong>قيد ≥</strong></td><td data-label="افهمها هيك">المنطقة المسموحة فوق الخط (بعيد عن الأصل غالباً)</td><td data-label="🧠 احفظا هيك">أرضية: ما بتنزل تحتو</td></tr><tr><td><strong>قيد =</strong></td><td data-label="افهمها هيك">الخط نفسو بس، بلا منطقة</td><td data-label="🧠 احفظا هيك">حبل مشدود: بتمشي عليه بس</td></tr><tr><td><strong>اللاسلبية</strong></td><td data-label="افهمها هيك">الربع الأول بس: يمين محور y وفوق محور x</td><td data-label="🧠 احفظا هيك">الزاوية الموجبة</td></tr></tbody></table></div>
+<div class="example"><span class="tag">⚠️ فخ امتحان</span> «تشكل القيود دوماً مضلعاً محدباً» ← <strong>خطأ</strong>. ممكن المنطقة تكون غير محدودة أو فارغة أصلاً (الحالات الخاصة آخر الفصل). الصح: إذا كانت مضلعاً محدباً، الحل الأمثل عند إحدى الذرى.</div>
+</div>
+<div class="block" id="objective"><h2><span class="idx">5</span> تابع الهدف على الرسم: خطوط المستوى</h2>
+<div class="simple"><span class="simple-tag">💬 الفكرة ببساطة</span>تابع الهدف عائلة خطوط متوازية: كل خط قيمة مختلفة لـ\(Z\). كل ما زحنا الخط باتجاه التحسين، كبرت (أو صغرت) القيمة، لحد آخر نقطة بيلمس فيها المنطقة المقبولة.</div>
+<p>بمثال مصباح \(Z = 40x + 30y\): إذا \(Z=0\) الخط بيمر بالأصل، وإذا \(Z=120\) بيمر بـ\((3,0)\) و\((0,4)\). كل الخطوط إلها نفس الميل \(-40/30\)، وبتتزحزح بعيد عن الأصل كل ما كبرت \(Z\).</p>
+<div class="tbl-wrap"><table class="cmp mem"><thead><tr><th>الفكرة</th><th>افهمها هيك</th><th>🧠 احفظا هيك</th></tr></thead><tbody><tr><td><strong>Max تعظيم</strong></td><td data-label="افهمها هيك">منزح خط الهدف بعيد عن الأصل لآخر لمسة بالمنطقة</td><td data-label="🧠 احفظا هيك">ادفع الخط لبرا قد ما فيك</td></tr><tr><td><strong>Min تصغير</strong></td><td data-label="افهمها هيك">منزح خط الهدف باتجاه الأصل لأول لمسة بالمنطقة</td><td data-label="🧠 احفظا هيك">قرّب الخط قد ما فيك</td></tr><tr><td><strong>الميل</strong></td><td data-label="افهمها هيك">ميل خط الهدف = سالب نسبة معاملي المتغيرين</td><td data-label="🧠 احفظا هيك">الميل بيحدد أي ذروة بتفوز</td></tr></tbody></table></div>
+<div class="idea-ex"><span class="idea-tag">🚚 عند مصباح كومبلكس — شركة «النقلة النوعية»</span>تخيّل خط الهدف مسطرة عم تزحها فوق خريطة المنطقة المقبولة عند مصباح: آخر زاوية بتلمسها المسطرة قبل ما تطلع برا الخريطة هي أحسن توزيع للشاحنات الخمسة.</div>
+<div class="example"><span class="tag">⚠️ فخ امتحان</span> الحل الأمثل ما بيكون بنص المنطقة أبداً (إلا إذا الهدف ثابت): دايماً في نقطة عالحدود أحسن من أي نقطة داخلية. لهيك البحث بيكون عالحدود، وعملياً عند الذرى.</div>
+</div>
+<div class="block" id="optimal"><h2><span class="idx">6</span> البحث عن الحل الأمثل بيانياً 🔥</h2>
+<div class="simple"><span class="simple-tag">💬 الفكرة ببساطة</span>القاعدة الذهبية: <strong>الحل الأمثل عند إحدى ذرى المنطقة المقبولة</strong> (نقاط تقاطع حدود القيود). فبدل ما نجرّب ملايين النقاط، منحسب \(Z\) عند الذرى بس ومنختار الأحسن.</div>
+<h3>✍️ مثال مصباح كاملاً (Max)</h3>
+<p>① الذرى من تقاطع حدود القيود: \((0,0)\)، \((4,0)\)، \((3,2)\)، \((0,5)\). الذروة \((3,2)\) من حل المعادلتين سوا:</p>
+<div dir="ltr" style="text-align:center;margin:6px 0;">\(x + y = 5 \;\Rightarrow\; (2x + y) - (x + y) = 8 - 5 \;\Rightarrow\; x = 3,\; y = 2\)</div>
+<p>② قيمة الهدف عند كل ذروة:</p>
+<div dir="ltr" style="text-align:center;margin:6px 0;">\(Z(0,0)=0 \qquad Z(4,0)=160 \qquad Z(3,2)=180 \qquad Z(0,5)=150\)</div>
+<div class="callout"><span class="tag">✅ الحل الأمثل</span> 3 رحلات لحلب ورحلتين لحمص باليوم، والربح الأعظم <strong>180 ألف</strong>. الشاحنات الخمسة كلها مشغولة ووقت السائقين مستهلك بالكامل.</div>
+<h3>✍️ مثال تصغير (Min)</h3>
+<p>مصباح بدو يغطي طلبية بأقل تكلفة: \(\text{Min } Z = 4x + 3y\) تحت \(x + y \ge 5\) و\(2x + y \ge 6\). الذرى: \((5,0)\) و\((1,4)\) و\((0,6)\):</p>
+<div dir="ltr" style="text-align:center;margin:6px 0;">\(Z(5,0)=20 \qquad Z(1,4)=16 \qquad Z(0,6)=18\)</div>
+<div class="callout"><span class="tag">✅ الحل الأمثل</span> عند \((1,4)\) والتكلفة الدنيا <strong>16</strong>. بالتصغير منختار أصغر قيمة بين الذرى.</div>
+<h3>✍️ مثال الكتاب (ص82): النجار بيانياً</h3>
+<p>نفس مثال النجار: الذرى \((0,0)\) و\((0,6)\) و\((20/3, 2)\) و\((8,0)\). قيمة الهدف عند كل ذروة:</p>
+<div dir="ltr" style="text-align:center;margin:6px 0;">\(Z(0,0)=0 \qquad Z(0,6)=900 \qquad Z(20/3,2)=4900/3 \approx 1633.33 \qquad Z(8,0)=1600\)</div>
+<div class="callout"><span class="tag">✅ الحل الأمثل</span> عند \((20/3, 2)\): يعني 6.67 طاولة من النوع الأول وطاولتين من التاني، والربح الأعظم <strong>1633.33</strong>. الكسر هون من قابلية التجزئة، وبالتنفيذ منقرّب بحذر.</div>
+<div class="def-box"><span class="def-tag">📌 تعريف بينحفظ</span><strong>حل البرنامج الخطي</strong>: إيجاد قيم المتغيرات التي تحقق جميع القيود. و<strong>الحل الأمثل</strong>: الحل المقبول الذي يعطي تابع الهدف أفضل قيمة (أكبرها بالتعظيم وأصغرها بالتصغير).</div>
+<div class="example"><span class="tag">⚠️ فخ امتحان</span> لا تنسى ذرى المحاور! كتير طلاب بيحسبوا تقاطع القيدين بس وبينسوا \((4,0)\) و\((0,5)\). وبالـMin المنطقة غالباً غير محدودة من فوق، بس الحل الأمثل موجود عند ذروة قريبة من الأصل.</div>
+</div>
+<div class="block" id="special"><h2><span class="idx">7</span> الحالات الخاصة الأربع</h2>
+<div class="simple"><span class="simple-tag">💬 الفكرة ببساطة</span>أربع حالات بتفاجئك بالرسم، وبتجي بسؤال «بيّن بالرسم» بأسئلة الفصل. احفظ اسم كل وحدة بالإنجليزي متل ما هي بالكتاب.</div>
+<div class="tbl-wrap"><table class="cmp mem"><thead><tr><th>الفكرة</th><th>افهمها هيك</th><th>🧠 احفظا هيك</th></tr></thead><tbody><tr><td><strong>لا منطقة مقبولة Infeasible</strong></td><td data-label="افهمها هيك">القيود متناقضة وما في نقطة بتحققها كلها، متل \(x+y \le 2\) مع \(x+y \ge 5\)</td><td data-label="🧠 احفظا هيك">طلبين مستحيلين سوا</td></tr><tr><td><strong>منطقة غير محدودة Unboundedness</strong></td><td data-label="افهمها هيك">المنطقة مفتوحة والهدف بيتحسن للأبد، غالباً قيد ناقص بالصياغة</td><td data-label="🧠 احفظا هيك">ربح لا نهائي = غلطة بالنموذج</td></tr><tr><td><strong>قيود مكررة Redundancy</strong></td><td data-label="افهمها هيك">قيد ما بيغيّر المنطقة لأنو قيود تانية أضيق منو، متل \(x \le 10\) مع \(x \le 4\)</td><td data-label="🧠 احفظا هيك">حيط ورا حيط</td></tr><tr><td><strong>حلول مثلى متعددة Alternate</strong></td><td data-label="افهمها هيك">خط الهدف موازي لحدّ من حدود المنطقة، فكل نقاط القطعة مثلى بنفس القيمة</td><td data-label="🧠 احفظا هيك">تعادل بين ذروتين</td></tr></tbody></table></div>
+<div class="idea-ex"><span class="idea-tag">🚚 عند مصباح كومبلكس — شركة «النقلة النوعية»</span>عند مصباح: إذا طلب الزبون 6 رحلات باليوم والشاحنات 5 بس، هي حالة لا منطقة مقبولة. وإذا نسي مصباح قيد وقت السائقين، بيبين الربح بيكبر للأبد — منطقة غير محدودة وغلطة صياغة.</div>
+<div class="example"><span class="tag">⚠️ فخ امتحان</span> منطقة غير محدودة ما بتعني دايماً ما في حل أمثل: بمسائل Min غالباً المنطقة مفتوحة لفوق والحل الأمثل موجود. المشكلة بس إذا الهدف بيتحسن باتجاه الفتحة بلا نهاية.</div>
+</div>
+<div class="block" id="lab"><h2><span class="idx">🧪</span> مختبر بياني + جرّب بإيدك</h2>
+<p><strong>مختبر مصباح البياني:</strong> المنطقة الخضرا هي المنطقة المقبولة لمثالنا (5 شاحنات، 8 وحدات وقت)، والخط المتقطع هو خط الهدف \(Z=180\) بآخر لمسة إلو بالمنطقة عند الذروة \((3,2)\).</p>
+<div dir="ltr" style="text-align:center;">
+<svg viewBox="0 0 380 340" style="max-width:380px;width:100%;height:auto;" role="img" aria-label="Feasible region">
+<line x1="50" y1="290" x2="350" y2="290" stroke="#888" stroke-width="2"/>
+<line x1="50" y1="290" x2="50" y2="10" stroke="#888" stroke-width="2"/>
+<polygon points="50,290 258,290 206,186 50,30" fill="#2e9e5b" fill-opacity="0.25" stroke="#2e9e5b" stroke-width="2"/>
+<line x1="['310', '290']" y1="['50', '30']" x2="['50', '30']" y2="['310', '290']" stroke="#4477cc" stroke-width="2"/>
+<line x1="['258', '290']" y1="['50', '9']" x2="['50', '9']" y2="['258', '290']" stroke="#cc7744" stroke-width="2"/>
+<line x1="89" y1="30" x2="284" y2="290" stroke="#c0392b" stroke-width="2" stroke-dasharray="7 5"/>
+<circle cx="206" cy="186" r="6" fill="#c0392b"/>
+<text x="216" y="178" font-size="15" font-weight="bold">(3,2) Z=180</text>
+<text x="330" y="312" font-size="15">x</text>
+<text x="30" y="24" font-size="15">y</text>
+<text x="252" y="312" font-size="13">4</text>
+<text x="28" y="34" font-size="13">5</text>
+<text x="262" y="120" font-size="13" fill="#4477cc">x+y=5</text>
+<text x="120" y="52" font-size="13" fill="#cc7744">2x+y=8</text>
+</svg></div>
+<p>لاحظ: ذروة الحل الأمثل هي <strong>تقاطع حدّي القيدين</strong>، وخط الهدف المتقطع بيلمس المنطقة عندها بالضبط. لو زحنا الخط أكتر، بيطلع برا المنطقة وما بيضل حل مقبول.</p>
+<p style="margin-top:12px;">🎮 <strong>لعبة وصل:</strong> كل الأزواج قدامك سوا بعمودين. اكبس على المصطلح وبعدين على يلي بيطابقو:</p>
+<div id="activity-match"></div>
+</div>
+
+<div class="block" id="mega-block"><h2><span class="idx">🧩</span> المثال الشامل</h2><div id="mega"></div></div>
+<div class="block" id="flash"><h2><span class="idx">🗂️</span> بطاقات فلاش — اضغط على البطاقة لتقلبها</h2><div id="activity-flash"></div></div>
+<div class="next-actions">
+  <a href="chapter-2-practice.html" class="btn btn-teal">✏️ تدريب حر على الفصل</a>
+  <a href="chapter-2-exam.html" class="btn btn-primary">📝 امتحان الفصل</a>
+  <a href="../index.html" class="btn btn-ghost">خارطة المقرر</a>
+</div>
+</div>
+<div class="wrap" style="margin-bottom:28px"><div id="comments"></div></div>
+
+<footer class="site-footer">
+  <img src="../../../assets/img/support-channel-logo.png" alt="Support Channel" class="footer-logo">
+  <div class="footer-brand">Support Channel</div>
+  <div class="footer-links">
+    <a href="https://t.me/karkinlysupportchannel" target="_blank" rel="noopener">📢 قناة التلغرام</a>
+    <a href="https://t.me/karkinlySupportGroup" target="_blank" rel="noopener">💬 غروب النقاش</a>
+    <a href="https://t.me/SVU_BSCM_BOT" target="_blank" rel="noopener">🎥 بوت المحاضرات المسجلة</a>
+  </div>
+  <div class="prepared-by">Prepared by: Bashar Karkinly</div>
+  <div class="copyright">كلن ع تلغرام 🔵 · جميع الحقوق محفوظة لقناة Support Channel</div>
+</footer>
+<script src="../../../assets/config.js"></script>
+<script src="../../../assets/auth.js"></script>
+<script src="../../../assets/shell.js?v=20261215c"></script>
+<script>SCShell.init();</script>
+<script src="../../../assets/comments.js"></script>
+<script>SCComments.mount(document.getElementById("comments"),{course_id:"BQM502",chapter_id:"2",lazy:true});</script>
+<script>window.SITE_PREFIX = "../";</script>
+<script src="../assets/app.js?v=20261217bqm6"></script>
+<script src="../assets/data/course-manifest.js?v=20261217bqm6"></script>
+<script src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js" integrity="sha384-7zkQWkzuo3B5mTepMUcHkMB5jZaolc2xDwL6VFqjFALcbeS9Ggm/Yr2r3Dy4lfFg" crossorigin="anonymous"></script>
+<script src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js" integrity="sha384-43gviWU0YVjaDtb/GhzOouOXtZMP/7XUzwPTstBeZFe/+rCMvRwr4yROQP43s0Xk" crossorigin="anonymous"></script>
+<script src="../assets/math.js?v=20261217bqm6"></script>
+<script src="../assets/extras.js?v=20261217bqm6"></script>
+<script src="../assets/data/ch2-flashcards.js?v=20261217bqm6"></script>
+<script>
+renderMatchGame("activity-match", [
+ {left: "المنطقة المقبولة", right: "نقاط تحقق كل القيود"},
+ {left: "الحل الأمثل", right: "أفضل قيمة للهدف"},
+ {left: "قيد مكرر", right: "ما بيغيّر المنطقة"},
+ {left: "حلول مثلى متعددة", right: "خط الهدف موازي لحدّ"},
+ {left: "لا منطقة مقبولة", right: "قيود متناقضة"},
+ {left: "قابلية التجزئة", right: "قيم كسرية مسموحة"}
+], {right: "المصطلح", left: "شو معناه"});
+renderMathProblem("mega", {"title": "مصباح كومبلكس وخط اللاذقية الجديد", "scenario": "«النقلة النوعية» عندها 5 شاحنات و8 وحدات وقت سائقين باليوم. رحلة حلب بتربح 40 ألف وبتاخد وحدتين وقت، ورحلة حمص بتربح 30 ألف وبتاخد وحدة. امشِ مع مصباح خطوة خطوة:", "steps": [{"type": "choice", "q": "أول شي: شو متغيرات القرار بالمشكلة؟", "options": ["الربح والتكلفة", "عدد رحلات حلب x وعدد رحلات حمص y", "الشاحنات الخمسة ووقت السائقين", "قيمة Z العظمى"], "answer": 1, "hint": "هي الأرقام يلي بدنا نعرفها من الحل.", "explain": "متغيرات القرار هي القيم التي نصل إليها من حل النموذج وعلى أساسها يتخذ القرار.", "result": {"label": "المتغيرات", "value": "x رحلات حلب، y رحلات حمص"}}, {"type": "choice", "q": "تابع الهدف الصحيح هو:", "options": ["Min Z = 40x + 30y", "Max Z = 5x + 8y", "Max Z = 40x + 30y", "Max Z = x + y"], "answer": 2, "hint": "ربح يعني تعظيم، والمعاملات هي ربح الرحلة.", "explain": "الهدف تعظيم الربح: 40 ألف لكل رحلة حلب و30 ألف لكل رحلة حمص.", "result": {"label": "الهدف", "value": "Max Z = 40x + 30y"}}, {"type": "choice", "q": "قيد الشاحنات الخمسة وقيد وقت السائقين بينكتبوا:", "options": ["x + y ≥ 5 و2x + y ≥ 8", "x + y ≤ 5 و2x + y ≤ 8", "x + y ≤ 8 و2x + y ≤ 5", "40x + 30y ≤ 5"], "answer": 1, "hint": "موارد متاحة يعني أصغر أو يساوي.", "explain": "كل شاحنة رحلة وحدة باليوم فالمجموع ≤ 5، واستهلاك الوقت 2x + y ≤ 8.", "result": {"label": "القيود", "value": "x+y ≤ 5 ، 2x+y ≤ 8"}}, {"type": "choice", "q": "ذرى المنطقة المقبولة هي:", "options": ["(0,0) و(5,0) و(0,8)", "(0,0) و(4,0) و(3,2) و(0,5)", "(3,2) فقط", "(5,8) و(0,0)"], "answer": 1, "hint": "تقاطعات حدود القيود مع المحاور ومع بعضها.", "explain": "الذروة (3,2) من تقاطع حدّي القيدين، و(4,0) و(0,5) على المحاور.", "result": {"label": "الذرى", "value": "(0,0) (4,0) (3,2) (0,5)"}}, {"type": "choice", "q": "قيمة Z عند الذروة (3,2) هي:", "options": ["150", "160", "180", "210"], "answer": 2, "hint": "عوّض: 40 ضرب 3 زائد 30 ضرب 2.", "explain": "Z = 40(3) + 30(2) = 120 + 60 = 180 ألف، وهي أكبر قيمة بين الذرى.", "result": {"label": "Z عند (3,2)", "value": "180 ألف"}}, {"type": "choice", "q": "الحل الأمثل وقيمته:", "options": ["4 رحلات حلب و0 حمص، ربح 160", "3 رحلات حلب ورحلتين حمص، ربح 180", "0 حلب و5 حمص، ربح 150", "5 رحلات حلب، ربح 200"], "answer": 1, "hint": "قارن Z عند كل الذرى واختار الأكبر.", "explain": "Z عند الذرى: 0 و160 و180 و150، فالأمثل 3 لحلب ورحلتين لحمص بربح 180 ألف. أما 5 رحلات حلب فبتخالف قيد الوقت.", "result": {"label": "الحل الأمثل", "value": "x=3 ، y=2 ، Z=180"}}, {"type": "choice", "q": "إذا طلب زبون 7 رحلات باليوم على الأقل، شو بيصير؟", "options": ["بيكبر الربح للأبد", "لا منطقة مقبولة، الطلب بيخالف قيد الشاحنات", "حلول مثلى متعددة", "قيد مكرر"], "answer": 1, "hint": "7 أكبر من الشاحنات الخمسة.", "explain": "قيد الطلب x+y ≥ 7 متناقض مع x+y ≤ 5، فهي حالة Infeasible.", "result": {"label": "الحالة", "value": "لا منطقة مقبولة"}}], "finish": "<p>بقصة وحدة مرقنا على: <b>الصياغة، القيود، الذرى، قيمة الهدف، الحل الأمثل، وحالة لا منطقة مقبولة</b>.</p>", "tag": "🧩 مثال شامل"});
+renderFlashcards("activity-flash", CH2_FLASHCARDS);
+</script>
+</body>
+</html>

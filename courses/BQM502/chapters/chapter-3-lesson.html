@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>الفصل 3 — حل البرنامج الخطي بطريقة Simplex | BQM502</title>
+<!-- og -->
+<meta name="description" content="شرح مبسّط، تدريب وامتحانات تفاعلية لمقرر BQM502 بحوث العمليات — مجاناً على Support Channel.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Support Channel">
+<meta property="og:title" content="الفصل 3 — حل البرنامج الخطي بطريقة Simplex | BQM502">
+<meta property="og:description" content="شرح مبسّط، تدريب وامتحانات تفاعلية لمقرر BQM502 بحوث العمليات — مجاناً على Support Channel.">
+<meta property="og:url" content="https://basharkarkinly.github.io/BSCM_Hub/courses/BQM502/chapters/chapter-3-lesson.html">
+<meta property="og:image" content="https://basharkarkinly.github.io/BSCM_Hub/assets/img/og-cover.jpg?v=2">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="ar_AR">
+<meta name="twitter:card" content="summary_large_image">
+<!-- /og -->
+<link rel="icon" type="image/png" sizes="192x192" href="../../../assets/img/favicon.png">
+<link rel="apple-touch-icon" href="../../../assets/img/favicon.png">
+<style>.guard{visibility:hidden}</style>
+<link rel="stylesheet" href="../assets/style.css?v=20261217bqm6">
+<link rel="stylesheet" href="../assets/extras.css?v=20261217bqm6">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" integrity="sha384-nB0miv6/jRmo5UMMR1wu3Gz6NLsoTkbqJghGIsx//Rlm+ZU03BU6SQNC66uf4l5+" crossorigin="anonymous">
+</head>
+<body class="guard">
+<div class="topbar">
+  <div class="brand"><a href="../../../index.html" title="الصفحة الرئيسية" style="display:flex;"><img src="../../../assets/img/support-channel-logo.png" alt="Support Channel" class="brand-logo"></a><a href="../index.html" style="text-decoration:none;">BQM502 — بحوث العمليات</a></div>
+  <nav><a href="../index.html">خارطة المقرر</a></nav>
+</div>
+<div class="lesson-header"><div class="wrap">
+<div class="eyebrow">الفصل الثالث</div><h1>حل البرنامج الخطي بطريقة Simplex</h1>
+<p>الرسم البياني حلو لمتغيرين، بس بالواقع المتغيرات مئات. Simplex بتمشي من ذروة لذروة أحسن منها، لحد ما توصل للأمثل — بلا رسم وبلا تخمين.</p>
+</div></div>
+<div class="wrap content">
+
+<div class="chapter-intro-box">
+  <h4>🔑 كلمات الفصل</h4>
+  <div>
+    <span class="keyword-chip">الشكل القياسي</span><span class="keyword-chip">الصيغة الموسعة</span>
+    <span class="keyword-chip">متغير الفرق</span><span class="keyword-chip">الحل القاعدي</span>
+    <span class="keyword-chip">المحور Pivot</span><span class="keyword-chip">اختبار الأمثلية</span>
+    <span class="keyword-chip">المتغير الاصطناعي</span><span class="keyword-chip">أسعار الظل</span>
+  </div>
+  <p style="margin-top:10px;">⭐ أسئلة الفصل بنهاية الكتاب (ص163–168) كلها ببنك الأسئلة هون. وبالدورات بيجي كتير: قيم الجداول دورة بعد دورة، والداخل والخارج، وقيمة Z النهائية.</p>
+</div>
+
+<div class="block" id="top-ideas"><h2><span class="idx">🎯</span> أهم أفكار الفصل للامتحان</h2>
+<div class="tbl-wrap"><table class="cmp top-ideas"><tr><th>قديش بتجي</th><th>الفكرة</th></tr>
+<tr><td><span class="t-fire">🔥🔥🔥</span><span class="t-freq">كتير كتير</span></td><td><a href="#tableau">خطوات الجدول: داخل وخارج ومحور وأمثلية</a></td></tr>
+<tr><td><span class="t-fire">🔥🔥🔥</span><span class="t-freq">كتير كتير</span></td><td><a href="#standard">الشكل القياسي والموسع ومتغيرات الفرق</a></td></tr>
+<tr><td><span class="t-fire">🔥🔥</span><span class="t-freq">كتير</span></td><td><a href="#nonstandard">الأشكال غير القياسية: مساواة و≥ وMin وطريقة M</a></td></tr>
+<tr><td><span class="t-fire">🔥🔥</span><span class="t-freq">كتير</span></td><td><a href="#basic">الحل القاعدي: قاعدة وغير قاعدة</a></td></tr>
+<tr><td><span class="t-fire">🔥</span><span class="t-freq">أحياناً</span></td><td><a href="#principles">مبادئ عمل الخوارزمية الخمسة</a></td></tr>
+<tr><td><span class="t-fire">🔥</span><span class="t-freq">أحياناً</span></td><td><a href="#post">ما بعد الأمثلية: أسعار الظل والحساسية</a></td></tr>
+<tr><td><span class="t-fire">🧩</span><span class="t-freq">بالآخر</span></td><td><a href="#mega">مثال شامل بيجمع الفصل بقصة وحدة</a></td></tr>
+</table></div></div>
+<div class="block" id="principles"><h2><span class="idx">1</span> فكرة Simplex: من ذروة لذروة أحسن</h2>
+<div class="simple"><span class="simple-tag">💬 الفكرة ببساطة</span>بالفصل الماضي عرفنا إنو الحل الأمثل عند ذروة. Simplex ما بتفحص كل الذرى، بتبدأ من ذروة مقبولة وبتنتقل كل مرة لذروة مجاورة أحسن، لحد ما ما يضل أحسن.</div>
+<div class="def-box"><span class="def-tag">📌 تعريف بينحفظ</span><strong>ذروة مقبولة <span dir='ltr'>Corner Point Feasible</span></strong>: نقطة تقاطع حدود قيدين على الأقل على حدود المنطقة المقبولة. وذروتان <strong>متجاورتان <span dir='ltr'>Adjacents</span></strong> إذا وقعتا على نفس القطعة المستقيمة لأحد حدود المنطقة.</div>
+<div class="idea-ex"><span class="idea-tag">🚚 عند مصباح كومبلكس — شركة «النقلة النوعية»</span>مصباح بدو يوزع شاحناتو الخمسة بين حلب وحمص. بدل ما يجرّب كل التوزيعات، بيبدأ من «ولا رحلة» وبكل خطوة بيبدّل رحلة وحدة إذا الربح بيزيد. هي Simplex بالحرف.</div>
+<h3>المبادئ الخمسة ⭐</h3>
+<div class="tbl-wrap"><table class="cmp mem"><thead><tr><th>الفكرة</th><th>افهمها هيك</th><th>🧠 احفظا هيك</th></tr></thead><tbody><tr><td><strong>1. الذرى المقبولة</strong></td><td data-label="افهمها هيك">إذا في حل أمثل، في ذروة مقبولة هي الأمثل، فالبحث بين الذرى بس</td><td data-label="🧠 احفظا هيك">دوّر بالزوايا مو بالنص</td></tr><tr><td><strong>2. خوارزمية تكرارية</strong></td><td data-label="افهمها هيك">خطوات منطقية بتتكرر: بدء، اختبار أمثلية، دورة جديدة</td><td data-label="🧠 احفظا هيك">نفس الوصفة كل مرة</td></tr><tr><td><strong>3. نقطة البدء</strong></td><td data-label="افهمها هيك">منبدأ من الأصل إذا كان مقبولاً: كل متغيرات القرار صفر</td><td data-label="🧠 احفظا هيك">ابدأ من الصفر</td></tr><tr><td><strong>4. نقاط الجوار</strong></td><td data-label="افهمها هيك">كل دورة انتقال لذروة مجاورة أفضل من السابقة</td><td data-label="🧠 احفظا هيك">خطوة وحدة عالحدّ</td></tr><tr><td><strong>5. اختيار الجوار الأفضل</strong></td><td data-label="افهمها هيك">منختار اتجاه أكبر معدل تحسين بقيمة Z</td><td data-label="🧠 احفظا هيك">أسرع طريق للربح</td></tr></tbody></table></div>
+<div class="example"><span class="tag">⚠️ فخ امتحان</span> «تستخدم Simplex في حال كان تابع الهدف من نمط تعظيم Max فقط» ← <strong>خطأ</strong>. بتشتغل للتصغير كمان بعد التحويل. و«يعطي تطبيقها دوماً حلاً وحيداً» ← <strong>خطأ</strong>، ممكن حلول مثلى متعددة.</div>
+</div>
+<div class="block" id="standard"><h2><span class="idx">2</span> الشكل القياسي والموسع ومتغيرات الفرق</h2>
+<div class="simple"><span class="simple-tag">💬 الفكرة ببساطة</span>Simplex بتشتغل على معادلات مو متراجحات. فأول خطوة: نحوّل كل قيد لمعادلة بإضافة متغير فرق بيعبّر عن الجزء غير المستهلك من المورد.</div>
+<div class="def-box"><span class="def-tag">📌 تعريف بينحفظ</span><strong>الشكل القياسي <span dir='ltr'>Standard Form</span></strong> حسب المقرر: تعظيم تابع الهدف، وجميع القيود من نمط أصغر أو يساوي، والطرف الثاني مقادير موجبة، وقيود اللاسلبية. و<strong>الصيغة الموسعة <span dir='ltr'>Augmented Form</span></strong>: تحويل المتراجحات إلى معادلات بإدخال متغيرات الفرق.</div>
+<p>بمثال مصباح: قيد الشاحنات \(x + y \le 5\) بيصير معادلة بإضافة \(S_1\)، وهو عدد الشاحنات الواقفة بلا شغل:</p>
+<div dir="ltr" style="text-align:center;margin:6px 0;">\(x + y + S_1 = 5 \qquad 2x + y + S_2 = 8 \qquad S_1, S_2 \ge 0\)</div>
+<div class="tbl-wrap"><table class="cmp mem"><thead><tr><th>الفكرة</th><th>افهمها هيك</th><th>🧠 احفظا هيك</th></tr></thead><tbody><tr><td><strong>متغير الفرق Slack</strong></td><td data-label="افهمها هيك">الفرق بين طرفي متراجحة ≤: المورد غير المستهلك</td><td data-label="🧠 احفظا هيك">الباقي بالخزان</td></tr><tr><td><strong>معاملو بالهدف</strong></td><td data-label="افهمها هيك">صفر، لأنو الشاحنة الواقفة ما بتربح شي</td><td data-label="🧠 احفظا هيك">الواقف ما بيكسب</td></tr><tr><td><strong>قيمتو عند الأمثل</strong></td><td data-label="افهمها هيك">إذا صفر فالمورد مستهلك بالكامل والقيد مشدود</td><td data-label="🧠 احفظا هيك">صفر = استغلال كامل</td></tr></tbody></table></div>
+<div class="example"><span class="tag">⚠️ فخ امتحان</span> حسب المقرر ص116: \(S_1\) هو الفرق بين الطرفين، يعني \(S_1 = 4 - x\) بقيد \(x \le 4\). انتبه لإشارة الطرح، الفرق دايماً «المتاح ناقص المستهلك».</div>
+</div>
+<div class="block" id="basic"><h2><span class="idx">3</span> الحل القاعدي: مين بالقاعدة ومين براتها؟</h2>
+<div class="simple"><span class="simple-tag">💬 الفكرة ببساطة</span>بعد التوسيع صار عندنا متغيرات أكتر من المعادلات. الحل القاعدي بيصفّر المتغيرات الزايدة وبيحل الباقي، وكل حل قاعدي مقبول بيقابل ذروة من ذرى المنطقة.</div>
+<div class="def-box"><span class="def-tag">📌 تعريف بينحفظ</span><strong>الحل القاعدي <span dir='ltr'>Basic Solution</span></strong>: حل نحصل عليه بتصفير المتغيرات غير القاعدية وحل المعادلات للمتغيرات القاعدية. عدد المتغيرات القاعدية يساوي <strong>عدد القيود المستقلة</strong>، وقيم المتغيرات <strong>غير القاعدية تساوي الصفر</strong>. ويكون <strong>مقبولاً</strong> إذا حققت متغيرات القاعدة شروط اللاسلبية.</div>
+<div class="tbl-wrap"><table class="cmp mem"><thead><tr><th>الفكرة</th><th>افهمها هيك</th><th>🧠 احفظا هيك</th></tr></thead><tbody><tr><td><strong>متغيرات القاعدة</strong></td><td data-label="افهمها هيك">عددها = عدد القيود، وقيمها من حل المعادلات</td><td data-label="🧠 احفظا هيك">اللاعبين بالملعب</td></tr><tr><td><strong>غير القاعدية</strong></td><td data-label="افهمها هيك">قيمها صفر دايماً بالحل القاعدي الحالي</td><td data-label="🧠 احفظا هيك">قاعدين عالدكة</td></tr><tr><td><strong>حل قاعدي مقبول</strong></td><td data-label="افهمها هيك">كل قيم القاعدة ≥ 0، وبيقابل ذروة مقبولة</td><td data-label="🧠 احفظا هيك">ذروة شرعية</td></tr><tr><td><strong>حلان متجاوران</strong></td><td data-label="افهمها هيك">متغيرات القاعدة نفسها عدا متغير واحد داخل وآخر خارج</td><td data-label="🧠 احفظا هيك">تبديل لاعب واحد</td></tr></tbody></table></div>
+<p>بمثال مصباح: معادلتين و4 متغيرات \((x, y, S_1, S_2)\). بالبدء: غير القاعدية \(x = y = 0\)، والقاعدة \(S_1 = 5\) و\(S_2 = 8\). هاد حل قاعدي مقبول بيقابل ذروة الأصل: ولا رحلة، وكل الشاحنات واقفة.</p>
+<div class="example"><span class="tag">⚠️ فخ امتحان</span> «قيم المتغيرات القاعدية تساوي الصفر» ← <strong>خطأ</strong>. الصفر لغير القاعدية. وعدد متغيرات القاعدة بيساوي عدد القيود المستقلة، مو عدد المتغيرات الكلي.</div>
+</div>
+<div class="block" id="tableau"><h2><span class="idx">4</span> خطوات الجدول دورة بعد دورة 🔥</h2>
+<div class="simple"><span class="simple-tag">💬 الفكرة ببساطة</span>كل دورة أربع حركات: مين بيدخل القاعدة؟ مين بيطلع منها؟ وين المحور؟ ومنعيد ترتيب الجدول. وبعدين منسأل: صرنا بالأمثل ولا منكمل؟</div>
+<div class="tbl-wrap"><table class="cmp mem"><thead><tr><th>الفكرة</th><th>افهمها هيك</th><th>🧠 احفظا هيك</th></tr></thead><tbody><tr><td><strong>المتغير الداخل</strong></td><td data-label="افهمها هيك">صاحب المعامل الأكثر سلبية بسطر Z (بشكل التعظيم القياسي)</td><td data-label="🧠 احفظا هيك">أكبر ربح للوحدة</td></tr><tr><td><strong>المتغير الخارج</strong></td><td data-label="افهمها هيك">اختبار المعدل الأدنى: أصغر نسبة طرف ثانٍ ÷ معامل موجب بعمود المحور</td><td data-label="🧠 احفظا هيك">أول مورد بيخلص</td></tr><tr><td><strong>المحور Pivot</strong></td><td data-label="افهمها هيك">الخلية عند تقاطع سطر المحور وعمود المحور</td><td data-label="🧠 احفظا هيك">نقطة التبديل</td></tr><tr><td><strong>اختبار الأمثلية</strong></td><td data-label="افهمها هيك">إذا كل معاملات سطر Z ≥ 0 فالحل الحالي أمثل</td><td data-label="🧠 احفظا هيك">ما ضل سالب = وصلنا</td></tr></tbody></table></div>
+<h3>✍️ مثال مصباح بجداول Simplex</h3>
+<p>① جدول البدء: القاعدة \(S_1, S_2\) والحل \(x = y = 0\) و\(Z = 0\). الأكثر سلبية بسطر Z هو \(x\) بمعامل ‎-40، فهو الداخل. المعدلات: \(5/1 = 5\) و\(8/2 = 4\)، فالأصغر سطر \(S_2\) وهو الخارج، والمحور 2:</p>
+<p style="margin:10px 0 4px;"><strong>الجدول 1 — البدء</strong></p><div dir="ltr" style="overflow-x:auto;"><table class="cmp" style="min-width:340px;text-align:center;"><thead><tr><th>القاعدة</th><th>x</th><th>y</th><th>S1</th><th>S2</th><th>الطرف الثاني</th></tr></thead><tbody><tr><td>S1</td><td>1</td><td>1</td><td>1</td><td>0</td><td>5</td></tr><tr><td>S2</td><td>2</td><td>1</td><td>0</td><td>1</td><td>8</td></tr><tr><td>Z</td><td>-40</td><td>-30</td><td>0</td><td>0</td><td>0</td></tr></tbody></table></div>
+<p>② بعد المحورة: \(x = 4\) و\(S_1 = 1\) و\(Z = 160\). لسا في سالب بسطر Z عند \(y\)، فهو الداخل. المعدلات: \(4/(1/2) = 8\) و\(1/(1/2) = 2\)، فالخارج \(S_1\):</p>
+<p style="margin:10px 0 4px;"><strong>الجدول 2 — الدورة الأولى</strong></p><div dir="ltr" style="overflow-x:auto;"><table class="cmp" style="min-width:340px;text-align:center;"><thead><tr><th>القاعدة</th><th>x</th><th>y</th><th>S1</th><th>S2</th><th>الطرف الثاني</th></tr></thead><tbody><tr><td>x</td><td>1</td><td>1/2</td><td>0</td><td>1/2</td><td>4</td></tr><tr><td>S1</td><td>0</td><td>1/2</td><td>1</td><td>-1/2</td><td>1</td></tr><tr><td>Z</td><td>0</td><td>-10</td><td>0</td><td>20</td><td>160</td></tr></tbody></table></div>
+<p>③ بعد المحورة التانية ما ضل معاملات سالبة بسطر Z، فالحل أمثل:</p>
+<p style="margin:10px 0 4px;"><strong>الجدول 3 — الحل الأمثل</strong></p><div dir="ltr" style="overflow-x:auto;"><table class="cmp" style="min-width:340px;text-align:center;"><thead><tr><th>القاعدة</th><th>x</th><th>y</th><th>S1</th><th>S2</th><th>الطرف الثاني</th></tr></thead><tbody><tr><td>x</td><td>1</td><td>0</td><td>-1</td><td>1</td><td>3</td></tr><tr><td>y</td><td>0</td><td>1</td><td>2</td><td>-1</td><td>2</td></tr><tr><td>Z</td><td>0</td><td>0</td><td>20</td><td>10</td><td>180</td></tr></tbody></table></div>
+<div class="callout"><span class="tag">✅ الحل الأمثل</span> \(x = 3\) رحلات حلب و\(y = 2\) رحلة حمص و\(Z = 180\) ألف، نفس جواب الحل البياني بالفصل الماضي. ومتغيرا الفرق صفر: الشاحنات والوقت مستهلكين بالكامل.</div>
+<div class="example"><span class="tag">⚠️ فخ امتحان</span> باختبار المعدل الأدنى مناخد <strong>المعاملات الموجبة بس</strong> بعمود المحور، والسالبة والصفر بينتركوا. وإذا كل معاملات عمود الداخل غير موجبة، فالحل غير محدود.</div>
+</div>
+<div class="block" id="nonstandard"><h2><span class="idx">5</span> الأشكال غير القياسية وطريقة M</h2>
+<div class="simple"><span class="simple-tag">💬 الفكرة ببساطة</span>الواقع ما بيجي دايماً بشكل قياسي: قيود مساواة، وقيود ≥، وهدف تصغير، وطرف أيمن سالب. لكل حالة تعديل صغير قبل ما تشتغل الخوارزمية.</div>
+<div class="tbl-wrap"><table class="cmp mem"><thead><tr><th>الفكرة</th><th>افهمها هيك</th><th>🧠 احفظا هيك</th></tr></thead><tbody><tr><td><strong>قيد مساواة =</strong></td><td data-label="افهمها هيك">ما في متغير فرق، منضيف متغير اصطناعي A ومنعاقبو بـM بالهدف</td><td data-label="🧠 احفظا هيك">ضيف مؤقت بعقوبة</td></tr><tr><td><strong>قيد ≥</strong></td><td data-label="افهمها هيك">منطرح متغير فائض S وبعدين منضيف اصطناعي A</td><td data-label="🧠 احفظا هيك">ناقص فائض زائد اصطناعي</td></tr><tr><td><strong>هدف Min</strong></td><td data-label="افهمها هيك">منحوّلو لتعظيم بضرب المعاملات بالسالب: Min Z يكافئ Max ‎(-Z)</td><td data-label="🧠 احفظا هيك">اقلّب الإشارة واشتغل</td></tr><tr><td><strong>طرف أيمن سالب</strong></td><td data-label="افهمها هيك">منضرب القيد بـ‎-1 ومنقلب اتجاه المتراجحة</td><td data-label="🧠 احفظا هيك">السالب بيقلب كل شي</td></tr><tr><td><strong>طريقة M</strong></td><td data-label="افهمها هيك">عقوبة كبيرة M على الاصطناعي: سالبة بالتعظيم وموجبة بالتصغير</td><td data-label="🧠 احفظا هيك">غرامة بتطرد الضيف</td></tr></tbody></table></div>
+<div class="def-box"><span class="def-tag">📌 تعريف بينحفظ</span><strong>المتغير الاصطناعي <span dir='ltr'>Artificial Variable</span></strong>: متغير وهمي يضاف لكل قيد لا يوجد فيه متغير فرق، لتشكيل حل قاعدي أولي، ويعاقب بمقدار كبير <span dir='ltr'>M</span> في تابع الهدف حتى يخرج من القاعدة ويختفي عند الحل الأمثل إذا وجدت منطقة مقبولة.</div>
+<p>مثال الكتاب (ص141): \(Min\ Z = 3x + 5y\) مع قيد \(5x + 3y \ge 30\) بيصير بعد طرح الفائض وإضافة الاصطناعي:</p>
+<div dir="ltr" style="text-align:center;margin:6px 0;">\(5x + 3y - S_3 + A = 30\)</div>
+<p>والعقوبة بتنضاف للهدف بصيغة التصغير: \(Min\ Z = 3x + 5y + M \cdot A\). إذا بقي الاصطناعي موجباً بالحل النهائي، فالمشكلة بلا منطقة مقبولة.</p>
+<div class="example"><span class="tag">⚠️ فخ امتحان</span> متغير الفائض ما بينعاقب بـM، العقوبة عالاصطناعي بس. وانتبه: تحويل Min لMax بيقلب إشارة الهدف كلو، وقيمة Z الأصلية هي سالب قيمة ‎-Z العظمى.</div>
+</div>
+<div class="block" id="post"><h2><span class="idx">6</span> ما بعد الأمثلية: أسعار الظل والحساسية</h2>
+<div class="simple"><span class="simple-tag">💬 الفكرة ببساطة</span>وصلنا للأمثل، بس المدير بيسأل: شو إذا زاد المورد؟ شو إذا تغيّر الربح؟ تحليل ما بعد الأمثلية بيجاوب من الجدول النهائي بلا ما نعيد الحل من الصفر.</div>
+<div class="def-box"><span class="def-tag">📌 تعريف بينحفظ</span><strong>سعر الظل <span dir='ltr'>Shadow Price</span></strong>: القيمة الهامشية للمورد، أي معدل تزايد تابع الهدف مع زيادة طفيفة في الكمية المتاحة من المورد، وهو معامل متغير الفرق في سطر Z بالجدول النهائي.</div>
+<p>بجدول مصباح النهائي: معامل \(S_1\) بسطر Z هو 20 ومعامل \(S_2\) هو 10. يعني شاحنة إضافية (زيادة قيد الشاحنات بوحدة) بترفع الربح الأمثل 20 ألف، ووحدة وقت إضافية بترفعو 10 آلاف — ضمن حدود بقاء القاعدة نفسها.</p>
+<div class="tbl-wrap"><table class="cmp mem"><thead><tr><th>الفكرة</th><th>افهمها هيك</th><th>🧠 احفظا هيك</th></tr></thead><tbody><tr><td><strong>إعادة التأويج Reoptimization</strong></td><td data-label="افهمها هيك">دراسة أثر تعديل على الحل الأمثل مباشرة بلا إعادة الخوارزمية كاملة</td><td data-label="🧠 احفظا هيك">عدّل من وين وقفت</td></tr><tr><td><strong>أسعار الظل</strong></td><td data-label="افهمها هيك">قيمة الوحدة الإضافية من كل مورد من الجدول النهائي</td><td data-label="🧠 احفظا هيك">سعر المورد الخفي</td></tr><tr><td><strong>تحليل الحساسية</strong></td><td data-label="افهمها هيك">أثر تغيرات طفيفة بمعاملات الهدف أو الطرف الثاني أو المعاملات التكنولوجية</td><td data-label="🧠 احفظا هيك">شو إذا تغيّر الرقم؟</td></tr></tbody></table></div>
+<div class="idea-ex"><span class="idea-tag">🚚 عند مصباح كومبلكس — شركة «النقلة النوعية»</span>إذا عرض حدا على مصباح شاحنة سادسة بإيجار 15 ألف باليوم، سعر ظل الشاحنات 20 ألف بيقلو: خودها، بتكسب 5 آلاف فوق الإيجار. هيك بيتحول الجدول لقرار شراء.</div>
+<div class="example"><span class="tag">⚠️ فخ امتحان</span> سعر الظل بينقرأ من معامل متغير الفرق بسطر Z بالجدول <strong>النهائي</strong>، وبيضل صالحاً بس لتغيرات صغيرة ما بتغيّر متغيرات القاعدة.</div>
+</div>
+<div class="block" id="applications"><h2><span class="idx">7</span> تطبيقات: قراءة الجدول متل الامتحان</h2>
+<div class="simple"><span class="simple-tag">💬 الفكرة ببساطة</span>بالدورات ما بيطلبوا تبني الجدول من الصفر دايماً، بيطلبوا تقرأه: قيمة متغير بجدول معين، أو Z بعد دورة، أو مين دخل ومين طلع.</div>
+<h3>✍️ مثال الكتاب التعليمي (ص115)</h3>
+<p>\(Max\ Z = 3x + 5y\) تحت \(x \le 4\) و\(4y \le 28\) و\(5x + 3y \le 30\). الحل الأمثل عند تقاطع القيدين التاني والتالت:</p>
+<div dir="ltr" style="text-align:center;margin:6px 0;">\(y = 7 \;\Rightarrow\; 5x = 30 - 21 = 9 \;\Rightarrow\; x = 9/5 \;\Rightarrow\; Z = 3(9/5) + 5(7) = 202/5 = 40.4\)</div>
+<div class="callout"><span class="tag">✅ الحل الأمثل</span> \(x = 1.8\) و\(y = 7\) و\(Z = 40.4\). لاحظ القيمة الكسرية: قابلية التجزئة بتسمح فيها.</div>
+<h3>كيف تقرأ أي جدول بسرعة؟</h3>
+<div class="tbl-wrap"><table class="cmp mem"><thead><tr><th>الفكرة</th><th>افهمها هيك</th><th>🧠 احفظا هيك</th></tr></thead><tbody><tr><td><strong>قيم القاعدة</strong></td><td data-label="افهمها هيك">من عمود الطرف الثاني، كل سطر قيمة متغير قاعدتو</td><td data-label="🧠 احفظا هيك">الطرف الثاني هو الجواب</td></tr><tr><td><strong>غير القاعدية</strong></td><td data-label="افهمها هيك">قيمتها صفر وما بتظهر بعمود القاعدة</td><td data-label="🧠 احفظا هيك">الغايب قيمتو صفر</td></tr><tr><td><strong>قيمة Z</strong></td><td data-label="افهمها هيك">الطرف الثاني بسطر Z بالجدول الحالي</td><td data-label="🧠 احفظا هيك">آخر خلية بالسطر</td></tr><tr><td><strong>لسا في تحسين؟</strong></td><td data-label="افهمها هيك">معامل سالب بسطر Z يعني دورة جديدة</td><td data-label="🧠 احفظا هيك">سالب = ما خلصنا</td></tr></tbody></table></div>
+<h3>✍️ مثال تصغير بقيود ≥ (الكتاب ص141)</h3>
+<p>\(Min\ Z = 3x + 5y\) تحت \(x \le 4\) و\(4y \le 28\) و\(5x + 3y \ge 30\). الذرى المقبولة: \((9/5, 7)\) و\((4, 10/3)\) و\((4, 7)\):</p>
+<div dir="ltr" style="text-align:center;margin:6px 0;">\(Z(9/5,7)=202/5=40.4 \qquad Z(4,10/3)=86/3 \approx 28.67 \qquad Z(4,7)=47\)</div>
+<div class="callout"><span class="tag">✅ الحل الأمثل</span> عند \((4, 10/3)\) وقيمة الهدف الدنيا <strong>86/3 ≈ 28.67</strong>. وبطريقة M منطرح فائض ومنضيف اصطناعي لقيد ≥ ومنعاقبو بـ‎+M لأنو الهدف تصغير.</div>
+<div class="example"><span class="tag">⚠️ فخ امتحان</span> قيمة متغير مو موجود بعمود القاعدة هي صفر، مو مجهولة. هي أكتر غلطة بأسئلة «قيمة x بالجدول رقم 3» بالدورات.</div>
+</div>
+<div class="block" id="lab"><h2><span class="idx">🧪</span> جرّب بإيدك</h2>
+<p style="margin-top:12px;">🎮 <strong>لعبة تصنيف:</strong> صنّف كل متغير حسب نوعو. اكبس على التصنيف المناسب تحت كل بطاقة:</p>
+<div id="activity-sort"></div>
+<p style="margin-top:16px;">🎮 <strong>لعبة وصل:</strong> كل الأزواج قدامك سوا بعمودين. اكبس على المصطلح وبعدين على يلي بيطابقو:</p>
+<div id="activity-match"></div>
+</div>
+
+<div class="block" id="mega-block"><h2><span class="idx">🧩</span> المثال الشامل</h2><div id="mega"></div></div>
+<div class="block" id="flash"><h2><span class="idx">🗂️</span> بطاقات فلاش — اضغط على البطاقة لتقلبها</h2><div id="activity-flash"></div></div>
+<div class="next-actions">
+  <a href="chapter-3-practice.html" class="btn btn-teal">✏️ تدريب حر على الفصل</a>
+  <a href="chapter-3-exam.html" class="btn btn-primary">📝 امتحان الفصل</a>
+  <a href="../index.html" class="btn btn-ghost">خارطة المقرر</a>
+</div>
+</div>
+<div class="wrap" style="margin-bottom:28px"><div id="comments"></div></div>
+
+<footer class="site-footer">
+  <img src="../../../assets/img/support-channel-logo.png" alt="Support Channel" class="footer-logo">
+  <div class="footer-brand">Support Channel</div>
+  <div class="footer-links">
+    <a href="https://t.me/karkinlysupportchannel" target="_blank" rel="noopener">📢 قناة التلغرام</a>
+    <a href="https://t.me/karkinlySupportGroup" target="_blank" rel="noopener">💬 غروب النقاش</a>
+    <a href="https://t.me/SVU_BSCM_BOT" target="_blank" rel="noopener">🎥 بوت المحاضرات المسجلة</a>
+  </div>
+  <div class="prepared-by">Prepared by: Bashar Karkinly</div>
+  <div class="copyright">كلن ع تلغرام 🔵 · جميع الحقوق محفوظة لقناة Support Channel</div>
+</footer>
+<script src="../../../assets/config.js"></script>
+<script src="../../../assets/auth.js"></script>
+<script src="../../../assets/shell.js?v=20261215c"></script>
+<script>SCShell.init();</script>
+<script src="../../../assets/comments.js"></script>
+<script>SCComments.mount(document.getElementById("comments"),{course_id:"BQM502",chapter_id:"3",lazy:true});</script>
+<script>window.SITE_PREFIX = "../";</script>
+<script src="../assets/app.js?v=20261217bqm6"></script>
+<script src="../assets/data/course-manifest.js?v=20261217bqm6"></script>
+<script src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js" integrity="sha384-7zkQWkzuo3B5mTepMUcHkMB5jZaolc2xDwL6VFqjFALcbeS9Ggm/Yr2r3Dy4lfFg" crossorigin="anonymous"></script>
+<script src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js" integrity="sha384-43gviWU0YVjaDtb/GhzOouOXtZMP/7XUzwPTstBeZFe/+rCMvRwr4yROQP43s0Xk" crossorigin="anonymous"></script>
+<script src="../assets/math.js?v=20261217bqm6"></script>
+<script src="../assets/extras.js?v=20261217bqm6"></script>
+<script src="../assets/data/ch3-flashcards.js?v=20261217bqm6"></script>
+<script>
+renderSortGame("activity-sort", {
+ hint: "صنّف كل متغير: فرق Slack، فائض Surplus، أو اصطناعي Artificial؟",
+ buckets: [
+  {key: "slack", label: "متغير فرق"},
+  {key: "surplus", label: "متغير فائض"},
+  {key: "artificial", label: "متغير اصطناعي"}
+ ],
+ items: [
+  {text: "S1 بينضاف لقيد x + y ≤ 5 ليصير معادلة", bucket: "slack", why: "قيد ≤ بينضاف إلو متغير فرق بيمثل المورد غير المستهلك."},
+  {text: "S3 بينطرح من قيد 5x + 3y ≥ 30", bucket: "surplus", why: "قيد ≥ بينطرح منو متغير فائض بيمثل الزيادة عن المطلوب."},
+  {text: "A بينضاف لقيد مساواة وبيعاقب بـM", bucket: "artificial", why: "الاصطناعي ضيف مؤقت لتشكيل حل قاعدي أولي وبيتعاقب بـM."},
+  {text: "شاحنات واقفة بلا شغل عند مصباح", bucket: "slack", why: "هي الفرق بين الشاحنات المتاحة والمستهلكة: متغير فرق."},
+  {text: "زيادة الإنتاج عن الحد الأدنى المطلوب بالطلبية", bucket: "surplus", why: "الزيادة عن المطلوب الأدنى هي متغير الفائض."},
+  {text: "متغير وهمي لازم يختفي عند الحل الأمثل", bucket: "artificial", why: "إذا بقي الاصطناعي موجباً فالمشكلة بلا منطقة مقبولة."}
+ ]
+});
+renderMatchGame("activity-match", [
+ {left: "المتغير الداخل", right: "الأكثر سلبية بسطر Z"},
+ {left: "المتغير الخارج", right: "أصغر معدل باختبار النسب"},
+ {left: "المحور Pivot", right: "تقاطع سطر وعمود المحور"},
+ {left: "اختبار الأمثلية", right: "كل معاملات Z غير سالبة"},
+ {left: "سعر الظل", right: "معامل الفرق بسطر Z النهائي"},
+ {left: "الحل القاعدي", right: "غير القاعدية قيمتها صفر"}
+], {right: "المصطلح", left: "شو معناه"});
+renderMathProblem("mega", {"title": "مصباح كومبلكس وجداول Simplex", "scenario": "نفس مشكلة مصباح: 5 شاحنات و8 وحدات وقت، رحلة حلب بتربح 40 وبتاخد وحدتين وقت، ورحلة حمص بتربح 30 وبتاخد وحدة. هي المرة منحلها بـSimplex خطوة خطوة:", "steps": [{"type": "choice", "q": "أول خطوة: الصيغة الموسعة بمتغيرات الفرق هي:", "options": ["x + y - S1 = 5 و2x + y - S2 = 8", "x + y + S1 = 5 و2x + y + S2 = 8", "x + y = 5 و2x + y = 8 بلا فرق", "40x + 30y + S1 = 5"], "answer": 1, "hint": "قيد ≤ بينضاف إلو متغير فرق.", "explain": "متغير الفرق هو المورد غير المستهلك، وبينضاف للطرف الأيسر ليحوّل المتراجحة لمعادلة.", "result": {"label": "الصيغة الموسعة", "value": "x+y+S1=5 ، 2x+y+S2=8"}}, {"type": "choice", "q": "الحل القاعدي الأولي بجدول البدء هو:", "options": ["x=5 وy=8", "x=y=0 وS1=5 وS2=8 وZ=0", "x=3 وy=2 وZ=180", "S1=S2=0 وx=y=5"], "answer": 1, "hint": "منبدأ من الأصل: متغيرات القرار غير قاعدية.", "explain": "غير القاعدية x وy قيمتها صفر، والقاعدة S1 وS2 قيمها من الطرف الثاني.", "result": {"label": "البدء", "value": "x=y=0 ، Z=0"}}, {"type": "choice", "q": "المتغير الداخل بأول دورة، وليش؟", "options": ["y لأنو معاملو ‎-30", "x لأنو معاملو ‎-40 الأكثر سلبية بسطر Z", "S1 لأنو قيمتو 5", "لا يوجد، الحل أمثل"], "answer": 1, "hint": "الأكثر سلبية بسطر Z هو صاحب أكبر معدل تحسين.", "explain": "سطر Z معاملاتو ‎-40 لـx و‎-30 لـy، فالداخل x.", "result": {"label": "الداخل", "value": "x"}}, {"type": "choice", "q": "باختبار المعدل الأدنى لعمود x: المعدلات 5/1 و8/2. المتغير الخارج هو:", "options": ["S1 لأنو معدلو 5", "S2 لأنو معدلو 4 الأصغر", "y لأنو برا القاعدة", "x نفسو"], "answer": 1, "hint": "الأصغر معدل هو أول مورد بيخلص.", "explain": "المعدلات 5 و4، فالأصغر سطر S2 وهو الخارج والمحور 2.", "result": {"label": "الخارج", "value": "S2 ، المحور 2"}}, {"type": "choice", "q": "بعد الدورة الأولى صار x=4 وZ=160 وسطر Z فيه ‎-10 عند y. هاد بيعني:", "options": ["الحل أمثل وخلصنا", "لسا في تحسين، y بيدخل بالدورة التانية", "الحل غير محدود", "لازم نرجع للبدء"], "answer": 1, "hint": "معامل سالب بسطر Z يعني ما وصلنا للأمثل.", "explain": "اختبار الأمثلية بيطلب كل معاملات سطر Z غير سالبة، ولسا في ‎-10 فمنكمل دورة.", "result": {"label": "بعد دورة 1", "value": "x=4 ، Z=160 ، منكمل"}}, {"type": "choice", "q": "بالدورة التانية دخل y وطلع S1. الحل النهائي هو:", "options": ["x=4 وy=0 وZ=160", "x=3 وy=2 وZ=180", "x=0 وy=5 وZ=150", "x=5 وy=0 وZ=200"], "answer": 1, "hint": "نفس جواب الحل البياني بالفصل الماضي.", "explain": "سطر Z النهائي بلا معاملات سالبة، فالحل أمثل: 3 رحلات حلب ورحلتين حمص بربح 180 ألف.", "result": {"label": "الأمثل", "value": "x=3 ، y=2 ، Z=180"}}, {"type": "choice", "q": "سطر Z النهائي معاملات S1 وS2 فيه 20 و10. سعر ظل الشاحنة الإضافية هو:", "options": ["10 آلاف", "20 ألف", "180 ألف", "صفر"], "answer": 1, "hint": "سعر الظل معامل متغير فرق المورد بسطر Z النهائي.", "explain": "S1 هو فرق قيد الشاحنات ومعاملو 20، فالشاحنة الإضافية بترفع الربح الأمثل 20 ألف ضمن حدود القاعدة.", "result": {"label": "سعر الظل", "value": "الشاحنة 20 ألف"}}], "finish": "<p>بقصة وحدة مرقنا على: <b>الصيغة الموسعة، الحل القاعدي، الداخل والخارج، اختبار الأمثلية، الحل الأمثل، وسعر الظل</b>.</p>", "tag": "🧩 مثال شامل"});
+renderFlashcards("activity-flash", CH3_FLASHCARDS);
+</script>
+</body>
+</html>

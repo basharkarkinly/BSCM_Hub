@@ -277,7 +277,11 @@ function renderQuiz(containerId, pool, opts){
   } else if(isTest){
     // امتحان الفصل / الفحص النهائي: عيّنة من أسئلة ما شافها الطالب بمحاولات سابقة (تدوير البنك)
     const count = opts.count || pool.length;
-    if(mode === "final" && opts.bankShare){
+    if(mode === "final" && opts.mix){
+      // BQM502: نهائي بنسب ثابتة (نظرية/مسائل) من مجموعات group بكل سؤال
+      const parts = opts.mix.map(m => pickFresh(pool.filter(q => q.group === m.group), m.count, "final_" + m.group));
+      pickInfo = { picked: shuffle(parts.flatMap(p => p.picked)), recycled: parts.some(p => p.recycled), freshLeft: 0 };
+    } else if(mode === "final" && opts.bankShare){
       // الفحص النهائي: أغلب الأسئلة من بنك الدورات وتمارين الكتاب (origin:"bank")، والباقي من أسئلة الشرح
       const bank = pool.filter(q => q.origin === "bank"), gen = pool.filter(q => q.origin !== "bank");
       const nb = Math.min(bank.length, Math.round(count * opts.bankShare));
@@ -306,6 +310,7 @@ function renderQuiz(containerId, pool, opts){
 
   let answered = 0;
   let correctCount = 0;
+  let correctMarks = 0; // BQM502: علامات مختلفة لكل سؤال بالنهائي
 
   container.innerHTML = "";
 
@@ -316,7 +321,9 @@ function renderQuiz(containerId, pool, opts){
   if(mode === "exam") metaNote = `<span>جاوب على كل الأسئلة وسلّم، وبينفتحلك الفصل اللي بعدو — و<b>90%</b> فأكثر يعني أتقنت الفصل</span>`;
   else if(mode === "final"){
     const mk = qzMarksLabel(opts.marksPerQuestion);
-    metaNote = mk
+    metaNote = opts.marksNote
+      ? `<span><b>فحص نهائي شامل</b> — ${opts.marksNote}، وبتقدر تعيد الفحص بأسئلة جديدة</span>`
+      : mk
       ? `<span><b>فحص نهائي شامل</b> — كل سؤال ${mk}، وبتقدر تعيد الفحص بأسئلة جديدة</span>`
       : `<span><b>فحص نهائي شامل</b> — إجابة واحدة لكل سؤال</span>`;
   }
@@ -379,7 +386,7 @@ function renderQuiz(containerId, pool, opts){
       else if(opts._scopeOf) markSeen(opts._scopeOf(q), q); else if(seenScope) markSeen(seenScope, q);
       if(val !== undefined) state.ans[String(idx)] = val;
       if(isTest && !finished) qzDirty = true;
-      onAnswered(ok);
+      onAnswered(ok, idx);
       persist();
     });
     cards.push(card);
@@ -414,9 +421,9 @@ function renderQuiz(containerId, pool, opts){
     if(key in savedAns && cards[idx].__answer) cards[idx].__answer(savedAns[key]);
   });
 
-  function onAnswered(isCorrect){
+  function onAnswered(isCorrect, idx){
     answered += 1;
-    if(isCorrect) correctCount += 1;
+    if(isCorrect){ correctCount += 1; correctMarks += (questions[idx] && questions[idx].marks) || opts.marksPerQuestion || 1; }
     document.getElementById("qz-answered").textContent = answered;
     document.getElementById("qz-bar").style.width = (answered / questions.length * 100) + "%";
     if(isTest && answered === questions.length){
@@ -464,10 +471,12 @@ function renderQuiz(containerId, pool, opts){
   function finishFinal(qs, opts){
     const elapsedMs = Date.now() - startedAt;
     endAttempt();
-    const scorePercent = Math.round((correctCount / qs.length) * 100);
+    const totalM = qs.reduce((s, q) => s + (q.marks || opts.marksPerQuestion || 1), 0);
+    const scorePercent = Math.round((correctMarks / totalM) * 100);
     if(window.SCStars) SCStars.examDone("final", scorePercent);          // ⭐ نجوم الفحص النهائي (أول مرة ≥ 90)
     const marksPer = opts.marksPerQuestion || 1;
-    const marks = correctCount * marksPer, totalMarks = qs.length * marksPer;
+    const totalMarks = qs.reduce((s, q) => s + (q.marks || marksPer), 0);
+    const marks = correctMarks;
     try{
       localStorage.setItem(FINAL_RESULT_KEY, JSON.stringify({
         scorePercent, correctCount, total: qs.length, marks, totalMarks,

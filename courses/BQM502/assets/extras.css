@@ -223,15 +223,16 @@ html,body{ overflow-x:hidden; }
 .wrap,.wrap-wide{ box-sizing:border-box; } /* لا نلمس max-width: عرض القراءة 920/1180 من style.css متل باقي المقررات */
 img,svg,video{ max-width:100%; }
 .tbl-wrap{ max-width:100%; overflow-x:auto; -webkit-overflow-scrolling:touch; }
-table.cmp th,table.cmp td{ overflow-wrap:anywhere; }
+/* ممنوع كسر كلمة عربية (بشار 2026-12-17): الكلمة بتنزل كاملة للسطر التالي، ما بينزل حرف واحد لتحت */
+table.cmp th,table.cmp td,.mg-card,.keyword-chip,.x-sort-btns button,.flash-txt{ overflow-wrap:normal; word-break:normal; hyphens:none; }
 table.cmp.mem td:last-child{ background:#F3EFFF; font-weight:600; }
 .quick-grid{ grid-template-columns:repeat(auto-fill,minmax(min(240px,100%),1fr)); }
 .flash-grid{ grid-template-columns:repeat(auto-fill,minmax(min(240px,100%),1fr)); }
 .timeline .marker{ font-size:.68rem; font-weight:800; line-height:1.1; text-align:center; padding:0 2px; box-sizing:border-box; }
 .mg-grid{ grid-template-columns:minmax(0,1fr) minmax(0,1fr); }
-.mg-card{ overflow-wrap:anywhere; min-height:42px; padding:8px; }
+.mg-card{ min-height:42px; padding:8px; }
 .mg-howto{ padding:8px 10px; font-size:.86rem; line-height:1.7; }
-.keyword-chip{ max-width:100%; overflow-wrap:anywhere; }
+.keyword-chip{ max-width:100%; }
 .callout div[dir="ltr"]{ overflow-x:auto; max-width:100%; }
 
 /* BQM502 (2026-12-17): عرض الموبايل — حشوات أضيق وجداول 3 أعمدة مقروءة بلا فيض */
@@ -243,24 +244,37 @@ table.cmp.mem td:last-child{ background:#F3EFFF; font-weight:600; }
   .topbar nav{ gap:12px; font-size:.86rem; flex-wrap:wrap; }
   .hero{ padding:36px 0 44px; }
   .hero-inner > div{ min-width:0 !important; }
-  table.cmp{ font-size:.84rem; line-height:1.7; }
-  table.cmp th,table.cmp td{ padding:7px 6px; }
-  table.cmp.mem{ table-layout:fixed; }
-  table.cmp.mem th:nth-child(1){ width:26%; }
-  table.cmp.mem th:nth-child(2){ width:37%; }
-  table.cmp.mem th:nth-child(3){ width:37%; }
+  table.cmp{ font-size:.95rem; line-height:1.8; }
+  table.cmp th,table.cmp td{ padding:8px 10px; }
+  /* جداول افهمها/احفظا عالموبايل: كل صف بطاقة مكدّسة كاملة ضمن الشاشة،
+     بلا قص وبلا تمرير أفقي وبلا كسر كلمات — بيتحمل تكبير خط النظام */
+  .tbl-wrap{ overflow-x:visible; }
+  table.cmp.mem{ display:block; width:100%; margin:14px 0; }
+  table.cmp.mem thead{ display:none; }
+  table.cmp.mem tbody{ display:block; }
+  table.cmp.mem tr{ display:block; border:1px solid var(--border); border-radius:12px; margin:0 0 12px; overflow:hidden; background:#fff; }
+  table.cmp.mem td{ display:block; width:auto; border:none; border-top:1px solid var(--border); padding:9px 12px; }
+  table.cmp.mem td:first-child{ border-top:none; background:#F3F6FB; font-weight:800; color:var(--ink); }
+  table.cmp.mem td[data-label]::before{ content:attr(data-label) ": "; font-weight:800; color:var(--teal-dark); }
+  table.cmp.mem td:last-child{ background:#F3EFFF; }
+  table.cmp.mem td:last-child::before{ color:#6D28D9; }
+  /* جدول أهم الأفكار (عمودين): بينضغط ضمن الشاشة والكلمات بتنزل كاملة */
+  table.top-ideas{ table-layout:fixed; width:100%; }
+  table.top-ideas th:first-child,table.top-ideas td:first-child{ white-space:normal; width:30%; }
+  .gp-scenario table{ min-width:0; }
+  .flash-face .fc-nowrap,.flash-face .fc-glue{ white-space:normal; }
   .simple,.idea-ex,.def-box{ padding:10px 12px; }
   .timeline li{ padding-inline-start:38px; }
   .timeline .marker{ font-size:.6rem; letter-spacing:-.02em; }
   .x-sort{ padding:14px 12px; }
-  .x-sort-btns{ grid-template-columns:repeat(3,minmax(0,1fr)); gap:8px; }
-  .x-sort-btns button{ padding:10px 4px; font-size:.84rem; line-height:1.5; overflow-wrap:anywhere; }
-  .x-sort-buckets{ grid-template-columns:minmax(0,1fr) minmax(0,1fr); }
+  .x-sort-btns{ grid-template-columns:minmax(0,1fr); gap:8px; } /* زر كامل العرض: الكلمة ما بتنكسر مع خط مكبّر */
+  .x-sort-btns button{ padding:10px 4px; font-size:.84rem; line-height:1.5; }
+  .x-sort-buckets{ grid-template-columns:minmax(0,1fr); }
   .gp{ padding:14px 12px; }
   .gp-actions .btn{ padding:10px 14px; }
   .next-actions .btn{ flex:1 1 160px; justify-content:center; text-align:center; }
 }
 @media (max-width:380px){
-  table.cmp{ font-size:.8rem; }
-  .x-sort-btns button{ font-size:.8rem; }
+  .wrap,.wrap-wide{ padding:0 10px; }
+  .block{ padding:16px 12px; }
 }

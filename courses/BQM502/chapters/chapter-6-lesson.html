@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>الفصل 6 — نماذج التخصيص والتعيين | BQM502</title>
+<!-- og -->
+<meta name="description" content="شرح مبسّط، تدريب وامتحانات تفاعلية لمقرر BQM502 بحوث العمليات — مجاناً على Support Channel.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Support Channel">
+<meta property="og:title" content="الفصل 6 — نماذج التخصيص والتعيين | BQM502">
+<meta property="og:description" content="شرح مبسّط، تدريب وامتحانات تفاعلية لمقرر BQM502 بحوث العمليات — مجاناً على Support Channel.">
+<meta property="og:url" content="https://basharkarkinly.github.io/BSCM_Hub/courses/BQM502/chapters/chapter-6-lesson.html">
+<meta property="og:image" content="https://basharkarkinly.github.io/BSCM_Hub/assets/img/og-cover.jpg?v=2">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="ar_AR">
+<meta name="twitter:card" content="summary_large_image">
+<!-- /og -->
+<link rel="icon" type="image/png" sizes="192x192" href="../../../assets/img/favicon.png">
+<link rel="apple-touch-icon" href="../../../assets/img/favicon.png">
+<style>.guard{visibility:hidden}</style>
+<link rel="stylesheet" href="../assets/style.css?v=20261217bqm6">
+<link rel="stylesheet" href="../assets/extras.css?v=20261217bqm6">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" integrity="sha384-nB0miv6/jRmo5UMMR1wu3Gz6NLsoTkbqJghGIsx//Rlm+ZU03BU6SQNC66uf4l5+" crossorigin="anonymous">
+</head>
+<body class="guard">
+<div class="topbar">
+  <div class="brand"><a href="../../../index.html" title="الصفحة الرئيسية" style="display:flex;"><img src="../../../assets/img/support-channel-logo.png" alt="Support Channel" class="brand-logo"></a><a href="../index.html" style="text-decoration:none;">BQM502 — بحوث العمليات</a></div>
+  <nav><a href="../index.html">خارطة المقرر</a></nav>
+</div>
+<div class="lesson-header"><div class="wrap">
+<div class="eyebrow">الفصل السادس</div><h1>نماذج التخصيص والتعيين</h1>
+<p>مين بيروح لوين؟ خمسة سائقين وأربع خطوط، وكل تعيين غلط بيكلّف مصاري. هالفصل بيعلّمك توزّع كل وسيلة على مهمة وحدة بأقل تكلفة أو أعلى ربح — بالعدّ الكامل للصغار، وبالطريقة الهنغارية للكبار.</p>
+</div></div>
+<div class="wrap content">
+
+<div class="chapter-intro-box">
+  <h4>🔑 كلمات الفصل</h4>
+  <div>
+    <span class="keyword-chip">التخصيص والتعيين</span><span class="keyword-chip">مصفوفة التكلفة</span>
+    <span class="keyword-chip">العدّ الكامل</span><span class="keyword-chip">الطريقة الهنغارية</span>
+    <span class="keyword-chip">الصف أو العمود الوهمي</span><span class="keyword-chip">الكلفة النسبية</span>
+  </div>
+  <p style="margin-top:10px;">⭐ النظري المطلوب هو <strong>أسئلة الفصل</strong> (ص293–295)، وهي كلها ببنك أسئلة الفصل هون. والمسائل بالامتحان غالباً <strong>هنغارية</strong>: سؤال عن تعيين كل عامل وسؤال عن الكلفة الكلية.</p>
+</div>
+
+<div class="block" id="top-ideas"><h2><span class="idx">🎯</span> أهم أفكار الفصل للامتحان</h2>
+<div class="tbl-wrap"><table class="cmp top-ideas"><tr><th>قديش بتجي</th><th>الفكرة</th></tr>
+<tr><td><span class="t-fire">🔥🔥🔥</span><span class="t-freq">كتير كتير</span></td><td><a href="#hungarian">الطريقة الهنغارية خطوة خطوة: طرح، تغطية أصفار، تعيين</a></td></tr>
+<tr><td><span class="t-fire">🔥🔥🔥</span><span class="t-freq">كتير كتير</span></td><td><a href="#special">الحالات الخاصة: وهمي بصفر، تعدد حلول، تعظيم ربح</a></td></tr>
+<tr><td><span class="t-fire">🔥🔥</span><span class="t-freq">كتير</span></td><td><a href="#concept">شو هي مشكلة التخصيص وشروطها الأربعة</a></td></tr>
+<tr><td><span class="t-fire">🔥🔥</span><span class="t-freq">كتير</span></td><td><a href="#enumeration">العدّ الكامل والمفكوك n!</a></td></tr>
+<tr><td><span class="t-fire">🔥</span><span class="t-freq">أحياناً</span></td><td><a href="#model">الصياغة الرياضية: xij صفر أو واحد</a></td></tr>
+<tr><td><span class="t-fire">🔥</span><span class="t-freq">أحياناً</span></td><td><a href="#transport">علاقتها بالنقل والبرمجة الخطية</a></td></tr>
+<tr><td><span class="t-fire">🧩</span><span class="t-freq">بالآخر</span></td><td><a href="#mega">مثال شامل: خمسة سائقين وأربع خطوط</a></td></tr>
+</table></div></div>
+<div class="block" id="concept"><h2><span class="idx">1</span> شو هي مشكلة التخصيص؟</h2>
+<div class="simple"><span class="simple-tag">💬 الفكرة ببساطة</span>عندك ناس ومهام بعدد بعض، وكل واحد شاطر بشغلة أكتر من غيرها وبيكلّف غير. السؤال: <strong>مين بياخد أي مهمة</strong> حتى المجموع الكلي يكون أقل تكلفة أو أعلى ربح؟ مو أرخص واحد لكل مهمة لحالها، لأنو نفس الشخص ما بيقدر يكون بمكانين.</div>
+<div class="idea-ex"><span class="idea-tag">🚚 عند مصباح كومبلكس — شركة «النقلة النوعية»</span>مصباح كومبلكس بشركة «النقلة النوعية» عندو 5 شاحنات وأربع خطوط ثابتة: الشام، حلب، حمص، اللاذقية. كل سائق بيعرف طريق وبيصرف بنزين غير التاني. تعيين السائقين عالخطوط هو مشكلة تخصيص بعينها — وهي مثالنا الجاري طول الفصل.</div>
+<div class="def-box"><span class="def-tag">📌 تعريف بينحفظ</span><strong>مشكلة التخصيص (التعيين)</strong>: ربط عناصر مجموعتين — وسائل ومهام — بحيث تُخصَّص كل وسيلة لمهمة واحدة فقط وكل مهمة لوسيلة واحدة فقط، لتحقيق <strong>أقل تكلفة كلية أو أعلى عائد إجمالي</strong>. وهي حالة خاصة من مشكلة النقل.</div>
+<p>مكوناتها تلاتة: <strong>موارد متاحة</strong> بكميات معينة، و<strong>وظائف</strong> لازم تنعمل وكل وحدة بتستهلك كمية محددة من الموارد، و<strong>تكاليف أو عوائد</strong> لكل وظيفة ومورد. أمثلة الكتاب: تعيين العمال على الآلات، بوابات الطيران للرحلات، الشاحنات لطرق التسليم، السائقين للشاحنات.</p>
+<div class="tbl-wrap"><table class="cmp mem"><thead><tr><th>الفكرة</th><th>افهمها هيك</th><th>🧠 احفظا هيك</th></tr></thead><tbody><tr><td><strong>الهدف</strong></td><td data-label="افهمها هيك">أقل تكلفة أو وقت، أو أعلى ربح وكفاءة — مو إلغاء التكلفة</td><td data-label="🧠 احفظا هيك">نصغّر الكلفة أو نعظّم الربح</td></tr><tr><td><strong>واحد لواحد</strong></td><td data-label="افهمها هيك">كل وسيلة لمهمة وحدة، وكل مهمة لوسيلة وحدة</td><td data-label="🧠 احفظا هيك">كرسي واحد لكل شخص</td></tr><tr><td><strong>إذا الموارد أكتر</strong></td><td data-label="افهمها هيك">الحل بيبيّن مين ما انستخدم، مع مراعاة التكاليف المرتبطة</td><td data-label="🧠 احفظا هيك">الزيادة بتقعد عالدكة</td></tr><tr><td><strong>إذا المهام أكتر</strong></td><td data-label="افهمها هيك">الحل بيبيّن أي مهام ما رح تنعمل بالموارد المتاحة</td><td data-label="🧠 احفظا هيك">مو كل الشغل بيخلص</td></tr></tbody></table></div>
+<div class="example"><span class="tag">⚠️ فخ امتحان</span> «الهدف من نموذج التخصيص هو <strong>إلغاء</strong> التكلفة الكلية أو إلغاء الزمن الكلي» ← <strong>خطأ</strong>. الهدف <strong>تقليلها</strong> لأدنى مستوى ممكن، مو إلغاءها.</div>
+</div>
+<div class="block" id="conditions"><h2><span class="idx">2</span> الشروط الأربعة: إيمتى بتشتغل؟</h2>
+<div class="simple"><span class="simple-tag">💬 الفكرة ببساطة</span>قبل ما تحل، شيّك أربعة شروط. إذا نقص واحد، عدّل المشكلة بالأول — غالباً بصف أو عمود وهمي — وبعدين حل.</div>
+<div class="tbl-wrap"><table class="cmp mem"><thead><tr><th>الشرط</th><th>افهمها هيك</th><th>🧠 احفظا هيك</th></tr></thead><tbody><tr><td><strong>1. عدد متساوٍ</strong></td><td data-label="افهمها هيك">عدد العمال يساوي عدد العمليات (الصفوف = الأعمدة، مصفوفة مربعة)</td><td data-label="🧠 احفظا هيك">ناس على قد الكراسي</td></tr><tr><td><strong>2. مهمة وحدة بس</strong></td><td data-label="افهمها هيك">الوسيلة (عامل، ماكينة) ما بتقوم بأكتر من مهمة بنفس الوقت</td><td data-label="🧠 احفظا هيك">إيد وحدة، شغلة وحدة</td></tr><tr><td><strong>3. كلفة معروفة</strong></td><td data-label="افهمها هيك">كلفة أداء كل عمل معروفة ومحددة مسبقاً</td><td data-label="🧠 احفظا هيك">السعر مكتوب قبل ما نبلّش</td></tr><tr><td><strong>4. عدم السلبية</strong></td><td data-label="افهمها هيك">ما في مبالغ سالبة لإنجاز المهام، أرباحاً كانت أو تكاليف</td><td data-label="🧠 احفظا هيك">ما في رقم تحت الصفر</td></tr></tbody></table></div>
+<div class="idea-ex"><span class="idea-tag">🚚 عند مصباح كومبلكس — شركة «النقلة النوعية»</span>عند مصباح: 5 سائقين وأربع خطوط، يعني الشرط الأول ناقص. الحل؟ منضيف عمود وهمي «يوم راحة» بكلفة صفر، وبيصيروا خمسة بخمسة. هيك منعالجها بالمثال الشامل بآخر الفصل.</div>
+<div class="example"><span class="tag">⚠️ فخ امتحان</span> سؤال الكتاب: «من الشروط التي ينبغي توافرها عند استخدام طريقة التخصيص» والجواب المعتمد: <strong>ضرورة وجود عدد متساوٍ من العمال والعمليات</strong>. خيار «القيام بأكثر من مهمة واحدة في نفس الوقت» هو عكس الشرط التاني بالضبط.</div>
+</div>
+<div class="block" id="model"><h2><span class="idx">3</span> الصياغة الرياضية: صفر أو واحد</h2>
+<div class="simple"><span class="simple-tag">💬 الفكرة ببساطة</span>كل خلية بالمصفوفة إلها سؤال واحد: هالسائق بيروح لهالخط؟ نعم يعني 1، لا يعني 0. ما في نص سائق.</div>
+<div class="def-box"><span class="def-tag">📌 تعريف بينحفظ</span>في الصياغة الرياضية: <span dir='ltr'>c<sub>ij</sub></span> كلفة تخصيص الوسيلة <span dir='ltr'>i</span> للمهمة <span dir='ltr'>j</span>، و<span dir='ltr'>x<sub>ij</sub></span> متغير القرار الذي يأخذ القيمة <strong>1</strong> إذا تم التخصيص و<strong>0</strong> إذا لم يتم.</div>
+<p>① تابع الهدف: صغّر مجموع كل كلفة مضروبة بقرارها — يلي قرارها صفر ما بتدخل بالحساب أصلاً:</p><div dir="ltr" style="text-align:center;margin:4px 0 10px;">\(\min z=\sum_{{i=1}}^{{n}}\sum_{{j=1}}^{{n}} c_{{ij}}x_{{ij}}\)</div><p>② قيد كل وسيلة: مجموع قرارات الصف يساوي واحد، يعني مهمة وحدة بس لكل وسيلة:</p><div dir="ltr" style="text-align:center;margin:4px 0 10px;">\(\sum_{{j=1}}^{{n}} x_{{ij}}=1 \quad (i=1,\dots,n)\)</div><p>③ قيد كل مهمة: مجموع قرارات العمود يساوي واحد، يعني وسيلة وحدة بس لكل مهمة:</p><div dir="ltr" style="text-align:center;margin:4px 0 10px;">\(\sum_{{i=1}}^{{n}} x_{{ij}}=1 \quad (j=1,\dots,n)\)</div>
+<p>✅ <strong>احفظا هيك:</strong> صف = واحد، عمود = واحد، وكل <span dir="ltr">x<sub>ij</sub></span> صفر أو واحد. هي كل الصياغة.</p>
+<div class="example"><span class="tag">⚠️ فخ امتحان</span> حسب المقرر ص270 انكتبت القيود بترتيب معكوس بالشرح العربي جنبها، بس المعادلات نفسها صح: مجموع الصف واحد ومجموع العمود واحد. بالامتحان اعتمد المعادلة.</div>
+</div>
+<div class="block" id="enumeration"><h2><span class="idx">4</span> العدّ الكامل: جرّب كل الاحتمالات</h2>
+<div class="simple"><span class="simple-tag">💬 الفكرة ببساطة</span>أبسط طريقة بالدنيا: عدّ كل توزيعة ممكنة، احسب كلفتها، وخود الأرخص. بتنفع بس لما العدد صغير، لأنو الاحتمالات بتكبر بالمفكوك وبتفلت من الإيد.</div>
+<div class="def-box"><span class="def-tag">📌 تعريف بينحفظ</span><strong>طريقة العدّ الكامل (حصر جميع الحلول البديلة والممكنة)</strong>: تعداد جميع بدائل التخصيص المحتملة ثم اختيار التخصيص الذي يعطي أقل تكاليف ممكنة. وعدد البدائل يساوي <strong>مفكوك</strong> عدد الصفوف أو الأعمدة.</div>
+<p>① عدد البدائل لمصفوفة فيها n وسيلة وn مهمة:</p><div dir="ltr" style="text-align:center;margin:4px 0 10px;">\(n! = n(n-1)(n-2)\cdots 1\)</div><p>② تلاتة سائقين وتلات خطوط يعني ست توزيعات بس:</p><div dir="ltr" style="text-align:center;margin:4px 0 10px;">\(3! = 3\times2\times1 = 6\)</div><p>③ أما ستة سائقين فبيصيروا سبعمية وعشرين توزيعة — هون بتوقف الطريقة:</p><div dir="ltr" style="text-align:center;margin:4px 0 10px;">\(6! = 720\)</div>
+<p>حسب المقرر: العدّ الكامل بينستخدم لما عدد المهام أو الوسائل <strong>لا يتجاوز ثلاثة</strong> لكل منها، والهنغارية لما <strong>يتجاوز ثلاثة</strong>. هالحد بيجي سؤالين بالكتاب، احفظو متل ما هو.</p>
+<h3>✍️ مثال محلول: تلات سائقين وتلات خطوط (كلفة بالألف)</h3>
+<div class="tbl-wrap"><table class="cmp mem" style="text-align:center;"><thead><tr><th></th><th>الشام</th><th>حلب</th><th>حمص</th></tr></thead><tbody><tr><th>سامر</th><td data-label="الشام"><bdi dir="ltr">5</bdi></td><td data-label="حلب"><bdi dir="ltr">9</bdi></td><td data-label="حمص"><bdi dir="ltr">7</bdi></td></tr><tr><th>رامي</th><td data-label="الشام"><bdi dir="ltr">8</bdi></td><td data-label="حلب"><bdi dir="ltr">4</bdi></td><td data-label="حمص"><bdi dir="ltr">6</bdi></td></tr><tr><th>كريم</th><td data-label="الشام"><bdi dir="ltr">7</bdi></td><td data-label="حلب"><bdi dir="ltr">6</bdi></td><td data-label="حمص"><bdi dir="ltr">5</bdi></td></tr></tbody></table></div>
+<p>① الاحتمالات الستة وكلفها — منقرأ كل توزيعة بترتيب سامر، رامي، كريم:</p><div dir="ltr" style="text-align:center;margin:4px 0 10px;">\(5+4+5=14 \quad;\quad 5+6+6=17 \quad;\quad 9+8+5=22\)</div><p>② وباقي التلاتة:</p><div dir="ltr" style="text-align:center;margin:4px 0 10px;">\(9+6+7=22 \quad;\quad 7+8+6=21 \quad;\quad 7+4+7=18\)</div><p>③ الأرخص هي الأولى: سامر للشام، رامي لحلب، كريم لحمص:</p><div dir="ltr" style="text-align:center;margin:4px 0 10px;">\(\min = 14\)</div>
+<p>✅ <strong>الجواب: التخصيص الأمثل سامر ← الشام، رامي ← حلب، كريم ← حمص، بكلفة كلية 14 ألف.</strong></p>
+<div class="example"><span class="tag">⚠️ فخ امتحان</span> غلطة العدّ الكامل المعتادة: نسيان احتمال أو تكرار نفس التوزيعة. رتّب الاحتمالات بترتيب ثابت (مين أخد الخط الأول، بعدين التاني…) وما بتضيع.</div>
+</div>
+<div class="block" id="hungarian"><h2><span class="idx">5</span> الطريقة الهنغارية ⭐ قلب الفصل</h2>
+<div class="simple"><span class="simple-tag">💬 الفكرة ببساطة</span>بدل ما تجرّب كل الاحتمالات، الهنغارية بتخفّض المصفوفة بطرح ثوابت من الصفوف والأعمدة حتى تظهر أصفار، وبتعيّن على الأصفار. ليش بيزبط؟ لأنو طرح ثابت من صف كامل بينقّص كلفة كل توزيعة بنفس المقدار، فترتيب التوزيعات من الأرخص للأغلى ما بيتغيّر — والأرخص بيضل أرخص.</div>
+<div class="def-box"><span class="def-tag">📌 تعريف بينحفظ</span><strong>الطريقة الهنغارية</strong>: أسلوب تنقيص المصفوفة بطرح أصغر عنصر في كل صف ثم في كل عمود، وتغطية الأصفار بأقل عدد من الخطوط، حتى يصبح عدد الخطوط مساوياً لعدد الصفوف فيتم التعيين على الأصفار. تُستخدم عندما يتجاوز عدد المهام أو الوسائل ثلاثة.</div>
+<div class="tbl-wrap"><table class="cmp mem"><thead><tr><th>الخطوة</th><th>افهمها هيك</th><th>🧠 احفظا هيك</th></tr></thead><tbody><tr><td><strong>1. وازن</strong></td><td data-label="افهمها هيك">إذا الصفوف ≠ الأعمدة، ضيف صف أو عمود وهمي بكلفة صفر</td><td data-label="🧠 احفظا هيك">كرسي وهمي بيكمّل العدد</td></tr><tr><td><strong>2. اطرح الصفوف</strong></td><td data-label="افهمها هيك">أصغر قيمة بكل صف بتنطرح من كل قيم الصف</td><td data-label="🧠 احفظا هيك">كل صف بيصير فيه صفر</td></tr><tr><td><strong>3. اطرح الأعمدة</strong></td><td data-label="افهمها هيك">أصغر قيمة بكل عمود بتنطرح من كل قيم العمود</td><td data-label="🧠 احفظا هيك">كل عمود بيصير فيه صفر</td></tr><tr><td><strong>4. غطّي الأصفار</strong></td><td data-label="افهمها هيك">أقل عدد خطوط أفقية وعمودية بيغطي كل الأصفار</td><td data-label="🧠 احفظا هيك">عدّ الخطوط، هو الحكم</td></tr><tr><td><strong>5. شيّك العدد</strong></td><td data-label="افهمها هيك">خطوط = صفوف؟ عيّن. خطوط أقل؟ كمّل للخطوة 6</td><td data-label="🧠 احفظا هيك">تساووا يعني خلصنا</td></tr><tr><td><strong>6. عدّل</strong></td><td data-label="افهمها هيك">أصغر قيمة غير مغطاة: اطرحها من غير المغطاة وزيدها عند تقاطع الخطوط، وارجع غطّي</td><td data-label="🧠 احفظا هيك">الصغير المكشوف هو المفتاح</td></tr><tr><td><strong>7. عيّن عالأصفار</strong></td><td data-label="افهمها هيك">ابدأ بصف أو عمود فيه صفر وحيد، عيّنو واشطب باقي أصفار صفو وعمودو، وكرر</td><td data-label="🧠 احفظا هيك">الصفر الوحيد ما إلو منافس</td></tr><tr><td><strong>8. احسب الكلفة</strong></td><td data-label="افهمها هيك">اجمع الكلف الأصلية للخلايا المعيّنة، مو أصفار المصفوفة المخفّضة</td><td data-label="🧠 احفظا هيك">الحساب من الجدول الأصلي</td></tr></tbody></table></div>
+<h3>✍️ مثال الكتاب بروح مصباح: أربع سائقين وأربع خطوط (كلفة بالألف)</h3>
+<div class="tbl-wrap"><table class="cmp mem" style="text-align:center;"><thead><tr><th></th><th>الشام</th><th>حلب</th><th>حمص</th><th>اللاذقية</th></tr></thead><tbody><tr><th>سامر</th><td data-label="الشام"><bdi dir="ltr">13</bdi></td><td data-label="حلب"><bdi dir="ltr">8</bdi></td><td data-label="حمص"><bdi dir="ltr">7</bdi></td><td data-label="اللاذقية"><bdi dir="ltr">10</bdi></td></tr><tr><th>رامي</th><td data-label="الشام"><bdi dir="ltr">13</bdi></td><td data-label="حلب"><bdi dir="ltr">13</bdi></td><td data-label="حمص"><bdi dir="ltr">5</bdi></td><td data-label="اللاذقية"><bdi dir="ltr">13</bdi></td></tr><tr><th>كريم</th><td data-label="الشام"><bdi dir="ltr">6</bdi></td><td data-label="حلب"><bdi dir="ltr">6</bdi></td><td data-label="حمص"><bdi dir="ltr">4</bdi></td><td data-label="اللاذقية"><bdi dir="ltr">4</bdi></td></tr><tr><th>فادي</th><td data-label="الشام"><bdi dir="ltr">5</bdi></td><td data-label="حلب"><bdi dir="ltr">5</bdi></td><td data-label="حمص"><bdi dir="ltr">13</bdi></td><td data-label="اللاذقية"><bdi dir="ltr">6</bdi></td></tr></tbody></table></div>
+<p>① اطرح أصغر قيمة بكل صف: صف سامر أصغرو 7، رامي 5، كريم 4، فادي 5:</p><div dir="ltr" style="text-align:center;margin:4px 0 10px;">\(\\begin{{pmatrix}}6&1&0&3\\\\8&8&0&8\\\\2&2&0&0\\\\0&0&8&1\\end{{pmatrix}}\)</div><p>② اطرح الأعمدة: كل عمود فيه صفر أصلاً، فالمصفوفة ما بتتغيّر. غطّي الأصفار: عمود حمص + صف كريم + صف فادي = 3 خطوط، وهي أقل من 4، يعني لسا ما فينا نعيّن الكل:</p><div dir="ltr" style="text-align:center;margin:4px 0 10px;">\(3 \lt 4\)</div><p>③ أصغر قيمة غير مغطاة هي 1. اطرحها من غير المغطاة وزيدها عند تقاطع الخطوط (كريم-حمص وفادي-حمص):</p><div dir="ltr" style="text-align:center;margin:4px 0 10px;">\(\\begin{{pmatrix}}5&0&0&2\\\\7&7&0&7\\\\2&2&1&0\\\\0&0&9&1\\end{{pmatrix}}\)</div><p>④ هلق الأصفار بتنغطى بأربع خطوط، يعني فينا نعيّن. رامي صفو فيه صفر وحيد عند حمص، وكريم صفر وحيد عند اللاذقية، وبعدين سامر لحلب وفادي للشام:</p><div dir="ltr" style="text-align:center;margin:4px 0 10px;">\(8+5+4+5=22\)</div>
+<p>✅ <strong>الجواب: سامر ← حلب (8)، رامي ← حمص (5)، كريم ← اللاذقية (4)، فادي ← الشام (5)، والكلفة الكلية 22 ألف.</strong></p>
+<div class="example"><span class="tag">⚠️ فخ امتحان</span> أشهر غلطتين: <strong>نسيان إضافة القيمة عند تقاطع الخطوط</strong> بخطوة التعديل، و<strong>جمع أصفار المصفوفة المخفّضة</strong> بدل الكلف الأصلية بالآخر. الكلفة الكلية دايماً من الجدول الأصلي.</div>
+<div class="example"><span class="tag">⚠️ فخ امتحان</span> إذا ما كان في صفر وحيد بصف أو عمود أثناء التعيين، حسب المقرر: <strong>نختار أي صفر ونقوم بتعيينه</strong> — وهي علامة إنو في أكتر من حل أمثل.</div>
+</div>
+<div class="block" id="transport"><h2><span class="idx">6</span> قرايبها: النقل والبرمجة الخطية</h2>
+<div class="simple"><span class="simple-tag">💬 الفكرة ببساطة</span>التخصيص مو جزيرة: هي حالة خاصة من النقل، والنقل حالة خاصة من البرمجة الخطية. الفرق إنو هون كل مصدر بيبعت وحدة وحدة بس وكل وجهة بتستقبل وحدة وحدة بس.</div>
+<div class="tbl-wrap"><table class="cmp mem"><thead><tr><th>الفكرة</th><th>افهمها هيك</th><th>🧠 احفظا هيك</th></tr></thead><tbody><tr><td><strong>مشكلة النقل</strong></td><td data-label="افهمها هيك">مصادر بتبعت كميات لوجهات، والعرض والطلب أرقام عامة</td><td data-label="🧠 احفظا هيك">شاحنة بتحمل كمية كاملة</td></tr><tr><td><strong>مشكلة التخصيص</strong></td><td data-label="افهمها هيك">كل وسيلة لمهمة وحدة وكل مهمة لوسيلة وحدة، مصفوفة مربعة</td><td data-label="🧠 احفظا هيك">شخص واحد، مهمة وحدة</td></tr><tr><td><strong>البرمجة الخطية</strong></td><td data-label="افهمها هيك">النموذج العام يلي التنين حالات خاصة منو</td><td data-label="🧠 احفظا هيك">العيلة كلها</td></tr></tbody></table></div>
+<p>طرق حل مشكلات التخصيص حسب المقرر أربعة: <strong>العدّ الكامل، الطريقة الهنغارية، طريقة البرمجة الخطية، طريقة النقل</strong>. وطريقة النقل بتنفع لأنو التخصيص حالة خاصة منها بعرض وطلب يساووا واحد بكل صف وعمود.</p>
+<div class="example"><span class="tag">⚠️ فخ امتحان</span> سؤال الكتاب «ليس من الطرق المتبعة لحل مشكلات التخصيص أو التعيين» وجوابو المعتمد: <strong>طريقة السيمبلكس</strong> — لأنها مو مذكورة كطريقة مستقلة بالفصل، هي أداة حل البرمجة الخطية. احفظ جواب الكتاب متل ما هو.</div>
+</div>
+<div class="block" id="special"><h2><span class="idx">7</span> الحالات الخاصة ⭐</h2>
+<div class="simple"><span class="simple-tag">💬 الفكرة ببساطة</span>تلات حالات بتغيّر شكل الحل: العدد مو متساوي، أو الحل مو وحيد، أو الهدف ربح مو كلفة. كل وحدة إلها حركة وحدة قبل ما تبلّش الهنغارية.</div>
+<h3>أولاً: عدم تساوي الصفوف والأعمدة — الوهمي بصفر</h3>
+<div class="def-box"><span class="def-tag">📌 تعريف بينحفظ</span>عند <strong>عدم تساوي الصفوف والأعمدة</strong> تُضاف صفوف أو أعمدة <strong>وهمية بقيمة صفر</strong> لجعل المصفوفة مربعة، ثم يُحل بالطريقة المعروفة. من عُيّن على الوهمي فهو غير مستخدم، أو المهمة غير منفذة.</div>
+<div class="idea-ex"><span class="idea-tag">🚚 عند مصباح كومبلكس — شركة «النقلة النوعية»</span>عند مصباح 5 سائقين وأربع خطوط: منضيف عمود «راحة» وهمي بصفر. السائق يلي بيطلعلو عمود الراحة هو يلي بيقعد هالأسبوع — والحل نفسو بيقلنا مين.</div>
+<h3>ثانياً: تعدد الحلول المثلى</h3>
+<p>بتحدث لما بتستطيع <strong>أكتر من وسيلة أداء مهمة وحيدة</strong> بنفس الكلفة، فبيطلع أكتر من توزيعة بنفس المجموع الأمثل. هي مرونة لمتخذ القرار مو مشكلة: بيختار التوزيعة الأنسب عملياً. علامتها أثناء التعيين: ما في صفر وحيد، وكل اختيار بيكمّل لحل كامل.</p>
+<h3>ثالثاً: التعظيم — حوّل الربح لكلفة نسبية</h3>
+<div class="def-box"><span class="def-tag">📌 تعريف بينحفظ</span>إذا كان الهدف <strong>تعظيم الأرباح أو كفاءة الأداء</strong> يُحوَّل إلى حالة تقليل بإيجاد <strong>الكلف النسبية</strong>: طرح كل قيم المصفوفة من <strong>أكبر قيمة</strong> فيها، ثم إتباع خطوات الحل المعروفة.</div>
+<h3>✍️ مثال محلول: ربح تلات سائقين على تلات خطوط (بالألف)</h3>
+<div class="tbl-wrap"><table class="cmp mem" style="text-align:center;"><thead><tr><th></th><th>الشام</th><th>حلب</th><th>حمص</th></tr></thead><tbody><tr><th>سامر</th><td data-label="الشام"><bdi dir="ltr">9</bdi></td><td data-label="حلب"><bdi dir="ltr">12</bdi></td><td data-label="حمص"><bdi dir="ltr">7</bdi></td></tr><tr><th>رامي</th><td data-label="الشام"><bdi dir="ltr">11</bdi></td><td data-label="حلب"><bdi dir="ltr">8</bdi></td><td data-label="حمص"><bdi dir="ltr">10</bdi></td></tr><tr><th>كريم</th><td data-label="الشام"><bdi dir="ltr">6</bdi></td><td data-label="حلب"><bdi dir="ltr">10</bdi></td><td data-label="حمص"><bdi dir="ltr">13</bdi></td></tr></tbody></table></div><p style="margin:6px 0 0;">الأرقام أرباح، وبدنا أكبر مجموع.</p>
+<p>① أكبر قيمة بالمصفوفة 13. اطرح كل قيمة منها لتحصل على الكلف النسبية:</p><div dir="ltr" style="text-align:center;margin:4px 0 10px;">\(\\begin{{pmatrix}}4&1&6\\\\2&5&3\\\\7&3&0\\end{{pmatrix}}\)</div><p>② حلّها كمشكلة تقليل بالهنغارية: التعيين على الأصفار بعد التخفيض بيعطي سامر لحلب، رامي للشام، كريم لحمص. ارجع للأرباح الأصلية واجمع:</p><div dir="ltr" style="text-align:center;margin:4px 0 10px;">\(12+11+13=36\)</div>
+<p>✅ <strong>الجواب: سامر ← حلب، رامي ← الشام، كريم ← حمص، وأعلى ربح إجمالي 36 ألف.</strong></p>
+<div class="example"><span class="tag">⚠️ فخ امتحان</span> بالتعظيم غلطتين قاتلتين: الطرح من أصغر قيمة بدل <strong>أكبر قيمة</strong>، وجمع الكلف النسبية بالآخر بدل <strong>الأرباح الأصلية</strong>.</div>
+</div>
+<div class="block" id="activity"><h2><span class="idx">🎮</span> جرّب بإيدك</h2>
+<p>🎮 <strong>لعبة وصل:</strong> كل الأزواج قدامك سوا بعمودين. اكبس على المصطلح وبعدين على يلي بيطابقو:</p>
+<div id="activity-match"></div>
+<p style="margin-top:14px;">🎮 <strong>لعبة تصنيف:</strong> كل موقف عند مصباح، لأي حالة خاصة بينتمي؟</p>
+<div id="activity-sort"></div>
+</div>
+
+<div class="block" id="mega-block"><h2><span class="idx">🧩</span> المثال الشامل</h2><div id="mega"></div></div>
+<div class="block" id="flash"><h2><span class="idx">🗂️</span> بطاقات فلاش — اضغط على البطاقة لتقلبها</h2><div id="activity-flash"></div></div>
+<div class="next-actions">
+  <a href="chapter-6-practice.html" class="btn btn-teal">✏️ تدريب حر على الفصل</a>
+  <a href="chapter-6-exam.html" class="btn btn-primary">📝 امتحان الفصل</a>
+  <a href="../index.html" class="btn btn-ghost">خارطة المقرر</a>
+</div>
+</div>
+<div class="wrap" style="margin-bottom:28px"><div id="comments"></div></div>
+
+<footer class="site-footer">
+  <img src="../../../assets/img/support-channel-logo.png" alt="Support Channel" class="footer-logo">
+  <div class="footer-brand">Support Channel</div>
+  <div class="footer-links">
+    <a href="https://t.me/karkinlysupportchannel" target="_blank" rel="noopener">📢 قناة التلغرام</a>
+    <a href="https://t.me/karkinlySupportGroup" target="_blank" rel="noopener">💬 غروب النقاش</a>
+    <a href="https://t.me/SVU_BSCM_BOT" target="_blank" rel="noopener">🎥 بوت المحاضرات المسجلة</a>
+  </div>
+  <div class="prepared-by">Prepared by: Bashar Karkinly</div>
+  <div class="copyright">كلن ع تلغرام 🔵 · جميع الحقوق محفوظة لقناة Support Channel</div>
+</footer>
+<script src="../../../assets/config.js"></script>
+<script src="../../../assets/auth.js"></script>
+<script src="../../../assets/shell.js?v=20261215c"></script>
+<script>SCShell.init();</script>
+<script src="../../../assets/comments.js"></script>
+<script>SCComments.mount(document.getElementById("comments"),{course_id:"BQM502",chapter_id:"6",lazy:true});</script>
+<script>window.SITE_PREFIX = "../";</script>
+<script src="../assets/app.js?v=20261217bqm6"></script>
+<script src="../assets/data/course-manifest.js?v=20261217bqm6"></script>
+<script src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js" integrity="sha384-7zkQWkzuo3B5mTepMUcHkMB5jZaolc2xDwL6VFqjFALcbeS9Ggm/Yr2r3Dy4lfFg" crossorigin="anonymous"></script>
+<script src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js" integrity="sha384-43gviWU0YVjaDtb/GhzOouOXtZMP/7XUzwPTstBeZFe/+rCMvRwr4yROQP43s0Xk" crossorigin="anonymous"></script>
+<script src="../assets/math.js?v=20261217bqm6"></script>
+<script src="../assets/extras.js?v=20261217bqm6"></script>
+<script src="../assets/data/ch6-flashcards.js?v=20261217bqm6"></script>
+<script>
+renderMatchGame("activity-match", [{"left": "العدّ الكامل", "right": "كل الاحتمالات، للصغار بس"}, {"left": "الطريقة الهنغارية", "right": "تخفيض وأصفار وتعيين"}, {"left": "عمود وهمي", "right": "بيوازن المصفوفة بصفر"}, {"left": "الكلفة النسبية", "right": "أكبر قيمة ناقص كل قيمة"}, {"left": "تعدد الحلول المثلى", "right": "أكتر من توزيعة بنفس الكلفة"}, {"left": "xij يساوي واحد", "right": "تم التعيين فعلاً"}], {right:"المصطلح", left:"شو معناه"});
+renderSortGame("activity-sort", {"hint": "صنّف كل موقف عند مصباح: أي حالة خاصة بيمثل؟", "buckets": [{"key": "dummy", "label": "بدها وهمي بصفر"}, {"key": "max", "label": "تعظيم ربح"}, {"key": "multi", "label": "حلول مثلى متعددة"}], "items": [{"text": "5 سائقين وأربع خطوط بس", "bucket": "dummy", "why": "الصفوف أكتر من الأعمدة، منضيف عمود راحة وهمي بكلفة صفر."}, {"text": "بدنا أعلى ربح من تعيين السائقين", "bucket": "max", "why": "تعظيم: منحوّل لكلفة نسبية بطرح كل قيمة من أكبر قيمة."}, {"text": "سائقان بيوصلوا لحمص بنفس الكلفة تماماً", "bucket": "multi", "why": "أكتر من وسيلة لأداء مهمة وحيدة بنفس الكلفة يعني حلول مثلى متعددة."}, {"text": "تلات شاحنات وأربع طلبات توصيل", "bucket": "dummy", "why": "المهام أكتر، منضيف صف وهمي بصفر والطلب الباقي ما بيتنفذ."}, {"text": "المصفوفة فيها كفاءة أداء وبدنا الأعلى", "bucket": "max", "why": "كفاءة الأداء هدف تعظيم، متل الأرباح تماماً."}, {"text": "توزيعتان مختلفتان وكلفتهن الكلية متساوية", "bucket": "multi", "why": "تساوي كلفة الحلول البديلة هو تعريف تعدد الحلول المثلى."}]});
+renderMathProblem("mega", {"title": "مصباح كومبلكس وخمسة سائقين على أربع خطوط", "scenario": "«النقلة النوعية» عندها 5 شاحنات وخمسة سائقين، بس أربع خطوط ثابتة هالأسبوع: الشام، حلب، حمص، اللاذقية. كلف السائقين بالألف: سامر (13، 8، 7، 10)، رامي (13، 13، 5، 13)، كريم (6، 6، 4، 4)، فادي (5، 5، 13، 6)، نادر (12، 11، 13، 10). امشِ مع مصباح خطوة خطوة:", "steps": [{"type": "choice", "q": "أول شي: خمسة سائقين وأربع خطوط. أي شرط من شروط التخصيص ناقص؟", "options": ["الكلفة معروفة مسبقاً", "تساوي عدد العمال والعمليات", "عدم السلبية", "مهمة واحدة لكل وسيلة"], "answer": 1, "hint": "الصفوف خمسة والأعمدة أربعة.", "explain": "الشرط الأول: ضرورة وجود عدد متساوٍ من العمال والعمليات، والمصفوفة لازم تكون مربعة قبل الحل.", "result": {"label": "المشكلة", "value": "غير متوازنة: 5 مقابل 4"}}, {"type": "choice", "q": "كيف منعالج عدم التوازن قبل الهنغارية؟", "options": ["نضيف عموداً وهمياً «راحة» بكلفة صفر", "نحذف أغلى سائق من الجدول", "نضيف صفاً وهمياً بكلفة موجبة", "نعطي سائقاً خطين معاً"], "answer": 0, "hint": "الناقص هو الخطوط، والوهمي دايماً بصفر.", "explain": "عند عدم تساوي الصفوف والأعمدة نضيف عموداً وهمياً بقيمة صفر لتصبح المصفوفة مربعة، ومن عُيّن عليه فهو غير مستخدم.", "result": {"label": "المعالجة", "value": "عمود راحة وهمي بصفر"}}, {"type": "choice", "q": "العدد خمسة، أكبر من ثلاثة. أي طريقة حل مناسبة حسب المقرر؟", "options": ["العدّ الكامل، 120 بديلاً", "الطريقة الهنغارية", "التجربة والخطأ", "نظرية صفوف الانتظار"], "answer": 1, "hint": "العدّ الكامل لما العدد لا يتجاوز ثلاثة.", "explain": "حسب المقرر: العدّ الكامل عندما لا يتجاوز العدد ثلاثة، والهنغارية عندما يتجاوزه. و5! = 120 بديلاً كتير عاليد.", "result": {"label": "الطريقة", "value": "الهنغارية"}}, {"type": "choice", "q": "بعد طرح الصفوف والأعمدة وتغطية الأصفار وتعديلها، صار عدد خطوط التغطية خمسة. شو معناها؟", "options": ["لسا بدنا تعديل جديد", "وصلنا للحل الأمثل وفينا نعيّن على الأصفار", "المشكلة ما إلها حل", "لازم نضيف وهمي تاني"], "answer": 1, "hint": "قارن عدد الخطوط بعدد الصفوف.", "explain": "إذا كان عدد الخطوط المرسومة يساوي عدد الصفوف، يتم الوصول إلى المستوى الأمثل وننتقل لخطوة التعيين.", "result": {"label": "الحالة", "value": "خطوط = صفوف، نعيّن"}}, {"type": "choice", "q": "التعيين على الأصفار عطى: سامر لحلب، رامي لحمص، كريم للاذقية، فادي للشام. مين أخد عمود الراحة الوهمي؟", "options": ["سامر", "كريم", "نادر", "فادي"], "answer": 2, "hint": "السائق الخامس يلي ما انذكر بالتعيينات الأربعة.", "explain": "نادر عُيّن على العمود الوهمي، يعني هو غير المستخدم هالأسبوع وبيقعد راحة، والحل نفسو دلّنا عليه.", "result": {"label": "الراحة", "value": "نادر بلا خط هالأسبوع"}}, {"type": "choice", "q": "شو الكلفة الكلية الدنيا، من الكلف الأصلية؟", "options": ["18 ألف", "22 ألف", "25 ألف", "صفر، لأنو عيّنا على أصفار"], "answer": 1, "hint": "اجمع كلف التعيينات الأربعة من الجدول الأصلي.", "explain": "سامر لحلب 8 + رامي لحمص 5 + كريم للاذقية 4 + فادي للشام 5 = 22 ألف. أصفار المصفوفة المخفّضة مو هي الكلفة.", "result": {"label": "الكلفة الكلية", "value": "22 ألف"}}, {"type": "choice", "q": "الأسبوع الجاي بدو مصباح يعظّم ربح التعيين بدل تقليل الكلفة. أول حركة؟", "options": ["يطرح كل قيمة من أكبر قيمة للحصول على الكلف النسبية", "يطرح كل قيمة من أصغر قيمة", "يحذف العمود الوهمي", "يستخدم العدّ الكامل"], "answer": 0, "hint": "التعظيم بيتحوّل لتقليل بالكلفة النسبية.", "explain": "إذا كان الهدف تعظيم الأرباح أو كفاءة الأداء، نحوّله لحالة تقليل بإيجاد الكلف النسبية: طرح كل قيم المصفوفة من أكبر قيمة فيها.", "result": {"label": "التعظيم", "value": "كلفة نسبية من أكبر قيمة"}}], "finish": "<p>بقصة وحدة مرقنا على: <b>شرط التوازن، العمود الوهمي بصفر، اختيار الهنغارية، شرط خطوط التغطية، التعيين على الأصفار، الكلفة من الجدول الأصلي، وتحويل التعظيم لكلفة نسبية</b>.</p>", "tag": "🧩 مثال شامل"});
+renderFlashcards("activity-flash", CH6_FLASHCARDS);
+</script>
+</body>
+</html>

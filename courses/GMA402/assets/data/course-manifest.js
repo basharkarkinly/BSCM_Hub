@@ -3,7 +3,8 @@
 const COURSE_TITLE = "GMA402 — الإحصاء والاحتمالات";
 
 const COURSE_CHAPTERS = [
-  {num:1, key:"ch1", title:"تعاريف ومفاهيم إحصائية هامة", href:"chapters/chapter-1-lesson.html"}
+  {num:1, key:"ch1", title:"تعاريف ومفاهيم إحصائية هامة", href:"chapters/chapter-1-lesson.html"},
+  {num:2, key:"ch2", title:"عرض البيانات الإحصائية", href:"chapters/chapter-2-lesson.html"}
 ];
 
 /* صفحات مساعدة تظهر بالقائمة الجانبية تحت الفصول */

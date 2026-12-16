@@ -313,3 +313,102 @@ function renderSampleLab(containerId, cfg){
   root.querySelectorAll("input").forEach(i => i.addEventListener("input", () => { sys(); str(); }));
   sys(); str();
 }
+
+/* ---------- مختبر عرض البيانات النوعية: تكرار نسبي ومئوي + زاوية القطاع + أعمدة ودائرة ----------
+   cfg = { title, unit, items:[{name, value}] } */
+const X_COLORS = ["#0E7490", "#F59E0B", "#7C3AED", "#16A34A", "#DC2626", "#2563EB", "#DB2777"];
+function xR(v, d){ const p = Math.pow(10, d ?? 2); return Math.round(v * p) / p; }
+function renderChartLab(containerId, cfg){
+  const root = document.getElementById(containerId);
+  root.innerHTML = `
+  <div class="lab">
+    <div class="lab-head"><span class="lab-tag">🧪 مختبر الرسوم</span><b>${cfg.title}</b></div>
+    <div class="lab-row">${cfg.items.map((it, i) => `<label>${it.name} <input type="number" min="0" value="${it.value}" data-i="${i}"></label>`).join("")}</div>
+    <div class="lab-out" data-o="t"></div>
+    <div class="ch-wrap"><div class="ch-box" data-o="bar"></div><div class="ch-box" data-o="pie"></div></div>
+  </div>`;
+  const $ = s => root.querySelector(s);
+  function run(){
+    const v = cfg.items.map((_, i) => Math.max(0, +root.querySelector(`[data-i="${i}"]`).value || 0));
+    const S = v.reduce((a, b) => a + b, 0);
+    if(!S){ $('[data-o="t"]').innerHTML = "⚠️ لازم يكون في قيمة وحدة على الأقل."; return; }
+    let rows = cfg.items.map((it, i) => `<tr><td><span class="ch-dot" style="background:${X_COLORS[i % 7]}"></span>${it.name}</td><td class="ltr">${xFmt(v[i])}</td><td class="ltr">${xR(v[i] / S, 3)}</td><td class="ltr">${xR(v[i] / S * 100)}%</td><td class="ltr">${xR(v[i] / S * 360)}°</td></tr>`).join("");
+    rows += `<tr class="tot"><td>المجموع</td><td class="ltr">${xFmt(S)}</td><td class="ltr">1</td><td class="ltr">100%</td><td class="ltr">360°</td></tr>`;
+    const i0 = 0;
+    $('[data-o="t"]').innerHTML = `<div class="tbl-wrap"><table class="cmp lab-t"><tr><th>الصنف</th><th>التكرار f</th><th>النسبي f ÷ Σf</th><th>المئوي</th><th>زاوية القطاع</th></tr>${rows}</table></div>
+      <div class="calc-lbl">مثلاً زاوية «${cfg.items[i0].name}»: (التكرار ÷ المجموع) × 360</div>
+      <div class="m calc">${xFmt(v[i0])} ÷ ${xFmt(S)} × 360 = ${xR(v[i0] / S * 360)}°</div>`;
+    // bars
+    const W = 300, H = 190, mx = Math.max(...v), n = v.length, bw = 200 / n * 0.6, gap = 200 / n;
+    let b = `<svg viewBox="0 0 ${W} ${H}" class="ch-svg" role="img" aria-label="أعمدة بيانية"><line x1="40" y1="160" x2="290" y2="160" stroke="#94a3b8"/><line x1="40" y1="10" x2="40" y2="160" stroke="#94a3b8"/><text x="34" y="164" text-anchor="end" font-size="10">0</text><text x="34" y="24" text-anchor="end" font-size="10">${xFmt(mx)}</text>`;
+    v.forEach((x, i) => { const h = mx ? x / mx * 140 : 0, X = 55 + i * gap * 1.15; b += `<rect x="${X}" y="${160 - h}" width="${bw * 1.15}" height="${h}" fill="${X_COLORS[i % 7]}" rx="3"/><text x="${X + bw * .57}" y="${155 - h}" text-anchor="middle" font-size="10" font-weight="700">${xFmt(x)}</text><text x="${X + bw * .57}" y="176" text-anchor="middle" font-size="10">${cfg.items[i].name}</text>`; });
+    $('[data-o="bar"]').innerHTML = `<div class="ch-cap">📊 أعمدة بسيطة (المحور من الصفر، والأعمدة متباعدة)</div>` + b + "</svg>";
+    // pie
+    let a0 = -Math.PI / 2, p = `<svg viewBox="0 0 200 200" class="ch-svg pie" role="img" aria-label="رسم دائري">`;
+    v.forEach((x, i) => { if(!x) return; const a = x / S * 2 * Math.PI, a1 = a0 + a;
+      if(x === S){ p += `<circle cx="100" cy="100" r="80" fill="${X_COLORS[i % 7]}"/>`; }
+      else p += `<path d="M100 100 L${100 + 80 * Math.cos(a0)} ${100 + 80 * Math.sin(a0)} A80 80 0 ${a > Math.PI ? 1 : 0} 1 ${100 + 80 * Math.cos(a1)} ${100 + 80 * Math.sin(a1)} Z" fill="${X_COLORS[i % 7]}" stroke="#fff" stroke-width="2"/>`;
+      const m = a0 + a / 2; p += `<text x="${100 + 52 * Math.cos(m)}" y="${104 + 52 * Math.sin(m)}" text-anchor="middle" font-size="11" font-weight="800" fill="#fff">${xR(x / S * 100, 1)}%</text>`;
+      a0 = a1; });
+    $('[data-o="pie"]').innerHTML = `<div class="ch-cap">🥧 قطاعات دائرية (الدائرة = 360°)</div>` + p + "</svg>";
+  }
+  root.querySelectorAll("input").forEach(i => i.addEventListener("input", run));
+  run();
+}
+
+/* ---------- مختبر الجدول التكراري للبيانات المستمرة: المدى + سترجس + التفريغ + المتجمع + المدرج والمضلع ----------
+   cfg = { title, data:[...], unit } */
+function renderFreqLab(containerId, cfg){
+  const root = document.getElementById(containerId);
+  root.innerHTML = `
+  <div class="lab">
+    <div class="lab-head"><span class="lab-tag">🧪 مختبر الجدول التكراري</span><b>${cfg.title}</b></div>
+    <label class="fl-data">البيانات الخام (${cfg.unit || ""}) — عدّلها إذا بدك:<textarea rows="3" data-k="d">${cfg.data.join(" ")}</textarea></label>
+    <div class="lab-row"><label>طول الفئة C <input type="number" min="0.1" step="0.5" data-k="c"></label><label>بداية أول فئة <input type="number" step="0.5" data-k="s"></label>
+      <button type="button" class="btn btn-ghost fl-reset">↺ رجّع سترجس</button></div>
+    <div class="lab-out" data-o="o"></div>
+    <div class="lab-tabs fl-tabs"><button class="on" data-g="h">📊 المدرج التكراري</button><button data-g="p">📈 المضلع التكراري</button><button data-g="b">الاتنين سوا</button></div>
+    <div class="ch-box wide" data-o="g"></div>
+  </div>`;
+  const $ = s => root.querySelector(s);
+  let mode = "h", auto = true;
+  const fx = x => xFmt(xR(x, 3));
+  function parse(){ return $('[data-k="d"]').value.replace(/[٠-٩]/g, d => "٠١٢٣٤٥٦٧٨٩".indexOf(d)).replace(/[،,]/g, " ").split(/\s+/).filter(Boolean).map(Number).filter(x => !isNaN(x)); }
+  function run(){
+    const d = parse().sort((a, b) => a - b), n = d.length, o = $('[data-o="o"]');
+    if(n < 3){ o.innerHTML = "⚠️ حط 3 قيم على الأقل."; $('[data-o="g"]').innerHTML = ""; return; }
+    const mn = d[0], mx = d[n - 1], R = mx - mn, den = 1 + 3.32 * Math.log10(n), cs = R / den, cu = Math.max(1, Math.ceil(cs - 1e-9));
+    if(auto){ $('[data-k="c"]').value = cu; $('[data-k="s"]').value = mn; }
+    const C = +$('[data-k="c"]').value || cu, s0 = +$('[data-k="s"]').value;
+    if(s0 > mn){ o.innerHTML = "⚠️ بداية أول فئة لازم تكون أصغر من أصغر قيمة أو بتساويها."; return; }
+    const k = Math.floor((mx - s0) / C + 1e-9) + 1;
+    if(k > 25){ o.innerHTML = "⚠️ طلعوا أكتر من 25 فئة، كبّر طول الفئة."; return; }
+    const f = Array(k).fill(0); d.forEach(x => { f[Math.min(k - 1, Math.floor((x - s0) / C + 1e-9))]++; });
+    let asc = 0, rows = "";
+    f.forEach((x, i) => { const a = xR(s0 + i * C, 3), b = xR(a + C, 3); asc += x; const desc = n - asc + x;
+      rows += `<tr><td><bdi dir="ltr">${fx(a)} – ${fx(b)}</bdi></td><td class="ltr">${fx((a + b) / 2)}</td><td class="ltr"><b>${x}</b></td><td class="ltr">${xR(x / n, 3)}</td><td class="ltr">${xR(x / n * 100)}%</td><td class="ltr">${asc}</td><td class="ltr">${desc}</td></tr>`; });
+    o.innerHTML = `<div class="calc-lbl">① منرتّب ومنحسب المدى</div><div class="m calc">Range = Max − Min = ${fx(mx)} − ${fx(mn)} = ${fx(R)}</div>
+      <div class="calc-lbl">② طول الفئة بعلاقة سترجس (n = ${n})</div><div class="m calc">C = ${fx(R)} ÷ (1 + 3.32 × log ${n}) = ${fx(R)} ÷ ${xR(den, 3)} = ${xR(cs, 3)}</div>
+      <div class="calc-lbl">③ منقرّب دايماً للأعلى</div><div class="m calc">C ≈ ${cu}</div>
+      ${C !== cu ? `<div class="lab-note">✏️ إنت مختار C = ${fx(C)} بدل ${cu}.</div>` : ""}
+      <div class="calc-lbl">④ الجدول (كل فئة من حدّها الأدنى ولأقل من حدّها الأعلى)</div>
+      <div class="tbl-wrap"><table class="cmp lab-t"><tr><th>الفئة</th><th>مركزها</th><th>f</th><th>النسبي</th><th>المئوي</th><th>متجمع صاعد</th><th>متجمع هابط</th></tr>${rows}<tr class="tot"><td>المجموع</td><td></td><td class="ltr">${n}</td><td class="ltr">1</td><td class="ltr">100%</td><td></td><td></td></tr></table></div>
+      <div class="lab-note">الصاعد = عدد القيم <b>أقل من الحد الأعلى</b> لكل فئة · الهابط = عدد القيم <b>أكبر أو تساوي الحد الأدنى</b>.</div>`;
+    // graph
+    const W = 560, H = 230, L = 40, B = 195, w = (W - L - 20) / (k + 2), m = Math.max(...f);
+    const y = v => B - v / m * 165, X = i => L + (i + 1) * w;
+    let g = `<svg viewBox="0 0 ${W} ${H}" class="ch-svg" role="img" aria-label="مدرج ومضلع تكراري"><line x1="${L}" y1="${B}" x2="${W - 10}" y2="${B}" stroke="#94a3b8"/><line x1="${L}" y1="15" x2="${L}" y2="${B}" stroke="#94a3b8"/><text x="${L - 6}" y="${B + 4}" text-anchor="end" font-size="14">0</text><text x="${L - 6}" y="${y(m) + 4}" text-anchor="end" font-size="14">${m}</text>`;
+    if(mode !== "p") f.forEach((x, i) => { g += `<rect x="${X(i)}" y="${y(x)}" width="${w}" height="${B - y(x)}" fill="#0E7490" fill-opacity=".8" stroke="#fff"/><text x="${X(i) + w / 2}" y="${y(x) - 4}" text-anchor="middle" font-size="15" font-weight="700">${x}</text>`; });
+    for(let i = 0; i <= k; i++) g += `<text x="${X(i)}" y="${B + 15}" text-anchor="middle" font-size="15">${fx(s0 + i * C)}</text>`;
+    if(mode !== "h"){ const pts = [[X(-1) + w / 2, B]].concat(f.map((x, i) => [X(i) + w / 2, y(x)]), [[X(k) + w / 2, B]]);
+      g += `<polyline points="${pts.map(p => p.join(",")).join(" ")}" fill="none" stroke="#F59E0B" stroke-width="3"/>` + pts.map(p => `<circle cx="${p[0]}" cy="${p[1]}" r="4" fill="#F59E0B"/>`).join("");
+      g += `<text x="${X(-1) + w / 2}" y="${B - 8}" text-anchor="middle" font-size="12" fill="#b45309">فئة وهمية</text><text x="${X(k) + w / 2}" y="${B - 8}" text-anchor="middle" font-size="12" fill="#b45309">فئة وهمية</text>`; }
+    $('[data-o="g"]').innerHTML = g + "</svg>" + `<div class="lab-note">${mode === "h" ? "المدرج: الأعمدة <b>متلاصقة</b> لأن الفئات إلها حدود مشتركة (بالأعمدة البيانية بتكون متباعدة)." : "المضلع: منوصل نقاط (مركز الفئة، تكرارها)، ومنضيف <b>فئتين وهميتين تكرارهن صفر</b> قبل أول فئة وبعد آخر فئة لنسكّر الشكل."}</div>`;
+  }
+  $('[data-k="d"]').addEventListener("input", () => { auto = true; run(); });
+  root.querySelectorAll('[data-k="c"],[data-k="s"]').forEach(i => i.addEventListener("input", () => { auto = false; run(); }));
+  root.querySelector(".fl-reset").addEventListener("click", () => { auto = true; run(); });
+  root.querySelectorAll(".fl-tabs button").forEach(b => b.addEventListener("click", () => {
+    mode = b.dataset.g; root.querySelectorAll(".fl-tabs button").forEach(x => x.classList.toggle("on", x === b)); run(); }));
+  run();
+}

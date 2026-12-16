@@ -588,3 +588,20 @@ span.ltr{ direction:ltr; unicode-bidi:isolate; display:inline-block; }
 .ltr{ direction:ltr; unicode-bidi:isolate; }
 .rule-box .rule-l{ padding:5px 0; line-height:2.2; } .rule-box .rule-l + .rule-l{ border-top:1px dashed #F3D9B1; }
 .qc-list{ margin:4px 0 0; padding-right:18px; font-size:.9rem; line-height:1.8; } .qc-list li{ margin:2px 0; }
+/* مختبرات الفصل 2: الرسوم والجدول التكراري */
+.ch-wrap{ display:flex; gap:12px; flex-wrap:wrap; margin-top:10px; }
+.ch-box{ flex:1 1 260px; min-width:0; background:#fff; border:1px solid var(--border); border-radius:12px; padding:8px; }
+.ch-box.wide{ flex-basis:100%; margin-top:10px; }
+.ch-cap{ font-size:.82rem; font-weight:800; color:var(--muted); margin-bottom:4px; }
+.ch-svg{ width:100%; height:auto; display:block; direction:ltr; font-family:inherit; }
+.ch-svg.pie{ max-width:220px; margin:0 auto; }
+.ch-dot{ display:inline-block; width:10px; height:10px; border-radius:3px; margin-inline-end:6px; }
+.tbl-wrap{ overflow-x:auto; max-width:100%; }
+.lab-t{ margin:6px 0; font-size:.88rem; }
+.lab-t td, .lab-t th{ text-align:center; white-space:nowrap; padding:5px 8px; }
+.lab-t tr.tot td{ font-weight:800; background:#F1F5F9; }
+.fl-data{ display:flex; flex-direction:column; gap:4px; font-size:.82rem; font-weight:700; color:var(--muted); margin-bottom:8px; }
+.fl-data textarea{ font-family:inherit; font-size:.95rem; direction:ltr; padding:8px; border:2px solid var(--border); border-radius:10px; width:100%; box-sizing:border-box; }
+.fl-tabs{ margin-top:10px; }
+.fl-reset{ align-self:flex-end; padding:7px 12px; }
+.lab-out .m.calc{ white-space:normal; }

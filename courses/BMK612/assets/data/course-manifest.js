@@ -27,22 +27,14 @@ const COURSE_EXTRA_LINKS = [
   {title:"🧭 المرجع السريع ولعبة الوصل", href:"pages/quick-reference.html"},
 ];
 
-/* يحسب حالة الفتح لكل فصل بالترتيب (فتح متسلسل: كل فصل بينفتح بعد ما يخلص الطالب امتحان الفصل اللي قبلو) */
+/* يحسب حالة كل فصل. المسجّل: كل الفصول والامتحانات مفتوحة وقت ما بدو (بلا فتح متسلسل).
+   الزائر (بلا حساب): الفصل الأول بس، والباقي بيطلعلو «🔑 سجّل دخول · مجاناً» (shell.js) */
 function computeChapterUnlockStatus(){
-  let unlocked = true;
-  return COURSE_CHAPTERS.map(ch => {
+  let member = false;
+  try { const s = window.SCAuth && SCAuth.getSession(); member = !!(s && s.token); } catch(e){}
+  return COURSE_CHAPTERS.map((ch, i) => {
     const state = getChapterState(ch.key);
-    // فصل الطالب جرّب امتحانو قبل (قبل ما ينضاف الفصل 5 والفصول 9–12) بيضل مفتوح، حتى ما يخسر تقدّمو
-    const own = !!state.passed || state.attempts > 0;
-    const withActive = { ...ch, active: unlocked || own };
-    if(unlocked || own){
-      withActive.passed = !!state.passed;
-      withActive.attempted = state.attempts > 0;
-      // الفصل اللي بعدو بينفتح أول ما الطالب يخلّص امتحان هالفصل (أي علامة)، و90%+ = إتقان
-      unlocked = !!state.passed || state.attempts > 0;
-    } else {
-      withActive.passed = false;
-    }
-    return withActive;
+    const active = member || i === 0;
+    return { ...ch, active, passed: active && !!state.passed, attempted: active && state.attempts > 0 };
   });
 }

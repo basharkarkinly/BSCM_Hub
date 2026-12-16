@@ -763,3 +763,45 @@ function renderZLab(containerId, cfg){
   }
   root.querySelectorAll("input").forEach(i => i.addEventListener("input", run)); run();
 }
+
+/* ---------- ف8: مختبر الارتباط والانحدار ---------- */
+function xRanks(a){ const idx = a.map((v, i) => [v, i]).sort((p, q) => p[0] - q[0]), r = Array(a.length); let i = 0;
+  while(i < idx.length){ let j = i; while(j + 1 < idx.length && idx[j + 1][0] === idx[i][0]) j++; const avg = (i + j + 2) / 2; for(let k = i; k <= j; k++) r[idx[k][1]] = avg; i = j + 1; } return r; }
+function renderCorrLab(containerId, cfg){
+  const root = document.getElementById(containerId), B = x => `<bdi dir="ltr">${x}</bdi>`, F = xF4;
+  root.innerHTML = `<div class="lab"><div class="lab-head"><span class="lab-tag">🧪 مختبر الارتباط والانحدار</span><b>${cfg.title}</b></div>
+    <p class="lab-list">${cfg.note || ""}</p>
+    <label class="fl-data"><span>${cfg.xl} ${B("x")}:</span><textarea rows="1" data-k="x">${cfg.x.join(" ")}</textarea></label>
+    <label class="fl-data"><span>${cfg.yl} ${B("y")}:</span><textarea rows="1" data-k="y">${cfg.y.join(" ")}</textarea></label>
+    <div class="lab-tabs cr-tabs"><button class="on" data-t="p">بيرسون والانحدار</button><button data-t="s">سبيرمان (الرتب)</button></div>
+    <div class="lab-out" data-o="o"></div></div>`;
+  let t = "p";
+  root.querySelectorAll(".cr-tabs button").forEach(b => b.addEventListener("click", () => { t = b.dataset.t; root.querySelectorAll(".cr-tabs button").forEach(x => x.classList.toggle("on", x === b)); run(); }));
+  const verdict = r => { const a = Math.abs(r); return (a >= 0.999 ? "تامة" : a >= 0.7 ? "قوية" : a >= 0.3 ? "متوسطة" : a > 0.001 ? "ضعيفة" : "معدومة") + (a > 0.001 ? (r > 0 ? " طردية (موجبة)" : " عكسية (سالبة)") : ""); };
+  function run(){
+    const g = k => root.querySelector(`[data-k="${k}"]`).value.replace(/[،,]/g, " ").split(/\s+/).filter(Boolean).map(Number), x = g("x"), y = g("y"), n = x.length, o = root.querySelector('[data-o="o"]');
+    if(n < 3 || y.length !== n || x.some(isNaN) || y.some(isNaN)){ o.innerHTML = "⚠️ لازم عدد قيم x = عدد قيم y، و3 أزواج على الأقل."; return; }
+    if(t === "s"){
+      const rx = xRanks(x), ry = xRanks(y), d2 = rx.map((v, i) => (v - ry[i]) ** 2), S = d2.reduce((a, b) => a + b, 0), rs = 1 - 6 * S / (n * (n * n - 1));
+      o.innerHTML = `<div class="tbl-wrap"><table class="cmp lab-t"><tr><th>${B("x")}</th><th>رتبة x</th><th>${B("y")}</th><th>رتبة y</th><th>${B("d²")}</th></tr>${x.map((v, i) => `<tr><td>${B(F(v))}</td><td>${B(F(rx[i]))}</td><td>${B(F(y[i]))}</td><td>${B(F(ry[i]))}</td><td>${B(F(d2[i]))}</td></tr>`).join("")}</table></div>
+        <div class="lab-list">💡 القيم المكررة بتاخد <b>متوسط تسلسلها</b>.</div>
+        <div class="calc-lbl">${B("rs = 1 − 6Σd² ÷ n(n² − 1)")}</div><div class="m calc">rs = 1 − 6 × ${F(S)} ÷ (${n} × ${n * n - 1}) = ${F(rs)}</div>
+        <div class="lab-list">✅ العلاقة <b>${verdict(rs)}</b>.</div>`;
+      return;
+    }
+    const Sx = x.reduce((a, b) => a + b, 0), Sy = y.reduce((a, b) => a + b, 0), Sxy = x.reduce((a, v, i) => a + v * y[i], 0), Sx2 = x.reduce((a, v) => a + v * v, 0), Sy2 = y.reduce((a, v) => a + v * v, 0);
+    const num = Sxy - Sx * Sy / n, dx = Sx2 - Sx * Sx / n, dy = Sy2 - Sy * Sy / n;
+    if(dx <= 0 || dy <= 0){ o.innerHTML = "⚠️ لازم القيم تتغيّر (مو كلها متساوية)."; return; }
+    const R = num / Math.sqrt(dx * dy), b = num / dx, a = Sy / n - b * Sx / n;
+    const W = 320, H = 170, mnx = Math.min(...x), mxx = Math.max(...x), mny = Math.min(...y, a + b * mnx, a + b * mxx), mxy = Math.max(...y, a + b * mnx, a + b * mxx);
+    const X = v => 24 + (v - mnx) / ((mxx - mnx) || 1) * (W - 40), Y = v => H - 18 - (v - mny) / ((mxy - mny) || 1) * (H - 34);
+    o.innerHTML = `<svg class="ch-svg" style="max-width:440px;display:block;margin:0 auto" viewBox="0 0 ${W} ${H}"><line x1="20" y1="${H - 14}" x2="${W - 6}" y2="${H - 14}" stroke="#94a3b8"></line><line x1="20" y1="6" x2="20" y2="${H - 14}" stroke="#94a3b8"></line>
+      <line x1="${X(mnx)}" y1="${Y(a + b * mnx)}" x2="${X(mxx)}" y2="${Y(a + b * mxx)}" stroke="#f59e0b" stroke-width="2" stroke-dasharray="5 4"></line>${x.map((v, i) => `<circle cx="${X(v)}" cy="${Y(y[i])}" r="5" fill="#0f766e"></circle>`).join("")}</svg>
+      <div class="calc-lbl">① المجاميع (${B("n = " + n)})</div><div class="m calc">Σx = ${F(Sx)} ، Σy = ${F(Sy)} ، Σxy = ${F(Sxy)}</div><div class="m calc">Σx² = ${F(Sx2)} ، Σy² = ${F(Sy2)}</div>
+      <div class="calc-lbl">② معامل بيرسون</div><div class="m calc">${F(Sxy)} − ${F(Sx)} × ${F(Sy)} ÷ ${n} = ${F(num)}</div><div class="m calc">√(${F(Sx2)} − ${F(Sx)}² ÷ ${n}) × √(${F(Sy2)} − ${F(Sy)}² ÷ ${n}) = ${F(Math.sqrt(dx * dy))}</div><div class="m calc">R = ${F(num)} ÷ ${F(Math.sqrt(dx * dy))} = ${F(R)}</div>
+      <div class="calc-lbl">③ معامل التحديد</div><div class="m calc">R² = ${F(R)}² = ${F(R * R)}</div>
+      <div class="calc-lbl">④ خط الانحدار ${B("ŷ = a + bx")}</div><div class="m calc">b = ${F(num)} ÷ ${F(dx)} = ${F(b)}</div><div class="m calc">a = ${F(Sy / n)} − ${F(b)} × ${F(Sx / n)} = ${F(a)}</div><div class="m calc">ŷ = ${F(a)} + ${F(b)}x</div>
+      <div class="lab-list">✅ العلاقة <b>${verdict(R)}</b>، والنموذج بيفسّر حوالي <b>${xR(R * R * 100, 1)}%</b> من التغيّر.</div>`;
+  }
+  root.querySelectorAll("textarea").forEach(t => t.addEventListener("input", run)); run();
+}

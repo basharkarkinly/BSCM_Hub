@@ -140,10 +140,10 @@
 <div class="simple"><span class="simple-tag">💬 الفكرة ببساطة</span>المستمر بياخد قيم كتير ما إلها عدد، فما منقدر نعمل سطر لكل قيمة. منقسم البيانات لمجموعات اسمها <b>فئات Classes</b>، ومنعدّ قديش قيمة بتقع بكل فئة. وهي الخطوات:</div><h3 id="range">① الترتيب والمدى</h3><p>منرتّب البيانات تصاعدي أو تنازلي، فبتبيّن أكبر وأصغر قيمة، ومنحسب <b>المدى</b>:</p><div class="rule-box"><div class="rule-l">📐 <span class="ltr">Range = Max − Min</span></div></div><p>والترتيب لحالو شكل عرض مفيد إذا المفردات <b>قليلة</b>، بس إذا كتيرة ما بيختصر شي.</p><h3 id="sturges">② عدد الفئات وطول الفئة: علاقة سترجس</h3><p>ما في قاعدة ثابتة: إذا الفئات <b>كتير</b> بتضيع فايدة الاختصار، وإذا <b>قليلة</b> بتضيع معالم التوزيع. بعض المؤلفين بيقترحوا <b>بين 5 و20 فئة</b>، فطول الفئة = المدى ÷ عدد الفئات. والطريقة الأنسب حسب الكتاب هي <b>علاقة سترجس Sturges</b> لأنها بتاخد <b>المدى وعدد المفردات</b> بعين الاعتبار:</p><div class="rule-box"><div class="rule-l">📐 \(C = \dfrac{Range}{1 + 3.32\,\log n}\)</div></div><p><b>n</b> = عدد المفردات الخام، و<b>C</b> = طول الفئة. وبعد الحساب <b>منقرّب دايماً للأعلى Round off</b>، وعدد الفئات لازم يكون عدد صحيح.</p><details class="accordion sol-v2">
 <summary><span class="sum-body">
 <span class="sum-tag">✍️ مثال الكتاب (ص38)</span>
-<span class="sum-q">درجات <b>30</b> طالب (من 10): 8 7 8 6 4.50 3 5 4 0 1 5 6 4 3 5 5 5 7 7 6 0 3 2 6.60 8 6 7 8 9 9. <b>احسب المدى وطول الفئة بعلاقة سترجس</b>.</span>
+<span class="sum-q">درجات <b>30</b> طالب (من 10): 8 7 8 6 4.5 3 5 4 0 1 5 6 4 3 5 5 5 7 7 6 0 3 2 6.6 8 6 7 8 9 9. <b>احسب المدى وطول الفئة بعلاقة سترجس</b>.</span>
 <span class="sol-hint">اضغط لتشوف الحل خطوة خطوة ⬇</span></span></summary>
 <div class="sol">
-<div class="sol-step"><div class="sol-why"><span class="sol-n">①</span>منرتّب</div><div class="m calc">0 0 1 2 3 3 3 4 4 4.50 5 5 5 5 5 6 6 6 6 6.60 7 7 7 7 8 8 8 8 9 9</div></div>
+<div class="sol-step"><div class="sol-why"><span class="sol-n">①</span>منرتّب</div><div class="m calc">0 0 1 2 3 3 3 4 4 4.5</div><div class="m calc">5 5 5 5 5 6 6 6 6 6.6</div><div class="m calc">7 7 7 7 8 8 8 8 9 9</div></div>
 <div class="sol-arrow">⬇</div>
 <div class="sol-step"><div class="sol-why"><span class="sol-n">②</span>المدى</div><div class="m calc">Range = 9 − 0 = 9</div></div>
 <div class="sol-arrow">⬇</div>

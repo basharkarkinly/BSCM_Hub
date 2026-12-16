@@ -5,7 +5,8 @@ const COURSE_TITLE = "GMA402 — الإحصاء والاحتمالات";
 const COURSE_CHAPTERS = [
   {num:1, key:"ch1", title:"تعاريف ومفاهيم إحصائية هامة", href:"chapters/chapter-1-lesson.html"},
   {num:2, key:"ch2", title:"عرض البيانات الإحصائية", href:"chapters/chapter-2-lesson.html"},
-  {num:3, key:"ch3", title:"مقاييس النزعة المركزية ومقاييس الموضع", href:"chapters/chapter-3-lesson.html"}
+  {num:3, key:"ch3", title:"مقاييس النزعة المركزية ومقاييس الموضع", href:"chapters/chapter-3-lesson.html"},
+  {num:4, key:"ch4", title:"مقاييس التشتت", href:"chapters/chapter-4-lesson.html"}
 ];
 
 /* صفحات مساعدة تظهر بالقائمة الجانبية تحت الفصول */

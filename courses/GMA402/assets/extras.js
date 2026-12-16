@@ -525,3 +525,51 @@ function renderRawLab(containerId, cfg){
   root.querySelector("textarea").addEventListener("input", run);
   run();
 }
+
+/* ---------- مختبر التشتت: مجموعتين بيانات ← المدى، الانحراف الربيعي، المتوسط، التباين، المعياري، معامل الاختلاف ----------
+   cfg = { title, sets:[{name, unit, data:[...]}] } */
+function renderDispLab(containerId, cfg){
+  const root = document.getElementById(containerId);
+  const fx = v => xFmt(xR(v, 3)), B = x => `<bdi dir="ltr">${x}</bdi>`;
+  root.innerHTML = `
+  <div class="lab">
+    <div class="lab-head"><span class="lab-tag">🧪 مختبر التشتت</span><b>${cfg.title}</b></div>
+    ${cfg.sets.map((s, i) => `<label class="fl-data">${s.name} (${s.unit}):<textarea rows="1" data-s="${i}">${s.data.join(" ")}</textarea></label>`).join("")}
+    <div class="lab-tabs dl-tabs">${cfg.sets.map((s, i) => `<button class="${i ? "" : "on"}" data-i="${i}">خطوات ${s.name}</button>`).join("")}<button data-i="c">⚖️ المقارنة</button></div>
+    <div class="lab-out" data-o="o"></div>
+  </div>`;
+  let tab = "0";
+  root.querySelectorAll(".dl-tabs button").forEach(b => b.addEventListener("click", () => {
+    tab = b.dataset.i; root.querySelectorAll(".dl-tabs button").forEach(x => x.classList.toggle("on", x === b)); run(); }));
+  function at(d, loc){ if(Math.abs(loc - Math.round(loc)) < 1e-9) return d[Math.round(loc) - 1]; const a = Math.floor(loc); return (d[a - 1] + d[a]) / 2; }
+  function stats(d){
+    d = d.slice().sort((a, b) => a - b); const n = d.length, S = d.reduce((a, b) => a + b, 0), m = S / n;
+    const R = d[n - 1] - d[0], med = at(d, (n + 1) / 2), q1 = at(d, (n + 1) / 4), q3 = at(d, 3 * (n + 1) / 4);
+    const md = d.reduce((a, v) => a + Math.abs(v - med), 0) / n, ss = d.reduce((a, v) => a + (v - m) ** 2, 0), dv = n < 30 ? n - 1 : n;
+    const v = ss / dv, s = Math.sqrt(v);
+    return { d, n, S, m, R, med, q1, q3, qd: (q3 - q1) / 2, md, ss, dv, v, s, cv: s / m * 100, pr: R / m * 100 };
+  }
+  function run(){
+    const st = cfg.sets.map((_, i) => stats(root.querySelector(`[data-s="${i}"]`).value.replace(/[،,]/g, " ").split(/\s+/).filter(Boolean).map(Number).filter(v => !isNaN(v))));
+    const o = root.querySelector('[data-o="o"]');
+    if(st.some(x => x.n < 3)){ o.innerHTML = "⚠️ حط 3 قيم على الأقل بكل مجموعة."; return; }
+    if(tab === "c"){
+      const rows = [["الوسط x̄", "m"], ["المدى R", "R"], ["المدى النسبي %", "pr"], ["الانحراف الربيعي QD", "qd"], ["الانحراف المتوسط MD", "md"], ["التباين S²", "v"], ["الانحراف المعياري S", "s"], ["معامل الاختلاف C.V %", "cv"]];
+      const hi = st[0].cv > st[1].cv ? 0 : 1;
+      o.innerHTML = `<div class="tbl-wrap"><table class="cmp lab-t"><tr><th>المقياس</th>${cfg.sets.map(s => `<th>${s.name}</th>`).join("")}</tr>${rows.map(([l, k]) => `<tr><td>${l}</td>${st.map(x => `<td class="ltr">${fx(x[k])}</td>`).join("")}</tr>`).join("")}</table></div>
+        <div class="lab-list">⚖️ ${cfg.sets[0].unit !== cfg.sets[1].unit ? "الوحدات مختلفة، فمنقارن بـ<b>معامل الاختلاف</b> مو بالانحراف المعياري: " : "منقارن بمعامل الاختلاف: "}${cfg.sets[hi].name} <b>أكتر تشتتاً</b> (${fx(st[hi].cv)}%)، و${cfg.sets[1 - hi].name} أكتر تجانساً.</div>`;
+      return;
+    }
+    const x = st[+tab];
+    o.innerHTML = `<div class="lab-list">مرتّبة (n = ${x.n}): <b>${B(x.d.map(fx).join("  "))}</b></div>
+      <div class="calc-lbl">① المدى والمدى النسبي</div><div class="m calc">R = ${fx(x.d[x.n - 1])} − ${fx(x.d[0])} = ${fx(x.R)}</div><div class="m calc">PR = ${fx(x.R)} ÷ ${fx(x.m)} × 100 = ${fx(x.pr)}%</div>
+      <div class="calc-lbl">② الانحراف الربيعي: ${B("QD = (Q3 − Q1) ÷ 2")}</div><div class="m calc">(${fx(x.q3)} − ${fx(x.q1)}) ÷ 2 = ${fx(x.qd)}</div>
+      <div class="calc-lbl">③ الانحراف المتوسط عن الوسيط (${B("Med = " + fx(x.med))}): ${B("MD = Σ|x − Med| ÷ n")}</div><div class="m calc">MD = ${fx(x.md * x.n)} ÷ ${x.n} = ${fx(x.md)}</div>
+      <div class="calc-lbl">④ التباين: ${x.n < 30 ? B("Σ(x − x̄)² ÷ (n − 1)") + " لأن العينة صغيرة " + B("(n &lt; 30)") : B("Σ(x − x̄)² ÷ n") + " لأن العينة كبيرة " + B("(n ≥ 30)")}</div>
+      <div class="m calc">S² = ${fx(x.ss)} ÷ ${x.dv} = ${fx(x.v)}</div>
+      <div class="calc-lbl">⑤ الانحراف المعياري = جذر التباين</div><div class="m calc">S = √${fx(x.v)} = ${fx(x.s)}</div>
+      <div class="calc-lbl">⑥ معامل الاختلاف</div><div class="m calc">C.V = ${fx(x.s)} ÷ ${fx(x.m)} × 100 = ${fx(x.cv)}%</div>`;
+  }
+  root.querySelectorAll("textarea").forEach(t => t.addEventListener("input", run));
+  run();
+}

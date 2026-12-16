@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>الفصل 4 — مقاييس التشتت | GMA402</title>
+<!-- og -->
+<meta name="description" content="شرح مبسّط، تدريب وامتحانات تفاعلية لمقرر GMA402 — مجاناً على Support Channel.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Support Channel">
+<meta property="og:title" content="الفصل 4 — مقاييس التشتت | GMA402">
+<meta property="og:description" content="شرح مبسّط، تدريب وامتحانات تفاعلية لمقرر GMA402 — مجاناً على Support Channel.">
+<meta property="og:url" content="https://basharkarkinly.github.io/BSCM_Hub/courses/GMA402/chapters/chapter-4-lesson.html">
+<meta property="og:image" content="https://basharkarkinly.github.io/BSCM_Hub/assets/img/og-cover.jpg?v=2">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="ar_AR">
+<meta name="twitter:card" content="summary_large_image">
+<!-- /og -->
+<link rel="icon" type="image/png" sizes="192x192" href="../../../assets/img/favicon.png">
+<link rel="apple-touch-icon" href="../../../assets/img/favicon.png">
+<style>.guard{visibility:hidden}</style>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" integrity="sha384-nB0miv6/jRmo5UMMR1wu3Gz6NLsoTkbqJghGIsx//Rlm+ZU03BU6SQNC66uf4l5+" crossorigin="anonymous">
+<link rel="stylesheet" href="../assets/style.css?v=20261216a">
+<link rel="stylesheet" href="../assets/extras.css?v=20261216a">
+</head>
+<body class="guard">
+<div class="topbar">
+  <div class="brand"><a href="../../../index.html" title="الصفحة الرئيسية" style="display:flex;"><img src="../assets/img/support-channel-logo.png" alt="Support Channel" class="brand-logo"></a><a href="../index.html" style="text-decoration:none;">GMA402 — الإحصاء والاحتمالات</a></div>
+  <nav><a href="../index.html">خارطة المقرر</a></nav>
+</div>
+<div class="lesson-header">
+  <div class="wrap">
+    <div class="eyebrow">الفصل الرابع</div>
+    <h1>مقاييس التشتت</h1>
+    <p>فرعين لقرمشني بنفس متوسط المبيعات، بس واحد مبيعاتو ثابتة والتاني يوم فوق ويوم تحت. الوسط لحالو ما بيفرّق بيناتهن. هون بيجي <b>التشتت</b>: قديش القيم <b>متباعدة</b> عن بعضها. وبهالفصل منتعلّم نقيسه: المدى، الانحراف الربيعي، الانحراف المتوسط، <b>التباين والانحراف المعياري</b>، و<b>معامل الاختلاف</b> لنقارن.</p>
+  </div>
+</div>
+
+<div class="wrap content">
+<div class="chapter-intro-box">
+<h4>🔑 كلمات مفتاحية</h4>
+<div><span class="keyword-chip">التشتت</span><span class="keyword-chip">المدى</span><span class="keyword-chip">المدى النسبي</span><span class="keyword-chip">المدى الربيعي</span><span class="keyword-chip">الانحراف الربيعي</span><span class="keyword-chip">الانحراف الربيعي النسبي</span><span class="keyword-chip">الانحراف المتوسط</span><span class="keyword-chip">التباين</span><span class="keyword-chip">الانحراف المعياري</span><span class="keyword-chip">عينة صغيرة n − 1</span><span class="keyword-chip">معامل الاختلاف</span><span class="keyword-chip">التجانس</span></div>
+<h4 style="margin-top:14px;">🎯 بعد هالفصل لازم تقدر:</h4>
+<ul><li>تشرح ليش الوسط لحالو ما بيكفي لوصف البيانات</li><li>تحسب المدى والمدى النسبي، والانحراف الربيعي والربيعي النسبي</li><li>تحسب الانحراف المتوسط عن الوسيط</li><li>تحسب التباين والانحراف المعياري لمفردات ولجدول (وتعرف إيمتى منقسم على n − 1)</li><li>تقارن تشتت مجموعتين بمعامل الاختلاف وتحدد الأكتر تجانساً</li><li>تعرف مزايا ومساوئ كل مقياس، وأثر إضافة أو ضرب ثابت</li></ul>
+</div>
+<div class="block" id="top-ideas"><h2><span class="idx">🎯</span> أهم أفكار الفصل للامتحان</h2><p>مرتّبة حسب قديش بتجي بأسئلة الدورات والبوتات. اكبس عالفكرة لتروح عليها دغري:</p><div class="tbl-wrap"><table class="cmp top-ideas"><tr><th>قديش بتجي</th><th>الفكرة</th></tr><tr><td><span class="t-fire">🔥🔥🔥</span><span class="t-freq">كتير كتير</span></td><td><a href="#var">التباين لمفردات ولجدول</a></td></tr><tr><td><span class="t-fire">🔥🔥🔥</span><span class="t-freq">كتير كتير</span></td><td><a href="#sd">الانحراف المعياري</a></td></tr><tr><td><span class="t-fire">🔥🔥🔥</span><span class="t-freq">كتير كتير</span></td><td><a href="#cv">معامل الاختلاف ومقارنة التشتت (الأكتر تجانساً)</a></td></tr><tr><td><span class="t-fire">🔥🔥</span><span class="t-freq">كتير</span></td><td><a href="#range">المدى والمدى النسبي</a></td></tr><tr><td><span class="t-fire">🔥🔥</span><span class="t-freq">كتير</span></td><td><a href="#qd">الانحراف الربيعي والربيعي النسبي</a></td></tr><tr><td><span class="t-fire">🔥</span><span class="t-freq">أحياناً</span></td><td><a href="#sd-pros">مزايا ومساوئ المقاييس (وأثر إضافة أو ضرب ثابت)</a></td></tr><tr><td><span class="t-fire">📦</span><span class="t-freq">قليل</span></td><td><a href="#md">الانحراف المتوسط</a></td></tr><tr><td><span class="t-fire">🧩</span><span class="t-freq">بالآخر</span></td><td><a href="#mega">مثال شامل بيجمع أفكار الفصل بمسألة وحدة</a></td></tr></table></div></div>
+<div class="block" id="intro">
+<h2><span class="idx">1</span> شو هو التشتت وليش منحتاجه؟</h2>
+<div class="simple"><span class="simple-tag">💬 الفكرة ببساطة</span><b>التشتت</b> = اختلاف قيم المفردات أو <b>تباعدها أو انتشارها</b>. منعبّر عنه بطريقتين: <b>الفرق بين قيمتين</b> (أكبر وأصغر قيمة = المدى، أو Q3 وQ1 = المدى الربيعي)، أو <b>اختلاف كل القيم عن مقياس نزعة مركزية</b> (الوسط أو الوسيط).</div><details class="accordion sol-v2">
+<summary><span class="sum-body">
+<span class="sum-tag">✍️ مثال الكتاب (ص82)</span>
+<span class="sum-q">أعمار لاعبي فريقين كرة يد: الأول 30، 32، 28، 18، 17، والتاني 25، 25، 25، 25، 25. <b>هل الوسط بيكفي لنقارن الفريقين؟</b></span>
+<span class="sol-hint">اضغط لتشوف الحل خطوة خطوة ⬇</span></span></summary>
+<div class="sol">
+<div class="sol-step"><div class="sol-why"><span class="sol-n">①</span>وسط الأول</div><div class="m calc">(30 + 32 + 28 + 18 + 17) ÷ 5 = 25</div></div>
+<div class="sol-arrow">⬇</div>
+<div class="sol-step"><div class="sol-why"><span class="sol-n">②</span>وسط التاني</div><div class="m calc">125 ÷ 5 = 25</div></div>
+<div class="sol-arrow">⬇</div>
+<div class="sol-step"><div class="sol-why"><span class="sol-n">③</span>الوسطين متساويين، بس التاني كل أعمارو متساوية</div><div class="m calc">⁨تشتت التاني⁩ = 0</div></div>
+<div class="sol-ans"><span class="sol-lbl">✅ الجواب</span><div class="calc-t">لا، لازم مقياس تشتت جنب الوسط</div><div class="sol-ans-txt">تشتت صفر يعني القيم متساوية والوسط بيمثّلها أحسن تمثيل، وكل ما زاد التشتت قلّ تمثيل الوسط.</div></div>
+</div></details>
+<p>ومن استخدامات التشتت كمان: يدل على <b>الاستقرار أو عدمه</b> (متل الأسعار أو مواصفات سلعة منتجة)، وبينستعمل بالارتباط والانحدار والاستدلال.</p><p id="abs-rel"><b>مطلق ولا نسبي؟</b> المقياس <b>المطلق</b> بنفس وحدات البيانات، ومنستعمله لما المجموعتين <b>بنفس الوحدات</b> و<b>أوساطهن متقاربة</b>. غير هيك (وحدات مختلفة أو فرق كبير بالأوساط) لازم <b>مقياس نسبي</b>: التشتت كنسبة مئوية من مقياس النزعة المركزية.</p><div class="example"><b>⚠️ فخ امتحان:</b> مقارنة طول بالسنتيمتر مع وزن بالكيلو بالانحراف المعياري العادي <b>غلط</b>، لازم مقياس نسبي (المدى النسبي أو معامل الاختلاف).</div>
+</div>
+<div class="block" id="range">
+<h2><span class="idx">2</span> المدى Range والمدى النسبي</h2>
+<div class="rule-box"><div class="rule-l">📐 <span class="ltr">R = Max − Min</span></div><div class="rule-l">📐 <span class="ltr">PR = R ÷ x̄ × 100</span></div></div><p><b>المدى</b> سهل الفهم والحساب، ومنستعمله كتير بـ<b>خرائط مراقبة جودة الإنتاج</b>. <b>بس</b>: بيركّز على <b>القيم المتطرفة</b> بس ومهمل تشتت القيم يلي بيناتهن، وما بينحسب للجداول <b>المفتوحة</b> (بالجدول = الحد الأعلى لآخر فئة − الحد الأدنى لأول فئة). و<b>المدى النسبي</b> للوحدات المختلفة أو الأوساط المتباعدة.</p><details class="accordion sol-v2">
+<summary><span class="sum-body">
+<span class="sum-tag">✍️ مثال الكتاب (ص84)</span>
+<span class="sum-q">أوزان (كغ) وأطوال (سم) 5 أطفال: الأوزان 3، 7، 9، 11، 15، والأطوال 50، 52، 60، 65، 88. <b>احسب المدى والمدى النسبي وقارن</b>.</span>
+<span class="sol-hint">اضغط لتشوف الحل خطوة خطوة ⬇</span></span></summary>
+<div class="sol">
+<div class="sol-step"><div class="sol-why"><span class="sol-n">①</span>الوزن</div><div class="m calc">R = 15 − 3 = 12</div><div class="m calc">x̄ = 45 ÷ 5 = 9</div><div class="m calc">PR = 12 ÷ 9 × 100 = 133.33%</div></div>
+<div class="sol-arrow">⬇</div>
+<div class="sol-step"><div class="sol-why"><span class="sol-n">②</span>الطول</div><div class="m calc">R = 88 − 50 = 38</div><div class="m calc">x̄ = 315 ÷ 5 = 63</div><div class="m calc">PR = 38 ÷ 63 × 100 = 60.32%</div></div>
+<div class="sol-arrow">⬇</div>
+<div class="sol-step"><div class="sol-why"><span class="sol-n">③</span>المدى المطلق بيقول الطول أكتر تشتتاً (38 > 12)، بس الوحدات مختلفة، فمنعتمد النسبي</div><div class="m calc">133.33% > 60.32%</div></div>
+<div class="sol-ans"><span class="sol-lbl">✅ الجواب</span><div class="calc-t">الوزن أكتر تشتتاً</div><div class="sol-ans-txt">⚠️ الكتاب كتب وسط الأطوال 65 (والصح 315 ÷ 5 = 63) فطلع معه 58.46%، بس النتيجة نفسها: الوزن أكتر تشتتاً.</div></div>
+</div></details>
+<details class="accordion sol-v2">
+<summary><span class="sum-body">
+<span class="sum-tag">✍️ بنمط أسئلة الدورات</span>
+<span class="sum-q">المبيعات اليومية لمحل (كرتونة): 2، 4، 6، 8، 10، 12. <b>احسب المدى النسبي</b>.</span>
+<span class="sol-hint">اضغط لتشوف الحل خطوة خطوة ⬇</span></span></summary>
+<div class="sol">
+<div class="sol-step"><div class="sol-why"><span class="sol-n">①</span>المدى</div><div class="m calc">R = 12 − 2 = 10</div></div>
+<div class="sol-arrow">⬇</div>
+<div class="sol-step"><div class="sol-why"><span class="sol-n">②</span>الوسط</div><div class="m calc">42 ÷ 6 = 7</div></div>
+<div class="sol-arrow">⬇</div>
+<div class="sol-step"><div class="sol-why"><span class="sol-n">③</span>المدى النسبي</div><div class="m calc">10 ÷ 7 × 100 = 142.86%</div></div>
+<div class="sol-ans"><span class="sol-lbl">✅ الجواب</span><div class="calc-t">142.86%</div></div>
+</div></details>
+
+</div>
+<div class="block" id="qd">
+<h2><span class="idx">3</span> المدى الربيعي والانحراف الربيعي</h2>
+<div class="rule-box"><div class="rule-l">📐 <span class="ltr">QR = Q3 − Q1</span></div><div class="rule-l">📐 <span class="ltr">QD = (Q3 − Q1) ÷ 2</span></div><div class="rule-l">📐 <span class="ltr">PQD = (Q3 − Q1) ÷ (2 × Med) × 100</span></div></div><p><b>المدى الربيعي</b> = Q3 − Q1، ونصّه اسمو <b>الانحراف الربيعي QD</b>. ولنقارن منحسب <b>الانحراف الربيعي النسبي</b> بقسمته على الوسيط، وإذا الوسيط مجهول منقدّره بـ<bdi dir=ltr>(Q1 + Q3) ÷ 2</bdi> (صحيحة إذا التوزيع طبيعي). المهم نستعمل <b>نفس العلاقة</b> لكل البيانات يلي عم نقارنها.</p><details class="accordion sol-v2">
+<summary><span class="sum-body">
+<span class="sum-tag">✍️ مثال الكتاب (ص85)</span>
+<span class="sum-q">عدد القطع يلي أنجزها 8 عمّال باليوم: 25، 28، 30، 32، 34، 35، 41، 42. <b>احسب الانحراف الربيعي والربيعي النسبي</b>.</span>
+<span class="sol-hint">اضغط لتشوف الحل خطوة خطوة ⬇</span></span></summary>
+<div class="sol">
+<div class="sol-step"><div class="sol-why"><span class="sol-n">①</span>الوسيط: الموقع 4.5 ← وسط الرابعة والخامسة</div><div class="m calc">(32 + 34) ÷ 2 = 33</div></div>
+<div class="sol-arrow">⬇</div>
+<div class="sol-step"><div class="sol-why"><span class="sol-n">②</span>Q1: الموقع 2.25 ← وسط التانية والتالتة</div><div class="m calc">(28 + 30) ÷ 2 = 29</div></div>
+<div class="sol-arrow">⬇</div>
+<div class="sol-step"><div class="sol-why"><span class="sol-n">③</span>Q3: الموقع 6.75 ← وسط السادسة والسابعة</div><div class="m calc">(35 + 41) ÷ 2 = 38</div></div>
+<div class="sol-arrow">⬇</div>
+<div class="sol-step"><div class="sol-why"><span class="sol-n">④</span>QD</div><div class="m calc">(38 − 29) ÷ 2 = 4.5</div></div>
+<div class="sol-arrow">⬇</div>
+<div class="sol-step"><div class="sol-why"><span class="sol-n">⑤</span>PQD</div><div class="m calc">9 ÷ (2 × 33) × 100 = 13.64%</div></div>
+<div class="sol-ans"><span class="sol-lbl">✅ الجواب</span><div class="calc-t">QD = 4.5 قطعة ، PQD = 13.64%</div></div>
+</div></details>
+<details class="accordion sol-v2">
+<summary><span class="sum-body">
+<span class="sum-tag">✍️ مثال الكتاب (ص86): جدول مفتوح</span>
+<span class="sum-q">الزمن (ساعة) يلي احتاجه 100 عامل لإنجاز عمل: <bdi dir=ltr>(1–2)</bdi>: 10، <bdi dir=ltr>(2–3)</bdi>: 25، <bdi dir=ltr>(3–4)</bdi>: 35، <bdi dir=ltr>(4–5)</bdi>: 20، (5 فما فوق): 10. <b>احسب الانحراف الربيعي والربيعي النسبي</b>.</span>
+<span class="sol-hint">اضغط لتشوف الحل خطوة خطوة ⬇</span></span></summary>
+<div class="sol">
+<div class="sol-step"><div class="sol-why"><span class="sol-n">①</span>المتجمع الصاعد</div><div class="m calc">10 ⁨،⁩ 35 ⁨،⁩ 70 ⁨،⁩ 90 ⁨،⁩ 100</div></div>
+<div class="sol-arrow">⬇</div>
+<div class="sol-step"><div class="sol-why"><span class="sol-n">②</span>Q1: الموقع 25 ← الفئة 2 – 3</div><div class="m calc">2 + (25 − 10) ÷ 25 × 1 = 2.6</div></div>
+<div class="sol-arrow">⬇</div>
+<div class="sol-step"><div class="sol-why"><span class="sol-n">③</span>Q3: الموقع 75 ← الفئة 4 – 5</div><div class="m calc">4 + (75 − 70) ÷ 20 × 1 = 4.25</div></div>
+<div class="sol-arrow">⬇</div>
+<div class="sol-step"><div class="sol-why"><span class="sol-n">④</span>QD</div><div class="m calc">(4.25 − 2.6) ÷ 2 = 0.825</div></div>
+<div class="sol-arrow">⬇</div>
+<div class="sol-step"><div class="sol-why"><span class="sol-n">⑤</span>الوسيط: الموقع 50 ← الفئة 3 – 4</div><div class="m calc">3 + (50 − 35) ÷ 35 × 1 = 3.43</div></div>
+<div class="sol-arrow">⬇</div>
+<div class="sol-step"><div class="sol-why"><span class="sol-n">⑥</span>PQD</div><div class="m calc">1.65 ÷ (2 × 3.43) × 100 = 24.05%</div></div>
+<div class="sol-ans"><span class="sol-lbl">✅ الجواب</span><div class="calc-t">QD = 0.825 ساعة ، PQD = 24.05%</div><div class="sol-ans-txt">لاحظ: الجدول مفتوح وقدرنا نحسب، وهي ميزة الانحراف الربيعي.</div></div>
+</div></details>
+<p id="qd-pros"><b>مزاياه:</b> بينحسب إذا الجدول <b>مفتوح</b>، وتخلّص من اعتماد المدى على القيم المتطرفة. <b>مساوئه:</b> بيهمل تشتت القيم يلي انشالت بالطرفين وكمان القيم بين Q1 وQ3، و<b>ما إلو مزايا جبرية</b>.</p>
+</div>
+<div class="block" id="md">
+<h2><span class="idx">4</span> الانحراف المتوسط Mean Deviation</h2>
+<div class="simple"><span class="simple-tag">💬 الفكرة ببساطة</span>الانحراف المتوسط = <b>الوسط الحسابي لانحرافات القيم عن الوسيط</b> (أو الوسط) <b>بإهمال الإشارات</b>، لأنو لو ما أهملناها الانحرافات بتلغي بعضها.</div><div class="rule-box"><div class="rule-l">📐 MD = Σ|<span class="ltr">x − Med</span>| ÷ n</div><div class="rule-l">📐 جدول: <span class="ltr">MD = Σf</span>|<span class="ltr">x − Med</span>| ÷ Σf</div><div class="rule-l">📐 <span class="ltr">PMD = MD ÷ Med × 100</span></div></div><details class="accordion sol-v2">
+<summary><span class="sum-body">
+<span class="sum-tag">✍️ مثال الكتاب (ص88)</span>
+<span class="sum-q">النفقات الشهرية (ألف) لـ7 أسر: 40، 38، 30، 50، 70، 60، 40. <b>احسب الانحراف المتوسط والمتوسط النسبي</b>.</span>
+<span class="sol-hint">اضغط لتشوف الحل خطوة خطوة ⬇</span></span></summary>
+<div class="sol">
+<div class="sol-step"><div class="sol-why"><span class="sol-n">①</span>نرتّب: 30 38 40 40 50 60 70 ← الوسيط المفردة الرابعة</div><div class="m calc">Med = 40</div></div>
+<div class="sol-arrow">⬇</div>
+<div class="sol-step"><div class="sol-why"><span class="sol-n">②</span>الانحرافات بلا إشارة</div><div class="m calc">10 + 2 + 0 + 0 + 10 + 20 + 30 = 72</div></div>
+<div class="sol-arrow">⬇</div>
+<div class="sol-step"><div class="sol-why"><span class="sol-n">③</span>MD</div><div class="m calc">72 ÷ 7 = 10.29</div></div>
+<div class="sol-arrow">⬇</div>
+<div class="sol-step"><div class="sol-why"><span class="sol-n">④</span>PMD</div><div class="m calc">10.29 ÷ 40 × 100 = 25.71%</div></div>
+<div class="sol-ans"><span class="sol-lbl">✅ الجواب</span><div class="calc-t">MD = 10.29 ألف ، PMD = 25.71%</div><div class="sol-ans-txt">يعني النفقات بتختلف وسطياً بحوالي 10.29 ألف عن الوسيط.</div></div>
+</div></details>
+<details class="accordion sol-v2">
+<summary><span class="sum-body">
+<span class="sum-tag">✍️ مثال الكتاب (ص88): جدول</span>
+<span class="sum-q">دخل 100 أسرة (ألف): <bdi dir=ltr>(10–12)</bdi>: 5، <bdi dir=ltr>(12–14)</bdi>: 20، <bdi dir=ltr>(14–16)</bdi>: 25، <bdi dir=ltr>(16–18)</bdi>: 40، <bdi dir=ltr>(18–20)</bdi>: 10. <b>احسب الانحراف المتوسط</b>.</span>
+<span class="sol-hint">اضغط لتشوف الحل خطوة خطوة ⬇</span></span></summary>
+<div class="sol">
+<div class="sol-step"><div class="sol-why"><span class="sol-n">①</span>الوسيط: الموقع 50 ← الفئة 14 – 16</div><div class="m calc">14 + (50 − 25) ÷ 25 × 2 = 16</div></div>
+<div class="sol-arrow">⬇</div>
+<div class="sol-step"><div class="sol-why"><span class="sol-n">②</span>|x − 16| للمراكز 11، 13، 15، 17، 19</div><div class="m calc">5 ⁨،⁩ 3 ⁨،⁩ 1 ⁨،⁩ 1 ⁨،⁩ 3</div></div>
+<div class="sol-arrow">⬇</div>
+<div class="sol-step"><div class="sol-why"><span class="sol-n">③</span>Σf|d|: كل تكرار × انحراف مركزه</div><div class="m calc">25 + 60 + 25 + 40 + 30 = 180</div></div>
+<div class="sol-arrow">⬇</div>
+<div class="sol-step"><div class="sol-why"><span class="sol-n">④</span>MD</div><div class="m calc">180 ÷ 100 = 1.8</div></div>
+<div class="sol-arrow">⬇</div>
+<div class="sol-step"><div class="sol-why"><span class="sol-n">⑤</span>PMD</div><div class="m calc">1.8 ÷ 16 × 100 = 11.25%</div></div>
+<div class="sol-ans"><span class="sol-lbl">✅ الجواب</span><div class="calc-t">MD = 1.8 ألف</div></div>
+</div></details>
+<p id="md-pros"><b>مزاياه:</b> سهل ومعناه واضح، وبياخد كل القيم. <b>مساوئه:</b> ما بينحسب للجداول المفتوحة، و<b>إهمال الإشارات عملية جبرية غير مُرضية</b>.</p>
+</div>
+<div class="block" id="var">
+<h2><span class="idx">5</span> التباين Variance</h2>
+<div class="simple"><span class="simple-tag">💬 الفكرة ببساطة</span>التباين = <b>متوسط مربعات انحرافات القيم عن الوسط الحسابي</b> (حصراً عن الوسط). منربّع الانحرافات لنتخلّص من الإشارة السالبة، لأن <bdi dir=ltr>Σ(x − x̄) = 0</bdi> دايماً. رمزه <b>σ²</b> للمجتمع و<b>S²</b> للعينة.</div><div class="tbl-wrap"><table class="cmp"><tr><th>الحالة</th><th>مفردات</th><th>جدول</th></tr><tr><td><b>المجتمع</b></td><td>σ² = Σ(x − μ)² ÷ N</td><td>σ² = Σf(x − μ)² ÷ Σf</td></tr><tr><td><b>عينة كبيرة (n ≥ 30)</b></td><td>S² = Σ(x − x̄)² ÷ n</td><td>S² = Σf(x − x̄)² ÷ Σf</td></tr><tr><td><b>عينة صغيرة (n &lt; 30)</b></td><td>S² = Σ(x − x̄)² ÷ (n − 1)</td><td>S² = Σf(x − x̄)² ÷ (Σf − 1)</td></tr></table></div><details class="accordion sol-v2">
+<summary><span class="sum-body">
+<span class="sum-tag">✍️ مثال الكتاب (ص90)</span>
+<span class="sum-q">عينة حجمها 5: 3، 7، 8، 10، 12. <b>احسب التباين</b>.</span>
+<span class="sol-hint">اضغط لتشوف الحل خطوة خطوة ⬇</span></span></summary>
+<div class="sol">
+<div class="sol-step"><div class="sol-why"><span class="sol-n">①</span>الوسط</div><div class="m calc">40 ÷ 5 = 8</div></div>
+<div class="sol-arrow">⬇</div>
+<div class="sol-step"><div class="sol-why"><span class="sol-n">②</span>الانحرافات x − x̄</div><div class="m calc">−5 ⁨،⁩ −1 ⁨،⁩ 0 ⁨،⁩ 2 ⁨،⁩ 4 (⁨مجموعها⁩ 0 ✔)</div></div>
+<div class="sol-arrow">⬇</div>
+<div class="sol-step"><div class="sol-why"><span class="sol-n">③</span>مربعاتها</div><div class="m calc">25 + 1 + 0 + 4 + 16 = 46</div></div>
+<div class="sol-arrow">⬇</div>
+<div class="sol-step"><div class="sol-why"><span class="sol-n">④</span>عينة صغيرة ← منقسم على n − 1</div><div class="m calc">46 ÷ 4 = 11.5</div></div>
+<div class="sol-ans"><span class="sol-lbl">✅ الجواب</span><div class="calc-t">S² = 11.5</div><div class="sol-ans-txt">⚠️ الكتاب كتب بالقانون 40 ÷ 4 = 10، بس مجموع المربعات بجدولو نفسه 46، فالصح 11.5 (ومتل هيك جاوب حل دورات 2023).</div></div>
+</div></details>
+<details class="accordion sol-v2">
+<summary><span class="sum-body">
+<span class="sum-tag">✍️ مثال الكتاب (ص91): جدول</span>
+<span class="sum-q">النفقات اليومية (ألف) لـ100 سائح: <bdi dir=ltr>(6–8)</bdi>: 12، <bdi dir=ltr>(8–10)</bdi>: 17، <bdi dir=ltr>(10–12)</bdi>: 20، <bdi dir=ltr>(12–14)</bdi>: 29، <bdi dir=ltr>(14–16)</bdi>: 10، <bdi dir=ltr>(16–18)</bdi>: 6، <bdi dir=ltr>(18–20)</bdi>: 6. <b>احسب التباين</b>.</span>
+<span class="sol-hint">اضغط لتشوف الحل خطوة خطوة ⬇</span></span></summary>
+<div class="sol">
+<div class="sol-step"><div class="sol-why"><span class="sol-n">①</span>الوسط</div><div class="m calc">1,200 ÷ 100 = 12</div></div>
+<div class="sol-arrow">⬇</div>
+<div class="sol-step"><div class="sol-why"><span class="sol-n">②</span>(x − 12)² للمراكز 7، 9، 11، 13، 15، 17، 19</div><div class="m calc">25 ⁨،⁩ 9 ⁨،⁩ 1 ⁨،⁩ 1 ⁨،⁩ 9 ⁨،⁩ 25 ⁨،⁩ 49</div></div>
+<div class="sol-arrow">⬇</div>
+<div class="sol-step"><div class="sol-why"><span class="sol-n">③</span>Σf(x − x̄)²</div><div class="m calc">300 + 153 + 20 + 29 = 502</div><div class="m calc">502 + 90 + 150 + 294 = 1,036</div></div>
+<div class="sol-arrow">⬇</div>
+<div class="sol-step"><div class="sol-why"><span class="sol-n">④</span>عينة كبيرة (100) ← منقسم على Σf</div><div class="m calc">1,036 ÷ 100 = 10.36</div></div>
+<div class="sol-ans"><span class="sol-lbl">✅ الجواب</span><div class="calc-t">S² = 10.36</div></div>
+</div></details>
+<details class="accordion sol-v2">
+<summary><span class="sum-body">
+<span class="sum-tag">✍️ بنمط أسئلة الدورات</span>
+<span class="sum-q">أجور 50 عامل (ألف): <bdi dir=ltr>(0–2)</bdi>: 5، <bdi dir=ltr>(2–4)</bdi>: 10، <bdi dir=ltr>(4–6)</bdi>: 20، <bdi dir=ltr>(6–8)</bdi>: 10، <bdi dir=ltr>(8–10)</bdi>: 5. <b>احسب الوسط والتباين</b>.</span>
+<span class="sol-hint">اضغط لتشوف الحل خطوة خطوة ⬇</span></span></summary>
+<div class="sol">
+<div class="sol-step"><div class="sol-why"><span class="sol-n">①</span>Σfx: نضرب كل تكرار بمركز فئته (1، 3، 5، 7، 9)</div><div class="m calc">5 + 30 + 100 + 70 + 45 = 250</div></div>
+<div class="sol-arrow">⬇</div>
+<div class="sol-step"><div class="sol-why"><span class="sol-n">②</span>الوسط</div><div class="m calc">250 ÷ 50 = 5</div></div>
+<div class="sol-arrow">⬇</div>
+<div class="sol-step"><div class="sol-why"><span class="sol-n">③</span>Σf(x − 5)²: نضرب كل تكرار بمربع انحراف مركزه (16، 4، 0، 4، 16)</div><div class="m calc">80 + 40 + 0 + 40 + 80 = 240</div></div>
+<div class="sol-arrow">⬇</div>
+<div class="sol-step"><div class="sol-why"><span class="sol-n">④</span>عينة كبيرة</div><div class="m calc">240 ÷ 50 = 4.8</div></div>
+<div class="sol-ans"><span class="sol-lbl">✅ الجواب</span><div class="calc-t">x̄ = 5 ، S² = 4.8</div></div>
+</div></details>
+<div class="example"><b>⚠️ فخ امتحان:</b> انتبه للمقام: عينة <b>صغيرة</b> (أقل من 30) ← <b>n − 1</b>، كبيرة ← <b>n</b>. والانحرافات <b>عن الوسط الحسابي</b> مو عن الوسيط.</div>
+</div>
+<div class="block" id="sd">
+<h2><span class="idx">6</span> الانحراف المعياري Standard Deviation</h2>
+<div class="simple"><span class="simple-tag">💬 الفكرة ببساطة</span>الانحراف المعياري = <b>الجذر التربيعي للتباين</b>. رجعنا من التربيع لنفس وحدات البيانات. وهو <b>أفضل مقاييس التشتت وأكترها استعمالاً</b>.</div><div class="rule-box"><div class="rule-l">📐 \(S = \sqrt{S^2}\)</div><div class="rule-l">📐 \(S = \sqrt{\dfrac{\sum (x - \bar{x})^2}{n - 1}}\) (صغيرة)</div><div class="rule-l">📐 \(S = \sqrt{\dfrac{\sum f (x - \bar{x})^2}{\sum f}}\) (جدول كبير)</div></div><details class="accordion sol-v2">
+<summary><span class="sum-body">
+<span class="sum-tag">✍️ مثال الكتاب (ص92)</span>
+<span class="sum-q">درجات 6 طلاب: 60، 65، 70، 87، 90، 90. <b>احسب الانحراف المعياري</b>.</span>
+<span class="sol-hint">اضغط لتشوف الحل خطوة خطوة ⬇</span></span></summary>
+<div class="sol">
+<div class="sol-step"><div class="sol-why"><span class="sol-n">①</span>الوسط</div><div class="m calc">462 ÷ 6 = 77</div></div>
+<div class="sol-arrow">⬇</div>
+<div class="sol-step"><div class="sol-why"><span class="sol-n">②</span>مربعات الانحرافات</div><div class="m calc">289 + 144 + 49 + 100 + 169 + 169 = 920</div></div>
+<div class="sol-arrow">⬇</div>
+<div class="sol-step"><div class="sol-why"><span class="sol-n">③</span>عينة صغيرة</div><div class="m calc">920 ÷ 5 = 184</div></div>
+<div class="sol-arrow">⬇</div>
+<div class="sol-step"><div class="sol-why"><span class="sol-n">④</span>الجذر</div><div class="m calc">√184 = 13.56</div></div>
+<div class="sol-ans"><span class="sol-lbl">✅ الجواب</span><div class="calc-t">S = 13.56 درجة</div></div>
+</div></details>
+<details class="accordion sol-v2">
+<summary><span class="sum-body">
+<span class="sum-tag">✍️ بنمط أسئلة الدورات</span>
+<span class="sum-q">رنيم وزنت 5 أكياس (غ): 6، 6، 4، 2، 2 زيادة عن الوزن المكتوب. <b>احسب الانحراف المعياري</b>.</span>
+<span class="sol-hint">اضغط لتشوف الحل خطوة خطوة ⬇</span></span></summary>
+<div class="sol">
+<div class="sol-step"><div class="sol-why"><span class="sol-n">①</span>الوسط</div><div class="m calc">20 ÷ 5 = 4</div></div>
+<div class="sol-arrow">⬇</div>
+<div class="sol-step"><div class="sol-why"><span class="sol-n">②</span>مربعات الانحرافات</div><div class="m calc">4 + 4 + 0 + 4 + 4 = 16</div></div>
+<div class="sol-arrow">⬇</div>
+<div class="sol-step"><div class="sol-why"><span class="sol-n">③</span>عينة صغيرة</div><div class="m calc">16 ÷ 4 = 4</div></div>
+<div class="sol-arrow">⬇</div>
+<div class="sol-step"><div class="sol-why"><span class="sol-n">④</span>الجذر</div><div class="m calc">√4 = 2</div></div>
+<div class="sol-ans"><span class="sol-lbl">✅ الجواب</span><div class="calc-t">S = 2 غ</div></div>
+</div></details>
+<details class="accordion sol-v2">
+<summary><span class="sum-body">
+<span class="sum-tag">✍️ مثال الكتاب (ص93): جدول</span>
+<span class="sum-q">الأجور اليومية (ألف) لـ80 عامل: <bdi dir=ltr>(6–10)</bdi>: 13، <bdi dir=ltr>(10–14)</bdi>: 18، <bdi dir=ltr>(14–18)</bdi>: 28، <bdi dir=ltr>(18–22)</bdi>: 18، <bdi dir=ltr>(22–26)</bdi>: 3. <b>احسب الانحراف المعياري</b>.</span>
+<span class="sol-hint">اضغط لتشوف الحل خطوة خطوة ⬇</span></span></summary>
+<div class="sol">
+<div class="sol-step"><div class="sol-why"><span class="sol-n">①</span>الوسط</div><div class="m calc">1,200 ÷ 80 = 15</div></div>
+<div class="sol-arrow">⬇</div>
+<div class="sol-step"><div class="sol-why"><span class="sol-n">②</span>الانحرافات للمراكز 8، 12، 16، 20، 24</div><div class="m calc">−7 ⁨،⁩ −3 ⁨،⁩ 1 ⁨،⁩ 5 ⁨،⁩ 9</div></div>
+<div class="sol-arrow">⬇</div>
+<div class="sol-step"><div class="sol-why"><span class="sol-n">③</span>f(x − x̄)²</div><div class="m calc">13 × 49 = 637</div><div class="m calc">18 × 9 = 162</div><div class="m calc">28 × 1 = 28</div><div class="m calc">18 × 25 = 450</div><div class="m calc">3 × 81 = 243</div></div>
+<div class="sol-arrow">⬇</div>
+<div class="sol-step"><div class="sol-why"><span class="sol-n">④</span>المجموع ÷ Σf</div><div class="m calc">637 + 162 + 28 + 450 + 243 = 1,520</div><div class="m calc">1,520 ÷ 80 = 19</div></div>
+<div class="sol-arrow">⬇</div>
+<div class="sol-step"><div class="sol-why"><span class="sol-n">⑤</span>الجذر</div><div class="m calc">√19 = 4.36</div></div>
+<div class="sol-ans"><span class="sol-lbl">✅ الجواب</span><div class="calc-t">S = 4.36 ألف</div><div class="sol-ans-txt">⚠️ الكتاب حسب انحراف المركزين 20 و24 عن الوسط 4 و8 (والصح 5 و9)، فطلعلو 1,307 و<bdi dir=ltr>S = 4.042</bdi>. اعتمدنا الحساب الصحيح.</div></div>
+</div></details>
+<h3 id="sd-pros">مزايا الانحراف المعياري ومساوئه</h3><div class="tbl-wrap"><table class="cmp"><tr><th></th><th>الانحراف المعياري</th></tr><tr><td><b>المزايا</b></td><td>محدد جبرياً بدقة وإلو مزايا جبرية بتساعد باستعماله بمقاييس تانية · إذا <b>زدنا أو طرحنا</b> ثابت c من كل القيم <b>ما بيتغيّر</b> · إذا <b>ضربنا</b> بـc: التباين بينضرب بـ<b>c²</b> والمعياري بـ<b>c</b></td></tr><tr><td><b>المساوئ</b></td><td>ما بينحسب للجداول <b>المفتوحة</b> · مفهوم مجرّد صعب الفهم · <b>ما بينستعمل إلا للمتغيرات الكمية</b></td></tr></table></div><div class="example"><b>⚠️ فخ امتحان:</b> زيادة 10 على كل الرواتب بتزيد <b>الوسط</b> 10، بس <b>التشتت ما بيتغيّر</b> (كل القيم انزاحت سوا). أما الضرب بـ2 بيضاعف المعياري ويخلّي التباين 4 أضعاف.</div>
+</div>
+<div class="block" id="cv">
+<h2><span class="idx">7</span> معامل الاختلاف Coefficient of Variation</h2>
+<div class="simple"><span class="simple-tag">💬 الفكرة ببساطة</span>معامل الاختلاف = <b>الانحراف المعياري النسبي</b>: المعياري كنسبة مئوية من الوسط. منستعمله لما نقارن تشتت مجموعتين <b>بوحدات مختلفة</b> أو <b>أوساط متباعدة</b>. <b>الأكبر C.V = الأكتر تشتتاً (الأقل تجانساً)</b>.</div><div class="rule-box"><div class="rule-l">📐 \(C.V = \dfrac{S}{\bar{x}} \times 100\)</div></div><details class="accordion sol-v2">
+<summary><span class="sum-body">
+<span class="sum-tag">✍️ مثال الكتاب (ص94)</span>
+<span class="sum-q">أطوال (سم) وأوزان (كغ) 6 أعضاء بفرقة رقص: الأطوال 160، 165، 170، 174، 178، 179، والأوزان 60، 68، 65، 70، 58، 57. <b>أيهما أكتر تشتتاً؟</b></span>
+<span class="sol-hint">اضغط لتشوف الحل خطوة خطوة ⬇</span></span></summary>
+<div class="sol">
+<div class="sol-step"><div class="sol-why"><span class="sol-n">①</span>الأوساط</div><div class="calc-lbl">الطول</div><div class="m calc">1,026 ÷ 6 = 171</div><div class="calc-lbl">الوزن</div><div class="m calc">378 ÷ 6 = 63</div></div>
+<div class="sol-arrow">⬇</div>
+<div class="sol-step"><div class="sol-why"><span class="sol-n">②</span>المعياري (عينة صغيرة)</div><div class="calc-lbl">الطول</div><div class="m calc">√(280 ÷ 5) = √56 = 7.48</div><div class="calc-lbl">الوزن</div><div class="m calc">√(148 ÷ 5) = √29.6 = 5.44</div></div>
+<div class="sol-arrow">⬇</div>
+<div class="sol-step"><div class="sol-why"><span class="sol-n">③</span>معامل الاختلاف</div><div class="calc-lbl">الطول</div><div class="m calc">7.48 ÷ 171 × 100 = 4.37%</div><div class="calc-lbl">الوزن</div><div class="m calc">5.44 ÷ 63 × 100 = 8.63%</div></div>
+<div class="sol-ans"><span class="sol-lbl">✅ الجواب</span><div class="calc-t">الوزن أكتر تشتتاً (8.63%)</div><div class="sol-ans-txt">والطول أكتر تجانساً. لاحظ: لو قارنّا المعياري المطلق (7.48 > 5.44) كنا غلطنا.</div></div>
+</div></details>
+<details class="accordion sol-v2">
+<summary><span class="sum-body">
+<span class="sum-tag">✍️ بنمط أسئلة الدورات</span>
+<span class="sum-q">متوسط وزن كيس قرمشني <b>171</b> غ بانحراف معياري <b>7.48</b> غ. <b>احسب معامل الاختلاف</b>.</span>
+<span class="sol-hint">اضغط لتشوف الحل خطوة خطوة ⬇</span></span></summary>
+<div class="sol">
+<div class="sol-step"><div class="sol-why"><span class="sol-n">①</span>القانون</div><div class="m calc">7.48 ÷ 171 × 100 = 4.37%</div></div>
+<div class="sol-ans"><span class="sol-lbl">✅ الجواب</span><div class="calc-t">4.37%</div></div>
+</div></details>
+<div class="example"><b>⚠️ فخ امتحان:</b> معامل الاختلاف = <b>S ÷ x̄</b> مو x̄ ÷ S، ومنضرب بـ100. وبالمقارنة: <b>الأقل</b> C.V هو <b>الأكتر تجانساً</b>.</div><div id="lab-disp"></div>
+</div>
+<div class="block" id="mega-block"><h2><span class="idx">🧩</span> مثال شامل — كل الفصل بمسألة وحدة</h2><div id="mega"></div></div>
+
+<div id="case-study-mount"></div>
+
+<div class="block" id="flash"><h2><span class="idx">🗂️</span> بطاقات فلاش — اضغط على البطاقة لتقلبها</h2><div id="activity-flash"></div></div>
+
+<div class="next-actions">
+  <a href="chapter-4-practice.html" class="btn btn-teal">🧠 تدريب حر (بلا قفل)</a>
+  <a href="chapter-4-exam.html" class="btn btn-primary">📝 امتحان الفصل (يفتح الفصل الخامس)</a>
+  <a href="../index.html" class="btn btn-ghost">رجوع لخارطة المقرر</a>
+</div>
+</div>
+
+<div class="wrap" style="margin-bottom:28px"><div id="comments"></div></div>
+
+<footer class="site-footer">
+  <img src="../assets/img/support-channel-logo.png" alt="Support Channel" class="footer-logo">
+  <div class="footer-brand">Support Channel</div>
+  <div class="footer-links">
+    <a href="https://t.me/karkinlysupportchannel" target="_blank" rel="noopener">📢 قناة التلغرام</a>
+    <a href="https://t.me/karkinlySupportGroup" target="_blank" rel="noopener">💬 غروب النقاش</a>
+    <a href="https://t.me/SVU_BSCM_BOT" target="_blank" rel="noopener">🎥 بوت المحاضرات المسجلة</a>
+  </div>
+  <div class="prepared-by">Prepared by: Bashar Karkinly</div>
+  <div class="copyright">كلن ع تلغرام 🔵 · جميع الحقوق محفوظة لقناة Support Channel</div>
+</footer>
+
+<script src="../../../assets/config.js"></script>
+<script src="../../../assets/auth.js"></script>
+<script src="../../../assets/shell.js"></script>
+<script>SCShell.init();</script>
+<script src="../../../assets/comments.js"></script>
+<script>SCComments.mount(document.getElementById("comments"),{course_id:"GMA402",chapter_id:"4",lazy:true});</script>
+<script>window.SITE_PREFIX = "../";</script>
+<script src="../assets/app.js?v=20261216a"></script>
+<script src="../assets/data/course-manifest.js?v=20261216a"></script>
+<script src="../assets/extras.js?v=20261216a"></script>
+<script src="../assets/data/ch4-flashcards.js?v=20261216a"></script>
+<script>
+
+renderDispLab("lab-disp", {title:"جرّب بإيدك: قارن تشتت خطين إنتاج", sets:[
+  {name:"الخط A", unit:"وزن الكيس بالغرام", data:[48, 52, 50, 47, 53]},
+  {name:"الخط B", unit:"وزن الكرتونة بالكيلو", data:[9.5, 10.5, 10, 9, 11]}]});
+renderCaseStudy("case-study-mount", {
+  title: "مين أكتر استقراراً؟",
+  scenario: "سعر كيس قرمشني بآخر 6 أشهر: متوسطه <b>2000</b> ليرة بانحراف معياري <b>100</b>. وسعر كرتونة الزيت يلي بيشتريها المعمل: متوسطه <b>200,000</b> ليرة بانحراف معياري <b>6,000</b>.",
+  question: "حسب الكتاب، أي سعر أكتر تشتتاً (أقل استقراراً)؟",
+  options: ["سعر الكيس، لأن معامل اختلافه 5% مقابل 3%", "سعر الزيت، لأن انحرافه المعياري أكبر", "متساويين لأنهن أسعار", "ما منقدر نقارن أبداً"],
+  answerIndex: 0,
+  explanation: "الأوساط متباعدة كتير، فمنقارن بـ<b>معامل الاختلاف</b>: الكيس 100 ÷ 2000 × 100 = 5%، والزيت 6000 ÷ 200000 × 100 = 3%. فسعر الكيس أكتر تشتتاً، مع إنو انحرافه المعياري المطلق أصغر."
+});
+renderMathProblem("mega", {
+  tag: "🧩 مثال شامل",
+  title: "رنيم بتقارن ثبات خطّين إنتاج",
+  scenario: "رنيم وزنت <b>5 أكياس</b> من الخط A (غرام): <b>48، 52، 50، 47، 53</b>. ومن الخط B وزنت 5 كراتين (كغ) وطلع معها: الوسط 10 كغ والانحراف المعياري 0.79 كغ.",
+  steps: [
+    {type:"num", q:"احسب <b>مدى</b> أوزان الخط A.", answer:6, hint:"Max − Min", explain:"53 − 47 ← 6", result:{label:"R", value:"6"}},
+    {type:"num", q:"احسب <b>الوسط الحسابي</b> للخط A.", answer:50, hint:"المجموع ÷ 5", explain:"250 ÷ 5 ← 50", result:{label:"x̄", value:"50"}},
+    {type:"num", q:"احسب <b>مجموع مربعات الانحرافات</b> Σ(x − x̄)².", answer:26, hint:"الانحرافات: −2، 2، 0، −3، 3", explain:"4 + 4 + 0 + 9 + 9 ← 26", result:{label:"Σ(x − x̄)²", value:"26"}},
+    {type:"num", q:"احسب <b>التباين</b> S² (انتبه لحجم العينة).", answer:6.5, hint:"n = 5 &lt; 30 ← منقسم على n − 1", explain:"26 ÷ 4 ← 6.5", result:{label:"S²", value:"6.5"}},
+    {type:"num", q:"احسب <b>الانحراف المعياري</b> (لأقرب رقمين عشريين).", answer:2.55, tol:0.01, hint:"جذر التباين", explain:"√6.5 ← 2.55", result:{label:"S", value:"2.55"}},
+    {type:"num", q:"احسب <b>معامل الاختلاف</b> للخط A (٪، لأقرب رقم عشري).", answer:5.1, tol:0.06, hint:"S ÷ x̄ × 100", explain:"2.55 ÷ 50 × 100 ← 5.1%", result:{label:"C.V(A)", value:"5.1%"}},
+    {type:"mcq", q:"معامل اختلاف الخط B = 0.79 ÷ 10 × 100 = 7.9%. أي خط أكتر تجانساً؟", options:["الخط A","الخط B","متساويين"], answer:0,
+     hint:"الأقل معامل اختلاف = الأكتر تجانساً.", explain:"5.1% &lt; 7.9% ← الخط <b>A</b> أكتر تجانساً، والوحدات مختلفة فما منقارن 2.55 مع 0.79.", result:{label:"الأكتر تجانساً", value:"A"}}
+  ]
+});
+
+renderFlashcards("activity-flash", CH4_FLASHCARDS);
+</script>
+<script src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js" integrity="sha384-7zkQWkzuo3B5mTepMUcHkMB5jZaolc2xDwL6VFqjFALcbeS9Ggm/Yr2r3Dy4lfFg" crossorigin="anonymous"></script>
+<script src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js" integrity="sha384-43gviWU0YVjaDtb/GhzOouOXtZMP/7XUzwPTstBeZFe/+rCMvRwr4yROQP43s0Xk" crossorigin="anonymous"></script>
+<script src="../assets/math.js?v=20261216a"></script>
+</body>
+</html>

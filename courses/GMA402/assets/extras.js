@@ -412,3 +412,116 @@ function renderFreqLab(containerId, cfg){
     mode = b.dataset.g; root.querySelectorAll(".fl-tabs button").forEach(x => x.classList.toggle("on", x === b)); run(); }));
   run();
 }
+
+/* ---------- مختبر مقاييس النزعة لجدول فئات: الوسط + الوسيط + المنوال + الربيعيات + شكل التوزيع ----------
+   cfg = { title, start, width, f:[...], unit } */
+function xSkew(mean, med, mode){
+  const e = Math.max(Math.abs(mean), 1) * 0.005;
+  if(Math.abs(mean - med) < e && Math.abs(med - mode) < e) return "الوسط = الوسيط = المنوال ← التوزيع <b>طبيعي (متناظر)</b>";
+  if(mean > med && med > mode) return "المنوال &lt; الوسيط &lt; الوسط ← <b>ملتوي نحو اليمين</b>";
+  if(mean < med && med < mode) return "الوسط &lt; الوسيط &lt; المنوال ← <b>ملتوي نحو اليسار</b>";
+  return "الترتيب مو واضح، فما منحكم على الشكل من هالمقاييس.";
+}
+function renderGroupedLab(containerId, cfg){
+  const root = document.getElementById(containerId);
+  const k = cfg.f.length, C = cfg.width, s0 = cfg.start, fx = v => xFmt(xR(v, 3));
+  const lim = i => `${fx(s0 + i * C)} – ${fx(s0 + (i + 1) * C)}`;
+  root.innerHTML = `
+  <div class="lab">
+    <div class="lab-head"><span class="lab-tag">🧪 مختبر المقاييس</span><b>${cfg.title}</b></div>
+    <div class="lab-note">غيّر التكرارات وشوف كيف بيتغيّر الوسط والوسيط والمنوال وشكل التوزيع:</div>
+    <div class="lab-row">${cfg.f.map((v, i) => `<label><bdi dir="ltr">${lim(i)}</bdi> <input type="number" min="0" value="${v}" data-i="${i}"></label>`).join("")}</div>
+    <div class="lab-tabs gl-tabs"><button class="on" data-t="mean">الوسط الحسابي</button><button data-t="med">الوسيط والربيعيات</button><button data-t="mode">المنوال</button><button data-t="shape">شكل التوزيع</button></div>
+    <div class="lab-out" data-o="o"></div>
+  </div>`;
+  let tab = "mean";
+  root.querySelectorAll(".gl-tabs button").forEach(b => b.addEventListener("click", () => {
+    tab = b.dataset.t; root.querySelectorAll(".gl-tabs button").forEach(x => x.classList.toggle("on", x === b)); run(); }));
+  function posCalc(name, loc, f, cf){
+    const i = cf.findIndex(c => c >= loc - 1e-9), before = i ? cf[i - 1] : 0, L = s0 + i * C;
+    const v = L + (loc - before) / f[i] * C;
+    return { i, v, html: `<div class="calc-lbl">${name}: الموقع ${fx(loc)} ← أول متجمع صاعد ≥ ${fx(loc)} هو ${cf[i]} ← الفئة <bdi dir="ltr">${lim(i)}</bdi></div>
+      <div class="m calc">${fx(L)} + (${fx(loc)} − ${before}) ÷ ${f[i]} × ${fx(C)} = ${fx(v)}</div>` };
+  }
+  function run(){
+    const f = cfg.f.map((_, i) => Math.max(0, Math.round(+root.querySelector(`[data-i="${i}"]`).value || 0)));
+    const N = f.reduce((a, b) => a + b, 0), o = root.querySelector('[data-o="o"]');
+    if(!N){ o.innerHTML = "⚠️ لازم يكون في تكرار."; return; }
+    const x = f.map((_, i) => s0 + (i + .5) * C), sfx = f.reduce((a, v, i) => a + v * x[i], 0), mean = sfx / N;
+    const cf = []; f.reduce((a, v, i) => (cf[i] = a + v), 0);
+    if(f.some(v => v === 0) && cf.some((c, i) => c === N / 2 && i < k - 1 && f[i + 1] === 0)){ /* edge, fine */ }
+    const med = posCalc("الوسيط", N / 2, f, cf), q1 = posCalc("الربيع الأول Q1", N / 4, f, cf), q3 = posCalc("الربيع الثالث Q3", 3 * N / 4, f, cf);
+    const m = f.indexOf(Math.max(...f)), d1 = f[m] - (m ? f[m - 1] : 0), d2 = f[m] - (m < k - 1 ? f[m + 1] : 0), Lm = s0 + m * C;
+    const mode = d1 + d2 ? Lm + d1 / (d1 + d2) * C : Lm + C / 2;
+    let h = "";
+    if(tab === "mean"){
+      h = `<div class="tbl-wrap"><table class="cmp lab-t"><tr><th>الفئة</th><th>المركز x</th><th>f</th><th>f × x</th></tr>${f.map((v, i) => `<tr><td><bdi dir="ltr">${lim(i)}</bdi></td><td class="ltr">${fx(x[i])}</td><td class="ltr">${v}</td><td class="ltr">${fx(v * x[i])}</td></tr>`).join("")}<tr class="tot"><td>المجموع</td><td></td><td class="ltr">${N}</td><td class="ltr">${fx(sfx)}</td></tr></table></div>
+        <div class="calc-lbl">الوسط = <bdi dir="ltr">Σfx ÷ Σf</bdi></div><div class="m calc">${fx(sfx)} ÷ ${N} = ${fx(mean)}</div>`;
+    } else if(tab === "med"){
+      h = `<div class="lab-list">المتجمع الصاعد: <b><bdi dir="ltr">${cf.join(" , ")}</bdi></b></div>` + med.html + q1.html + q3.html +
+        `<div class="lab-note">القانون: L + (الموقع − المتجمع الصاعد قبل الفئة) ÷ تكرار الفئة × طولها · مواقع: الوسيط Σf ÷ 2، Q1 = Σf ÷ 4، Q3 = 3Σf ÷ 4.</div>`;
+    } else if(tab === "mode"){
+      h = `<div class="calc-lbl">الفئة المنوالية = الفئة صاحبة أكبر تكرار (${f[m]}) ← <bdi dir="ltr">${lim(m)}</bdi></div>
+        <div class="m calc">Δ1 = ${f[m]} − ${m ? f[m - 1] : 0} = ${d1}</div><div class="m calc">Δ2 = ${f[m]} − ${m < k - 1 ? f[m + 1] : 0} = ${d2}</div>
+        <div class="calc-lbl">المنوال = <bdi dir="ltr">L + Δ1 ÷ (Δ1 + Δ2) × C</bdi></div><div class="m calc">${fx(Lm)} + ${d1} ÷ ${d1 + d2} × ${fx(C)} = ${fx(mode)}</div>`;
+    } else {
+      h = `<div class="m calc">x̄ = ${fx(mean)} · Med = ${fx(med.v)} · Mod = ${fx(mode)}</div><div class="lab-list">${xSkew(mean, med.v, mode)}</div>
+        <div class="lab-note">إذا الوسط أكبر من الوسيط والمنوال، يعني القيم الكبيرة سحبته لليمين (ذيل يمين). وبالعكس.</div>`;
+    }
+    o.innerHTML = h;
+  }
+  root.querySelectorAll("input").forEach(i => i.addEventListener("input", run));
+  run();
+}
+
+/* ---------- مختبر المفردات (بيانات غير مبوبة): الوسط والوسيط والمنوال والربيعيات والهندسي والتوافقي + الصندوق ----------
+   cfg = { title, data:[...] } */
+function renderRawLab(containerId, cfg){
+  const root = document.getElementById(containerId);
+  root.innerHTML = `
+  <div class="lab">
+    <div class="lab-head"><span class="lab-tag">🧪 مختبر المفردات</span><b>${cfg.title}</b></div>
+    <label class="fl-data">القيم (افصل بينها بمسافة) — عدّلها وجرّب:<textarea rows="2" data-k="d">${cfg.data.join(" ")}</textarea></label>
+    <div class="lab-out" data-o="o"></div>
+    <div class="ch-box wide" data-o="g"></div>
+  </div>`;
+  const fx = v => xFmt(xR(v, 3));
+  function at(d, loc){ // book rule: non-integer position -> mean of the two neighbours
+    if(Math.abs(loc - Math.round(loc)) < 1e-9) return { v: d[Math.round(loc) - 1], t: `x${Math.round(loc)}` };
+    const a = Math.floor(loc), b = Math.ceil(loc); return { v: (d[a - 1] + d[b - 1]) / 2, t: `(${fx(d[a - 1])} + ${fx(d[b - 1])}) ÷ 2` };
+  }
+  function run(){
+    const d = root.querySelector('[data-k="d"]').value.replace(/[٠-٩]/g, c => "٠١٢٣٤٥٦٧٨٩".indexOf(c)).replace(/[،,]/g, " ").split(/\s+/).filter(Boolean).map(Number).filter(v => !isNaN(v)).sort((a, b) => a - b);
+    const n = d.length, o = root.querySelector('[data-o="o"]'), g = root.querySelector('[data-o="g"]');
+    if(n < 3){ o.innerHTML = "⚠️ حط 3 قيم على الأقل."; g.innerHTML = ""; return; }
+    const S = d.reduce((a, b) => a + b, 0), mean = S / n;
+    const cnt = {}; d.forEach(v => cnt[v] = (cnt[v] || 0) + 1); const mx = Math.max(...Object.values(cnt));
+    const modes = mx > 1 ? Object.keys(cnt).filter(k => cnt[k] === mx).map(Number) : [];
+    const lm = (n + 1) / 2, med = at(d, lm), lq1 = (n + 1) / 4, q1 = at(d, lq1), lq3 = 3 * (n + 1) / 4, q3 = at(d, lq3);
+    const pos = d.every(v => v > 0);
+    const lg = pos ? d.reduce((a, v) => a + Math.log10(v), 0) / n : NaN, G = Math.pow(10, lg), H = pos ? n / d.reduce((a, v) => a + 1 / v, 0) : NaN;
+    o.innerHTML = `<div class="lab-list">مرتّبة (n = ${n}): <b><bdi dir="ltr">${d.map(fx).join("  ")}</bdi></b></div>
+      <div class="calc-lbl">① الوسط الحسابي = مجموع القيم ÷ عددها</div><div class="m calc">${fx(S)} ÷ ${n} = ${fx(mean)}</div>
+      <div class="calc-lbl">② الوسيط: موقعه <bdi dir="ltr">(n + 1) ÷ 2 = ${fx(lm)}</bdi> ← <bdi dir="ltr">${med.t}</bdi></div><div class="m calc">Med = ${fx(med.v)}</div>
+      <div class="calc-lbl">③ المنوال (الأكتر تكراراً)</div><div class="m calc">${modes.length ? "Mod = " + modes.map(fx).join(" , ") + (modes.length > 1 ? "  (أكتر من منوال)" : "") : "ما في منوال (ما في قيمة متكررة)"}</div>
+      <div class="calc-lbl">④ الربيع الأول: موقعه <bdi dir="ltr">(n + 1) ÷ 4 = ${fx(lq1)}</bdi> ← <bdi dir="ltr">${q1.t}</bdi></div><div class="m calc">Q1 = ${fx(q1.v)}</div>
+      <div class="calc-lbl">⑤ الربيع الثالث: موقعه <bdi dir="ltr">3(n + 1) ÷ 4 = ${fx(lq3)}</bdi> ← <bdi dir="ltr">${q3.t}</bdi></div><div class="m calc">Q3 = ${fx(q3.v)}</div>
+      ${pos ? `<div class="calc-lbl">⑥ الوسط الهندسي: <bdi dir="ltr">log G = Σlog x ÷ n</bdi></div><div class="m calc">log G = ${xR(lg, 4)} ← G = ${fx(G)}</div>
+      <div class="calc-lbl">⑦ الوسط التوافقي: <bdi dir="ltr">H = n ÷ Σ(1/x)</bdi></div><div class="m calc">H = ${n} ÷ ${xR(n / H, 4)} = ${fx(H)}</div>
+      <div class="lab-note">لاحظ دايماً: <bdi dir="ltr">H ≤ G ≤ x̄</bdi></div>` : `<div class="lab-note">⚠️ الهندسي والتوافقي ما بينحسبوا إذا في قيمة صفر أو سالبة.</div>`}`;
+    const W = 560, lo = d[0], hi = d[n - 1], X = v => 30 + (hi === lo ? 250 : (v - lo) / (hi - lo) * 500);
+    let s = `<svg viewBox="0 0 ${W} 120" class="ch-svg" role="img" aria-label="الصندوق والأذرع">
+      <line x1="${X(lo)}" y1="50" x2="${X(q1.v)}" y2="50" stroke="#334155" stroke-width="2"/><line x1="${X(q3.v)}" y1="50" x2="${X(hi)}" y2="50" stroke="#334155" stroke-width="2"/>
+      <rect x="${X(q1.v)}" y="25" width="${Math.max(1, X(q3.v) - X(q1.v))}" height="50" fill="#CCFBF1" stroke="#0E7490" stroke-width="2"/>
+      <line x1="${X(med.v)}" y1="25" x2="${X(med.v)}" y2="75" stroke="#DC2626" stroke-width="3"/>
+      ${[lo, hi].map(v => `<line x1="${X(v)}" y1="38" x2="${X(v)}" y2="62" stroke="#334155" stroke-width="2"/>`).join("")}
+      ${[["Min", lo], ["Q1", q1.v], ["Med", med.v], ["Q3", q3.v], ["Max", hi]].map(([t, v], i) => `<text x="${X(v)}" y="${i % 2 ? 105 : 15}" text-anchor="middle" font-size="13" font-weight="700" fill="${t === "Med" ? "#DC2626" : "#334155"}">${t} ${fx(v)}</text>`).join("")}</svg>`;
+    const left = med.v - q1.v, right = q3.v - med.v, wl = q1.v - lo, wr = hi - q3.v;
+    const verdict = Math.abs(left - right) < 1e-9 && Math.abs(wl - wr) < 1e-9 ? "الصندوق بالنص وخط الوسيط بنص الصندوق ← <b>طبيعي</b>"
+      : (wr > wl && right >= left) ? "الذراع الطويل لليمين وخط الوسيط أقرب لـQ1 ← <b>ملتوي نحو اليمين</b>"
+      : (wl > wr && left >= right) ? "الذراع الطويل لليسار وخط الوسيط أقرب لـQ3 ← <b>ملتوي نحو اليسار</b>" : "الشكل مو واضح تماماً.";
+    g.innerHTML = `<div class="ch-cap">📦 الصندوق والأذرع (Box and Whisker)</div>${s}<div class="lab-note">${verdict}</div>`;
+  }
+  root.querySelector("textarea").addEventListener("input", run);
+  run();
+}

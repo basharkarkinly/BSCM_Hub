@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>الفصل الثالث · الجزء 3-2 من 2 — الربيعيات والمئينيات والوسط الهندسي والتوافقي | GMA402</title>
+<!-- og -->
+<meta name="description" content="شرح مبسّط، تدريب وامتحانات تفاعلية لمقرر GMA402 — مجاناً على Support Channel.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Support Channel">
+<meta property="og:title" content="الفصل الثالث · الجزء 3-2 من 2 — الربيعيات والمئينيات والوسط الهندسي والتوافقي | GMA402">
+<meta property="og:description" content="شرح مبسّط، تدريب وامتحانات تفاعلية لمقرر GMA402 — مجاناً على Support Channel.">
+<meta property="og:url" content="https://basharkarkinly.github.io/BSCM_Hub/courses/GMA402/chapters/chapter-3-part-2.html">
+<meta property="og:image" content="https://basharkarkinly.github.io/BSCM_Hub/assets/img/og-cover.jpg?v=2">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="ar_AR">
+<meta name="twitter:card" content="summary_large_image">
+<!-- /og -->
+<link rel="icon" type="image/png" sizes="192x192" href="../../../assets/img/favicon.png">
+<link rel="apple-touch-icon" href="../../../assets/img/favicon.png">
+<style>.guard{visibility:hidden}</style>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" integrity="sha384-nB0miv6/jRmo5UMMR1wu3Gz6NLsoTkbqJghGIsx//Rlm+ZU03BU6SQNC66uf4l5+" crossorigin="anonymous">
+<link rel="stylesheet" href="../assets/style.css?v=20261216a">
+<link rel="stylesheet" href="../assets/extras.css?v=20261216a">
+</head>
+<body class="guard">
+<div class="topbar">
+  <div class="brand"><a href="../../../index.html" title="الصفحة الرئيسية" style="display:flex;"><img src="../assets/img/support-channel-logo.png" alt="Support Channel" class="brand-logo"></a><a href="../index.html" style="text-decoration:none;">GMA402 — الإحصاء والاحتمالات</a></div>
+  <nav><a href="chapter-3-lesson.html">فهرس الفصل</a><a href="../index.html">خارطة المقرر</a></nav>
+</div>
+<div class="lesson-header">
+  <div class="wrap">
+    <div class="eyebrow">الفصل الثالث · الجزء 3-2 من 2</div>
+    <h1>الربيعيات والمئينيات والوسط الهندسي والتوافقي</h1>
+    <p>مقاييس الموضع بتكمّل فكرة الوسيط، وبعدين وسطين خاصين لحالات معيّنة، وبالآخر كيف منعرف شكل التوزيع.</p>
+  </div>
+</div>
+
+<div class="wrap content">
+<div class="part-crumbs">أجزاء الفصل: <a href="chapter-3-part-1.html">3-1</a> · <b>3-2</b></div>
+<div class="block" id="quart">
+<h2><span class="idx">1</span> الربيعيات Quartiles</h2>
+<div class="simple"><span class="simple-tag">💬 الفكرة ببساطة</span>متل الوسيط يلي بيقسم الترتيب نصّين، <b>الربيعيات</b> بتقسمه لأرباع: <b>الربيع الأول Q1</b> (الأدنى) قبله <b>25%</b> وبعده 75%، و<b>الربيع الثالث Q3</b> (الأعلى) قبله <b>75%</b> وبعده 25%. و<b>الربيع الثاني هو نفسه الوسيط</b>.</div><h3 id="quart-raw">الربيعيات لمفردات</h3><div class="rule-box"><div class="rule-l">📐 \(Loc(Q_1) = \dfrac{n+1}{4}\)</div><div class="rule-l">📐 \(Loc(Q_3) = \dfrac{3(n+1)}{4}\)</div></div><p>وإذا الموقع <b>مو عدد صحيح</b>، الربيع = <b>وسط المفردتين</b> بالموقعين الصحيحين قبله وبعده (حسب الكتاب).</p><details class="accordion sol-v2">
+<summary><span class="sum-body">
+<span class="sum-tag">✍️ مثال الكتاب (ص60)</span>
+<span class="sum-q">أوزان 11 طفل (كغ): 12، 13، 15، 16، 16، 17، 17.70، 18، 18.50، 19، 20. <b>أوجد الربيع الأول والثالث</b>.</span>
+<span class="sol-hint">اضغط لتشوف الحل خطوة خطوة ⬇</span></span></summary>
+<div class="sol">
+<div class="sol-step"><div class="sol-why"><span class="sol-n">①</span>مرتّبة. موقع Q1</div><div class="m calc">(11 + 1) ÷ 4 = 3</div></div>
+<div class="sol-arrow">⬇</div>
+<div class="sol-step"><div class="sol-why"><span class="sol-n">②</span>المفردة التالتة</div><div class="m calc">Q1 = 15</div></div>
+<div class="sol-arrow">⬇</div>
+<div class="sol-step"><div class="sol-why"><span class="sol-n">③</span>موقع Q3</div><div class="m calc">3 × (11 + 1) ÷ 4 = 9</div></div>
+<div class="sol-arrow">⬇</div>
+<div class="sol-step"><div class="sol-why"><span class="sol-n">④</span>المفردة التاسعة</div><div class="m calc">Q3 = 18.5</div></div>
+<div class="sol-ans"><span class="sol-lbl">✅ الجواب</span><div class="calc-t">Q1 = 15 كغ ، Q3 = 18.5 كغ</div></div>
+</div></details>
+<h3 id="quart-grouped">الربيعيات لجدول فئات</h3><div class="rule-box"><div class="rule-l">📐 \(Q_1 = L_{Q_1} + \dfrac{\frac{\sum f}{4} - CF}{f_{Q_1}} \times C\)</div><div class="rule-l">📐 \(Q_3 = L_{Q_3} + \dfrac{\frac{3\sum f}{4} - CF}{f_{Q_3}} \times C\)</div></div><p>نفس قانون الوسيط بس الموقع <b>Σf ÷ 4</b> لـQ1 و<b>3Σf ÷ 4</b> لـQ3، وفئة الربيع = أول فئة متجمعها الصاعد ≥ الموقع.</p><details class="accordion sol-v2">
+<summary><span class="sum-body">
+<span class="sum-tag">✍️ مثال الكتاب (ص62)</span>
+<span class="sum-q">درجات 120 طالب بالإحصاء: (0 – 20): 15، (20 – 40): 20، (40 – 60): 30، (60 – 80): 40، (80 – 100): 15. <b>احسب الربيع الأدنى والأعلى</b>.</span>
+<span class="sol-hint">اضغط لتشوف الحل خطوة خطوة ⬇</span></span></summary>
+<div class="sol">
+<div class="sol-step"><div class="sol-why"><span class="sol-n">①</span>المتجمع الصاعد</div><div class="m calc">15 ⁨،⁩ 35 ⁨،⁩ 65 ⁨،⁩ 105 ⁨،⁩ 120</div></div>
+<div class="sol-arrow">⬇</div>
+<div class="sol-step"><div class="sol-why"><span class="sol-n">②</span>موقع Q1 وفئته</div><div class="m calc">120 ÷ 4 = 30</div><div class="m calc">⁨أول متجمع⁩ ≥ 30 ⁨هو⁩ 35 ← ⁨الفئة⁩ 20 – 40</div></div>
+<div class="sol-arrow">⬇</div>
+<div class="sol-step"><div class="sol-why"><span class="sol-n">③</span>Q1: L = 20، CF = 15، f = 20، C = 20</div><div class="m calc">20 + (30 − 15) ÷ 20 × 20 = 35</div></div>
+<div class="sol-arrow">⬇</div>
+<div class="sol-step"><div class="sol-why"><span class="sol-n">④</span>موقع Q3 وفئته</div><div class="m calc">3 × 120 ÷ 4 = 90</div><div class="m calc">⁨أول متجمع⁩ ≥ 90 ⁨هو⁩ 105 ← ⁨الفئة⁩ 60 – 80</div></div>
+<div class="sol-arrow">⬇</div>
+<div class="sol-step"><div class="sol-why"><span class="sol-n">⑤</span>Q3: L = 60، CF = 65، f = 40، C = 20</div><div class="m calc">60 + (90 − 65) ÷ 40 × 20 = 72.5</div></div>
+<div class="sol-ans"><span class="sol-lbl">✅ الجواب</span><div class="calc-t">Q1 = 35 ، Q3 = 72.5</div><div class="sol-ans-txt">يعني 25% من الطلاب درجاتهن 35 أو أقل، و25% درجاتهن 72.5 أو أكتر.</div></div>
+</div></details>
+<details class="accordion sol-v2">
+<summary><span class="sum-body">
+<span class="sum-tag">✍️ بنمط أسئلة الدورات</span>
+<span class="sum-q">أجور 100 عامل (ألف): (0 – 2): 10، (2 – 4): 25، (4 – 6): 30، (6 – 8): 25، (8 – 10): 10. <b>أوجد الربيع الأول</b>.</span>
+<span class="sol-hint">اضغط لتشوف الحل خطوة خطوة ⬇</span></span></summary>
+<div class="sol">
+<div class="sol-step"><div class="sol-why"><span class="sol-n">①</span>المتجمع الصاعد</div><div class="m calc">10 ⁨،⁩ 35 ⁨،⁩ 65 ⁨،⁩ 90 ⁨،⁩ 100</div></div>
+<div class="sol-arrow">⬇</div>
+<div class="sol-step"><div class="sol-why"><span class="sol-n">②</span>الموقع</div><div class="m calc">100 ÷ 4 = 25</div></div>
+<div class="sol-arrow">⬇</div>
+<div class="sol-step"><div class="sol-why"><span class="sol-n">③</span>أول متجمع ≥ 25 هو 35 ← الفئة</div><div class="m calc">2 – 4</div></div>
+<div class="sol-arrow">⬇</div>
+<div class="sol-step"><div class="sol-why"><span class="sol-n">④</span>L = 2، CF = 10، f = 25، C = 2</div><div class="m calc">2 + (25 − 10) ÷ 25 × 2 = 3.2</div></div>
+<div class="sol-ans"><span class="sol-lbl">✅ الجواب</span><div class="calc-t">3.2 ألف</div></div>
+</div></details>
+<div class="example"><b>⚠️ فخ امتحان:</b> CF هو المتجمع الصاعد للفئة <b>السابقة</b> لفئة الربيع. ولـQ3 الموقع <b>3Σf ÷ 4</b> مو 3 × Σf.</div>
+</div>
+<div class="block" id="pct">
+<h2><span class="idx">2</span> المئينيات Percentiles</h2>
+<div class="simple"><span class="simple-tag">💬 الفكرة ببساطة</span>المئينيات بتقسم الترتيب لـ<b>100 قسم</b>: المئيني <b>i</b> قبله <b>i%</b> من البيانات. يعني <b>P50 = الوسيط</b>، و<b>P25 = Q1</b>، و<b>P75 = Q3</b>.</div><div class="rule-box"><div class="rule-l">📐 مفردات: \(Loc(P_i) = \dfrac{i(n+1)}{100}\)</div><div class="rule-l">📐 جدول: \(Loc(P_i) = \dfrac{i \sum f}{100}\)</div><div class="rule-l">📐 \(P_i = L + \dfrac{Loc - CF}{f} \times C\)</div></div><details class="accordion sol-v2">
+<summary><span class="sum-body">
+<span class="sum-tag">✍️ مثال الكتاب (ص63)</span>
+<span class="sum-q">درجات 200 طالب بمعهد لغات: (0 – 2): 20، (2 – 4): 30، (4 – 6): 50، (6 – 8): 70، (8 – 10): 30. <b>احسب المئيني الثلاثين، والدرجة يلي فوقها 10% من الطلاب</b>.</span>
+<span class="sol-hint">اضغط لتشوف الحل خطوة خطوة ⬇</span></span></summary>
+<div class="sol">
+<div class="sol-step"><div class="sol-why"><span class="sol-n">①</span>المتجمع الصاعد</div><div class="m calc">20 ⁨،⁩ 50 ⁨،⁩ 100 ⁨،⁩ 170 ⁨،⁩ 200</div></div>
+<div class="sol-arrow">⬇</div>
+<div class="sol-step"><div class="sol-why"><span class="sol-n">②</span>P30: الموقع والفئة</div><div class="m calc">30 × 200 ÷ 100 = 60</div><div class="m calc">⁨أول متجمع⁩ ≥ 60 ⁨هو⁩ 100 ← ⁨الفئة⁩ 4 – 6</div></div>
+<div class="sol-arrow">⬇</div>
+<div class="sol-step"><div class="sol-why"><span class="sol-n">③</span>P30</div><div class="m calc">4 + (60 − 50) ÷ 50 × 2 = 4.4</div></div>
+<div class="sol-arrow">⬇</div>
+<div class="sol-step"><div class="sol-why"><span class="sol-n">④</span>«فوقها 10%» يعني تحتها 90% ← P90</div><div class="m calc">90 × 200 ÷ 100 = 180</div><div class="m calc">⁨الفئة⁩ 8 – 10</div></div>
+<div class="sol-arrow">⬇</div>
+<div class="sol-step"><div class="sol-why"><span class="sol-n">⑤</span>P90</div><div class="m calc">8 + (180 − 170) ÷ 30 × 2 = 8.667</div></div>
+<div class="sol-ans"><span class="sol-lbl">✅ الجواب</span><div class="calc-t">P30 = 4.4 ، P90 = 8.667</div><div class="sol-ans-txt">وبنفس الطريقة: دورة لـ20% الأقل درجات ← P20 = 3.333، يعني يلي جابوا 3.333 وأقل.</div></div>
+</div></details>
+<div class="example"><b>⚠️ فخ امتحان:</b> «الدرجة يلي <b>فوقها</b> 10%» = <b>P90</b> مو P10، لأن تحتها 90%.</div>
+</div>
+<div class="block" id="geo">
+<h2><span class="idx">3</span> الوسط الهندسي Geometric Mean</h2>
+<div class="simple"><span class="simple-tag">💬 الفكرة ببساطة</span>الوسط الهندسي = <b>الجذر النوني لجداء القيم</b>. منستعمله <b>لما يكون لناتج الجداء معنى</b>: متل معدلات النمو والفائدة والأرقام القياسية.</div><div class="rule-box"><div class="rule-l">📐 \(G = \sqrt[n]{x_1 \times x_2 \times \dots \times x_n}\)</div><div class="rule-l">📐 \(\log G = \dfrac{\sum \log x_i}{n}\)</div></div><details class="accordion sol-v2">
+<summary><span class="sum-body">
+<span class="sum-tag">✍️ مثال الكتاب (ص65)</span>
+<span class="sum-q"><b>احسب الوسط الهندسي</b> للقيم 25، 40، 1000.</span>
+<span class="sol-hint">اضغط لتشوف الحل خطوة خطوة ⬇</span></span></summary>
+<div class="sol">
+<div class="sol-step"><div class="sol-why"><span class="sol-n">①</span>الجداء</div><div class="m calc">25 × 40 × 1000 = 1,000,000</div></div>
+<div class="sol-arrow">⬇</div>
+<div class="sol-step"><div class="sol-why"><span class="sol-n">②</span>الجذر التكعيبي</div><div class="m calc">∛1,000,000 = 100</div></div>
+<div class="sol-arrow">⬇</div>
+<div class="sol-step"><div class="sol-why"><span class="sol-n">③</span>أو باللوغاريتم</div><div class="m calc">log 25 + log 40 + log 1000 = 1.398 + 1.602 + 3 = 6</div><div class="m calc">log G = 6 ÷ 3 = 2</div><div class="m calc">G = 10² = 100</div></div>
+<div class="sol-ans"><span class="sol-lbl">✅ الجواب</span><div class="calc-t">G = 100</div><div class="sol-ans-txt">بينما الوسط الحسابي 355. والهندسي هون رقم مجرّد بلا معنى (جداء أجور ما إلو معنى).</div></div>
+</div></details>
+<p>مثال الكتاب: حوض أبعاده 2، 4، 1 م (حجمه 8 م³). بدنا مكعب بنفس الحجم: الضلع = الوسط <b>الهندسي</b> ∛8 = 2 م، أما الحسابي 2.333 بيعطي حجم 12.7 م³ مو 8.</p><h3 id="geo-growth">متوسط معدل النمو</h3><p>إنتاج معمل (طن) 2012–2016: 60، 120، 90، 90، 135. معدلات النمو السنوية: 100%، −25%، 0%، 50%. النمو بيمشي متل <b>الفائدة المركبة</b> (جداء أقواس)، فالمتوسط المناسب هو <b>الهندسي</b>:</p><div class="rule-box"><div class="rule-l">📐 \(1 + r = \sqrt[n]{(1+r_1)(1+r_2)\cdots(1+r_n)}\)</div><div class="rule-l">📐 \(r = \sqrt[n]{\dfrac{y_n}{y_0}} - 1\)</div></div><details class="accordion sol-v2">
+<summary><span class="sum-body">
+<span class="sum-tag">✍️ مثال الكتاب (ص67)</span>
+<span class="sum-q">الإنتاج بلّش <b>60</b> طن (2012) وصار <b>135</b> طن (2016)، يعني 4 سنين نمو. <b>احسب متوسط معدل النمو السنوي</b>.</span>
+<span class="sol-hint">اضغط لتشوف الحل خطوة خطوة ⬇</span></span></summary>
+<div class="sol">
+<div class="sol-step"><div class="sol-why"><span class="sol-n">①</span>نسبة النمو الكلية</div><div class="m calc">135 ÷ 60 = 2.25</div></div>
+<div class="sol-arrow">⬇</div>
+<div class="sol-step"><div class="sol-why"><span class="sol-n">②</span>الجذر الرابع</div><div class="m calc">⁴√2.25 = 1.2247</div></div>
+<div class="sol-arrow">⬇</div>
+<div class="sol-step"><div class="sol-why"><span class="sol-n">③</span>منطرح 1</div><div class="m calc">1.2247 − 1 = 0.2247</div></div>
+<div class="sol-ans"><span class="sol-lbl">✅ الجواب</span><div class="calc-t">22.47% بالسنة</div><div class="sol-ans-txt">تأكيد: <bdi dir=ltr>60 × 1.2247⁴ ≈ 135</bdi> ✔ (والحسابي للمعدلات (100 − 25 + 0 + 50) ÷ 4 = 31.25% غلط).</div></div>
+</div></details>
+<p id="geo-index">ومتل هيك <b>متوسط معدل الفائدة</b> إذا تغيّرت الفائدة من سنة لسنة، و<b>الرقم القياسي للأسعار</b>: سلعتين A (من 10 لـ5) وB (من 5 لـ10)، المدفوع ما تغيّر (15)، فالأسعار ثابتة. الحسابي للنسب (50% و200%) بيعطي 125% (غلط)، والهندسي ✓(50 × 200) = 100% (صح).</p><h3 id="geo-grouped">الهندسي لجدول</h3><div class="rule-box"><div class="rule-l">📐 \(\log G = \dfrac{\sum f_i \log x_i}{\sum f_i}\)</div></div><details class="accordion sol-v2">
+<summary><span class="sum-body">
+<span class="sum-tag">✍️ مثال الكتاب (ص70)</span>
+<span class="sum-q"><div class="tbl-wrap"><table class="memo"><tr class="h"><td>الفئة</td><td>f</td><td>المركز x</td></tr><tr><td><bdi dir=ltr>0 – 2</bdi></td><td class="n">10</td><td class="n">1</td></tr><tr><td><bdi dir=ltr>2 – 4</bdi></td><td class="n">20</td><td class="n">3</td></tr><tr><td><bdi dir=ltr>4 – 6</bdi></td><td class="n">30</td><td class="n">5</td></tr><tr><td><bdi dir=ltr>6 – 8</bdi></td><td class="n">35</td><td class="n">7</td></tr><tr><td><bdi dir=ltr>8 – 10</bdi></td><td class="n">5</td><td class="n">9</td></tr><tr class="t"><td>المجموع</td><td class="n">100</td><td></td></tr></table></div><b>احسب الوسط الهندسي</b>.</span>
+<span class="sol-hint">اضغط لتشوف الحل خطوة خطوة ⬇</span></span></summary>
+<div class="sol">
+<div class="sol-step"><div class="sol-why"><span class="sol-n">①</span>نضرب تكرار كل فئة بلوغاريتم مركزها ونجمع</div><div class="m calc">Σ f log x = 64.86</div></div>
+<div class="sol-arrow">⬇</div>
+<div class="sol-step"><div class="sol-why"><span class="sol-n">②</span>log G</div><div class="m calc">64.86 ÷ 100 = 0.6486</div></div>
+<div class="sol-arrow">⬇</div>
+<div class="sol-step"><div class="sol-why"><span class="sol-n">③</span>G</div><div class="m calc">G = 10^0.6486 = 4.452</div></div>
+<div class="sol-ans"><span class="sol-lbl">✅ الجواب</span><div class="calc-t">4.452</div></div>
+</div></details>
+<h3 id="geo-pros">مزايا الهندسي ومساوئه</h3><div class="tbl-wrap"><table class="cmp"><tr><th></th><th>الوسط الهندسي</th></tr><tr><td><b>المزايا</b></td><td>محدد جبرياً بدقة · مفهوم وسطي متل الحسابي · <b>قليل التأثر بالقيم المتطرفة نحو اليمين</b> (فبالتوزيع الملتوي يمين هو الأفضل) · الوحيد الواجب استخدامه ببعض الحالات (النمو)</td></tr><tr><td><b>المساوئ</b></td><td>ما بينحسب للجداول <b>المفتوحة</b> · ما بينحسب إذا في قيمة <b>سالبة أو صفر</b> · قيمة مجردة ومو واضحة أحياناً</td></tr></table></div>
+</div>
+<div class="block" id="harm">
+<h2><span class="idx">4</span> الوسط التوافقي Harmonic Mean</h2>
+<div class="simple"><span class="simple-tag">💬 الفكرة ببساطة</span>الوسط التوافقي = <b>مقلوب الوسط الحسابي لمقلوبات القيم</b>. قليل الاستعمال، بس بيختصر الحساب بمسائل متل <b>متوسط السرعة</b> لمسافات متساوية.</div><div class="rule-box"><div class="rule-l">📐 \(H = \dfrac{n}{\sum \frac{1}{x_i}}\)</div><div class="rule-l">📐 جدول: \(H = \dfrac{\sum f_i}{\sum \frac{f_i}{x_i}}\)</div></div><details class="accordion sol-v2">
+<summary><span class="sum-body">
+<span class="sum-tag">✍️ مثال الكتاب (ص71)</span>
+<span class="sum-q">باص قطع <b>300</b> كم بسرعة <b>150</b> كم/سا، وبعدين <b>300</b> كم كمان بسرعة <b>100</b> كم/سا. <b>احسب متوسط السرعة</b>.</span>
+<span class="sol-hint">اضغط لتشوف الحل خطوة خطوة ⬇</span></span></summary>
+<div class="sol">
+<div class="sol-step"><div class="sol-why"><span class="sol-n">①</span>التوافقي</div><div class="m calc">1 ÷ 150 + 1 ÷ 100 = 0.01667</div><div class="m calc">2 ÷ 0.01667 = 120</div></div>
+<div class="sol-arrow">⬇</div>
+<div class="sol-step"><div class="sol-why"><span class="sol-n">②</span>تأكيد: المسافة ÷ الزمن</div><div class="m calc">2 + 3 = 5 ⁨ساعات⁩</div><div class="m calc">600 ÷ 5 = 120</div></div>
+<div class="sol-ans"><span class="sol-lbl">✅ الجواب</span><div class="calc-t">120 كم/سا</div><div class="sol-ans-txt">⚠️ الحسابي (150 + 100) ÷ 2 = 125 غلط هون.</div></div>
+</div></details>
+<details class="accordion sol-v2">
+<summary><span class="sum-body">
+<span class="sum-tag">✍️ مثال الكتاب (ص72): جدول</span>
+<span class="sum-q">أجور (ألف): (4 – 6): 10، (6 – 8): 35، (8 – 10): 45، (10 – 12): 22، (12 – 14): 26. <b>احسب الوسط التوافقي</b>.</span>
+<span class="sol-hint">اضغط لتشوف الحل خطوة خطوة ⬇</span></span></summary>
+<div class="sol">
+<div class="sol-step"><div class="sol-why"><span class="sol-n">①</span>المراكز</div><div class="m calc">5 ⁨،⁩ 7 ⁨،⁩ 9 ⁨،⁩ 11 ⁨،⁩ 13</div></div>
+<div class="sol-arrow">⬇</div>
+<div class="sol-step"><div class="sol-why"><span class="sol-n">②</span>f ÷ x لكل فئة</div><div class="m calc">10 ÷ 5 = 2</div><div class="m calc">35 ÷ 7 = 5</div><div class="m calc">45 ÷ 9 = 5</div><div class="m calc">22 ÷ 11 = 2</div><div class="m calc">26 ÷ 13 = 2</div></div>
+<div class="sol-arrow">⬇</div>
+<div class="sol-step"><div class="sol-why"><span class="sol-n">③</span>Σ(f ÷ x)</div><div class="m calc">2 + 5 + 5 + 2 + 2 = 16</div></div>
+<div class="sol-arrow">⬇</div>
+<div class="sol-step"><div class="sol-why"><span class="sol-n">④</span>H = Σf ÷ Σ(f ÷ x)</div><div class="m calc">138 ÷ 16 = 8.625</div></div>
+<div class="sol-ans"><span class="sol-lbl">✅ الجواب</span><div class="calc-t">8.625 ألف</div></div>
+</div></details>
+<div class="example"><b>⚠️ فخ امتحان:</b> بالتوافقي منقسم <b>العدد</b> (أو Σf) على <b>مجموع المقلوبات</b>، مو العكس. ودايماً: <b>H ≤ G ≤ x̄</b>.</div>
+</div>
+<div class="block" id="relation">
+<h2><span class="idx">5</span> العلاقة بين الوسط والوسيط والمنوال وشكل التوزيع</h2>
+<div class="tbl-wrap"><table class="cmp"><tr><th>شكل التوزيع</th><th>ترتيب المقاييس</th></tr><tr><td><b>طبيعي (متناظر)</b></td><td>x̄ = Med = Mod</td></tr><tr><td><b>ملتوي نحو اليمين</b></td><td>Mod &lt; Med &lt; x̄ (الوسط أكبرهن، سحبته القيم الكبيرة)</td></tr><tr><td><b>ملتوي نحو اليسار</b></td><td>x̄ &lt; Med &lt; Mod (الوسط أصغرهن)</td></tr></table></div><h3 id="pearson">علاقة بيرسون (للتوزيع الملتوي)</h3><div class="rule-box"><div class="rule-l">📐 \(\bar{x} - Mod = 3(\bar{x} - Med)\)</div></div><details class="accordion sol-v2">
+<summary><span class="sum-body">
+<span class="sum-tag">✍️ بنمط أسئلة الدورات</span>
+<span class="sum-q">بتوزيع ملتوي، الوسط <b>7</b> والوسيط <b>6</b>. <b>احسب المنوال</b> حسب علاقة بيرسون.</span>
+<span class="sol-hint">اضغط لتشوف الحل خطوة خطوة ⬇</span></span></summary>
+<div class="sol">
+<div class="sol-step"><div class="sol-why"><span class="sol-n">①</span>نعوّض</div><div class="m calc">7 − Mod = 3 × (7 − 6)</div></div>
+<div class="sol-arrow">⬇</div>
+<div class="sol-step"><div class="sol-why"><span class="sol-n">②</span>نبسّط</div><div class="m calc">7 − Mod = 3</div></div>
+<div class="sol-arrow">⬇</div>
+<div class="sol-step"><div class="sol-why"><span class="sol-n">③</span>المنوال</div><div class="m calc">Mod = 7 − 3 = 4</div></div>
+<div class="sol-ans"><span class="sol-lbl">✅ الجواب</span><div class="calc-t">4</div><div class="sol-ans-txt">والترتيب 4 &lt; 6 &lt; 7 يعني ملتوي يمين.</div></div>
+</div></details>
+<details class="accordion sol-v2">
+<summary><span class="sum-body">
+<span class="sum-tag">✍️ بنمط أسئلة الدورات</span>
+<span class="sum-q">توزيع فيه: الوسط <b>10</b>، الوسيط <b>11</b>، المنوال <b>13</b>. <b>شو شكل التوزيع؟</b></span>
+<span class="sol-hint">اضغط لتشوف الحل خطوة خطوة ⬇</span></span></summary>
+<div class="sol">
+<div class="sol-step"><div class="sol-why"><span class="sol-n">①</span>نرتّب</div><div class="m calc">10 < 11 < 13</div></div>
+<div class="sol-arrow">⬇</div>
+<div class="sol-step"><div class="sol-why"><span class="sol-n">②</span>يعني x̄ < Med < Mod</div><div class="m calc">⁨الوسط أصغرهن⁩</div></div>
+<div class="sol-ans"><span class="sol-lbl">✅ الجواب</span><div class="calc-t">ملتوي نحو اليسار</div></div>
+</div></details>
+<div class="example"><b>⚠️ فخ امتحان:</b> الالتواء باتجاه <b>الوسط</b> بالنسبة للمنوال: الوسط على يمين المنوال (أكبر) ← ملتوي يمين.</div><h3 id="box">الصندوق والأذرع Box and Whisker Plot</h3><p>منمثّل البيانات بـ<b>5 قيم</b>: <bdi dir=ltr>Min — Q1 — Med — Q3 — Max</bdi>. الصندوق من Q1 لـQ3 وجوّاته خط الوسيط، والأذرع لأصغر وأكبر قيمة.</p><div class="tbl-wrap"><table class="cmp"><tr><th>الشكل</th><th>الصندوق</th></tr><tr><td><b>طبيعي</b></td><td>الصندوق بالنص بين Min وMax، وخط الوسيط بنص الصندوق</td></tr><tr><td><b>ملتوي نحو اليسار</b></td><td>الصندوق أقرب لـ<b>Max</b> (يمين)، وخط الوسيط أقرب لـ<b>Q3</b></td></tr><tr><td><b>ملتوي نحو اليمين</b></td><td>الصندوق أقرب لـ<b>Min</b> (يسار)، وخط الوسيط أقرب لـ<b>Q1</b>، والذراع الطويل لليمين</td></tr></table></div><div id="lab-raw"></div>
+</div>
+<div class="block" id="solved">
+<h2><span class="idx">6</span> مسألة الكتاب المحلولة: كل المقاييس على جدول واحد</h2>
+<details class="accordion sol-v2">
+<summary><span class="sum-body">
+<span class="sum-tag">✍️ مسألة محلولة (ص75–77)</span>
+<span class="sum-q">دخل <b>100</b> أسرة (ألف). <b>احسب الوسط والوسيط والمنوال، وحدود 25% الأقل دخلاً و20% الأعلى دخلاً، وحدد شكل التوزيع</b>.</span>
+<span class="sum-data"><div class="tbl-wrap"><table class="memo"><tr class="h"><td>الفئة</td><td>f</td><td>المركز x</td><td>f × x</td><td>متجمع صاعد</td></tr><tr><td><bdi dir=ltr>2 – 6</bdi></td><td class="n">10</td><td class="n">4</td><td class="n">40</td><td class="n">10</td></tr><tr><td><bdi dir=ltr>6 – 10</bdi></td><td class="n">20</td><td class="n">8</td><td class="n">160</td><td class="n">30</td></tr><tr><td><bdi dir=ltr>10 – 14</bdi></td><td class="n">30</td><td class="n">12</td><td class="n">360</td><td class="n">60</td></tr><tr><td><bdi dir=ltr>14 – 18</bdi></td><td class="n">35</td><td class="n">16</td><td class="n">560</td><td class="n">95</td></tr><tr><td><bdi dir=ltr>18 – 22</bdi></td><td class="n">5</td><td class="n">20</td><td class="n">100</td><td class="n">100</td></tr><tr class="t"><td>المجموع</td><td class="n">100</td><td></td><td class="n">1,220</td><td></td></tr></table></div></span>
+<span class="sol-hint">اضغط لتشوف الحل خطوة خطوة ⬇</span></span></summary>
+<div class="sol">
+<div class="sol-step"><div class="sol-why"><span class="sol-n">①</span>الوسط</div><div class="m calc">1,220 ÷ 100 = 12.20</div></div>
+<div class="sol-arrow">⬇</div>
+<div class="sol-step"><div class="sol-why"><span class="sol-n">②</span>الوسيط: الموقع 50، الفئة 10 – 14</div><div class="m calc">10 + (50 − 30) ÷ 30 × 4 = 12.667</div></div>
+<div class="sol-arrow">⬇</div>
+<div class="sol-step"><div class="sol-why"><span class="sol-n">③</span>المنوال: الفئة 14 – 18، Δ1 = 5، Δ2 = 30</div><div class="m calc">14 + 5 ÷ 35 × 4 = 14.571</div></div>
+<div class="sol-arrow">⬇</div>
+<div class="sol-step"><div class="sol-why"><span class="sol-n">④</span>25% الأقل = Q1: الموقع 25، الفئة 6 – 10</div><div class="m calc">6 + (25 − 10) ÷ 20 × 4 = 9</div></div>
+<div class="sol-arrow">⬇</div>
+<div class="sol-step"><div class="sol-why"><span class="sol-n">⑤</span>20% الأعلى = فوق P80: الموقع 80، الفئة 14 – 18</div><div class="m calc">14 + (80 − 60) ÷ 35 × 4 = 16.286</div></div>
+<div class="sol-arrow">⬇</div>
+<div class="sol-step"><div class="sol-why"><span class="sol-n">⑥</span>الشكل: نرتّب</div><div class="m calc">12.2 < 12.667 < 14.571</div></div>
+<div class="sol-ans"><span class="sol-lbl">✅ الجواب</span><div class="calc-t">ملتوي نحو اليسار</div><div class="sol-ans-txt">25% الأقل دخلاً: 9 آلاف وأقل · 20% الأعلى: 16.286 ألف فما فوق.</div></div>
+</div></details>
+
+</div>
+<div class="block" id="mega-block"><h2><span class="idx">🧩</span> مثال شامل — كل الفصل بمسألة وحدة</h2><div id="mega"></div></div>
+
+<div id="case-study-mount"></div>
+
+<div class="block" id="flash"><h2><span class="idx">🗂️</span> بطاقات فلاش — اضغط على البطاقة لتقلبها</h2><div id="activity-flash"></div></div>
+
+<div class="next-actions">
+  <a href="chapter-3-part-2-drill.html" class="btn btn-teal">🧠 تدريب على هالجزء</a>
+  <a href="chapter-3-exam.html" class="btn btn-primary">📝 امتحان الفصل (يفتح الفصل الرابع)</a>
+  <a href="chapter-3-lesson.html" class="btn btn-ghost">فهرس الفصل</a>
+</div>
+</div>
+
+<footer class="site-footer">
+  <img src="../assets/img/support-channel-logo.png" alt="Support Channel" class="footer-logo">
+  <div class="footer-brand">Support Channel</div>
+  <div class="footer-links">
+    <a href="https://t.me/karkinlysupportchannel" target="_blank" rel="noopener">📢 قناة التلغرام</a>
+    <a href="https://t.me/karkinlySupportGroup" target="_blank" rel="noopener">💬 غروب النقاش</a>
+    <a href="https://t.me/SVU_BSCM_BOT" target="_blank" rel="noopener">🎥 بوت المحاضرات المسجلة</a>
+  </div>
+  <div class="prepared-by">Prepared by: Bashar Karkinly</div>
+  <div class="copyright">كلن ع تلغرام 🔵 · جميع الحقوق محفوظة لقناة Support Channel</div>
+</footer>
+
+<script src="../../../assets/config.js"></script>
+<script src="../../../assets/auth.js"></script>
+<script src="../../../assets/shell.js"></script>
+<script>SCShell.init();</script>
+<script>window.SITE_PREFIX = "../";</script>
+<script src="../assets/app.js?v=20261216a"></script>
+<script src="../assets/data/course-manifest.js?v=20261216a"></script>
+<script src="../assets/extras.js?v=20261216a"></script>
+<script src="../assets/data/ch3-flashcards.js?v=20261216a"></script>
+<script>
+
+renderRawLab("lab-raw", {title:"جرّب بإيدك: أوزان 11 طفل (مثال الكتاب)", data:[12, 13, 15, 16, 16, 17, 17.7, 18, 18.5, 19, 20]});
+renderMathProblem("mega", {
+  tag: "🧩 مثال شامل",
+  title: "رنيم بتحلل مبيعات محلات حلب",
+  scenario: "رنيم جمعت عدد الكراتين يلي باعها <b>100</b> محل من شيبس قرمشني بشهر:<div class='tbl-wrap'><table class='memo'><tr class='h'><td>الفئة</td><td>f</td><td>المركز x</td><td>متجمع صاعد</td></tr><tr><td><bdi dir=ltr>0 – 10</bdi></td><td class='n'>5</td><td class='n'>5</td><td class='n'>5</td></tr><tr><td><bdi dir=ltr>10 – 20</bdi></td><td class='n'>15</td><td class='n'>15</td><td class='n'>20</td></tr><tr><td><bdi dir=ltr>20 – 30</bdi></td><td class='n'>25</td><td class='n'>25</td><td class='n'>45</td></tr><tr><td><bdi dir=ltr>30 – 40</bdi></td><td class='n'>40</td><td class='n'>35</td><td class='n'>85</td></tr><tr><td><bdi dir=ltr>40 – 50</bdi></td><td class='n'>15</td><td class='n'>45</td><td class='n'>100</td></tr><tr class='t'><td>المجموع</td><td class='n'>100</td><td></td><td></td></tr></table></div>",
+  steps: [
+    {type:"num", q:"احسب <b>Σfx</b> (مراكز الفئات 5، 15، 25، 35، 45).", answer:2950, hint:"اضرب كل مركز بتكراره واجمع.", explain:"5 × 5 + 15 × 15 + 25 × 25 + 35 × 40 + 45 × 15 ← 25 + 225 + 625 + 1400 + 675 = 2950", result:{label:"Σfx", value:"2950"}},
+    {type:"num", q:"احسب <b>الوسط الحسابي</b>.", answer:29.5, hint:"Σfx ÷ Σf", explain:"2950 ÷ 100 ← 29.5", result:{label:"x̄", value:"29.5"}},
+    {type:"num", q:"احسب <b>الوسيط</b>. (المتجمع الصاعد: 5، 20، 45، 85، 100)", answer:31.25, tol:0.01, hint:"الموقع 50 ← أول متجمع ≥ 50 هو 85 ← الفئة 30–40.", explain:"30 + (50 − 45) ÷ 40 × 10 ← 31.25", result:{label:"Med", value:"31.25"}},
+    {type:"num", q:"احسب <b>المنوال</b> بطريقة الفروق.", answer:33.75, tol:0.01, hint:"الفئة المنوالية 30–40: Δ1 = 40 − 25، Δ2 = 40 − 15.", explain:"Δ1 = 15 ، Δ2 = 25 ← 30 + 15 ÷ 40 × 10 ← 33.75", result:{label:"Mod", value:"33.75"}},
+    {type:"mcq", q:"من ترتيب المقاييس، شكل التوزيع:", options:["ملتوي نحو اليسار","ملتوي نحو اليمين","طبيعي"], answer:0, hint:"قارن الوسط بالمنوال.", explain:"29.5 &lt; 31.25 &lt; 33.75 يعني x̄ &lt; Med &lt; Mod ← <b>ملتوي يسار</b>.", result:{label:"الشكل", value:"ملتوي يسار"}},
+    {type:"num", q:"احسب <b>الربيع الأول Q1</b>.", answer:22, hint:"الموقع 100 ÷ 4 = 25 ← الفئة 20–30.", explain:"20 + (25 − 20) ÷ 25 × 10 ← 22", result:{label:"Q1", value:"22"}},
+    {type:"num", q:"احسب <b>الربيع الثالث Q3</b>.", answer:37.5, hint:"الموقع 75 ← الفئة 30–40.", explain:"30 + (75 − 45) ÷ 40 × 10 ← 37.5", result:{label:"Q3", value:"37.5"}}
+  ]
+});
+
+renderFlashcards("activity-flash", CH3_FLASHCARDS.filter(c => c.part === 2));
+</script>
+<script src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js" integrity="sha384-7zkQWkzuo3B5mTepMUcHkMB5jZaolc2xDwL6VFqjFALcbeS9Ggm/Yr2r3Dy4lfFg" crossorigin="anonymous"></script>
+<script src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js" integrity="sha384-43gviWU0YVjaDtb/GhzOouOXtZMP/7XUzwPTstBeZFe/+rCMvRwr4yROQP43s0Xk" crossorigin="anonymous"></script>
+<script src="../assets/math.js?v=20261216a"></script>
+</body>
+</html>

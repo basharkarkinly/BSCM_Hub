@@ -294,7 +294,7 @@ table.memo td.n{ direction:ltr; text-align:left; font-variant-numeric:tabular-nu
 table.memo tr.h td{ background:var(--paper); font-weight:800; }
 table.memo tr.t td{ font-weight:800; background:#EAF7F4; }
 
-/* ================= BFB401-style additions (worked examples, ideas) ================= */
+/* ================= GMA402 additions (worked examples, ideas) ================= */
 .block ol.steps{ padding-right:22px; line-height:1.95; }
 .block ol.steps li{ margin:4px 0; }
 .sol-f{ display:inline-block; background:#EAF7F4; border:1px dashed #9ED9CF; color:#0B5F58; border-radius:10px; padding:3px 10px; margin:6px 0 2px; font-size:.86rem; font-weight:700; line-height:1.8; }
@@ -325,7 +325,7 @@ table.memo td.n{ direction:ltr; text-align:left; }
 .be-svg{ width:100%; max-width:560px; display:block; margin:8px auto 0; direction:ltr; }
 .be-legend{ display:flex; gap:14px; justify-content:center; flex-wrap:wrap; font-size:.8rem; color:var(--muted); margin:2px 0 8px; }
 .be-legend i{ display:inline-block; width:14px; height:4px; border-radius:2px; vertical-align:middle; margin-left:4px; }
-/* ================= BFB401: شرح خطوة خطوة ================= */
+/* ================= GMA402: شرح خطوة خطوة ================= */
 .simple{ background:#F0F7FF; border:1px solid #CFE3FA; border-radius:12px; padding:10px 14px; margin:10px 0; line-height:1.95; }
 .simple-tag{ display:inline-block; font-weight:800; color:#1F4E79; font-size:.85rem; margin-left:6px; }
 .idea-ex{ background:#FFF8EE; border:1px solid #F3D9B1; border-right:5px solid #8B5A2B; border-radius:12px; padding:10px 14px; margin:10px 0; line-height:1.95; }

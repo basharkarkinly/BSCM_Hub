@@ -805,3 +805,56 @@ function renderCorrLab(containerId, cfg){
   }
   root.querySelectorAll("textarea").forEach(t => t.addEventListener("input", run)); run();
 }
+
+/* ===== GMA402 ف9: مختبر الاتجاه العام (المربعات الصغرى) ===== */
+function renderTrendLab(containerId, cfg){
+  const root = document.getElementById(containerId), B = x => `<bdi dir="ltr">${x}</bdi>`, F = xF4;
+  root.innerHTML = `<div class="lab"><div class="lab-head"><span class="lab-tag">🧪 مختبر الاتجاه العام</span><b>${cfg.title}</b></div>
+    <p class="lab-list">${cfg.note || ""}</p>
+    <div class="pl-in"><label>أول سنة <input type="number" data-k="y0" value="${cfg.start}"></label><label>سنة الأساس (t = 0) <input type="number" data-k="base" value="${cfg.base}"></label><label>سنة التنبؤ <input type="number" data-k="fy" value="${cfg.forecast}"></label></div>
+    <label class="fl-data"><span>${cfg.yl}:</span><textarea rows="1" data-k="y">${cfg.y.join(" ")}</textarea></label>
+    <div class="lab-out" data-o="o"></div></div>`;
+  function run(){
+    const v = k => +root.querySelector(`[data-k="${k}"]`).value, y = root.querySelector('[data-k="y"]').value.replace(/[،,]/g, " ").split(/\s+/).filter(Boolean).map(Number), o = root.querySelector('[data-o="o"]');
+    const y0 = v("y0"), base = v("base"), fy = v("fy"), n = y.length;
+    if(n < 3 || y.some(isNaN)){ o.innerHTML = "⚠️ اكتب 3 قيم على الأقل."; return; }
+    const t = y.map((_, i) => y0 + i - base), St = t.reduce((a, b) => a + b, 0), Sy = y.reduce((a, b) => a + b, 0), Sty = t.reduce((a, s, i) => a + s * y[i], 0), St2 = t.reduce((a, s) => a + s * s, 0);
+    const tb = St / n, yb = Sy / n, den = St2 - tb * St; if(den === 0){ o.innerHTML = "⚠️"; return; }
+    const b = (Sty - tb * Sy) / den, a = yb - b * tb, tf = fy - base, yf = a + b * tf;
+    const W = 320, H = 160, T = t.map(s => a + b * s), lo = Math.min(...y, ...T), hi = Math.max(...y, ...T);
+    const X = i => 24 + i / ((n - 1) || 1) * (W - 40), Yp = q => H - 18 - (q - lo) / ((hi - lo) || 1) * (H - 34);
+    o.innerHTML = `<svg class="ch-svg" style="max-width:440px;display:block;margin:0 auto" viewBox="0 0 ${W} ${H}"><line x1="20" y1="${H - 14}" x2="${W - 6}" y2="${H - 14}" stroke="#94a3b8"></line><line x1="20" y1="6" x2="20" y2="${H - 14}" stroke="#94a3b8"></line>
+      <polyline fill="none" stroke="#0f766e" stroke-width="2" points="${y.map((q, i) => X(i) + "," + Yp(q)).join(" ")}"></polyline>${y.map((q, i) => `<circle cx="${X(i)}" cy="${Yp(q)}" r="4" fill="#0f766e"></circle>`).join("")}
+      <line x1="${X(0)}" y1="${Yp(T[0])}" x2="${X(n - 1)}" y2="${Yp(T[n - 1])}" stroke="#f59e0b" stroke-width="2" stroke-dasharray="5 4"></line></svg>
+      <div class="lab-list">🟢 الخط المنكسر = منحني السلسلة · 🟠 المتقطع = خط الاتجاه العام</div>
+      <div class="tbl-wrap"><table class="cmp lab-t lab-tight"><tr><th>السنة</th><th>${B("t")}</th><th>${B("y")}</th><th>${B("t × y")}</th><th>${B("t²")}</th><th>${B("T")}</th></tr>${y.map((q, i) => `<tr><td>${y0 + i}</td><td>${B(t[i])}</td><td>${B(F(q))}</td><td>${B(F(t[i] * q))}</td><td>${B(t[i] * t[i])}</td><td>${B(F(T[i]))}</td></tr>`).join("")}
+      <tr><th>المجموع</th><th>${B(St)}</th><th>${B(F(Sy))}</th><th>${B(F(Sty))}</th><th>${B(St2)}</th><th></th></tr></table></div>
+      <div class="calc-lbl">① الأوساط</div><div class="m calc">t̄ = ${St} ÷ ${n} = ${F(tb)}</div><div class="m calc">ȳ = ${F(Sy)} ÷ ${n} = ${F(yb)}</div>
+      <div class="calc-lbl">② الميل b (متوسط التغيّر السنوي)</div><div class="m calc">b = (${F(Sty)} − ${F(tb)} × ${F(Sy)}) ÷ (${St2} − ${F(tb)} × ${St}) = ${F(b)}</div>
+      <div class="calc-lbl">③ الثابت a (قيمة سنة الأساس)</div><div class="m calc">a = ${F(yb)} − ${F(b)} × ${F(tb)} = ${F(a)}</div>
+      <div class="calc-lbl">④ معادلة الاتجاه العام</div><div class="m calc">ŷ = ${F(a)} + ${F(b)}t</div>
+      <div class="calc-lbl">⑤ التنبؤ لسنة ${fy} (${B("t = " + tf)})</div><div class="m calc">ŷ = ${F(a)} + ${F(b)} × ${tf} = ${F(yf)}</div>
+      <div class="lab-list">✅ الاتجاه العام <b>${b > 0 ? "متزايد ↗" : b < 0 ? "متناقص ↘" : "ثابت"}</b>، وبيتغيّر بالمتوسط ${B(F(b))} كل سنة.</div>`;
+  }
+  root.querySelectorAll("textarea, input").forEach(t => t.addEventListener("input", run)); run();
+}
+
+/* ===== GMA402 ف9: مختبر الرقم القياسي الموسمي (النسب إلى المتوسط العام) ===== */
+function renderSeasonLab(containerId, cfg){
+  const root = document.getElementById(containerId), B = x => `<bdi dir="ltr">${x}</bdi>`, F = v => xF4(xR(v, 2));
+  const Q = ["الأول", "التاني", "التالت", "الرابع"];
+  root.innerHTML = `<div class="lab"><div class="lab-head"><span class="lab-tag">🧪 مختبر الرقم القياسي الموسمي</span><b>${cfg.title}</b></div>
+    <p class="lab-list">${cfg.note || ""}</p>
+    <label class="fl-data"><span>كل سطر = سنة، و4 أرقام = الفصول الأربعة:</span><textarea rows="${cfg.rows.length}" data-k="d">${cfg.rows.map(r => r.join(" ")).join("\n")}</textarea></label>
+    <div class="lab-out" data-o="o"></div></div>`;
+  function run(){
+    const o = root.querySelector('[data-o="o"]'), rows = root.querySelector('[data-k="d"]').value.split("\n").map(l => l.replace(/[،,]/g, " ").split(/\s+/).filter(Boolean).map(Number)).filter(r => r.length);
+    if(rows.length < 2 || rows.some(r => r.length !== 4 || r.some(isNaN))){ o.innerHTML = "⚠️ كل سطر لازم يكون فيه 4 أرقام، وسنتين على الأقل."; return; }
+    const n = rows.length, sums = [0, 1, 2, 3].map(q => rows.reduce((a, r) => a + r[q], 0)), tot = sums.reduce((a, b) => a + b, 0), avg = sums.map(s => s / n), gm = tot / (4 * n), S = avg.map(m => m / gm * 100);
+    o.innerHTML = `<div class="tbl-wrap"><table class="cmp lab-t lab-tight"><tr><th>الفصل</th><th>المتوسط</th><th>${B("S %")}</th><th>الأثر</th></tr>${S.map((s, q) => `<tr><td>${Q[q]}</td><td>${B(F(sums[q]) + " ÷ " + n + " = " + F(avg[q]))}</td><td>${B(F(s))}</td><td>${Math.abs(s - 100) < 0.005 ? "ما في" : s > 100 ? "⬆ موجب" : "⬇ سالب"}</td></tr>`).join("")}</table></div>
+      <div class="calc-lbl">① المتوسط العام</div><div class="m calc">${F(tot)} ÷ ${4 * n} = ${F(gm)}</div>
+      <div class="calc-lbl">② الرقم الموسمي للفصل الأول</div><div class="m calc">S = ${F(avg[0])} ÷ ${F(gm)} × 100 = ${F(S[0])}%</div>
+      <div class="lab-list">💡 مجموع الأرقام الموسمية للفصول الأربعة لازم يطلع <b>400</b> (هون: ${B(F(S.reduce((a, b) => a + b, 0)))}).</div>`;
+  }
+  root.querySelector("textarea").addEventListener("input", run); run();
+}

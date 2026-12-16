@@ -618,3 +618,4 @@ span.ltr{ direction:ltr; unicode-bidi:isolate; display:inline-block; }
 .by-i{width:72px}
 .lab-t td bdi{white-space:nowrap}
 .z-tab td,.z-tab th{padding:4px 6px;font-size:13px;direction:ltr}
+.lab-tight th,.lab-tight td{padding:6px 5px;font-size:13px}

@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>الفصل 9 — السلاسل الزمنية | GMA402</title>
+<!-- og -->
+<meta name="description" content="شرح مبسّط، تدريب وامتحانات تفاعلية لمقرر GMA402 — مجاناً على Support Channel.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Support Channel">
+<meta property="og:title" content="الفصل 9 — السلاسل الزمنية | GMA402">
+<meta property="og:description" content="شرح مبسّط، تدريب وامتحانات تفاعلية لمقرر GMA402 — مجاناً على Support Channel.">
+<meta property="og:url" content="https://basharkarkinly.github.io/BSCM_Hub/courses/GMA402/chapters/chapter-9-lesson.html">
+<meta property="og:image" content="https://basharkarkinly.github.io/BSCM_Hub/assets/img/og-cover.jpg?v=2">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="ar_AR">
+<meta name="twitter:card" content="summary_large_image">
+<!-- /og -->
+<link rel="icon" type="image/png" sizes="192x192" href="../../../assets/img/favicon.png">
+<link rel="apple-touch-icon" href="../../../assets/img/favicon.png">
+<style>.guard{visibility:hidden}</style>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" integrity="sha384-nB0miv6/jRmo5UMMR1wu3Gz6NLsoTkbqJghGIsx//Rlm+ZU03BU6SQNC66uf4l5+" crossorigin="anonymous">
+<link rel="stylesheet" href="../assets/style.css?v=20261216a">
+<link rel="stylesheet" href="../assets/extras.css?v=20261216a">
+</head>
+<body class="guard">
+<div class="topbar">
+  <div class="brand"><a href="../../../index.html" title="الصفحة الرئيسية" style="display:flex;"><img src="../assets/img/support-channel-logo.png" alt="Support Channel" class="brand-logo"></a><a href="../index.html" style="text-decoration:none;">GMA402 — الإحصاء والاحتمالات</a></div>
+  <nav><a href="../index.html">خارطة المقرر</a></nav>
+</div>
+<div class="lesson-header">
+  <div class="wrap">
+    <div class="eyebrow">الفصل التاسع</div>
+    <h1>السلاسل الزمنية</h1>
+    <p>إنتاج قرمشني كل سنة، ومبيعاتها كل فصل، هي <b>سلسلة زمنية</b>. هون منعرف شو العوامل يلي بتأثّر عليها (اتجاه عام، دورية، موسمية، غير منتظمة)، ومنحسب <b>معادلة الاتجاه العام</b> لنتنبّأ، و<b>الرقم القياسي الموسمي</b> لنعرف قديش الموسم بيرفع أو بينزّل المبيعات.</p>
+  </div>
+</div>
+
+<div class="wrap content">
+<div class="chapter-intro-box">
+<h4>🔑 كلمات مفتاحية</h4>
+<div><span class="keyword-chip">السلسلة الزمنية</span><span class="keyword-chip">منحني السلسلة</span><span class="keyword-chip">الاتجاه العام T</span><span class="keyword-chip">الحركات الدورية C</span><span class="keyword-chip">العوامل الموسمية S</span><span class="keyword-chip">العوامل غير المنتظمة I</span><span class="keyword-chip">معادلة الاتجاه العام</span><span class="keyword-chip">سنة الأساس</span><span class="keyword-chip">الرقم القياسي الموسمي</span><span class="keyword-chip">الرقم القياسي الدوري</span></div>
+<h4 style="margin-top:14px;">🎯 بعد هالفصل لازم تقدر:</h4>
+<ul><li>تعرض السلسلة الزمنية بجدول ومنحني</li><li>تميّز العوامل الأربعة المؤثرة بالسلسلة وأسبابها</li><li>تحسب معادلة الاتجاه العام بالمربعات الصغرى وتتنبّأ فيها</li><li>تحسب الرقم القياسي الموسمي وتستعمله لعزل أثر الموسم أو أخده بالحسبان</li><li>تعرف نموذج الجداء T × C × S × I والرقم القياسي الدوري</li></ul>
+</div>
+<div class="block" id="top-ideas"><h2><span class="idx">🎯</span> أهم أفكار الفصل للامتحان</h2><p>مرتّبة حسب قديش بتجي بأسئلة الدورات والبوتات. اكبس عالفكرة لتروح عليها دغري:</p><div class="tbl-wrap"><table class="cmp top-ideas"><tr><th>قديش بتجي</th><th>الفكرة</th></tr><tr><td><span class="t-fire">🔥🔥🔥</span><span class="t-freq">كتير كتير</span></td><td><a href="#trend">معادلة الاتجاه العام بالمربعات الصغرى والتنبؤ فيها</a></td></tr><tr><td><span class="t-fire">🔥🔥</span><span class="t-freq">كتير</span></td><td><a href="#season-trend">الرقم القياسي الموسمي واستعماله (عزل الموسم ÷، أخده بالحسبان ×)</a></td></tr><tr><td><span class="t-fire">🔥🔥</span><span class="t-freq">كتير</span></td><td><a href="#factors">العوامل الأربعة وأسبابها (اتجاه عام، دورية، موسمية، غير منتظمة)</a></td></tr><tr><td><span class="t-fire">🔥</span><span class="t-freq">أحياناً</span></td><td><a href="#trend-uses">معنى a وb (قيمة سنة الأساس ومتوسط التغيّر السنوي)</a></td></tr><tr><td><span class="t-fire">🔥</span><span class="t-freq">أحياناً</span></td><td><a href="#season-flat">الرقم الموسمي بطريقة النسب إلى المتوسط العام</a></td></tr><tr><td><span class="t-fire">🔥</span><span class="t-freq">أحياناً</span></td><td><a href="#compose">نموذج الجداء والرقم القياسي الدوري</a></td></tr><tr><td><span class="t-fire">📦</span><span class="t-freq">قليل</span></td><td><a href="#intro">تعريف السلسلة الزمنية وعرضها</a></td></tr><tr><td><span class="t-fire">🧩</span><span class="t-freq">بالآخر</span></td><td><a href="#mega">مثال شامل بيجمع أفكار الفصل بمسألة وحدة</a></td></tr></table></div></div>
+<div class="block" id="intro">
+<h2><span class="idx">1</span> شو هي السلسلة الزمنية؟</h2>
+<div class="simple"><span class="simple-tag">💬 الفكرة ببساطة</span><b>السلسلة الزمنية</b> = بيانات عن ظاهرة بفترات زمنية <b>متعاقبة</b>: كل سنة (<b>سنوية</b>)، كل شهر (<b>شهرية</b>)، كل يوم (<b>يومية</b>)… وكل قيمة مقابلة لزمن معيّن اسمها <b>حدّ</b> من حدود السلسلة.</div><div class="tbl-wrap"><table class="cmp"><tr><th>مثال الكتاب</th><th>نوع السلسلة</th></tr><tr><td><b>عدد طلاب الجامعة خلال عدة سنين</b></td><td>سنوية</td></tr><tr><td><b>الإنتاج الشهري لمعمل برادات</b></td><td>شهرية</td></tr><tr><td><b>المبيعات اليومية لمحل</b></td><td>يومية</td></tr></table></div><p id="display"><b>العرض الجدولي:</b> جدول بسطرين (أو عمودين): واحد للزمن والتاني لقيم الظاهرة، ومنرتّب <b>تاريخياً</b> (عادة من الأقدم للأحدث). <b>العرض البياني:</b> بالأعمدة أو بـ<b>منحني السلسلة</b>: محور السينات للـ<b>زمن</b> مقسوم أقسام متساوية، ومحور العينات لقيم الظاهرة. كل ثنائية (الزمن، الظاهرة) نقطة، منحطها <b>بنهاية الفترة</b> (أو بنصها)، وبعدين منوصل النقاط <b>بخط منكسر</b>. وإذا رسمنا كذا منحني على نفس الشكل منميّزهن بألوان أو أشكال مختلفة مع وسيلة إيضاح.</p>
+</div>
+<div class="block" id="factors">
+<h2><span class="idx">2</span> العوامل المؤثرة بالسلسلة الزمنية</h2>
+<p>اسمها كمان <b>مركّبات</b> السلسلة الزمنية، وهي أربعة:</p><div class="tbl-wrap"><table class="cmp"><tr><th>العامل</th><th>شو هو</th><th>سببه</th><th>مثال</th></tr><tr><td><b>الاتجاه العام T (Trend)</b></td><td>حركة مستمرة <b>على المدى البعيد</b>: صاعد (متزايد) أو هابط (متناقص)</td><td><b>التقدم التقني والتزايد السكاني</b></td><td>تزايد مبيعات الموبايلات · انخفاض مبيعات أقراص CD</td></tr><tr><td><b>الحركات الدورية C (Cycle)</b></td><td>المنحني السنوي على شكل <b>موجات متلاحقة</b></td><td>الدورات الاقتصادية أو المناخية</td><td>إنتاج الزيتون (المعاومة)</td></tr><tr><td><b>العوامل الموسمية S (Season)</b></td><td>حركة <b>متكررة</b> بنفس الأوقات خلال <b>أقل من سنة</b></td><td><b>المناخ والعادات والتقاليد</b></td><td>البرادات بالصيف والمدافئ بالشتا · الألبسة بالأعياد</td></tr><tr><td><b>العوامل غير المنتظمة I (Irregular)</b></td><td>حركة <b>فجائية</b> صعود أو هبوط بشكل غير منتظم</td><td>الكوارث الطبيعية والحروب والأزمات</td><td>هبوط مفاجئ بسنة وحدة</td></tr></table></div><div id="sort-fac"></div><div class="example"><b>⚠️ فخ امتحان:</b> السلسلة <b>السنوية</b> ما بيبيّن فيها أثر <b>موسمي</b>، لأنو الموسم بيتكرر <b>جوّا</b> السنة. فإذا عندك منحني سنوي صاعد بشكل عام مع هبوط مفاجئ بسنة وحدة ← <b>اتجاه عام + عوامل غير منتظمة</b>.</div>
+</div>
+<div class="block" id="trend">
+<h2><span class="idx">3</span> دراسة الاتجاه العام (معادلة الاتجاه العام)</h2>
+<div class="simple"><span class="simple-tag">💬 الفكرة ببساطة</span>منمثّل السلسلة بمعادلة انحدار: حدود السلسلة <b>تابع</b> والزمن <b>مستقل</b>. والزمن ما بيأثّر مباشرة، بس بيعكس أثر كل المتغيرات يلي بتأثّر بالسلسلة. منستعمل <b>المربعات الصغرى</b> واتجاه عام <b>خطي</b>: <bdi dir=ltr>ŷ = a + bt</bdi>، وt هو الزمن بقيم 0، 1، 2، … و<b>سنة الأساس قيمتها t = 0</b> (الباحث بيحددها).</div><div class="rule-box"><div class="rule-l">📐 <span class="ltr">b = (Σty − t̄ Σy) ÷ (Σt² − t̄ Σt)</span></div><div class="rule-l">📐 a = ȳ − b t̄</div></div><details class="accordion sol-v2">
+<summary><span class="sum-body">
+<span class="sum-tag">✍️ مثال الكتاب (ص207)</span>
+<span class="sum-q">إنتاج معمل (طن) بالسنين 2010–2016، مع <bdi dir=ltr>t = 1</bdi> لسنة 2010 (يعني الأساس 2009). <b>أوجد معادلة الاتجاه العام وتنبّأ بإنتاج 2018</b>.</span>
+<span class="sum-data"><span class=sum-m style="display:block;margin-top:4px">y = 110, 120, 130, 70, 150, 160, 170</span><span class=sum-m style="display:block;margin-top:4px">t = 1, 2, 3, 4, 5, 6, 7</span></span>
+<span class="sol-hint">اضغط لتشوف الحل خطوة خطوة ⬇</span></span></summary>
+<div class="sol">
+<div class="sol-step"><div class="sol-why"><span class="sol-n">①</span>المجاميع (n = 7)</div><div class="m calc">Σy = 910 ⁨،⁩ Σt = 28</div><div class="m calc">Σty = 3920 ⁨،⁩ Σt² = 140</div></div>
+<div class="sol-arrow">⬇</div>
+<div class="sol-step"><div class="sol-why"><span class="sol-n">②</span>الأوساط</div><div class="m calc">t̄ = 28 ÷ 7 = 4</div><div class="m calc">ȳ = 910 ÷ 7 = 130</div></div>
+<div class="sol-arrow">⬇</div>
+<div class="sol-step"><div class="sol-why"><span class="sol-n">③</span>الميل</div><div class="m calc">3920 − 4 × 910 = 280</div><div class="m calc">140 − 4 × 28 = 28</div><div class="m calc">b = 280 ÷ 28 = 10</div></div>
+<div class="sol-arrow">⬇</div>
+<div class="sol-step"><div class="sol-why"><span class="sol-n">④</span>الثابت</div><div class="m calc">a = 130 − 10 × 4 = 90</div></div>
+<div class="sol-arrow">⬇</div>
+<div class="sol-step"><div class="sol-why"><span class="sol-n">⑤</span>التنبؤ لـ2018</div><div class="m calc">t = 9</div><div class="m calc">ŷ = 90 + 10 × 9 = 180</div></div>
+<div class="sol-ans"><span class="sol-lbl">✅ الجواب</span><div class="calc-t"><bdi dir=ltr>ŷ = 90 + 10t</bdi> ، وإنتاج 2018 المتوقع 180 طن</div></div>
+</div></details>
+<div id="trend-uses"><div class="tbl-wrap"><table class="cmp"><tr><th>استخدام المعادلة</th><th>كيف</th></tr><tr><td><b>تقدير قيم الظاهرة متأثرة <b>بالاتجاه العام فقط</b></b></td><td>منعوّض t ← <b>القيم الاتجاهية T</b></td></tr><tr><td><b><b>التنبؤ</b> بالمستقبل</b></td><td>منعوّض t للسنة المطلوبة (بافتراض ثبات العوامل)</td></tr><tr><td><b><b>b</b> = متوسط التغيّر السنوي</b></td><td>بالمثال: الإنتاج بيزيد 10 طن كل سنة</td></tr><tr><td><b><b>a</b> = متوسط قيمة الظاهرة بسنة الأساس</b></td><td>لما t = 0</td></tr></table></div></div><details class="accordion sol-v2">
+<summary><span class="sum-body">
+<span class="sum-tag">✍️ تمرين الكتاب (ص214) بنمط الدورات</span>
+<span class="sum-q">إنتاج معمل (مليون) بالسنين 2000–2006، و<b>سنة الأساس 1999</b>. <b>أوجد معادلة الاتجاه العام</b> وإنتاج 2007 وإنتاج 1999.</span>
+<span class="sum-data"><span class=sum-m style="display:block;margin-top:4px">y = 100, 110, 120, 74, 140, 150, 160</span></span>
+<span class="sol-hint">اضغط لتشوف الحل خطوة خطوة ⬇</span></span></summary>
+<div class="sol">
+<div class="sol-step"><div class="sol-why"><span class="sol-n">①</span>t من 1 لـ 7</div><div class="m calc">Σy = 854 ⁨،⁩ Σty = 3696</div><div class="m calc">t̄ = 4 ⁨،⁩ ȳ = 122</div></div>
+<div class="sol-arrow">⬇</div>
+<div class="sol-step"><div class="sol-why"><span class="sol-n">②</span>الميل</div><div class="m calc">3696 − 4 × 854 = 280</div><div class="m calc">140 − 4 × 28 = 28</div><div class="m calc">b = 280 ÷ 28 = 10</div></div>
+<div class="sol-arrow">⬇</div>
+<div class="sol-step"><div class="sol-why"><span class="sol-n">③</span>الثابت</div><div class="m calc">a = 122 − 10 × 4 = 82</div></div>
+<div class="sol-arrow">⬇</div>
+<div class="sol-step"><div class="sol-why"><span class="sol-n">④</span>2007</div><div class="m calc">ŷ = 82 + 10 × 8 = 162</div></div>
+<div class="sol-arrow">⬇</div>
+<div class="sol-step"><div class="sol-why"><span class="sol-n">⑤</span>1999 (سنة الأساس)</div><div class="m calc">ŷ = 82 + 10 × 0 = 82</div></div>
+<div class="sol-ans"><span class="sol-lbl">✅ الجواب</span><div class="calc-t"><bdi dir=ltr>ŷ = 82 + 10t</bdi> ، و2007 ← 162 ، و1999 ← 82</div></div>
+</div></details>
+<div id="lab-trend"></div>
+</div>
+<div class="block" id="season">
+<h2><span class="idx">4</span> الرقم القياسي الموسمي S</h2>
+<div class="simple"><span class="simple-tag">💬 الفكرة ببساطة</span>الرقم القياسي الموسمي بيقيس <b>أثر الموسم</b> على حدود السلسلة، لنقدر <b>نستبعده</b> أو <b>نتنبّأ</b> فيه. وبينحسب حسب إذا السلسلة متأثرة بالاتجاه العام أو لا.</div><div id="season-mean"><div class="tbl-wrap"><table class="cmp"><tr><th>القيمة</th><th>المعنى</th></tr><tr><td><b>S = 100%</b></td><td>ما في تأثير للموسم</td></tr><tr><td><b>S &gt; 100%</b></td><td>تأثير <b>موجب</b> (الموسم بيرفع)</td></tr><tr><td><b>S &lt; 100%</b></td><td>تأثير <b>سالب</b> (الموسم بينزّل)</td></tr></table></div></div><h3 id="season-flat">إذا السلسلة ما بتتأثر بالاتجاه العام: النسب إلى المتوسط العام</h3><ol class="steps"><li><b>متوسط الفصل</b> = مجموع الفصل ÷ عدد السنين</li><li><b>المتوسط العام</b> = المجموع الكلي ÷ عدد الفصول كلها</li><li><b>S</b> = متوسط الفصل ÷ المتوسط العام × 100</li></ol><details class="accordion sol-v2">
+<summary><span class="sum-body">
+<span class="sum-tag">✍️ مثال الكتاب (ص209)</span>
+<span class="sum-q">مبيعات فصلية لمتجر خلال 5 سنين، ومجاميع الفصول <bdi dir=ltr>70, 120, 170, 240</bdi> والمجموع الكلي 600. <b>أوجد الرقم القياسي الموسمي</b>.</span>
+<span class="sol-hint">اضغط لتشوف الحل خطوة خطوة ⬇</span></span></summary>
+<div class="sol">
+<div class="sol-step"><div class="sol-why"><span class="sol-n">①</span>متوسطات الفصول</div><div class="m calc">70 ÷ 5 = 14</div><div class="m calc">120 ÷ 5 = 24</div><div class="m calc">170 ÷ 5 = 34</div><div class="m calc">240 ÷ 5 = 48</div></div>
+<div class="sol-arrow">⬇</div>
+<div class="sol-step"><div class="sol-why"><span class="sol-n">②</span>المتوسط العام</div><div class="m calc">600 ÷ 20 = 30</div></div>
+<div class="sol-arrow">⬇</div>
+<div class="sol-step"><div class="sol-why"><span class="sol-n">③</span>S</div><div class="m calc">14 ÷ 30 × 100 = 46.67</div><div class="m calc">24 ÷ 30 × 100 = 80</div><div class="m calc">34 ÷ 30 × 100 = 113.33</div><div class="m calc">48 ÷ 30 × 100 = 160</div></div>
+<div class="sol-ans"><span class="sol-lbl">✅ الجواب</span><div class="calc-t">46.67% ، 80% ، 113.33% ، 160%</div><div class="sol-ans-txt">المجموع 400 = عدد المواسم × 100. والمجموع السنوي ما فيه اتجاه واضح ← ما في اتجاه عام.</div></div>
+</div></details>
+<div id="lab-season"></div><h3 id="season-trend">إذا السلسلة بتتأثر بالاتجاه العام</h3><ol class="steps"><li>منوجد <b>معادلة الاتجاه العام</b> الفصلية ومنها <b>القيم الاتجاهية T</b></li><li>منقسم كل قيمة فعلية على قيمتها الاتجاهية × 100</li><li><b>الرقم الموسمي الخام</b> = الوسط الحسابي لكل عمود (فصل)</li><li><b>المعدّل</b> = الخام × (المجموع النظري ÷ المجموع الفعلي)، والمجموع النظري = عدد الفصول × 100 = 400</li></ol><details class="accordion sol-v2">
+<summary><span class="sum-body">
+<span class="sum-tag">✍️ مثال الكتاب (ص210–211)</span>
+<span class="sum-q">مبيعات فصلية من السكر (طن) 2012–2016 (20 فصل، t من 1 لـ 20). <b>أوجد معادلة الاتجاه العام الفصلية</b> والرقم الموسمي المعدّل للفصل الأول.</span>
+<span class="sol-hint">اضغط لتشوف الحل خطوة خطوة ⬇</span></span></summary>
+<div class="sol">
+<div class="sol-step"><div class="sol-why"><span class="sol-n">①</span>المجاميع</div><div class="m calc">Σy = 968 ⁨،⁩ Σt = 210</div><div class="m calc">Σty = 12292 ⁨،⁩ Σt² = 2870</div></div>
+<div class="sol-arrow">⬇</div>
+<div class="sol-step"><div class="sol-why"><span class="sol-n">②</span>الأوساط</div><div class="m calc">ȳ = 968 ÷ 20 = 48.4</div><div class="m calc">t̄ = 210 ÷ 20 = 10.5</div></div>
+<div class="sol-arrow">⬇</div>
+<div class="sol-step"><div class="sol-why"><span class="sol-n">③</span>الميل</div><div class="m calc">12292 − 10.5 × 968 = 2128</div><div class="m calc">2870 − 10.5 × 210 = 665</div><div class="m calc">b = 2128 ÷ 665 = 3.2</div></div>
+<div class="sol-arrow">⬇</div>
+<div class="sol-step"><div class="sol-why"><span class="sol-n">④</span>الثابت</div><div class="m calc">a = 48.4 − 3.2 × 10.5 = 14.8</div></div>
+<div class="sol-arrow">⬇</div>
+<div class="sol-step"><div class="sol-why"><span class="sol-n">⑤</span>الخام والمعدّل للفصل الأول</div><div class="m calc">⁨مجموع الخام⁩ = 398.6706</div><div class="m calc">82.2291 × 400 ÷ 398.6706 = 82.5033</div></div>
+<div class="sol-ans"><span class="sol-lbl">✅ الجواب</span><div class="calc-t"><bdi dir=ltr>ŷ = 14.8 + 3.2t</bdi> ، و<bdi dir=ltr>S₁ ≈ 82.5%</bdi></div><div class="sol-ans-txt">الأرقام المعدّلة للفصول: 82.5% ، 90.02% ، 106.72% ، 120.75%.</div></div>
+</div></details>
+<div id="season-use"><div class="tbl-wrap"><table class="cmp"><tr><th>الاستخدام</th><th>كيف</th><th>مثال الكتاب (ص212)</th></tr><tr><td><b><b>عزل</b> أثر الموسم (قيم بدون موسم)</b></td><td>منقسم على S</td><td>80 ÷ 106.72% = 74.96</td></tr><tr><td><b><b>أخد</b> أثر الموسم بالحسبان</b></td><td>منضرب بـ S</td><td>82 × 82.5% = 67.65</td></tr></table></div></div><details class="accordion sol-v2">
+<summary><span class="sum-body">
+<span class="sum-tag">✍️ مثال الكتاب (ص212)</span>
+<span class="sum-q">بنفس معادلة السكر <bdi dir=ltr>ŷ = 14.8 + 3.2t</bdi> والرقم الموسمي للفصل الأول 82.5%: <b>توقّع مبيعات الفصل الأول لعام 2017</b> متأثرة بالاتجاه العام فقط، وبعدين متأثرة بالاتجاه والموسم.</span>
+<span class="sol-hint">اضغط لتشوف الحل خطوة خطوة ⬇</span></span></summary>
+<div class="sol">
+<div class="sol-step"><div class="sol-why"><span class="sol-n">①</span>الفصل الأول 2017 هو الفصل رقم 21</div><div class="m calc">ŷ = 14.8 + 3.2 × 21 = 82</div></div>
+<div class="sol-arrow">⬇</div>
+<div class="sol-step"><div class="sol-why"><span class="sol-n">②</span>منضرب بالرقم الموسمي</div><div class="m calc">82 × 0.825 = 67.65</div></div>
+<div class="sol-ans"><span class="sol-lbl">✅ الجواب</span><div class="calc-t">82 طن بالاتجاه فقط ، و67.65 طن مع الموسم</div></div>
+</div></details>
+
+</div>
+<div class="block" id="compose">
+<h2><span class="idx">5</span> تحليل وتركيب العوامل</h2>
+<div class="simple"><span class="simple-tag">💬 الفكرة ببساطة</span>القيم الفعلية ناتجة عن العوامل الأربعة، ومنحللها بأسلوبين: <b>الجداء</b> <bdi dir=ltr>y = T × C × S × I</bdi> (الأكثر شيوعاً، ومنعتمده) أو <b>المجموع</b> <bdi dir=ltr>y = T + C + S + I</bdi>.</div><div class="tbl-wrap"><table class="cmp"><tr><th>الحالة</th><th>النتيجة</th></tr><tr><td><b>إذا عرفنا T</b></td><td><bdi dir=ltr>y ÷ T = C × S × I</bdi></td></tr><tr><td><b>إذا عرفنا T وما في عوامل موسمية (سلسلة سنوية)</b></td><td><bdi dir=ltr>y ÷ T = C × I</bdi> ← <b>الرقم القياسي الدوري</b></td></tr></table></div><p>العوامل غير المنتظمة <b>بتضل مرفقة مع الدورية</b> لأنو ما منقدر نتنبّأ فيها أو ندرسها.</p><details class="accordion sol-v2">
+<summary><span class="sum-body">
+<span class="sum-tag">✍️ تمرين الكتاب (ص214)</span>
+<span class="sum-q">بمعادلة الاتجاه <bdi dir=ltr>ŷ = 82 + 10t</bdi> (الأساس 1999)، وإنتاج 2001 الفعلي 110. <b>أوجد الرقم القياسي الدوري لعام 2001</b>.</span>
+<span class="sol-hint">اضغط لتشوف الحل خطوة خطوة ⬇</span></span></summary>
+<div class="sol">
+<div class="sol-step"><div class="sol-why"><span class="sol-n">①</span>القيمة الاتجاهية (t = 2)</div><div class="m calc">T = 82 + 10 × 2 = 102</div></div>
+<div class="sol-arrow">⬇</div>
+<div class="sol-step"><div class="sol-why"><span class="sol-n">②</span>الرقم الدوري</div><div class="m calc">110 ÷ 102 × 100 = 107.84</div></div>
+<div class="sol-ans"><span class="sol-lbl">✅ الجواب</span><div class="calc-t">107.84%</div><div class="sol-ans-txt">⚠️ ولا خيار من خيارات تمرين الكتاب (100، 110، 120.5، 113.72) بيطلع، فالجواب «غير ذلك».</div></div>
+</div></details>
+
+</div>
+<div class="block" id="mega-block"><h2><span class="idx">🧩</span> مثال شامل — كل الفصل بمسألة وحدة</h2><div id="mega"></div></div>
+
+<div id="case-study-mount"></div>
+
+<div class="block" id="flash"><h2><span class="idx">🗂️</span> بطاقات فلاش — اضغط على البطاقة لتقلبها</h2><div id="activity-flash"></div></div>
+
+<div class="next-actions">
+  <a href="chapter-9-practice.html" class="btn btn-teal">🧠 تدريب حر (بلا قفل)</a>
+  <a href="chapter-9-exam.html" class="btn btn-primary">📝 امتحان الفصل (يفتح الفصل العاشر)</a>
+  <a href="../index.html" class="btn btn-ghost">رجوع لخارطة المقرر</a>
+</div>
+</div>
+
+<div class="wrap" style="margin-bottom:28px"><div id="comments"></div></div>
+
+<footer class="site-footer">
+  <img src="../assets/img/support-channel-logo.png" alt="Support Channel" class="footer-logo">
+  <div class="footer-brand">Support Channel</div>
+  <div class="footer-links">
+    <a href="https://t.me/karkinlysupportchannel" target="_blank" rel="noopener">📢 قناة التلغرام</a>
+    <a href="https://t.me/karkinlySupportGroup" target="_blank" rel="noopener">💬 غروب النقاش</a>
+    <a href="https://t.me/SVU_BSCM_BOT" target="_blank" rel="noopener">🎥 بوت المحاضرات المسجلة</a>
+  </div>
+  <div class="prepared-by">Prepared by: Bashar Karkinly</div>
+  <div class="copyright">كلن ع تلغرام 🔵 · جميع الحقوق محفوظة لقناة Support Channel</div>
+</footer>
+
+<script src="../../../assets/config.js"></script>
+<script src="../../../assets/auth.js"></script>
+<script src="../../../assets/shell.js"></script>
+<script>SCShell.init();</script>
+<script src="../../../assets/comments.js"></script>
+<script>SCComments.mount(document.getElementById("comments"),{course_id:"GMA402",chapter_id:"9",lazy:true});</script>
+<script>window.SITE_PREFIX = "../";</script>
+<script src="../assets/app.js?v=20261216a"></script>
+<script src="../assets/data/course-manifest.js?v=20261216a"></script>
+<script src="../assets/extras.js?v=20261216a"></script>
+<script src="../assets/data/ch9-flashcards.js?v=20261216a"></script>
+<script>
+
+renderSortGame("sort-fac", {
+  hint: "كل حالة من أي عامل؟",
+  buckets: [ {key:"t", label:"اتجاه عام"}, {key:"c", label:"دورية"}, {key:"s", label:"موسمية"}, {key:"i", label:"غير منتظمة"} ],
+  items: [
+    {text:"زيادة مبيعات بوظة قرمشني كل صيف", bucket:"s", why:"بتتكرر بنفس الوقت كل سنة بسبب المناخ."},
+    {text:"زيادة مبيعات الشيبس بالأعياد", bucket:"s", why:"العادات والتقاليد ← موسمية."},
+    {text:"تزايد الإنتاج على مدى 10 سنين مع زيادة السكان", bucket:"t", why:"حركة مستمرة على المدى البعيد."},
+    {text:"هبوط مفاجئ بالمبيعات بسنة فيها زلزال", bucket:"i", why:"كوارث طبيعية ← غير منتظمة."},
+    {text:"موجات صعود وهبوط مع الدورات الاقتصادية", bucket:"c", why:"موجات متلاحقة ← دورية."},
+    {text:"إنتاج الزيتون (المعاومة)", bucket:"c", why:"مثال الكتاب على الدورية."}
+  ]
+});
+renderTrendLab("lab-trend", {title:"إنتاج قرمشني السنوي (طن)", note:"غيّر الأرقام أو سنة الأساس وشوف كيف بتتغيّر t والمعادلة.", yl:"الإنتاج", start:2019, base:2018, forecast:2026, y:[40, 44, 50, 52, 58, 63, 68]});
+renderSeasonLab("lab-season", {title:"مبيعات قرمشني الفصلية (ألف كيس)", note:"سلسلة بلا اتجاه عام. جرّب غيّر أي رقم.", rows:[[30, 45, 50, 35], [32, 48, 52, 36], [28, 44, 50, 34], [30, 47, 52, 35]]});
+renderCaseStudy("case-study-mount", {
+  title: "مبيعات الصيف",
+  scenario: "رنيم لقت إنو الرقم القياسي الموسمي لمبيعات قرمشني بالفصل التالت (الصيف) <b>125%</b>، والقيمة الاتجاهية للفصل التالت السنة الجاية <b>80</b> ألف كيس.",
+  question: "شو المبيعات المتوقعة للفصل التالت مع أثر الموسم؟",
+  options: ["100 ألف كيس", "64 ألف كيس", "80 ألف كيس", "125 ألف كيس"],
+  answerIndex: 0,
+  explanation: "لنأخد أثر الموسم <b>منضرب</b>: 80 × 1.25 = <b>100</b>. (القسمة 80 ÷ 1.25 = 64 هي لما بدنا <b>نعزل</b> الموسم.)"
+});
+renderMathProblem("mega", {
+  tag: "🧩 مثال شامل",
+  title: "رنيم بتدرس إنتاج قرمشني",
+  scenario: "إنتاج قرمشني (ألف طن) بالسنين 2020–2024: <b>20، 24، 27، 31، 33</b>. سنة الأساس <b>2019</b> (يعني t من 1 لـ 5). المجاميع: Σt = 15 ، Σy = 135 ، Σt² = 55.",
+  steps: [
+    {type:"num", q:"احسب <b>Σty</b>.", answer:438, hint:"1×20 + 2×24 + 3×27 + 4×31 + 5×33", explain:"20 + 48 + 81 + 124 + 165 ← 438", result:{label:"Σty", value:"438"}},
+    {type:"num", q:"احسب <b>الميل b</b>. (t̄ = 3 ، ȳ = 27)", answer:3.3, tol:0.001, hint:"(Σty − t̄Σy) ÷ (Σt² − t̄Σt)", explain:"(438 − 405) ÷ (55 − 45) = 33 ÷ 10 ← 3.3", result:{label:"b", value:"3.3"}},
+    {type:"num", q:"احسب <b>a</b>.", answer:17.1, tol:0.001, hint:"a = ȳ − b t̄", explain:"27 − 3.3 × 3 ← 17.1", result:{label:"a", value:"17.1"}},
+    {type:"mcq", q:"شو معنى b = 3.3؟", options:["الإنتاج بيزيد بالمتوسط 3.3 ألف طن كل سنة","الإنتاج بسنة الأساس","الرقم الموسمي"], answer:0, hint:"b = متوسط التغيّر السنوي.", explain:"b = متوسط التغيّر السنوي.", result:{label:"معنى b", value:"+3.3 بالسنة"}},
+    {type:"num", q:"شو متوسط الإنتاج بسنة الأساس <b>2019</b>؟", answer:17.1, tol:0.001, hint:"t = 0", explain:"ŷ = 17.1 + 3.3 × 0 ← 17.1", result:{label:"2019", value:"17.1"}},
+    {type:"num", q:"تنبّأ بإنتاج <b>2026</b>.", answer:40.2, tol:0.001, hint:"t = 7", explain:"17.1 + 3.3 × 7 ← 40.2", result:{label:"2026", value:"40.2"}},
+    {type:"num", q:"احسب <b>الرقم القياسي الدوري</b> لعام 2023 (%، لأقرب رقمين عشريين).", answer:102.31, tol:0.02, hint:"T(2023) = 17.1 + 3.3 × 4 = 30.3", explain:"31 ÷ 30.3 × 100 ← 102.31%", result:{label:"الدوري 2023", value:"102.31%"}}
+  ]
+});
+
+renderFlashcards("activity-flash", CH9_FLASHCARDS);
+</script>
+<script src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js" integrity="sha384-7zkQWkzuo3B5mTepMUcHkMB5jZaolc2xDwL6VFqjFALcbeS9Ggm/Yr2r3Dy4lfFg" crossorigin="anonymous"></script>
+<script src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js" integrity="sha384-43gviWU0YVjaDtb/GhzOouOXtZMP/7XUzwPTstBeZFe/+rCMvRwr4yROQP43s0Xk" crossorigin="anonymous"></script>
+<script src="../assets/math.js?v=20261216a"></script>
+</body>
+</html>

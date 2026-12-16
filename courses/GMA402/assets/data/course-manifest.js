@@ -10,7 +10,8 @@ const COURSE_CHAPTERS = [
   {num:5, key:"ch5", title:"التجربة والحادث", href:"chapters/chapter-5-lesson.html"},
   {num:6, key:"ch6", title:"الاحتمالات والعمليات عليها", href:"chapters/chapter-6-lesson.html"},
   {num:7, key:"ch7", title:"المتغيرات العشوائية والتوزيعات الاحتمالية", href:"chapters/chapter-7-lesson.html"},
-  {num:8, key:"ch8", title:"الارتباط والانحدار", href:"chapters/chapter-8-lesson.html"}
+  {num:8, key:"ch8", title:"الارتباط والانحدار", href:"chapters/chapter-8-lesson.html"},
+  {num:9, key:"ch9", title:"السلاسل الزمنية", href:"chapters/chapter-9-lesson.html"}
 ];
 
 /* صفحات مساعدة تظهر بالقائمة الجانبية تحت الفصول */

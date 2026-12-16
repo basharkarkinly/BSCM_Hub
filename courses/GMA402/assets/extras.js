@@ -858,3 +858,57 @@ function renderSeasonLab(containerId, cfg){
   }
   root.querySelector("textarea").addEventListener("input", run); run();
 }
+
+/* ===== GMA402 ف10: مختبر الأرقام القياسية (تجميعي، مناسيب، لاسبير، باش، فيشر، مارشال) ===== */
+function renderIndexLab(containerId, cfg){
+  const root = document.getElementById(containerId), B = x => `<bdi dir="ltr">${x}</bdi>`, F = v => xF4(xR(v, 2));
+  root.innerHTML = `<div class="lab"><div class="lab-head"><span class="lab-tag">🧪 مختبر الأرقام القياسية</span><b>${cfg.title}</b></div>
+    <p class="lab-list">${cfg.note || ""}</p>
+    <label class="fl-data"><span>كل سطر = سلعة: ${B("p₀ q₀ p₁ q₁")} (سعر وكمية الأساس، بعدين سعر وكمية المقارنة):</span><textarea rows="${cfg.rows.length}" data-k="d">${cfg.rows.map(r => r.join(" ")).join("\n")}</textarea></label>
+    <div class="lab-tabs ix-tabs"><button class="on" data-t="s">بسيطة</button><button data-t="w">مرجّحة بالكميات</button></div>
+    <div class="lab-out" data-o="o"></div></div>`;
+  let tab = "s";
+  root.querySelectorAll(".ix-tabs button").forEach(b => b.addEventListener("click", () => { tab = b.dataset.t; root.querySelectorAll(".ix-tabs button").forEach(x => x.classList.toggle("on", x === b)); run(); }));
+  const verdict = I => Math.abs(I - 100) < 0.005 ? "ما تغيّرت" : I > 100 ? `ارتفعت بنسبة <b>${F(I - 100)}%</b>` : `انخفضت بنسبة <b>${F(100 - I)}%</b>`;
+  function run(){
+    const o = root.querySelector('[data-o="o"]'), R = root.querySelector('[data-k="d"]').value.split("\n").map(l => l.replace(/[،,]/g, " ").split(/\s+/).filter(Boolean).map(Number)).filter(r => r.length);
+    if(!R.length || R.some(r => r.length !== 4 || r.some(isNaN) || r[0] <= 0)){ o.innerHTML = "⚠️ كل سطر لازم يكون فيه 4 أرقام، وسعر الأساس أكبر من صفر."; return; }
+    const S = f => R.reduce((a, r) => a + f(r[0], r[1], r[2], r[3]), 0), n = R.length;
+    if(tab === "s"){
+      const s0 = S(p => p), s1 = S((p, q, P) => P), rat = R.map(r => r[2] / r[0]), mean = rat.reduce((a, b) => a + b, 0) / n * 100, geo = Math.pow(rat.reduce((a, b) => a * b, 1), 1 / n) * 100;
+      o.innerHTML = `<div class="tbl-wrap"><table class="cmp lab-t lab-tight"><tr><th>السلعة</th><th>${B("p₀")}</th><th>${B("p₁")}</th><th>المنسوب ${B("p₁ ÷ p₀")}</th></tr>${R.map((r, i) => `<tr><td>${i + 1}</td><td>${B(F(r[0]))}</td><td>${B(F(r[2]))}</td><td>${B(xF4(rat[i]))}</td></tr>`).join("")}</table></div>
+        <div class="calc-lbl">① التجميعي البسيط</div><div class="m calc">${F(s1)} ÷ ${F(s0)} × 100 = ${F(s1 / s0 * 100)}%</div>
+        <div class="calc-lbl">② الوسط الحسابي للمناسيب</div><div class="m calc">${xF4(rat.reduce((a, b) => a + b, 0))} ÷ ${n} × 100 = ${F(mean)}%</div>
+        <div class="calc-lbl">③ الوسط الهندسي للمناسيب</div><div class="m calc">ⁿ√(جداء المناسيب) × 100 = ${F(geo)}%</div>
+        <div class="lab-list">✅ حسب التجميعي البسيط الأسعار ${verdict(s1 / s0 * 100)}.</div>`;
+      return;
+    }
+    const a = S((p, q, P) => P * q), b = S((p, q) => p * q), c = S((p, q, P, Q) => P * Q), d = S((p, q, P, Q) => p * Q), L = a / b * 100, P_ = c / d * 100, Fi = Math.sqrt(L * P_), M = (a + c) / (b + d) * 100;
+    o.innerHTML = `<div class="m calc">Σp₁q₀ = ${F(a)} ، Σp₀q₀ = ${F(b)}</div><div class="m calc">Σp₁q₁ = ${F(c)} ، Σp₀q₁ = ${F(d)}</div>
+      <div class="calc-lbl">① لاسبير (كميات الأساس)</div><div class="m calc">${F(a)} ÷ ${F(b)} × 100 = ${F(L)}%</div>
+      <div class="calc-lbl">② باش (كميات المقارنة)</div><div class="m calc">${F(c)} ÷ ${F(d)} × 100 = ${F(P_)}%</div>
+      <div class="calc-lbl">③ فيشر المثالي</div><div class="m calc">√(${F(L)} × ${F(P_)}) = ${F(Fi)}%</div>
+      <div class="calc-lbl">④ مارشال–إدجورث</div><div class="m calc">(${F(a)} + ${F(c)}) ÷ (${F(b)} + ${F(d)}) × 100 = ${F(M)}%</div>
+      <div class="lab-list">✅ حسب لاسبير الأسعار ${verdict(L)}، وفيشر دايماً بين لاسبير وباش.</div>`;
+  }
+  root.querySelector("textarea").addEventListener("input", run); run();
+}
+
+/* ===== GMA402 ف10: مختبر الدخل الحقيقي ===== */
+function renderRealLab(containerId, cfg){
+  const root = document.getElementById(containerId), B = x => `<bdi dir="ltr">${x}</bdi>`, F = v => xF4(xR(v, 2));
+  root.innerHTML = `<div class="lab"><div class="lab-head"><span class="lab-tag">🧪 مختبر الدخل الحقيقي</span><b>${cfg.title}</b></div>
+    <div class="pl-in"><label>الدخل بسنة الأساس <input type="number" data-k="y0" value="${cfg.y0}"></label><label>الدخل الاسمي هلأ <input type="number" data-k="y1" value="${cfg.y1}"></label><label>الرقم القياسي للأسعار <input type="number" data-k="i" value="${cfg.i}"></label></div>
+    <div class="lab-out" data-o="o"></div></div>`;
+  function run(){
+    const v = k => +root.querySelector(`[data-k="${k}"]`).value, y0 = v("y0"), y1 = v("y1"), I = v("i"), o = root.querySelector('[data-o="o"]');
+    if(!(I > 0)){ o.innerHTML = "⚠️ الرقم القياسي لازم يكون أكبر من صفر."; return; }
+    const real = y1 / I * 100, inc = real - y0, need = y0 * I / 100;
+    o.innerHTML = `<div class="calc-lbl">① الدخل الحقيقي (بأسعار الأساس)</div><div class="m calc">${F(y1)} ÷ ${F(I)} × 100 = ${F(real)}</div>
+      <div class="calc-lbl">② الزيادة الظاهرية (الاسمية)</div><div class="m calc">${F(y1)} − ${F(y0)} = ${F(y1 - y0)}</div>
+      <div class="calc-lbl">③ الزيادة الحقيقية</div><div class="m calc">${F(real)} − ${F(y0)} = ${F(inc)}</div>
+      <div class="calc-lbl">④ الدخل يلي لازم ناخدو لنعيش متل سنة الأساس</div><div class="m calc">${F(y0)} × ${F(I)} ÷ 100 = ${F(need)}</div>
+      <div class="lab-list">${inc >= 0 ? "✅ الدخل زاد <b>فعلياً</b>." : "⚠️ الزيادة <b>ظاهرية</b> بس: الدخل الحقيقي نقص."}</div>`;
+  }
+  root.querySelectorAll("input").forEach(t => t.addEventListener("input", run)); run();
+}

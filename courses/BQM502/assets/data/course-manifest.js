@@ -12,7 +12,7 @@ const COURSE_CHAPTERS = [
   {num:7, key:"ch7", title:"التخطيط الشبكي", href:"chapters/chapter-7-lesson.html"},
 ];
 
-/* صفحات مساعدة تظهر بالقائمة الجانبية تحت الفصول (تنضاف لما تنبني) */
+/* صفحات مساعدة تظهر بالقائمة الجانبية تحت الفصول */
 const COURSE_EXTRA_LINKS = [
   {title:"📝 الفحص النهائي الشامل", href:"pages/final-exam.html"},
   {title:"📐 ورقة المراجعة السريعة ولعبة الوصل", href:"pages/quick-reference.html"},

@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>الفصل 4 — البرمجة الخطية الثنائية | BQM502</title>
+<!-- og -->
+<meta name="description" content="شرح مبسّط، تدريب وامتحانات تفاعلية لمقرر BQM502 بحوث العمليات — مجاناً على Support Channel.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Support Channel">
+<meta property="og:title" content="الفصل 4 — البرمجة الخطية الثنائية | BQM502">
+<meta property="og:description" content="شرح مبسّط، تدريب وامتحانات تفاعلية لمقرر BQM502 بحوث العمليات — مجاناً على Support Channel.">
+<meta property="og:url" content="https://basharkarkinly.github.io/BSCM_Hub/courses/BQM502/chapters/chapter-4-lesson.html">
+<meta property="og:image" content="https://basharkarkinly.github.io/BSCM_Hub/assets/img/og-cover.jpg?v=2">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="ar_AR">
+<meta name="twitter:card" content="summary_large_image">
+<!-- /og -->
+<link rel="icon" type="image/png" sizes="192x192" href="../../../assets/img/favicon.png">
+<link rel="apple-touch-icon" href="../../../assets/img/favicon.png">
+<style>.guard{visibility:hidden}</style>
+<link rel="stylesheet" href="../assets/style.css?v=20261217bqm6">
+<link rel="stylesheet" href="../assets/extras.css?v=20261217bqm6">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" integrity="sha384-nB0miv6/jRmo5UMMR1wu3Gz6NLsoTkbqJghGIsx//Rlm+ZU03BU6SQNC66uf4l5+" crossorigin="anonymous">
+</head>
+<body class="guard">
+<div class="topbar">
+  <div class="brand"><a href="../../../index.html" title="الصفحة الرئيسية" style="display:flex;"><img src="../../../assets/img/support-channel-logo.png" alt="Support Channel" class="brand-logo"></a><a href="../index.html" style="text-decoration:none;">BQM502 — بحوث العمليات</a></div>
+  <nav><a href="../index.html">خارطة المقرر</a></nav>
+</div>
+<div class="lesson-header"><div class="wrap">
+<div class="eyebrow">الفصل الرابع</div><h1>البرمجة الخطية الثنائية</h1>
+<p>كل مسألة برمجة خطية إلها وجه تاني: البرنامج الثنائي. بهالفصل منتعلم كيف منبنيه من الأصلي بسطرين، وليش قيمتو المثلى بتساوي قيمة الأصلي، وشو بيعني سعر الظل لما مصباح يفكر يشتري شاحنة سادسة.</p>
+</div></div>
+<div class="wrap content">
+
+<div class="chapter-intro-box">
+  <h4>🔑 كلمات الفصل</h4>
+  <div>
+    <span class="keyword-chip">البرنامج الأصلي Primal</span><span class="keyword-chip">البرنامج الثنائي Dual</span>
+    <span class="keyword-chip">نظرية الثنائية</span><span class="keyword-chip">سعر الظل Shadow Price</span>
+    <span class="keyword-chip">التكلفة المخفضة Reduced Cost</span><span class="keyword-chip">متغير غير مقيد</span>
+  </div>
+  <p style="margin-top:10px;">⭐ النظري المطلوب هو <strong>أسئلة الفصول</strong>، وهي كلها ببنك أسئلة الفصل هون. ركّز على ⭐ والفخاخ.</p>
+</div>
+
+<div class="block" id="top-ideas"><h2><span class="idx">🎯</span> أهم أفكار الفصل للامتحان</h2>
+<div class="tbl-wrap"><table class="cmp top-ideas"><tr><th>قديش بتجي</th><th>الفكرة</th></tr>
+<tr><td><span class="t-fire">🔥🔥🔥</span><span class="t-freq">كتير كتير</span></td><td><a href="#formulation">صياغة الثنائي من الأصلي: مين بيصير وين</a></td></tr>
+<tr><td><span class="t-fire">🔥🔥🔥</span><span class="t-freq">كتير كتير</span></td><td><a href="#signs">قواعد الإشارات: قيد مساواة ومتغير غير مقيد</a></td></tr>
+<tr><td><span class="t-fire">🔥🔥</span><span class="t-freq">كتير</span></td><td><a href="#concept">نظرية الثنائية: الحل الأمثل بيتلاقى بنفس القيمة</a></td></tr>
+<tr><td><span class="t-fire">🔥🔥</span><span class="t-freq">كتير</span></td><td><a href="#shadow">سعر الظل: شو بتسوى وحدة مورد زيادة؟</a></td></tr>
+<tr><td><span class="t-fire">🔥</span><span class="t-freq">أحياناً</span></td><td><a href="#reduced">التكلفة المخفضة ومعنى القيد الثنائي</a></td></tr>
+<tr><td><span class="t-fire">🧩</span><span class="t-freq">بالآخر</span></td><td><a href="#mega">مثال شامل بيجمع الفصل بقصة وحدة</a></td></tr>
+</table></div></div>
+<div class="block" id="concept"><h2><span class="idx">1</span> شو هي الثنائية؟ وجهين لنفس المشكلة</h2>
+<div class="simple"><span class="simple-tag">💬 الفكرة ببساطة</span>كل برنامج خطي إلو <strong>توأم</strong>: الأصلي بيسأل «كيف نوزع الموارد لنربح أكتر؟» والثنائي بيسأل «شو قيمة هالموارد نفسها؟». نفس الأرقام، بس مرتبة بالعكس، والحل الأمثل للتنين بيعطي <strong>نفس القيمة</strong>.</div>
+<div class="idea-ex"><span class="idea-tag">🚚 عند مصباح كومبلكس — شركة «النقلة النوعية»</span>مصباح عندو 5 شاحنات وخطوط الشام وحلب وحمص واللاذقية. الأصلي: كم رحلة لكل خط حتى يعظّم الربح؟ الثنائي: إذا حدا بدو يستأجر شاحناتو وورديات سائقينو، شو أقل سعر عادل بيدفعو؟ وجهين لعملة وحدة.</div>
+<div class="def-box"><span class="def-tag">📌 تعريف بينحفظ</span><strong>البرنامج الثنائي Dual Program</strong>: برنامج خطي مرافق للبرنامج الأصلي Primal، يُبنى من نفس المعاملات بترتيب مختلف، ويُستخدم في التفسير الاقتصادي وتحليل الحساسية. ثنائي الثنائي هو الأصلي نفسه.</div>
+<h3 id="theorem">نظرية الثنائية ⭐</h3>
+<div class="tbl-wrap"><table class="cmp mem"><thead><tr><th>الفكرة</th><th>افهمها هيك</th><th>🧠 احفظا هيك</th></tr></thead><tbody><tr><td><strong>واحد إلو حل أمثل محدود</strong></td><td data-label="افهمها هيك">التاني كمان إلو حل أمثل، و<b>بنفس القيمة</b></td><td data-label="🧠 احفظا هيك">بيتلاقوا بالنص: Max بيطلع وMin بينزل</td></tr><tr><td><strong>واحد غير محدود Unbounded</strong></td><td data-label="افهمها هيك">التاني ما إلو حلول مقبولة أصلاً</td><td data-label="🧠 احفظا هيك">واحد طار للسما، التاني ما إلو أرض</td></tr><tr><td><strong>واحد ما إلو حل مقبول</strong></td><td data-label="افهمها هيك">التاني يا ما إلو حل مقبول يا غير محدود</td><td data-label="🧠 احفظا هيك">ما في أمثل عند حدا منن</td></tr></tbody></table></div>
+<div dir="ltr" style="text-align:center;">\(Max\ Z \le Min\ W\) &nbsp;·&nbsp; عند الأمثل: \(Z = W\)</div>
+<p>يعني أي حل مقبول للأصلي (تعظيم) قيمتو <strong>أصغر أو تساوي</strong> أي حل مقبول للثنائي (تصغير)، ووقت بيتساووا منعرف إنو وصلنا للأمثل وما عاد في أحسن.</p>
+<div class="example"><span class="tag">⚠️ فخ امتحان</span> «البرنامج الثنائي هو نفسه الأصلي مع تغيير Min إلى Max» ← <strong>خطأ</strong>. مو بس الإشارة بتنقلب: المتغيرات والقيود والمعاملات كلها بتتبدل أماكنها.</div>
+<p><strong>ليش منحتاجو عملياً؟</strong> إذا الأصلي قيودو كتيرة ومتغيراتو قليلة، الثنائي بيصير أصغر وأسهل بالحل بـSimplex. ومتغيراتو بتعطينا <strong>أسعار الظل</strong> للموارد، وهي ذهب لتحليل الحساسية.</p>
+</div>
+<div class="block" id="formulation"><h2><span class="idx">2</span> صياغة الثنائي: مين بيروح وين؟ ⭐</h2>
+<div class="simple"><span class="simple-tag">💬 الفكرة ببساطة</span>القاعدة الذهبية: <strong>كل قيد بالأصلي بيولّد متغير بالثنائي، وكل متغير بالأصلي بيولّد قيد بالثنائي</strong>. والمعاملات بتنقلب متل ما منقلب جدول: الصف بيصير عمود.</div>
+<div class="tbl-wrap"><table class="cmp mem"><thead><tr><th>الشغلة</th><th>افهمها هيك</th><th>🧠 احفظا هيك</th></tr></thead><tbody><tr><td><strong>تابع الهدف</strong></td><td data-label="افهمها هيك">Max بالأصلي بيصير Min بالثنائي، والعكس</td><td data-label="🧠 احفظا هيك">تعظيم ↔ تصغير</td></tr><tr><td><strong>عدد المتغيرات والقيود</strong></td><td data-label="افهمها هيك">قيود الأصلي = متغيرات الثنائي، ومتغيرات الأصلي = قيود الثنائي</td><td data-label="🧠 احفظا هيك">بيتبدلوا متل الكراسي الموسيقية</td></tr><tr><td><strong>معاملات الهدف والطرف التاني</strong></td><td data-label="افهمها هيك">معاملات هدف الأصلي بتصير الطرف التاني لقيود الثنائي، والطرف التاني للأصلي بيصير معاملات هدف الثنائي</td><td data-label="🧠 احفظا هيك">بيتبدلوا أماكنن</td></tr><tr><td><strong>مصفوفة المعاملات</strong></td><td data-label="افهمها هيك">صفوف الأصلي بتصير أعمدة بالثنائي (منقولة المصفوفة)</td><td data-label="🧠 احفظا هيك">دوّر الجدول على جنبو</td></tr></tbody></table></div>
+<h3>✍️ مثال الكتاب (ص176) خطوة خطوة</h3>
+<p>① الأصلي تعظيم، بمتغيرين وتلات قيود:</p>
+<div dir="ltr" style="text-align:center;">\(Max\ Z = 7x_1 + 15x_2\)</div>
+<div dir="ltr" style="text-align:center;">\(x_1 \le 5 \quad,\quad 2x_2 \le 20 \quad,\quad 3x_1 + 2x_2 \le 32\)</div>
+<p>② الثنائي تصغير، بتلات متغيرات (قد القيود) وقيدين (قد المتغيرات). معاملات هدفو هي الطرف التاني للأصلي: 5 و20 و32:</p>
+<div dir="ltr" style="text-align:center;">\(Min\ W = 5y_1 + 20y_2 + 32y_3\)</div>
+<p>③ كل عمود بالأصلي بيصير قيد بالثنائي، وطرفو التاني معامل الهدف الأصلي:</p>
+<div dir="ltr" style="text-align:center;">\(y_1 + 3y_3 \ge 7 \quad,\quad 2y_2 + 2y_3 \ge 15 \quad,\quad y_1,y_2,y_3 \ge 0\)</div>
+<div class="callout"><span class="tag">✅ الجواب</span> الثنائي جاهز: تصغير بتلات متغيرات وقيدين، وكل رقم فيه إجا من الأصلي بمكانو الجديد.</div>
+<div class="example"><span class="tag">⚠️ فخ امتحان</span> أكتر غلطة: تنسى إنو <strong>معامل المتغير الغايب صفر</strong>. بـ\(x_1\) ما في \(y_2\) لأنو معامل \(x_1\) بالقيد التاني صفر، مو لأننا نسيناه.</div>
+</div>
+<div class="block" id="signs"><h2><span class="idx">3</span> قواعد الإشارات: وين بيوقع الكل ⭐</h2>
+<div class="simple"><span class="simple-tag">💬 الفكرة ببساطة</span>قبل ما تبني الثنائي، <strong>وحّد شكل القيود</strong>: تعظيم مع قيود «أصغر أو يساوي»، أو تصغير مع «أكبر أو يساوي». القيد المخالف بينضرب بـ\(-1\) وبتنقلب إشارتو.</div>
+<div class="tbl-wrap"><table class="cmp mem"><thead><tr><th>الفكرة</th><th>افهمها هيك</th><th>🧠 احفظا هيك</th></tr></thead><tbody><tr><td><strong>قيد مساواة = بالأصلي</strong></td><td data-label="افهمها هيك">المتغير الثنائي المقابل <b>غير مقيد بالإشارة</b> (ممكن سالب)</td><td data-label="🧠 احفظا هيك">مساواة = حرية إشارة</td></tr><tr><td><strong>متغير غير مقيد بالأصلي</strong></td><td data-label="افهمها هيك">القيد الثنائي المقابل بيصير <b>مساواة</b></td><td data-label="🧠 احفظا هيك">حرية متغير = مساواة قيد</td></tr><tr><td><strong>قيد مخالف للشكل النظامي</strong></td><td data-label="افهمها هيك">منضربو بـ\(-1\) قبل التحويل، أو منتعامل مع إشارة المتغير الثنائي عكس المعتاد</td><td data-label="🧠 احفظا هيك">ظبّط الشكل قبل ما تقلب</td></tr><tr><td><strong>المتغيرات الثنائية عادة</strong></td><td data-label="افهمها هيك">غير سالبة بالشكل النظامي، بس مو دائماً: حسب شكل القيود</td><td data-label="🧠 احفظا هيك">مو كل \(y\) موجب بالضرورة</td></tr></tbody></table></div>
+<div class="def-box"><span class="def-tag">📌 تعريف بينحفظ</span>حسب المقرر: إذا كانت قيود البرنامج الأصلي على شكل <strong>معادلات</strong>، فإن متغيرات البرنامج الثنائي تكون <strong>غير مقيدة</strong> بالإشارة. وإذا كان متغير أصلي غير مقيد، يُجزّأ إلى فرق متغيرين غير سالبين.</div>
+<p>① المتغير غير المقيد \(x\) منجزّئو لجزء موجب وجزء سالب:</p>
+<div dir="ltr" style="text-align:center;">\(x = x^+ - x^- \quad,\quad x^+,x^- \ge 0\)</div>
+<p>② هيك بيقدر يدخل بجدول Simplex متل غيرو. انتبه: <strong>ناقص</strong> بين الجزأين، مو زائد.</p>
+<div class="idea-ex"><span class="idea-tag">🚚 عند مصباح كومبلكس — شركة «النقلة النوعية»</span>عند مصباح: قيد «الشاحنات الخمسة لازم تشتغل كلها اليوم» هو مساواة، فالمتغير الثنائي المقابل ممكن يطلع سالب. مو غلط بالحساب، هي طبيعة قيد المساواة.</div>
+<div class="example"><span class="tag">⚠️ فخ امتحان</span> سؤال الدورات المحبوب: «إشارات المتغيرات الثنائية بالضرورة موجبة» ← <strong>خطأ</strong>. ممكن تكون غير مقيدة بسالب أو موجب حسب شكل القيود.</div>
+</div>
+<div class="block" id="relation"><h2><span class="idx">4</span> العلاقة بين البرنامجين وجدول Simplex</h2>
+<div class="simple"><span class="simple-tag">💬 الفكرة ببساطة</span>وقت بتحل الأصلي بـSimplex وبتوصل للأمثل، <strong>الحل الثنائي بيكون قاعد بنفس الجدول</strong>، بسطر تابع الهدف تحت أعمدة متغيرات الفرق. ما في داعي تحل من أول وجديد.</div>
+<div class="tbl-wrap"><table class="cmp mem"><thead><tr><th>الفكرة</th><th>افهمها هيك</th><th>🧠 احفظا هيك</th></tr></thead><tbody><tr><td><strong>قيم المتغيرات الثنائية</strong></td><td data-label="افهمها هيك">من سطر الهدف بالجدول الأمثل، تحت أعمدة متغيرات الفرق الأولية</td><td data-label="🧠 احفظا هيك">دور عليها بجدولك، ما تحسب من الصفر</td></tr><tr><td><strong>مصفوفة الحل الحالي</strong></td><td data-label="افهمها هيك">هي مقلوب مصفوفة معاملات أعمدة القاعدة الأولية بجدول البدء</td><td data-label="🧠 احفظا هيك">المقلوب هو مفتاح الجدول كلو</td></tr><tr><td><strong>عمود قيد بالدورة الحالية</strong></td><td data-label="افهمها هيك">جداء مقلوب مصفوفة الدورة الحالية بالعمود الأصلي للقيد</td><td data-label="🧠 احفظا هيك">جديد = مقلوب × أصلي</td></tr><tr><td><strong>المصفوفات بالحل</strong></td><td data-label="افهمها هيك">جداول Simplex هي مصفوفات أصلاً، وعملياتها عمليات مصفوفات</td><td data-label="🧠 احفظا هيك">الجدول مصفوفة متنكرة</td></tr></tbody></table></div>
+<p>① إذا متغير قاعدي قيمتو بجدول البدء صفر وبالحل النهائي 7، فالمتغير الثنائي المقابل بينحسب بجمع القيمتين حسب المقرر:</p>
+<div dir="ltr" style="text-align:center;">\(y = 7 + 0 = 7\)</div>
+<div class="callout"><span class="tag">✅ الجواب</span> قيمة المتغير الثنائي 7، مو صفر ولا سالب سبعة.</div>
+<div class="example"><span class="tag">⚠️ فخ امتحان</span> «لا يمكن أبداً استخدام المصفوفات في حل البرنامج الخطي» ← <strong>خطأ</strong>. جداول Simplex مصفوفات، والمقلوب بيشرح كل دورة.</div>
+<p>الفكرة العملية: حلّيت واحد من البرنامجين؟ التاني انحل معو. اختار الأصغر قيوداً ومتغيرات ووفّر على حالك الحساب.</p>
+</div>
+<div class="block" id="shadow"><h2><span class="idx">5</span> سعر الظل: شو بتسوى وحدة مورد زيادة؟ ⭐</h2>
+<div class="simple"><span class="simple-tag">💬 الفكرة ببساطة</span>المتغير الثنائي \(y_i\) هو <strong>سعر الظل Shadow Price</strong> للمورد \(i\): قديش بيزيد الربح الأمثل إذا زدنا هالمورد وحدة وحدة بس، وباقي الشغلات ثابتة.</div>
+<div class="def-box"><span class="def-tag">📌 تعريف بينحفظ</span><strong>سعر الظل</strong>: مساهمة الوحدة المعيارية من المورد \(i\) في قيمة تابع الهدف عند الحل الأمثل، أي مقدار تحسّن القيمة المثلى عند زيادة المتاح من المورد بوحدة واحدة.</div>
+<div class="idea-ex"><span class="idea-tag">🚚 عند مصباح كومبلكس — شركة «النقلة النوعية»</span>إذا سعر ظل الشاحنة عند مصباح 20 ألف، فشاحنة سادسة بتزيد ربحو اليومي 20 ألف تقريباً. إذا أجارها اليومي أقل من 20، بيستأجرها وهو مغمض. إذا أكتر، بيتركها. هيك بيتحول الرقم لقرار.</div>
+<div class="tbl-wrap"><table class="cmp mem"><thead><tr><th>الفكرة</th><th>افهمها هيك</th><th>🧠 احفظا هيك</th></tr></thead><tbody><tr><td><strong>سعر ظل موجب</strong></td><td data-label="افهمها هيك">المورد نادر ومستعمل كلو، وحدة زيادة بتفيد</td><td data-label="🧠 احفظا هيك">الجيبة فاضية وكل ليرة بتفرق</td></tr><tr><td><strong>سعر ظل صفر</strong></td><td data-label="افهمها هيك">المورد فيه فائض أصلاً، الزيادة ما بتغير شي</td><td data-label="🧠 احفظا هيك">عندك مي زيادة، كباية زيادة ما بترويك أكتر</td></tr><tr><td><strong>الطرف التاني بالثنائي</strong></td><td data-label="افهمها هيك">الحد الأدنى لمساهمة الموارد، يعني أقل قيمة عادلة إلها</td><td data-label="🧠 احفظا هيك">أرضية السعر، ما بينزل عنها</td></tr></tbody></table></div>
+<p>① عند الأمثل، قيمة الموارد كلها بتساوي الربح الأمثل:</p>
+<div dir="ltr" style="text-align:center;">\(W = b_1y_1 + b_2y_2 + \dots + b_my_m = Z\)</div>
+<p>② يعني الربح الأمثل هو بالضبط قيمة الموارد النادرة بأسعار ظلها، لا أكتر ولا أقل.</p>
+<div class="example"><span class="tag">⚠️ فخ امتحان</span> إذا \(Z\) أصغر تماماً من \(W\) فالحل لسا مو أمثل، والنظام الاقتصادي <strong>غير مستقر Unstable</strong> حسب المقرر. الأمثل بس وقت بيتساووا.</div>
+</div>
+<div class="block" id="reduced"><h2><span class="idx">6</span> التكلفة المخفضة ومعنى القيد الثنائي</h2>
+<div class="simple"><span class="simple-tag">💬 الفكرة ببساطة</span>القيد الثنائي بيقارن لكل نشاط: <strong>قيمة الموارد يلي بيستهلكها</strong> مقابل <strong>ربحو</strong>. إذا الاستهلاك أغلى من الربح، النشاط ما بيستاهل يدخل الحل.</div>
+<p>① التكلفة المخفضة للنشاط \(j\) هي الفرق بين قيمة موارده المستهلكة وإيراده:</p>
+<div dir="ltr" style="text-align:center;">\(\text{Reduced Cost}_j = \sum_i a_{ij}y_i - c_j\)</div>
+<p>② إذا الفرق موجب، النشاط بيخسر إذا دخل، فبيضل برا الحل الأمثل. وإذا صفر، النشاط داخل الحل أو على الحفة.</p>
+<div class="tbl-wrap"><table class="cmp mem"><thead><tr><th>الفكرة</th><th>افهمها هيك</th><th>🧠 احفظا هيك</th></tr></thead><tbody><tr><td><strong>نشاط داخل الحل الأمثل</strong></td><td data-label="افهمها هيك">قيمة موارده = ربحو بالضبط، تكلفتو المخفضة صفر</td><td data-label="🧠 احفظا هيك">بيغطي حالو على القد</td></tr><tr><td><strong>نشاط برا الحل</strong></td><td data-label="افهمها هيك">موارده أغلى من ربحو، تكلفتو المخفضة موجبة</td><td data-label="🧠 احفظا هيك">بياكل أكتر ما بيطعمي</td></tr><tr><td><strong>معامل متغير بالهدف</strong></td><td data-label="افهمها هيك">الفرق بين طرفي قيدو الثنائي الأيسر والأيمن</td><td data-label="🧠 احفظا هيك">المعامل بيحكي قصة القيد</td></tr></tbody></table></div>
+<div class="idea-ex"><span class="idea-tag">🚚 عند مصباح كومبلكس — شركة «النقلة النوعية»</span>خط اللاذقية عند مصباح إذا استهلك شاحنة وورديات قيمتها بأسعار الظل أكتر من ربح الرحلة، مصباح بيوقفو بهدوء. مو لأنو الخط سيئ، لأنو الموارد بتروح لمكان أربح.</div>
+<div class="example"><span class="tag">⚠️ فخ امتحان</span> التكلفة المخفضة مو هي سعر الظل: سعر الظل للمورد، والتكلفة المخفضة للنشاط. خلطهن بيكلفك السؤال.</div>
+</div>
+<div class="block" id="application"><h2><span class="idx">7</span> تطبيق مصباح: خطا الشام وحلب</h2>
+<div class="simple"><span class="simple-tag">💬 الفكرة ببساطة</span>منجمع الفصل بقصة وحدة: مصباح بيوزع رحلاتو بين خطين، ومنبني الثنائي ومنقرأ أسعار الظل ومناخد قرار شراء.</div>
+<p>مصباح عندو <strong>5 شاحنات</strong> و8 ورديات سائقين و8 وحدات وقود. رحلة الشام \(x_1\) ربحها 40 ألف وبتستهلك شاحنة وورديتين ووحدة وقود، ورحلة حلب \(x_2\) ربحها 30 وبتستهلك شاحنة ووردية ووحدتين وقود.</p>
+<p>① البرنامج الأصلي:</p>
+<div dir="ltr" style="text-align:center;">\(Max\ Z = 40x_1 + 30x_2\)</div>
+<div dir="ltr" style="text-align:center;">\(x_1 + x_2 \le 5 \quad,\quad 2x_1 + x_2 \le 8 \quad,\quad x_1 + 2x_2 \le 8\)</div>
+<p>② الحل الأمثل عند تقاطع قيدي الشاحنات والورديات:</p>
+<div dir="ltr" style="text-align:center;">\(x_1 = 3 \quad,\quad x_2 = 2 \quad,\quad Z = 40(3) + 30(2) = 180\)</div>
+<p>③ البرنامج الثنائي، تلات متغيرات بعدد القيود:</p>
+<div dir="ltr" style="text-align:center;">\(Min\ W = 5y_1 + 8y_2 + 8y_3\)</div>
+<div dir="ltr" style="text-align:center;">\(y_1 + 2y_2 + y_3 \ge 40 \quad,\quad y_1 + y_2 + 2y_3 \ge 30\)</div>
+<p>④ الوقود فيه فائض (المستعمل 7 من 8) فسعر ظلو صفر، ومنحل الباقي:</p>
+<div dir="ltr" style="text-align:center;">\(y_1 = 20 \quad,\quad y_2 = 10 \quad,\quad y_3 = 0 \quad,\quad W = 5(20) + 8(10) = 180 = Z\)</div>
+<div class="callout"><span class="tag">✅ الجواب</span> 3 رحلات شام ورحلتا حلب، ربح 180 ألف. سعر ظل الشاحنة 20 والوردية 10 والوقود صفر.</div>
+<div class="idea-ex"><span class="idea-tag">🚚 عند مصباح كومبلكس — شركة «النقلة النوعية»</span>قرار مصباح: شاحنة سادسة بتزيد الربح 20 ألف باليوم تقريباً، ووردية سائق زيادة بتزيدو 10. أما وقود زيادة فما بيفيدو بشي، عندو فائض أصلاً.</div>
+</div>
+<div class="block" id="activity"><h2><span class="idx">🎮</span> جرّب بإيدك</h2>
+<p>🎮 <strong>لعبة وصل:</strong> كل الأزواج قدامك سوا بعمودين. اكبس على المصطلح وبعدين على يلي بيطابقو:</p>
+<div id="activity-match"></div>
+<p style="margin-top:14px;">🧺 <strong>صنّف:</strong> كل موقف عند مصباح، شو بيمثل؟</p>
+<div id="activity-sort"></div>
+</div>
+
+<div class="block" id="mega-block"><h2><span class="idx">🧩</span> المثال الشامل</h2><div id="mega"></div></div>
+<div class="block" id="flash"><h2><span class="idx">🗂️</span> بطاقات فلاش — اضغط على البطاقة لتقلبها</h2><div id="activity-flash"></div></div>
+<div class="next-actions">
+  <a href="chapter-4-practice.html" class="btn btn-teal">✏️ تدريب حر على الفصل</a>
+  <a href="chapter-4-exam.html" class="btn btn-primary">📝 امتحان الفصل</a>
+  <a href="../index.html" class="btn btn-ghost">خارطة المقرر</a>
+</div>
+</div>
+<div class="wrap" style="margin-bottom:28px"><div id="comments"></div></div>
+
+<footer class="site-footer">
+  <img src="../../../assets/img/support-channel-logo.png" alt="Support Channel" class="footer-logo">
+  <div class="footer-brand">Support Channel</div>
+  <div class="footer-links">
+    <a href="https://t.me/karkinlysupportchannel" target="_blank" rel="noopener">📢 قناة التلغرام</a>
+    <a href="https://t.me/karkinlySupportGroup" target="_blank" rel="noopener">💬 غروب النقاش</a>
+    <a href="https://t.me/SVU_BSCM_BOT" target="_blank" rel="noopener">🎥 بوت المحاضرات المسجلة</a>
+  </div>
+  <div class="prepared-by">Prepared by: Bashar Karkinly</div>
+  <div class="copyright">كلن ع تلغرام 🔵 · جميع الحقوق محفوظة لقناة Support Channel</div>
+</footer>
+<script src="../../../assets/config.js"></script>
+<script src="../../../assets/auth.js"></script>
+<script src="../../../assets/shell.js?v=20261215c"></script>
+<script>SCShell.init();</script>
+<script src="../../../assets/comments.js"></script>
+<script>SCComments.mount(document.getElementById("comments"),{course_id:"BQM502",chapter_id:"4",lazy:true});</script>
+<script>window.SITE_PREFIX = "../";</script>
+<script src="../assets/app.js?v=20261217bqm6"></script>
+<script src="../assets/data/course-manifest.js?v=20261217bqm6"></script>
+<script src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js" integrity="sha384-7zkQWkzuo3B5mTepMUcHkMB5jZaolc2xDwL6VFqjFALcbeS9Ggm/Yr2r3Dy4lfFg" crossorigin="anonymous"></script>
+<script src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js" integrity="sha384-43gviWU0YVjaDtb/GhzOouOXtZMP/7XUzwPTstBeZFe/+rCMvRwr4yROQP43s0Xk" crossorigin="anonymous"></script>
+<script src="../assets/math.js?v=20261217bqm6"></script>
+<script src="../assets/extras.js?v=20261217bqm6"></script>
+<script src="../assets/data/ch4-flashcards.js?v=20261217bqm6"></script>
+<script>
+renderMatchGame("activity-match", [{"left": "سعر الظل", "right": "قيمة وحدة مورد زيادة"}, {"left": "التكلفة المخفضة", "right": "موارد النشاط ناقص ربحو"}, {"left": "قيد مساواة", "right": "متغير ثنائي غير مقيد"}, {"left": "متغير غير مقيد", "right": "قيد ثنائي مساواة"}, {"left": "ثنائي الثنائي", "right": "البرنامج الأصلي نفسه"}, {"left": "Z أصغر من W", "right": "لسا ما وصلنا للأمثل"}], {right:"المصطلح", left:"شو بيعني"});
+renderSortGame("activity-sort", {"hint": "صنّف كل موقف: سعر ظل، تكلفة مخفضة، ولا قاعدة صياغة؟", "buckets": [{"key": "shadow", "label": "سعر ظل"}, {"key": "reduced", "label": "تكلفة مخفضة"}, {"key": "rule", "label": "قاعدة صياغة"}], "items": [{"text": "شاحنة سادسة بتزيد ربح مصباح 20 ألف", "bucket": "shadow", "why": "قيمة وحدة مورد زيادة هي سعر الظل."}, {"text": "خط اللاذقية بيستهلك موارد أغلى من ربحو", "bucket": "reduced", "why": "الفرق بين قيمة الموارد والربح هو التكلفة المخفضة."}, {"text": "كل قيد بالأصلي بيولد متغير بالثنائي", "bucket": "rule", "why": "هي قاعدة بناء الثنائي الأساسية."}, {"text": "الوقود فيه فائض فقيمتو الإضافية صفر", "bucket": "shadow", "why": "سعر ظل المورد الفائض صفر."}, {"text": "نشاط داخل الحل تكلفتو المخفضة صفر", "bucket": "reduced", "why": "قيمة موارده تساوي ربحه بالضبط."}, {"text": "Max بالأصلي بيصير Min بالثنائي", "bucket": "rule", "why": "اتجاه الهدف بينقلب دائماً."}]});renderMathProblem("mega", {"title": "مصباح كومبلكس وشاحنة سادسة؟", "scenario": "«النقلة النوعية» عندها 5 شاحنات و8 ورديات و8 وحدات وقود. رحلة الشام ربحها 40 ألف ورحلة حلب 30 ألف. امشِ مع مصباح من الأصلي للثنائي لقرار الشراء:", "steps": [{"type": "choice", "q": "الأصلي: Max Z = 40x1 + 30x2 بتلات قيود موارد. شو شكل البرنامج الثنائي؟", "options": ["تعظيم بمتغيرين وتلات قيود", "تصغير بتلات متغيرات وقيدين", "تصغير بمتغيرين وقيدين", "تعظيم بتلات متغيرات وقيدين"], "answer": 1, "hint": "القيود بتصير متغيرات والمتغيرات بتصير قيود، والهدف بينقلب.", "explain": "تلات قيود أصلية يعني تلات متغيرات ثنائية، ومتغيران أصليان يعني قيدين ثنائيين، والتعظيم بيصير تصغير.", "result": {"label": "الثنائي", "value": "Min بتلات متغيرات وقيدين"}}, {"type": "choice", "q": "شو معاملات تابع هدف الثنائي Min W؟", "options": ["40 و30", "5 و8 و8", "1 و2 و1", "40 و30 و5"], "answer": 1, "hint": "هي الطرف التاني لقيود الأصلي.", "explain": "الطرف التاني للأصلي 5 و8 و8 بيصير معاملات هدف الثنائي: Min W = 5y1 + 8y2 + 8y3.", "result": {"label": "هدف الثنائي", "value": "Min W = 5y1 + 8y2 + 8y3"}}, {"type": "choice", "q": "الحل الأمثل الأصلي x1=3 وx2=2. شو قيمة الربح الأمثل Z؟", "options": ["150 ألف", "170 ألف", "180 ألف", "210 آلاف"], "answer": 2, "hint": "40 ضرب 3 زائد 30 ضرب 2.", "explain": "Z = 40(3) + 30(2) = 120 + 60 = 180 ألف.", "result": {"label": "الربح الأمثل", "value": "180 ألف"}}, {"type": "choice", "q": "الوقود المستعمل 7 من 8، فيه فائض. شو سعر ظل الوقود y3؟", "options": ["20", "10", "5", "صفر"], "answer": 3, "hint": "المورد الفائض وحدة زيادة منو ما بتفيد.", "explain": "سعر ظل المورد الفائض صفر، لأنو الزيادة ما بتغير الربح الأمثل.", "result": {"label": "سعر ظل الوقود", "value": "صفر"}}, {"type": "choice", "q": "من معادلتي الثنائي مع y3=0 بيطلع y1=20 وy2=10. شو قيمة W؟", "options": ["160 ألف", "180 ألف", "200 ألف", "150 ألف"], "answer": 1, "hint": "5 ضرب 20 زائد 8 ضرب 10.", "explain": "W = 5(20) + 8(10) + 8(0) = 180، بتساوي Z تماماً، فالحل أمثل مؤكد.", "result": {"label": "قيمة الثنائي", "value": "W = 180 = Z"}}, {"type": "choice", "q": "عُرضت على مصباح شاحنة سادسة بأجار يومي 15 ألفاً. سعر ظل الشاحنة 20. شو القرار؟", "options": ["يرفض، الأجار خسارة", "يقبل، بتزيد ربحو صافياً 5 آلاف تقريباً", "يقبل بس إذا نزل الأجار للصفر", "ما في علاقة بين سعر الظل والقرار"], "answer": 1, "hint": "قارن سعر الظل بتكلفة الوحدة الزيادة.", "explain": "الشاحنة الزيادة بتضيف 20 ألف ربح وبتكلف 15، صافي الربح 5 آلاف باليوم تقريباً.", "result": {"label": "القرار", "value": "يستأجر الشاحنة السادسة"}}], "finish": "<p>بقصة وحدة مرقنا على: <b>بناء الثنائي، تساوي القيمتين عند الأمثل، أسعار الظل، وقرار اقتصادي حقيقي</b>.</p>", "tag": "🧩 مثال شامل"});
+renderFlashcards("activity-flash", CH4_FLASHCARDS);
+</script>
+</body>
+</html>

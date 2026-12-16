@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>الفصل 7 — التخطيط الشبكي | BQM502</title>
+<!-- og -->
+<meta name="description" content="شرح مبسّط، تدريب وامتحانات تفاعلية لمقرر BQM502 بحوث العمليات — مجاناً على Support Channel.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Support Channel">
+<meta property="og:title" content="الفصل 7 — التخطيط الشبكي | BQM502">
+<meta property="og:description" content="شرح مبسّط، تدريب وامتحانات تفاعلية لمقرر BQM502 بحوث العمليات — مجاناً على Support Channel.">
+<meta property="og:url" content="https://basharkarkinly.github.io/BSCM_Hub/courses/BQM502/chapters/chapter-7-lesson.html">
+<meta property="og:image" content="https://basharkarkinly.github.io/BSCM_Hub/assets/img/og-cover.jpg?v=2">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="ar_AR">
+<meta name="twitter:card" content="summary_large_image">
+<!-- /og -->
+<link rel="icon" type="image/png" sizes="192x192" href="../../../assets/img/favicon.png">
+<link rel="apple-touch-icon" href="../../../assets/img/favicon.png">
+<style>.guard{visibility:hidden}</style>
+<link rel="stylesheet" href="../assets/style.css?v=20261217bqm6">
+<link rel="stylesheet" href="../assets/extras.css?v=20261217bqm6">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" integrity="sha384-nB0miv6/jRmo5UMMR1wu3Gz6NLsoTkbqJghGIsx//Rlm+ZU03BU6SQNC66uf4l5+" crossorigin="anonymous">
+</head>
+<body class="guard">
+<div class="topbar">
+  <div class="brand"><a href="../../../index.html" title="الصفحة الرئيسية" style="display:flex;"><img src="../../../assets/img/support-channel-logo.png" alt="Support Channel" class="brand-logo"></a><a href="../index.html" style="text-decoration:none;">BQM502 — بحوث العمليات</a></div>
+  <nav><a href="../index.html">خارطة المقرر</a></nav>
+</div>
+<div class="lesson-header"><div class="wrap">
+<div class="eyebrow">الفصل السابع</div><h1>التخطيط الشبكي</h1>
+<p>مصباح بدو يفتح خط جديد ومستودع، وكل نشاط معلّق بنشاط قبلو. هالفصل بيعلّمك ترسم المشروع شبكة، تلاقي المسار الحرج يلي بيحدد مدة المشروع كلها، وتحسب احتمال تخلص عالوقت بـPERT، وتسرّع الشغل بأرخص طريقة ممكنة.</p>
+</div></div>
+<div class="wrap content">
+
+<div class="chapter-intro-box">
+  <h4>🔑 كلمات الفصل</h4>
+  <div>
+    <span class="keyword-chip">شبكة الأعمال</span><span class="keyword-chip">النشاط والحدث</span>
+    <span class="keyword-chip">المسار الحرج CPM</span><span class="keyword-chip">الوقت الفائض</span>
+    <span class="keyword-chip">PERT</span><span class="keyword-chip">التسريع Crashing</span>
+    <span class="keyword-chip">مخطط جانت Gantt</span>
+  </div>
+  <p style="margin-top:10px;">⭐ النظري المطلوب هو <strong>أسئلة الفصل</strong> (ص356–360)، وهي كلها ببنك أسئلة الفصل هون. والمسائل غالباً: <strong>مسار حرج ومدتو</strong>، و<strong>وقت متوقع واحتمال بـPERT</strong>.</p>
+</div>
+
+<div class="block" id="top-ideas"><h2><span class="idx">🎯</span> أهم أفكار الفصل للامتحان</h2>
+<div class="tbl-wrap"><table class="cmp top-ideas"><tr><th>قديش بتجي</th><th>الفكرة</th></tr>
+<tr><td><span class="t-fire">🔥🔥🔥</span><span class="t-freq">كتير كتير</span></td><td><a href="#cpm">المسار الحرج CPM: أمامي وخلفي وفائض</a></td></tr>
+<tr><td><span class="t-fire">🔥🔥🔥</span><span class="t-freq">كتير كتير</span></td><td><a href="#pert">PERT: وقت متوقع وتباين واحتمال الإنهاء</a></td></tr>
+<tr><td><span class="t-fire">🔥🔥</span><span class="t-freq">كتير</span></td><td><a href="#elements">النشاط والحدث والسابق واللاحق والوهمي</a></td></tr>
+<tr><td><span class="t-fire">🔥🔥</span><span class="t-freq">كتير</span></td><td><a href="#gantt">مخطط جانت: شو بيعمل وشو ما بيعمل</a></td></tr>
+<tr><td><span class="t-fire">🔥</span><span class="t-freq">أحياناً</span></td><td><a href="#crashing">تسريع المشروع بأقل كلفة إضافية</a></td></tr>
+<tr><td><span class="t-fire">🔥</span><span class="t-freq">أحياناً</span></td><td><a href="#concept">المشروع والتخطيط والجدولة والرقابة</a></td></tr>
+<tr><td><span class="t-fire">🧩</span><span class="t-freq">بالآخر</span></td><td><a href="#mega">مثال شامل: فتح خط اللاذقية والمستودع</a></td></tr>
+</table></div></div>
+<div class="block" id="concept"><h2><span class="idx">1</span> شو هو المشروع والتخطيط الشبكي؟</h2>
+<div class="simple"><span class="simple-tag">💬 الفكرة ببساطة</span>المشروع شغل إلو بداية ونهاية وهدف، وأنشطتو معلّقة ببعض: في شغل ما بيبلّش قبل ما يخلص غيرو. التخطيط الشبكي بيرسم هالتعليق خريطة، وبيقلك أيمتى بيخلص المشروع ووين الخطر.</div>
+<div class="idea-ex"><span class="idea-tag">🚚 عند مصباح كومبلكس — شركة «النقلة النوعية»</span>مصباح كومبلكس قرر يفتح خط اللاذقية مع مستودع جديد بشركة «النقلة النوعية»: اختيار موقع، تراخيص، تجهيز مستودع، توظيف سائقين، تجهيز الشاحنات الخمسة، تجربة الخط، وبعدين الإطلاق. هي أنشطة مشروعنا الجاري طول الفصل.</div>
+<div class="def-box"><span class="def-tag">📌 تعريف بينحفظ</span><strong>المشروع</strong>: مجموعة من الأنشطة المتداخلة التي يجب تنفيذها في تتابع محدد بهدف إنجاز المشروع كاملاً، حيث بعض الأنشطة لا يمكن البدء فيها قبل الانتهاء من أنشطة أخرى. و<strong>شبكة الأعمال</strong>: تمثيل بياني لمجموعة الأنشطة المرتبطة والمتتابعة التي يتكون منها المشروع.</div>
+<div class="tbl-wrap"><table class="cmp mem"><thead><tr><th>المرحلة</th><th>افهمها هيك</th><th>🧠 احفظا هيك</th></tr></thead><tbody><tr><td><strong>1. التخطيط</strong></td><td data-label="افهمها هيك">منقسّم المشروع لأنشطة ومنحدد علاقاتها وأهدافو</td><td data-label="🧠 احفظا هيك">الخريطة قبل المشي</td></tr><tr><td><strong>2. الجدولة</strong></td><td data-label="افهمها هيك">ربط الأنشطة بالزمن: بداية ونهاية كل نشاط ومواردو</td><td data-label="🧠 احفظا هيك">الخريطة مع ساعة</td></tr><tr><td><strong>3. الرقابة والسيطرة</strong></td><td data-label="افهمها هيك">منقارن التقدم الفعلي بالجدول ومنحدّث الشبكة</td><td data-label="🧠 احفظا هيك">عينك عالطريق وانت ماشي</td></tr></tbody></table></div>
+<p>ليش الشبكة مفيدة؟ بتحدد <strong>المدة المتوقعة</strong> للمشروع، والأنشطة يلي تأخيرها بيأخر الكل، و<strong>الوقت الفائض</strong> يلي فينا نأجل فيه الأنشطة غير الحرجة، و<strong>احتمال إنهاء المشروع بوقت معين</strong>. وبدون خطة سابقة ما فينا نعمل جدولة أصلاً.</p>
+<div class="example"><span class="tag">⚠️ فخ امتحان</span> «يحتوي أسلوب خرائط جانت على طريقة المسار الحرج وطريقة بيرت» ← <strong>خطأ</strong>. الصح: أسلوب <strong>الشبكات</strong> هو يلي بيحتوي CPM وPERT، وجانت أداة جدولة ومتابعة بس.</div>
+</div>
+<div class="block" id="elements"><h2><span class="idx">2</span> النشاط والحدث: لغة الشبكة</h2>
+<div class="simple"><span class="simple-tag">💬 الفكرة ببساطة</span>بالشبكة عنصرين بس: <strong>سهم</strong> هو الشغل يلي بياخد وقت، و<strong>دائرة</strong> هي لحظة وصول ما بتاخد لا وقت ولا موارد. كل شي تاني تفاصيل على هالأساس.</div>
+<div class="def-box"><span class="def-tag">📌 تعريف بينحفظ</span><strong>النشاط</strong>: جزء من المشروع يمثل العمل اللازم لإنهاء مهمة معينة، ويتطلب وقتاً وموارد، ويُمثَّل بسهم. و<strong>الحدث</strong>: إنجاز يتم عند نقطة معروفة من الزمن، لا يحتاج إلى وقت أو موارد، ويُمثَّل بدائرة.</div>
+<div class="tbl-wrap"><table class="cmp mem"><thead><tr><th>الفكرة</th><th>افهمها هيك</th><th>🧠 احفظا هيك</th></tr></thead><tbody><tr><td><strong>النشاط السابق</strong></td><td data-label="افهمها هيك">يتوقف على تنفيذه إمكانية البدء بتنفيذ نشاط آخر</td><td data-label="🧠 احفظا هيك">الباب يلي لازم ينفتح أول</td></tr><tr><td><strong>النشاط اللاحق</strong></td><td data-label="افهمها هيك">يمكن البدء بتنفيذه بعد إتمام إنجاز نشاط سابق</td><td data-label="🧠 احفظا هيك">يلي بيجي بعد ما ينفتح الباب</td></tr><tr><td><strong>نشاط حقيقي</strong></td><td data-label="افهمها هيك">عمل فعلي بياخد وقت وموارد، متل تجهيز المستودع</td><td data-label="🧠 احفظا هيك">شغل بالإيد</td></tr><tr><td><strong>نشاط انتظاري</strong></td><td data-label="افهمها هيك">ما بدو موارد بس بدو فترة انتظار، متل تصلب الأساس بعد الصب</td><td data-label="🧠 احفظا هيك">وقت بيمر لحالو</td></tr><tr><td><strong>نشاط وهمي</strong></td><td data-label="افهمها هيك">ما إلو وقت ولا موارد، بس بيوضّح علاقة تسلسل منطقية</td><td data-label="🧠 احفظا هيك">سهم شبح للتوضيح</td></tr><tr><td><strong>أنشطة متتابعة</strong></td><td data-label="افهمها هيك">واحد ورا التاني، اللاحق ما بيبلّش قبل ما يخلص السابق</td><td data-label="🧠 احفظا هيك">طابور واحد</td></tr><tr><td><strong>أنشطة متوازية</strong></td><td data-label="افهمها هيك">بتتنفذ بنفس الوقت وما بتتوقف على بعضها</td><td data-label="🧠 احفظا هيك">طابورين سوا</td></tr></tbody></table></div>
+<p><strong>قواعد رسم الشبكة يلي بتجي بالامتحان:</strong> الشبكة بتنطلق <strong>بحدث واحد</strong> وبتنتهي بحدث واحد، ورقم نهاية السهم أكبر دايماً من رقم بدايتو، و<strong>طول السهم ما إلو علاقة بمدة العملية</strong> — المدة بتنكتب رقم جنب السهم. والنشاط الحرج هو يلي تأخيرو بيأخر المشروع ككل، والراكد هو يلي في يتأخر بحدود فائضو دون ما يأثر.</p>
+<div class="example"><span class="tag">⚠️ فخ امتحان</span> فخ التعريفين المتبادلين: «النشاط <strong>اللاحق</strong> هو كل نشاط يتوقف على تنفيذه إمكانية البدء بتنفيذ نشاط آخر» ← <strong>خطأ</strong>، هاد تعريف <strong>السابق</strong>. وبالعكس تماماً للسابق. احفظ: السابق بيفتح الباب، اللاحق بيمرق منو.</div>
+</div>
+<div class="block" id="cpm"><h2><span class="idx">3</span> المسار الحرج CPM ⭐ قلب الفصل</h2>
+<div class="simple"><span class="simple-tag">💬 الفكرة ببساطة</span>إذا مدد الأنشطة معروفة ومؤكدة، CPM بيحسب لكل نشاط أبكر بداية وأقصى تأخير، وبيطلّع أطول طريق بالشبكة. هالطريق هو مدة المشروع، وأي تأخير فيه بيأخر كل شي.</div>
+<div class="def-box"><span class="def-tag">📌 تعريف بينحفظ</span><strong>طريقة المسار الحرج CPM</strong>: تقنية لتحليل الشبكة في حالة التأكد التام من مدد الأنشطة وتسلسلها، هدفها تحديد مدة المشروع من <strong>أطول مسار</strong> في الشبكة، والتمييز بين الأنشطة الحرجة وغير الحرجة.</div>
+<div class="tbl-wrap"><table class="cmp mem"><thead><tr><th>الرمز</th><th>افهمها هيك</th><th>🧠 احفظا هيك</th></tr></thead><tbody><tr><td><strong>البداية المبكرة ES</strong></td><td data-label="افهمها هيك">أبكر وقت بيبلّش فيه النشاط، وأول نشاط بدايتو صفر</td><td data-label="🧠 احفظا هيك">أبكر ما فيك تتحرك</td></tr><tr><td><strong>النهاية المبكرة EF</strong></td><td data-label="افهمها هيك">البداية المبكرة زائد مدة النشاط</td><td data-label="🧠 احفظا هيك">بتوصل إذا مشيت فوراً</td></tr><tr><td><strong>النهاية المتأخرة LF</strong></td><td data-label="افهمها هيك">أقصى تأخير بنهاية النشاط دون تأخير المشروع</td><td data-label="🧠 احفظا هيك">آخر لحظة مسموحة للوصول</td></tr><tr><td><strong>البداية المتأخرة LS</strong></td><td data-label="افهمها هيك">النهاية المتأخرة ناقص مدة النشاط</td><td data-label="🧠 احفظا هيك">آخر لحظة مسموحة للانطلاق</td></tr><tr><td><strong>الوقت الفائض ST</strong></td><td data-label="افهمها هيك">قديش في يتأخر النشاط دون ما يأخر المشروع</td><td data-label="🧠 احفظا هيك">هامش المناورة</td></tr></tbody></table></div>
+<p>① الحساب الأمامي: من البداية للنهاية، وبداية النشاط هي أكبر نهاية مبكرة لسوابقو:</p><div dir="ltr" style="text-align:center;margin:4px 0 10px;">\(EF = ES + D\)</div><p>② الحساب الخلفي: من النهاية للبداية، ونهاية النشاط المتأخرة هي أصغر بداية متأخرة للواحقو:</p><div dir="ltr" style="text-align:center;margin:4px 0 10px;">\(LS = LF - D\)</div><p>③ الفائض بطريقتين بيعطوا نفس الرقم، وصفر يعني نشاط حرج:</p><div dir="ltr" style="text-align:center;margin:4px 0 10px;">\(ST = LS - ES = LF - EF\)</div>
+<h3>✍️ مثال مصباح: مشروع المستودع وخط اللاذقية (المدة بالأسبوع)</h3>
+<div class="tbl-wrap"><table class="cmp mem"><thead><tr><th>النشاط</th><th>افهمها هيك</th><th>🧠 احفظا هيك</th></tr></thead><tbody><tr><td><strong>A اختيار الموقع</strong></td><td data-label="افهمها هيك">3 أسابيع، بلا سابق</td><td data-label="🧠 احفظا هيك">بداية المشروع</td></tr><tr><td><strong>B التراخيص</strong></td><td data-label="افهمها هيك">4 أسابيع، بعد A</td><td data-label="🧠 احفظا هيك">طريق جانبي</td></tr><tr><td><strong>C تجهيز المستودع</strong></td><td data-label="افهمها هيك">5 أسابيع، بعد A</td><td data-label="🧠 احفظا هيك">على الطريق الطويل</td></tr><tr><td><strong>D توظيف السائقين</strong></td><td data-label="افهمها هيك">أسبوعان، بعد B</td><td data-label="🧠 احفظا هيك">طريق جانبي</td></tr><tr><td><strong>E تجهيز الشاحنات</strong></td><td data-label="افهمها هيك">6 أسابيع، بعد C</td><td data-label="🧠 احفظا هيك">أطول نشاط</td></tr><tr><td><strong>F تجربة الخط</strong></td><td data-label="افهمها هيك">3 أسابيع، بعد D وE</td><td data-label="🧠 احفظا هيك">بينتظر التنين</td></tr><tr><td><strong>G الإطلاق</strong></td><td data-label="افهمها هيك">أسبوعان، بعد F</td><td data-label="🧠 احفظا هيك">نهاية المشروع</td></tr></tbody></table></div>
+
+<div dir="ltr" style="max-width:640px;margin:10px auto;">
+<svg viewBox="0 0 640 270" width="100%" height="auto" role="img" aria-label="شبكة مشروع المستودع والمسار الحرج" style="display:block;">
+<defs>
+<marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#64748b"/></marker>
+<marker id="arrR" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker>
+</defs>
+<line x1="66" y1="135" x2="128" y2="135" stroke="#dc2626" stroke-width="4" marker-end="url(#arrR)"/>
+<line x1="176" y1="122" x2="238" y2="72" stroke="#64748b" stroke-width="2.5" marker-end="url(#arr)"/>
+<line x1="176" y1="148" x2="238" y2="198" stroke="#dc2626" stroke-width="4" marker-end="url(#arrR)"/>
+<line x1="286" y1="62" x2="348" y2="112" stroke="#64748b" stroke-width="2.5" marker-end="url(#arr)"/>
+<line x1="286" y1="208" x2="348" y2="158" stroke="#dc2626" stroke-width="4" marker-end="url(#arrR)"/>
+<line x1="396" y1="135" x2="458" y2="135" stroke="#dc2626" stroke-width="4" marker-end="url(#arrR)"/>
+<line x1="506" y1="135" x2="568" y2="135" stroke="#dc2626" stroke-width="4" marker-end="url(#arrR)"/>
+<g font-family="sans-serif" font-size="15" font-weight="bold" text-anchor="middle">
+<text x="97" y="120" fill="#dc2626">A · 3</text>
+<text x="200" y="82" fill="#475569">B · 4</text>
+<text x="200" y="196" fill="#dc2626">C · 5</text>
+<text x="322" y="72" fill="#475569">D · 2</text>
+<text x="322" y="206" fill="#dc2626">E · 6</text>
+<text x="427" y="120" fill="#dc2626">F · 3</text>
+<text x="537" y="120" fill="#dc2626">G · 2</text>
+</g>
+<g font-family="sans-serif" font-size="16" font-weight="bold" text-anchor="middle">
+<circle cx="40" cy="135" r="26" fill="#fff" stroke="#dc2626" stroke-width="3"/><text x="40" y="141" fill="#111827">1</text>
+<circle cx="150" cy="135" r="26" fill="#fff" stroke="#dc2626" stroke-width="3"/><text x="150" y="141" fill="#111827">2</text>
+<circle cx="260" cy="60" r="26" fill="#fff" stroke="#64748b" stroke-width="2.5"/><text x="260" y="66" fill="#111827">3</text>
+<circle cx="260" cy="210" r="26" fill="#fff" stroke="#dc2626" stroke-width="3"/><text x="260" y="216" fill="#111827">4</text>
+<circle cx="370" cy="135" r="26" fill="#fff" stroke="#dc2626" stroke-width="3"/><text x="370" y="141" fill="#111827">5</text>
+<circle cx="480" cy="135" r="26" fill="#fff" stroke="#dc2626" stroke-width="3"/><text x="480" y="141" fill="#111827">6</text>
+<circle cx="594" cy="135" r="26" fill="#fff" stroke="#dc2626" stroke-width="3"/><text x="594" y="141" fill="#111827">7</text>
+</g>
+</svg></div>
+<p style="text-align:center;margin-top:2px;">الدائرة حدث، والسهم نشاط ومدتو بالأسبوع. <strong style="color:#dc2626;">الأحمر هو المسار الحرج A ← C ← E ← F ← G</strong>، والرمادي B وD عندهن فائض.</p>
+
+<p>① احسب كل مسار كامل من البداية للنهاية:</p><div dir="ltr" style="text-align:center;margin:4px 0 10px;">\(A\\to B\\to D\\to F\\to G = 3+4+2+3+2 = 14\)</div><p>② والمسار التاني:</p><div dir="ltr" style="text-align:center;margin:4px 0 10px;">\(A\\to C\\to E\\to F\\to G = 3+5+6+3+2 = 19\)</div><p>③ الأطول هو الحرج، وهو مدة المشروع. فائض B وD هو الفرق بين المسارين:</p><div dir="ltr" style="text-align:center;margin:4px 0 10px;">\(ST_B = ST_D = 19-14 = 5\)</div>
+<p>✅ <strong>الجواب: المسار الحرج A ← C ← E ← F ← G ومدة المشروع 19 أسبوع، وB وD عندهن فائض 5 أسابيع.</strong></p>
+<div class="example"><span class="tag">⚠️ فخ امتحان</span> المسار الحرج هو <strong>الأطول</strong> مو الأقصر — لأنو المشروع ما بيخلص قبل ما يخلص أطول طريق فيه. وبالحساب الأمامي مناخد <strong>الأكبر</strong> من نهايات السوابق، وبالخلفي <strong>الأصغر</strong> من بدايات اللواحق. عكسهن بيقلب كل الأرقام.</div>
+</div>
+<div class="block" id="pert"><h2><span class="idx">4</span> PERT: لما الوقت مو مؤكد ⭐</h2>
+<div class="simple"><span class="simple-tag">💬 الفكرة ببساطة</span>إذا النشاط جديد وما انعمل قبل، مدتو تخمين. PERT بياخد تلات تقديرات — متفائل، الأكثر احتمالاً، متشائم — وبيطلّع وقت متوقع وقياس لعدم اليقين، وبعدين احتمال تخلص بتاريخ معين.</div>
+<div class="def-box"><span class="def-tag">📌 تعريف بينحفظ</span><strong>تقنية تقييم ومراجعة البرامج PERT</strong>: تقنية لتحليل الشبكة عند عدم تأكد أوقات الأنشطة، تعتمد ثلاثة تقديرات لكل نشاط لحساب الوقت المتوقع والتباين واحتمال إنهاء المشروع في تاريخ محدد.</div>
+<div class="tbl-wrap"><table class="cmp mem"><thead><tr><th>التقدير</th><th>افهمها هيك</th><th>🧠 احفظا هيك</th></tr></thead><tbody><tr><td><strong>المتفائل a</strong></td><td data-label="افهمها هيك">أقصر وقت إذا سارت الأمور على ما يرام</td><td data-label="🧠 احفظا هيك">أحسن سيناريو</td></tr><tr><td><strong>الأكثر احتمالاً m</strong></td><td data-label="افهمها هيك">الوقت الأرجح بناء على الخبرة، ووزنو أربعة أضعاف</td><td data-label="🧠 احفظا هيك">السيناريو الواقعي</td></tr><tr><td><strong>المتشائم b</strong></td><td data-label="افهمها هيك">أطول وقت إذا سارت الأمور عكس ما يرام</td><td data-label="🧠 احفظا هيك">أسوأ سيناريو</td></tr></tbody></table></div>
+<p>① الوقت المتوقع: الأكثر احتمالاً إلو وزن أربعة، والمجموع على ستة:</p><div dir="ltr" style="text-align:center;margin:4px 0 10px;">\(t_e = \\frac{{a+4m+b}}{{6}}\)</div><p>② تباين النشاط: مربع سدس الفرق بين المتشائم والمتفائل:</p><div dir="ltr" style="text-align:center;margin:4px 0 10px;">\(\\sigma^2 = \\left(\\frac{{b-a}}{{6}}\\right)^2\)</div><p>③ تباين المشروع: مجموع تباينات أنشطة المسار الحرج بس، والانحراف المعياري جذرو:</p><div dir="ltr" style="text-align:center;margin:4px 0 10px;">\(\\sigma_P = \\sqrt{{\\sum \\sigma^2_{{\\text{{critical}}}}}}\)</div><p>④ القيمة المعيارية لتاريخ مستهدف x ومدة متوقعة μ، وبعدين الاحتمال من جدول Z:</p><div dir="ltr" style="text-align:center;margin:4px 0 10px;">\(Z = \\frac{{x-\\mu}}{{\\sigma_P}}\)</div>
+<h3>✍️ مثال مصباح: نفس المشروع بتقديرات غير مؤكدة</h3>
+<p>تقديرات المسار الحرج (a، m، b): ‏A ‏(2، 3، 4)، C ‏(3، 5، 7)، E ‏(3، 6، 9)، F ‏(2، 3، 4)، G ‏(1، 2، 3). الأوقات المتوقعة هي نفس مدد CPM: ‏3، 5، 6، 3، 2 ومجموعها 19 أسبوع.</p>
+<p>① تباينات الأنشطة الحرجة:</p><div dir="ltr" style="text-align:center;margin:4px 0 10px;">\(\\frac{{1}}{{9}}+\\frac{{4}}{{9}}+1+\\frac{{1}}{{9}}+\\frac{{1}}{{9}} = \\frac{{16}}{{9}}\)</div><p>② الانحراف المعياري للمشروع:</p><div dir="ltr" style="text-align:center;margin:4px 0 10px;">\(\\sigma_P = \\sqrt{{16/9}} = 4/3 \\approx 1.33\)</div><p>③ احتمال الإنهاء خلال 21 أسبوع: القيمة المعيارية أولاً:</p><div dir="ltr" style="text-align:center;margin:4px 0 10px;">\(Z = \\frac{{21-19}}{{4/3}} = 1.5\)</div>
+<p>✅ <strong>الجواب: من جدول Z، احتمال الإنهاء خلال 21 أسبوع ≈ 93.3%، وخلال 19 أسبوع بالضبط 50% لأنو Z تساوي صفر.</strong></p>
+<div class="example"><span class="tag">⚠️ فخ امتحان</span> تباين المشروع مجموع تباينات <strong>المسار الحرج فقط</strong>، مو كل الأنشطة. وحسب المقرر ص335 انكتبت صيغة بديلة للتباين فيها خطأ مطبعي، الصيغة المعتمدة هي مربع (b−a) على 6 متل مثال الكتاب ص337.</div>
+</div>
+<div class="block" id="compare"><h2><span class="idx">5</span> CPM ولا PERT؟ الفرق بجملة</h2>
+<div class="simple"><span class="simple-tag">💬 الفكرة ببساطة</span>التنين شبكات ومسار حرج، الفرق باليقين: CPM وقت معروف وتركيز عالكلفة، PERT وقت احتمالي وتركيز عالوقت بس.</div>
+<div class="tbl-wrap"><table class="cmp mem"><thead><tr><th>الفكرة</th><th>افهمها هيك</th><th>🧠 احفظا هيك</th></tr></thead><tbody><tr><td><strong>CPM</strong></td><td data-label="افهمها هيك">نموذج حتمي، مدة وحدة معروفة لكل نشاط، مفاضلة وقت وكلفة</td><td data-label="🧠 احفظا هيك">شغل مجرّب ومعروف</td></tr><tr><td><strong>PERT</strong></td><td data-label="افهمها هيك">نموذج احتمالي، تلات تقديرات لكل نشاط، تركيز على الوقت فقط</td><td data-label="🧠 احفظا هيك">شغل جديد ومو مجرّب</td></tr><tr><td><strong>CPM أنسب لـ</strong></td><td data-label="افهمها هيك">مشاريع متكررة متل البناء المدني وبناء السفن</td><td data-label="🧠 احفظا هيك">بناء بينعاد</td></tr><tr><td><strong>PERT أنسب لـ</strong></td><td data-label="افهمها هيك">مشاريع البحث والتطوير غير المتكررة</td><td data-label="🧠 احفظا هيك">اختراع أول مرة</td></tr></tbody></table></div>
+<p>مزايا الشبكات عموماً: تمثيل تخطيطي واضح، تنبؤ بوقت الإنهاء، تمييز الحرج من الراكد وتركيز الموارد على الحرج، وتحديد احتمال الإنهاء بتاريخ معين. وحدودها: تقديرات غلط بتعطي نتائج غلط، وجدولة معقدة بدها تحديث مستمر كل ما تغيّر شي عالأرض.</p>
+<div class="example"><span class="tag">⚠️ فخ امتحان</span> «طريقة CPM يكون وقت تنفيذ الأنشطة فيها غير معروف» ← <strong>خطأ</strong>. عدم اليقين هو مجال PERT، وCPM لحالة التأكد التام.</div>
+</div>
+<div class="block" id="crashing"><h2><span class="idx">6</span> التسريع: أسرع بأرخص كلفة</h2>
+<div class="simple"><span class="simple-tag">💬 الفكرة ببساطة</span>بدك تخلص قبل الموعد؟ فيك تضغط أنشطة بموارد إضافية، بس كل أسبوع تسريع إلو سعر. القاعدة الذهبية: سرّع أنشطة المسار الحرج بس، وابدأ بالأرخص لكل وحدة زمن.</div>
+<div class="def-box"><span class="def-tag">📌 تعريف بينحفظ</span><strong>تعجيل أو تسريع الشبكة Crashing</strong>: تقليص مدة المشروع بتسريع أنشطة المسار الحرج مقابل كلفة إضافية، باختيار النشاط ذي <strong>أقل كلفة تسريع للوحدة الزمنية</strong> أولاً.</div>
+<p>① كلفة تسريع الوحدة الزمنية لنشاط:</p><div dir="ltr" style="text-align:center;margin:4px 0 10px;">\(\\text{{slope}} = \\frac{{\\text{{crash cost}}-\\text{{normal cost}}}}{{\\text{{normal time}}-\\text{{crash time}}}}\)</div><p>② عند مصباح، كلفة تسريع الأسبوع: C بـ400 ألف، E بـ250 ألف، F بـ600 ألف. الأرخص على المسار الحرج هو E:</p><div dir="ltr" style="text-align:center;margin:4px 0 10px;">\(250 \\lt 400 \\lt 600\)</div><p>③ تسريع E أسبوعين بيقصّر المشروع من 19 لـ17 أسبوع بكلفة إضافية:</p><div dir="ltr" style="text-align:center;margin:4px 0 10px;">\(2 \\times 250 = 500\)</div>
+<p>✅ <strong>الجواب: سرّع E أولاً، وكلفة تقصير المشروع أسبوعين هي 500 ألف إضافية.</strong> وانتبه: بعد كل تسريع شيّك إذا ظهر مسار حرج جديد، لأنو المسار التاني ممكن يصير هو الأطول.</p>
+<div class="example"><span class="tag">⚠️ فخ امتحان</span> تسريع نشاط راكد ما بيقصّر المشروع ولا يوم، بس بيكلّفك مصاري. التسريع على <strong>الحرج فقط</strong>، وإذا صار مساران حرجان لازم تسرّع نشاطاً مشتركاً أو نشاطاً من كل مسار.</div>
+</div>
+<div class="block" id="gantt"><h2><span class="idx">7</span> مخطط جانت: الصورة السريعة</h2>
+<div class="simple"><span class="simple-tag">💬 الفكرة ببساطة</span>جانت جدول زمني مرسوم: كل نشاط شريط أفقي طولو مدتو، من بدايتو لنهايتو. بتشوف بنظرة وحدة شو عم يمشي وشو متداخل وشو متأخر.</div>
+<div class="def-box"><span class="def-tag">📌 تعريف بينحفظ</span><strong>مخطط جانت Gantt</strong>: أداة جدولة ومتابعة تُمثَّل فيها الأنشطة على محور عمودي والزمن على محور أفقي، وكل نشاط شريط أفقي يحدد بدايته ونهايته ومدته، وتُستخدم لمتابعة مدى تقدم المشروع.</div>
+<div class="tbl-wrap"><table class="cmp mem"><thead><tr><th>الفكرة</th><th>افهمها هيك</th><th>🧠 احفظا هيك</th></tr></thead><tbody><tr><td><strong>بيعطيك</strong></td><td data-label="افهمها هيك">بداية ونهاية ومدة كل نشاط، وتداخل الأنشطة، وحالة التقدم</td><td data-label="🧠 احفظا هيك">صورة المشروع بنظرة</td></tr><tr><td><strong>ما بيعطيك</strong></td><td data-label="افهمها هيك">علاقات الاعتماد بين الأنشطة ولا المسار الحرج</td><td data-label="🧠 احفظا هيك">ما بيقلك مين معلّق بمين</td></tr><tr><td><strong>بيتعقّد</strong></td><td data-label="افهمها هيك">مع كبر عدد الفعاليات، وبدو إعادة رسم عند كل تحديث</td><td data-label="🧠 احفظا هيك">حلو للصغار، بيختنق بالكبار</td></tr><tr><td><strong>مو من مراحلو</strong></td><td data-label="افهمها هيك">إبراز تكاليف المشروع ورقابة الجودة</td><td data-label="🧠 احفظا هيك">زمن وتقدم بس</td></tr></tbody></table></div>
+<div class="idea-ex"><span class="idea-tag">🚚 عند مصباح كومبلكس — شركة «النقلة النوعية»</span>عند مصباح: شريط C من الأسبوع 3 لـ8، وشريط E من 8 لـ14، وشريط B من 3 لـ7 بيتداخل مع C. بجانت بتشوف التداخل فوراً، بس ما بتعرف إنو F بينتظر D وE سوا — هي معلومة الشبكة.</div>
+<div class="example"><span class="tag">⚠️ فخ امتحان</span> سؤالا الكتاب: جانت يُستعمل من أجل <strong>متابعة مدى تقدم المشروع</strong>، و«لا يدخل ضمن مراحل استعمال خريطة جانت: <strong>إبراز تكاليف المشروع</strong>» و«ليس من مراحل طريقة Gantt: <strong>رقابة الجودة</strong>».</div>
+</div>
+<div class="block" id="activity"><h2><span class="idx">🎮</span> جرّب بإيدك</h2>
+<p>🎮 <strong>لعبة وصل:</strong> كل الأزواج قدامك سوا بعمودين. اكبس على المصطلح وبعدين على يلي بيطابقو:</p>
+<div id="activity-match"></div>
+<p style="margin-top:14px;">🎮 <strong>لعبة تصنيف:</strong> كل موقف بمشروع مصباح، أي أداة بتناسبو؟</p>
+<div id="activity-sort"></div>
+</div>
+
+<div class="block" id="mega-block"><h2><span class="idx">🧩</span> المثال الشامل</h2><div id="mega"></div></div>
+<div class="block" id="flash"><h2><span class="idx">🗂️</span> بطاقات فلاش — اضغط على البطاقة لتقلبها</h2><div id="activity-flash"></div></div>
+<div class="next-actions">
+  <a href="chapter-7-practice.html" class="btn btn-teal">✏️ تدريب حر على الفصل</a>
+  <a href="chapter-7-exam.html" class="btn btn-primary">📝 امتحان الفصل</a>
+  <a href="../index.html" class="btn btn-ghost">خارطة المقرر</a>
+</div>
+</div>
+<div class="wrap" style="margin-bottom:28px"><div id="comments"></div></div>
+
+<footer class="site-footer">
+  <img src="../../../assets/img/support-channel-logo.png" alt="Support Channel" class="footer-logo">
+  <div class="footer-brand">Support Channel</div>
+  <div class="footer-links">
+    <a href="https://t.me/karkinlysupportchannel" target="_blank" rel="noopener">📢 قناة التلغرام</a>
+    <a href="https://t.me/karkinlySupportGroup" target="_blank" rel="noopener">💬 غروب النقاش</a>
+    <a href="https://t.me/SVU_BSCM_BOT" target="_blank" rel="noopener">🎥 بوت المحاضرات المسجلة</a>
+  </div>
+  <div class="prepared-by">Prepared by: Bashar Karkinly</div>
+  <div class="copyright">كلن ع تلغرام 🔵 · جميع الحقوق محفوظة لقناة Support Channel</div>
+</footer>
+<script src="../../../assets/config.js"></script>
+<script src="../../../assets/auth.js"></script>
+<script src="../../../assets/shell.js?v=20261215c"></script>
+<script>SCShell.init();</script>
+<script src="../../../assets/comments.js"></script>
+<script>SCComments.mount(document.getElementById("comments"),{course_id:"BQM502",chapter_id:"7",lazy:true});</script>
+<script>window.SITE_PREFIX = "../";</script>
+<script src="../assets/app.js?v=20261217bqm6"></script>
+<script src="../assets/data/course-manifest.js?v=20261217bqm6"></script>
+<script src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js" integrity="sha384-7zkQWkzuo3B5mTepMUcHkMB5jZaolc2xDwL6VFqjFALcbeS9Ggm/Yr2r3Dy4lfFg" crossorigin="anonymous"></script>
+<script src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js" integrity="sha384-43gviWU0YVjaDtb/GhzOouOXtZMP/7XUzwPTstBeZFe/+rCMvRwr4yROQP43s0Xk" crossorigin="anonymous"></script>
+<script src="../assets/math.js?v=20261217bqm6"></script>
+<script src="../assets/extras.js?v=20261217bqm6"></script>
+<script src="../assets/data/ch7-flashcards.js?v=20261217bqm6"></script>
+<script>
+renderMatchGame("activity-match", [{"left": "المسار الحرج", "right": "أطول مسار، مدة المشروع"}, {"left": "الوقت الفائض", "right": "هامش تأخير بلا أثر"}, {"left": "النشاط الوهمي", "right": "سهم توضيح بلا وقت"}, {"left": "الوقت المتوقع PERT", "right": "متفائل وأربعة أرجح ومتشائم"}, {"left": "التسريع Crashing", "right": "ضغط الحرج بأقل كلفة"}, {"left": "مخطط جانت", "right": "أشرطة زمن ومتابعة تقدم"}], {right:"المصطلح", left:"شو معناه"});
+renderSortGame("activity-sort", {"hint": "صنّف كل موقف بمشروع مصباح: أي أداة بتناسبو؟", "buckets": [{"key": "cpm", "label": "CPM وقت مؤكد"}, {"key": "pert", "label": "PERT وقت احتمالي"}, {"key": "gantt", "label": "جانت للمتابعة"}], "items": [{"text": "مدد الأنشطة معروفة من مشاريع سابقة", "bucket": "cpm", "why": "CPM لحالة التأكد التام من مدد الأنشطة وتسلسلها."}, {"text": "نشاط جديد ما انعمل قبل ومدتو تخمين", "bucket": "pert", "why": "PERT لعدم تأكد الأوقات، بتلات تقديرات لكل نشاط."}, {"text": "بدنا نشوف تقدم الشغل هالأسبوع بنظرة وحدة", "bucket": "gantt", "why": "جانت لمتابعة مدى تقدم المشروع بأشرطة زمنية."}, {"text": "بدنا نفاضل بين وقت المشروع وكلفتو", "bucket": "cpm", "why": "CPM بيركّز على مفاضلة الوقت والتكلفة."}, {"text": "بدنا احتمال نخلص قبل نهاية الشهر", "bucket": "pert", "why": "PERT بيحسب التباين والقيمة المعيارية Z والاحتمال."}, {"text": "بدنا نعرض بداية ونهاية كل نشاط عالحيط", "bucket": "gantt", "why": "جانت بيعرض الأنشطة أشرطة على محور زمني."}]});
+renderMathProblem("mega", {"title": "مصباح كومبلكس وفتح خط اللاذقية والمستودع", "scenario": "مشروع «النقلة النوعية»: A اختيار الموقع 3 أسابيع، B التراخيص 4 بعد A، C تجهيز المستودع 5 بعد A، D توظيف السائقين 2 بعد B، E تجهيز الشاحنات الخمسة 6 بعد C، F تجربة الخط 3 بعد D وE، G الإطلاق 2 بعد F. امشِ مع مصباح خطوة خطوة:", "steps": [{"type": "choice", "q": "المساران الكاملان: A-B-D-F-G وA-C-E-F-G. أيهما الحرج؟", "options": ["A-B-D-F-G بمجموع 14", "A-C-E-F-G بمجموع 19", "المساران متساويان", "ما في مسار حرج"], "answer": 1, "hint": "الحرج هو الأطول، اجمع مدد كل مسار.", "explain": "الأول 3+4+2+3+2 = 14، والتاني 3+5+6+3+2 = 19، والأطول هو الحرج ومدتو مدة المشروع.", "result": {"label": "المسار الحرج", "value": "A-C-E-F-G"}}, {"type": "choice", "q": "شو مدة المشروع المتوقعة؟", "options": ["14 أسبوع", "17 أسبوع", "19 أسبوع", "25 أسبوع"], "answer": 2, "hint": "مدة المشروع هي طول أطول مسار.", "explain": "المشروع ما بيخلص قبل ما يخلص أطول مسار فيه، فمدتو 19 أسبوع.", "result": {"label": "مدة المشروع", "value": "19 أسبوع"}}, {"type": "choice", "q": "قديش الوقت الفائض للتراخيص B وتوظيف السائقين D؟", "options": ["صفر، هنن حرجان", "5 أسابيع", "أسبوعان", "19 أسبوع"], "answer": 1, "hint": "الفرق بين طول المسار الحرج ومسارهن.", "explain": "فائض أنشطة المسار غير الحرج هو الفرق بين المسارين: 19 − 14 = 5 أسابيع، فيتأخروا ضمنها دون أثر.", "result": {"label": "فائض B وD", "value": "5 أسابيع"}}, {"type": "choice", "q": "تجربة الخط F بينتظر D وE. D بيخلص بالأسبوع 9 وE بالأسبوع 14. أيمتى أبكر بداية لـF؟", "options": ["الأسبوع 9", "الأسبوع 14", "الأسبوع 23", "الأسبوع 5"], "answer": 1, "hint": "بالحساب الأمامي مناخد أكبر نهاية سوابق.", "explain": "بداية النشاط المبكرة هي أكبر نهاية مبكرة لسوابقو، لأنو ما بيبلّش قبل ما يخلصوا كلن: max(9, 14) = 14.", "result": {"label": "بداية F المبكرة", "value": "الأسبوع 14"}}, {"type": "choice", "q": "تقديرات تجهيز الشاحنات E غير مؤكدة: متفائل 3، أكثر احتمالاً 6، متشائم 9. شو وقتو المتوقع بـPERT؟", "options": ["5 أسابيع", "6 أسابيع", "7 أسابيع", "9 أسابيع"], "answer": 1, "hint": "الأكثر احتمالاً وزنو أربعة، والمجموع على ستة.", "explain": "الوقت المتوقع = (3 + 4×6 + 9) ÷ 6 = 36 ÷ 6 = 6 أسابيع، نفس مدة CPM.", "result": {"label": "الوقت المتوقع لـE", "value": "6 أسابيع"}}, {"type": "choice", "q": "تباين المشروع 16/9 وانحرافو المعياري 4/3، والمدة المتوقعة 19. شو احتمال الإنهاء خلال 21 أسبوع؟", "options": ["50% تقريباً", "84% تقريباً", "93% تقريباً", "100% أكيد"], "answer": 2, "hint": "احسب Z أولاً: الفرق على الانحراف المعياري.", "explain": "Z = ‏(21−19) ÷ (4/3) = 1.5، ومن جدول Z الاحتمال ≈ 93.3%. مو أكيد أبداً، في مخاطرة باقية.", "result": {"label": "احتمال 21 أسبوع", "value": "93% تقريباً"}}, {"type": "choice", "q": "بدو مصباح يسرّع أسبوعين. كلفة تسريع الأسبوع: C ‏400 ألف، E ‏250 ألف، F ‏600 ألف، B ‏100 ألف. مين بيسرّع؟", "options": ["B لأنو الأرخص", "E لأنو الأرخص على المسار الحرج", "F لأنو آخر نشاط", "الكل سوا"], "answer": 1, "hint": "التسريع على الحرج فقط، والأرخص بينن.", "explain": "B راكد وتسريحو ما بيقصّر المشروع. بين أنشطة الحرج E الأرخص بـ250 ألف للأسبوع، وأسبوعان بيكلفوا 500 ألف إضافية.", "result": {"label": "التسريع", "value": "E، بكلفة 500 ألف"}}], "finish": "<p>بقصة وحدة مرقنا على: <b>المسار الحرج الأطول، مدة المشروع، الوقت الفائض، الحساب الأمامي بالأكبر، الوقت المتوقع بـPERT، احتمال الإنهاء بـZ، والتسريع على الحرج بالأرخص</b>.</p>", "tag": "🧩 مثال شامل"});
+renderFlashcards("activity-flash", CH7_FLASHCARDS);
+</script>
+</body>
+</html>

@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>الفصل 10 — الأرقام القياسية | GMA402</title>
+<!-- og -->
+<meta name="description" content="شرح مبسّط، تدريب وامتحانات تفاعلية لمقرر GMA402 — مجاناً على Support Channel.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Support Channel">
+<meta property="og:title" content="الفصل 10 — الأرقام القياسية | GMA402">
+<meta property="og:description" content="شرح مبسّط، تدريب وامتحانات تفاعلية لمقرر GMA402 — مجاناً على Support Channel.">
+<meta property="og:url" content="https://basharkarkinly.github.io/BSCM_Hub/courses/GMA402/chapters/chapter-10-lesson.html">
+<meta property="og:image" content="https://basharkarkinly.github.io/BSCM_Hub/assets/img/og-cover.jpg?v=2">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="ar_AR">
+<meta name="twitter:card" content="summary_large_image">
+<!-- /og -->
+<link rel="icon" type="image/png" sizes="192x192" href="../../../assets/img/favicon.png">
+<link rel="apple-touch-icon" href="../../../assets/img/favicon.png">
+<style>.guard{visibility:hidden}</style>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" integrity="sha384-nB0miv6/jRmo5UMMR1wu3Gz6NLsoTkbqJghGIsx//Rlm+ZU03BU6SQNC66uf4l5+" crossorigin="anonymous">
+<link rel="stylesheet" href="../assets/style.css?v=20261216b">
+<link rel="stylesheet" href="../assets/extras.css?v=20261216b">
+</head>
+<body class="guard">
+<div class="topbar">
+  <div class="brand"><a href="../../../index.html" title="الصفحة الرئيسية" style="display:flex;"><img src="../assets/img/support-channel-logo.png" alt="Support Channel" class="brand-logo"></a><a href="../index.html" style="text-decoration:none;">GMA402 — الإحصاء والاحتمالات</a></div>
+  <nav><a href="../index.html">خارطة المقرر</a></nav>
+</div>
+<div class="lesson-header">
+  <div class="wrap">
+    <div class="eyebrow">الفصل العاشر</div>
+    <h1>الأرقام القياسية</h1>
+    <p>قديش غليت البطاطا والزيت على قرمشني من سنة لهلأ؟ وهل راتب رنيم زاد <b>فعلاً</b> ولا الزيادة <b>ظاهرية</b>؟ هون منتعلّم <b>الرقم القياسي</b>: من المنسوب البسيط، للتجميعي، للمرجّح (لاسبير، باش، فيشر، مارشال)، ومنستعمله لنعزل أثر ارتفاع الأسعار ونوصل للدخل <b>الحقيقي</b>.</p>
+  </div>
+</div>
+
+<div class="wrap content">
+<div class="chapter-intro-box">
+<h4>🔑 كلمات مفتاحية</h4>
+<div><span class="keyword-chip">الرقم القياسي</span><span class="keyword-chip">سنة الأساس</span><span class="keyword-chip">سنة المقارنة</span><span class="keyword-chip">المنسوب</span><span class="keyword-chip">التجميعي البسيط</span><span class="keyword-chip">الوسط الهندسي للمناسيب</span><span class="keyword-chip">لاسبير</span><span class="keyword-chip">باش</span><span class="keyword-chip">فيشر المثالي</span><span class="keyword-chip">مارشال–إدجورث</span><span class="keyword-chip">الترجيح بالقيم</span><span class="keyword-chip">الدخل الحقيقي</span><span class="keyword-chip">الأسعار الثابتة والجارية</span></div>
+<h4 style="margin-top:14px;">🎯 بعد هالفصل لازم تقدر:</h4>
+<ul><li>تعرف مشاكل إنشاء الرقم القياسي (سنة الأساس، السلع، الأسعار، المتوسط، الأوزان، الغرض)</li><li>تحسب المنسوب والرقم التجميعي البسيط ومتوسط المناسيب</li><li>تحسب أرقام لاسبير وباش وفيشر ومارشال</li><li>تحسب متوسط المناسيب المرجّح بالقيم</li><li>تعزل أثر ارتفاع الأسعار وتحسب الدخل الحقيقي</li></ul>
+</div>
+<div class="block" id="top-ideas"><h2><span class="idx">🎯</span> أهم أفكار الفصل للامتحان</h2><p>مرتّبة حسب قديش بتجي بأسئلة الدورات والبوتات. اكبس عالفكرة لتروح عليها دغري:</p><div class="tbl-wrap"><table class="cmp top-ideas"><tr><th>قديش بتجي</th><th>الفكرة</th></tr><tr><td><span class="t-fire">🔥🔥🔥</span><span class="t-freq">كتير كتير</span></td><td><a href="#laspeyres">أرقام لاسبير وباش وفيشر ومارشال</a></td></tr><tr><td><span class="t-fire">🔥🔥</span><span class="t-freq">كتير</span></td><td><a href="#real">الدخل الحقيقي والزيادة الحقيقية (عزل أثر الأسعار)</a></td></tr><tr><td><span class="t-fire">🔥🔥</span><span class="t-freq">كتير</span></td><td><a href="#simple">المنسوب البسيط ومعنى I أكبر أو أصغر من 100</a></td></tr><tr><td><span class="t-fire">🔥</span><span class="t-freq">أحياناً</span></td><td><a href="#agg">الرقم التجميعي البسيط والوسط الحسابي والهندسي للمناسيب</a></td></tr><tr><td><span class="t-fire">🔥</span><span class="t-freq">أحياناً</span></td><td><a href="#value">متوسط المناسيب المرجّح بالقيم</a></td></tr><tr><td><span class="t-fire">📦</span><span class="t-freq">قليل</span></td><td><a href="#problems">مشاكل إنشاء الرقم القياسي</a></td></tr><tr><td><span class="t-fire">🧩</span><span class="t-freq">بالآخر</span></td><td><a href="#mega">مثال شامل بيجمع أفكار الفصل بمسألة وحدة</a></td></tr></table></div></div>
+<div class="block" id="def">
+<h2><span class="idx">1</span> شو هو الرقم القياسي؟</h2>
+<div class="simple"><span class="simple-tag">💬 الفكرة ببساطة</span><b>الرقم القياسي</b> = أداة لـ<b>مقارنة</b> ظاهرة (أو عدة ظواهر) بفترات زمنية مختلفة أو <b>أماكن</b> مختلفة، لنعرف مقدار التغيّر أو الفرق: سعر سلعة 2019 مع سعرها 2010، أو سعرها بدمشق مع سعرها باللاذقية، أو إنتاج القمح 2015 مع 2010.</div><p>في أنواع كتيرة حسب الظاهرة: للأجور، زراعي، صناعي، لأسعار الجملة، لأسعار المستهلك… وهون منركّز على <b>الرقم القياسي للأسعار</b>: منقارن أسعار <b>سنة المقارنة (الدراسة)</b> <bdi dir=ltr>p₁</bdi> بأسعار <b>سنة الأساس</b> <bdi dir=ltr>p₀</bdi>.</p>
+</div>
+<div class="block" id="problems">
+<h2><span class="idx">2</span> مشاكل إنشاء الرقم القياسي</h2>
+<div class="tbl-wrap"><table class="cmp"><tr><th>المشكلة</th><th>الحل حسب الكتاب</th></tr><tr><td><b>تحديد <b>سنة الأساس</b></b></td><td>لازم تكون <b>خالية من الظروف غير الطبيعية</b> (حروب، مجاعات، فيضانات، عدم استقرار سياسي). وفي طريقتين: <b>قاعدة ثابتة</b> (الأساس ثابت) أو <b>قاعدة السلسلة</b> (الأساس بيتغيّر: لـ2019 الأساس 2018، لـ2018 الأساس 2017…)</td></tr><tr><td><b>اختيار <b>السلع</b></b></td><td>عيّنة <b>ممثّلة</b> لأذواق الناس وعاداتهم، <b>ثابتة الجودة</b> بالفترتين، وكل الأصناف <b>الشعبية</b> الشائعة</td></tr><tr><td><b>تحديد <b>الأسعار</b></b></td><td>من الأماكن يلي بتتداول فيها السلعة بكميات كبيرة، ومن الجهات الرسمية، والحذر من تحيّز يلي بيعطوا الأسعار. <b>الجملة</b> للرقم القياسي <b>العام</b> للأسعار، و<b>التجزئة</b> لرقم <b>تكلفة المعيشة</b></td></tr><tr><td><b>اختيار <b>المتوسط</b></b></td><td>نظرياً <b>الوسط الهندسي</b> الأفضل، بس عملياً منستعمل <b>الوسط الحسابي</b> لأنو الأسهل</td></tr><tr><td><b>اختيار <b>الأوزان</b> (الترجيح)</b></td><td>حسب الأهمية النسبية للسلع، وغير منحازة (مثلاً مستلزمات الأطفال أهم بالمجتمعات الفتية)</td></tr><tr><td><b><b>الغرض</b> من الرقم</b></td><td>ما في رقم واحد «لكل شي»، فلازم الغرض يكون واضح قبل الإنشاء</td></tr><tr><td><b>اختيار <b>الطريقة</b></b></td><td>كل طريقة بتعطي قيمة مختلفة، ومنختار يلي بتجتاز أكبر عدد من اختبارات الأرقام القياسية</td></tr></table></div><p>والطرق تلاتة: <b>البسيطة (المناسيب)</b>، <b>التجميعية البسيطة</b>، و<b>التجميعية المرجّحة</b>.</p>
+</div>
+<div class="block" id="simple">
+<h2><span class="idx">3</span> الأرقام القياسية البسيطة (المناسيب)</h2>
+<div class="rule-box"><div class="rule-l">📐 <span class="ltr">I = p</span>₁ ÷ p₀ × 100</div></div><details class="accordion sol-v2">
+<summary><span class="sum-body">
+<span class="sum-tag">✍️ مثال الكتاب (ص219–220)</span>
+<span class="sum-q">سعر كيلو التفاح سنة 2010 كان 40 ليرة وصار سنة 2016 = 60 ليرة. <b>احسب الرقم القياسي لسعر 2016 بالنسبة لـ2010</b>، وبعدين بالعكس.</span>
+<span class="sol-hint">اضغط لتشوف الحل خطوة خطوة ⬇</span></span></summary>
+<div class="sol">
+<div class="sol-step"><div class="sol-why"><span class="sol-n">①</span>2010 أساس</div><div class="m calc">60 ÷ 40 × 100 = 150</div></div>
+<div class="sol-arrow">⬇</div>
+<div class="sol-step"><div class="sol-why"><span class="sol-n">②</span>2016 أساس</div><div class="m calc">40 ÷ 60 × 100 = 66.667</div></div>
+<div class="sol-ans"><span class="sol-lbl">✅ الجواب</span><div class="calc-t">150% (ارتفع 50%) ، و66.667% (2010 أقل بـ33.333%)</div></div>
+</div></details>
+<div class="tbl-wrap"><table class="cmp"><tr><th>القيمة</th><th>المعنى</th></tr><tr><td><b>I = 100</b></td><td>ما تغيّرت</td></tr><tr><td><b>I &gt; 100</b></td><td><b>ارتفعت</b>، ونسبة الارتفاع = I − 100</td></tr><tr><td><b>I &lt; 100</b></td><td><b>انخفضت</b>، ونسبة الانخفاض = 100 − I</td></tr></table></div><p>المناسيب سهلة بس <b>ما بتفي بالغرض</b> لما بدنا نقارن مستوى الأسعار ككل: 160 سلعة يعني 160 رقم! فمنفضّل التجميعية.</p>
+</div>
+<div class="block" id="agg">
+<h2><span class="idx">4</span> الأرقام القياسية التجميعية البسيطة</h2>
+<div class="rule-box"><div class="rule-l">📐 <span class="ltr">I = Σp</span>₁ ÷ Σp₀ × 100</div><div class="rule-l">📐 وسط حسابي للمناسيب: <span class="ltr">I = Σ(p</span>₁ ÷ p₀) ÷ <span class="ltr">n × 100</span></div><div class="rule-l">📐 وسط هندسي: I = ⁿ√(جداء المناسيب) × 100</div></div><details class="accordion sol-v2">
+<summary><span class="sum-body">
+<span class="sum-tag">✍️ مثال الكتاب (ص221)</span>
+<span class="sum-q">أسعار تفاح ولحم وخبز بسنة الأساس <bdi dir=ltr>4, 10, 2</bdi> وبسنة المقارنة <bdi dir=ltr>8, 12, 2</bdi>. <b>أوجد الرقم التجميعي البسيط</b>.</span>
+<span class="sol-hint">اضغط لتشوف الحل خطوة خطوة ⬇</span></span></summary>
+<div class="sol">
+<div class="sol-step"><div class="sol-why"><span class="sol-n">①</span>المجاميع</div><div class="m calc">Σp₀ = 4 + 10 + 2 = 16</div><div class="m calc">Σp₁ = 8 + 12 + 2 = 22</div></div>
+<div class="sol-arrow">⬇</div>
+<div class="sol-step"><div class="sol-why"><span class="sol-n">②</span>الرقم</div><div class="m calc">22 ÷ 16 × 100 = 137.5</div></div>
+<div class="sol-ans"><span class="sol-lbl">✅ الجواب</span><div class="calc-t">137.5% ، يعني ارتفعت 37.5%</div></div>
+</div></details>
+<details class="accordion sol-v2">
+<summary><span class="sum-body">
+<span class="sum-tag">✍️ مثال الكتاب (ص222)</span>
+<span class="sum-q">سلعة A سعرها 8 صار 4، وسلعة B سعرها 4 صار 8. <b>أوجد الرقم القياسي كوسط حسابي وكوسط هندسي للمناسيب</b>.</span>
+<span class="sol-hint">اضغط لتشوف الحل خطوة خطوة ⬇</span></span></summary>
+<div class="sol">
+<div class="sol-step"><div class="sol-why"><span class="sol-n">①</span>المناسيب</div><div class="m calc">4 ÷ 8 = 0.5</div><div class="m calc">8 ÷ 4 = 2</div></div>
+<div class="sol-arrow">⬇</div>
+<div class="sol-step"><div class="sol-why"><span class="sol-n">②</span>الوسط الحسابي</div><div class="m calc">2.5 ÷ 2 × 100 = 125</div></div>
+<div class="sol-arrow">⬇</div>
+<div class="sol-step"><div class="sol-why"><span class="sol-n">③</span>الوسط الهندسي</div><div class="m calc">0.5 × 2 = 1</div><div class="m calc">√1 × 100 = 100</div></div>
+<div class="sol-ans"><span class="sol-lbl">✅ الجواب</span><div class="calc-t">125% حسابي ، و100% هندسي</div></div>
+</div></details>
+<div class="example"><b>⚠️ فخ امتحان:</b> عيوب الرقم البسيط: بيعطي <b>كل السلع نفس الأهمية</b>، وما بياخد بالحسبان <b>الوحدات</b> يلي بتنباع فيها (كيلو، ليتر…). لهيك منرجّح.</div>
+</div>
+<div class="block" id="laspeyres">
+<h2><span class="idx">5</span> الأرقام التجميعية المرجّحة بالكميات</h2>
+<div class="tbl-wrap"><table class="cmp"><tr><th>الرقم</th><th>الترجيح</th><th>القانون</th></tr><tr><td><b><b>لاسبير</b> Laspeyres</b></td><td>بكميات <b>سنة الأساس</b> <bdi dir=ltr>q₀</bdi></td><td><bdi dir=ltr>Σp₁q₀ ÷ Σp₀q₀ × 100</bdi></td></tr><tr><td><b><b>باش</b> Paasche</b></td><td>بكميات <b>سنة المقارنة</b> <bdi dir=ltr>q₁</bdi></td><td><bdi dir=ltr>Σp₁q₁ ÷ Σp₀q₁ × 100</bdi></td></tr><tr><td><b><b>فيشر</b> المثالي Fisher</b></td><td><b>الوسط الهندسي</b> للاسبير وباش</td><td><bdi dir=ltr>√(لاسبير × باش)</bdi></td></tr><tr><td><b><b>مارشال–إدجورث</b></b></td><td>بـ<b>الوسط الحسابي</b> لكميات السنتين</td><td><bdi dir=ltr>Σp₁(q₀ + q₁) ÷ Σp₀(q₀ + q₁) × 100</bdi></td></tr></table></div><details class="accordion sol-v2">
+<summary><span class="sum-body">
+<span class="sum-tag">✍️ مثال الكتاب (ص222–224)</span>
+<span class="sum-q">أسعار وكميات تفاح ودجاج وبطاطا بسنتي الأساس والمقارنة. <b>احسب الأرقام التجميعية البسيطة والمرجّحة</b>.</span>
+<span class="sum-data"><div class="tbl-wrap"><table class="cmp"><tr><th>السلعة</th><th><bdi dir=ltr>p₀</bdi></th><th><bdi dir=ltr>q₀</bdi></th><th><bdi dir=ltr>p₁</bdi></th><th><bdi dir=ltr>q₁</bdi></th></tr><tr><td>تفاح</td><td>5</td><td>2</td><td>6</td><td>4</td></tr><tr><td>دجاج</td><td>7</td><td>6</td><td>8</td><td>8</td></tr><tr><td>بطاطا</td><td>10</td><td>10</td><td>12</td><td>20</td></tr></table></div></span>
+<span class="sol-hint">اضغط لتشوف الحل خطوة خطوة ⬇</span></span></summary>
+<div class="sol">
+<div class="sol-step"><div class="sol-why"><span class="sol-n">①</span>المجاميع</div><div class="m calc">Σp₀ = 22 ⁨،⁩ Σp₁ = 26</div><div class="m calc">Σp₁q₀ = 180 ⁨،⁩ Σp₀q₀ = 152</div><div class="m calc">Σp₁q₁ = 328 ⁨،⁩ Σp₀q₁ = 276</div></div>
+<div class="sol-arrow">⬇</div>
+<div class="sol-step"><div class="sol-why"><span class="sol-n">②</span>التجميعي البسيط</div><div class="m calc">26 ÷ 22 × 100 = 118.18</div></div>
+<div class="sol-arrow">⬇</div>
+<div class="sol-step"><div class="sol-why"><span class="sol-n">③</span>لاسبير</div><div class="m calc">180 ÷ 152 × 100 = 118.42</div></div>
+<div class="sol-arrow">⬇</div>
+<div class="sol-step"><div class="sol-why"><span class="sol-n">④</span>باش</div><div class="m calc">328 ÷ 276 × 100 = 118.84</div></div>
+<div class="sol-arrow">⬇</div>
+<div class="sol-step"><div class="sol-why"><span class="sol-n">⑤</span>فيشر</div><div class="m calc">√(118.42 × 118.84) = 118.63</div></div>
+<div class="sol-arrow">⬇</div>
+<div class="sol-step"><div class="sol-why"><span class="sol-n">⑥</span>مارشال</div><div class="m calc">180 + 328 = 508</div><div class="m calc">152 + 276 = 428</div><div class="m calc">508 ÷ 428 × 100 = 118.69</div></div>
+<div class="sol-ans"><span class="sol-lbl">✅ الجواب</span><div class="calc-t">118.18% ، 118.42% ، 118.84% ، 118.63% ، 118.69%</div><div class="sol-ans-txt">⚠️ بجدول الكتاب انكتب <bdi dir=ltr>Σp₀q₁ = 252</bdi> والصح <bdi dir=ltr>20 + 56 + 200 = 276</bdi>، فطلع باش 130.15% وفيشر 124.15% وهني غلط. ومجموع <bdi dir=ltr>p₀(q₀ + q₁)</bdi> الصح 428 مو 429. وبالكتاب (ص222) قانون مارشال مكتوب جوّا جذر وهي غلطة طباعة، المثال نفسه بلا جذر.</div></div>
+</div></details>
+<div id="lab-index"></div>
+</div>
+<div class="block" id="value">
+<h2><span class="idx">6</span> متوسط المناسيب المرجّح بالقيم</h2>
+<div class="simple"><span class="simple-tag">💬 الفكرة ببساطة</span>منرجّح المناسيب <bdi dir=ltr>p₁ ÷ p₀</bdi> بـ<b>القيم</b> (القيمة = الكمية × السعر). وفي أربع أشكال حسب أي كميات وأي أسعار:</div><div class="tbl-wrap"><table class="cmp"><tr><th>الترجيح</th><th>القانون (× 100)</th><th>ملاحظة</th></tr><tr><td><b>بقيم كميات الأساس بأسعار الأساس <bdi dir=ltr>p₀q₀</bdi></b></td><td><bdi dir=ltr>Σ(p₁/p₀ × p₀q₀) ÷ Σp₀q₀</bdi></td><td>بعد الاختصار = <b>لاسبير</b></td></tr><tr><td><b>بقيم كميات المقارنة بأسعار الأساس <bdi dir=ltr>p₀q₁</bdi></b></td><td><bdi dir=ltr>Σ(p₁/p₀ × p₀q₁) ÷ Σp₀q₁</bdi></td><td>بعد الاختصار = <b>باش</b></td></tr><tr><td><b>بقيم كميات الأساس بأسعار المقارنة <bdi dir=ltr>p₁q₀</bdi></b></td><td><bdi dir=ltr>Σ(p₁/p₀ × p₁q₀) ÷ Σp₁q₀</bdi></td><td></td></tr><tr><td><b>بقيم كميات المقارنة بأسعار المقارنة <bdi dir=ltr>p₁q₁</bdi></b></td><td><bdi dir=ltr>Σ(p₁/p₀ × p₁q₁) ÷ Σp₁q₁</bdi></td><td></td></tr></table></div><details class="accordion sol-v2">
+<summary><span class="sum-body">
+<span class="sum-tag">✍️ مثال الكتاب (ص225–226)</span>
+<span class="sum-q">تلات سلع X وY وZ. <b>احسب الرقم القياسي كمتوسط مناسيب مرجّح</b> بالأشكال الأربعة.</span>
+<span class="sum-data"><div class="tbl-wrap"><table class="cmp"><tr><th>السلعة</th><th><bdi dir=ltr>p₀</bdi></th><th><bdi dir=ltr>q₀</bdi></th><th><bdi dir=ltr>p₁</bdi></th><th><bdi dir=ltr>q₁</bdi></th></tr><tr><td>X</td><td>5</td><td>6</td><td>6</td><td>8</td></tr><tr><td>Y</td><td>4</td><td>8</td><td>5</td><td>10</td></tr><tr><td>Z</td><td>6</td><td>20</td><td>9</td><td>22</td></tr></table></div></span>
+<span class="sol-hint">اضغط لتشوف الحل خطوة خطوة ⬇</span></span></summary>
+<div class="sol">
+<div class="sol-step"><div class="sol-why"><span class="sol-n">①</span>المجاميع</div><div class="m calc">Σp₀q₀ = 182 ⁨،⁩ Σp₁q₀ = 256</div><div class="m calc">Σp₀q₁ = 212 ⁨،⁩ Σp₁q₁ = 296</div></div>
+<div class="sol-arrow">⬇</div>
+<div class="sol-step"><div class="sol-why"><span class="sol-n">②</span>بقيم الأساس</div><div class="m calc">256 ÷ 182 × 100 = 140.66</div></div>
+<div class="sol-arrow">⬇</div>
+<div class="sol-step"><div class="sol-why"><span class="sol-n">③</span>بكميات المقارنة وأسعار الأساس</div><div class="m calc">296 ÷ 212 × 100 = 139.62</div></div>
+<div class="sol-arrow">⬇</div>
+<div class="sol-step"><div class="sol-why"><span class="sol-n">④</span>بكميات الأساس وأسعار المقارنة</div><div class="m calc">1.2 × 36 + 1.25 × 40 + 1.5 × 180 = 363.2</div><div class="m calc">363.2 ÷ 256 × 100 = 141.875</div></div>
+<div class="sol-arrow">⬇</div>
+<div class="sol-step"><div class="sol-why"><span class="sol-n">⑤</span>بكميات وأسعار المقارنة</div><div class="m calc">1.2 × 48 + 1.25 × 50 + 1.5 × 198 = 417.1</div><div class="m calc">417.1 ÷ 296 × 100 = 140.91</div></div>
+<div class="sol-ans"><span class="sol-lbl">✅ الجواب</span><div class="calc-t">140.66% ، 139.62% ، 141.875% ، 140.91%</div></div>
+</div></details>
+
+</div>
+<div class="block" id="real">
+<h2><span class="idx">7</span> عزل تأثير ارتفاع الأسعار (الدخل الحقيقي)</h2>
+<div class="simple"><span class="simple-tag">💬 الفكرة ببساطة</span>لما منقارن قيم <b>نقدية</b> بسنين مختلفة، ارتفاع الأسعار (انخفاض قيمة النقود) بيعطي زيادة <b>ظاهرية</b>. لنوصل للزيادة <b>الحقيقية</b> (التغيّر الفيزيائي) منقسم على الرقم القياسي للأسعار، وسنة الأساس رقمها 100%.</div><div class="rule-box"><div class="rule-l">📐 القيمة الحقيقية = القيمة الاسمية ÷ الرقم القياسي × 100</div><div class="rule-l">📐 يلي لازم ناخدو لنعيش متل الأساس = قيمة الأساس × الرقم القياسي ÷ 100</div></div><details class="accordion sol-v2">
+<summary><span class="sum-body">
+<span class="sum-tag">✍️ مثال الكتاب (ص226–227)</span>
+<span class="sum-q">متوسط الدخل الشهري لعامل كان 5500 سنة 2010 (الأساس 100)، وصار 9250 سنة 2017 والرقم القياسي للأسعار 185. <b>أوجد الدخل الحقيقي لـ2017 والزيادة الحقيقية</b> والدخل يلي لازم ياخدو ليعيش متل 2010.</span>
+<span class="sol-hint">اضغط لتشوف الحل خطوة خطوة ⬇</span></span></summary>
+<div class="sol">
+<div class="sol-step"><div class="sol-why"><span class="sol-n">①</span>الدخل الحقيقي</div><div class="m calc">9250 ÷ 185 × 100 = 5000</div></div>
+<div class="sol-arrow">⬇</div>
+<div class="sol-step"><div class="sol-why"><span class="sol-n">②</span>الزيادة الحقيقية</div><div class="m calc">5000 − 5500 = -500</div></div>
+<div class="sol-arrow">⬇</div>
+<div class="sol-step"><div class="sol-why"><span class="sol-n">③</span>الزيادة الظاهرية</div><div class="m calc">9250 − 5500 = 3750</div></div>
+<div class="sol-arrow">⬇</div>
+<div class="sol-step"><div class="sol-why"><span class="sol-n">④</span>الدخل اللازم</div><div class="m calc">5500 × 185 ÷ 100 = 10175</div></div>
+<div class="sol-ans"><span class="sol-lbl">✅ الجواب</span><div class="calc-t">الحقيقي 5000 ، يعني نقص 500 فعلياً ، واللازم 10175</div><div class="sol-ans-txt">الزيادة 3750 <b>ظاهرية</b>: دخل 2017 بيعادل 5000 بأسعار 2010 وما بيكفي لشراء يلي كان ثمنو 5500.</div></div>
+</div></details>
+<details class="accordion sol-v2">
+<summary><span class="sum-body">
+<span class="sum-tag">✍️ مثال الكتاب (ص227–228)</span>
+<span class="sum-q">ربح متجر 60 مليون سنة 2012 (الأساس 100)، وصار 98 مليون سنة 2018 والرقم القياسي 200. <b>احسب الربح الحقيقي لـ2018 بأسعار 2012</b>، وأيّا أكبر؟</span>
+<span class="sol-hint">اضغط لتشوف الحل خطوة خطوة ⬇</span></span></summary>
+<div class="sol">
+<div class="sol-step"><div class="sol-why"><span class="sol-n">①</span>الربح الحقيقي</div><div class="m calc">98 ÷ 200 × 100 = 49</div></div>
+<div class="sol-ans"><span class="sol-lbl">✅ الجواب</span><div class="calc-t">49 مليون ، يعني ربح 2012 (60) أكبر</div><div class="sol-ans-txt">الأرباح <b>بالأسعار الجارية</b> عم تزيد، بس <b>بالأسعار الثابتة</b> عم تنقص: نشاط المتجر ما توسّع، الأسعار هي يلي ارتفعت.</div></div>
+</div></details>
+<div id="lab-real"></div>
+</div>
+<div class="block" id="mega-block"><h2><span class="idx">🧩</span> مثال شامل — كل الفصل بمسألة وحدة</h2><div id="mega"></div></div>
+
+<div id="case-study-mount"></div>
+
+<div class="block" id="flash"><h2><span class="idx">🗂️</span> بطاقات فلاش — اضغط على البطاقة لتقلبها</h2><div id="activity-flash"></div></div>
+
+<div class="next-actions">
+  <a href="chapter-10-practice.html" class="btn btn-teal">🧠 تدريب حر (بلا قفل)</a>
+  <a href="chapter-10-exam.html" class="btn btn-primary">📝 امتحان الفصل (يفتح الفحص النهائي)</a>
+  <a href="../index.html" class="btn btn-ghost">رجوع لخارطة المقرر</a>
+</div>
+</div>
+
+<div class="wrap" style="margin-bottom:28px"><div id="comments"></div></div>
+
+<footer class="site-footer">
+  <img src="../assets/img/support-channel-logo.png" alt="Support Channel" class="footer-logo">
+  <div class="footer-brand">Support Channel</div>
+  <div class="footer-links">
+    <a href="https://t.me/karkinlysupportchannel" target="_blank" rel="noopener">📢 قناة التلغرام</a>
+    <a href="https://t.me/karkinlySupportGroup" target="_blank" rel="noopener">💬 غروب النقاش</a>
+    <a href="https://t.me/SVU_BSCM_BOT" target="_blank" rel="noopener">🎥 بوت المحاضرات المسجلة</a>
+  </div>
+  <div class="prepared-by">Prepared by: Bashar Karkinly</div>
+  <div class="copyright">كلن ع تلغرام 🔵 · جميع الحقوق محفوظة لقناة Support Channel</div>
+</footer>
+
+<script src="../../../assets/config.js"></script>
+<script src="../../../assets/auth.js"></script>
+<script src="../../../assets/shell.js"></script>
+<script>SCShell.init();</script>
+<script src="../../../assets/comments.js"></script>
+<script>SCComments.mount(document.getElementById("comments"),{course_id:"GMA402",chapter_id:"10",lazy:true});</script>
+<script>window.SITE_PREFIX = "../";</script>
+<script src="../assets/app.js?v=20261216b"></script>
+<script src="../assets/data/course-manifest.js?v=20261216b"></script>
+<script src="../assets/extras.js?v=20261216b"></script>
+<script src="../assets/data/ch10-flashcards.js?v=20261216b"></script>
+<script>
+
+renderIndexLab("lab-index", {title:"مواد قرمشني الأولية", note:"البطاطا والزيت والملح: سعر وكمية سنة الأساس، وبعدين سنة المقارنة. غيّر أي رقم.", rows:[[2, 10, 3, 12], [10, 4, 12, 5], [1, 2, 1, 3]]});
+renderRealLab("lab-real", {title:"راتب رنيم", y0:500, y1:780, i:130});
+renderCaseStudy("case-study-mount", {
+  title: "زيادة الراتب",
+  scenario: "راتب رنيم صار <b>780 ألف</b> بعد ما كان <b>500 ألف</b> سنة الأساس، والرقم القياسي للأسعار صار <b>130</b>. قالت: «راتبي زاد 280 ألف!»",
+  question: "شو الزيادة الحقيقية؟",
+  options: ["100 ألف", "280 ألف", "150 ألف", "ما في زيادة"],
+  answerIndex: 0,
+  explanation: "الراتب الحقيقي = 780 ÷ 130 × 100 = <b>600</b>، فالزيادة الحقيقية 600 − 500 = <b>100</b>. والـ280 زيادة <b>ظاهرية</b>."
+});
+renderMathProblem("mega", {
+  tag: "🧩 مثال شامل",
+  title: "رنيم بتحسب غلاء المواد الأولية",
+  scenario: "أسعار وكميات قرمشني (سعر بالألف، كمية بالطن): بطاطا <b>p₀ = 2، q₀ = 10، p₁ = 3، q₁ = 12</b> · زيت <b>10، 4، 12، 5</b> · ملح <b>1، 2، 1، 3</b>.",
+  steps: [
+    {type:"num", q:"احسب <b>الرقم التجميعي البسيط</b> (% لأقرب رقمين).", answer:123.08, tol:0.02, hint:"Σp₁ ÷ Σp₀ × 100", explain:"16 ÷ 13 × 100 ← 123.08%", result:{label:"البسيط", value:"123.08%"}},
+    {type:"num", q:"احسب <b>Σp₁q₀</b>.", answer:80, hint:"3×10 + 12×4 + 1×2", explain:"30 + 48 + 2 ← 80", result:{label:"Σp₁q₀", value:"80"}},
+    {type:"num", q:"احسب <b>رقم لاسبير</b> (Σp₀q₀ = 62).", answer:129.03, tol:0.02, hint:"80 ÷ 62 × 100", explain:"80 ÷ 62 × 100 ← 129.03%", result:{label:"لاسبير", value:"129.03%"}},
+    {type:"num", q:"احسب <b>رقم باش</b> (Σp₁q₁ = 99 ، Σp₀q₁ = 77).", answer:128.57, tol:0.02, hint:"99 ÷ 77 × 100", explain:"99 ÷ 77 × 100 ← 128.57%", result:{label:"باش", value:"128.57%"}},
+    {type:"num", q:"احسب <b>رقم فيشر</b>.", answer:128.80, tol:0.03, hint:"√(لاسبير × باش)", explain:"√(129.03 × 128.57) ← 128.80%", result:{label:"فيشر", value:"128.80%"}},
+    {type:"num", q:"احسب <b>رقم مارشال</b>.", answer:128.78, tol:0.03, hint:"(80 + 99) ÷ (62 + 77) × 100", explain:"179 ÷ 139 × 100 ← 128.78%", result:{label:"مارشال", value:"128.78%"}},
+    {type:"num", q:"راتب رنيم صار 780 ألف والرقم القياسي 130. شو <b>راتبها الحقيقي</b>؟", answer:600, tol:0.01, hint:"780 ÷ 130 × 100", explain:"← 600 ألف بأسعار الأساس", result:{label:"الراتب الحقيقي", value:"600"}}
+  ]
+});
+
+renderFlashcards("activity-flash", CH10_FLASHCARDS);
+</script>
+<script src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js" integrity="sha384-7zkQWkzuo3B5mTepMUcHkMB5jZaolc2xDwL6VFqjFALcbeS9Ggm/Yr2r3Dy4lfFg" crossorigin="anonymous"></script>
+<script src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js" integrity="sha384-43gviWU0YVjaDtb/GhzOouOXtZMP/7XUzwPTstBeZFe/+rCMvRwr4yROQP43s0Xk" crossorigin="anonymous"></script>
+<script src="../assets/math.js?v=20261216b"></script>
+</body>
+</html>

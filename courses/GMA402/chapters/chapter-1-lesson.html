@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>الفصل 1 — تعاريف ومفاهيم إحصائية هامة | GMA402</title>
+<!-- og -->
+<meta name="description" content="شرح مبسّط، تدريب وامتحانات تفاعلية لمقرر GMA402 — مجاناً على Support Channel.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Support Channel">
+<meta property="og:title" content="الفصل 1 — تعاريف ومفاهيم إحصائية هامة | GMA402">
+<meta property="og:description" content="شرح مبسّط، تدريب وامتحانات تفاعلية لمقرر GMA402 — مجاناً على Support Channel.">
+<meta property="og:url" content="https://basharkarkinly.github.io/BSCM_Hub/courses/GMA402/chapters/chapter-1-lesson.html">
+<meta property="og:image" content="https://basharkarkinly.github.io/BSCM_Hub/assets/img/og-cover.jpg?v=2">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="ar_AR">
+<meta name="twitter:card" content="summary_large_image">
+<!-- /og -->
+<link rel="icon" type="image/png" sizes="192x192" href="../../../assets/img/favicon.png">
+<link rel="apple-touch-icon" href="../../../assets/img/favicon.png">
+<style>.guard{visibility:hidden}</style>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" integrity="sha384-nB0miv6/jRmo5UMMR1wu3Gz6NLsoTkbqJghGIsx//Rlm+ZU03BU6SQNC66uf4l5+" crossorigin="anonymous">
+<link rel="stylesheet" href="../assets/style.css?v=20261216b">
+<link rel="stylesheet" href="../assets/extras.css?v=20261216b">
+</head>
+<body class="guard">
+<div class="topbar">
+  <div class="brand"><a href="../../../index.html" title="الصفحة الرئيسية" style="display:flex;"><img src="../assets/img/support-channel-logo.png" alt="Support Channel" class="brand-logo"></a><a href="../index.html" style="text-decoration:none;">GMA402 — الإحصاء والاحتمالات</a></div>
+  <nav><a href="../index.html">خارطة المقرر</a></nav>
+</div>
+<div class="lesson-header">
+  <div class="wrap">
+    <div class="eyebrow">الفصل الأول</div>
+    <h1>تعاريف ومفاهيم إحصائية هامة</h1>
+    <p>بهالفصل منعرف <b>شو هو الإحصاء</b> وأول خطوة فيه: <b>جمع البيانات</b>. منفهم أنواع المتغيرات، والمجتمع والعينة، ومن وين منجيب البيانات، وكيف منسحب عينة صح. ورح نمشي بكل المقرر مع <b>معمل شيبس «قرمشني» بحلب</b>، و<b>رنيم</b> مسؤولة الإحصاء والجودة فيه: كل ما بدّها تاخد قرار، أول شي بتجمع بيانات.</p>
+  </div>
+</div>
+
+<div class="wrap content">
+<div class="chapter-intro-box">
+<h4>🔑 كلمات مفتاحية</h4>
+<div><span class="keyword-chip">الإحصاء الوصفي والاستدلالي</span><span class="keyword-chip">المتغير النوعي</span><span class="keyword-chip">المتغير الكمي المستمر</span><span class="keyword-chip">المتغير الكمي المنقطع</span><span class="keyword-chip">المجتمع الإحصائي</span><span class="keyword-chip">العينة</span><span class="keyword-chip">الوحدة الإحصائية</span><span class="keyword-chip">البيانات الأولية والثانوية</span><span class="keyword-chip">الحصر الشامل</span><span class="keyword-chip">العينة البسيطة</span><span class="keyword-chip">العينة المنتظمة</span><span class="keyword-chip">العينة الطبقية</span><span class="keyword-chip">العينة العنقودية</span><span class="keyword-chip">الخطأ العشوائي</span><span class="keyword-chip">خطأ التحيز</span><span class="keyword-chip">الاستمارة</span></div>
+<h4 style="margin-top:14px;">🎯 بعد هالفصل لازم تقدر:</h4>
+<ul><li>تفرّق بين الإحصاء الوصفي والاستدلالي، وبين المجتمع والعينة، وبين البيانات الأولية والثانوية</li><li>تحدد نوع أي متغير: نوعي، كمي مستمر، أو كمي منقطع</li><li>تختار بين الحصر الشامل والعينة، وتعرف متى العينة «إجبارية»</li><li>تسحب عينة منتظمة (فترة السحب k) وطبقية (حصة كل طبقة) بالأرقام</li><li>تفرّق بين الخطأ العشوائي وخطأ التحيز</li><li>تعرف قواعد الاستمارة وأي طريقة لملئها بتناسب أي حالة</li></ul>
+</div>
+<div class="block" id="top-ideas"><h2><span class="idx">🎯</span> أهم أفكار الفصل للامتحان</h2><p>مرتّبة حسب قديش بتجي بأسئلة الدورات والبوتات. اكبس عالفكرة لتروح عليها دغري:</p><div class="tbl-wrap"><table class="cmp top-ideas"><tr><th>قديش بتجي</th><th>الفكرة</th></tr><tr><td><span class="t-fire">🔥🔥🔥</span><span class="t-freq">كتير كتير</span></td><td><a href="#var">نوع المتغير: نوعي ولا كمي مستمر ولا كمي منقطع</a></td></tr><tr><td><span class="t-fire">🔥🔥🔥</span><span class="t-freq">كتير كتير</span></td><td><a href="#sys">العينة المنتظمة: فترة السحب k والمفردة التانية</a></td></tr><tr><td><span class="t-fire">🔥🔥🔥</span><span class="t-freq">كتير كتير</span></td><td><a href="#strat">العينة الطبقية: قديش منسحب من كل طبقة</a></td></tr><tr><td><span class="t-fire">🔥🔥</span><span class="t-freq">كتير</span></td><td><a href="#methods">الحصر الشامل ولا العينة؟ (الدقة، الكلفة، التلف)</a></td></tr><tr><td><span class="t-fire">🔥🔥</span><span class="t-freq">كتير</span></td><td><a href="#sources">البيانات الأولية والثانوية</a></td></tr><tr><td><span class="t-fire">🔥</span><span class="t-freq">أحياناً</span></td><td><a href="#errors">الخطأ العشوائي وخطأ التحيز</a></td></tr><tr><td><span class="t-fire">🔥</span><span class="t-freq">أحياناً</span></td><td><a href="#fill">طرق ملء الاستمارة (المقابلة، المراسلة، الهاتف، الإنترنت)</a></td></tr><tr><td><span class="t-fire">🔥</span><span class="t-freq">أحياناً</span></td><td><a href="#intro">تعريف الإحصاء: الوصفي والاستدلالي</a></td></tr><tr><td><span class="t-fire">🔥</span><span class="t-freq">أحياناً</span></td><td><a href="#draw">أساليب السحب العشوائي (القرعة، دواليب الحظ، جداول الأرقام)</a></td></tr><tr><td><span class="t-fire">🧩</span><span class="t-freq">بالآخر</span></td><td><a href="#mega">مثال شامل بيجمع أفكار الفصل بمسألة وحدة</a></td></tr></table></div></div>
+<div class="block" id="intro">
+<h2><span class="idx">1</span> شو هو الإحصاء وليش منحتاجه؟</h2>
+<div class="simple"><span class="simple-tag">💬 الفكرة ببساطة</span>أي قرار صح (سياسي، اقتصادي، إداري…) لازم يكون مبني على <b>معلومات</b>، والمعلومات منطلّعها من <b>البيانات</b>. البيانات هي <b>المادة الخام</b>، والإحصاء هو يلي بيحوّلها لمعلومات منقدر ناخد فيها قرار.</div><h3 id="steps">خطوات البحث العلمي (وهي نفسها مراحل العمل الإحصائي)</h3><ol class="steps"><li><b>تحديد المشكلة</b></li><li><b>جمع البيانات</b> الإحصائية عن المشكلة</li><li><b>عرض البيانات</b> الإحصائية</li><li><b>تحليل البيانات</b> واتخاذ القرار</li></ol><h3 id="def">تعريف الإحصاء</h3><p>حسب الكتاب، الإحصاء هو <b>العلم يلي بيقدّم البيانات لاتخاذ القرار</b>، وهاد بيصير من خلال <b>جمع البيانات العددية وعرضها وتحليلها</b>. ومنقدر نعرّفه كمان إنو <b>تعلّم لغة البيانات</b>: نفهم شو عم تحكي البيانات، أو نترجمها لحدا ما بيعرف هاللغة.</p><div class="callout"><span class="tag">💡 بأسئلة الدورات</span><p>بيجي السؤال: «علم … مهمته: جمع البيانات العددية / عرضها / تحليلها» والجواب <b>كل ما سبق</b>، لأن التلاتة سوا هنن مهمة الإحصاء.</p></div><h3 id="desc-inf">الإحصاء الوصفي والإحصاء الاستدلالي</h3><div class="tbl-wrap"><table class="cmp"><tr><th>النوع</th><th>شو بيعمل</th></tr><tr><td><b>الوصفي Descriptive</b></td><td>كيف منجمع البيانات ومنعرضها ومنوصفها (جداول، رسوم، متوسطات…).</td></tr><tr><td><b>الاستدلالي Inferential</b></td><td>منستعمله لـ<b>تعميم نتائج العينة على المجتمع</b> كلّه.</td></tr></table></div><div class="idea-ex"><span class="idea-tag">🥔 بمعمل قرمشني</span><b>رنيم وسوق الشيبس</b><div>رنيم بتسأل 200 زبون عن طعمتهن المفضّلة، ورسمت النتائج بجدول ورسم دائري: هاد <b>وصفي</b>. بعدين قالت: «إذا 40% من العينة بيحبّوا الحار، فتقريباً 40% من كل زبائن حلب بيحبّوه»: هاد <b>استدلالي</b> لأنها عمّمت من العينة عالمجتمع.</div></div><p>وحتى بحياتنا اليومية منستعمل الإحصاء بلا ما نسمّيه: لما تشتري غرض، بتجمع بيانات عن السعر والجودة، وبتقارن، وبعدين بتقرر.</p>
+</div>
+<div class="block" id="var">
+<h2><span class="idx">2</span> المتغيرات Variables</h2>
+<div class="simple"><span class="simple-tag">💬 الفكرة ببساطة</span><b>المتغير</b> هو الصفة أو الخاصية يلي ممكن <b>تتغيّر من مفردة لمفردة</b>، سواء بالقيمة أو بالشكل. مثلاً الناس بيختلفوا بالطول والوزن والجنس ومكان الإقامة ولون الشعر…</div><p>تقسم المتغيرات لقسمين، والكمي بينقسم لنوعين:</p><div class="tbl-wrap"><table class="cmp"><tr><th>النوع</th><th>شو يعني</th><th>أمثلة</th></tr><tr><td><b>نوعي (وصفي) Qualitative</b></td><td>بيتعبّر عنه بـ<b>كلمة أو جملة أو رمز</b>، والمفردة يا إما عندها هالصفة أو لأ (ما في «درجات»).</td><td>ذكر/أنثى، الألوان، مكان الإقامة، نوع الطعمة</td></tr><tr><td><b>كمي مستمر Continuous</b></td><td>بينقاس بوحدات قياس، وبياخد <b>أي قيمة ضمن مجال</b> (فيه أجزاء وفواصل).</td><td>الطول، الوزن، العمر، الدخل، الإنفاق، كمية الحبر</td></tr><tr><td><b>كمي منقطع Discrete</b></td><td>بياخد <b>عدد محدود من القيم الصحيحة</b> (منعدّه عدّ).</td><td>عدد أفراد الأسرة، عدد الأطفال، عدد الطلاب بالصف</td></tr></table></div><div class="idea-ex"><span class="idea-tag">🥔 بمعمل قرمشني</span><b>متغيرات بمعمل قرمشني</b><div><b>نوع الطعمة</b> (ملح، حار، جبنة) ← نوعي. <b>وزن الكيس</b> بالغرام (مثلاً 49.6 غ) ← كمي مستمر. <b>عدد الأكياس التالفة</b> بكل كرتونة (0، 1، 2…) ← كمي منقطع.</div></div><div class="example"><b>⚠️ فخ امتحان:</b> «<b>لون</b> الحبر بالقلم» متغير <b>نوعي</b>، بس «<b>كمية</b> الحبر بالقلم» متغير <b>كمي مستمر</b>. انتبه للكلمة: لون/نوع/مكان = نوعي، عدد = منقطع، قياس (طول، وزن، كمية، مدة) = مستمر.</div><h3 id="var-simple">متغيرات بسيطة ومركّبة</h3><p>المتغير <b>بسيط</b> لما نعبّر عنه بصفة وحدة، ومنستعمل معه: <b>وحدات العد</b>، <b>وحدات القياس</b>، أو <b>الوحدات النقدية</b>. وبيكون <b>مركّب</b> لما نعبّر عنه بأكتر من صفة، متل <b>سرعة السيارة بوحدة الزمن</b> أو <b>استهلاك السيارة بوحدة المسافة</b>.</p><div class="block-act"><div id="sort-var"></div></div>
+</div>
+<div class="block" id="pop">
+<h2><span class="idx">3</span> المجتمع الإحصائي والعينة والوحدة الإحصائية</h2>
+<div class="tbl-wrap"><table class="cmp"><tr><th>المفهوم</th><th>التعريف</th></tr><tr><td><b>المجتمع الإحصائي Population</b></td><td><b>جميع المفردات</b> يلي بتتمتع بصفة (متغير) ما. ممكن يكونوا بشر أو أشياء أو ظواهر.</td></tr><tr><td><b>العينة Sample</b></td><td><b>جزء</b> من المجتمع منّدرسه لنتعرّف على المجتمع الكبير.</td></tr><tr><td><b>الوحدة الإحصائية (المفردة) Unit</b></td><td><b>أصغر جزء</b> بيتمتع بالصفات أو المتغيرات موضوع البحث.</td></tr></table></div><p id="pop-time">المجتمع الإحصائي <b>بيتحدّد بالمكان والزمان معاً</b>، وغير هيك ما بيتحدّد. مثلاً: «أسر مدينة دمشق عام 2015» أو «طلاب جامعة دمشق عام 2018». ومفهومه <b>مرن</b>: منقدر نوسّعه أو نضيّقه بتغيير المكان أو الزمان.</p><div class="tbl-wrap"><table class="cmp"><tr><th>المجتمع</th><th>يعني</th><th>أمثلة</th></tr><tr><td><b>محدود Finite</b></td><td>منقدر <b>نحصر عدد مفرداته</b> ونجمع بيانات عنها.</td><td>طلاب جامعة دمشق، سكان مدينة دمشق</td></tr><tr><td><b>غير محدود Infinite</b></td><td>ما منقدر نحصر عدد مفرداته، وبيسمّوه <b>مجتمعات نظرية</b>.</td><td>أسماك البحر المتوسط، احتياطي النفط، الإنتاج المفترض لآلة</td></tr></table></div><div class="idea-ex"><span class="idea-tag">🥔 بمعمل قرمشني</span><b>مين المجتمع ومين العينة؟</b><div>رنيم بدها تدرس أوزان أكياس الشيبس يلي طلعت من خط الإنتاج بشهر آذار 2026. <b>المجتمع</b> = كل أكياس آذار. <b>العينة</b> = 300 كيس سحبتهن للفحص. <b>الوحدة الإحصائية</b> = الكيس الواحد.</div></div><div class="example"><b>⚠️ فخ امتحان:</b> المجتمع بالإحصاء مو نفس «المجتمع» بالمعنى الاجتماعي (ناس بيناتهن علاقة). المجتمع الإحصائي ممكن يكون أكياس شيبس أو سيارات أو أيام.</div>
+</div>
+<div class="block" id="problem">
+<h2><span class="idx">4</span> تحديد المشكلة والدراسة التحضيرية</h2>
+<p><b>تحديد المشكلة</b> بدقة بيخلّينا نجمع <b>البيانات الضرورية بس</b>. مثلاً لمعرفة نسبة المدخنين بالجامعة، المشكلة واضحة، فمنجمع بيانات عن صفة وحدة هي التدخين.</p><p id="prep"><b>الدراسة التحضيرية</b> = الاطّلاع المسبق على كل جوانب المشكلة (مصطلحاتها الفنية ونشأتها التاريخية). بتساعد بـ:</p><div class="quick-grid"><div class="quick-card"><b>اختصار البيانات</b>منقتصر عالضروري والهام منها.</div><div class="quick-card"><b>الاستفادة من دراسات سابقة</b>ممكن حدا عملها وما علينا إلا نطوّر نتائجه.</div><div class="quick-card"><b>تجنّب بحث مستحيل</b>ممكن حدا أكّد إنو البحث مستحيل.</div><div class="quick-card"><b>فهم المشكلة أكتر</b>ومعرفة مصطلحاتها الفنية.</div></div><div class="idea-ex"><span class="idea-tag">🥔 بمعمل قرمشني</span><b>قبل ما تبلّش رنيم</b><div>قبل ما تدرس «ليش المبيعات نزلت بالصيف؟»، رنيم قرأت تقارير السنين الماضية وعرفت إنو صار نفس الشي من سنتين بسبب الحر وتلف الأكياس بالمستودع. هيك اختصرت البيانات يلي لازم تجمعها.</div></div>
+</div>
+<div class="block" id="sources">
+<h2><span class="idx">5</span> مصادر البيانات: أولية وثانوية</h2>
+<div class="tbl-wrap"><table class="cmp"><tr><th>النوع</th><th>شو هي</th><th>ميزتها</th><th>سيئتها</th></tr><tr><td><b>أولية Primary</b></td><td>يلي <b>بيجمعها الباحث بنفسه من الميدان</b>.</td><td><b>ملاءمتها لمشكلة البحث</b>.</td><td>بتحتاج <b>وقت وجهد وتكاليف</b>.</td></tr><tr><td><b>ثانوية Secondary</b></td><td>البيانات <b>الجاهزة</b> (منشورة أو لأ، ورقية أو إلكترونية) من مصادر غير مباشرة، متل المجموعة الإحصائية السنوية للمكتب المركزي للإحصاء.</td><td><b>قلة الكلفة والوقت</b>.</td><td>مجموعة لغرض مختلف فبدها تعديل، والثقة فيها حسب الجهة يلي أعدّتها.</td></tr></table></div><div class="idea-ex"><span class="idea-tag">🥔 بمعمل قرمشني</span><b>أولية ولا ثانوية؟</b><div>رنيم وزّعت استبيان على 200 زبون بالسوق ← <b>أولية</b>. ورجعت لأرقام غرفة صناعة حلب عن استهلاك الشيبس بسوريا ← <b>ثانوية</b>.</div></div><div class="example"><b>⚠️ فخ امتحان:</b> «البيانات يلي بيجمعها الباحث بنفسه من الميدان هي بيانات ثانوية» ← <b>خطأ</b>، هي <b>أولية</b>.</div>
+</div>
+<div class="block" id="methods">
+<h2><span class="idx">6</span> أسلوب جمع البيانات: الحصر الشامل أو العينة</h2>
+<div class="tbl-wrap"><table class="cmp"><tr><th>الأسلوب</th><th>شو يعني</th><th>ميزته</th><th>سيئته</th></tr><tr><td><b>الحصر الشامل Survey</b></td><td>منجمع البيانات عن <b>كل مفردات المجتمع</b>. بيستعمل بالتعدادات العامة متل تعداد السكان.</td><td><b>دقة النتائج</b> (إلا شوية أخطاء حسابية).</td><td>بيحتاج <b>وقت طويل وتكاليف عالية</b> لما يكون المجتمع كبير.</td></tr><tr><td><b>العينة Sample</b></td><td>منجمع البيانات عن <b>جزء</b> من المجتمع، ولازم تكون <b>ممثّلة</b> لمجتمعها (نفس الصفات وبنفس النسب).</td><td>أقل وقت وكلفة.</td><td>نتائجها ممكن تختلف عن الحصر (أخطاء العينة).</td></tr></table></div><h3 id="choose">إمتى منختار العينة؟ (اعتبارات الكتاب)</h3><div class="quick-grid"><div class="quick-card"><b>الوقت والتكاليف</b>حسب الوقت والميزانية المخصصة للبحث، مع العلم إنو الحصر الشامل أدق.</div><div class="quick-card"><b>مجتمع غير محدود</b>صعب نوصل لكل مفرداته (متل تحليل مي البحر) ← <b>عينة</b>.</div><div class="quick-card"><b>الدراسة بتتلف الوحدات</b>متل تحليل الدم أو فحص شحنة سمك معلّب ← <b>عينة إجبارية</b>، وإلا منتلف كل المجتمع.</div></div><div class="idea-ex"><span class="idea-tag">🥔 بمعمل قرمشني</span><b>فحص القرمشة</b><div>لتفحص رنيم «قرمشة» الشيبس لازم تفتح الكيس وتاكل منه. لو عملت حصر شامل كانت فتحت كل إنتاج المعمل! لهيك الفحص <b>إلزامي بالعينة</b>.</div></div><div class="example"><b>⚠️ فخ امتحان:</b> «من مزايا أسلوب العينة دقة النتائج» ← <b>خطأ</b>: الدقة ميزة <b>الحصر الشامل</b>. و«العينة أقل تكلفة من الحصر» ← <b>صح</b>.</div>
+</div>
+<div class="block" id="sampling">
+<h2><span class="idx">7</span> تقنيات المعاينة: كيف منسحب عينة؟</h2>
+<div class="simple"><span class="simple-tag">💬 الفكرة ببساطة</span>العينة لازم تكون <b>ممثّلة</b> لمجتمعها، وهاد بيتحقق لما تكون <b>عشوائية</b>: يعني <b>كل مفردة إلها حظ متساوي</b> لتظهر بالعينة. تقسم العينات لنوعين: <b>عشوائية</b> و<b>غير عشوائية</b> (شخصية).</div><p>بالسوائل والمعادن منخلط أو منرج (متل «رج الزجاجة قبل الاستعمال») لنحقق التجانس، بس بالأسر أو الأشخاص أو السيارات ما فينا نرجّهن! لهيك منستعمل <b>أساليب السحب العشوائي</b>:</p><h3 id="draw">أساليب السحب العشوائي</h3><div class="tbl-wrap"><table class="cmp"><tr><th>الأسلوب</th><th>كيف</th><th>ملاحظة</th></tr><tr><td><b>① القرعة</b></td><td>منرقّم المفردات من 1 لـ N، ومنكتب الأرقام على أوراق بكبسولات متماثلة، منخلطها ومنسحب وحدة وحدة (مع الخلط قبل كل سحبة) لحد ما يصير عنا n.</td><td>بتنجح لما يكون المجتمع <b>صغير</b>، وصعبة كتير إذا كبير.</td></tr><tr><td><b>② دواليب الحظ</b></td><td>نفس الفكرة بس أسهل: منرقّم المفردات ومندوّر الدواليب، والرقم يلي بيوقف عليه بيدخل العينة. منكرر n مرة.</td><td>صارت الأكتر استعمالاً بسبب الحاسبات (برامج فيها دواليب إلكترونية).</td></tr><tr><td><b>③ جداول الأرقام العشوائية</b></td><td>جداول معدّة عشوائياً فيها أسطر وأعمدة من الأرقام. منبلّش من أي سطر أو عمود ومنقرا الأرقام كأننا عم ندوّر الدواليب.</td><td>من الطرق القديمة.</td></tr></table></div><h3 id="types">أنواع العينات العشوائية</h3><div class="quick-grid"><div class="quick-card" id="simple-s"><b>1) البسيطة Simple</b>منسحبها بإحدى طرق السحب السابقة <strong>بلا أي إجراء تاني</strong>. ميزتها <strong>البساطة</strong>. سيئاتها: ما منقدر نسحبها إلا إذا المجتمع <strong>محدود ومعروفة كل مفرداته</strong>، وأحياناً <strong>ما بتعطي نفس نسب الصفات</strong> يلي بالمجتمع (مثلاً مجتمع 40% ذكور و60% إناث، بتطلع عينة فيها 20% إناث بالصدفة).</div><div class="quick-card" id="cluster"><b>4) العنقودية Cluster</b>لما <strong>ما في قوائم</strong> بمفردات المجتمع: منقسم المجتمع لأجزاء (عناقيد) حسب صفة ما، ومنختار عشوائياً عنقود أو أكتر ومنجمع البيانات منهن. مثلاً منقسم المدينة لأحياء ومنسحب كم حي.</div><div class="quick-card" id="multi"><b>5) المتعددة المراحل Multi-stage</b>لما ما في قائمة بالمفردات، أو الوقت قصير والإمكانيات قليلة. منسحب على مراحل: محافظات ← مناطق ← قرى وأحياء ← أسر، ومنجمع البيانات من <strong>أسر المرحلة الأخيرة بس</strong>.</div></div><p>والمنتظمة والطبقية بدهن حساب، فإلهن فقرات لحالهن 👇</p>
+</div>
+<div class="block" id="sys">
+<h2><span class="idx">8</span> العينة المنتظمة Systematic Sample</h2>
+<ol class="steps"><li>المجتمع لازم يكون <b>مرتّب ومرقّم</b> من 1 لـ N.</li><li>منحسب <b>فترة السحب</b>: \(k = \dfrac{N}{n}\) (حجم المجتمع ÷ حجم العينة).</li><li>منختار <b>عشوائياً</b> مفردة من <b>أول فترة سحب</b> (من 1 لـ k)، ومنسمّيها <b>وحدة البدء s</b>.</li><li>منضيف k كل مرة: \(s,\; s+k,\; s+2k,\; \dots,\; s+(n-1)k\)</li></ol><details class="accordion sol-v2">
+<summary><span class="sum-body">
+<span class="sum-tag">✍️ مثال الكتاب (ص18)</span>
+<span class="sum-q">مجتمع فيه <b>100</b> مفردة، وبدنا عينة منتظمة بحجم <b>5</b>. وحدة البدء المختارة عشوائياً هي <b>12</b>. <b>اكتب مفردات العينة</b>.</span>
+<span class="sol-hint">اضغط لتشوف الحل خطوة خطوة ⬇</span></span></summary>
+<div class="sol">
+<div class="sol-step"><div class="sol-why"><span class="sol-n">①</span>منحسب فترة السحب</div><div class="m calc">k = N ÷ n = 100 ÷ 5 = 20</div></div>
+<div class="sol-arrow">⬇</div>
+<div class="sol-step"><div class="sol-why"><span class="sol-n">②</span>وحدة البدء من أول فترة (1 لـ 20)</div><div class="m calc">s = 12</div></div>
+<div class="sol-arrow">⬇</div>
+<div class="sol-step"><div class="sol-why"><span class="sol-n">③</span>منضيف 20 كل مرة</div><div class="m calc">12 + 20 = 32</div><div class="m calc">32 + 20 = 52</div><div class="m calc">52 + 20 = 72</div><div class="m calc">72 + 20 = 92</div></div>
+<div class="sol-ans"><span class="sol-lbl">✅ الجواب</span><div class="calc-t">12 ، 32 ، 52 ، 72 ، 92</div><div class="sol-ans-txt">5 مفردات = حجم العينة ✔</div></div>
+</div></details>
+<details class="accordion sol-v2">
+<summary><span class="sum-body">
+<span class="sum-tag">✍️ بنمط أسئلة الدورات</span>
+<span class="sum-q">معمل قرمشني عندو <b>1200</b> عامل مرقّمين، ورنيم بدها عينة منتظمة بحجم <b>40</b>. أول عامل انختار عشوائياً هو رقم <b>9</b>. <b>أوجد رقم العامل التاني بالعينة</b>.</span>
+<span class="sol-hint">اضغط لتشوف الحل خطوة خطوة ⬇</span></span></summary>
+<div class="sol">
+<div class="sol-step"><div class="sol-why"><span class="sol-n">①</span>فترة السحب</div><div class="m calc">k = 1200 ÷ 40 = 30</div></div>
+<div class="sol-arrow">⬇</div>
+<div class="sol-step"><div class="sol-why"><span class="sol-n">②</span>المفردة التانية = وحدة البدء + k</div><div class="m calc">9 + 30 = 39</div></div>
+<div class="sol-ans"><span class="sol-lbl">✅ الجواب</span><div class="calc-t">39</div><div class="sol-ans-txt">⚠️ مو 9 + 40! منضيف فترة السحب k مو حجم العينة n.</div></div>
+</div></details>
+<p id="sys-pros"><b>مزاياها:</b> قلة التكاليف، سهولة السحب، وبتعطي <b>نفس النسب</b> يلي بالمجتمع لصفة ما. <b>سيئاتها:</b> ما بتنسحب إلا إذا المجتمع <b>محدود ومرتّب ومرقّم</b>، وأحياناً بتعطي <b>عينة متحيّزة</b> إذا البيانات مرتّبة بشكل <b>دوري</b> بيتوافق مع فترة السحب (مثال الكتاب: بيوت منطقة مخططة متل الشطرنج، إذا وحدة البدء بيت عالشارع العام وk = عدد البيوت بالرتل، بتطلع كل العينة بيوت عالشارع العام).</p><div class="example"><b>⚠️ فخ امتحان:</b> وحدة البدء بتنختار عشوائياً <b>من أول فترة سحب بس</b> (من 1 لـ k)، وبعدين كل شي بيمشي بالحساب.</div>
+</div>
+<div class="block" id="strat">
+<h2><span class="idx">9</span> العينة الطبقية Stratified Sample</h2>
+<div class="simple"><span class="simple-tag">💬 الفكرة ببساطة</span>لما يكون المجتمع <b>غير متجانس</b>، منقسمه لمجموعات <b>متجانسة</b> (كل وحدة اسمها <b>طبقة Strata</b>)، ومنسحب من كل طبقة عينة عشوائية. ومجموع عينات الطبقات = العينة الطبقية. وحصة كل طبقة بتكون <b>حسب نسبتها بالمجتمع</b>.</div><div class="rule-box"><div class="rule-l">📐 \(\dfrac{n_1}{N_1} = \dfrac{n_2}{N_2} = \dfrac{n_3}{N_3} = \dfrac{n}{N}\)</div><div class="rule-l">📐 \(n_i = \dfrac{n \times N_i}{N}\)</div><div class="rule-l">📐 \(n_1 + n_2 + n_3 = n\)</div></div><details class="accordion sol-v2">
+<summary><span class="sum-body">
+<span class="sum-tag">✍️ مثال الكتاب (ص19)</span>
+<span class="sum-q">بالجامعة <b>1000</b> طالب: <b>600</b> لغتهن إنكليزي، <b>300</b> فرنسي، والباقي (<b>100</b>) لغات تانية. بدنا عينة طبقية بحجم <b>100</b> طالب. <b>احسب عدد الطلاب من كل طبقة</b>.</span>
+<span class="sol-hint">اضغط لتشوف الحل خطوة خطوة ⬇</span></span></summary>
+<div class="sol">
+<div class="sol-step"><div class="sol-why"><span class="sol-n">①</span>نسبة العينة للمجتمع</div><div class="m calc">n ÷ N = 100 ÷ 1000 = 0.1</div></div>
+<div class="sol-arrow">⬇</div>
+<div class="sol-step"><div class="sol-why"><span class="sol-n">②</span>منضرب حجم كل طبقة بهالنسبة</div><div class="calc-lbl">إنكليزي</div><div class="m calc">600 × 0.1 = 60</div><div class="calc-lbl">فرنسي</div><div class="m calc">300 × 0.1 = 30</div><div class="calc-lbl">لغات تانية</div><div class="m calc">100 × 0.1 = 10</div></div>
+<div class="sol-arrow">⬇</div>
+<div class="sol-step"><div class="sol-why"><span class="sol-n">③</span>تأكيد: المجموع لازم يساوي n</div><div class="m calc">60 + 30 + 10 = 100</div></div>
+<div class="sol-ans"><span class="sol-lbl">✅ الجواب</span><div class="calc-t">60 ، 30 ، 10</div></div>
+</div></details>
+<details class="accordion sol-v2">
+<summary><span class="sum-body">
+<span class="sum-tag">✍️ بنمط أسئلة الدورات</span>
+<span class="sum-q">بمعمل قرمشني <b>2500</b> عامل: <b>1500</b> بالإنتاج و<b>1000</b> بالتوزيع. رنيم بدها عينة طبقية بحجم <b>50</b>. <b>قديش عامل لازم تختار من التوزيع؟</b></span>
+<span class="sol-hint">اضغط لتشوف الحل خطوة خطوة ⬇</span></span></summary>
+<div class="sol">
+<div class="sol-step"><div class="sol-why"><span class="sol-n">①</span>القانون</div><div class="m calc">nᵢ = n × Nᵢ ÷ N</div></div>
+<div class="sol-arrow">⬇</div>
+<div class="sol-step"><div class="sol-why"><span class="sol-n">②</span>التوزيع</div><div class="m calc">50 × 1000 ÷ 2500 = 20</div></div>
+<div class="sol-arrow">⬇</div>
+<div class="sol-step"><div class="sol-why"><span class="sol-n">③</span>وللتأكيد الإنتاج</div><div class="m calc">50 × 1500 ÷ 2500 = 30</div></div>
+<div class="sol-ans"><span class="sol-lbl">✅ الجواب</span><div class="calc-t">20 عامل من التوزيع</div><div class="sol-ans-txt">و30 من الإنتاج، والمجموع 50 ✔</div></div>
+</div></details>
+<p id="strat-pros"><b>مزاياها:</b> بتمثّل <b>كل الطبقات وبنفس النسب</b>، وبتخلّينا ندرس كل طبقة لحالها إذا فيه فايدة. <b>سيئتها:</b> ما منقدر نسحبها إلا إذا معروفة مفردات المجتمع كله وعددها، ومفردات كل طبقة وعددها.</p><div id="lab-sample"></div>
+</div>
+<div class="block" id="nonprob">
+<h2><span class="idx">10</span> العينات الشخصية (غير الاحتمالية)</h2>
+<p>بتنختار <b>بشكل غير عشوائي (عمدي)</b>، لهيك <b>ما منقدر نحسب احتمال الخطأ</b> فيها بنظرية الاحتمالات. منها:</p><div class="tbl-wrap"><table class="cmp"><tr><th>العينة</th><th>شو هي</th></tr><tr><td><b>عينة الحصص</b></td><td>الباحث بيحدد عدد مفردات لكل صفة. بتشبه <b>الطبقية</b> بس <b>مو عشوائية</b>.</td></tr><tr><td><b>العينة المنتقاة</b></td><td>أوسع استعمالاً، ونجاحها بيتوقف على <b>مهارة الباحث</b> باختيار المفردات. مثالها: عينة السلع الداخلة بحساب الرقم القياسي للأسعار.</td></tr><tr><td><b>العينات كبيرة الحجم</b></td><td>عدد كبير من المفردات مختار بشكل غير عشوائي. مؤيدينها بيقولوا «كل ما كبرت بتمثّل أكتر»، وهاد <b>غلط إلا إذا كانت عشوائية</b>؛ بغير العشوائية التحيّز بيضل ويمكن يزيد.</td></tr></table></div>
+</div>
+<div class="block" id="errors">
+<h2><span class="idx">11</span> أخطاء العينة Error of Sample</h2>
+<p>نتائج العينة غالباً بتختلف عن نتائج الحصر الشامل، لأن العينة معرّضة لنوعين من الخطأ:</p><div class="tbl-wrap"><table class="cmp"><tr><th>الخطأ</th><th>سببه</th><th>اتجاهه</th><th>ملاحظة</th></tr><tr><td><b>الخطأ العشوائي (خطأ الحظ والصدفة) Random Error</b></td><td>بسبب <b>العشوائية نفسها</b>.</td><td>بيصير <b>بالاتجاهين</b> (موجب وسالب) و<b>مجموعه صفر</b>.</td><td>ما بد ما يقع، بس <b>بيقل بزيادة حجم العينة</b>، ومنقدر نحسب احتمال الوقوع فيه.</td></tr><tr><td><b>خطأ التحيز Bias Error</b></td><td>عينة كل (أو أغلب) مفرداتها إلها نفس الصفات (مثلاً كلهن طوال لقياس متوسط الطول).</td><td>بيصير <b>باتجاه واحد</b> (سالب أو موجب).</td><td><b>الأخطر</b>، لأنو <b>ما منقدر نتنبأ فيه ولا نقيسه</b>.</td></tr></table></div><details class="accordion sol-v2">
+<summary><span class="sum-body">
+<span class="sum-tag">✍️ مثال الكتاب (ص21): الخطأ العشوائي</span>
+<span class="sum-q">أربع أشخاص A, B, C, D أعمارهن <b>18، 19، 21، 22</b> سنة (هنن المجتمع). <b>احسب متوسط المجتمع وخطأ كل العينات الممكنة بحجم 3</b>.</span>
+<span class="sol-hint">اضغط لتشوف الحل خطوة خطوة ⬇</span></span></summary>
+<div class="sol">
+<div class="sol-step"><div class="sol-why"><span class="sol-n">①</span>متوسط المجتمع</div><div class="m calc">(18 + 19 + 21 + 22) ÷ 4 = 80 ÷ 4 = 20</div></div>
+<div class="sol-arrow">⬇</div>
+<div class="sol-step"><div class="sol-why"><span class="sol-n">②</span>العينات الأربعة الممكنة ومتوسطاتها</div><div class="m calc">ABC: 58 ÷ 3 = 19.33</div><div class="m calc">ABD: 59 ÷ 3 = 19.66</div><div class="m calc">ACD: 61 ÷ 3 = 20.33</div><div class="m calc">BCD: 62 ÷ 3 = 20.66</div></div>
+<div class="sol-arrow">⬇</div>
+<div class="sol-step"><div class="sol-why"><span class="sol-n">③</span>الخطأ = متوسط العينة − متوسط المجتمع</div><div class="m calc">−0.66 ⁨،⁩ −0.33 ⁨،⁩ +0.33 ⁨،⁩ +0.66</div><div class="m calc">⁨المجموع⁩ = 0</div></div>
+<div class="sol-arrow">⬇</div>
+<div class="sol-step"><div class="sol-why"><span class="sol-n">④</span>ولو صغّرنا العينة لمفردتين (A, B)</div><div class="m calc">(18 + 19) ÷ 2 − 20 = 18.5 − 20 = −1.5</div></div>
+<div class="sol-ans"><span class="sol-lbl">✅ الجواب</span><div class="calc-t">الخطأ بالاتجاهين ومجموعه صفر، وبيكبر لما تصغر العينة</div><div class="sol-ans-txt">أكبر خطأ بحجم 3 كان 0.66 تقريباً، وبحجم 2 صار 1.5.</div></div>
+</div></details>
+<h3 id="bias-causes">أسباب التحيز وكيف بيتصحح</h3><ol class="steps"><li>عدم السحب العشوائي أو استعمال <b>إطار معيب</b> (يعني السحب مو من كامل المجتمع).</li><li>عدم تنفيذ العينة بشكل كامل.</li><li>إهمال بعض وحدات العينة.</li><li>الاستعاضة بوحدات مكان وحدات عند السحب.</li></ol><p>وبيتصحح التحيز بـ<b>تعديلات على مفردات العينة</b> إذا كان معروف اتجاهه وحجمه، وإلا <b>منعيد سحب العينة</b>.</p><div class="example"><b>⚠️ فخ امتحان:</b> «بيتعالج خطأ التحيز بزيادة حجم العينة» ← <b>خطأ</b>. يلي بيقل بزيادة الحجم هو <b>الخطأ العشوائي</b>. والتحيز بالعينات غير العشوائية ممكن يزيد كمان مع كبر العينة.</div>
+</div>
+<div class="block" id="quest">
+<h2><span class="idx">12</span> أداة البحث: الاستمارة الإحصائية Questionnaire</h2>
+<p>الاستمارة (الاستبيان) = مجموعة أسئلة حول متغيرات مشكلة البحث، وصياغتها مهمة كتير لأنو نجاح جمع البيانات متوقف عليها. قواعدها قسمين:</p><div class="quick-grid"><div class="quick-card" id="q-shape"><b>قواعد الشكل</b><ul class="qc-list"><li>ورق جيد بيلفت الانتباه</li><li>ترتيب متناسب وخط واضح</li><li>ذكر الجهة المشرفة وعنوانها</li><li>الإشارة لـ<strong>سرية البيانات</strong></li><li>محفّز معنوي أو مادي</li><li>أرقام متسلسلة للأسئلة (ورموز إذا التفريغ بالحاسب)</li><li>ترتيب منطقي يبلّش بالأسئلة السهلة (الاسم، الجنس، العمر)</li><li>ما نكتب أكتر من سؤال بالسطر</li><li>ممكن نحط جداول.</li></ul></div><div class="quick-card" id="q-rules"><b>قواعد الأسئلة</b><ul class="qc-list"><li>بس الأسئلة الهامة المتعلقة بالبحث</li><li>سهلة وواضحة بلا لبس (متل «الفرع؟»)</li><li>الجواب قاطع (عدد، صح/خطأ، إشارة X)</li><li>نذكر الخيارات (عازب، متزوج…)</li><li>كتير خيارات؟ منذكر المهم و«عدا ذلك»</li><li>بلا حسابات طويلة (منسأل تاريخ الميلاد مو العمر بتاريخ معيّن)</li><li><strong>سؤال واحد بالسؤال</strong></li><li>نتجنّب الأسئلة المقلقة (دخلك؟ رصيدك؟)</li><li>نتجنّب الأسئلة الموحية بالتحيز</li><li>نوضّح الوحدات (أي دخل؟ شهري ولا سنوي؟)</li><li><strong>أسئلة راجعة</strong> لكشف صحة الجواب.</li></ul></div></div><div class="idea-ex"><span class="idea-tag">🥔 بمعمل قرمشني</span><b>صلّحت رنيم استمارتها</b><div>كانت كاتبة «متزوج وعدد الأولاد الذكور والإناث؟» ← قسّمته لأربع أسئلة. وكانت كاتبة «هل سعر قرمشني غالي؟» (سؤال موحي) ← صار «كيف بتقيّم سعر قرمشني: رخيص / مناسب / غالي». وحطّت سؤال راجع: «كم كيس بتشتري بالأسبوع؟» بعد «هل بتشتري قرمشني دايماً؟».</div></div><h3 id="fill">طرق ملء الاستمارة</h3><div class="tbl-wrap"><table class="cmp"><tr><th>الطريقة</th><th>إمتى بتنفع / مزاياها</th><th>سيئاتها</th></tr><tr><td><b>المقابلة الشخصية</b></td><td>كثرة <b>الأميين</b> · أسئلة بدها <b>ملاحظة مباشرة</b> · الباحث بيوضّح فبنضمن صحة الأجوبة</td><td><b>ما بتصلح للأسئلة المحرجة</b> · ممكن تحيّز بسبب إيحاء الباحث · وقت طويل وكلفة عالية</td></tr><tr><td><b>المراسلة (بريد، يد، صحف)</b></td><td>سهولة الوصول وقلة التكاليف · <b>بتصلح للأسئلة المحرجة</b> · بلا تأثير الباحث · بتعطي وقت للتفكير</td><td><b>ما بتصلح مع كثرة الأميين</b> · أجوبة متحيزة (بيرد الأذكى أو يلي بدو يوجّه البحث) · غياب أجوبة المهملين</td></tr><tr><td><b>الهاتف</b></td><td><b>السرعة</b> · بيسمح بتوضيح الأسئلة</td><td>بس للي عندن هواتف · تكاليف عالية أحياناً · ما بيصلح للملاحظة المباشرة</td></tr><tr><td><b>الإنترنت</b></td><td><b>سرعة فائقة</b> بالجمع والمعالجة · قلة التكاليف</td><td>مو كل الناس عندن حاسب وإنترنت · أمية الحاسب · لازم إعلان عنها بالصحف أو التلفزيون</td></tr></table></div><p id="fill-tips">ولتحريض المهملين بالمراسلة: <b>طابع بريدي ومغلّف</b> عليه العنوان، <b>عبارات محفّزة</b> ببداية الاستمارة، أو <b>جوائز</b> لعدد من الاستمارات بالسحب العشوائي.</p><div class="example"><b>⚠️ فخ امتحان:</b> «إذا فيه أسئلة محرجة بنفضّل المقابلة الشخصية» ← <b>خطأ</b>. حسب الكتاب المقابلة <b>ما بتصلح للأسئلة المحرجة</b>، ويلي بيصلح هو <b>المراسلة</b>.</div><p id="revision">وبتنتهي عملية الجمع بـ<b>مراجعة الاستمارات Revision</b> وحدة وحدة لنكتشف النقص أو التناقض (فمنكمّل من الميدان أو منلغيها). والنتيجة: كمية كبيرة من <b>البيانات الخام Raw data</b>، وعرضها هو موضوع الفصل الجاي.</p>
+</div>
+<div class="block" id="mega-block"><h2><span class="idx">🧩</span> مثال شامل — كل الفصل بمسألة وحدة</h2><div id="mega"></div></div>
+
+<div id="case-study-mount"></div>
+
+<div class="block" id="flash"><h2><span class="idx">🗂️</span> بطاقات فلاش — اضغط على البطاقة لتقلبها</h2><div id="activity-flash"></div></div>
+
+<div class="next-actions">
+  <a href="chapter-1-practice.html" class="btn btn-teal">🧠 تدريب حر (بلا قفل)</a>
+  <a href="chapter-1-exam.html" class="btn btn-primary">📝 امتحان الفصل (يفتح الفصل الثاني)</a>
+  <a href="../index.html" class="btn btn-ghost">رجوع لخارطة المقرر</a>
+</div>
+</div>
+
+<div class="wrap" style="margin-bottom:28px"><div id="comments"></div></div>
+
+<footer class="site-footer">
+  <img src="../assets/img/support-channel-logo.png" alt="Support Channel" class="footer-logo">
+  <div class="footer-brand">Support Channel</div>
+  <div class="footer-links">
+    <a href="https://t.me/karkinlysupportchannel" target="_blank" rel="noopener">📢 قناة التلغرام</a>
+    <a href="https://t.me/karkinlySupportGroup" target="_blank" rel="noopener">💬 غروب النقاش</a>
+    <a href="https://t.me/SVU_BSCM_BOT" target="_blank" rel="noopener">🎥 بوت المحاضرات المسجلة</a>
+  </div>
+  <div class="prepared-by">Prepared by: Bashar Karkinly</div>
+  <div class="copyright">كلن ع تلغرام 🔵 · جميع الحقوق محفوظة لقناة Support Channel</div>
+</footer>
+
+<script src="../../../assets/config.js"></script>
+<script src="../../../assets/auth.js"></script>
+<script src="../../../assets/shell.js"></script>
+<script>SCShell.init();</script>
+<script src="../../../assets/comments.js"></script>
+<script>SCComments.mount(document.getElementById("comments"),{course_id:"GMA402",chapter_id:"1",lazy:true});</script>
+<script>window.SITE_PREFIX = "../";</script>
+<script src="../assets/app.js?v=20261216b"></script>
+<script src="../assets/data/course-manifest.js?v=20261216b"></script>
+<script src="../assets/extras.js?v=20261216b"></script>
+<script src="../assets/data/ch1-flashcards.js?v=20261216b"></script>
+<script>
+
+renderSortGame("sort-var", {
+  hint: "هالمتغير من أي نوع؟",
+  buckets: [ {key:"q", label:"نوعي"}, {key:"c", label:"كمي مستمر"}, {key:"d", label:"كمي منقطع"} ],
+  items: [
+    {text:"طعمة الشيبس (ملح، حار، جبنة)", bucket:"q", why:"بيتعبّر عنها بكلمة."},
+    {text:"وزن كيس الشيبس بالغرام", bucket:"c", why:"قياس، بياخد أي قيمة ضمن مجال."},
+    {text:"عدد الأكياس التالفة بالكرتونة", bucket:"d", why:"عدّ، قيم صحيحة بس."},
+    {text:"لون الحبر بالقلم", bucket:"q", why:"لون = صفة بكلمة."},
+    {text:"كمية الحبر بالقلم", bucket:"c", why:"كمية بتنقاس، فيها أجزاء."},
+    {text:"عدد أفراد الأسرة", bucket:"d", why:"منعدّهن 2، 3، 4…"},
+    {text:"مكان إقامة العامل", bucket:"q", why:"اسم مكان، يعني صفة."},
+    {text:"مدة استخدام القلم بالساعات", bucket:"c", why:"زمن، بينقاس بأجزاء."}
+  ]
+});
+renderSampleLab("lab-sample", {title:"جرّب بإيدك: عينة منتظمة وطبقية من عمّال قرمشني", N:120, n:12, s:4,
+  strata:[{name:"الإنتاج", size:1500}, {name:"التوزيع", size:1000}], sn:50});
+renderCaseStudy("case-study-mount", {
+  title: "استبيان حسّاس",
+  scenario: "رنيم بدها تعرف إذا العمّال بيتعرّضوا لمضايقات من المشرفين، وهاد سؤال <b>محرج</b> ما حدا بيحب يجاوب عليه قدّام حدا. وكل العمّال بيعرفوا يقروا ويكتبوا.",
+  question: "حسب الكتاب، أنسب طريقة لملء هالاستمارة:",
+  options: ["المراسلة (يعبّيها العامل لحالو ويحطها بصندوق)", "المقابلة الشخصية مع كل عامل", "الهاتف", "الملاحظة المباشرة للعامل"],
+  answerIndex: 0,
+  explanation: "المراسلة <b>بتصلح للأسئلة المحرجة</b> وبتتخلّص من تأثير الباحث، والعمّال مو أميين فما في مشكلة. المقابلة الشخصية <b>ما بتصلح</b> للأسئلة المحرجة."
+});
+renderMathProblem("mega", {
+  tag: "🧩 مثال شامل",
+  title: "رنيم بدها تعرف رضا عمّال قرمشني عن الأجور",
+  scenario: "بالمعمل <b>2400</b> عامل مرقّمين: <b>1440</b> بالإنتاج، <b>720</b> بالتوزيع، و<b>240</b> بالإدارة. رنيم بدها تاخد عينة بحجم <b>120</b> عامل، وتسأل كل واحد عن <b>أجره الشهري</b> و<b>رضاه عن الأجر</b> (راضي / مو راضي).",
+  steps: [
+    {type:"mcq", q:"«الأجر الشهري» شو نوعه كمتغير؟", options:["كمي مستمر","كمي منقطع","نوعي"], answer:0,
+     hint:"الأجر قيمة نقدية بتنقاس، وممكن يكون فيها أجزاء.", explain:"الأجر (والدخل والإنفاق) <b>كمي مستمر</b>، أما «الرضا» فـ<b>نوعي</b>.", result:{label:"الأجر", value:"كمي مستمر"}},
+    {type:"mcq", q:"العمّال بأقسام مختلفة كتير (المجتمع <b>غير متجانس</b>). أنسب عينة:", options:["الطبقية","البسيطة","العنقودية"], answer:0,
+     hint:"لما المجتمع غير متجانس منقسمه لمجموعات متجانسة.", explain:"المجتمع غير متجانس ← <b>طبقية</b>، كل قسم طبقة.", result:{label:"نوع العينة", value:"طبقية"}},
+    {type:"num", q:"قديش عامل لازم تسحب من <b>الإنتاج</b>؟", answer:72,
+     hint:"nᵢ = n × Nᵢ ÷ N", explain:"120 × 1440 ÷ 2400 ← 72", result:{label:"الإنتاج", value:"72"}},
+    {type:"num", q:"وقديش من <b>الإدارة</b>؟", answer:12,
+     hint:"نفس القانون مع Nᵢ = 240", explain:"120 × 240 ÷ 2400 ← 12 ← والتوزيع 36، والمجموع 72 + 36 + 12 = 120 ✔", result:{label:"الإدارة", value:"12"}},
+    {type:"num", q:"جوّا الإنتاج العمّال مرقّمين من 1 لـ 1440، ورنيم رح تسحب الـ72 بطريقة <b>منتظمة</b>. شو فترة السحب k؟", answer:20,
+     hint:"k = N ÷ n للطبقة نفسها", explain:"1440 ÷ 72 ← 20", result:{label:"k", value:"20"}},
+    {type:"num", q:"إذا وحدة البدء طلعت <b>7</b>، شو رقم العامل <b>التاني</b> بالعينة؟", answer:27,
+     hint:"s + k", explain:"7 + 20 ← 27 ← وآخر عامل: 7 + 71 × 20 = 1427", result:{label:"التاني", value:"27"}},
+    {type:"mcq", q:"رنيم سحبت العينة صح، بس متوسط أجور العينة طلع مختلف شوي عن متوسط كل العمّال. شو اسم هالفرق وكيف بيقل؟", options:["خطأ عشوائي، وبيقل بزيادة حجم العينة","خطأ تحيز، وبيقل بزيادة حجم العينة","خطأ عشوائي، وما بيقل أبداً"], answer:0,
+     hint:"الفرق ناتج عن العشوائية نفسها.", explain:"هاد <b>الخطأ العشوائي</b> (الحظ والصدفة): لازم يقع، بس <b>بيقل بزيادة حجم العينة</b>.", result:{label:"الخطأ", value:"عشوائي"}}
+  ]
+});
+
+renderFlashcards("activity-flash", CH1_FLASHCARDS);
+</script>
+<script src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js" integrity="sha384-7zkQWkzuo3B5mTepMUcHkMB5jZaolc2xDwL6VFqjFALcbeS9Ggm/Yr2r3Dy4lfFg" crossorigin="anonymous"></script>
+<script src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js" integrity="sha384-43gviWU0YVjaDtb/GhzOouOXtZMP/7XUzwPTstBeZFe/+rCMvRwr4yROQP43s0Xk" crossorigin="anonymous"></script>
+<script src="../assets/math.js?v=20261216b"></script>
+</body>
+</html>

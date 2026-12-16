@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>الفصل السادس · الجزء 6-2 من 2 — الاحتمال الشرطي والتقاطع والاحتمال الكلي | GMA402</title>
+<!-- og -->
+<meta name="description" content="شرح مبسّط، تدريب وامتحانات تفاعلية لمقرر GMA402 — مجاناً على Support Channel.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Support Channel">
+<meta property="og:title" content="الفصل السادس · الجزء 6-2 من 2 — الاحتمال الشرطي والتقاطع والاحتمال الكلي | GMA402">
+<meta property="og:description" content="شرح مبسّط، تدريب وامتحانات تفاعلية لمقرر GMA402 — مجاناً على Support Channel.">
+<meta property="og:url" content="https://basharkarkinly.github.io/BSCM_Hub/courses/GMA402/chapters/chapter-6-part-2.html">
+<meta property="og:image" content="https://basharkarkinly.github.io/BSCM_Hub/assets/img/og-cover.jpg?v=2">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="ar_AR">
+<meta name="twitter:card" content="summary_large_image">
+<!-- /og -->
+<link rel="icon" type="image/png" sizes="192x192" href="../../../assets/img/favicon.png">
+<link rel="apple-touch-icon" href="../../../assets/img/favicon.png">
+<style>.guard{visibility:hidden}</style>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" integrity="sha384-nB0miv6/jRmo5UMMR1wu3Gz6NLsoTkbqJghGIsx//Rlm+ZU03BU6SQNC66uf4l5+" crossorigin="anonymous">
+<link rel="stylesheet" href="../assets/style.css?v=20261216b">
+<link rel="stylesheet" href="../assets/extras.css?v=20261216b">
+</head>
+<body class="guard">
+<div class="topbar">
+  <div class="brand"><a href="../../../index.html" title="الصفحة الرئيسية" style="display:flex;"><img src="../assets/img/support-channel-logo.png" alt="Support Channel" class="brand-logo"></a><a href="../index.html" style="text-decoration:none;">GMA402 — الإحصاء والاحتمالات</a></div>
+  <nav><a href="chapter-6-lesson.html">فهرس الفصل</a><a href="../index.html">خارطة المقرر</a></nav>
+</div>
+<div class="lesson-header">
+  <div class="wrap">
+    <div class="eyebrow">الفصل السادس · الجزء 6-2 من 2</div>
+    <h1>الاحتمال الشرطي والتقاطع والاحتمال الكلي</h1>
+    <p>هون «A و B»: إيمتى منضرب مباشرة وإيمتى منضرب بالشرطي، وبالآخر كيف منلاقي السبب.</p>
+  </div>
+</div>
+
+<div class="wrap content">
+<div class="part-crumbs">أجزاء الفصل: <a href="chapter-6-part-1.html">6-1</a> · <b>6-2</b></div>
+<div class="block" id="cond">
+<h2><span class="idx">6</span> الاحتمال الشرطي</h2>
+<div class="simple"><span class="simple-tag">💬 الفكرة ببساطة</span>الاحتمال الشرطي <bdi dir=ltr>P(B|A)</bdi> = احتمال B <b>علماً بأن A وقع قبله</b>. يعني منحسب B بعد ما صار عنا معلومة جديدة.</div><div class="rule-box"><div class="rule-l">📐 P(B|<span class="ltr">A) = P(A</span> ∩ <span class="ltr">B) ÷ P(A)</span></div></div><details class="accordion sol-v2">
+<summary><span class="sum-body">
+<span class="sum-tag">✍️ مثال الكتاب (ص124)</span>
+<span class="sum-q">صندوق فيه <b>3</b> حمرا و<b>6</b> بيضا. سحبنا كرتين ورا بعض <b>بدون إعادة</b>. <b>احسب</b> احتمال الأولى حمرا، واحتمال التانية حمرا إذا الأولى حمرا، وإذا الأولى بيضا.</span>
+<span class="sol-hint">اضغط لتشوف الحل خطوة خطوة ⬇</span></span></summary>
+<div class="sol">
+<div class="sol-step"><div class="sol-why"><span class="sol-n">①</span>الأولى حمرا</div><div class="m calc">P(A) = 3/9 = 1/3</div></div>
+<div class="sol-arrow">⬇</div>
+<div class="sol-step"><div class="sol-why"><span class="sol-n">②</span>التانية حمرا علماً إنو الأولى حمرا: ضل 2 حمرا من 8</div><div class="m calc"><bdi dir=ltr>P(B|A) = 2/8 = 1/4</bdi></div></div>
+<div class="sol-arrow">⬇</div>
+<div class="sol-step"><div class="sol-why"><span class="sol-n">③</span>التانية حمرا علماً إنو الأولى بيضا: ضل 3 حمرا من 8</div><div class="m calc"><bdi dir=ltr>P(B|Ā) = 3/8</bdi></div></div>
+<div class="sol-ans"><span class="sol-lbl">✅ الجواب</span><div class="calc-t"><bdi dir=ltr>1/3 ، 1/4 ، 3/8</bdi></div></div>
+</div></details>
+<p id="cond-props"><b>نتائج:</b> <bdi dir=ltr>P(A|B) ≠ P(B|A)</bdi> بشكل عام. وإذا A وB <b>مستقلين</b>: <bdi dir=ltr>P(B|A) = P(B)</bdi> و<bdi dir=ltr>P(A|B) = P(A)</bdi> (المعلومة ما غيّرت شي).</p>
+</div>
+<div class="block" id="mult">
+<h2><span class="idx">7</span> ضرب الاحتمالات: احتمال التقاطع (و)</h2>
+<div class="tbl-wrap"><table class="cmp"><tr><th>الحالة</th><th>القانون</th><th>إيمتى</th></tr><tr><td><b>شرطيين (غير مستقلين)</b></td><td><bdi dir=ltr>P(A ∩ B) = P(A) × P(B|A)</bdi></td><td>سحب <b>بدون إعادة</b></td></tr><tr><td><b>مستقلين</b></td><td><bdi dir=ltr>P(A ∩ B) = P(A) × P(B)</bdi></td><td>سحب <b>مع إعادة</b>، رميات متتالية، أشخاص مختلفين</td></tr></table></div><details class="accordion sol-v2">
+<summary><span class="sum-body">
+<span class="sum-tag">✍️ مثال الكتاب (ص125–126)</span>
+<span class="sum-q">صندوقين: الأول فيه <b>8</b> كرات مرقمة 1–8، والتاني <b>11</b> كرة مرقمة 1–11. اخترنا صندوق عشوائياً وسحبنا كرة. <b>شو احتمال تكون من الأول ورقمها فردي؟</b></span>
+<span class="sol-hint">اضغط لتشوف الحل خطوة خطوة ⬇</span></span></summary>
+<div class="sol">
+<div class="sol-step"><div class="sol-why"><span class="sol-n">①</span>الصندوق الأول</div><div class="m calc">P(A) = 1/2</div></div>
+<div class="sol-arrow">⬇</div>
+<div class="sol-step"><div class="sol-why"><span class="sol-n">②</span>فردي من الأول: 1، 3، 5، 7</div><div class="m calc"><bdi dir=ltr>P(B|A) = 4/8 = 1/2</bdi></div></div>
+<div class="sol-arrow">⬇</div>
+<div class="sol-step"><div class="sol-why"><span class="sol-n">③</span>التقاطع</div><div class="m calc">1/2 × 1/2 = 1/4 = 0.25</div></div>
+<div class="sol-ans"><span class="sol-lbl">✅ الجواب</span><div class="calc-t">0.25</div></div>
+</div></details>
+<h3 id="indep-mult">حادثين مستقلين</h3><details class="accordion sol-v2">
+<summary><span class="sum-body">
+<span class="sum-tag">✍️ مثال الكتاب (ص126–127)</span>
+<span class="sum-q">رمينا قطعة نقود متوازنة <b>مرتين</b>. <b>شو احتمال صورتين؟</b></span>
+<span class="sol-hint">اضغط لتشوف الحل خطوة خطوة ⬇</span></span></summary>
+<div class="sol">
+<div class="sol-step"><div class="sol-why"><span class="sol-n">①</span>الرميتين مستقلين</div><div class="m calc">1/2 × 1/2 = 1/4</div></div>
+<div class="sol-ans"><span class="sol-lbl">✅ الجواب</span><div class="calc-t"><bdi dir=ltr>1/4</bdi></div></div>
+</div></details>
+<details class="accordion sol-v2">
+<summary><span class="sum-body">
+<span class="sum-tag">✍️ مثال الكتاب (ص127–128)</span>
+<span class="sum-q">احتمال يصيب محمد الهدف <b>3/4</b> وفايز <b>1/3</b> (مستقلين). <b>احسب</b>: ما يصيب محمد، يصيبوا سوا، يصيب واحد على الأقل، ما يصيبوا سوا، يصيب محمد وما يصيب فايز.</span>
+<span class="sol-hint">اضغط لتشوف الحل خطوة خطوة ⬇</span></span></summary>
+<div class="sol">
+<div class="sol-step"><div class="sol-why"><span class="sol-n">①</span>ما يصيب محمد</div><div class="m calc">1 − 3/4 = 1/4</div></div>
+<div class="sol-arrow">⬇</div>
+<div class="sol-step"><div class="sol-why"><span class="sol-n">②</span>سوا (مستقلين)</div><div class="m calc">3/4 × 1/3 = 1/4</div></div>
+<div class="sol-arrow">⬇</div>
+<div class="sol-step"><div class="sol-why"><span class="sol-n">③</span>واحد على الأقل</div><div class="m calc">3/4 + 1/3 − 1/4 = 5/6</div></div>
+<div class="sol-arrow">⬇</div>
+<div class="sol-step"><div class="sol-why"><span class="sol-n">④</span>ما يصيبوا سوا = متمم «سوا»</div><div class="m calc">1 − 1/4 = 3/4</div></div>
+<div class="sol-arrow">⬇</div>
+<div class="sol-step"><div class="sol-why"><span class="sol-n">⑤</span>محمد بس</div><div class="m calc">3/4 − 1/4 = 1/2</div></div>
+<div class="sol-ans"><span class="sol-lbl">✅ الجواب</span><div class="calc-t"><bdi dir=ltr>1/4 ، 1/4 ، 5/6 ، 3/4 ، 1/2</bdi></div><div class="sol-ans-txt">لاحظ: محمد وفايز <b>مستقلين وغير متنافيين</b> (ممكن يصيبوا سوا).</div></div>
+</div></details>
+<details class="accordion sol-v2">
+<summary><span class="sum-body">
+<span class="sum-tag">✍️ بنمط أسئلة الدورات</span>
+<span class="sum-q">احتمال ينجح سامر <b>0.8</b> واحتمال تنجح ريم <b>0.6</b> (مستقلين). <b>شو احتمال ينجحوا الاتنين؟ وشو احتمال ينجح واحد على الأقل؟</b></span>
+<span class="sol-hint">اضغط لتشوف الحل خطوة خطوة ⬇</span></span></summary>
+<div class="sol">
+<div class="sol-step"><div class="sol-why"><span class="sol-n">①</span>الاتنين</div><div class="m calc">0.8 × 0.6 = 0.48</div></div>
+<div class="sol-arrow">⬇</div>
+<div class="sol-step"><div class="sol-why"><span class="sol-n">②</span>واحد على الأقل</div><div class="m calc">0.8 + 0.6 − 0.48 = 0.92</div></div>
+<div class="sol-ans"><span class="sol-lbl">✅ الجواب</span><div class="calc-t">0.48 ، 0.92</div></div>
+</div></details>
+<div class="example"><b>⚠️ فخ امتحان:</b> «و» = <b>ضرب</b> (تقاطع) و«أو» = <b>جمع</b> (اجتماع). والضرب المباشر <bdi dir=ltr>P(A) × P(B)</bdi> بس للـ<b>مستقلين</b>.</div>
+</div>
+<div class="block" id="replace">
+<h2><span class="idx">8</span> السحب مع إعادة وبدون إعادة</h2>
+<div class="simple"><span class="simple-tag">💬 الفكرة ببساطة</span><b>مع إعادة</b>: الصندوق بيرجع متل ما كان ← الحوادث <b>مستقلة</b> وكل سحبة إلها نفس الاحتمال. <b>بدون إعادة</b>: كل سحبة بتغيّر الصندوق (المقام بيقل 1، وإذا سحبنا من نفس النوع البسط كمان بيقل) ← الحوادث <b>شرطية</b>.</div><details class="accordion sol-v2">
+<summary><span class="sum-body">
+<span class="sum-tag">✍️ مثال الكتاب (ص128)</span>
+<span class="sum-q">صندوق فيه <b>6</b> حمرا و<b>9</b> بيضا. سحبنا كرتين. <b>شو احتمال الاتنين حمرا</b> مع إعادة وبدون إعادة؟</span>
+<span class="sol-hint">اضغط لتشوف الحل خطوة خطوة ⬇</span></span></summary>
+<div class="sol">
+<div class="sol-step"><div class="sol-why"><span class="sol-n">①</span>مع إعادة (مستقلين)</div><div class="m calc">6/15 × 6/15 = 36/225</div><div class="m calc">36/225 = 4/25 = 0.16</div></div>
+<div class="sol-arrow">⬇</div>
+<div class="sol-step"><div class="sol-why"><span class="sol-n">②</span>بدون إعادة (شرطيين)</div><div class="m calc">6/15 × 5/14 = 30/210</div><div class="m calc">30/210 = 1/7 ≈ 0.143</div></div>
+<div class="sol-ans"><span class="sol-lbl">✅ الجواب</span><div class="calc-t"><bdi dir=ltr>4/25 ، 1/7</bdi></div></div>
+</div></details>
+<details class="accordion sol-v2">
+<summary><span class="sum-body">
+<span class="sum-tag">✍️ مثال الكتاب (ص129–130)</span>
+<span class="sum-q">صندوق فيه <b>25</b> مصباح منهن <b>5</b> تالفين. سحبنا <b>3</b>. <b>شو احتمال التلاتة تالفين</b> بدون إعادة ومع إعادة؟</span>
+<span class="sol-hint">اضغط لتشوف الحل خطوة خطوة ⬇</span></span></summary>
+<div class="sol">
+<div class="sol-step"><div class="sol-why"><span class="sol-n">①</span>بدون إعادة</div><div class="m calc">5/25 × 4/24 × 3/23 = 60/13800</div><div class="m calc">60/13800 = 1/230 ≈ 0.004</div></div>
+<div class="sol-arrow">⬇</div>
+<div class="sol-step"><div class="sol-why"><span class="sol-n">②</span>مع إعادة</div><div class="m calc">1/5 × 1/5 × 1/5 = 1/125</div><div class="m calc">1/125 = 0.008</div></div>
+<div class="sol-ans"><span class="sol-lbl">✅ الجواب</span><div class="calc-t"><bdi dir=ltr>1/230 ≈ 0.004 ، 1/125 = 0.008</bdi></div></div>
+</div></details>
+<details class="accordion sol-v2">
+<summary><span class="sum-body">
+<span class="sum-tag">✍️ بنمط أسئلة الدورات</span>
+<span class="sum-q">بكرتونة قرمشني <b>20</b> كيس منهن <b>4</b> تالفين. رنيم سحبت كيسين <b>بدون إعادة</b>. <b>شو احتمال الاتنين تالفين؟</b></span>
+<span class="sol-hint">اضغط لتشوف الحل خطوة خطوة ⬇</span></span></summary>
+<div class="sol">
+<div class="sol-step"><div class="sol-why"><span class="sol-n">①</span>الأول تالف</div><div class="m calc">P(A) = 4/20</div></div>
+<div class="sol-arrow">⬇</div>
+<div class="sol-step"><div class="sol-why"><span class="sol-n">②</span>التاني تالف علماً إنو الأول تالف</div><div class="m calc"><bdi dir=ltr>P(B|A) = 3/19</bdi></div></div>
+<div class="sol-arrow">⬇</div>
+<div class="sol-step"><div class="sol-why"><span class="sol-n">③</span>التقاطع</div><div class="m calc">4/20 × 3/19 = 12/380</div><div class="m calc">12 ÷ 380 = 0.032</div></div>
+<div class="sol-ans"><span class="sol-lbl">✅ الجواب</span><div class="calc-t"><bdi dir=ltr>3/95 ≈ 0.032</bdi></div></div>
+</div></details>
+<div id="lab-draw"></div><div class="example"><b>⚠️ فخ امتحان:</b> بدون إعادة: <b>المقام بيقل</b> بكل سحبة (15 ثم 14)، و<b>البسط كمان بيقل</b> إذا سحبنا نفس النوع (6 ثم 5).</div>
+</div>
+<div class="block" id="total">
+<h2><span class="idx">9</span> الاحتمال الكلي</h2>
+<div class="simple"><span class="simple-tag">💬 الفكرة ببساطة</span>إذا A ممكن يصير من <b>عدة مصادر</b> B1، B2… (بتشكّل تجزيء: متنافية واجتماعها كل شي)، فاحتمال A = مجموع (احتمال كل مصدر × احتمال A من هالمصدر).</div><div class="rule-box"><div class="rule-l">📐 <span class="ltr">P(A) = P(B1) × P(A</span>|<span class="ltr">B1) + P(B2) × P(A</span>|B2) + … = Σ P(Bᵢ) × P(A|Bᵢ)</div></div><details class="accordion sol-v2">
+<summary><span class="sum-body">
+<span class="sum-tag">✍️ مثال الكتاب (ص131)</span>
+<span class="sum-q">صندوقين: الأول <b>20</b> كرة منهن <b>10</b> بيضا، والتاني <b>10</b> كرات منهن <b>8</b> بيضا. سحبنا كرة من صندوق عشوائي. <b>شو احتمال تكون بيضا؟</b></span>
+<span class="sol-hint">اضغط لتشوف الحل خطوة خطوة ⬇</span></span></summary>
+<div class="sol">
+<div class="sol-step"><div class="sol-why"><span class="sol-n">①</span>كل صندوق احتماله 1/2</div><div class="m calc">1/2 × 10/20 = 0.25</div><div class="m calc">1/2 × 8/10 = 0.4</div></div>
+<div class="sol-arrow">⬇</div>
+<div class="sol-step"><div class="sol-why"><span class="sol-n">②</span>الكلي</div><div class="m calc">0.25 + 0.4 = 0.65</div></div>
+<div class="sol-ans"><span class="sol-lbl">✅ الجواب</span><div class="calc-t"><bdi dir=ltr>26/40 = 0.65</bdi></div></div>
+</div></details>
+<details class="accordion sol-v2">
+<summary><span class="sum-body">
+<span class="sum-tag">✍️ مثال الكتاب (ص130)</span>
+<span class="sum-q">احتمال يشتري شخص منظّم كهربا <b>0.70</b>. إذا ركّب منظم احتمال يتعطّل جهازو <b>0.20</b>، وبلا منظّم <b>0.85</b>. <b>شو احتمال يتعطّل الجهاز؟</b></span>
+<span class="sol-hint">اضغط لتشوف الحل خطوة خطوة ⬇</span></span></summary>
+<div class="sol">
+<div class="sol-step"><div class="sol-why"><span class="sol-n">①</span>مع منظم</div><div class="m calc">0.70 × 0.20 = 0.14</div></div>
+<div class="sol-arrow">⬇</div>
+<div class="sol-step"><div class="sol-why"><span class="sol-n">②</span>بلا منظم</div><div class="m calc">0.30 × 0.85 = 0.255</div></div>
+<div class="sol-arrow">⬇</div>
+<div class="sol-step"><div class="sol-why"><span class="sol-n">③</span>الكلي</div><div class="m calc">0.14 + 0.255 = 0.395</div></div>
+<div class="sol-ans"><span class="sol-lbl">✅ الجواب</span><div class="calc-t">0.395</div></div>
+</div></details>
+
+</div>
+<div class="block" id="bayes">
+<h2><span class="idx">10</span> احتمال السبب (بايز)</h2>
+<div class="simple"><span class="simple-tag">💬 الفكرة ببساطة</span>الاحتمال الكلي بيسأل: «شو احتمال A؟». <b>احتمال السبب</b> بيسأل العكس: «A <b>صار</b>، شو احتمال يكون <b>سببه</b> المصدر Bᵢ؟»</div><div class="rule-box"><div class="rule-l">📐 P(Bᵢ|<span class="ltr">A) = P(B</span>ᵢ) × P(A|Bᵢ) ÷ Σ P(Bⱼ) × P(A|Bⱼ)</div></div><details class="accordion sol-v2">
+<summary><span class="sum-body">
+<span class="sum-tag">✍️ مثال الكتاب (ص132–133)</span>
+<span class="sum-q">فريق كرة قدم ممكن يلعب بوحدة من 4 مجموعات A، B، C، D (بنفس الفرصة)، واحتمال يوصل للنهائيات <b>0.7، 0.5، 0.4، 0.2</b>. <b>شو احتمال يوصل؟ وإذا وصل، شو احتمال كان بالمجموعة A؟</b></span>
+<span class="sol-hint">اضغط لتشوف الحل خطوة خطوة ⬇</span></span></summary>
+<div class="sol">
+<div class="sol-step"><div class="sol-why"><span class="sol-n">①</span>الكلي</div><div class="m calc">0.25 × 0.7 + 0.25 × 0.5 = 0.3</div><div class="m calc">0.3 + 0.25 × 0.4 + 0.25 × 0.2 = 0.45</div></div>
+<div class="sol-arrow">⬇</div>
+<div class="sol-step"><div class="sol-why"><span class="sol-n">②</span>السبب A</div><div class="m calc">0.25 × 0.7 = 0.175</div><div class="m calc">0.175 ÷ 0.45 = 0.389</div></div>
+<div class="sol-ans"><span class="sol-lbl">✅ الجواب</span><div class="calc-t"><bdi dir=ltr>P = 18/40 = 0.45 ، P(A|وصل) = 7/18 ≈ 0.389</bdi></div></div>
+</div></details>
+<details class="accordion sol-v2">
+<summary><span class="sum-body">
+<span class="sum-tag">✍️ مثال الكتاب (ص133–134)</span>
+<span class="sum-q">تلات آلات بمصنع: M1 بتنتج <b>40%</b> وM2 <b>35%</b> وM3 <b>25%</b>، ونسبة الرديء <b>2%</b> و<b>4%</b> و<b>5%</b> على الترتيب. سحبنا سلعة وطلعت رديئة. <b>شو احتمال تكون من M1؟</b></span>
+<span class="sol-hint">اضغط لتشوف الحل خطوة خطوة ⬇</span></span></summary>
+<div class="sol">
+<div class="sol-step"><div class="sol-why"><span class="sol-n">①</span>الكلي للرديء</div><div class="m calc">0.40 × 0.02 = 0.008</div><div class="m calc">0.35 × 0.04 = 0.014</div><div class="m calc">0.25 × 0.05 = 0.0125</div><div class="m calc">0.008 + 0.014 + 0.0125 = 0.0345</div></div>
+<div class="sol-arrow">⬇</div>
+<div class="sol-step"><div class="sol-why"><span class="sol-n">②</span>السبب M1</div><div class="m calc">0.008 ÷ 0.0345 = 0.232</div></div>
+<div class="sol-ans"><span class="sol-lbl">✅ الجواب</span><div class="calc-t">≈ 0.232</div><div class="sol-ans-txt">⚠️ الكتاب بالحل بدّل الأرقام وحط لـ M1 القيم 0.25 و0.05 (يلي هي لـ M3) فطلع معه 0.362. حسب نص السؤال الجواب 0.232، و0.362 هو احتمال M3.</div></div>
+</div></details>
+<div id="lab-bayes"></div>
+</div>
+<div class="block" id="mega-block"><h2><span class="idx">🧩</span> مثال شامل — كل الفصل بمسألة وحدة</h2><div id="mega"></div></div>
+
+<div id="case-study-mount"></div>
+
+<div class="block" id="flash"><h2><span class="idx">🗂️</span> بطاقات فلاش — اضغط على البطاقة لتقلبها</h2><div id="activity-flash"></div></div>
+
+<div class="next-actions">
+  <a href="chapter-6-part-2-drill.html" class="btn btn-teal">🧠 تدريب على هالجزء</a>
+  <a href="chapter-6-exam.html" class="btn btn-primary">📝 امتحان الفصل (يفتح الفصل السابع)</a>
+  <a href="chapter-6-lesson.html" class="btn btn-ghost">فهرس الفصل</a>
+</div>
+</div>
+
+<footer class="site-footer">
+  <img src="../assets/img/support-channel-logo.png" alt="Support Channel" class="footer-logo">
+  <div class="footer-brand">Support Channel</div>
+  <div class="footer-links">
+    <a href="https://t.me/karkinlysupportchannel" target="_blank" rel="noopener">📢 قناة التلغرام</a>
+    <a href="https://t.me/karkinlySupportGroup" target="_blank" rel="noopener">💬 غروب النقاش</a>
+    <a href="https://t.me/SVU_BSCM_BOT" target="_blank" rel="noopener">🎥 بوت المحاضرات المسجلة</a>
+  </div>
+  <div class="prepared-by">Prepared by: Bashar Karkinly</div>
+  <div class="copyright">كلن ع تلغرام 🔵 · جميع الحقوق محفوظة لقناة Support Channel</div>
+</footer>
+
+<script src="../../../assets/config.js"></script>
+<script src="../../../assets/auth.js"></script>
+<script src="../../../assets/shell.js"></script>
+<script>SCShell.init();</script>
+<script>window.SITE_PREFIX = "../";</script>
+<script src="../assets/app.js?v=20261216b"></script>
+<script src="../assets/data/course-manifest.js?v=20261216b"></script>
+<script src="../assets/extras.js?v=20261216b"></script>
+<script src="../assets/data/ch6-flashcards.js?v=20261216b"></script>
+<script>
+
+renderDrawLab("lab-draw", {title:"جرّب بإيدك: سحب كيسين من كرتونة", a:"سليم", b:"تالف", na:16, nb:4});
+renderBayesLab("lab-bayes", {title:"جرّب بإيدك: الكيس التالف من أي خط؟", note:"معمل قرمشني فيه تلات خطوط. غيّر حصة كل خط ونسبة التالف فيه.", src:[{name:"الخط 1", p:0.5, q:0.01}, {name:"الخط 2", p:0.3, q:0.02}, {name:"الخط 3", p:0.2, q:0.05}]});
+renderMathProblem("mega", {
+  tag: "🧩 مثال شامل",
+  title: "رنيم بتلاحق الكيس التالف",
+  scenario: "بمعمل قرمشني خطّين: الخط A بينتج <b>60%</b> من الأكياس ونسبة التالف فيه <b>2%</b>، والخط B بينتج <b>40%</b> ونسبة التالف فيه <b>5%</b>. رنيم بتسحب كيس عشوائي من المستودع.",
+  steps: [
+    {type:"num", q:"شو احتمال كيس من الخط A يكون <b>سليم</b>؟", answer:0.98, tol:0.001, hint:"المتمم: 1 − 0.02", explain:"1 − 0.02 ← 0.98", result:{label:"P(سليم|A)", value:"0.98"}},
+    {type:"num", q:"شو احتمال الكيس يكون <b>من A وتالف</b>؟", answer:0.012, tol:0.0005, hint:"تقاطع شرطي: P(A) × P(D|A)", explain:"0.6 × 0.02 ← 0.012", result:{label:"P(A ∩ D)", value:"0.012"}},
+    {type:"num", q:"احسب <b>الاحتمال الكلي</b> إنو الكيس تالف P(D).", answer:0.032, tol:0.0005, hint:"0.6 × 0.02 + 0.4 × 0.05", explain:"0.012 + 0.02 ← 0.032", result:{label:"P(D)", value:"0.032"}},
+    {type:"num", q:"شو احتمال الكيس يكون <b>سليم</b>؟", answer:0.968, tol:0.0005, hint:"متمم P(D)", explain:"1 − 0.032 ← 0.968", result:{label:"P(سليم)", value:"0.968"}},
+    {type:"num", q:"طلع الكيس <b>تالف</b>. شو احتمال يكون من <b>الخط A</b>؟ (احتمال السبب)", answer:0.375, tol:0.001, hint:"P(A ∩ D) ÷ P(D)", explain:"0.012 ÷ 0.032 ← 0.375", result:{label:"P(A|D)", value:"0.375"}},
+    {type:"mcq", q:"إذن الكيس التالف على الأرجح من أي خط؟", options:["الخط B (0.625)","الخط A (0.375)","متساويين"], answer:0, hint:"P(B|D) = 1 − P(A|D)", explain:"1 − 0.375 ← 0.625 للخط B، مع إنو B بينتج أقل، لأنو نسبة التالف فيه أعلى بكتير.", result:{label:"المتهم", value:"الخط B"}},
+    {type:"num", q:"رنيم سحبت كيسين <b>مع إعادة</b> من المستودع. شو احتمال الاتنين تالفين؟", answer:0.001024, tol:0.00001, hint:"مستقلين: 0.032 × 0.032", explain:"0.032 × 0.032 ← 0.001024", result:{label:"P(الاتنين تالفين)", value:"0.001024"}}
+  ]
+});
+
+renderFlashcards("activity-flash", CH6_FLASHCARDS.filter(c => c.part === 2));
+</script>
+<script src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js" integrity="sha384-7zkQWkzuo3B5mTepMUcHkMB5jZaolc2xDwL6VFqjFALcbeS9Ggm/Yr2r3Dy4lfFg" crossorigin="anonymous"></script>
+<script src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js" integrity="sha384-43gviWU0YVjaDtb/GhzOouOXtZMP/7XUzwPTstBeZFe/+rCMvRwr4yROQP43s0Xk" crossorigin="anonymous"></script>
+<script src="../assets/math.js?v=20261216b"></script>
+</body>
+</html>

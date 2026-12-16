@@ -617,3 +617,4 @@ span.ltr{ direction:ltr; unicode-bidi:isolate; display:inline-block; }
 .pl-in input,.by-i{width:96px;padding:8px;border:1.5px solid #cbd5e1;border-radius:10px;font:inherit;direction:ltr;text-align:center}
 .by-i{width:72px}
 .lab-t td bdi{white-space:nowrap}
+.z-tab td,.z-tab th{padding:4px 6px;font-size:13px;direction:ltr}

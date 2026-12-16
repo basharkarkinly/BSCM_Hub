@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>الفصل 7 — المتغيرات العشوائية والتوزيعات الاحتمالية | GMA402</title>
+<!-- og -->
+<meta name="description" content="شرح مبسّط، تدريب وامتحانات تفاعلية لمقرر GMA402 — مجاناً على Support Channel.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Support Channel">
+<meta property="og:title" content="الفصل 7 — المتغيرات العشوائية والتوزيعات الاحتمالية | GMA402">
+<meta property="og:description" content="شرح مبسّط، تدريب وامتحانات تفاعلية لمقرر GMA402 — مجاناً على Support Channel.">
+<meta property="og:url" content="https://basharkarkinly.github.io/BSCM_Hub/courses/GMA402/chapters/chapter-7-lesson.html">
+<meta property="og:image" content="https://basharkarkinly.github.io/BSCM_Hub/assets/img/og-cover.jpg?v=2">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="ar_AR">
+<meta name="twitter:card" content="summary_large_image">
+<!-- /og -->
+<link rel="icon" type="image/png" sizes="192x192" href="../../../assets/img/favicon.png">
+<link rel="apple-touch-icon" href="../../../assets/img/favicon.png">
+<style>.guard{visibility:hidden}</style>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" integrity="sha384-nB0miv6/jRmo5UMMR1wu3Gz6NLsoTkbqJghGIsx//Rlm+ZU03BU6SQNC66uf4l5+" crossorigin="anonymous">
+<link rel="stylesheet" href="../assets/style.css?v=20261216a">
+<link rel="stylesheet" href="../assets/extras.css?v=20261216a">
+</head>
+<body class="guard">
+<div class="topbar">
+  <div class="brand"><a href="../../../index.html" title="الصفحة الرئيسية" style="display:flex;"><img src="../assets/img/support-channel-logo.png" alt="Support Channel" class="brand-logo"></a><a href="../index.html" style="text-decoration:none;">GMA402 — الإحصاء والاحتمالات</a></div>
+  <nav><a href="../index.html">خارطة المقرر</a></nav>
+</div>
+<div class="lesson-header">
+  <div class="wrap">
+    <div class="eyebrow">الفصل السابع</div>
+    <h1>المتغيرات العشوائية والتوزيعات الاحتمالية</h1>
+    <p>بدل ما نحكي «حادث»، منعطي كل نتيجة <b>رقم</b>: هاد هو <b>المتغير العشوائي</b>. ومنه منحسب <b>التوقع</b> (الوسط المرجّح بالاحتمال) و<b>التباين</b>، ومنتعرّف على أشهر التوزيعات: <b>الثنائي</b> و<b>بواسون</b> و<b>الطبيعي</b> مع <b>جدول Z</b> يلي بيجي بكل امتحان.</p>
+  </div>
+</div>
+
+<div class="wrap content">
+<div class="chapter-intro-box">
+<h4>🔑 كلمات مفتاحية</h4>
+<div><span class="keyword-chip">المتغير العشوائي</span><span class="keyword-chip">منقطع ومستمر</span><span class="keyword-chip">قانون التوزيع الاحتمالي</span><span class="keyword-chip">دالة الكثافة</span><span class="keyword-chip">التوقع الرياضي</span><span class="keyword-chip">التباين</span><span class="keyword-chip">دالة التوزيع المجمعة</span><span class="keyword-chip">التوزيع المنتظم</span><span class="keyword-chip">التوزيع الثنائي</span><span class="keyword-chip">بواسون</span><span class="keyword-chip">التوزيع الطبيعي</span><span class="keyword-chip">الدرجة المعيارية z</span><span class="keyword-chip">جدول Z</span></div>
+<h4 style="margin-top:14px;">🎯 بعد هالفصل لازم تقدر:</h4>
+<ul><li>تميّز بين المتغير العشوائي المنقطع والمستمر</li><li>تكتب جدول التوزيع الاحتمالي وتتأكد من شرطيه</li><li>تحسب التوقع الرياضي والتباين والانحراف المعياري ودالة التوزيع المجمعة</li><li>تحسب احتمالات التوزيع الثنائي وبواسون وقيمهن المميزة</li><li>تحوّل أي قيمة طبيعية لـ z وتطلع الاحتمال من جدول Z (أقل من، أكبر من، بين)</li></ul>
+</div>
+<div class="block" id="top-ideas"><h2><span class="idx">🎯</span> أهم أفكار الفصل للامتحان</h2><p>مرتّبة حسب قديش بتجي بأسئلة الدورات والبوتات. اكبس عالفكرة لتروح عليها دغري:</p><div class="tbl-wrap"><table class="cmp top-ideas"><tr><th>قديش بتجي</th><th>الفكرة</th></tr><tr><td><span class="t-fire">🔥🔥🔥</span><span class="t-freq">كتير كتير</span></td><td><a href="chapter-7-part-2.html#zuse">التوزيع الطبيعي وجدول Z (أقل من، أكبر من، بين)</a></td></tr><tr><td><span class="t-fire">🔥</span><span class="t-freq">أحياناً</span></td><td><a href="chapter-7-part-1.html#binom">التوزيع الثنائي (على الأقل، على الأكثر، np وnpq)</a></td></tr><tr><td><span class="t-fire">🔥</span><span class="t-freq">أحياناً</span></td><td><a href="chapter-7-part-1.html#expect">التوقع الرياضي والتباين لجدول توزيع</a></td></tr><tr><td><span class="t-fire">🔥</span><span class="t-freq">أحياناً</span></td><td><a href="chapter-7-part-1.html#rv">منقطع ولا مستمر؟</a></td></tr><tr><td><span class="t-fire">📦</span><span class="t-freq">قليل</span></td><td><a href="chapter-7-part-1.html#poisson">توزيع بواسون (الظواهر النادرة)</a></td></tr><tr><td><span class="t-fire">📦</span><span class="t-freq">قليل</span></td><td><a href="chapter-7-part-2.html#normal">صفات المنحني الطبيعي</a></td></tr><tr><td><span class="t-fire">📦</span><span class="t-freq">قليل</span></td><td><a href="chapter-7-part-1.html#ops">ضرب وجمع المتغيرات العشوائية</a></td></tr><tr><td><span class="t-fire">🧩</span><span class="t-freq">بالآخر</span></td><td><a href="chapter-7-part-2.html#mega">مثال شامل بيجمع أفكار الفصل بمسألة وحدة</a></td></tr></table></div></div>
+<div class="block" id="formulas">
+<h2><span class="idx">📐</span> قوانين الفصل بنظرة وحدة</h2>
+<table class="cmp">
+<tr><th>القانون</th><th>العلاقة</th></tr>
+<tr><td>شرطا قانون التوزيع</td><td><bdi dir="ltr">Pᵢ ≥ 0 ⁨،⁩ ΣPᵢ = 1</bdi></td></tr>
+<tr><td>التوقع</td><td><bdi dir="ltr">E(X) = Σ xᵢ Pᵢ</bdi></td></tr>
+<tr><td>التباين</td><td><bdi dir="ltr">σ² = Σ [xᵢ − E(X)]² Pᵢ = E(X²) − [E(X)]²</bdi></td></tr>
+<tr><td>دالة التوزيع المجمعة</td><td><bdi dir="ltr">F(x) = P(X ≤ x) ⁨،⁩ P(X > x) = 1 − F(x)</bdi></td></tr>
+<tr><td>الثنائي</td><td><bdi dir="ltr">P(X = x) = Cₙˣ pˣ qⁿ⁻ˣ</bdi></td></tr>
+<tr><td>قيم الثنائي</td><td><bdi dir="ltr">E(X) = np ⁨،⁩ σ² = npq</bdi></td></tr>
+<tr><td>بواسون</td><td><bdi dir="ltr">P(X = x) = e^(−λ) λˣ ÷ x! ⁨،⁩ λ = np</bdi></td></tr>
+<tr><td>قيم بواسون</td><td><bdi dir="ltr">E(X) = σ² = λ</bdi></td></tr>
+<tr><td>الدرجة المعيارية</td><td><bdi dir="ltr">z = (x − μ) ÷ σ</bdi></td></tr>
+<tr><td>أكبر من</td><td><bdi dir="ltr">P(Z > z) = 1 − Φ(z)</bdi></td></tr>
+<tr><td>بين</td><td><bdi dir="ltr">P(a < X < b) = Φ(z₂) − Φ(z₁)</bdi></td></tr>
+<tr><td>z سالب</td><td><bdi dir="ltr">Φ(−z) = 1 − Φ(z)</bdi></td></tr>
+</table>
+</div>
+<div class="block" id="parts"><h2><span class="idx">🧭</span> أجزاء الفصل — ادرسها بالترتيب</h2>
+<p>قسمنا الفصل لـ <b>2 أجزاء</b> متل عناوين الكتاب. كل جزء فيه شرح خطوة خطوة وأمثلة وأداة تفاعلية، وبآخره <b>تدريب صغير عليه بس</b>. وبس تخلّص الأجزاء، اعمل <b>امتحان الفصل</b>.</p>
+<div class="part-grid"><a class="part-card" href="chapter-7-part-1.html"><span class="part-n">7-1</span><span class="part-t">المتغير العشوائي والتوقع والتوزيعات المنقطعة</span><span class="part-s">منقطع ومستمر، جدول التوزيع، التوقع والتباين، الدالة المجمعة، المنتظم، الثنائي، بواسون.</span><span class="part-go">افتح الجزء ←</span></a><a class="part-card" href="chapter-7-part-2.html"><span class="part-n">7-2</span><span class="part-t">التوزيع الطبيعي وجدول Z</span><span class="part-s">صفات المنحني الطبيعي، الدرجة المعيارية z، واستعمال الجدول (أقل، أكبر، بين).</span><span class="part-go">افتح الجزء ←</span></a></div>
+</div>
+
+<div class="next-actions">
+  <a href="chapter-7-part-1.html" class="btn btn-primary">ابدأ بالجزء الأول ←</a>
+  <a href="chapter-7-practice.html" class="btn btn-teal">🧠 تدريب حر على كل الفصل</a>
+  <a href="chapter-7-exam.html" class="btn btn-ghost">📝 امتحان الفصل (يفتح الفصل الثامن)</a>
+</div>
+</div>
+
+<div class="wrap" style="margin-bottom:28px"><div id="comments"></div></div>
+
+<footer class="site-footer">
+  <img src="../assets/img/support-channel-logo.png" alt="Support Channel" class="footer-logo">
+  <div class="footer-brand">Support Channel</div>
+  <div class="footer-links">
+    <a href="https://t.me/karkinlysupportchannel" target="_blank" rel="noopener">📢 قناة التلغرام</a>
+    <a href="https://t.me/karkinlySupportGroup" target="_blank" rel="noopener">💬 غروب النقاش</a>
+    <a href="https://t.me/SVU_BSCM_BOT" target="_blank" rel="noopener">🎥 بوت المحاضرات المسجلة</a>
+  </div>
+  <div class="prepared-by">Prepared by: Bashar Karkinly</div>
+  <div class="copyright">كلن ع تلغرام 🔵 · جميع الحقوق محفوظة لقناة Support Channel</div>
+</footer>
+
+<script src="../../../assets/config.js"></script>
+<script src="../../../assets/auth.js"></script>
+<script src="../../../assets/shell.js"></script>
+<script>SCShell.init();</script>
+<script src="../../../assets/comments.js"></script>
+<script>SCComments.mount(document.getElementById("comments"),{course_id:"GMA402",chapter_id:"7",lazy:true});</script>
+<script>window.SITE_PREFIX = "../";</script>
+<script src="../assets/app.js?v=20261216a"></script>
+<script src="../assets/data/course-manifest.js?v=20261216a"></script>
+<script src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js" integrity="sha384-7zkQWkzuo3B5mTepMUcHkMB5jZaolc2xDwL6VFqjFALcbeS9Ggm/Yr2r3Dy4lfFg" crossorigin="anonymous"></script>
+<script src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js" integrity="sha384-43gviWU0YVjaDtb/GhzOouOXtZMP/7XUzwPTstBeZFe/+rCMvRwr4yROQP43s0Xk" crossorigin="anonymous"></script>
+<script src="../assets/math.js?v=20261216a"></script>
+</body>
+</html>

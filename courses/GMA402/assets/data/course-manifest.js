@@ -8,7 +8,8 @@ const COURSE_CHAPTERS = [
   {num:3, key:"ch3", title:"مقاييس النزعة المركزية ومقاييس الموضع", href:"chapters/chapter-3-lesson.html"},
   {num:4, key:"ch4", title:"مقاييس التشتت", href:"chapters/chapter-4-lesson.html"},
   {num:5, key:"ch5", title:"التجربة والحادث", href:"chapters/chapter-5-lesson.html"},
-  {num:6, key:"ch6", title:"الاحتمالات والعمليات عليها", href:"chapters/chapter-6-lesson.html"}
+  {num:6, key:"ch6", title:"الاحتمالات والعمليات عليها", href:"chapters/chapter-6-lesson.html"},
+  {num:7, key:"ch7", title:"المتغيرات العشوائية والتوزيعات الاحتمالية", href:"chapters/chapter-7-lesson.html"}
 ];
 
 /* صفحات مساعدة تظهر بالقائمة الجانبية تحت الفصول */

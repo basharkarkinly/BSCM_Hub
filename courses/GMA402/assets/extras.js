@@ -611,7 +611,8 @@ function renderEventLab(containerId, cfg){
 /* ---------- ف6: مختبرات الاحتمال ---------- */
 function xGcd(a, b){ a = Math.abs(a); b = Math.abs(b); while(b){ [a, b] = [b, a % b]; } return a || 1; }
 function xFr(n, d){ const g = xGcd(n, d); return `<bdi dir="ltr">${n / g}/${d / g}</bdi>`; }
-function xP(v){ return `<bdi dir="ltr">${xFmt(xR(v, 4))}</bdi>`; }
+function xF4(v){ return String(Math.round(v * 10000) / 10000).replace("-", "−"); }
+function xP(v){ return `<bdi dir="ltr">${xF4(v)}</bdi>`; }
 /* اجتماع حادثين: P(A), P(B), P(A∩B) */
 function renderUnionLab(containerId, cfg){
   const root = document.getElementById(containerId), B = x => `<bdi dir="ltr">${x}</bdi>`;
@@ -670,6 +671,95 @@ function renderBayesLab(containerId, cfg){
       <div class="calc-lbl">② احتمال السبب (بايز): ${B("P(Bᵢ|A) = P(Bᵢ) × P(A|Bᵢ) ÷ P(A)")}</div>
       ${tot > 0 ? s.map((x, i) => `<div class="calc-lbl">${x.name}</div><div class="m calc">${xFmt(xR(pr[i], 5))} ÷ ${xFmt(xR(tot, 5))} = ${xFmt(xR(pr[i] / tot, 4))}</div>`).join("") : ""}
       <div class="lab-list">✔ مجموع احتمالات السبب = 1. والمصدر يلي احتمال سببه أكبر هو «المتهم الأول».</div>`;
+  }
+  root.querySelectorAll("input").forEach(i => i.addEventListener("input", run)); run();
+}
+
+/* ---------- ف7: مختبرات المتغير العشوائي والتوزيعات ---------- */
+function xPhi(z){ // CDF of standard normal (Abramowitz-Stegun 7.1.26 via erf)
+  const t = 1 / (1 + 0.3275911 * Math.abs(z) / Math.SQRT2), a = [0.254829592, -0.284496736, 1.421413741, -1.453152027, 1.061405429];
+  const erf = 1 - (((((a[4] * t + a[3]) * t) + a[2]) * t + a[1]) * t + a[0]) * t * Math.exp(-z * z / 2);
+  return z >= 0 ? 0.5 * (1 + erf) : 0.5 * (1 - erf);
+}
+function xTab(z){ return Math.round(xPhi(Math.round(z * 100) / 100) * 10000) / 10000; }
+function xComb(n, k){ let r = 1; for(let i = 1; i <= k; i++) r = r * (n - k + i) / i; return Math.round(r); }
+/* جدول توزيع منقطع: التوقع والتباين */
+function renderDistLab(containerId, cfg){
+  const root = document.getElementById(containerId), B = x => `<bdi dir="ltr">${x}</bdi>`;
+  root.innerHTML = `<div class="lab"><div class="lab-head"><span class="lab-tag">🧪 مختبر التوقع والتباين</span><b>${cfg.title}</b></div>
+    <p class="lab-list">${cfg.note || ""}</p>
+    <label class="fl-data">قيم ${B("x")} (افصل بمسافة):<textarea rows="1" data-k="x">${cfg.x.join(" ")}</textarea></label>
+    <label class="fl-data">الاحتمالات ${B("P")} (بتقبل كسور متل 1/4):<textarea rows="1" data-k="p">${cfg.p.join(" ")}</textarea></label>
+    <div class="lab-out" data-o="o"></div></div>`;
+  const num = s => { s = s.trim(); if(s.includes("/")){ const [a, b] = s.split("/").map(Number); return a / b; } return Number(s); };
+  function run(){
+    const x = root.querySelector('[data-k="x"]').value.split(/\s+/).filter(Boolean).map(Number), p = root.querySelector('[data-k="p"]').value.split(/\s+/).filter(Boolean).map(num), o = root.querySelector('[data-o="o"]');
+    if(x.length !== p.length || !x.length || x.some(isNaN) || p.some(isNaN)){ o.innerHTML = "⚠️ لازم عدد القيم = عدد الاحتمالات."; return; }
+    const sp = p.reduce((a, b) => a + b, 0);
+    if(p.some(v => v < 0) || Math.abs(sp - 1) > 1e-6){ o.innerHTML = `⚠️ مو قانون توزيع: لازم كل ${B("P ≥ 0")} ومجموعها 1 (هلأ ${xFmt(xR(sp, 4))}).`; return; }
+    const E = x.reduce((a, v, i) => a + v * p[i], 0), E2 = x.reduce((a, v, i) => a + v * v * p[i], 0), V = E2 - E * E;
+    let F = 0;
+    o.innerHTML = `<div class="tbl-wrap"><table class="cmp lab-t"><tr><th>${B("x")}</th><th>${B("P")}</th><th>${B("x × P")}</th><th>${B("x² × P")}</th><th>${B("F(x) = P(X ≤ x)")}</th></tr>${x.map((v, i) => { F += p[i]; return `<tr><td>${B(xFmt(v))}</td><td>${xP(p[i])}</td><td>${xP(v * p[i])}</td><td>${xP(v * v * p[i])}</td><td>${xP(F)}</td></tr>`; }).join("")}</table></div>
+      <div class="calc-lbl">① التوقع ${B("E(X) = Σ x × P")}</div><div class="m calc">E(X) = ${xFmt(xR(E, 4))}</div>
+      <div class="calc-lbl">② ${B("E(X²) = Σ x² × P")}</div><div class="m calc">E(X²) = ${xFmt(xR(E2, 4))}</div>
+      <div class="calc-lbl">③ التباين ${B("σ² = E(X²) − [E(X)]²")}</div><div class="m calc">σ² = ${xFmt(xR(E2, 4))} − ${xFmt(xR(E, 4))}² = ${xFmt(xR(V, 4))}</div>
+      <div class="calc-lbl">④ الانحراف المعياري</div><div class="m calc">σ = √${xFmt(xR(V, 4))} = ${xFmt(xR(Math.sqrt(Math.max(V, 0)), 4))}</div>`;
+  }
+  root.querySelectorAll("textarea").forEach(t => t.addEventListener("input", run)); run();
+}
+/* التوزيع الثنائي */
+function renderBinomLab(containerId, cfg){
+  const root = document.getElementById(containerId), B = x => `<bdi dir="ltr">${x}</bdi>`;
+  root.innerHTML = `<div class="lab"><div class="lab-head"><span class="lab-tag">🧪 مختبر التوزيع الثنائي</span><b>${cfg.title}</b></div>
+    <p class="lab-list">${cfg.note || ""}</p>
+    <div class="pl-in"><label>${B("n")} (عدد المحاولات)<input type="number" min="1" max="20" data-k="n" value="${cfg.n}"></label><label>${B("p")} (احتمال النجاح)<input type="number" step="0.01" min="0" max="1" data-k="p" value="${cfg.p}"></label></div>
+    <div class="lab-out" data-o="o"></div></div>`;
+  function run(){
+    const n = Math.round(+root.querySelector('[data-k="n"]').value), p = +root.querySelector('[data-k="p"]').value, q = 1 - p, o = root.querySelector('[data-o="o"]');
+    if(!(n >= 1 && n <= 20 && p >= 0 && p <= 1)){ o.innerHTML = "⚠️ n من 1 لـ 20، وp بين 0 و1."; return; }
+    const P = [...Array(n + 1)].map((_, x) => xComb(n, x) * p ** x * q ** (n - x)), mx = Math.max(...P);
+    let cum = 0;
+    const W = 320, H = 120, bw = W / (n + 1);
+    o.innerHTML = `<div class="calc-lbl">القانون: ${B("P(X = x) = Cₙˣ pˣ q⁽ⁿ⁻ˣ⁾")} و ${B("q = 1 − p = " + xFmt(xR(q, 4)))}</div>
+      <svg class="ch-svg" viewBox="0 0 ${W} ${H + 18}">${P.map((v, x) => `<rect x="${x * bw + 2}" y="${H - v / mx * (H - 6)}" width="${bw - 4}" height="${v / mx * (H - 6)}" fill="#0f766e" rx="2"></rect><text x="${x * bw + bw / 2}" y="${H + 14}" text-anchor="middle" font-size="11">${x}</text>`).join("")}</svg>
+      <div class="tbl-wrap"><table class="cmp lab-t"><tr><th>${B("x")}</th><th>${B("Cₙˣ")}</th><th>${B("P(X = x)")}</th><th>${B("P(X ≤ x)")}</th></tr>${P.map((v, x) => { cum += v; return `<tr><td>${x}</td><td>${xComb(n, x)}</td><td>${xP(v)}</td><td>${xP(cum)}</td></tr>`; }).join("")}</table></div>
+      <div class="calc-lbl">القيم المميزة</div><div class="m calc">E(X) = np = ${n} × ${xFmt(p)} = ${xFmt(xR(n * p, 4))}</div><div class="m calc">σ² = npq = ${xFmt(xR(n * p * q, 4))}</div><div class="m calc">σ = √${xFmt(xR(n * p * q, 4))} = ${xFmt(xR(Math.sqrt(n * p * q), 4))}</div>
+      <div class="lab-list">💡 «على الأقل وحدة»: ${B("1 − P(X = 0) = " + xF4(1 - P[0]))}</div>`;
+  }
+  root.querySelectorAll("input").forEach(i => i.addEventListener("input", run)); run();
+}
+/* التوزيع الطبيعي وجدول Z */
+function renderZLab(containerId, cfg){
+  const root = document.getElementById(containerId), B = x => `<bdi dir="ltr">${x}</bdi>`;
+  root.innerHTML = `<div class="lab"><div class="lab-head"><span class="lab-tag">🧪 مختبر التوزيع الطبيعي</span><b>${cfg.title}</b></div>
+    <p class="lab-list">${cfg.note || ""}</p>
+    <div class="pl-in"><label>${B("μ")}<input type="number" step="any" data-k="m" value="${cfg.mu}"></label><label>${B("σ")}<input type="number" step="any" data-k="s" value="${cfg.sigma}"></label></div>
+    <div class="lab-tabs z-tabs"><button class="on" data-t="lt">أقل من</button><button data-t="gt">أكبر من</button><button data-t="bt">بين</button></div>
+    <div class="pl-in"><label>${B("a")}<input type="number" step="any" data-k="a" value="${cfg.a}"></label><label class="z-b">${B("b")}<input type="number" step="any" data-k="b" value="${cfg.b}"></label></div>
+    <div class="lab-out" data-o="o"></div></div>`;
+  let t = "lt";
+  root.querySelectorAll(".z-tabs button").forEach(b => b.addEventListener("click", () => { t = b.dataset.t; root.querySelectorAll(".z-tabs button").forEach(x => x.classList.toggle("on", x === b)); run(); }));
+  function curve(z1, z2){
+    const W = 320, H = 130, X = z => (z + 3.6) / 7.2 * W, Y = z => H - 4 - Math.exp(-z * z / 2) * (H - 14);
+    let path = "", fill = "";
+    for(let z = -3.6; z <= 3.6001; z += 0.05) path += (path ? "L" : "M") + X(z).toFixed(1) + " " + Y(z).toFixed(1);
+    const lo = Math.max(z1, -3.6), hi = Math.min(z2, 3.6);
+    if(hi > lo){ fill = `M${X(lo).toFixed(1)} ${H - 4}`; for(let z = lo; z <= hi + 1e-9; z += 0.05) fill += `L${X(z).toFixed(1)} ${Y(z).toFixed(1)}`; fill += `L${X(hi).toFixed(1)} ${Y(hi).toFixed(1)}L${X(hi).toFixed(1)} ${H - 4}Z`; }
+    return `<svg class="ch-svg" viewBox="0 0 ${W} ${H + 16}"><path d="${fill}" fill="#99f6e4"></path><path d="${path}" fill="none" stroke="#0f766e" stroke-width="2"></path><line x1="0" y1="${H - 4}" x2="${W}" y2="${H - 4}" stroke="#64748b"></line>${[-3, -2, -1, 0, 1, 2, 3].map(z => `<text x="${X(z)}" y="${H + 12}" text-anchor="middle" font-size="11">${z}</text>`).join("")}</svg>`;
+  }
+  function run(){
+    root.querySelector(".z-b").style.display = t === "bt" ? "" : "none";
+    const g = k => +root.querySelector(`[data-k="${k}"]`).value, m = g("m"), s = g("s"), a = g("a"), b = g("b"), o = root.querySelector('[data-o="o"]');
+    if(!(s > 0) || isNaN(m) || isNaN(a) || (t === "bt" && (isNaN(b) || b <= a))){ o.innerHTML = "⚠️ لازم σ أكبر من صفر، وبحالة «بين» لازم b أكبر من a."; return; }
+    const r2 = v => Math.round(v * 100) / 100, za = r2((a - m) / s), zb = r2((b - m) / s), fa = xTab(za), fb = xTab(zb);
+    const zl = (x, z) => `<div class="m calc">z = (${xF4(x)} − ${xF4(m)}) ÷ ${xF4(s)} = ${xF4(z)}</div>`;
+    const look = (z, f) => `<div class="m calc">${z < 0 ? `Φ(${xF4(z)}) = 1 − Φ(${xF4(-z)}) = 1 − ${xF4(1 - f)} = ${xF4(f)}` : `Φ(${xF4(z)}) = ${xF4(f)}`}</div>`;
+    let h = "", ans, z1, z2;
+    if(t === "lt"){ h = `<div class="calc-lbl">① منحوّل لـ z</div>${zl(a, za)}<div class="calc-lbl">② من الجدول (المساحة قبل z)</div>${look(za, fa)}`; ans = fa; z1 = -9; z2 = za;
+      h += `<div class="m calc">P(X &lt; ${xF4(a)}) = ${xF4(fa)}</div>`; }
+    else if(t === "gt"){ h = `<div class="calc-lbl">① منحوّل لـ z</div>${zl(a, za)}<div class="calc-lbl">② من الجدول</div>${look(za, fa)}<div class="calc-lbl">③ «أكبر من» = 1 − «أقل من»</div><div class="m calc">P(X &gt; ${xF4(a)}) = 1 − ${xF4(fa)} = ${xF4(1 - fa)}</div>`; ans = 1 - fa; z1 = za; z2 = 9; }
+    else { h = `<div class="calc-lbl">① منحوّل الحدّين لـ z</div>${zl(a, za)}${zl(b, zb)}<div class="calc-lbl">② من الجدول</div>${look(za, fa)}${look(zb, fb)}<div class="calc-lbl">③ «بين» = الكبير − الصغير</div><div class="m calc">P(${xF4(a)} &lt; X &lt; ${xF4(b)}) = ${xF4(fb)} − ${xF4(fa)} = ${xF4(fb - fa)}</div>`; ans = fb - fa; z1 = za; z2 = zb; }
+    o.innerHTML = curve(z1, z2) + h + `<div class="lab-list">✅ الاحتمال = المساحة الملوّنة ≈ <b>${xP(ans)}</b></div>`;
   }
   root.querySelectorAll("input").forEach(i => i.addEventListener("input", run)); run();
 }

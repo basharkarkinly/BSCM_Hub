@@ -611,3 +611,9 @@ span.ltr{ direction:ltr; unicode-bidi:isolate; display:inline-block; }
 .ev-b{min-width:44px;padding:8px 10px;border-radius:10px;border:1.5px solid #cbd5e1;background:#fff;font:inherit;font-weight:700;cursor:pointer;direction:ltr}
 .ev-b.on{background:#0f766e;color:#fff;border-color:#0f766e}
 .ev-t td{white-space:normal;min-width:70px}
+/* ف6 مختبرات الاحتمال */
+.pl-in{display:flex;flex-wrap:wrap;gap:10px;margin:8px 0}
+.pl-in label{display:flex;flex-direction:column;gap:4px;font-weight:700;font-size:14px}
+.pl-in input,.by-i{width:96px;padding:8px;border:1.5px solid #cbd5e1;border-radius:10px;font:inherit;direction:ltr;text-align:center}
+.by-i{width:72px}
+.lab-t td bdi{white-space:nowrap}

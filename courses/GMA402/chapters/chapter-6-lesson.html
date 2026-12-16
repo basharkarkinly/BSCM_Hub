@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>الفصل 6 — الاحتمالات والعمليات عليها | GMA402</title>
+<!-- og -->
+<meta name="description" content="شرح مبسّط، تدريب وامتحانات تفاعلية لمقرر GMA402 — مجاناً على Support Channel.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Support Channel">
+<meta property="og:title" content="الفصل 6 — الاحتمالات والعمليات عليها | GMA402">
+<meta property="og:description" content="شرح مبسّط، تدريب وامتحانات تفاعلية لمقرر GMA402 — مجاناً على Support Channel.">
+<meta property="og:url" content="https://basharkarkinly.github.io/BSCM_Hub/courses/GMA402/chapters/chapter-6-lesson.html">
+<meta property="og:image" content="https://basharkarkinly.github.io/BSCM_Hub/assets/img/og-cover.jpg?v=2">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="ar_AR">
+<meta name="twitter:card" content="summary_large_image">
+<!-- /og -->
+<link rel="icon" type="image/png" sizes="192x192" href="../../../assets/img/favicon.png">
+<link rel="apple-touch-icon" href="../../../assets/img/favicon.png">
+<style>.guard{visibility:hidden}</style>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" integrity="sha384-nB0miv6/jRmo5UMMR1wu3Gz6NLsoTkbqJghGIsx//Rlm+ZU03BU6SQNC66uf4l5+" crossorigin="anonymous">
+<link rel="stylesheet" href="../assets/style.css?v=20261216a">
+<link rel="stylesheet" href="../assets/extras.css?v=20261216a">
+</head>
+<body class="guard">
+<div class="topbar">
+  <div class="brand"><a href="../../../index.html" title="الصفحة الرئيسية" style="display:flex;"><img src="../assets/img/support-channel-logo.png" alt="Support Channel" class="brand-logo"></a><a href="../index.html" style="text-decoration:none;">GMA402 — الإحصاء والاحتمالات</a></div>
+  <nav><a href="../index.html">خارطة المقرر</a></nav>
+</div>
+<div class="lesson-header">
+  <div class="wrap">
+    <div class="eyebrow">الفصل السادس</div>
+    <h1>الاحتمالات والعمليات عليها</h1>
+    <p>الاحتمال = <b>قياس فرصة</b> حادث إنو يقع، رقم بين 0 و1. بهالفصل منحسبه بأكتر من طريقة (نظري، تجريبي، هندسي)، ومنتعلّم <b>نجمع</b> الاحتمالات (أو) و<b>نضربها</b> (و)، و<b>السحب مع إعادة وبدون إعادة</b>، وبالآخر <b>الاحتمال الكلي</b> و<b>احتمال السبب (بايز)</b>.</p>
+  </div>
+</div>
+
+<div class="wrap content">
+<div class="chapter-intro-box">
+<h4>🔑 كلمات مفتاحية</h4>
+<div><span class="keyword-chip">الاحتمال النظري</span><span class="keyword-chip">الاحتمال التجريبي</span><span class="keyword-chip">الاحتمال الهندسي</span><span class="keyword-chip">التعريف الرياضي</span><span class="keyword-chip">احتمال الاجتماع</span><span class="keyword-chip">المتمم</span><span class="keyword-chip">الاحتمال الشرطي</span><span class="keyword-chip">احتمال التقاطع</span><span class="keyword-chip">مع إعادة وبدون إعادة</span><span class="keyword-chip">الاحتمال الكلي</span><span class="keyword-chip">احتمال السبب (بايز)</span></div>
+<h4 style="margin-top:14px;">🎯 بعد هالفصل لازم تقدر:</h4>
+<ul><li>تميّز بين أنواع الاحتمال (النظري، التجريبي، الهندسي، الرياضي) وإيمتى منستعمل كل واحد</li><li>تحسب احتمال حادث بسيط ومركب</li><li>تحسب احتمال الاجتماع لحوادث متنافية وغير متنافية، واحتمال المتمم</li><li>تحسب الاحتمال الشرطي واحتمال التقاطع لحوادث مستقلة وشرطية (مع إعادة وبدون إعادة)</li><li>تحسب الاحتمال الكلي واحتمال السبب</li></ul>
+</div>
+<div class="block" id="top-ideas"><h2><span class="idx">🎯</span> أهم أفكار الفصل للامتحان</h2><p>مرتّبة حسب قديش بتجي بأسئلة الدورات والبوتات. اكبس عالفكرة لتروح عليها دغري:</p><div class="tbl-wrap"><table class="cmp top-ideas"><tr><th>قديش بتجي</th><th>الفكرة</th></tr><tr><td><span class="t-fire">🔥🔥🔥</span><span class="t-freq">كتير كتير</span></td><td><a href="chapter-6-part-2.html#replace">سحب مع إعادة وبدون إعادة (تالف، كرات)</a></td></tr><tr><td><span class="t-fire">🔥🔥</span><span class="t-freq">كتير</span></td><td><a href="chapter-6-part-1.html#union">احتمال الاجتماع (أو): متنافية وغير متنافية</a></td></tr><tr><td><span class="t-fire">🔥🔥</span><span class="t-freq">كتير</span></td><td><a href="chapter-6-part-2.html#indep-mult">ضرب الاحتمالات لحادثين مستقلين</a></td></tr><tr><td><span class="t-fire">🔥</span><span class="t-freq">أحياناً</span></td><td><a href="chapter-6-part-1.html#classic">الاحتمال النظري (عدد المواتية ÷ عدد الممكنة)</a></td></tr><tr><td><span class="t-fire">🔥</span><span class="t-freq">أحياناً</span></td><td><a href="chapter-6-part-2.html#total">الاحتمال الكلي واحتمال السبب (بايز)</a></td></tr><tr><td><span class="t-fire">🔥</span><span class="t-freq">أحياناً</span></td><td><a href="chapter-6-part-1.html#complement">احتمال المتمم</a></td></tr><tr><td><span class="t-fire">📦</span><span class="t-freq">قليل</span></td><td><a href="chapter-6-part-1.html#empirical">الاحتمال التجريبي والهندسي</a></td></tr><tr><td><span class="t-fire">🧩</span><span class="t-freq">بالآخر</span></td><td><a href="chapter-6-part-2.html#mega">مثال شامل بيجمع أفكار الفصل بمسألة وحدة</a></td></tr></table></div></div>
+<div class="block" id="formulas">
+<h2><span class="idx">📐</span> قوانين الفصل بنظرة وحدة</h2>
+<table class="cmp">
+<tr><th>القانون</th><th>العلاقة</th></tr>
+<tr><td>النظري</td><td><bdi dir="ltr">P(A) = ⁨عدد الحالات المواتية⁩ ÷ ⁨عدد الحالات الممكنة⁩</bdi></td></tr>
+<tr><td>التجريبي</td><td><bdi dir="ltr">P(A) = ⁨عدد مرات وقوع⁩ A ÷ ⁨عدد مرات التجربة⁩ N</bdi></td></tr>
+<tr><td>حدود الاحتمال</td><td><bdi dir="ltr">0 ≤ P(A) ≤ 1 ⁨،⁩ P(Φ) = 0 ⁨،⁩ P(Ω) = 1</bdi></td></tr>
+<tr><td>اجتماع متنافيين</td><td><bdi dir="ltr">P(A ∪ B) = P(A) + P(B)</bdi></td></tr>
+<tr><td>اجتماع غير متنافيين</td><td><bdi dir="ltr">P(A ∪ B) = P(A) + P(B) − P(A ∩ B)</bdi></td></tr>
+<tr><td>المتمم</td><td><bdi dir="ltr">P(Ā) = 1 − P(A)</bdi></td></tr>
+<tr><td>الشرطي</td><td><bdi dir="ltr">P(B|A) = P(A ∩ B) ÷ P(A)</bdi></td></tr>
+<tr><td>تقاطع شرطيين</td><td><bdi dir="ltr">P(A ∩ B) = P(A) × P(B|A)</bdi></td></tr>
+<tr><td>تقاطع مستقلين</td><td><bdi dir="ltr">P(A ∩ B) = P(A) × P(B)</bdi></td></tr>
+<tr><td>الاحتمال الكلي</td><td><bdi dir="ltr">P(A) = Σ P(Bᵢ) × P(A|Bᵢ)</bdi></td></tr>
+<tr><td>احتمال السبب</td><td><bdi dir="ltr">P(Bᵢ|A) = P(Bᵢ) × P(A|Bᵢ) ÷ P(A)</bdi></td></tr>
+</table>
+</div>
+<div class="block" id="parts"><h2><span class="idx">🧭</span> أجزاء الفصل — ادرسها بالترتيب</h2>
+<p>قسمنا الفصل لـ <b>2 أجزاء</b> متل عناوين الكتاب. كل جزء فيه شرح خطوة خطوة وأمثلة وأداة تفاعلية، وبآخره <b>تدريب صغير عليه بس</b>. وبس تخلّص الأجزاء، اعمل <b>امتحان الفصل</b>.</p>
+<div class="part-grid"><a class="part-card" href="chapter-6-part-1.html"><span class="part-n">6-1</span><span class="part-t">تعريف الاحتمال وجمع الاحتمالات</span><span class="part-s">النظري والتجريبي والهندسي والرياضي، احتمال الاجتماع (أو)، المتمم، وتلات حوادث.</span><span class="part-go">افتح الجزء ←</span></a><a class="part-card" href="chapter-6-part-2.html"><span class="part-n">6-2</span><span class="part-t">الاحتمال الشرطي والتقاطع والاحتمال الكلي</span><span class="part-s">الشرطي، ضرب الاحتمالات (و)، السحب مع وبدون إعادة، الاحتمال الكلي واحتمال السبب.</span><span class="part-go">افتح الجزء ←</span></a></div>
+</div>
+
+<div class="next-actions">
+  <a href="chapter-6-part-1.html" class="btn btn-primary">ابدأ بالجزء الأول ←</a>
+  <a href="chapter-6-practice.html" class="btn btn-teal">🧠 تدريب حر على كل الفصل</a>
+  <a href="chapter-6-exam.html" class="btn btn-ghost">📝 امتحان الفصل (يفتح الفصل السابع)</a>
+</div>
+</div>
+
+<div class="wrap" style="margin-bottom:28px"><div id="comments"></div></div>
+
+<footer class="site-footer">
+  <img src="../assets/img/support-channel-logo.png" alt="Support Channel" class="footer-logo">
+  <div class="footer-brand">Support Channel</div>
+  <div class="footer-links">
+    <a href="https://t.me/karkinlysupportchannel" target="_blank" rel="noopener">📢 قناة التلغرام</a>
+    <a href="https://t.me/karkinlySupportGroup" target="_blank" rel="noopener">💬 غروب النقاش</a>
+    <a href="https://t.me/SVU_BSCM_BOT" target="_blank" rel="noopener">🎥 بوت المحاضرات المسجلة</a>
+  </div>
+  <div class="prepared-by">Prepared by: Bashar Karkinly</div>
+  <div class="copyright">كلن ع تلغرام 🔵 · جميع الحقوق محفوظة لقناة Support Channel</div>
+</footer>
+
+<script src="../../../assets/config.js"></script>
+<script src="../../../assets/auth.js"></script>
+<script src="../../../assets/shell.js"></script>
+<script>SCShell.init();</script>
+<script src="../../../assets/comments.js"></script>
+<script>SCComments.mount(document.getElementById("comments"),{course_id:"GMA402",chapter_id:"6",lazy:true});</script>
+<script>window.SITE_PREFIX = "../";</script>
+<script src="../assets/app.js?v=20261216a"></script>
+<script src="../assets/data/course-manifest.js?v=20261216a"></script>
+<script src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js" integrity="sha384-7zkQWkzuo3B5mTepMUcHkMB5jZaolc2xDwL6VFqjFALcbeS9Ggm/Yr2r3Dy4lfFg" crossorigin="anonymous"></script>
+<script src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js" integrity="sha384-43gviWU0YVjaDtb/GhzOouOXtZMP/7XUzwPTstBeZFe/+rCMvRwr4yROQP43s0Xk" crossorigin="anonymous"></script>
+<script src="../assets/math.js?v=20261216a"></script>
+</body>
+</html>

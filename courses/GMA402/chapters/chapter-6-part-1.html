@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>الفصل السادس · الجزء 6-1 من 2 — تعريف الاحتمال وجمع الاحتمالات | GMA402</title>
+<!-- og -->
+<meta name="description" content="شرح مبسّط، تدريب وامتحانات تفاعلية لمقرر GMA402 — مجاناً على Support Channel.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Support Channel">
+<meta property="og:title" content="الفصل السادس · الجزء 6-1 من 2 — تعريف الاحتمال وجمع الاحتمالات | GMA402">
+<meta property="og:description" content="شرح مبسّط، تدريب وامتحانات تفاعلية لمقرر GMA402 — مجاناً على Support Channel.">
+<meta property="og:url" content="https://basharkarkinly.github.io/BSCM_Hub/courses/GMA402/chapters/chapter-6-part-1.html">
+<meta property="og:image" content="https://basharkarkinly.github.io/BSCM_Hub/assets/img/og-cover.jpg?v=2">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="ar_AR">
+<meta name="twitter:card" content="summary_large_image">
+<!-- /og -->
+<link rel="icon" type="image/png" sizes="192x192" href="../../../assets/img/favicon.png">
+<link rel="apple-touch-icon" href="../../../assets/img/favicon.png">
+<style>.guard{visibility:hidden}</style>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" integrity="sha384-nB0miv6/jRmo5UMMR1wu3Gz6NLsoTkbqJghGIsx//Rlm+ZU03BU6SQNC66uf4l5+" crossorigin="anonymous">
+<link rel="stylesheet" href="../assets/style.css?v=20261216a">
+<link rel="stylesheet" href="../assets/extras.css?v=20261216a">
+</head>
+<body class="guard">
+<div class="topbar">
+  <div class="brand"><a href="../../../index.html" title="الصفحة الرئيسية" style="display:flex;"><img src="../assets/img/support-channel-logo.png" alt="Support Channel" class="brand-logo"></a><a href="../index.html" style="text-decoration:none;">GMA402 — الإحصاء والاحتمالات</a></div>
+  <nav><a href="chapter-6-lesson.html">فهرس الفصل</a><a href="../index.html">خارطة المقرر</a></nav>
+</div>
+<div class="lesson-header">
+  <div class="wrap">
+    <div class="eyebrow">الفصل السادس · الجزء 6-1 من 2</div>
+    <h1>تعريف الاحتمال وجمع الاحتمالات</h1>
+    <p>أول شي منعرف كيف منقيس الفرصة، وبعدين كيف منحسب «A أو B».</p>
+  </div>
+</div>
+
+<div class="wrap content">
+<div class="part-crumbs">أجزاء الفصل: <b>6-1</b> · <a href="chapter-6-part-2.html">6-2</a></div>
+<div class="block" id="def">
+<h2><span class="idx">1</span> شو يعني احتمال؟</h2>
+<div class="simple"><span class="simple-tag">💬 الفكرة ببساطة</span>الاحتمال = <b>قياس حظ أو فرصة</b> حادث إنو يقع، ومنرمزله <b>P</b>: احتمال A هو <bdi dir=ltr>P(A)</bdi>. وقيمته دايماً <b>بين 0 و1</b>: <bdi dir=ltr>P(Φ) = 0</bdi> للمستحيل و<bdi dir=ltr>P(Ω) = 1</bdi> للأكيد.</div><div class="idea-ex"><span class="idea-tag">🥔 بمعمل قرمشني</span><b>كيس قرمشني</b><div>إذا من كل 100 كيس في 2 تالفين، فاحتمال تطلع كيس تالف حوالي <bdi dir=ltr>0.02</bdi>: فرصة صغيرة بس مو صفر.</div></div>
+</div>
+<div class="block" id="classic">
+<h2><span class="idx">2</span> الاحتمال النظري (التقليدي، القبلي)</h2>
+<div class="rule-box"><div class="rule-l">📐 P(A) = عدد الحالات المواتية لوقوع A ÷ عدد الحالات الممكنة</div></div><p>اسمو <b>نظري أو قبلي</b> لأنو منحسبه <b>قبل</b> ما نعمل التجربة.</p><details class="accordion sol-v2">
+<summary><span class="sum-body">
+<span class="sum-tag">✍️ مثال الكتاب (ص112)</span>
+<span class="sum-q">صندوق فيه <b>12</b> كرة: <b>8</b> زرقا و<b>4</b> بيضا. سحبنا كرة عشوائياً. <b>شو احتمال تكون زرقا؟</b></span>
+<span class="sol-hint">اضغط لتشوف الحل خطوة خطوة ⬇</span></span></summary>
+<div class="sol">
+<div class="sol-step"><div class="sol-why"><span class="sol-n">①</span>الممكنة = كل الكرات، والمواتية = الزرق</div><div class="m calc">P(A) = 8 ÷ 12 = 0.667</div></div>
+<div class="sol-ans"><span class="sol-lbl">✅ الجواب</span><div class="calc-t"><bdi dir=ltr>P(A) = 8/12 = 2/3 ≈ 0.667</bdi></div></div>
+</div></details>
+<details class="accordion sol-v2">
+<summary><span class="sum-body">
+<span class="sum-tag">✍️ مثال الكتاب (ص112–113)</span>
+<span class="sum-q">رمز سري من <b>4 خانات</b>، وكل خانة زوجي (E) أو فردي (O) بنفس الفرصة. <b>شو احتمال يكون فيه 3 زوجي وفردي واحد؟</b></span>
+<span class="sol-hint">اضغط لتشوف الحل خطوة خطوة ⬇</span></span></summary>
+<div class="sol">
+<div class="sol-step"><div class="sol-why"><span class="sol-n">①</span>عدد الحالات الممكنة</div><div class="m calc">2 × 2 × 2 × 2 = 16</div></div>
+<div class="sol-arrow">⬇</div>
+<div class="sol-step"><div class="sol-why"><span class="sol-n">②</span>المواتية: مكان الفردي بيتغيّر</div><div class="m calc"><bdi dir=ltr>A = {EEEO, EEOE, EOEE, OEEE}</bdi> ← 4</div></div>
+<div class="sol-arrow">⬇</div>
+<div class="sol-step"><div class="sol-why"><span class="sol-n">③</span>الاحتمال</div><div class="m calc">4 ÷ 16 = 0.25</div></div>
+<div class="sol-ans"><span class="sol-lbl">✅ الجواب</span><div class="calc-t"><bdi dir=ltr>P(A) = 4/16 = 1/4</bdi></div></div>
+</div></details>
+<details class="accordion sol-v2">
+<summary><span class="sum-body">
+<span class="sum-tag">✍️ مثال الكتاب (ص116–117)</span>
+<span class="sum-q">رمينا قطعة نقود متوازنة <b>مرتين</b>. <b>شو احتمال تطلع صورة وحدة على الأقل؟</b></span>
+<span class="sol-hint">اضغط لتشوف الحل خطوة خطوة ⬇</span></span></summary>
+<div class="sol">
+<div class="sol-step"><div class="sol-why"><span class="sol-n">①</span>فضاء العينة</div><div class="m calc"><bdi dir=ltr>Ω = {HH, HT, TH, TT}</bdi></div></div>
+<div class="sol-arrow">⬇</div>
+<div class="sol-step"><div class="sol-why"><span class="sol-n">②</span>المواتية</div><div class="m calc"><bdi dir=ltr>A = {HH, HT, TH}</bdi></div></div>
+<div class="sol-arrow">⬇</div>
+<div class="sol-step"><div class="sol-why"><span class="sol-n">③</span>الاحتمال</div><div class="m calc">3 ÷ 4 = 0.75</div></div>
+<div class="sol-ans"><span class="sol-lbl">✅ الجواب</span><div class="calc-t"><bdi dir=ltr>P(A) = 3/4</bdi></div></div>
+</div></details>
+<p id="classic-cond"><b>شروطه (خصائصه):</b> ① لازم نعرف عدد المواتية وعدد الممكنة (ما بيمشي إذا فضاء العينة غير محدود). ② لازم الحوادث البسيطة تكون <b>متكافئة</b>، فما بيمشي مع قطعة نقود <b>مغشوشة</b> (مثقّلة من وجه). ③ قيمته بين 0 و1.</p><div class="example"><b>⚠️ فخ امتحان:</b> قطعة مغشوشة أو نرد مثقّل ← <b>ما منستعمل النظري</b>، منستعمل التجريبي (أو منحسب بالوزن متل مثال النرد يلي الزوجي فرصته ضعف الفردي).</div>
+</div>
+<div class="block" id="empirical">
+<h2><span class="idx">3</span> الاحتمال التجريبي (التردد النسبي) والهندسي</h2>
+<div class="rule-box"><div class="rule-l">📐 P(A) = عدد مرات وقوع A ÷ عدد مرات التجربة N</div></div><p>بينحسب <b>بعد</b> التجربة. منستعمله لما عدد المواتية والممكنة <b>مجهولين</b>، أو الحوادث البسيطة <b>غير متكافئة</b>. وقيمته بين 0 و1، و<b>كل ما كبر عدد مرات التجربة بيقرب للاحتمال النظري</b>.</p><details class="accordion sol-v2">
+<summary><span class="sum-body">
+<span class="sum-tag">✍️ مثال الكتاب (ص113–114)</span>
+<span class="sum-q">قطعة نقود مغشوشة رميناها <b>100</b> مرة وطلعت الكتابة <b>20</b> مرة. <b>شو احتمال الكتابة؟</b></span>
+<span class="sol-hint">اضغط لتشوف الحل خطوة خطوة ⬇</span></span></summary>
+<div class="sol">
+<div class="sol-step"><div class="sol-why"><span class="sol-n">①</span>الحوادث غير متكافئة ← تجريبي</div><div class="m calc">P(A) = 20 ÷ 100 = 0.2</div></div>
+<div class="sol-ans"><span class="sol-lbl">✅ الجواب</span><div class="calc-t"><bdi dir=ltr>P(A) = 0.2</bdi></div></div>
+</div></details>
+<details class="accordion sol-v2">
+<summary><span class="sum-body">
+<span class="sum-tag">✍️ مثال الكتاب (ص114)</span>
+<span class="sum-q">من <b>800</b> شخص أخدوا دوا، <b>16</b> صاروا عندهن أعراض جانبية. <b>شو احتمال الأعراض؟</b></span>
+<span class="sol-hint">اضغط لتشوف الحل خطوة خطوة ⬇</span></span></summary>
+<div class="sol">
+<div class="sol-step"><div class="sol-why"><span class="sol-n">①</span>تجريبي</div><div class="m calc">P(A) = 16 ÷ 800 = 0.02</div></div>
+<div class="sol-ans"><span class="sol-lbl">✅ الجواب</span><div class="calc-t"><bdi dir=ltr>P(A) = 0.02</bdi></div></div>
+</div></details>
+<details class="accordion sol-v2">
+<summary><span class="sum-body">
+<span class="sum-tag">✍️ بنمط أسئلة الدورات</span>
+<span class="sum-q">رنيم فحصت <b>500</b> كيس من خط التعبئة ولقت <b>15</b> تالف. <b>شو احتمال الكيس الجاي يكون تالف؟</b></span>
+<span class="sol-hint">اضغط لتشوف الحل خطوة خطوة ⬇</span></span></summary>
+<div class="sol">
+<div class="sol-step"><div class="sol-why"><span class="sol-n">①</span>تجريبي</div><div class="m calc">P(D) = 15 ÷ 500 = 0.03</div></div>
+<div class="sol-ans"><span class="sol-lbl">✅ الجواب</span><div class="calc-t">0.03</div></div>
+</div></details>
+<h3 id="geometric">الاحتمال الهندسي</h3><p>متل النظري بس بـ<b>المساحات</b>: المساحة المواتية ÷ المساحة الممكنة. مثال الكتاب: سهم لازم يصيب دايرة، احتمال يوقع بالنص العلوي = <b>1/2</b>. واحتمال يوقع شهاب على اليابسة = مساحة اليابسة ÷ مساحة الأرض = <b>0.29</b>.</p><p id="axiom"><b>التعريف الرياضي</b> (ص115): الاحتمال دالة P بتحقق: ① <bdi dir=ltr>0 ≤ P(A) ≤ 1</bdi> لكل حادث ② <bdi dir=ltr>P(Ω) = 1</bdi> ③ للحوادث المتنافية مثنى مثنى: احتمال اجتماعها = مجموع احتمالاتها. وإذا كل نتائج Ω متساوية الفرصة (n نتيجة) فـ <bdi dir=ltr>P(A) = k ÷ n</bdi> (k عدد عناصر A)، يعني رجعنا للنظري.</p><details class="accordion sol-v2">
+<summary><span class="sum-body">
+<span class="sum-tag">✍️ مثال الكتاب (ص116–117): نرد مثقّل</span>
+<span class="sum-q">نرد فرصة <b>الزوجي ضعف الفردي</b>. <b>أوجد</b> احتمال: A ناتج أكبر من 3، B بيقبل القسمة على 3، C زوجي.</span>
+<span class="sol-hint">اضغط لتشوف الحل خطوة خطوة ⬇</span></span></summary>
+<div class="sol">
+<div class="sol-step"><div class="sol-why"><span class="sol-n">①</span>الفردي x والزوجي 2x، والمجموع = 1</div><div class="m calc">x + 2x + x + 2x + x + 2x = 9x</div><div class="m calc">9x = 1 ← x = 1/9</div></div>
+<div class="sol-arrow">⬇</div>
+<div class="sol-step"><div class="sol-why"><span class="sol-n">②</span><bdi dir=ltr>A = {4, 5, 6}</bdi></div><div class="m calc">2/9 + 1/9 + 2/9 = 5/9</div></div>
+<div class="sol-arrow">⬇</div>
+<div class="sol-step"><div class="sol-why"><span class="sol-n">③</span><bdi dir=ltr>B = {3, 6}</bdi></div><div class="m calc">1/9 + 2/9 = 3/9 = 1/3</div></div>
+<div class="sol-arrow">⬇</div>
+<div class="sol-step"><div class="sol-why"><span class="sol-n">④</span><bdi dir=ltr>C = {2, 4, 6}</bdi></div><div class="m calc">2/9 + 2/9 + 2/9 = 6/9 = 2/3</div></div>
+<div class="sol-ans"><span class="sol-lbl">✅ الجواب</span><div class="calc-t"><bdi dir=ltr>P(A) = 5/9 ، P(B) = 1/3 ، P(C) = 2/3</bdi></div><div class="sol-ans-txt">هون ما منقدر نعدّ المواتية ونقسم على 6، لأنو الوجوه مو متكافئة.</div></div>
+</div></details>
+
+</div>
+<div class="block" id="union">
+<h2><span class="idx">4</span> جمع الاحتمالات: احتمال الاجتماع (أو)</h2>
+<div class="tbl-wrap"><table class="cmp"><tr><th>الحالة</th><th>القانون</th></tr><tr><td><b>متنافيين (ما بيقعوا سوا)</b></td><td><bdi dir=ltr>P(A ∪ B) = P(A) + P(B)</bdi></td></tr><tr><td><b>غير متنافيين</b></td><td><bdi dir=ltr>P(A ∪ B) = P(A) + P(B) − P(A ∩ B)</bdi></td></tr></table></div><div class="simple"><span class="simple-tag">💬 الفكرة ببساطة</span>ليش منطرح التقاطع؟ لأنو العناصر المشتركة <b>انعدّت مرتين</b> (مرة مع A ومرة مع B)، فمنشيل نسخة وحدة.</div><details class="accordion sol-v2">
+<summary><span class="sum-body">
+<span class="sum-tag">✍️ مثال الكتاب (ص119)</span>
+<span class="sum-q">صندوق فيه <b>6</b> حمرا و<b>4</b> بيضا و<b>8</b> زرقا. سحبنا كرة. <b>شو احتمال تكون حمرا أو بيضا؟</b></span>
+<span class="sol-hint">اضغط لتشوف الحل خطوة خطوة ⬇</span></span></summary>
+<div class="sol">
+<div class="sol-step"><div class="sol-why"><span class="sol-n">①</span>المجموع</div><div class="m calc">6 + 4 + 8 = 18</div></div>
+<div class="sol-arrow">⬇</div>
+<div class="sol-step"><div class="sol-why"><span class="sol-n">②</span>متنافيين ← منجمع</div><div class="m calc">6/18 + 4/18 = 10/18</div></div>
+<div class="sol-arrow">⬇</div>
+<div class="sol-step"><div class="sol-why"><span class="sol-n">③</span>بالعشري</div><div class="m calc">10 ÷ 18 = 0.556</div></div>
+<div class="sol-ans"><span class="sol-lbl">✅ الجواب</span><div class="calc-t"><bdi dir=ltr>5/9 ≈ 0.556</bdi></div></div>
+</div></details>
+<details class="accordion sol-v2">
+<summary><span class="sum-body">
+<span class="sum-tag">✍️ مثال الكتاب (ص120)</span>
+<span class="sum-q">بالمستوى الرابع <b>1000</b> طالب منهن <b>300</b> طالبة. المحاسبة <b>800</b> (منهن <b>200</b> طالبة) والإدارة 200. اخترنا واحد. <b>شو احتمال يكون محاسبة أو طالبة؟</b></span>
+<span class="sol-hint">اضغط لتشوف الحل خطوة خطوة ⬇</span></span></summary>
+<div class="sol">
+<div class="sol-step"><div class="sol-why"><span class="sol-n">①</span>A محاسبة، B طالبة، A ∩ B طالبة محاسبة</div><div class="m calc">800/1000 + 300/1000 − 200/1000 = 900/1000</div></div>
+<div class="sol-arrow">⬇</div>
+<div class="sol-step"><div class="sol-why"><span class="sol-n">②</span>بالعشري</div><div class="m calc">900 ÷ 1000 = 0.9</div></div>
+<div class="sol-ans"><span class="sol-lbl">✅ الجواب</span><div class="calc-t">0.9</div></div>
+</div></details>
+<details class="accordion sol-v2">
+<summary><span class="sum-body">
+<span class="sum-tag">✍️ مثال الكتاب (ص120–121)</span>
+<span class="sum-q">صندوق فيه <b>8</b> كرات خضرا مرقمة 1–8 و<b>12</b> بيضا مرقمة 1–12. <b>شو احتمال الكرة بيضا أو رقمها زوجي؟</b></span>
+<span class="sol-hint">اضغط لتشوف الحل خطوة خطوة ⬇</span></span></summary>
+<div class="sol">
+<div class="sol-step"><div class="sol-why"><span class="sol-n">①</span>الزوجي: 4 خضرا + 6 بيضا</div><div class="m calc">P(A) = 10/20</div></div>
+<div class="sol-arrow">⬇</div>
+<div class="sol-step"><div class="sol-why"><span class="sol-n">②</span>البيضا</div><div class="m calc">P(B) = 12/20</div></div>
+<div class="sol-arrow">⬇</div>
+<div class="sol-step"><div class="sol-why"><span class="sol-n">③</span>بيضا وزوجي</div><div class="m calc">P(A ∩ B) = 6/20</div></div>
+<div class="sol-arrow">⬇</div>
+<div class="sol-step"><div class="sol-why"><span class="sol-n">④</span>الاجتماع</div><div class="m calc">10/20 + 12/20 − 6/20 = 16/20</div></div>
+<div class="sol-arrow">⬇</div>
+<div class="sol-step"><div class="sol-why"><span class="sol-n">⑤</span>بالعشري</div><div class="m calc">16 ÷ 20 = 0.8</div></div>
+<div class="sol-ans"><span class="sol-lbl">✅ الجواب</span><div class="calc-t"><bdi dir=ltr>4/5 = 0.8</bdi></div></div>
+</div></details>
+<details class="accordion sol-v2">
+<summary><span class="sum-body">
+<span class="sum-tag">✍️ بنمط أسئلة الدورات</span>
+<span class="sum-q">A وB متنافيين، <bdi dir=ltr>P(A) = 1/2</bdi> و<bdi dir=ltr>P(B) = 1/3</bdi>. <b>احسب</b> <bdi dir=ltr>P(A ∪ B)</bdi>.</span>
+<span class="sol-hint">اضغط لتشوف الحل خطوة خطوة ⬇</span></span></summary>
+<div class="sol">
+<div class="sol-step"><div class="sol-why"><span class="sol-n">①</span>متنافيين ← جمع</div><div class="m calc">1/2 + 1/3 = 3/6 + 2/6 = 5/6</div></div>
+<div class="sol-arrow">⬇</div>
+<div class="sol-step"><div class="sol-why"><span class="sol-n">②</span>بالعشري</div><div class="m calc">5 ÷ 6 = 0.833</div></div>
+<div class="sol-ans"><span class="sol-lbl">✅ الجواب</span><div class="calc-t"><bdi dir=ltr>5/6 ≈ 0.83</bdi></div></div>
+</div></details>
+<div id="lab-union"></div><div class="example"><b>⚠️ فخ امتحان:</b> لا تطرح التقاطع إذا الحادثين <b>متنافيين</b> (التقاطع صفر أصلاً)، ولا تنساه إذا <b>مو متنافيين</b>.</div>
+</div>
+<div class="block" id="complement">
+<h2><span class="idx">5</span> احتمال المتمم والتجزيء</h2>
+<div class="rule-box"><div class="rule-l">📐 <span class="ltr">P(A) + P</span>(Ā) = 1</div><div class="rule-l">📐 P(Ā) = <span class="ltr">1 − P(A)</span></div></div><p>لأنو A ومتممه متنافيين واجتماعهن Ω. وبنفس الفكرة: <b>مجموع احتمالات حوادث بتشكّل تجزيء = 1</b>.</p><details class="accordion sol-v2">
+<summary><span class="sum-body">
+<span class="sum-tag">✍️ مثال الكتاب (ص122)</span>
+<span class="sum-q">سحبنا ورقة من ورق اللعب (<b>52</b> ورقة، 4 أنواع، كل نوع 13). <b>شو احتمال تكون مو ديناري؟</b></span>
+<span class="sol-hint">اضغط لتشوف الحل خطوة خطوة ⬇</span></span></summary>
+<div class="sol">
+<div class="sol-step"><div class="sol-why"><span class="sol-n">①</span>طريقة ①: الأنواع التلاتة الباقية متنافية</div><div class="m calc">13/52 + 13/52 + 13/52 = 39/52</div></div>
+<div class="sol-arrow">⬇</div>
+<div class="sol-step"><div class="sol-why"><span class="sol-n">②</span>طريقة ②: بالمتمم</div><div class="m calc">1 − 13/52 = 39/52</div></div>
+<div class="sol-arrow">⬇</div>
+<div class="sol-step"><div class="sol-why"><span class="sol-n">③</span>بالعشري</div><div class="m calc">39 ÷ 52 = 0.75</div></div>
+<div class="sol-ans"><span class="sol-lbl">✅ الجواب</span><div class="calc-t"><bdi dir=ltr>3/4</bdi></div></div>
+</div></details>
+<details class="accordion sol-v2">
+<summary><span class="sum-body">
+<span class="sum-tag">✍️ بنمط أسئلة الدورات</span>
+<span class="sum-q">احتمال الكيس يكون سليم <b>0.97</b>. <b>شو احتمال يكون تالف؟</b></span>
+<span class="sol-hint">اضغط لتشوف الحل خطوة خطوة ⬇</span></span></summary>
+<div class="sol">
+<div class="sol-step"><div class="sol-why"><span class="sol-n">①</span>المتمم</div><div class="m calc">1 − 0.97 = 0.03</div></div>
+<div class="sol-ans"><span class="sol-lbl">✅ الجواب</span><div class="calc-t">0.03</div></div>
+</div></details>
+<h3 id="three">اجتماع تلات حوادث</h3><p>إذا متنافية مثنى مثنى: منجمع بس. وإذا مو متنافية:</p><div class="rule-box"><div class="rule-l">📐 P(A ∪ B ∪ <span class="ltr">C) = P(A) + P(B) + P(C) − P(A</span> ∩ <span class="ltr">B) − P(A</span> ∩ <span class="ltr">C) − P(B</span> ∩ <span class="ltr">C) + P(A</span> ∩ B ∩ C)</div></div><details class="accordion sol-v2">
+<summary><span class="sum-body">
+<span class="sum-tag">✍️ مثال الكتاب (ص123–124)</span>
+<span class="sum-q">عينة <b>350</b> شخص: بيحكوا إنكليزي <b>63</b>، فرنسي <b>45</b>، ألماني <b>40</b>، إنكليزي وفرنسي <b>8</b>، إنكليزي وألماني <b>13</b>، فرنسي وألماني <b>15</b>، والتلاتة <b>3</b>. <b>شو احتمال الشخص بيحكي إنكليزي أو فرنسي؟ وشو احتمال لغة أجنبية وحدة على الأقل؟</b></span>
+<span class="sol-hint">اضغط لتشوف الحل خطوة خطوة ⬇</span></span></summary>
+<div class="sol">
+<div class="sol-step"><div class="sol-why"><span class="sol-n">①</span>إنكليزي أو فرنسي</div><div class="m calc">63 + 45 − 8 = 100</div><div class="m calc">100 ÷ 350 = 0.286</div></div>
+<div class="sol-arrow">⬇</div>
+<div class="sol-step"><div class="sol-why"><span class="sol-n">②</span>لغة على الأقل</div><div class="m calc">63 + 45 + 40 = 148</div><div class="m calc">148 − 8 − 13 − 15 = 112</div><div class="m calc">112 + 3 = 115</div><div class="m calc">115 ÷ 350 = 0.329</div></div>
+<div class="sol-ans"><span class="sol-lbl">✅ الجواب</span><div class="calc-t"><bdi dir=ltr>P(E ∪ F) = 100/350 = 2/7 ، P(E ∪ F ∪ G) = 115/350</bdi></div><div class="sol-ans-txt">⚠️ ملاحظة: الكتاب كاتب بالجدول إنو 202 بيحكوا عربي بس، بس 115 + 202 = 317 مو 350. اعتمدنا أرقام الحل (115).</div></div>
+</div></details>
+
+</div>
+
+<div id="case-study-mount"></div>
+
+<div class="block" id="flash"><h2><span class="idx">🗂️</span> بطاقات فلاش — اضغط على البطاقة لتقلبها</h2><div id="activity-flash"></div></div>
+
+<div class="next-actions">
+  <a href="chapter-6-part-1-drill.html" class="btn btn-teal">🧠 تدريب على هالجزء</a>
+  <a href="chapter-6-part-2.html" class="btn btn-primary">الجزء الجاي: الاحتمال الشرطي والتقاطع والاحتمال الكلي ←</a>
+  <a href="chapter-6-lesson.html" class="btn btn-ghost">فهرس الفصل</a>
+</div>
+</div>
+
+<footer class="site-footer">
+  <img src="../assets/img/support-channel-logo.png" alt="Support Channel" class="footer-logo">
+  <div class="footer-brand">Support Channel</div>
+  <div class="footer-links">
+    <a href="https://t.me/karkinlysupportchannel" target="_blank" rel="noopener">📢 قناة التلغرام</a>
+    <a href="https://t.me/karkinlySupportGroup" target="_blank" rel="noopener">💬 غروب النقاش</a>
+    <a href="https://t.me/SVU_BSCM_BOT" target="_blank" rel="noopener">🎥 بوت المحاضرات المسجلة</a>
+  </div>
+  <div class="prepared-by">Prepared by: Bashar Karkinly</div>
+  <div class="copyright">كلن ع تلغرام 🔵 · جميع الحقوق محفوظة لقناة Support Channel</div>
+</footer>
+
+<script src="../../../assets/config.js"></script>
+<script src="../../../assets/auth.js"></script>
+<script src="../../../assets/shell.js"></script>
+<script>SCShell.init();</script>
+<script>window.SITE_PREFIX = "../";</script>
+<script src="../assets/app.js?v=20261216a"></script>
+<script src="../assets/data/course-manifest.js?v=20261216a"></script>
+<script src="../assets/extras.js?v=20261216a"></script>
+<script src="../assets/data/ch6-flashcards.js?v=20261216a"></script>
+<script>
+
+renderUnionLab("lab-union", {title:"جرّب بإيدك: احتمال «أو»", note:"غيّر الأرقام وشوف كيف بيتغيّر الاجتماع. (البداية: مثال الطلاب ص120)", a:0.8, b:0.3, ab:0.2});
+renderCaseStudy("case-study-mount", {
+  title: "النرد المثقّل تبع المسابقة",
+  scenario: "بمسابقة لعمّال قرمشني، رنيم لاحظت إنو النرد طلع 6 أكتر من الطبيعي. رمته <b>600</b> مرة وطلع الـ6 <b>150</b> مرة.",
+  question: "حسب الكتاب، كيف منقدّر احتمال الـ6 بهالنرد؟",
+  options: ["تجريبياً: 150 ÷ 600 = 0.25", "نظرياً: 1 ÷ 6 لأنو النرد إلو 6 وجوه", "هندسياً بالمساحة", "ما منقدر نحسبه أبداً"],
+  answerIndex: 0,
+  explanation: "النرد مو متوازن فالحوادث البسيطة <b>غير متكافئة</b>، والنظري بيعطي نتيجة غلط. منستعمل <b>الاحتمال التجريبي</b>: عدد مرات الوقوع ÷ عدد مرات التجربة = 0.25."
+});
+
+renderFlashcards("activity-flash", CH6_FLASHCARDS.filter(c => c.part === 1));
+</script>
+<script src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js" integrity="sha384-7zkQWkzuo3B5mTepMUcHkMB5jZaolc2xDwL6VFqjFALcbeS9Ggm/Yr2r3Dy4lfFg" crossorigin="anonymous"></script>
+<script src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js" integrity="sha384-43gviWU0YVjaDtb/GhzOouOXtZMP/7XUzwPTstBeZFe/+rCMvRwr4yROQP43s0Xk" crossorigin="anonymous"></script>
+<script src="../assets/math.js?v=20261216a"></script>
+</body>
+</html>

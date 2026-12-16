@@ -607,3 +607,69 @@ function renderEventLab(containerId, cfg){
   }
   run();
 }
+
+/* ---------- ف6: مختبرات الاحتمال ---------- */
+function xGcd(a, b){ a = Math.abs(a); b = Math.abs(b); while(b){ [a, b] = [b, a % b]; } return a || 1; }
+function xFr(n, d){ const g = xGcd(n, d); return `<bdi dir="ltr">${n / g}/${d / g}</bdi>`; }
+function xP(v){ return `<bdi dir="ltr">${xFmt(xR(v, 4))}</bdi>`; }
+/* اجتماع حادثين: P(A), P(B), P(A∩B) */
+function renderUnionLab(containerId, cfg){
+  const root = document.getElementById(containerId), B = x => `<bdi dir="ltr">${x}</bdi>`;
+  root.innerHTML = `<div class="lab"><div class="lab-head"><span class="lab-tag">🧪 مختبر الاجتماع</span><b>${cfg.title}</b></div>
+    <p class="lab-list">${cfg.note || ""}</p>
+    <div class="pl-in">${[["a", "P(A)", cfg.a], ["b", "P(B)", cfg.b], ["ab", "P(A ∩ B)", cfg.ab]].map(([k, l, v]) => `<label>${B(l)}<input type="number" step="0.01" min="0" max="1" data-k="${k}" value="${v}"></label>`).join("")}</div>
+    <div class="lab-out" data-o="o"></div></div>`;
+  const run = () => {
+    const g = k => +root.querySelector(`[data-k="${k}"]`).value, a = g("a"), b = g("b"), ab = g("ab"), o = root.querySelector('[data-o="o"]');
+    if([a, b, ab].some(v => isNaN(v) || v < 0 || v > 1) || ab > Math.min(a, b) || a + b - ab > 1 + 1e-9){ o.innerHTML = "⚠️ الأرقام مو منطقية: كل احتمال بين 0 و1، والتقاطع ما بيزيد عن أصغرهن، والاجتماع ما بيزيد عن 1."; return; }
+    const u = a + b - ab;
+    o.innerHTML = `<div class="calc-lbl">① الاجتماع (واحد على الأقل)</div><div class="m calc">P(A ∪ B) = ${xFmt(a)} + ${xFmt(b)} − ${xFmt(ab)} = ${xFmt(xR(u, 4))}</div>
+      <div class="calc-lbl">② ولا واحد منهن</div><div class="m calc">1 − ${xFmt(xR(u, 4))} = ${xFmt(xR(1 - u, 4))}</div>
+      <div class="calc-lbl">③ A بس (A وما B)</div><div class="m calc">P(A − B) = ${xFmt(a)} − ${xFmt(ab)} = ${xFmt(xR(a - ab, 4))}</div>
+      <div class="calc-lbl">④ المتمم</div><div class="m calc">P(Ā) = 1 − ${xFmt(a)} = ${xFmt(xR(1 - a, 4))}</div>
+      <div class="lab-list">${ab === 0 ? "✅ التقاطع صفر ← A وB <b>متنافيين</b> والاجتماع صار مجرد جمع." : Math.abs(ab - a * b) < 1e-9 ? "✅ " + B("P(A ∩ B) = P(A) × P(B)") + " ← A وB <b>مستقلين</b>." : "ℹ️ مو متنافيين ومو مستقلين."}</div>`;
+  };
+  root.querySelectorAll("input").forEach(i => i.addEventListener("input", run)); run();
+}
+/* سحب مرتين مع/بدون إعادة */
+function renderDrawLab(containerId, cfg){
+  const root = document.getElementById(containerId), B = x => `<bdi dir="ltr">${x}</bdi>`;
+  root.innerHTML = `<div class="lab"><div class="lab-head"><span class="lab-tag">🧪 مختبر السحب</span><b>${cfg.title}</b></div>
+    <div class="pl-in"><label>${cfg.a}<input type="number" min="1" max="99" data-k="a" value="${cfg.na}"></label><label>${cfg.b}<input type="number" min="1" max="99" data-k="b" value="${cfg.nb}"></label></div>
+    <div class="lab-tabs dr-tabs"><button class="on" data-m="w">بدون إعادة</button><button data-m="r">مع إعادة</button></div>
+    <div class="lab-out" data-o="o"></div></div>`;
+  let mode = "w";
+  root.querySelectorAll(".dr-tabs button").forEach(b => b.addEventListener("click", () => { mode = b.dataset.m; root.querySelectorAll(".dr-tabs button").forEach(x => x.classList.toggle("on", x === b)); run(); }));
+  function run(){
+    const a = Math.round(+root.querySelector('[data-k="a"]').value), b = Math.round(+root.querySelector('[data-k="b"]').value), n = a + b, o = root.querySelector('[data-o="o"]');
+    if(!(a >= 1 && b >= 1)){ o.innerHTML = "⚠️ حط عدد ≥ 1 لكل نوع."; return; }
+    const w = mode === "w", d2 = w ? n - 1 : n;
+    const rows = [[cfg.a + " ثم " + cfg.a, a, n, w ? a - 1 : a, d2], [cfg.a + " ثم " + cfg.b, a, n, b, d2], [cfg.b + " ثم " + cfg.a, b, n, a, d2], [cfg.b + " ثم " + cfg.b, b, n, w ? b - 1 : b, d2]];
+    o.innerHTML = `<div class="lab-list">${w ? "بدون إعادة ← الحادثين <b>شرطيين</b>: " + B("P(A ∩ B) = P(A) × P(B|A)") + "، والمقام التاني بيقل 1." : "مع إعادة ← الحادثين <b>مستقلين</b>: " + B("P(A ∩ B) = P(A) × P(B)") + "، والصندوق ما بيتغيّر."}</div>
+      <div class="tbl-wrap"><table class="cmp lab-t ev-t"><tr><th>النتيجة</th><th>الحساب</th><th>الاحتمال</th></tr>${rows.map(([l, p1, q1, p2, q2]) => `<tr><td>${l}</td><td>${B(`${p1}/${q1} × ${p2}/${q2}`)}</td><td>${B(xFr(p1 * p2, q1 * q2).replace(/<\/?bdi[^>]*>/g, "") + " ≈ " + xFmt(xR(p1 * p2 / (q1 * q2), 4)))}</td></tr>`).join("")}</table></div>
+      <div class="lab-list">✔ مجموع الأربعة = 1 لأنها تجزيء لفضاء العينة. و«واحد من كل نوع» = مجموع السطرين بالنص = ${xP((rows[1][1] * rows[1][3] + rows[2][1] * rows[2][3]) / (n * d2))}.</div>`;
+  }
+  root.querySelectorAll("input").forEach(i => i.addEventListener("input", run)); run();
+}
+/* الاحتمال الكلي وبايز */
+function renderBayesLab(containerId, cfg){
+  const root = document.getElementById(containerId), B = x => `<bdi dir="ltr">${x}</bdi>`;
+  root.innerHTML = `<div class="lab"><div class="lab-head"><span class="lab-tag">🧪 مختبر الاحتمال الكلي وبايز</span><b>${cfg.title}</b></div>
+    <p class="lab-list">${cfg.note || ""}</p>
+    <div class="tbl-wrap"><table class="cmp lab-t"><tr><th>المصدر</th><th>${B("P(Bᵢ)")}</th><th>${B("P(A|Bᵢ)")}</th></tr>${cfg.src.map((s, i) => `<tr><td>${s.name}</td><td><input class="by-i" type="number" step="0.01" data-k="p${i}" value="${s.p}"></td><td><input class="by-i" type="number" step="0.01" data-k="q${i}" value="${s.q}"></td></tr>`).join("")}</table></div>
+    <div class="lab-out" data-o="o"></div></div>`;
+  function run(){
+    const g = k => +root.querySelector(`[data-k="${k}"]`).value, o = root.querySelector('[data-o="o"]');
+    const s = cfg.src.map((x, i) => ({ name: x.name, p: g("p" + i), q: g("q" + i) }));
+    const sp = s.reduce((a, x) => a + x.p, 0);
+    if(Math.abs(sp - 1) > 1e-6){ o.innerHTML = `⚠️ مجموع ${B("P(Bᵢ)")} لازم يكون 1 (هلأ ${xFmt(xR(sp, 4))}) لأنو المصادر تجزيء.`; return; }
+    const pr = s.map(x => x.p * x.q), tot = pr.reduce((a, b) => a + b, 0);
+    o.innerHTML = `<div class="calc-lbl">① الاحتمال الكلي: ${B("P(A) = Σ P(Bᵢ) × P(A|Bᵢ)")}</div>
+      ${s.map((x, i) => `<div class="m calc">${xFmt(x.p)} × ${xFmt(x.q)} = ${xFmt(xR(pr[i], 5))}</div>`).join("")}
+      <div class="m calc">P(A) = ${pr.map(v => xFmt(xR(v, 5))).join(" + ")} = ${xFmt(xR(tot, 5))}</div>
+      <div class="calc-lbl">② احتمال السبب (بايز): ${B("P(Bᵢ|A) = P(Bᵢ) × P(A|Bᵢ) ÷ P(A)")}</div>
+      ${tot > 0 ? s.map((x, i) => `<div class="calc-lbl">${x.name}</div><div class="m calc">${xFmt(xR(pr[i], 5))} ÷ ${xFmt(xR(tot, 5))} = ${xFmt(xR(pr[i] / tot, 4))}</div>`).join("") : ""}
+      <div class="lab-list">✔ مجموع احتمالات السبب = 1. والمصدر يلي احتمال سببه أكبر هو «المتهم الأول».</div>`;
+  }
+  root.querySelectorAll("input").forEach(i => i.addEventListener("input", run)); run();
+}

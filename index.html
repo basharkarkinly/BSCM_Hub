@@ -178,6 +178,8 @@
     var cached = null;
     try { cached = JSON.parse(localStorage.getItem(CACHE_KEY) || "null"); } catch (e) {}
     if (cached && cached.length) render(cached);   // عرض فوري من آخر نسخة
+    // القائمة الثابتة بالـHTML (لمحركات البحث) بتضل ظاهرة إذا السيرفر ما ردّ
+    var hasStatic = !!grid.querySelector("a.course-card");
 
     // المواد بتنعرض للكل (حتى بدون حساب)؛ والزائر بيقدر يجرّب الفصل الأول من كل مادة (shell.js)
     var s = SCAuth.getSession(), tok = s && s.token;
@@ -187,11 +189,11 @@
         render(res.courses); cmsg.hidden = true;
       } else if (tok && res && (res.error === "NO_SESSION" || res.error === "EXPIRED" || res.error === "BLOCKED")) {
         SCAuth.clearSession(); location.reload();
-      } else if (!cached) {
+      } else if (!cached && !hasStatic) {
         cmsg.textContent = "تعذّر تحميل المقررات، حدّث الصفحة."; cmsg.hidden = false; grid.innerHTML = "";
       }
     }).catch(function () {
-      if (!cached) { cmsg.textContent = "تعذّر تحميل المقررات، تأكد من الاتصال."; cmsg.hidden = false; grid.innerHTML = ""; }
+      if (!cached && !hasStatic) { cmsg.textContent = "تعذّر تحميل المقررات، تأكد من الاتصال."; cmsg.hidden = false; grid.innerHTML = ""; }
     });
   }
 

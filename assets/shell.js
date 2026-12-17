@@ -767,3 +767,14 @@
   window.SCShell = { init: init, setStars: setStars, toast: toast };
   window.SCStars = { examDone: examDone };
 })();
+
+/* إرفاق المصدر عند نسخ نص طويل (80 حرف فأكثر) — بدون منع النسخ، والنسخ القصير بيضل نضيف */
+document.addEventListener("copy", function (e) {
+  try {
+    var sel = String(window.getSelection() || "");
+    if (sel.length < 80 || !e.clipboardData) return;
+    e.preventDefault();
+    e.clipboardData.setData("text/plain",
+      sel + "\n\n📚 المصدر: Support Channel — منصة مراجعة مقررات BSCM\n" + location.href);
+  } catch (err) {}
+});

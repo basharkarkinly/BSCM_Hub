@@ -118,7 +118,7 @@ td.fx-pic svg{ display:block; width:160px; height:auto; margin:auto; }
 .book-q .src{ display:block; font-size:.74rem; color:var(--muted); margin-top:4px; }
 .quick-card .book-q{ margin:8px 0 4px; font-size:.86rem; }
 
-/* ---------- بطاقة المثال الثابت (المثال الثابت) ---------- */
+/* ---------- بطاقة «أبو السيستم» (المثال الثابت) ---------- */
 .debeh{ background:linear-gradient(135deg,#FBF4EC,#FFFDF9); border:1px solid #E9D7C3; border-right:5px solid #7A4A2A; border-radius:12px; padding:10px 14px; margin:12px 0; font-size:.93rem; }
 .debeh .tag{ display:inline-block; font-size:.75rem; font-weight:800; color:#7A4A2A; margin-bottom:2px; }
 .quick-card .debeh-line{ display:block; margin-top:8px; padding:6px 10px; border-radius:8px; background:#FBF4EC; color:#5C3A1E; font-size:.85rem; font-weight:600; line-height:1.7; }

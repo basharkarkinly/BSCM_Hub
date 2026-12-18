@@ -318,7 +318,7 @@ function renderQuiz(containerId, pool, opts){
   const metaBar = document.createElement("div");
   metaBar.className = "quiz-meta";
   let metaNote;
-  if(mode === "exam") metaNote = `<span>جاوب على كل الأسئلة وسلّم، وبينفتحلك الفصل اللي بعدو — و<b>90%</b> فأكثر يعني أتقنت الفصل</span>`;
+  if(mode === "exam") metaNote = `<span>جاوب على كل الأسئلة وسلّم — و<b>90%</b> فأكثر يعني أتقنت الفصل</span>`;
   else if(mode === "final"){
     const mk = qzMarksLabel(opts.marksPerQuestion);
     metaNote = opts.marksNote
@@ -636,7 +636,7 @@ function renderResult(container, r){
   card.className = "result-card";
   const hasNext = !!r.nextUrl && r.nextUrl !== "#";
   const toFinal = hasNext && /final-exam/.test(r.nextUrl);
-  const opened = hasNext ? (toFinal ? "وصلت للفحص النهائي الشامل. " : "انفتحلك الفصل اللي بعدو. ") : "";
+  const opened = toFinal ? "خلّصت آخر فصل، والفحص النهائي الشامل ناطرك. " : "";
   const again = "وإذا عدت المحاولة <b>بتطلعلك أسئلة جديدة</b> غير اللي امتحنت فيها.";
   const note = r.passed
     ? opened + "فيك تعيد الامتحان وقت ما بدك للمراجعة، " + again

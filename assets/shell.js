@@ -773,8 +773,27 @@ document.addEventListener("copy", function (e) {
   try {
     var sel = String(window.getSelection() || "");
     if (sel.length < 80 || !e.clipboardData) return;
+    var src = "📚 المصدر: Support Channel — منصة مراجعة مقررات BSCM";
+    var box = document.createElement("div");
+    var r = window.getSelection();
+    for (var i = 0; i < r.rangeCount; i++) {
+      var rg = r.getRangeAt(i), frag = rg.cloneContents(), anc = rg.commonAncestorContainer;
+      if (anc.nodeType !== 1) anc = anc.parentNode;
+      var tb = anc && anc.closest && anc.closest("table");
+      if (tb && /^(TABLE|THEAD|TBODY|TFOOT|TR)$/.test(anc.tagName)) {
+        var w = tb.cloneNode(false);
+        if (anc.tagName === "TR") { var b = document.createElement("tbody"), tr = anc.cloneNode(false); tr.appendChild(frag); b.appendChild(tr); w.appendChild(b); }
+        else if (anc.tagName !== "TABLE") { var g = anc.cloneNode(false); g.appendChild(frag); w.appendChild(g); }
+        else w.appendChild(frag);
+        frag = w;
+      }
+      box.appendChild(frag);
+    }
+    var a = document.createElement("a"); a.href = location.href; a.textContent = location.href;
+    var p = document.createElement("p"); p.appendChild(document.createTextNode(src + " ")); p.appendChild(a);
+    box.appendChild(p);
     e.preventDefault();
-    e.clipboardData.setData("text/plain",
-      sel + "\n\n📚 المصدر: Support Channel — منصة مراجعة مقررات BSCM\n" + location.href);
+    e.clipboardData.setData("text/plain", sel + "\n\n" + src + "\n" + location.href);
+    e.clipboardData.setData("text/html", '<div dir="rtl">' + box.innerHTML + "</div>");
   } catch (err) {}
 });

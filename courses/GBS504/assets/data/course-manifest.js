@@ -16,6 +16,7 @@ const COURSE_EXTRA_LINKS = [
   {title:"📝 الفحص النهائي الشامل (50 سؤال)", href:"pages/final-exam.html"},
   {title:"📘 أسئلة المقرر (آخر الفصول)", href:"pages/book-questions.html"},
   {title:"⚡ دراسة سريعة واختصارات", href:"pages/quick-reference.html"},
+  {title:"🎯 تدريبات عملية: عمليات، دالات، استعلامات، روابط", href:"pages/practical-drills.html"},
 ];
 
 /* يحسب حالة كل فصل. المسجّل: كل الفصول والامتحانات مفتوحة وقت ما بدو (بلا فتح متسلسل).

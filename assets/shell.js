@@ -483,14 +483,71 @@
     return { ok: true, unread: 0, groups: [], star_events: [], stars: n.stars, level: n.level, announcements: (n.announcements || []).map(function (a) { return Object.assign({}, a, { is_new: false }); }) };
   }
 
+  /* نافذة إعلان مرة وحدة لكل طالب: أحدث إعلان (آخر 7 أيام) بيطلع مرة،
+     والإغلاق بأي طريقة (X / بعدين / زر الرابط / برا البطاقة) بيعلّمو «انشاف» */
+  function maybeAnnPopup(n) {
+    try {
+      if (!n || !n.announcements || !n.announcements.length) return;
+      if (/exam|practice|drills|final|login/i.test(location.pathname)) return;   // مو بنص امتحان أو تدريب
+      var a = n.announcements.slice().sort(function (x, y) {
+        return String(x.created_at || "") < String(y.created_at || "") ? 1 : -1;
+      })[0];
+      if (!a || !a.title) return;
+      var at = Date.parse(a.created_at || "");
+      if (!at || Date.now() - at > 7 * 24 * 3600 * 1000) return;   // إعلان قديم ما بيطلع
+      var key = "sc_ann_popup_" + (a.id || a.ann_id || (a.title + "|" + a.created_at));
+      if (localStorage.getItem(key)) return;
+      var urlM = String(a.body || "").match(/https?:\/\/[^\s]+/);
+      var bodyTxt = String(a.body || "").replace(/https?:\/\/[^\s]+/g, "").replace(/\s+/g, " ").trim();
+      var ov = document.createElement("div");
+      ov.setAttribute("role", "dialog"); ov.setAttribute("aria-modal", "true");
+      ov.style.cssText = "position:fixed;inset:0;background:rgba(15,23,42,.55);display:flex;align-items:flex-end;justify-content:center;padding:14px;z-index:9999;box-sizing:border-box";
+      var card = document.createElement("div");
+      card.style.cssText = "position:relative;background:#fff;color:#0f172a;width:100%;max-width:26rem;border-radius:22px;padding:24px 22px 18px;box-shadow:0 24px 60px rgba(0,0,0,.35);text-align:center;box-sizing:border-box;font-family:inherit";
+      if (window.innerWidth >= 640) ov.style.alignItems = "center";
+      function close() { try { localStorage.setItem(key, "1"); } catch (e) {} if (ov.parentNode) ov.parentNode.removeChild(ov); }
+      var x = document.createElement("button");
+      x.type = "button"; x.textContent = "✕"; x.setAttribute("aria-label", "إغلاق");
+      x.style.cssText = "position:absolute;top:10px;inset-inline-end:10px;width:44px;height:44px;border:0;border-radius:999px;background:#f1f5f9;color:#334155;font-size:1.15rem;font-weight:800;cursor:pointer;line-height:1";
+      x.addEventListener("click", close);
+      var h = document.createElement("div");
+      h.textContent = a.title;
+      h.style.cssText = "margin:6px 0 8px;font-size:1.3rem;font-weight:800;line-height:1.6";
+      var p = document.createElement("p");
+      p.textContent = bodyTxt;
+      p.style.cssText = "margin:0;color:#334155;line-height:1.9";
+      card.appendChild(x); card.appendChild(h); if (bodyTxt) card.appendChild(p);
+      if (urlM) {
+        var go = document.createElement("a");
+        go.href = urlM[0]; go.target = "_blank"; go.rel = "noopener";
+        go.textContent = "🗳️ شارك بالتصويت";
+        go.style.cssText = "display:block;margin-top:18px;background:#0284c7;color:#fff;text-decoration:none;font-weight:800;border-radius:14px;padding:15px;font-size:1.05rem;min-height:48px;box-sizing:border-box";
+        go.addEventListener("click", close);
+        card.appendChild(go);
+      }
+      var later = document.createElement("button");
+      later.type = "button"; later.textContent = "بعدين";
+      later.style.cssText = "display:block;width:100%;margin-top:10px;background:none;border:0;color:#64748b;font:inherit;padding:12px;cursor:pointer;min-height:48px";
+      later.addEventListener("click", close);
+      card.appendChild(later);
+      var note = document.createElement("div");
+      note.textContent = "بتظهر مرة وحدة بس، وما بتزعجك مرة تانية";
+      note.style.cssText = "font-size:.82rem;color:#94a3b8;margin-top:4px";
+      card.appendChild(note);
+      ov.appendChild(card);
+      ov.addEventListener("click", function (e) { if (e.target === ov) close(); });
+      document.body.appendChild(ov);
+    } catch (e) {}
+  }
+
   function loadNotifs() {
     var c = readNC();
-    if (c) { notif = c; setBadge(c.unread || 0); setStars(c.stars, c.level); ensureCourses(); return; }
+    if (c) { notif = c; setBadge(c.unread || 0); setStars(c.stars, c.level); ensureCourses(); maybeAnnPopup(c); return; }
     var s = SCAuth.getSession(); if (!s || !s.token) return;
     ensureCourses();
     SCAuth.api("getNotifications", { token: s.token }).then(function (res) {
       if (kickIfInvalid(res)) return;
-      if (res && res.ok) { notif = res; writeNC(res); setBadge(res.unread); setStars(res.stars, res.level); }
+      if (res && res.ok) { notif = res; writeNC(res); setBadge(res.unread); setStars(res.stars, res.level); maybeAnnPopup(res); }
     }).catch(function () {});
   }
 

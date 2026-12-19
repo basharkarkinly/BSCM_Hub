@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>الفصل 4: تحليل التباين ANOVA | BQM604</title>
+<meta name="description" content="شرح مبسّط برواق، مختبرات تفاعلية وتدريب وامتحانات لمقرر BQM604 تحليل البيانات — مجاناً على Support Channel.">
+<meta property="og:type" content="website"><meta property="og:site_name" content="Support Channel">
+<meta property="og:title" content="الفصل 4: تحليل التباين ANOVA | BQM604">
+<meta property="og:description" content="تحليل البيانات بـSPSS بكلمات بسيطة مع ماريا، وكل سؤال مربوط بفقرة الدرس وصفحة الكتاب.">
+<meta property="og:url" content="https://basharkarkinly.github.io/BSCM_Hub/courses/BQM604/">
+<meta property="og:image" content="https://basharkarkinly.github.io/BSCM_Hub/assets/img/og-cover.jpg?v=2">
+<meta property="og:locale" content="ar_AR">
+<link rel="icon" type="image/png" sizes="192x192" href="../../../assets/img/favicon.png">
+<style>.guard{visibility:hidden}</style>
+<link rel="stylesheet" href="../assets/style.css?v=20261219bqm604">
+<link rel="stylesheet" href="../assets/extras.css?v=20261219bqm604">
+</head>
+<body class="guard">
+<div class="topbar">
+  <div class="brand"><a href="../../../index.html" title="الصفحة الرئيسية" style="display:flex;"><img src="../../../assets/img/support-channel-logo.png" alt="Support Channel" class="brand-logo"></a><a href="../index.html" style="text-decoration:none;">BQM604 — تحليل البيانات</a></div>
+  <nav><a href="../index.html">خارطة المقرر</a></nav>
+</div>
+
+<div class="lesson-header"><div class="wrap">
+<div class="eyebrow">الفصل 4</div>
+<h1>تحليل التباين ANOVA</h1>
+<div class="en-title" lang="en" style="opacity:.8;font-weight:700;margin-top:-4px;">Analysis of Variance (One-Way ANOVA)</div>
+<p>ماريا عندها 3 فروع ومتوسطات رضا مختلفة بالعيّنة: 3.55 و3.85 و4.00، والمتوسط العام 3.80. اختبار t المستقلة بيقارن مجموعتين بس، فكيف منختبر الفروع الثلاثة دفعة وحدة؟ هون بيجي تحليل التباين الأحادي ANOVA، وإذا طلع الفرق معنوياً منسأل بـScheffé: أي فرعين بالضبط مختلفين؟</p>
+</div></div>
+<div class="wrap content">
+<div class="chapter-intro-box">
+<h4>🔑 كلمات مفتاحية</h4><div><span class="keyword-chip">تحليل التباين الأحادي One-Way ANOVA</span><span class="keyword-chip">تحليل التباين Analysis of Variance</span><span class="keyword-chip">المتغير العاملي Factor Variable</span><span class="keyword-chip">المتغير التابع Dependent Variable</span><span class="keyword-chip">التباين بين المجموعات Between-Groups</span><span class="keyword-chip">التباين ضمن المجموعات Within-Groups</span><span class="keyword-chip">إحصائية F</span><span class="keyword-chip">الاختبارات البعدية Post Hoc</span><span class="keyword-chip">اختبار Scheffé</span><span class="keyword-chip">المقارنات المتعددة Multiple Comparisons</span></div>
+<h4 style="margin-top:14px;">🎯 بعد هالفصل لازم تقدر:</h4><ul><li>أستوعب أهمية تحليل التباين الأحادي وأهدافه</li><li>أميّز بين اختبار t للعينات المستقلة وتحليل التباين الأحادي</li><li>أدرك شروط تنفيذ تحليل التباين الأحادي وخطواته</li><li>أشرح مخرجات ANOVA وأفسّرها، وأحدّد مصدر الفروق بـScheffé</li></ul>
+</div>
+<div class="block" id="top-ideas"><h2><span class="idx">🎯</span> أهم أفكار الفصل للامتحان</h2>
+<table class="cmp"><tr><th>قديش بتجي</th><th>الفكرة</th></tr><tr><td data-label="قديش بتجي">🔥🔥🔥 كتير كتير</td><td data-label="الفكرة"><a href="#goal">ANOVA لمتوسط متغير كمي عبر أكثر من مجموعتين (فئات متغير فئوي)، وهو امتداد t المستقلة</a></td></tr><tr><td data-label="قديش بتجي">🔥🔥🔥 كتير كتير</td><td data-label="الفكرة"><a href="#spss-anova">sig بجدول ANOVA أصغر من 0.05: نرفض العدم، أي فرق بين متوسطين على الأقل، مو بين الكل</a></td></tr><tr><td data-label="قديش بتجي">🔥🔥 كتير</td><td data-label="الفكرة"><a href="#hypotheses">فرضية العدم: µ1=µ2=...=µc، والعاملي لا يؤثر في التابع؛ البديلة: اختلاف بين متوسطين على الأقل</a></td></tr><tr><td data-label="قديش بتجي">🔥🔥 كتير</td><td data-label="الفكرة"><a href="#scheffe">المقارنات البعدية Post Hoc بـScheffé لمعرفة مصدر الفروق زوجاً زوجاً بعد رفض العدم</a></td></tr><tr><td data-label="قديش بتجي">🔥 أحياناً</td><td data-label="الفكرة"><a href="#f-test">F = التباين بين المجموعات ÷ التباين ضمن المجموعات، بدرجتي حرية k−1 وn−k</a></td></tr><tr><td data-label="قديش بتجي">📦 قليل</td><td data-label="الفكرة"><a href="#conditions">شروط ANOVA: عاملي فئوي واحد، تابع كمي واحد، توزيع طبيعي للتابع بكل مجموعة، ومجموعات متقاربة الحجم</a></td></tr>
+<tr><td data-label="قديش بتجي">🧩</td><td data-label="الفكرة"><a href="#mega">المثال الشامل بنهاية الفصل</a></td></tr></table></div>
+<div class="maria"><span class="tag">📊 مع «ماريا» — مثالنا بكل المادة</span>
+<p style="margin:0">ماريا باحثة عم تعمل استبيان رضا زبائن على عيّنة 120 زبوناً من 3 فروع، وبتحلّل النتائج بـSPSS فصل فصل. بكل فقرة رح نشوف شو يعني هالفكرة عندها، برواق وبكلمات بسيطة.</p></div>
+<div class="block" id="goal">
+<h2><span class="idx">1</span> ليش ANOVA؟ الهدف والفرق عن t المستقلة <span class="h-en" dir="ltr" lang="en">Objectives of One-Way ANOVA</span></h2>
+<div class="key-line"><span class="k">📌 الفكرة</span>ليش؟ لأنو t المستقلة بتقارن مجموعتين بس. ماريا عندها 3 فروع، وإجراء t لكل زوج لحالو مو هو طريق الكتاب؛ ANOVA بيختبر تساوي المتوسطات كلها باختبار واحد.</div>
+<p>الهدف: تحديد إذا متوسط متغير كمي (متدرج Interval أو نسب Ratio) بيتغير وفق فئات متغير فئوي (ترتيبي Ordinal أو تصنيفي Nominal). ANOVA امتداد لاختبار t للعينات المستقلة، وبيقارن متوسطات مجموعتين أو أكثر، وعملياً منلجأ له لما المجموعات ثلاث أو أكثر.</p><div class="def-box">📖 <b>التعريف:</b> يهدف تحليل التباين الأحادي إلى تحديد فيما إذا كان متوسط متغير كمي يتغير وفقاً لفئات متغير فئوي آخر. <span dir="ltr" lang="en">(One-Way ANOVA tests whether a quantitative mean differs across categories of a factor variable.)</span> <span class="src">📖 الكتاب ص104</span></div><table class="cmp"><thead><tr><th>المصطلح</th><th>افهمها هيك</th><th>🧠 احفظا هيك</th></tr></thead><tbody><tr><td data-label="المصطلح">المتغير التابع</td><td data-label="افهمها هيك">الكمي اللي منقارن متوسطه (الرضا)</td><td data-label="🧠 احفظا هيك">🧠 احفظا هيك: الرقم المُقارَن</td></tr><tr><td data-label="المصطلح">المتغير العاملي Factor</td><td data-label="افهمها هيك">الفئوي اللي بيقسم العيّنة (الفرع 1/2/3)</td><td data-label="🧠 احفظا هيك">🧠 احفظا هيك: المقسّم لفئات</td></tr><tr><td data-label="المصطلح">امتداد t المستقلة</td><td data-label="افهمها هيك">نفس فكرة مقارنة المتوسطات بس لأكثر من مجموعتين</td><td data-label="🧠 احفظا هيك">🧠 احفظا هيك: t كبرت</td></tr></tbody></table><div class="example">⚠️ <b>فخ امتحان:</b> ⚠️ فخ امتحان: التابع كمي والعاملي فئوي، قلبن بيقلب الجواب. وANOVA ما بيختبر علاقة بين متغيرين ترتيبيين ولا بين كميين.</div>
+<div class="maria"><span class="tag">📊 مع ماريا</span>ماريا: التابع هو الرضا (مقياس 5)، والعاملي هو الفرع بثلاث فئات (40 زبوناً بكل فرع). سؤالها: هل متوسط الرضا بيختلف تبعاً للفرع؟ مثال الكتاب المشابه: هل يختلف ولاء زبائن Starbucks تبعاً لمستواهم التعليمي؟</div>
+</div>
+<div class="block" id="conditions">
+<h2><span class="idx">2</span> شروط تحليل التباين الأحادي <span class="h-en" dir="ltr" lang="en">Conditions of One-Way ANOVA</span></h2>
+<div class="key-line"><span class="k">📌 الفكرة</span>ليش الشروط؟ لأنو F وsig ما إلهن معنى إذا المتغيرات مو بالأدوار الصح أو المجموعات مو قابلة للمقارنة.</div>
+<p>الشروط: متغير عاملي واحد فئوي (ترتيبي/تصنيفي) من فئتين على الأقل بعدد محدد من الفئات/المستويات بيقسم العيّنة لمجموعات؛ متغير تابع كمي واحد (نسب/متدرج) بيُختبر تساوي متوسطه عبر الفئات؛ لكل مفردة إجابة عن المتغيرين؛ توزيع التابع طبيعي لكل مجموعة من مجموعات العاملي (وعدم تحققه ما بيأثر كثيراً إذا أحجام المجموعات جيدة)؛ ويُنصح بمجموعات متقاربة بعدد أفرادها. عاملي واحد = أحادي الاتجاه، وعامليان = ثنائي الاتجاه Two-Way، والفصل بيقتصر على الأحادي.</p><div class="def-box">📖 <b>التعريف:</b> يُسمى المتغير بالعاملي وليس المستقل لأن الباحث لا يعلم بعد فيما إذا كان العاملي هو من يؤثر على التابع ويسبب اختلاف متوسطه تبعاً لفئاته. <span dir="ltr" lang="en">(Factor variable: categorical grouping variable; dependent variable: quantitative outcome.)</span> <span class="src">📖 الكتاب ص105</span></div><table class="cmp"><thead><tr><th>المصطلح</th><th>افهمها هيك</th><th>🧠 احفظا هيك</th></tr></thead><tbody><tr><td data-label="المصطلح">عاملي واحد</td><td data-label="افهمها هيك">تحليل تباين أحادي الاتجاه One-Way</td><td data-label="🧠 احفظا هيك">🧠 احفظا هيك: مقسّم واحد</td></tr><tr><td data-label="المصطلح">عامليان</td><td data-label="افهمها هيك">تحليل تباين ثنائي الاتجاه Two-Way ANOVA</td><td data-label="🧠 احفظا هيك">🧠 احفظا هيك: مقسّمان</td></tr><tr><td data-label="المصطلح">التوزيع الطبيعي</td><td data-label="افهمها هيك">شرط على التابع بكل مجموعة، مو على العاملي</td><td data-label="🧠 احفظا هيك">🧠 احفظا هيك: الطبيعي للتابع</td></tr></tbody></table><div class="example">⚠️ <b>فخ امتحان:</b> ⚠️ فخ امتحان: التوزيع الطبيعي مطلوب للمتغير التابع داخل كل مجموعة، مو للمتغير العاملي. والعاملي فئوي بمستويات محددة، مو كمي مستمر.</div>
+<div class="maria"><span class="tag">📊 مع ماريا</span>ماريا: عاملي واحد هو الفرع (1/2/3) وتابع واحد هو الرضا، والمجموعات متساوية 40+40+40=120. لو أضافت الجنس كعاملي ثانٍ مع الفرع صار التحليل ثنائي الاتجاه، وهو خارج هالفصل.</div>
+</div>
+<div class="block" id="hypotheses">
+<h2><span class="idx">3</span> فرضيات ANOVA والمقارنات البعدية <span class="h-en" dir="ltr" lang="en">One-Way ANOVA Hypotheses</span></h2>
+<div class="key-line"><span class="k">📌 الفكرة</span>ليش صياغة خاصة؟ لأنو العدم هون تساوي كل المتوسطات، والبديلة مو «الكل مختلف» بل «في اختلاف بمكان ما».</div>
+<p>H0: µ1=µ2=µ3=...=µc، أي العاملي لا يؤثر في التابع. H1: وجود اختلاف بين متوسطين على الأقل، أي وجود أثر للعاملي في التابع. وإذا رُفض العدم، لازم نعرف أي المتوسطات متساوية وأيها غير متساوية بالمقارنات البعدية Post Hoc Comparisons لكل زوج على حدة؛ 3 فئات يعني 3 مقارنات: (1،2) و(1،3) و(2،3).</p><div class="def-box">📖 <b>التعريف:</b> تنص فرضية العدم في تحليل التباين على أن المتوسطات التي تتم مقارنتها متساوية، والبديلة على وجود اختلاف بين متوسطين على الأقل من متوسطات المجموعات. <span dir="ltr" lang="en">(H0: µ1=µ2=...=µc. H1: at least two means differ.)</span> <span class="src">📖 الكتاب ص107</span></div><table class="cmp"><thead><tr><th>المصطلح</th><th>افهمها هيك</th><th>🧠 احفظا هيك</th></tr></thead><tbody><tr><td data-label="المصطلح">H0 تساوي الكل</td><td data-label="افهمها هيك">µ1=µ2=µ3 والعاملي بلا أثر</td><td data-label="🧠 احفظا هيك">🧠 احفظا هيك: كلن متل بعض</td></tr><tr><td data-label="المصطلح">H1 اختلاف بمكان</td><td data-label="افهمها هيك">متوسطان على الأقل مختلفان</td><td data-label="🧠 احفظا هيك">🧠 احفظا هيك: في فرق وين ما كان</td></tr><tr><td data-label="المصطلح">Post Hoc</td><td data-label="افهمها هيك">مقارنات بعدية زوجاً زوجاً بعد رفض العدم</td><td data-label="🧠 احفظا هيك">🧠 احفظا هيك: مين المختلف؟</td></tr></tbody></table><div class="example">⚠️ <b>فخ امتحان:</b> ⚠️ فخ امتحان: رفض العدم ما بيعني كل المتوسطات مختلفة عن بعضها، بيعني متوسطين على الأقل. تحديد أي زوج هو شغل المقارنات البعدية.</div>
+<div class="maria"><span class="tag">📊 مع ماريا</span>ماريا: H0: µ1=µ2=µ3 (الفرع ما بيأثر بالرضا). H1: متوسطا فرعين على الأقل مختلفان. وإذا رفضت العدم، المقارنات البعدية ثلاث: فرع1-فرع2، فرع1-فرع3، فرع2-فرع3.</div>
+</div>
+<div class="block" id="f-test">
+<h2><span class="idx">4</span> فكرة F: بين المجموعات وضمنها <span class="h-en" dir="ltr" lang="en">Calculating Statistical Indexes in ANOVA</span></h2>
+<div class="key-line"><span class="k">📌 الفكرة</span>ليش اسمه تحليل تباين ونحنا منقارن متوسطات؟ لأنو الحكم بيجي من مقارنة تباينين: قديش المتوسطات بعيدة عن بعضها، مقابل قديش الأفراد متشتتين جوا مجموعاتهن.</div>
+<p>بيتجزأ التباين لجزئين: بين المجموعات Between-Groups وضمن المجموعات Within-Groups. وF = التباين بين المجموعات ÷ التباين ضمن المجموعات = Mean Square between ÷ Mean Square within، حيث Mean Square = Sum of Squares ÷ درجات الحرية. درجتا الحرية: بين = k−1 وضمن = n−k. إذا F≤1 فلا فروقات ولا يمكن رفض العدم؛ وإذا F&gt;1 منرجع لدلالة الاختبار: sig أصغر من α لإمكانية رفض العدم.</p><div class="def-box">📖 <b>التعريف:</b> يعتمد اختبار ANOVA على حساب المعامل F كنسبة التباين بين المجموعات إلى التباين ضمن المجموعات. <span dir="ltr" lang="en">(F = Mean Square between / Mean Square within, with df (k-1, n-k).)</span> <span class="src">📖 الكتاب ص108</span></div><table class="cmp"><thead><tr><th>المصطلح</th><th>افهمها هيك</th><th>🧠 احفظا هيك</th></tr></thead><tbody><tr><td data-label="المصطلح">Between بين</td><td data-label="افهمها هيك">بعد متوسطات المجموعات عن المتوسط الكلي</td><td data-label="🧠 احفظا هيك">🧠 احفظا هيك: فرق الفروع</td></tr><tr><td data-label="المصطلح">Within ضمن</td><td data-label="افهمها هيك">تشتت الأفراد داخل مجموعاتهم</td><td data-label="🧠 احفظا هيك">🧠 احفظا هيك: ضجة الداخل</td></tr><tr><td data-label="المصطلح">F كبيرة</td><td data-label="افهمها هيك">فرق الفروع كبير قياساً للضجة الداخلية</td><td data-label="🧠 احفظا هيك">🧠 احفظا هيك: إشارة أقوى من الضجة</td></tr></tbody></table><div class="example">⚠️ <b>فخ امتحان:</b> ⚠️ فخ امتحان: F أكبر من 1 لحالها ما بتكفي للرفض؛ القرار من sig مقابل α. ودرجتا الحرية (k−1، n−k) مو (n−1).</div>
+<div class="maria"><span class="tag">📊 مع ماريا</span>ماريا: متوسطات الفروع 3.55 و3.85 و4.00 حول الكلي 3.80، وكل فرع 40 زبوناً بانحراف 0.80. Sum of Squares between=4.20 (df=2، Mean Square=2.10)، وwithin=74.88 (df=117، Mean Square=0.64). إذن F(2,117)=2.10÷0.64=3.28.</div>
+</div>
+<div class="block" id="spss-anova">
+<h2><span class="idx">5</span> تنفيذ ANOVA بالـSPSS وقراءة المخرجات <span class="h-en" dir="ltr" lang="en">One-Way ANOVA Using SPSS</span></h2>
+<div class="key-line"><span class="k">📌 الفكرة</span>ليش جدولين؟ الأول بيوصف المتوسطات والاتجاه، والتاني بيحسم الدلالة. قراءة واحد بلا التاني بتضلّل.</div>
+<p>المسار: Analyze ← Compare Means ← One-Way ANOVA. العاملي (الفرع) في صندوق Factor والتابع (الرضا) في Dependent List. من Options منختار Descriptive لإظهار المتوسطات، وMeans Plot لتمثيل بياني. المخرجات سطر سطر: جدول Descriptives فيه لكل فئة N والمتوسط والانحراف المعياري والخطأ المعياري وفترة الثقة والحدان الأدنى والأعلى، وسطر Total. وجدول ANOVA فيه Between Groups وWithin Groups وTotal بأعمدة Sum of Squares وdf وMean Square وF وSig. القرار من Sig. بسطر Between: أصغر من 0.05 نرفض العدم ونقبل البديلة (فرق معنوي بين متوسطين على الأقل)، وأكبر أو تساوي 0.05 لا يمكننا رفض العدم.</p><div class="def-box">📖 <b>التعريف:</b> يُظهر جدول ANOVA قيمة F ودلالتها sig؛ فإذا كانت sig أصغر من α رُفضت فرضية العدم وقُبلت البديلة بوجود فروق معنوية بين المتوسطات. <span dir="ltr" lang="en">(Descriptives table for means; ANOVA table for F and Sig.)</span> <span class="src">📖 الكتاب ص110</span></div><table class="cmp"><thead><tr><th>المصطلح</th><th>افهمها هيك</th><th>🧠 احفظا هيك</th></tr></thead><tbody><tr><td data-label="المصطلح">Factor</td><td data-label="افهمها هيك">صندوق المتغير العاملي (الفرع)</td><td data-label="🧠 احفظا هيك">🧠 احفظا هيك: المقسّم هون</td></tr><tr><td data-label="المصطلح">Dependent List</td><td data-label="افهمها هيك">صندوق المتغير التابع الكمي (الرضا)</td><td data-label="🧠 احفظا هيك">🧠 احفظا هيك: الرقم هون</td></tr><tr><td data-label="المصطلح">Sig. بسطر Between</td><td data-label="افهمها هيك">هي اللي بتقرّر رفض العدم</td><td data-label="🧠 احفظا هيك">🧠 احفظا هيك: عينك على Between</td></tr></tbody></table><div class="example">⚠️ <b>فخ امتحان:</b> ⚠️ فخ امتحان قلب القرار: sig الصغيرة بجدول ANOVA بترفض العدم وبتعني في فروق جوهرية. وsig=0.000 مو «لا فروق»؛ هي أصغر من 0.05 ففي فروق.</div>
+<div class="maria"><span class="tag">📊 مع ماريا</span>ماريا: Descriptives: فرع1 n=40 متوسط 3.55، فرع2 n=40 متوسط 3.85، فرع3 n=40 متوسط 4.00، Total n=120 متوسط 3.80، والانحراف بكل فرع 0.80. جدول ANOVA: Between Sum of Squares=4.20، df=2، Mean Square=2.10؛ Within=74.88، df=117، Mean Square=0.64؛ Total=79.08، df=119. F=3.28 وsig=0.041&lt;0.05، فنرفض H0: في فرق معنوي بين متوسطي فرعين على الأقل. بس أي فرعين؟ هاد سؤال Scheffé.</div>
+</div>
+<div class="block" id="scheffe">
+<h2><span class="idx">6</span> المقارنات البعدية Scheffé: مين المختلف؟ <span class="h-en" dir="ltr" lang="en">Post Hoc Comparisons (Scheffé)</span></h2>
+<div class="key-line"><span class="k">📌 الفكرة</span>ليش ما بيكفي ANOVA؟ لأنو بيقلك «في فرق بمكان ما» وبيسكت. ماريا بدها تعرف أي فرع تصلّح، فبدها مقارنة كل زوج.</div>
+<p>طريقة Scheffé من طرق المقارنات المتعددة Multiple Comparisons، وهي الأكثر استخداماً ومرونة بالكتاب، وبتختبر معنوية الفرق لكل زوج من فئات العاملي. بالـSPSS: زر Post Hoc بنافذة One-Way ANOVA واختيار Scheffe ثم Continue وOK. جدول Multiple Comparisons: عمود Mean Difference (I-J) هو متوسط I ناقص متوسط J، ومعه الخطأ المعياري وSig. وفترة الثقة 95%، والنجمة * بتعني الفرق معنوي عند 0.05. كل زوج بيظهر مرتين بإشارة معكوسة ونفس sig. القرار لكل زوج: sig&lt;0.05 اختلاف ذو دلالة، وsig≥0.05 لا اختلاف ذا دلالة بين هالمتوسطين.</p><div class="def-box">📖 <b>التعريف:</b> تسمح طريقة Scheffé بإجراء مقارنات متعددة لاختبار معنوية الفرق لكل زوج من فئات المتغير العاملي. <span dir="ltr" lang="en">(Scheffé Post Hoc: pairwise mean differences with Sig. for each pair.)</span> <span class="src">📖 الكتاب ص115</span></div><table class="cmp"><thead><tr><th>المصطلح</th><th>افهمها هيك</th><th>🧠 احفظا هيك</th></tr></thead><tbody><tr><td data-label="المصطلح">Mean Difference (I-J)</td><td data-label="افهمها هيك">متوسط الأول ناقص متوسط الثاني، والإشارة للاتجاه</td><td data-label="🧠 احفظا هيك">🧠 احفظا هيك: الأول ناقص الثاني</td></tr><tr><td data-label="المصطلح">النجمة *</td><td data-label="افهمها هيك">الفرق معنوي عند مستوى 0.05</td><td data-label="🧠 احفظا هيك">🧠 احفظا هيك: نجمة = معنوي</td></tr><tr><td data-label="المصطلح">زوج مكرر معكوس</td><td data-label="افهمها هيك">(1،3) و(3،1) نفس sig وإشارة معكوسة</td><td data-label="🧠 احفظا هيك">🧠 احفظا هيك: مراية</td></tr></tbody></table><div class="example">⚠️ <b>فخ امتحان:</b> ⚠️ فخ امتحان: معنوية ANOVA العامة ما بتعني كل الأزواج معنوية؛ ممكن زوج واحد بس يكون معنوياً. احكم على كل زوج من sig تبعه، مو من sig الجدول العام.</div>
+<div class="maria"><span class="tag">📊 مع ماريا</span>ماريا بـScheffé: فرع1−فرع2 = −0.30، sig=0.249 (لا اختلاف ذا دلالة). فرع1−فرع3 = −0.45، sig=0.046 (اختلاف ذو دلالة، فرع3 أعلى). فرع2−فرع3 = −0.15، sig=0.704 (لا اختلاف ذا دلالة). الخلاصة: الفرق المعنوي الوحيد بين الفرعين 1 و3، فالفرع1 هو اللي بده شغل.</div>
+</div>
+
+<div class="block" id="lab"><h2><span class="idx">🧪</span> 🌳 شجرة القرار: أي اختبار أختار؟</h2><div id="activity-lab"></div></div>
+<div class="block" id="g-match"><h2><span class="idx">🔗</span> لعبة الوصل — وصّل السيناريو بالمفهوم</h2><p class="g-hint">عالموبايل: اضغط السيناريو أول، بعدين اضغط المفهوم الصح إلو.</p><div id="game-match"></div></div>
+<div class="block" id="mega"><h2><span class="idx">🧩</span> 🧩 مثال ماريا الشامل: رضا الفروع الثلاثة من السؤال للقرار</h2><ol><li>تحديد الأدوار: التابع كمي هو الرضا، والعاملي فئوي هو الفرع (1/2/3)، 40 زبوناً بكل فرع</li><li>صياغة H0: µ1=µ2=µ3، وH1: اختلاف بين متوسطين على الأقل، مع α=0.05</li><li>التنفيذ: Analyze ← Compare Means ← One-Way ANOVA، الفرع في Factor والرضا في Dependent List، وDescriptive من Options</li><li>قراءة Descriptives: 3.55 و3.85 و4.00 والعام 3.80، لمعرفة الاتجاه قبل الحكم</li><li>قراءة جدول ANOVA: F(2,117)=3.28 وsig=0.041&lt;0.05، فنرفض العدم</li><li>لأن الرفض ما بيحدّد الزوج، تنفيذ Post Hoc باختيار Scheffe</li><li>قراءة كل زوج: المعنوي الوحيد فرع1−فرع3 (−0.45، sig=0.046)، فالفرع1 الأضعف ويحتاج تحسيناً</li></ol></div>
+<div class="block" id="flash"><h2><span class="idx">🗂️</span> بطاقات فلاش — اضغط على البطاقة لتقلبها</h2><div id="activity-flash"></div></div>
+<div class="next-actions">
+<a href="chapter-4-practice.html" class="btn btn-teal">تدرّب على أسئلة الفصل (30 سؤال)</a>
+<a href="chapter-4-exam.html" class="btn btn-primary">امتحان الفصل</a>
+<a href="../index.html" class="btn btn-ghost">رجوع لخارطة المقرر</a>
+</div>
+</div>
+<div class="wrap" style="margin-bottom:28px"><div id="comments"></div></div>
+<div class="sc-mark" style="text-align:center;color:#8a94a6;font-size:.85rem;margin:2rem auto 0;padding-top:1rem;border-top:1px dashed #d5dbe5;max-width:920px">📚 Support Channel — منصة مراجعة مقررات BSCM</div>
+<footer class="site-footer">
+  <img src="../../../assets/img/support-channel-logo.png" alt="Support Channel" class="footer-logo">
+  <div class="footer-brand">Support Channel</div>
+  <div class="footer-links">
+    <a href="https://t.me/karkinlysupportchannel" target="_blank" rel="noopener">📢 قناة التلغرام</a>
+    <a href="https://t.me/karkinlySupportGroup" target="_blank" rel="noopener">💬 غروب النقاش</a>
+    <a href="https://t.me/SVU_BSCM_BOT" target="_blank" rel="noopener">🎥 بوت المحاضرات المسجلة</a>
+  </div>
+  <div class="prepared-by">Prepared by: Bashar Karkinly</div>
+  <div class="copyright">كلن ع تلغرام 🔵 · جميع الحقوق محفوظة لقناة Support Channel</div>
+</footer><script src="../../../assets/config.js"></script>
+<script src="../../../assets/auth.js"></script>
+<script src="../../../assets/shell.js?v=20261219pop"></script>
+<script>SCShell.init();</script>
+<script src="../../../assets/comments.js"></script>
+<script>SCComments.mount(document.getElementById("comments"),{course_id:"BQM604",chapter_id:"4",lazy:true});</script>
+<script>window.SITE_PREFIX = "../";</script>
+<script src="../assets/app.js?v=20261219bqm604"></script>
+<script src="../assets/data/course-manifest.js?v=20261219bqm604"></script>
+<script src="../assets/data/glossary.js?v=20261219bqm604"></script>
+<script src="../assets/extras.js?v=20261219bqm604"></script>
+<script src="../assets/data/ch4-flashcards.js?v=20261219bqm604"></script>
+<script>
+renderTestChooser("activity-lab", [{"q": "ماريا بدها تقارن متوسط رضا زبائن 3 فروع. أي اختبار؟", "options": ["اختبار T لعينتين مستقلتين", "تحليل التباين الأحادي ANOVA", "اختبار T لعينة واحدة"], "answer": 1, "why": "أكثر من مجموعتين ومتغير كمي: ANOVA هو اختبار مقارنة متوسطات أكثر من مجموعتين."}, {"q": "بدها تقارن متوسط رضا الذكور بمتوسط رضا الإناث بس. أي اختبار؟", "options": ["ANOVA", "اختبار T لعينتين مستقلتين", "كاي مربع"], "answer": 1, "why": "مجموعتان مستقلتان ومتغير كمي: اختبار T لعينتين مستقلتين."}, {"q": "قاست رضا نفس الزبائن قبل تحسين الخدمة وبعدها. أي اختبار؟", "options": ["اختبار T للعينات المزدوجة", "اختبار T لعينتين مستقلتين", "ANOVA"], "answer": 0, "why": "نفس الأشخاص مرتين: عينات مزدوجة، مو مستقلة."}, {"q": "بدها تختبر إذا متوسط الإنفاق بيختلف عن 100 المفترضة. أي اختبار؟", "options": ["اختبار T لعينة واحدة", "ANOVA", "بيرسون"], "answer": 0, "why": "متوسط عينة واحدة مقابل قيمة مفترضة: اختبار T لعينة واحدة."}]);
+renderMatchGame("game-match", [{"left": "رضا الزبائن عبر 3 فروع", "right": "ANOVA أحادي"}, {"left": "رضا الذكور مقابل الإناث فقط", "right": "t للعينات المستقلة"}, {"left": "sig بجدول ANOVA تساوي 0.041", "right": "نرفض العدم: فرق بين متوسطين على الأقل"}, {"left": "معرفة أي فرعين مختلفين بعد رفض العدم", "right": "مقارنات Scheffé البعدية"}, {"left": "الفرع 1/2/3 بتحليل ماريا", "right": "المتغير العاملي Factor"}, {"left": "الرضا بمقياس 5 بتحليل ماريا", "right": "المتغير التابع Dependent"}], {right:"المفهوم", left:"السيناريو", intro:"كل سيناريو إلو مفهوم واحد صح."});
+renderFlashcards("activity-flash", CH4_FLASHCARDS);
+</script>
+</body>
+</html>

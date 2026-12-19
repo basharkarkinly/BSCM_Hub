@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>الفصل 6: تحليل الانحدار الخطي | BQM604</title>
+<meta name="description" content="شرح مبسّط برواق، مختبرات تفاعلية وتدريب وامتحانات لمقرر BQM604 تحليل البيانات — مجاناً على Support Channel.">
+<meta property="og:type" content="website"><meta property="og:site_name" content="Support Channel">
+<meta property="og:title" content="الفصل 6: تحليل الانحدار الخطي | BQM604">
+<meta property="og:description" content="تحليل البيانات بـSPSS بكلمات بسيطة مع ماريا أبو كرش، وكل سؤال مربوط بفقرة الدرس وصفحة الكتاب.">
+<meta property="og:url" content="https://basharkarkinly.github.io/BSCM_Hub/courses/BQM604/">
+<meta property="og:image" content="https://basharkarkinly.github.io/BSCM_Hub/assets/img/og-cover.jpg?v=2">
+<meta property="og:locale" content="ar_AR">
+<link rel="icon" type="image/png" sizes="192x192" href="../../../assets/img/favicon.png">
+<style>.guard{visibility:hidden}</style>
+<link rel="stylesheet" href="../assets/style.css?v=20261219bqm604">
+<link rel="stylesheet" href="../assets/extras.css?v=20261219bqm604">
+</head>
+<body class="guard">
+<div class="topbar">
+  <div class="brand"><a href="../../../index.html" title="الصفحة الرئيسية" style="display:flex;"><img src="../../../assets/img/support-channel-logo.png" alt="Support Channel" class="brand-logo"></a><a href="../index.html" style="text-decoration:none;">BQM604 — تحليل البيانات</a></div>
+  <nav><a href="../index.html">خارطة المقرر</a></nav>
+</div>
+
+<div class="lesson-header"><div class="wrap">
+<div class="eyebrow">الفصل 6</div>
+<h1>تحليل الانحدار الخطي</h1>
+<div class="en-title" lang="en" style="opacity:.8;font-weight:700;margin-top:-4px;">Linear Regression Analysis</div>
+<p>ماريا عرفت بالفصل الماضي إنو الرضا والإنفاق مرتبطين طردياً بشكل متوسط (r=0.52). هلق سؤالها أعمق: قديش بيزيد الإنفاق إذا زاد الرضا درجة؟ وكيف بتتنبأ بإنفاق زبون رضاه 4؟ هون بيجي الانحدار بمعادلتها الثابتة: الإنفاق الشهري = 40 + 30×الرضا، ومعامل التحديد R²=0.270. منتعلم قراءة المعادلة وجداول SPSS الثلاثة: Model Summary وANOVA وCoefficients.</p>
+</div></div>
+<div class="wrap content">
+<div class="chapter-intro-box">
+<h4>🔑 كلمات مفتاحية</h4><div><span class="keyword-chip">الارتباط Correlation</span><span class="keyword-chip">التأثير Impact</span><span class="keyword-chip">الانحدار الخطي البسيط Simple linear regression</span><span class="keyword-chip">معادلة الانحدار الخطي البسيط</span><span class="keyword-chip">الانحدار الخطي المتعدد Multiple linear regression</span><span class="keyword-chip">معامل التحديد Coefficient of determination</span><span class="keyword-chip">معامل التحديد المعدل Adjusted R²</span><span class="keyword-chip">معامل الارتباط Correlation coefficient</span></div>
+<h4 style="margin-top:14px;">🎯 بعد هالفصل لازم تقدر:</h4><ul><li>أشرح الفرق بين الارتباط والتأثير/الانحدار</li><li>أشرح شروط الانحدار الخطي البسيط وأنفذه وأفسر نتائجه</li><li>أشرح شروط الانحدار الخطي المتعدد وأنفذه وأفسر نتائجه</li><li>أقارن بين الانحدار الخطي البسيط والمتعدد وبين R² وR² المعدل</li></ul>
+</div>
+<div class="block" id="top-ideas"><h2><span class="idx">🎯</span> أهم أفكار الفصل للامتحان</h2>
+<table class="cmp"><tr><th>قديش بتجي</th><th>الفكرة</th></tr><tr><td data-label="قديش بتجي">★★★</td><td data-label="الفكرة"><a href="#s2">المعادلة Y=b0+b1X: ‏b0 الحد الثابت وb1 الميل، وكل زيادة وحدة بـX تغيّر Y بمقدار b1</a></td></tr><tr><td data-label="قديش بتجي">★★★</td><td data-label="الفكرة"><a href="#s4">R² نسبة تباين التابع المفسَّرة، بين 0 و1، وكل ما قربت من 1 كانت المعادلة أجود</a></td></tr><tr><td data-label="قديش بتجي">★★★</td><td data-label="الفكرة"><a href="#s3">معنوية الميل من Sig. بسطر المتغير المستقل بجدول Coefficients: ≤0.05 يعني أثر دال</a></td></tr><tr><td data-label="قديش بتجي">★★</td><td data-label="الفكرة"><a href="#s1">الارتباط لا يميز مستقلاً وتابعاً، والانحدار يميز ويقدّر ويتنبأ</a></td></tr><tr><td data-label="قديش بتجي">★★</td><td data-label="الفكرة"><a href="#s1">إشارة b1 نفس إشارة r: موجبة طردية وسالبة عكسية</a></td></tr><tr><td data-label="قديش بتجي">★</td><td data-label="الفكرة"><a href="#s5">المتعدد: أكثر من مستقل وتابع واحد، واحذر الارتباط الخطي المتعدد بين المستقلات</a></td></tr>
+<tr><td data-label="قديش بتجي">🧩</td><td data-label="الفكرة"><a href="#mega">المثال الشامل بنهاية الفصل</a></td></tr></table></div>
+<div class="maria"><span class="tag">📊 مع «ماريا أبو كرش» — مثالنا بكل المادة</span>
+<p style="margin:0">ماريا باحثة عم تعمل استبيان رضا زبائن على عيّنة 120 زبوناً من 3 فروع، وبتحلّل النتائج بـSPSS فصل فصل. بكل فقرة رح نشوف شو يعني هالفكرة عندها، برواق وبكلمات بسيطة.</p></div>
+<div class="block" id="s1">
+<h2><span class="idx">1</span> الفرق بين الارتباط والانحدار <span class="h-en" dir="ltr" lang="en">Correlation vs regression</span></h2>
+<div class="key-line"><span class="k">📌 الفكرة</span>الارتباط والانحدار بيتشابهوا بالاتجاه والقوة، وبيختلفوا بالهدف: واحد بيقيس العلاقة والتاني بيقدّر وبيتنبأ.</div>
+<p>ليش فصل جديد؟ لأن الارتباط ما بيعطي معادلة. التشابه: كلاهما يحدد اتجاه وقوة العلاقة بين متغيرين رقميين، فإذا r سالبة كان ميل الانحدار b سالباً والعكس، ولمربع معامل الارتباط R² معنى خاص بالبسيط: نسبة التباين المفسر في Y باستخدام X. الاختلاف: الارتباط لا يميز بين المتغيرات ويسعى لقيمة عددية تعبر عن العلاقة، بينما الانحدار يميز مستقلاً وتابعاً ويصف كيف يرتبط المستقل عددياً بالتابع ليقدّر قيمته ويتنبأ بها.</p><div class="def-box">📖 <b>التعريف:</b> الارتباط مقياس إحصائي يحدد العلاقة بين متغيرين دون تمييز مستقل وتابع، بينما يصف الانحدار كيف يرتبط المتغير المستقل عددياً بالمتغير التابع لتقدير قيمه والتنبؤ بها. <span dir="ltr" lang="en">(Correlation measures the relationship between two variables without distinguishing independent and dependent; regression describes numerically how the independent variable relates to the dependent to estimate and predict it.)</span> <span class="src">📖 الكتاب ص171</span></div><table class="cmp"><thead><tr><th>المصطلح</th><th>افهمها هيك</th><th>🧠 احفظا هيك</th></tr></thead><tbody><tr><td data-label="المصطلح">الارتباط</td><td data-label="افهمها هيك">قديش ماشيين سوا وبأي اتجاه؟</td><td data-label="🧠 احفظا هيك">🧠 احفظا هيك: ارتباط = علاقة</td></tr><tr><td data-label="المصطلح">الانحدار</td><td data-label="افهمها هيك">قديش بيتغير التابع إذا تغير المستقل؟</td><td data-label="🧠 احفظا هيك">🧠 احفظا هيك: انحدار = معادلة وتنبؤ</td></tr><tr><td data-label="المصطلح">إشارة b وr</td><td data-label="افهمها هيك">نفس الإشارة دائماً بالبسيط</td><td data-label="🧠 احفظا هيك">🧠 احفظا هيك: الإشارتان توأم</td></tr></tbody></table><div class="example">⚠️ <b>فخ امتحان:</b> ⚠️ فخ: تبديل X وY بالانحدار بيغيّر المعادلة والسؤال، بينما r نفسها لو بدّلنا المتغيرين؛ لأن الانحدار اتجاهي والارتباط لا يميز.</div>
+<div class="maria"><span class="tag">📊 مع ماريا أبو كرش</span>ماريا بالفصل الماضي قالت r=0.52 بين الرضا والإنفاق. هلق حددت الرضا مستقلاً X والإنفاق تابعاً Y لتقدّر الإنفاق بدلالة الرضا، فانتقلت من الارتباط إلى الانحدار.</div>
+</div>
+<div class="block" id="s2">
+<h2><span class="idx">2</span> معادلة الانحدار الخطي البسيط وشروطه <span class="h-en" dir="ltr" lang="en">Simple linear regression equation and conditions</span></h2>
+<div class="key-line"><span class="k">📌 الفكرة</span>البسيط يعني مستقل واحد وتابع واحد، ومعادلته خط مستقيم: Y=b0+b1X (بالكتاب β0 وβ1).</div>
+<p>ليش خط مستقيم؟ لأنو الأكثر تمثيلاً للعلاقة الخطية بين القيم. b0 الحد الثابت أو معلمة تقاطع الخط مع محور العينات (قيمة Y عند X=0)، وb1 معلمة الميل: تغيّر Y عند زيادة X وحدة واحدة، وإشارتها موجبة بالطردية وسالبة بالعكسية. الشروط: علاقة خطية (انتشار أو الطريقة الإحصائية)، توزيع طبيعي للمتغيرين، وبيانات متدرجة Interval أو نسب Ratio عموماً، وقد يُستخدم أحياناً مستوى قياس أدنى للمستقل.</p><div class="def-box">📖 <b>التعريف:</b> يأخذ نموذج الانحدار الخطي البسيط الصيغة Y=b0+b1X حيث b0 الحد الثابت وb1 معلمة الميل التي تحدد تغير المتغير التابع عند زيادة المستقل وحدة واحدة. <span dir="ltr" lang="en">(The simple linear regression model is Y=b0+b1X, where b0 is the intercept and b1 is the slope: the change in Y for a one-unit increase in X.)</span> <span class="src">📖 الكتاب ص172</span></div><table class="cmp"><thead><tr><th>المصطلح</th><th>افهمها هيك</th><th>🧠 احفظا هيك</th></tr></thead><tbody><tr><td data-label="المصطلح">b0</td><td data-label="افهمها هيك">قيمة Y المتوقعة عند X=0، تقاطع الخط مع محور العينات</td><td data-label="🧠 احفظا هيك">🧠 احفظا هيك: b0 = نقطة البداية</td></tr><tr><td data-label="المصطلح">b1</td><td data-label="افهمها هيك">تغيّر Y مقابل كل وحدة زيادة بـX</td><td data-label="🧠 احفظا هيك">🧠 احفظا هيك: b1 = خطوة كل وحدة</td></tr><tr><td data-label="المصطلح">الشروط</td><td data-label="افهمها هيك">خطية + توزيع طبيعي + بيانات متدرجة/نسب</td><td data-label="🧠 احفظا هيك">🧠 احفظا هيك: نفس روح شروط بيرسون</td></tr></tbody></table><div class="example">⚠️ <b>فخ امتحان:</b> ⚠️ فخ: b0 مو دائماً قابل للتفسير العملي؛ إذا X=0 خارج مجال البيانات (رضا ماريا من 1 لـ5) فهو مجرد تقاطع رياضي للخط.</div>
+<div class="maria"><span class="tag">📊 مع ماريا أبو كرش</span>معادلة ماريا الثابتة: الإنفاق الشهري = 40 + 30×الرضا. يعني كل زيادة درجة واحدة بالرضا يقابلها زيادة متوقعة 30 وحدة نقدية بالإنفاق، وعند رضا=4 الإنفاق المتوقع 40+120=160.</div>
+</div>
+<div class="block" id="s3">
+<h2><span class="idx">3</span> تنفيذ الانحدار البسيط بـSPSS وقراءة Coefficients <span class="h-en" dir="ltr" lang="en">Simple regression in SPSS</span></h2>
+<div class="key-line"><span class="k">📌 الفكرة</span>المسار Analyze ← Regression ← Linear، والمستقل بمربع Independent(s) والتابع بمربع Dependent، وفرضية العدم: لا أثر (b1=0).</div>
+<p>ليش اختبار t للميل؟ لأنو بيحسم إذا الأثر دال: إذا Sig. المرافقة للميل ≤0.05 نرفض العدم والمستقل يؤثر بالتابع، وإذا أكبر فلا أثر دالاً. طرق الإدخال: Enter الآنية (الافتراضية، كل المستقلات دفعة واحدة)، Stepwise التدريجية (الأقوى ارتباطاً أولاً ثم الأعلى ارتباطاً جزئياً مع فحص البقاء)، Backward العكسية (استبعاد الأقل معنوية تدريجياً)، Forward الأمامية (إدخال الأكثر معنوية أولاً). جدول ANOVA بيبين دلالة النموذج الكلي بقيمة F وSig.، وجدول Coefficients بيعطي المعادلة من عمود B وسطر Constant للميل والثابت.</p><div class="def-box">📖 <b>التعريف:</b> يُختبر أثر المتغير المستقل باختبار t لمعلمة الميل، فإذا كانت Sig. أصغر من أو تساوي 0.05 رُفضت فرضية العدم وكان الأثر دالاً إحصائياً. <span dir="ltr" lang="en">(The slope is tested by a t test; Sig. ≤ 0.05 rejects H0 (b1=0) and indicates a significant effect.)</span> <span class="src">📖 الكتاب ص174</span></div><table class="cmp"><thead><tr><th>المصطلح</th><th>افهمها هيك</th><th>🧠 احفظا هيك</th></tr></thead><tbody><tr><td data-label="المصطلح">H0: b1=0</td><td data-label="افهمها هيك">المستقل لا يؤثر بالتابع</td><td data-label="🧠 احفظا هيك">🧠 احفظا هيك: العدم = ميل صفر</td></tr><tr><td data-label="المصطلح">Coefficients / B</td><td data-label="افهمها هيك">منه منقرأ b0 وb1 ونكتب المعادلة</td><td data-label="🧠 احفظا هيك">🧠 احفظا هيك: المعادلة من Coefficients</td></tr><tr><td data-label="المصطلح">ANOVA / F وSig.</td><td data-label="افهمها هيك">دلالة نموذج الانحدار الكلي وإمكان استخدامه</td><td data-label="🧠 احفظا هيك">🧠 احفظا هيك: ANOVA للنموذج كله</td></tr><tr><td data-label="المصطلح">Beta المعيارية</td><td data-label="افهمها هيك">ميل النموذج بالقيم المعيارية، بلا حد ثابت</td><td data-label="🧠 احفظا هيك">🧠 احفظا هيك: Beta للمقارنة المعيارية</td></tr></tbody></table><div class="example">⚠️ <b>فخ امتحان:</b> ⚠️ فخ: Sig. بسطر Constant مو هي قرار الأثر؛ القرار من Sig. بسطر المتغير المستقل نفسه (الميل).</div>
+<div class="maria"><span class="tag">📊 مع ماريا أبو كرش</span>ماريا نفذت الانحدار بطريقة Enter: جدول ANOVA أعطى F(1,118)=43.73 وSig.=0.000 فالنموذج دال، وCoefficients أعطى Constant=40 والميل للرضا 30 بـSig.=0.000 وBeta=0.52، فنرفض العدم: الرضا يؤثر بالإنفاق دلالياً، والمعادلة الإنفاق=40+30×الرضا.</div>
+</div>
+<div class="block" id="s4">
+<h2><span class="idx">4</span> معامل التحديد R² والمعدل والخطأ المعياري للتقدير <span class="h-en" dir="ltr" lang="en">R Square and Adjusted R Square</span></h2>
+<div class="key-line"><span class="k">📌 الفكرة</span>R² بيجاوب: قديش من تغيرات التابع بيشرحها النموذج؟ وهو مربع r بالانحدار البسيط.</div>
+<p>ليش مهم؟ لأنو مقياس جودة تفسير النموذج بجدول Model Summary. قيمته بين 0 و1 وكل ما قربت من 1 دلّت على جودة النموذج، وبالبسيط r=√R². مشكلته: بيزيد إذا أضفنا أي مستقل ولو بلا أهمية، لهيك بينحسب المعدل Adjusted وقيمته دائماً أقل من غير المعدل. والخطأ المعياري للتقدير بيقيس تشتت القيم المشاهدة عن خط الانحدار، وصغره يعني أخطاء أصغر وتمثيلاً أجود.</p><div class="def-box">📖 <b>التعريف:</b> معامل التحديد R² هو النسبة المئوية لتغيرات المتغير التابع المشروحة بدلالة نموذج الانحدار، وتتراوح قيمته بين 0 و1 واقترابه من 1 يدل على جودة النموذج. <span dir="ltr" lang="en">(R² is the proportion of variation in the dependent variable explained by the regression model; it ranges from 0 to 1 and closer to 1 means a better model.)</span> <span class="src">📖 الكتاب ص180</span></div><table class="cmp"><thead><tr><th>المصطلح</th><th>افهمها هيك</th><th>🧠 احفظا هيك</th></tr></thead><tbody><tr><td data-label="المصطلح">R²</td><td data-label="افهمها هيك">نسبة تباين التابع المفسَّرة بالنموذج</td><td data-label="🧠 احفظا هيك">🧠 احفظا هيك: R² = نسبة الشرح</td></tr><tr><td data-label="المصطلح">Adjusted R²</td><td data-label="افهمها هيك">أقل دائماً، ويعاقب إضافة متغيرات بلا فائدة</td><td data-label="🧠 احفظا هيك">🧠 احفظا هيك: المعدل أصدق بالمتعدد</td></tr><tr><td data-label="المصطلح">الخطأ المعياري للتقدير</td><td data-label="افهمها هيك">تشتت المشاهدات عن خط الانحدار، الصغير أجود</td><td data-label="🧠 احفظا هيك">🧠 احفظا هيك: خطأ صغير = خط أقرب</td></tr></tbody></table><div class="example">⚠️ <b>فخ امتحان:</b> ⚠️ فخ: R²=0.27 ما بتعني إنو العلاقة «27% قوية» ولا إنو r=0.27؛ هي نسبة التباين المفسر، وr جذرها بالبسيط.</div>
+<div class="maria"><span class="tag">📊 مع ماريا أبو كرش</span>عند ماريا R=0.52 وR²=0.270 والمعدل 0.264: الرضا يشرح 27.0% من تغيرات الإنفاق، والباقي 73.0% لعوامل أخرى غير مشمولة بالنموذج أو عشوائية.</div>
+</div>
+<div class="block" id="s5">
+<h2><span class="idx">5</span> الانحدار الخطي المتعدد وشروطه <span class="h-en" dir="ltr" lang="en">Multiple linear regression and conditions</span></h2>
+<div class="key-line"><span class="k">📌 الفكرة</span>المتعدد امتداد للبسيط: أكثر من مستقل واحد وتابع واحد فقط، للتنبؤ بالتابع بدلالة مجموعة مستقلات.</div>
+<p>ليش متعدد؟ لأن الظاهرة غالباً إلها أكتر من مؤثر. المعادلة: Y=b0+b1X1+b2X2+...+bnXn. شروطه نفس البسيط ويضاف: ألا ترتبط المستقلات فيما بينها إلى حد كبير حتى لا تقع مشكلة الارتباط الخطي المتعدد Multicollinearity، التابع متدرج/نسب حصراً (Scale بـSPSS) والمستقلات متدرجة/نسب وقد تكون ترتيبية أو اسمية ذات فئتين، حالات كثيرة (يقبل البعض 10 حالات لكل مستقل ويفضل آخرون 40)، واستقلال البواقي.</p><div class="def-box">📖 <b>التعريف:</b> يستخدم الانحدار الخطي المتعدد للتنبؤ بقيمة المتغير التابع بدلالة مجموعة من المتغيرات المستقلة، بشرط عدم ارتباط المستقلات فيما بينها إلى حد كبير. <span dir="ltr" lang="en">(Multiple linear regression predicts one dependent variable from several independent variables, provided the independents are not highly intercorrelated.)</span> <span class="src">📖 الكتاب ص181</span></div><table class="cmp"><thead><tr><th>المصطلح</th><th>افهمها هيك</th><th>🧠 احفظا هيك</th></tr></thead><tbody><tr><td data-label="المصطلح">بسيط / متعدد</td><td data-label="افهمها هيك">مستقل واحد / أكثر من مستقل، والتابع واحد بالحالتين</td><td data-label="🧠 احفظا هيك">🧠 احفظا هيك: الفرق بعدد المستقلات</td></tr><tr><td data-label="المصطلح">Multicollinearity</td><td data-label="افهمها هيك">ارتباط المستقلات ببعضها بقوة، مشكلة يجب تجنبها</td><td data-label="🧠 احفظا هيك">🧠 احفظا هيك: مستقلات متشابكة = مشكلة</td></tr><tr><td data-label="المصطلح">حجم العينة</td><td data-label="افهمها هيك">10 حالات لكل مستقل مقبولة، و40 هي الأفضل عند البعض</td><td data-label="🧠 احفظا هيك">🧠 احفظا هيك: متعدد بدو حالات كتير</td></tr></tbody></table><div class="example">⚠️ <b>فخ امتحان:</b> ⚠️ فخ: المتعدد ما بيعني أكثر من تابع؛ التابع يبقى واحداً فقط، والزيادة بالمستقلات.</div>
+<div class="maria"><span class="tag">📊 مع ماريا أبو كرش</span>لو أرادت ماريا إضافة العمر إلى جانب الرضا لتفسير الإنفاق عند 120 زبوناً، صار النموذج متعدداً بمستقلين وتابع واحد هو الإنفاق، وعندها 60 حالة لكل مستقل وهو فوق نسبة 40 المفضلة.</div>
+</div>
+<div class="block" id="s6">
+<h2><span class="idx">6</span> قراءة مخرجات المتعدد: Stepwise وTolerance وR² المعدل <span class="h-en" dir="ltr" lang="en">Reading multiple regression output</span></h2>
+<div class="key-line"><span class="k">📌 الفكرة</span>بالمتعدد منختار النموذج الأعلى R² معدلاً، ودخول كل مستقل بمعيارين: معنويته وTolerance.</div>
+<p>ليش المعدل هون؟ لأن R² العادي يفترض أن كل مستقل يساعد بالتفسير ويرتفع بإضافة أي متغير، بينما المعدل يحدد نسبة التباين المفسر بالمستقلات المؤثرة فعلاً ويأخذ بالحسبان عدد المتغيرات والحالات، لهيك هو الأقل والأصدق بالمتعدد، وبالبسيط الفرق بينهما لا يكاد يُذكر. بطريقة Stepwise يدخل الأعلى ارتباطاً أولاً ثم التالي، ومنختار النموذج الأخير الأعلى R² معدلاً. معيارا بقاء المستقل: Sig. بجدول Coefficients أصغر من 0.05، وTolerance أكبر من متمم R² المعدل (1-Adj R²) حتى يكون ارتباطه بالتابع أكبر من ارتباطه بالمستقلات الأخرى. وقيمة Durbin-Watson بين 1 و3 بمثال الكتاب دلّت على استقلال الأخطاء.</p><div class="def-box">📖 <b>التعريف:</b> يُختار نموذج الانحدار المتعدد الأعلى في معامل التحديد المعدل، ويدخل المتغير المستقل إذا كان أثره معنوياً وكانت Tolerance أكبر من متمم معامل التحديد المعدل. <span dir="ltr" lang="en">(In multiple regression the model with the highest Adjusted R² is chosen; a predictor stays if it is significant and its Tolerance exceeds 1 minus Adjusted R².)</span> <span class="src">📖 الكتاب ص186</span></div><table class="cmp"><thead><tr><th>المصطلح</th><th>افهمها هيك</th><th>🧠 احفظا هيك</th></tr></thead><tbody><tr><td data-label="المصطلح">Adj R² بالمتعدد</td><td data-label="افهمها هيك">نسبة الشرح بالمؤثرات فعلاً، وهو معيار اختيار النموذج</td><td data-label="🧠 احفظا هيك">🧠 احفظا هيك: بالمتعدد المعدل هو الحكم</td></tr><tr><td data-label="المصطلح">Tolerance</td><td data-label="افهمها هيك">أكبر من 1-Adj R² يعني ارتباطه بالتابع أكبر</td><td data-label="🧠 احفظا هيك">🧠 احفظا هيك: Tolerance بتقارن بالمتمم</td></tr><tr><td data-label="المصطلح">Stepwise</td><td data-label="افهمها هيك">إدخال تدريجي من الأقوى ارتباطاً مع فحص البقاء</td><td data-label="🧠 احفظا هيك">🧠 احفظا هيك: خطوة خطوة للأقوى</td></tr></tbody></table><div class="example">⚠️ <b>فخ امتحان:</b> ⚠️ فخ: لا تختار نموذج المتعدد بأعلى R² عادي لأنه يرتفع دائماً بإضافة متغيرات؛ الحكم هو R² المعدل.</div>
+<div class="maria"><span class="tag">📊 مع ماريا أبو كرش</span>لو جرّبت ماريا نموذجاً متعدداً للإنفاق بالرضا والعمر بطريقة Stepwise، رح تقارن النماذج بـR² المعدل لا العادي، وتفحص لكل مستقل Sig. وTolerance مقابل متمم R² المعدل قبل إبقائه، بينما معادلتها البسيطة الثابتة تبقى الإنفاق=40+30×الرضا.</div>
+</div>
+
+<div class="block" id="lab"><h2><span class="idx">🧪</span> 🧪 مختبر ماريا: خط الانحدار بإيدك</h2><div id="activity-lab"></div></div>
+<div class="block" id="g-match"><h2><span class="idx">🔗</span> لعبة الوصل — وصّل السيناريو بالمفهوم</h2><p class="g-hint">عالموبايل: اضغط السيناريو أول، بعدين اضغط المفهوم الصح إلو.</p><div id="game-match"></div></div>
+<div class="block" id="mega"><h2><span class="idx">🧩</span> 🧩 ماريا تتنبأ بالإنفاق من الرضا</h2><ol><li>حددت المستقل X=الرضا والتابع Y=الإنفاق الشهري عند 120 زبوناً</li><li>تحققت من الخطية والتوزيع الطبيعي كما في فصل الارتباط</li><li>نفذت Analyze ← Regression ← Linear بطريقة Enter</li><li>قرأت ANOVA: ‏F(1,118)=43.73 وSig.=0.000 فالنموذج الكلي دال</li><li>قرأت Coefficients: الثابت 40 والميل 30 بـSig.=0.000 فالأثر دال</li><li>كتبت المعادلة: الإنفاق=40+30×الرضا</li><li>تنبأت لرضا=4: الإنفاق المتوقع 160، وR²=0.270 يعني الرضا يشرح 27% من تغيرات الإنفاق</li></ol></div>
+<div class="block" id="flash"><h2><span class="idx">🗂️</span> بطاقات فلاش — اضغط على البطاقة لتقلبها</h2><div id="activity-flash"></div></div>
+<div class="next-actions">
+<a href="chapter-6-practice.html" class="btn btn-teal">تدرّب على أسئلة الفصل (30 سؤال)</a>
+<a href="chapter-6-exam.html" class="btn btn-primary">امتحان الفصل</a>
+<a href="../index.html" class="btn btn-ghost">رجوع لخارطة المقرر</a>
+</div>
+</div>
+<div class="wrap" style="margin-bottom:28px"><div id="comments"></div></div>
+<div class="sc-mark" style="text-align:center;color:#8a94a6;font-size:.85rem;margin:2rem auto 0;padding-top:1rem;border-top:1px dashed #d5dbe5;max-width:920px">📚 Support Channel — منصة مراجعة مقررات BSCM</div>
+<footer class="site-footer">
+  <img src="../../../assets/img/support-channel-logo.png" alt="Support Channel" class="footer-logo">
+  <div class="footer-brand">Support Channel</div>
+  <div class="footer-links">
+    <a href="https://t.me/karkinlysupportchannel" target="_blank" rel="noopener">📢 قناة التلغرام</a>
+    <a href="https://t.me/karkinlySupportGroup" target="_blank" rel="noopener">💬 غروب النقاش</a>
+    <a href="https://t.me/SVU_BSCM_BOT" target="_blank" rel="noopener">🎥 بوت المحاضرات المسجلة</a>
+  </div>
+  <div class="prepared-by">Prepared by: Bashar Karkinly</div>
+  <div class="copyright">كلن ع تلغرام 🔵 · جميع الحقوق محفوظة لقناة Support Channel</div>
+</footer><script src="../../../assets/config.js"></script>
+<script src="../../../assets/auth.js"></script>
+<script src="../../../assets/shell.js?v=20261219pop"></script>
+<script>SCShell.init();</script>
+<script src="../../../assets/comments.js"></script>
+<script>SCComments.mount(document.getElementById("comments"),{course_id:"BQM604",chapter_id:"6",lazy:true});</script>
+<script>window.SITE_PREFIX = "../";</script>
+<script src="../assets/app.js?v=20261219bqm604"></script>
+<script src="../assets/data/course-manifest.js?v=20261219bqm604"></script>
+<script src="../assets/data/glossary.js?v=20261219bqm604"></script>
+<script src="../assets/extras.js?v=20261219bqm604"></script>
+<script src="../assets/data/ch6-flashcards.js?v=20261219bqm604"></script>
+<script>
+renderRegLab("activity-lab");
+renderMatchGame("game-match", [{"left": "الإنفاق=40+30×الرضا", "right": "معادلة انحدار بسيط"}, {"left": "R²=0.270", "right": "الرضا يشرح 27% من تغيرات الإنفاق"}, {"left": "Sig. الميل=0.000", "right": "أثر الرضا دال إحصائياً"}, {"left": "رضا وعمر مستقلان والإنفاق تابع", "right": "انحدار متعدد"}, {"left": "مستقلات مرتبطة ببعضها بقوة", "right": "Multicollinearity"}, {"left": "إدخال كل المستقلات دفعة واحدة", "right": "Enter"}], {right:"المفهوم", left:"السيناريو", intro:"كل سيناريو إلو مفهوم واحد صح."});
+renderFlashcards("activity-flash", CH6_FLASHCARDS);
+</script>
+</body>
+</html>

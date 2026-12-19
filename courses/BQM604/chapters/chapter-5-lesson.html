@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>الفصل 5: تحليل الارتباط الخطي | BQM604</title>
+<meta name="description" content="شرح مبسّط برواق، مختبرات تفاعلية وتدريب وامتحانات لمقرر BQM604 تحليل البيانات — مجاناً على Support Channel.">
+<meta property="og:type" content="website"><meta property="og:site_name" content="Support Channel">
+<meta property="og:title" content="الفصل 5: تحليل الارتباط الخطي | BQM604">
+<meta property="og:description" content="تحليل البيانات بـSPSS بكلمات بسيطة مع ماريا أبو كرش، وكل سؤال مربوط بفقرة الدرس وصفحة الكتاب.">
+<meta property="og:url" content="https://basharkarkinly.github.io/BSCM_Hub/courses/BQM604/">
+<meta property="og:image" content="https://basharkarkinly.github.io/BSCM_Hub/assets/img/og-cover.jpg?v=2">
+<meta property="og:locale" content="ar_AR">
+<link rel="icon" type="image/png" sizes="192x192" href="../../../assets/img/favicon.png">
+<style>.guard{visibility:hidden}</style>
+<link rel="stylesheet" href="../assets/style.css?v=20261219bqm604">
+<link rel="stylesheet" href="../assets/extras.css?v=20261219bqm604">
+</head>
+<body class="guard">
+<div class="topbar">
+  <div class="brand"><a href="../../../index.html" title="الصفحة الرئيسية" style="display:flex;"><img src="../../../assets/img/support-channel-logo.png" alt="Support Channel" class="brand-logo"></a><a href="../index.html" style="text-decoration:none;">BQM604 — تحليل البيانات</a></div>
+  <nav><a href="../index.html">خارطة المقرر</a></nav>
+</div>
+
+<div class="lesson-header"><div class="wrap">
+<div class="eyebrow">الفصل 5</div>
+<h1>تحليل الارتباط الخطي</h1>
+<div class="en-title" lang="en" style="opacity:.8;font-weight:700;margin-top:-4px;">Linear Correlation Analysis</div>
+<p>ماريا عندها استبيان رضا زبائن: 120 زبوناً من 3 فروع، ومتغيراتها الجنس (ذكر=1، أنثى=2)، العمر، الفرع (1/2/3)، الرضا بمقياس 5 درجات، الإنفاق الشهري، والتوصية (نعم=1، لا=2). سؤالها بهالفصل: هل الرضا والإنفاق ماشيين مع بعض؟ وبأي اتجاه وقوة؟ الجواب الثابت عندها: r=0.52 وSig.=0.000، يعني علاقة طردية متوسطة دالة إحصائياً. منتعلم كيف وصلت لهالجواب خطوة خطوة، ومتى منستخدم Pearson ومتى Spearman.</p>
+</div></div>
+<div class="wrap content">
+<div class="chapter-intro-box">
+<h4>🔑 كلمات مفتاحية</h4><div><span class="keyword-chip">الارتباط الخطي Linear correlation</span><span class="keyword-chip">ارتباط بيرسون Pearson</span><span class="keyword-chip">ارتباط سبيرمان Spearman</span><span class="keyword-chip">التوزيع الطبيعي Normal distribution</span><span class="keyword-chip">العلاقة الخطية Linear relationship</span><span class="keyword-chip">متغير كمي Quantitative variable</span><span class="keyword-chip">متغير ترتيبي Ordinal variable</span><span class="keyword-chip">علاقة طردية Positive relation</span><span class="keyword-chip">علاقة عكسية Negative relation</span></div>
+<h4 style="margin-top:14px;">🎯 بعد هالفصل لازم تقدر:</h4><ul><li>أشرح شروط اختبار ارتباط بيرسون وأتحقق منها قبل التنفيذ</li><li>أنفّذ تحليل الارتباط الخطي في SPSS وأفسّر r وSig. معاً</li><li>أقارن بين ارتباط بيرسون وارتباط سبيرمان وأختار المناسب لنوع البيانات</li><li>أفسّر اختبار التوزيع الطبيعي واختبار العلاقة الخطية ونتائجهما</li></ul>
+</div>
+<div class="block" id="top-ideas"><h2><span class="idx">🎯</span> أهم أفكار الفصل للامتحان</h2>
+<table class="cmp"><tr><th>قديش بتجي</th><th>الفكرة</th></tr><tr><td data-label="قديش بتجي">★★★</td><td data-label="الفكرة"><a href="#s3">إشارة r للاتجاه وقيمتها المطلقة للقوة: r=-0.78 قوية عكسية، مو ضعيفة لأنها سالبة</a></td></tr><tr><td data-label="قديش بتجي">★★★</td><td data-label="الفكرة"><a href="#s3">وجود العلاقة بيتحسم بـSig. لا بقيمة r وحدها: Sig.≤0.05 نرفض العدم</a></td></tr><tr><td data-label="قديش بتجي">★★★</td><td data-label="الفكرة"><a href="#s2">Pearson لمتغيرين كميين مع توزيع طبيعي وعلاقة خطية؛ Spearman للترتيبي أو عند اختلال شرط</a></td></tr><tr><td data-label="قديش بتجي">★★</td><td data-label="الفكرة"><a href="#s3">جدول قوة العلاقة: 0.41–0.60 متوسطة، 0.61–0.80 قوية، 0.81–1 قوية جداً (بالقيمة المطلقة)</a></td></tr><tr><td data-label="قديش بتجي">★★</td><td data-label="الفكرة"><a href="#s4">باختبار التوزيع الطبيعي وDeviation from Linearity القرار معكوس: Sig. أكبر من 0.05 هو المطلوب</a></td></tr><tr><td data-label="قديش بتجي">★</td><td data-label="الفكرة"><a href="#s1">r قريبة من الصفر تعني لا علاقة خطية، وقد توجد علاقة غير خطية منحنية</a></td></tr>
+<tr><td data-label="قديش بتجي">🧩</td><td data-label="الفكرة"><a href="#mega">المثال الشامل بنهاية الفصل</a></td></tr></table></div>
+<div class="maria"><span class="tag">📊 مع «ماريا أبو كرش» — مثالنا بكل المادة</span>
+<p style="margin:0">ماريا باحثة عم تعمل استبيان رضا زبائن على عيّنة 120 زبوناً من 3 فروع، وبتحلّل النتائج بـSPSS فصل فصل. بكل فقرة رح نشوف شو يعني هالفكرة عندها، برواق وبكلمات بسيطة.</p></div>
+<div class="block" id="s1">
+<h2><span class="idx">1</span> العلاقة بين متغيرين: أربعة أبعاد <span class="h-en" dir="ltr" lang="en">Correlation between two variables</span></h2>
+<div class="key-line"><span class="k">📌 الفكرة</span>قبل ما نحسب أي رقم، لازم نوصف العلاقة من أربع جهات: موجودة؟ اتجاهها؟ قوتها؟ ونوعها خطي ولا منحني؟</div>
+<p>ليش؟ لأن رقم واحد متل r ما بيجاوب عن كل شي لحالو. الوجود بيتحدد بالدلالة Sig.، والاتجاه بالإشارة، والقوة بالقرب من ±1، والنوع من شكل الانتشار Scatter. العلاقة الخطية يعني قوتها واتجاهها ثابتين تقريباً مع تغيّر القيم وبيمثلها خط مستقيم؛ أما المنحنية فبيتغير اتجاهها أو قوتها، متل ما يزيد Y مع X وبعد نقطة يبلش ينقص.</p><div class="def-box">📖 <b>التعريف:</b> توصف العلاقة بين متغيرين من حيث إمكانية وجودها واتجاهها (طردية أو عكسية) وقوتها ونوعها (خطية أو غير خطية). <span dir="ltr" lang="en">(A relationship between two variables is described by its existence, direction, strength and type (linear or curvilinear).)</span> <span class="src">📖 الكتاب ص126</span></div><table class="cmp"><thead><tr><th>المصطلح</th><th>افهمها هيك</th><th>🧠 احفظا هيك</th></tr></thead><tbody><tr><td data-label="المصطلح">وجود العلاقة</td><td data-label="افهمها هيك">Sig. أصغر من α يعني العلاقة موجودة إحصائياً</td><td data-label="🧠 احفظا هيك">🧠 احفظا هيك: الوجود = Sig.</td></tr><tr><td data-label="المصطلح">الاتجاه</td><td data-label="افهمها هيك">إشارة موجبة: بيزيدوا سوا؛ سالبة: واحد بيزيد والتاني بينقص</td><td data-label="🧠 احفظا هيك">🧠 احفظا هيك: الإشارة = الاتجاه</td></tr><tr><td data-label="المصطلح">القوة</td><td data-label="افهمها هيك">كل ما قربت القيمة من 1 أو -1 كانت أقوى</td><td data-label="🧠 احفظا هيك">🧠 احفظا هيك: القرب من ±1 = القوة</td></tr><tr><td data-label="المصطلح">النوع</td><td data-label="افهمها هيك">نقاط الانتشار حوالين خط مستقيم = خطية؛ حوالين منحنى = غير خطية</td><td data-label="🧠 احفظا هيك">🧠 احفظا هيك: الشكل بيحكي النوع</td></tr></tbody></table><div class="example">⚠️ <b>فخ امتحان:</b> ⚠️ فخ: r قريبة من الصفر ما بتعني «ما في علاقة أبداً»، بتعني ما في علاقة خطية؛ ممكن تكون العلاقة منحنية قوية وبيرسون ما بيلقطها.</div>
+<div class="maria"><span class="tag">📊 مع ماريا أبو كرش</span>ماريا رسمت انتشار الرضا (X) مقابل الإنفاق الشهري (Y) لـ120 زبوناً: النقاط طالعة لفوق عاليمين حوالين خط مستقيم تقريباً، فالعلاقة خطية طردية قبل ما تحسب أي معامل.</div>
+</div>
+<div class="block" id="s2">
+<h2><span class="idx">2</span> معاملات الارتباط: Pearson وSpearman وKendall <span class="h-en" dir="ltr" lang="en">Linear correlation coefficients</span></h2>
+<div class="key-line"><span class="k">📌 الفكرة</span>تحليل الارتباط الثنائي Bivariate بـSPSS فيه ثلاث معاملات، والاختيار حسب نوع المتغيرين وشروطهما.</div>
+<p>ليش أكتر من معامل؟ لأن نوع البيانات بيفرض الأداة. Pearson لمتغيرين كميين (متدرج Interval أو نسب Ratio) وبيقيس درجة العلاقة الخطية واتجاهها. Spearman لمتغيرين ترتيبيين Ordinal، أو كميين ما حققوا شرط الخطية أو التوزيع الطبيعي. Kendall Tau-B كمان للترتيبي ونتائجه غالباً قريبة من Spearman، والفصل بيركز على Pearson.</p><div class="def-box">📖 <b>التعريف:</b> معامل بيرسون يقيس درجة العلاقة الخطية واتجاهها بين متغيرين كميين، ومعامل سبيرمان يقيس درجة الارتباط بين متغيرين ترتيبيين أو كميين لم يحققا شروط بيرسون. <span dir="ltr" lang="en">(Pearson measures the degree and direction of the linear relationship between two quantitative variables; Spearman measures association between two ordinal variables, or quantitative variables violating Pearson conditions.)</span> <span class="src">📖 الكتاب ص129</span></div><table class="cmp"><thead><tr><th>المصطلح</th><th>افهمها هيك</th><th>🧠 احفظا هيك</th></tr></thead><tbody><tr><td data-label="المصطلح">Pearson</td><td data-label="افهمها هيك">كمي + كمي، وبدو شروط (طبيعي وخطي)</td><td data-label="🧠 احفظا هيك">🧠 احفظا هيك: بيرسون = كمي بشروط</td></tr><tr><td data-label="المصطلح">Spearman</td><td data-label="افهمها هيك">ترتيبي + ترتيبي، أو كمي اختلّ شرطه</td><td data-label="🧠 احفظا هيك">🧠 احفظا هيك: سبيرمان = البديل الآمن</td></tr><tr><td data-label="المصطلح">Kendall Tau-B</td><td data-label="افهمها هيك">ترتيبي + ترتيبي، نتيجته قريبة من سبيرمان</td><td data-label="🧠 احفظا هيك">🧠 احفظا هيك: كندال = ابن عم سبيرمان</td></tr></tbody></table><div class="example">⚠️ <b>فخ امتحان:</b> ⚠️ فخ: الجنس (1/2) والفرع (1/2/3) عند ماريا أرقام ترميز اسمية، مو متغيرات كمية؛ ما بينحسب لها Pearson لمجرد إنها مكتوبة بأرقام.</div>
+<div class="maria"><span class="tag">📊 مع ماريا أبو كرش</span>رضا ماريا مقياس 5 درجات والإنفاق الشهري كمي؛ إذا تحققت الشروط بتستخدم Pearson، أما لو قارنت متغيرين ترتيبيين فبتروح لـSpearman.</div>
+</div>
+<div class="block" id="s3">
+<h2><span class="idx">3</span> شروط Pearson وصيغته وقراءة r <span class="h-en" dir="ltr" lang="en">Pearson conditions, formula and interpretation</span></h2>
+<div class="key-line"><span class="k">📌 الفكرة</span>بيرسون ما بينحسب فوراً: كميين، قيمة لكل مفردة بالمتغيرين، علاقة خطية، وتوزيع طبيعي للمتغيرين.</div>
+<p>ليش الشروط؟ لأن المعامل مصمم لعلاقة خطية بين كميين موزعين طبيعياً؛ إذا اختل شرط، الرقم بيضلّل. الصيغة: r = Σ(Xi-X̄)(Yi-Ȳ) ÷ √[Σ(Xi-X̄)² × Σ(Yi-Ȳ)²]. وقيمته بين -1 و+1: الإشارة للاتجاه والقيمة للقوة. جدول الكتاب (Hair et al.): 0.01–0.20 ضعيفة جداً، 0.21–0.40 ضعيفة، 0.41–0.60 متوسطة، 0.61–0.80 قوية، 0.81–1.00 قوية جداً، وكلها بالقيمة المطلقة. وفرضية العدم H0: لا يوجد ارتباط (ρ=0)، ونرفضها إذا Sig.≤0.05.</p><div class="def-box">📖 <b>التعريف:</b> يتراوح معامل ارتباط بيرسون r بين -1 و+1، وتشير قيمته إلى قوة العلاقة الخطية وإشارته إلى اتجاهها، ويُحسم وجود الارتباط بدلالته الإحصائية Sig. <span dir="ltr" lang="en">(Pearson's r ranges from -1 to +1; its magnitude indicates strength, its sign indicates direction, and Sig. decides whether the correlation exists.)</span> <span class="src">📖 الكتاب ص130</span></div><table class="cmp"><thead><tr><th>المصطلح</th><th>افهمها هيك</th><th>🧠 احفظا هيك</th></tr></thead><tbody><tr><td data-label="المصطلح">r=+1 / r=-1</td><td data-label="افهمها هيك">علاقة خطية تامة طردية / عكسية</td><td data-label="🧠 احفظا هيك">🧠 احفظا هيك: ±1 = تامة</td></tr><tr><td data-label="المصطلح">r=0</td><td data-label="افهمها هيك">لا علاقة خطية (وقد توجد منحنية)</td><td data-label="🧠 احفظا هيك">🧠 احفظا هيك: صفر = لا خطية</td></tr><tr><td data-label="المصطلح">H0: ρ=0</td><td data-label="افهمها هيك">لا يوجد ارتباط بين المتغيرين بالمجتمع</td><td data-label="🧠 احفظا هيك">🧠 احفظا هيك: العدم = صفر ارتباط</td></tr><tr><td data-label="المصطلح">Sig.≤0.05</td><td data-label="افهمها هيك">نرفض العدم: الارتباط دال إحصائياً</td><td data-label="🧠 احفظا هيك">🧠 احفظا هيك: Sig. صغيرة = علاقة موجودة</td></tr></tbody></table><div class="example">⚠️ <b>فخ امتحان:</b> ⚠️ فخ مزدوج: أولاً الإشارة مو قوة، فـ-0.78 أقوى من +0.30. ثانياً معيار وجود الارتباط هو Sig.، فقد تكون r صغيرة ودالة بعينة كبيرة، أو أكبر وغير دالة بعينة صغيرة.</div>
+<div class="maria"><span class="tag">📊 مع ماريا أبو كرش</span>عند ماريا r=0.52 بين الرضا والإنفاق: الإشارة موجبة فالعلاقة طردية، والقيمة 0.52 ضمن 0.41–0.60 فهي متوسطة، وSig.=0.000 أصغر من 0.05 فهي دالة. وبالمقابل العمر والرضا r=-0.12 وSig.=0.19: ضعيفة جداً عكسية الاتجاه لكن غير دالة، فلا نقول بوجود ارتباط.</div>
+</div>
+<div class="block" id="s4">
+<h2><span class="idx">4</span> التحقق من التوزيع الطبيعي <span class="h-en" dir="ltr" lang="en">Checking normal distribution</span></h2>
+<div class="key-line"><span class="k">📌 الفكرة</span>قبل Pearson منتأكد إنو كل متغير موزع طبيعياً، باختبار Kolmogorov-Smirnov إحصائياً أو بالرسم بيانياً.</div>
+<p>ليش؟ لأنو شرط أساسي لبيرسون. الفرضيات هون معكوسة عن المعتاد: H0: المتغير يتبع التوزيع الطبيعي، H1: لا يتبعه. فإذا Sig.≤0.05 نرفض العدم والتوزيع غير طبيعي، وإذا Sig. أكبر من 0.05 لا نرفض العدم والتوزيع طبيعي. المسار: Analyze ← Nonparametric Tests ← 1-Sample K-S، ومنقرأ Asymp. Sig. (2-tailed). والكتاب بينبّه: الاعتماد على اختبار K-S أدق من مطابقة الشكل للجرس بالعين.</p><div class="def-box">📖 <b>التعريف:</b> في اختبار التوزيع الطبيعي تنص فرضية العدم على أن المتغير يتبع التوزيع الطبيعي، فإذا كانت Sig. أكبر من 0.05 لم نرفضها واعتُبر التوزيع طبيعياً. <span dir="ltr" lang="en">(In the normality test H0 states the variable is normally distributed; Sig. &gt; 0.05 means we do not reject H0.)</span> <span class="src">📖 الكتاب ص137</span></div><table class="cmp"><thead><tr><th>المصطلح</th><th>افهمها هيك</th><th>🧠 احفظا هيك</th></tr></thead><tbody><tr><td data-label="المصطلح">H0 طبيعي</td><td data-label="افهمها هيك">العدم هون هو الشي اللي بدنا ياه يضل</td><td data-label="🧠 احفظا هيك">🧠 احفظا هيك: هون منتمنى ما نرفض</td></tr><tr><td data-label="المصطلح">Sig.&gt;0.05</td><td data-label="افهمها هيك">توزيع طبيعي، كمّل Pearson</td><td data-label="🧠 احفظا هيك">🧠 احفظا هيك: كبيرة = طبيعي</td></tr><tr><td data-label="المصطلح">Sig.≤0.05</td><td data-label="افهمها هيك">غير طبيعي، فكّر بـSpearman</td><td data-label="🧠 احفظا هيك">🧠 احفظا هيك: صغيرة = مو طبيعي</td></tr></tbody></table><div class="example">⚠️ <b>فخ امتحان:</b> ⚠️ فخ: قرار التوزيع الطبيعي معكوس عن قرار الارتباط؛ Sig. الكبيرة هون خبر منيح، بينما بالارتباط Sig. الصغيرة هي الخبر المنيح.</div>
+<div class="maria"><span class="tag">📊 مع ماريا أبو كرش</span>ماريا اختبرت الرضا والإنفاق: Asymp. Sig. للرضا 0.072 وللإنفاق 0.064، تنيناتن أكبر من 0.05، فلا ترفض العدم والمتغيران موزعان طبيعياً.</div>
+</div>
+<div class="block" id="s5">
+<h2><span class="idx">5</span> التحقق من العلاقة الخطية وتنفيذ Pearson بـSPSS <span class="h-en" dir="ltr" lang="en">Linearity check and Pearson in SPSS</span></h2>
+<div class="key-line"><span class="k">📌 الفكرة</span>الشرط التاني خطية العلاقة: إحصائياً بـDeviation from Linearity أو بيانياً بمنحنى الانتشار، وبعدها التنفيذ.</div>
+<p>ليش؟ لأن بيرسون بيقيس الخطية بس. إحصائياً: Analyze ← Compare Means ← Means مع خيار Test for Linearity، ومنقرأ سطر Deviation from Linearity: H0 العلاقة خطية، فإذا Sig. أكبر من 0.05 لا نرفضها والعلاقة خطية، وإذا ≤0.05 فهي غير خطية. بيانياً منحنى الانتشار Scatter Plot والنقاط حوالين خط مستقيم. التنفيذ: Analyze ← Correlate ← Bivariate ونؤشر Pearson. بالمصفوفة القطر دائماً 1 (ارتباط المتغير بذاته) والقيم فوق القطر مرآة للي تحته.</p><div class="def-box">📖 <b>التعريف:</b> تُعد العلاقة خطية إذا كانت Sig. في سطر Deviation from Linearity أكبر من 0.05، ويُنفذ ارتباط بيرسون من Analyze ثم Correlate ثم Bivariate. <span dir="ltr" lang="en">(The relationship is linear when Sig. for Deviation from Linearity exceeds 0.05; Pearson is run via Analyze &gt; Correlate &gt; Bivariate.)</span> <span class="src">📖 الكتاب ص146</span></div><table class="cmp"><thead><tr><th>المصطلح</th><th>افهمها هيك</th><th>🧠 احفظا هيك</th></tr></thead><tbody><tr><td data-label="المصطلح">Deviation Sig.&gt;0.05</td><td data-label="افهمها هيك">الانحراف عن الخطية غير دال: العلاقة خطية</td><td data-label="🧠 احفظا هيك">🧠 احفظا هيك: كبيرة = خطية</td></tr><tr><td data-label="المصطلح">قطر المصفوفة</td><td data-label="افهمها هيك">دائماً 1، ارتباط المتغير بنفسه</td><td data-label="🧠 احفظا هيك">🧠 احفظا هيك: القطر واحد دائماً</td></tr><tr><td data-label="المصطلح">N بالمصفوفة</td><td data-label="افهمها هيك">عدد الحالات الداخلة بالحساب</td><td data-label="🧠 احفظا هيك">🧠 احفظا هيك: N = حجم العينة</td></tr></tbody></table><div class="example">⚠️ <b>فخ امتحان:</b> ⚠️ فخ: سطر Linearity نفسه Sig. صغيرة عنده متوقعة، القرار بينقرأ من سطر Deviation from Linearity تحديداً، لا من أي سطر تاني بالجدول.</div>
+<div class="maria"><span class="tag">📊 مع ماريا أبو كرش</span>عند ماريا Sig. لسطر Deviation from Linearity هي 0.214 أكبر من 0.05 فالعلاقة خطية، ونفذت Pearson فطلعت المصفوفة: r=0.52 وSig. (2-tailed)=0.000 وN=120، أي ارتباط طردي متوسط دال بين الرضا والإنفاق.</div>
+</div>
+<div class="block" id="s6">
+<h2><span class="idx">6</span> ارتباط Spearman: البديل عند اختلال الشروط <span class="h-en" dir="ltr" lang="en">Spearman correlation</span></h2>
+<div class="key-line"><span class="k">📌 الفكرة</span>سبيرمان هو البديل عن بيرسون عند عدم تحقق شرط أو أكثر، أو عندما تكون المتغيرات ترتيبية.</div>
+<p>ليش بديل؟ لأنو ما بيطلب توزيعاً طبيعياً ولا علاقة خطية بنفس صرامة بيرسون، وبيشتغل على الترتيب. التنفيذ بنفس نافذة Bivariate: منلغي تأشير Pearson ومنؤشر Spearman. والقراءة بنفس المنطق: الإشارة للاتجاه، القيمة للقوة، وSig.≤0.05 للدلالة. مثال الكتاب: المستوى التعليمي والدخل (ترتيبيان) طلع معامل سبيرمان 0.565 طردياً ودالاً عند 1%.</p><div class="def-box">📖 <b>التعريف:</b> يُستخدم ارتباط سبيرمان بديلاً عن بيرسون عند عدم تحقق شروطه أو عندما تكون المتغيرات ترتيبية، ويُفسَّر من حيث الاتجاه والقوة والدلالة كتفسير بيرسون. <span dir="ltr" lang="en">(Spearman replaces Pearson when its conditions fail or variables are ordinal, and is interpreted by sign, magnitude and Sig.)</span> <span class="src">📖 الكتاب ص158</span></div><table class="cmp"><thead><tr><th>المصطلح</th><th>افهمها هيك</th><th>🧠 احفظا هيك</th></tr></thead><tbody><tr><td data-label="المصطلح">متى سبيرمان؟</td><td data-label="افهمها هيك">ترتيبي، أو كمي غير طبيعي/غير خطي</td><td data-label="🧠 احفظا هيك">🧠 احفظا هيك: اختلّ شرط؟ سبيرمان</td></tr><tr><td data-label="المصطلح">التنفيذ</td><td data-label="افهمها هيك">Bivariate وإلغاء Pearson وتأشير Spearman</td><td data-label="🧠 احفظا هيك">🧠 احفظا هيك: نفس النافذة، تأشيرة مختلفة</td></tr><tr><td data-label="المصطلح">القراءة</td><td data-label="افهمها هيك">إشارة وقوة وSig. متل بيرسون</td><td data-label="🧠 احفظا هيك">🧠 احفظا هيك: نفس القراءة، أداة مختلفة</td></tr></tbody></table><div class="example">⚠️ <b>فخ امتحان:</b> ⚠️ فخ: سبيرمان مو «بيرسون أضعف» ولا بينحسب للاسمية غير القابلة للترتيب متل الفرع؛ هو للترتيبي أو الكمي المختلّ الشروط.</div>
+<div class="maria"><span class="tag">📊 مع ماريا أبو كرش</span>لو طلع إنفاق زبائن ماريا غير موزع طبيعياً (Sig.≤0.05 باختبار K-S) كانت رح تترك Pearson وتستخدم Spearman بين الرضا والإنفاق، وتقرأ الإشارة والقوة وSig. بنفس الطريقة.</div>
+</div>
+
+<div class="block" id="lab"><h2><span class="idx">🧪</span> 🧪 مختبر ماريا: اسحب النقاط وشوف r</h2><div id="activity-lab"></div></div>
+<div class="block" id="g-match"><h2><span class="idx">🔗</span> لعبة الوصل — وصّل السيناريو بالمفهوم</h2><p class="g-hint">عالموبايل: اضغط السيناريو أول، بعدين اضغط المفهوم الصح إلو.</p><div id="game-match"></div></div>
+<div class="block" id="mega"><h2><span class="idx">🧩</span> 🧩 ماريا من السؤال إلى القرار: هل الرضا مرتبط بالإنفاق؟</h2><ol><li>حددت المتغيرين: الرضا (مقياس 5) والإنفاق الشهري عند 120 زبوناً من 3 فروع</li><li>رسمت منحنى الانتشار: النقاط حوالين خط صاعد، فالعلاقة خطية طردية ظاهرياً</li><li>اختبرت التوزيع الطبيعي بـK-S: الرضا Sig.=0.072 والإنفاق 0.064، أكبر من 0.05 فالتوزيع طبيعي</li><li>اختبرت الخطية: Deviation from Linearity Sig.=0.214 أكبر من 0.05 فالعلاقة خطية</li><li>نفذت Pearson من Analyze ← Correlate ← Bivariate</li><li>قرأت المصفوفة: r=0.52 وSig.=0.000 وN=120</li><li>القرار: نرفض H0، يوجد ارتباط طردي متوسط دال إحصائياً بين الرضا والإنفاق</li></ol></div>
+<div class="block" id="flash"><h2><span class="idx">🗂️</span> بطاقات فلاش — اضغط على البطاقة لتقلبها</h2><div id="activity-flash"></div></div>
+<div class="next-actions">
+<a href="chapter-5-practice.html" class="btn btn-teal">تدرّب على أسئلة الفصل (30 سؤال)</a>
+<a href="chapter-5-exam.html" class="btn btn-primary">امتحان الفصل</a>
+<a href="../index.html" class="btn btn-ghost">رجوع لخارطة المقرر</a>
+</div>
+</div>
+<div class="wrap" style="margin-bottom:28px"><div id="comments"></div></div>
+<div class="sc-mark" style="text-align:center;color:#8a94a6;font-size:.85rem;margin:2rem auto 0;padding-top:1rem;border-top:1px dashed #d5dbe5;max-width:920px">📚 Support Channel — منصة مراجعة مقررات BSCM</div>
+<footer class="site-footer">
+  <img src="../../../assets/img/support-channel-logo.png" alt="Support Channel" class="footer-logo">
+  <div class="footer-brand">Support Channel</div>
+  <div class="footer-links">
+    <a href="https://t.me/karkinlysupportchannel" target="_blank" rel="noopener">📢 قناة التلغرام</a>
+    <a href="https://t.me/karkinlySupportGroup" target="_blank" rel="noopener">💬 غروب النقاش</a>
+    <a href="https://t.me/SVU_BSCM_BOT" target="_blank" rel="noopener">🎥 بوت المحاضرات المسجلة</a>
+  </div>
+  <div class="prepared-by">Prepared by: Bashar Karkinly</div>
+  <div class="copyright">كلن ع تلغرام 🔵 · جميع الحقوق محفوظة لقناة Support Channel</div>
+</footer><script src="../../../assets/config.js"></script>
+<script src="../../../assets/auth.js"></script>
+<script src="../../../assets/shell.js?v=20261219pop"></script>
+<script>SCShell.init();</script>
+<script src="../../../assets/comments.js"></script>
+<script>SCComments.mount(document.getElementById("comments"),{course_id:"BQM604",chapter_id:"5",lazy:true});</script>
+<script>window.SITE_PREFIX = "../";</script>
+<script src="../assets/app.js?v=20261219bqm604"></script>
+<script src="../assets/data/course-manifest.js?v=20261219bqm604"></script>
+<script src="../assets/data/glossary.js?v=20261219bqm604"></script>
+<script src="../assets/extras.js?v=20261219bqm604"></script>
+<script src="../assets/data/ch5-flashcards.js?v=20261219bqm604"></script>
+<script>
+renderScatterLab("activity-lab");
+renderMatchGame("game-match", [{"left": "رضا وإنفاق كميان، طبيعيان، وعلاقتهما خطية", "right": "Pearson"}, {"left": "مستوى تعليمي ومستوى دخل ترتيبيان", "right": "Spearman"}, {"left": "r=-0.78 وSig.=0.001", "right": "علاقة قوية عكسية دالة"}, {"left": "Asymp. Sig.=0.072 باختبار K-S", "right": "التوزيع طبيعي"}, {"left": "Deviation from Linearity Sig.=0.214", "right": "العلاقة خطية"}, {"left": "r=0.09 وSig.=0.32", "right": "لا ارتباط دال"}], {right:"المفهوم", left:"السيناريو", intro:"كل سيناريو إلو مفهوم واحد صح."});
+renderFlashcards("activity-flash", CH5_FLASHCARDS);
+</script>
+</body>
+</html>

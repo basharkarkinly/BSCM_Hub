@@ -24,6 +24,9 @@ jobs:
       - name: 🔗 الروابط المحلية (كل الصفحات)
         run: node tools/check-links.js
 
+      - name: 🔍 فهرس البحث محدّث
+        run: node tools/build-search-index.js --check
+
       - name: 📄 أغلاط HTML (كل الصفحات)
         run: npx --yes html-validate@9 "**/*.html"
 

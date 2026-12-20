@@ -9,7 +9,9 @@
  *   <script>SCShell.init();</script>
  *
  * - بيحمي الصفحة (نفس requireLogin) وبيبني على يسار الشريط العلوي (.topbar):
- *   🏠 رجوع لكل المقررات · 🔔 الإشعارات · 🚪 خروج.
+ *   🏠 رجوع لكل المقررات · 🔍 بحث المنصة الكامل · 🔔 الإشعارات · 🚪 خروج.
+ * - البحث (search.js + فهرس بنص الملخصات كاملاً) بيتحمّل عند أول كبسة بحث بس.
+ * - نسخة البحث: shell.js?v=20261220search (الزر بينحقن من هالملف المشترك، بلا تعديل صفحات الملخصات)
  * - بيحمّل support.js: زر «الدعم» العائم تحت عالشمال (بوت الدعم على تلغرام).
  * - بيحمّل share.js: المشاركة بكود الدعوة (زر بالمادة، وبطاقة بعد النجاح بالامتحان أو الرأي).
  * - بيحمّل celebrate.js إذا في SC_CONFIG.CELEBRATION: ألعاب نارية وشريط احتفال.
@@ -192,6 +194,7 @@
 
     c.innerHTML =
       (onHub ? "" : '<a class="scs-ico" id="scs-home" href="' + esc(homeHref) + '" aria-label="كل المقررات" title="كل المقررات">🏠</a>') +
+      '<button class="scs-ico" id="scs-search" type="button" aria-label="بحث المنصة" title="بحث المنصة">🔍</button>' +
       '<button class="scs-ico" id="scs-bell" type="button" aria-label="الإشعارات" title="الإشعارات">🔔<span class="scs-n" id="scs-n" hidden>0</span></button>' +
       '<button class="scs-ico" id="scs-more" type="button" aria-label="القائمة" title="القائمة" aria-haspopup="true" aria-expanded="false">⋮</button>';
     bar.appendChild(c);
@@ -230,6 +233,7 @@
 
     els.out.addEventListener("click", function () { if (window.SCAuth && window.confirm("تسجيل الخروج؟")) { try { sessionStorage.removeItem("sc_notif_cache"); } catch (e) {} SCAuth.logout(); } });
     els.bell.addEventListener("click", openNotifs);
+    c.querySelector("#scs-search").addEventListener("click", openSearch);
     ov.querySelector("#scs-close").addEventListener("click", closeNotifs);
     ov.addEventListener("click", function (e) { if (e.target === ov) closeNotifs(); });
     document.addEventListener("keydown", function (e) { if (e.key === "Escape" && !ov.hidden) closeNotifs(); });
@@ -643,6 +647,16 @@
     document.head.appendChild(sc);
   }
 
+  /* بحث المنصة (search.js): بيتحمّل عند أول كبسة بحث بس، مع فهرسو الكامل */
+  function openSearch() {
+    if (window.SCSearch) return SCSearch.open(HUB);
+    if (!HUB) return;
+    var sc = document.createElement("script");
+    sc.src = HUB + "assets/search.js" + (VER ? "?" + VER : "");
+    sc.onload = function () { if (window.SCSearch) SCSearch.open(HUB); };
+    document.head.appendChild(sc);
+  }
+
   /* زر الدعم العائم (support.js) والمشاركة بكود الدعوة (share.js): بينحمّلوا بكل الصفحات، للزوار والأعضاء */
   ["support", "share", "celebrate"].forEach(function (n) {
     if (!HUB || window[{ support: "SCSupport", share: "SCShare", celebrate: "SCCelebrate" }[n]]) return;
@@ -737,7 +751,9 @@
     if (!bar.querySelector(".scs-guest")) {
       var c = document.createElement("div"); c.className = "scs-cluster scs-guest";
       var trial = isTrialPage();
-      c.innerHTML = '<a class="scs-login" href="' + esc(trial ? loginUrl() : HUB + "login.html") + '">🔑 سجّل مجاناً</a>';
+      c.innerHTML = '<button class="scs-ico" id="scs-search" type="button" aria-label="بحث المنصة" title="بحث المنصة">🔍</button>' +
+        '<a class="scs-login" href="' + esc(trial ? loginUrl() : HUB + "login.html") + '">🔑 سجّل مجاناً</a>';
+      c.querySelector("#scs-search").addEventListener("click", openSearch);
       bar.appendChild(c);
     }
     document.body.classList.add("is-guest");

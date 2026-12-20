@@ -148,6 +148,11 @@
   }
 
   const TYPE_W = { c: 60, t: 30, l: 12, q: 4 };
+  /* الفلتر واحد للنتائج والإكمال التلقائي: «ملخصات» بتشمل صفحة المادة
+     وفقراتها، و«أسئلة»/«مصطلحات» نوعها بس، و«الكل» الكل */
+  function matchesFilter(e, filter) {
+    return !filter || filter === "all" || e.type === filter || (filter === "c" && e.type === "l");
+  }
   function searchEntries(entries, query, filter) {
     const q = normalize(query);
     const toks = tokens(query);
@@ -159,7 +164,7 @@
     }
     const out = [];
     for (const e of entries) {
-      if (filter && filter !== "all" && e.type !== filter && !(filter === "c" && e.type === "l")) continue;
+      if (!matchesFilter(e, filter)) continue;
       let score = 0, ok = true;
       if (e.nTitle.includes(q)) score += 120;
       if (e.nTags.includes(q)) score += 70;
@@ -180,21 +185,27 @@
     return out.slice(0, 80).map(x => x.e);
   }
 
-  /* إكمال تلقائي محلي: ملخصات ومصطلحات وعناوين الملخصات أولاً */
+  /* إكمال تلقائي محلي بيحترم الفلتر المختار متل النتائج بالضبط:
+     «أسئلة» اقتراحاتها أسئلة بس، و«ملخصات» ملخصات بس، و«مصطلحات»
+     مصطلحات بس، و«الكل» الكل (مع عبارات «الأكثر بحثاً») */
   let TRENDING = [];
-  function suggest(entries, query) {
+  function suggest(entries, query, filter) {
     const q = normalize(query);
     if (q.length < 2) return [];
     const seen = new Set(), out = [];
-    for (const phrase of TRENDING) {
-      if (!normalize(phrase).includes(q) || seen.has(phrase)) continue;
-      seen.add(phrase);
-      out.push({ label: phrase, entry: null, query: phrase, rank: -5 });
+    if (!filter || filter === "all") {
+      for (const phrase of TRENDING) {
+        if (!normalize(phrase).includes(q) || seen.has(phrase)) continue;
+        seen.add(phrase);
+        out.push({ label: phrase, entry: null, query: phrase, rank: -5 });
+      }
     }
     for (const e of entries) {
-      if (e.type === "q") continue;
+      if (!matchesFilter(e, filter)) continue;
       if (!e.nTitle.includes(q) && !e.nTags.includes(q) && !normalize(e.course).startsWith(q)) continue;
-      const label = e.type === "c" ? e.courseName + " " + e.course : e.title;
+      const label = e.type === "c" ? e.courseName + " " + e.course
+        : e.type === "q" ? e.title + " — " + e.courseName + " " + e.course
+        : e.title;
       if (seen.has(label)) continue;
       seen.add(label);
       const starts = e.nTitle.split(" ").some(w => w.startsWith(q)) ? 0 : 1;
@@ -338,7 +349,7 @@
     const q = els.input.value.trim();
     if (!entries) { els.out.innerHTML = '<div class="scq-empty">عم حمّل فهرس البحث… ثواني وبيصير كل شي على جهازك ⚡</div>'; return; }
     if (!q) { els.sug.hidden = true; emptyState(); return; }
-    const sugs = suggest(entries, q);
+    const sugs = suggest(entries, q, filter);
     if (sugs.length) {
       els.sug.hidden = false;
       els.sug.innerHTML = sugs.map((s, i) =>

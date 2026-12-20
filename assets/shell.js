@@ -11,7 +11,7 @@
  * - بيحمي الصفحة (نفس requireLogin) وبيبني على يسار الشريط العلوي (.topbar):
  *   🏠 رجوع لكل المقررات · 🔍 بحث المنصة الكامل · 🔔 الإشعارات · 🚪 خروج.
  * - البحث (search.js + فهرس بنص الملخصات كاملاً) بيتحمّل عند أول كبسة بحث بس.
- * - نسخة البحث: shell.js?v=20261220search (الزر بينحقن من هالملف المشترك، بلا تعديل صفحات الملخصات)
+ * - نسخة البحث: shell.js?v=20261220sugfilter (الزر بينحقن من هالملف المشترك، بلا تعديل صفحات الملخصات)
  * - بيحمّل support.js: زر «الدعم» العائم تحت عالشمال (بوت الدعم على تلغرام).
  * - بيحمّل share.js: المشاركة بكود الدعوة (زر بالمادة، وبطاقة بعد النجاح بالامتحان أو الرأي).
  * - بيحمّل celebrate.js إذا في SC_CONFIG.CELEBRATION: ألعاب نارية وشريط احتفال.
@@ -652,7 +652,7 @@
     if (window.SCSearch) return SCSearch.open(HUB);
     if (!HUB) return;
     var sc = document.createElement("script");
-    sc.src = HUB + "assets/search.js" + (VER ? "?" + VER : "");
+    sc.src = HUB + "assets/search.js?v=20261220sugfilter";
     sc.onload = function () { if (window.SCSearch) SCSearch.open(HUB); };
     document.head.appendChild(sc);
   }

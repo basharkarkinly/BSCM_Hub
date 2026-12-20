@@ -85,6 +85,9 @@
     ".scs-course .hero h1{font-size:1.9rem;margin:0 0 10px}",
     ".scs-course .hero p.lead{margin:0 0 6px}",
     ".scs-course .hero .cta-row{margin-top:14px}",
+    /* زر الامتحان النهائي الشامل بواجهة المادة: لون مميز عن باقي الأزرار وهدف لمس كبير */
+    ".scs-course .hero .cta-row .scs-final{display:inline-flex;align-items:center;justify-content:center;min-height:48px;background:linear-gradient(135deg,#7C3AED,#DB2777);border:1px solid #A855F7;color:#fff;font-weight:800;box-shadow:0 8px 20px -8px rgba(219,39,119,.65)}",
+    ".scs-course .hero .cta-row .scs-final:hover{filter:brightness(1.08)}",
     ".scs-course .progress-ring-wrap{padding:16px 22px;min-width:160px}",
     ".scs-course .progress-ring-wrap svg{width:110px;height:110px}",
     ".scs-course [id]{scroll-margin-top:78px}",
@@ -284,6 +287,29 @@
     }
   }
   function isCoursePage() { return /\/courses\/[^\/]+\//.test(location.pathname); }
+  /* زر «📝 الامتحان النهائي الشامل» (shell.js?v=20261220finalbtn) بواجهة المادة الرئيسية، بلون مميز، بكل المواد
+     (إلا ENG_PT تحديد المستوى). الموجود كزر شبحي بيترقّى، والناقص بينضاف بنفس
+     المكان (تالت زر بعد «شوف كل الفصول»). العدد بالكلمات من نص الزر الموجود،
+     وللمادتين الناقصتين من خريطة أعداد نهائيهما الفعلي. */
+  var FINAL_COUNT = { BEC403: 50, BQM502: 25 };
+  function finalBtn() {
+    var m = /\/courses\/([A-Za-z0-9_\-]+)\/(?:index\.html)?$/.exec(location.pathname);
+    if (!m || m[1] === "ENG_PT") return;
+    var cta = document.querySelector(".hero .cta-row");
+    if (!cta || !document.querySelector(".chapters-grid")) return;
+    var a = cta.querySelector('a[href$="pages/final-exam.html"]');
+    if (!a) {
+      a = document.createElement("a");
+      a.href = "pages/final-exam.html";
+      a.className = "btn";
+      a.textContent = "📝 الامتحان النهائي الشامل" + (FINAL_COUNT[m[1]] ? " (" + FINAL_COUNT[m[1]] + " سؤال)" : "");
+      cta.insertBefore(a, cta.children[2] || null);
+    } else {
+      a.textContent = a.textContent.replace("الفحص النهائي", "الامتحان النهائي");
+    }
+    a.classList.remove("btn-ghost");
+    a.classList.add("scs-final");
+  }
   /* 🥈 القاعدة الذهبية التانية — بكل المواد (إلا اختبار تحديد المستوى):
      بالصفحة الرئيسية للمادة تحت أزرار الهيرو، وفوق كل تدريب وامتحان وفحص نهائي */
   var GOLD2 = "🥈 <b>القاعدة الذهبية: كل مرة أسئلة جديدة</b><br>كل ما رجعت فتت عالتدريب أو الامتحان، بتطلعلك أسئلة جديدة غير يلي شفتها. فعيد قد ما بدك، لحتى تقدر تجاوب ع أي نوع من الأسئلة.";
@@ -767,7 +793,7 @@
   function init(opts) {
     opts = opts || {};
     onDom(function () {
-      if (isCoursePage()) { setupMore(); refHighlight(); goldenRule(); }
+      if (isCoursePage()) { setupMore(); refHighlight(); goldenRule(); finalBtn(); }
       try { fitWide(); } catch (e) {}
       var open = opts.guest || isTrialPage();
       if (open && window.SCAuth) {

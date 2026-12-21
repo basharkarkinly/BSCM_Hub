@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>الفصل 12: نظم التصنيع المتقدمة | BQM501</title>
+<meta name="description" content="شرح مبسّط، مختبرات تفاعلية وتدريب وامتحان نهائي شامل لمقرر BQM501 إدارة العمليات — مجاناً على Support Channel.">
+<meta property="og:type" content="website"><meta property="og:site_name" content="Support Channel">
+<meta property="og:title" content="الفصل 12: نظم التصنيع المتقدمة | BQM501">
+<meta property="og:description" content="إدارة العمليات مع الآنسة أمينة مخازن، وكل سؤال مربوط بفقرة الدرس وصفحة الكتاب.">
+<meta property="og:url" content="https://basharkarkinly.github.io/BSCM_Hub/courses/BQM501/">
+<meta property="og:image" content="https://basharkarkinly.github.io/BSCM_Hub/assets/img/og-cover.jpg?v=2">
+<meta property="og:locale" content="ar_AR">
+<link rel="icon" type="image/png" sizes="192x192" href="../../../assets/img/favicon.png">
+<style>.guard{visibility:hidden}</style>
+<link rel="stylesheet" href="../assets/style.css?v=20261222bqm501">
+<link rel="stylesheet" href="../assets/extras.css?v=20261222bqm501">
+</head>
+<body class="guard">
+<div class="topbar">
+  <div class="brand"><a href="../../../index.html" title="الصفحة الرئيسية" style="display:flex;"><img src="../../../assets/img/support-channel-logo.png" alt="Support Channel" class="brand-logo"></a><a href="../index.html" style="text-decoration:none;">BQM501 — إدارة العمليات</a></div>
+  <nav><a href="../index.html">خارطة المقرر</a></nav>
+</div>
+
+<div class="lesson-header"><div class="wrap">
+<div class="eyebrow">الفصل 12</div>
+<h1>نظم التصنيع المتقدمة</h1>
+<p>مع الآنسة أمينة مخازن بمعمل «برتقالة الشام»: كيف بتربط الحواسيب التصميم والتخطيط والروبوت والمخزون، ووين عنق الزجاجة يلي بيحدد تدفق الخط.</p>
+</div></div>
+<div class="wrap content">
+<div class="chapter-intro-box">
+<h4>🔑 كلمات مفتاحية</h4><div><span class="keyword-chip">CIM التصنيع المتكامل</span><span class="keyword-chip">CAD التصميم بالحاسب</span><span class="keyword-chip">GT تقنية المجموعة</span><span class="keyword-chip">CAPP تخطيط العمليات</span><span class="keyword-chip">الروبوتات</span><span class="keyword-chip">MPC التخطيط والتحكم</span><span class="keyword-chip">MRP I وMRP II وERP</span><span class="keyword-chip">OPT وعنق الزجاجة</span></div>
+<h4 style="margin-top:14px;">🎯 بعد هالفصل لازم تقدر:</h4><ul><li>تميّز CIM وCAM وCAD وGT وCAPP والروبوتات ووظيفة كل منها</li><li>تفهم مستويات MPC الخمسة والفرق بين MRP I وMRP II وERP وCRP</li><li>تطبق OPT على عنق الزجاجة بخطواته وبحساب التدفق</li></ul>
+</div>
+<div class="block" id="top-ideas"><h2><span class="idx">🎯</span> أهم أفكار الفصل للامتحان</h2>
+<table class="cmp"><tr><th>قديش بتجي</th><th>الفكرة</th></tr><tr><td data-label="قديش بتجي">🔥🔥🔥 كتير كتير</td><td data-label="الفكرة"><a href="#mrp-erp">الفرق بين MRP I وMRP II وERP</a></td></tr><tr><td data-label="قديش بتجي">🔥🔥🔥 كتير كتير</td><td data-label="الفكرة"><a href="#opt">OPT وعنق الزجاجة وخطوات التحسين المتكررة</a></td></tr><tr><td data-label="قديش بتجي">🔥🔥 كتير</td><td data-label="الفكرة"><a href="#cim">CIM تكامل شامل مقابل CAM تحكم بالماكينات</a></td></tr><tr><td data-label="قديش بتجي">🔥🔥 كتير</td><td data-label="الفكرة"><a href="#mpc-levels-b">MPS وMRP وPAC وآفاقها الزمنية</a></td></tr><tr><td data-label="قديش بتجي">🔥 أحياناً</td><td data-label="الفكرة"><a href="#gt">GT عائلات أجزاء ومزاياها وعيوبها</a></td></tr>
+<tr><td data-label="قديش بتجي">🧩</td><td data-label="الفكرة"><a href="#mega">المثال الشامل بنهاية الفصل</a></td></tr></table></div>
+<div class="men"><span class="tag">🧃 الآنسة أمينة مخازن — مثالنا بكل المادة</span>
+<p style="margin:0">الآنسة أمينة مخازن مديرة مخازن وعمليات معمل عصير «برتقالة الشام»: إنتاج 18,000 علبة/شهر، 24 عاملاً (750 علبة للعامل)، طاقة تصميمية 24,000 وفعالة 20,000، طلب متوقع 19,000، مخزون برتقال 6,000 كغ باستهلاك 400 كغ/يوم (15 يوماً)، سعر العلبة 5,000 وتكلفتها 3,500 ل.س. نفس الأرقام بكل الفصول.</p></div>
+<div class="block" id="advanced-intro">
+<h2><span class="idx">1</span> التصنيع المتقدم وثلاث مجموعات تقنية</h2>
+<div class="key-line"><span class="k">📌 الفكرة</span>من الفكرة لنهاية عمر المنتج، بتكامل معلوماتي.</div>
+<p>أمينة ما بتفكر بالعصّارة بس؛ من تصميم العلبة لتسليمها ونهاية عمرها سلسلة وحدة مترابطة.</p><div class="def-box">📖 <b>التصنيع المتقدم:</b> يشمل جميع جوانب سلسلة القيمة من المفهوم إلى اعتبارات نهاية عمر المنتج، ويعتمد على تكنولوجيا اتصالات المعلومات ICT لدمج أنشطة التصنيع والأعمال في عملية فعالة وسلسة. <span class="src">📖 الكتاب ص214</span></div><table class="cmp"><thead><tr><th>البند</th><th>افهمها هيك</th><th>🧠 احفظا هيك</th></tr></thead><tbody><tr><td data-label="البند">إنتاج فعال</td><td data-label="افهمها هيك">تصميم ومحاكاة ونمذجة وتقنيات إنتاج وتحكم</td><td data-label="🧠 احفظا هيك">هندسة متزامنة</td></tr><tr><td data-label="البند">إنتاج ذكي</td><td data-label="افهمها هيك">ICT وآلات وخلايا ذكية ولوجستيات وصيانة فعالة</td><td data-label="🧠 احفظا هيك">ذكاء ومراقبة</td></tr><tr><td data-label="البند">تنظيم فعال</td><td data-label="افهمها هيك">المجموعة الثالثة من تقنيات التصنيع المتقدم</td><td data-label="🧠 احفظا هيك">تنظيم</td></tr></tbody></table><div class="example">⚠️ <b>فخ امتحان:</b> الهندسة المتزامنة بدل المتسلسلة هي تركيز الإنتاج الفعال؛ مو كل فريق بيستنى يلي قبلو ليخلص.</div>
+<div class="men"><span class="tag">🧃 مع الآنسة أمينة مخازن</span>طلب أمينة &lt;bdi dir="ltr"&gt;19,000&lt;/bdi&gt; علبة وطاقتها الفعالة &lt;bdi dir="ltr"&gt;20,000&lt;/bdi&gt;، فتكامل التصميم والتخطيط والمخزون بيقرر إذا الطلب بيتسلم بوقتو ✅</div>
+</div>
+<div class="block" id="process-tech">
+<h2><span class="idx">2</span> تصنيف تكنولوجيا العملية</h2>
+<div class="key-line"><span class="k">📌 الفكرة</span>يدوي وميكانيكي وآلي: عمالة بتنقص ورأس مال بيزيد.</div>
+<p>كل ما زادت الأتمتة عند أمينة قلّت كلفة العمالة المباشرة وزادت كلفة المعدات.</p><div class="def-box">📖 <b>تصنيف تقنيات العملية:</b> ثلاثة أجزاء: يدوي وميكانيكي وآلي مؤتمت؛ دور العمالة وتكاليفها مرتفع في اليدوية ووسيط في الميكانيكية ويقل إلى قرب الصفر في الآلية، وتزداد تكاليف رأس المال بالترتيب العكسي. <span class="src">📖 الكتاب ص214</span></div><table class="cmp"><thead><tr><th>البند</th><th>افهمها هيك</th><th>🧠 احفظا هيك</th></tr></thead><tbody><tr><td data-label="البند">يدوي</td><td data-label="افهمها هيك">عمالة عالية ورأس مال أقل</td><td data-label="🧠 احفظا هيك">إيد الإنسان</td></tr><tr><td data-label="البند">ميكانيكي</td><td data-label="افهمها هيك">عمالة وسيطة بين اليدوي والآلي</td><td data-label="🧠 احفظا هيك">آلة بمساعدة</td></tr><tr><td data-label="البند">آلي مؤتمت</td><td data-label="افهمها هيك">عمالة قرب الصفر ورأس مال أعلى، عام أو خاص الغرض</td><td data-label="🧠 احفظا هيك">أتمتة</td></tr></tbody></table><div class="example">⚠️ <b>فخ امتحان:</b> الآلات غير التخصصية إلها قدرات استخدام عام، عكس الآلة ذات الأغراض الخاصة المخصصة لمنتج أو خط منتج.</div>
+<div class="men"><span class="tag">🧃 مع الآنسة أمينة مخازن</span>الأتمتة الصلبة ناسبت أجزاء قياسية بحجم كبير، ومع الحاسوب والمعالج الدقيق صارت الأتمتة ممكنة لمنتجات منخفضة الحجم كمان ✅</div>
+</div>
+<div class="block" id="cim">
+<h2><span class="idx">3</span> CIM وCAM: تحكم بماكينة أو تكامل مصنع كامل؟</h2>
+<div class="key-line"><span class="k">📌 الفكرة</span>CAM بيشغّل الماكينات، وCIM بيربط المصنع كلو.</div>
+<p>أمينة بدها العصّارة والتعبئة والمخزن والتسويق يحكوا مع بعض، مو كل آلة لحالها.</p><div class="def-box">📖 <b>التصنيع المتكامل بالحاسب CIM:</b> تطبيق الأتمتة الشاملة لمراحل عمليات التشغيل البينية كلها، تعمل فيه آلات خطوط الإنتاج المؤتمتة والقابلة للبرمجة والأنظمة الرقمية تحت قيادة ومراقبة حاسوبية دائمة. <span class="src">📖 الكتاب ص215</span></div><table class="cmp"><thead><tr><th>البند</th><th>افهمها هيك</th><th>🧠 احفظا هيك</th></tr></thead><tbody><tr><td data-label="البند">CAM</td><td data-label="افهمها هيك">برامج حاسوب للتحكم بالماكينات وعمليات التصنيع والتخزين</td><td data-label="🧠 احفظا هيك">تحكم بالماكينات</td></tr><tr><td data-label="البند">CIM</td><td data-label="افهمها هيك">ربط تصميم وتحليل وتخطيط وتصنيع وتحكم بوظائف إدارية</td><td data-label="🧠 احفظا هيك">تكامل شامل</td></tr><tr><td data-label="البند">مجالات CIM</td><td data-label="افهمها هيك">تصميم منتج وأدوات وتخطيط وبرمجة وإنتاج وجودة وتفتيش وتخزين</td><td data-label="🧠 احفظا هيك">من التصميم للتخزين</td></tr></tbody></table><div class="example">⚠️ <b>فخ امتحان:</b> تصميم خطة المسارات والعمليات والآلات والأدوات هو تخطيط العملية، مو تصميم المنتج؛ فخ بأسئلة الكتاب.</div>
+<div class="men"><span class="tag">🧃 مع الآنسة أمينة مخازن</span>خلية مرنة عند أمينة: حاسوب لذراع مناولة وتخزين وحاسوب لآلة تشغيل رقمية وبيناتن شبكة أوامر وبيانات، كما يصف الكتاب حداً أدنى للخلية ✅</div>
+</div>
+<div class="block" id="cad">
+<h2><span class="idx">4</span> CAD: التصميم بمساعدة الحاسب</h2>
+<div class="key-line"><span class="k">📌 الفكرة</span>ارسم وعدّل وحاكي قبل ما تصنع نموذجاً فعلياً.</div>
+<p>أمينة بتعدّل شكل علبة العصير عالشاشة وبتشوفها ثلاثية الأبعاد من أي زاوية قبل الطباعة.</p><div class="def-box">📖 <b>التصميم بمساعدة الحاسب CAD:</b> تقنية حاسوب تصمم منتجاً وتوثق عملية التصميم، وهي استخدام البرامج والأجهزة لإنشاء خطط المنتجات أو تحسينها أو تعديلها. <span class="src">📖 الكتاب ص218</span></div><table class="cmp"><thead><tr><th>البند</th><th>افهمها هيك</th><th>🧠 احفظا هيك</th></tr></thead><tbody><tr><td data-label="البند">مخرجاته</td><td data-label="افهمها هيك">مخططات ثنائية وثلاثية الأبعاد تُدار لأي زاوية</td><td data-label="🧠 احفظا هيك">رسم وتدوير</td></tr><tr><td data-label="البند">مزاياه</td><td data-label="افهمها هيك">جودة تصميم وإنتاجية مهندس وسجلات وتوثيق أفضل</td><td data-label="🧠 احفظا هيك">أسرع وأدق</td></tr><tr><td data-label="البند">تكاملو</td><td data-label="افهمها هيك">مع CAM بيبسّط تطوير المنتج، وCAE للهندسة بمعونة الحاسوب</td><td data-label="🧠 احفظا هيك">CAD/CAM/CAE</td></tr></tbody></table><div class="example">⚠️ <b>فخ امتحان:</b> CAD بيقلل وقت التصميم بالمحاكاة الدقيقة بدل بناء واختبار نماذج أولية مادية، وبيعرض الكائن حتى من الداخل بالنظر.</div>
+<div class="men"><span class="tag">🧃 مع الآنسة أمينة مخازن</span>تعديل أبعاد علبة عند أمينة بـCAD عملية تحرير سريعة مقارنة باليدوي، وبتنتقل التفاصيل للتصنيع بشكل آلي مفهوم ✅</div>
+</div>
+<div class="block" id="gt">
+<h2><span class="idx">5</span> GT تقنية المجموعة: عائلات متشابهة وخلايا متقاربة</h2>
+<div class="key-line"><span class="k">📌 الفكرة</span>استغل التشابه وجمّع المشاكل المتشابهة.</div>
+<p>علب أمينة المتشابهة بتتعالج بنفس الخلية والآلات المتقاربة، فبيقل وقت الإعداد والمناولة.</p><div class="def-box">📖 <b>تقنية المجموعة Group Technology:</b> فلسفة لاستغلال أوجه التشابه وتحقيق كفاءات تجميع المشاكل المتشابهة في جميع مراحل التصميم والتصنيع، بتصنيف الأجزاء إلى عائلات وترتيب الآلات في مجموعات. <span class="src">📖 الكتاب ص219</span></div><table class="cmp"><thead><tr><th>البند</th><th>افهمها هيك</th><th>🧠 احفظا هيك</th></tr></thead><tbody><tr><td data-label="البند">مزاياها</td><td data-label="افهمها هيك">أوقات قصيرة وجودة أفضل ومناولة أقل وإعداد أقل</td><td data-label="🧠 احفظا هيك">قرب وتشابه</td></tr><tr><td data-label="البند">مسؤوليتها</td><td data-label="افهمها هيك">رئيس مجموعة مسؤول عن كلفة وجودة وموعد إنجاز</td><td data-label="🧠 احفظا هيك">مساءلة أوضح</td></tr><tr><td data-label="البند">عيوبها</td><td data-label="افهمها هيك">كلفة تنفيذ عالية ولا تناسب كل التطبيقات أو تنوعاً كبيراً</td><td data-label="🧠 احفظا هيك">مو للكل</td></tr></tbody></table><div class="example">⚠️ <b>فخ امتحان:</b> ارتفاع تكاليف مناولة المواد مو ميزة GT؛ الميزة انخفاضها لأنو الآلات متقاربة تحت رئيس واحد. وGT بتتعايش مع تخطيطات تقليدية وما بتغطي إنتاج الشركة كلو.</div>
+<div class="men"><span class="tag">🧃 مع الآنسة أمينة مخازن</span>① إعدادات منفصلة عند أمينة: &lt;bdi dir="ltr"&gt;5 × 60 = 300&lt;/bdi&gt; دقيقة
+② بتجميع المتشابه: &lt;bdi dir="ltr"&gt;2 × 60 = 120&lt;/bdi&gt; دقيقة، التوفير &lt;bdi dir="ltr"&gt;180&lt;/bdi&gt; دقيقة = &lt;bdi dir="ltr"&gt;60%&lt;/bdi&gt; ✅</div>
+</div>
+<div class="block" id="capp">
+<h2><span class="idx">6</span> CAPP: من رسم التصميم لخطوات التصنيع</h2>
+<div class="key-line"><span class="k">📌 الفكرة</span>CAPP هو الجسر بين CAD وCAM.</div>
+<p>رسم العلبة ما بيكفي؛ أمينة بدها تسلسل عمليات وآلات وأدوات مكتوب بورقة توجيه.</p><div class="def-box">📖 <b>تخطيط العمليات بمساعدة الحاسوب CAPP:</b> يترجم تخطيط العملية معلومات التصميم إلى خطوات عملية وتعليمات لتصنيع المنتجات بكفاءة وفعالية، ويوثق التسلسل في ورقة توجيه أو عملية أو طريقة. <span class="src">📖 الكتاب ص220</span></div><table class="cmp"><thead><tr><th>البند</th><th>افهمها هيك</th><th>🧠 احفظا هيك</th></tr></thead><tbody><tr><td data-label="البند">مدخلاتو</td><td data-label="افهمها هيك">رسومات ومواصفات وقوائم مواد وتنبؤات طلب</td><td data-label="🧠 احفظا هيك">تصميم وطلب</td></tr><tr><td data-label="البند">متغير</td><td data-label="افهمها هيك">يعتمد تشفير GT ويختار خطة عائلة أساسية بنحو 90% من العمل</td><td data-label="🧠 احفظا هيك">90% جاهز</td></tr><tr><td data-label="البند">توليدي وديناميكي</td><td data-label="افهمها هيك">قواعد قرار وذكاء اصطناعي ومراعاة قدرة مصنع وحالة معدات</td><td data-label="🧠 احفظا هيك">خطة مولّدة</td></tr></tbody></table><div class="example">⚠️ <b>فخ امتحان:</b> النظام التوليدي الصرف الكامل من تصنيف الأجزاء وبيانات التصميم هدف مستقبلي بالكتاب، مو واقعاً مكتملاً.</div>
+<div class="men"><span class="tag">🧃 مع الآنسة أمينة مخازن</span>① تخطيط عملية بياخد &lt;bdi dir="ltr"&gt;20&lt;/bdi&gt; ساعة، وCAPP المتغير بينجز نحو &lt;bdi dir="ltr"&gt;90%&lt;/bdi&gt; = &lt;bdi dir="ltr"&gt;18&lt;/bdi&gt; ساعة
+② بيبقى للمخطط &lt;bdi dir="ltr"&gt;10%&lt;/bdi&gt; = ساعتان للتعديل والتحسين ✅</div>
+</div>
+<div class="block" id="robots">
+<h2><span class="idx">7</span> الروبوتات في التصنيع</h2>
+<div class="key-line"><span class="k">📌 الفكرة</span>مهام متكررة وبيئات خطرة، ببناء وكهرباء وبرمجة.</div>
+<p>ذراع روبوت عند أمينة بتناول العلب وبترتبها، والعمال بيراقبوا الجودة والاستثناءات.</p><div class="def-box">📖 <b>الروبوت:</b> آلة تنتجها تقاطعات العلم والهندسة والتكنولوجيا لتحل محل الأعمال البشرية أو تكررها، وله بناء ميكانيكي ومكونات كهربائية ومستوى من برمجة الحاسوب. <span class="src">📖 الكتاب ص222</span></div><table class="cmp"><thead><tr><th>البند</th><th>افهمها هيك</th><th>🧠 احفظا هيك</th></tr></thead><tbody><tr><td data-label="البند">استخداماتو</td><td data-label="افهمها هيك">سيارات لمهام متكررة بسيطة وبيئات خطرة على البشر</td><td data-label="🧠 احفظا هيك">تكرار وخطر</td></tr><tr><td data-label="البند">فئات تطبيقاتو</td><td data-label="افهمها هيك">مناولة مواد وعمليات معالجة وتجميع وتفتيش</td><td data-label="🧠 احفظا هيك">ثلاث فئات</td></tr><tr><td data-label="البند">حواسو</td><td data-label="افهمها هيك">رؤية ولمس واستشعار حرارة وقرارات بسيطة أحياناً</td><td data-label="🧠 احفظا هيك">حواس آلية</td></tr></tbody></table><div class="example">⚠️ <b>فخ امتحان:</b> بلا برمجة وتعليمات الروبوت مجرد قطعة آلات بسيطة؛ البرمجة جزء من تعريفو بالكتاب.</div>
+<div class="men"><span class="tag">🧃 مع الآنسة أمينة مخازن</span>روبوتات مشاركة بتشتغل جنب البشر باختبار وتجميع منتجات، والكتاب بيقدّر أكثر من ثلاثة ملايين روبوت صناعي قيد الاستخدام وقت كتابته ✅</div>
+</div>
+<div class="block" id="mpc-levels-a">
+<h2><span class="idx">8</span> MPC: خطة عمل استراتيجية وخطة إنتاج</h2>
+<div class="key-line"><span class="k">📌 الفكرة</span>من اتجاه سنين لخطة مجموعات منتجات بأشهر.</div>
+<p>أمينة بتربط هدف المعمل البعيد بخطة إنتاج شهرية بتوازن الأولوية والقدرة.</p><div class="def-box">📖 <b>نظام التخطيط والتحكم في التصنيع MPC:</b> يهتم بالتخطيط والتحكم في جميع جوانب التصنيع بما فيها المواد وجدولة الآلات والأشخاص وتنسيق الموردين والعملاء، وله خمسة مستويات. <span class="src">📖 الكتاب ص223</span></div><table class="cmp"><thead><tr><th>البند</th><th>افهمها هيك</th><th>🧠 احفظا هيك</th></tr></thead><tbody><tr><td data-label="البند">SBP استراتيجية</td><td data-label="افهمها هيك">أهداف 2 إلى 10 سنوات أو أكثر، إدارة عليا، مراجعة كل 6 أشهر لسنة</td><td data-label="🧠 احفظا هيك">اتجاه بعيد</td></tr><tr><td data-label="البند">PP خطة إنتاج</td><td data-label="افهمها هيك">كميات مجموعات ومخزون وموارد، أفق 6-18 شهراً</td><td data-label="🧠 احفظا هيك">مجموعات منتجات</td></tr><tr><td data-label="البند">توازن PP</td><td data-label="افهمها هيك">طلب سوق ضمن موارد متاحة، أولوية مقابل قدرة</td><td data-label="🧠 احفظا هيك">أولوية وقدرة</td></tr></tbody></table><div class="example">⚠️ <b>فخ امتحان:</b> SBP معنية بمتطلبات سوق وإنتاج عامة لمجموعات رئيسية، مو بمبيعات عناصر فرعية؛ التفاصيل بتزيد بالنزول بالمستويات.</div>
+<div class="men"><span class="tag">🧃 مع الآنسة أمينة مخازن</span>① طلب أمينة &lt;bdi dir="ltr"&gt;19,000&lt;/bdi&gt; وطاقتها الفعالة &lt;bdi dir="ltr"&gt;20,000&lt;/bdi&gt; علبة
+② الخطة قابلة من حيث الطاقة الفعالة بهامش &lt;bdi dir="ltr"&gt;1,000&lt;/bdi&gt; علبة ✅</div>
+</div>
+<div class="block" id="mpc-levels-b">
+<h2><span class="idx">9</span> MPC: MPS وMRP والتنفيذ وإدارة الطاقة</h2>
+<div class="key-line"><span class="k">📌 الفكرة</span>عناصر نهائية، بعدين مكونات، بعدين تنفيذ يومي.</div>
+<p>أمينة بتفكك خطة العصير لعلب نهائية، بعدين أغطية وملصقات وبرتقال، بعدين أوامر شراء وإنتاج.</p><div class="def-box">📖 <b>جدول الإنتاج الرئيسي MPS:</b> خطة لإنتاج العناصر النهائية الفردية تفكك خطة الإنتاج لتعرض لكل فترة كمية كل عنصر نهائي، ومدخلاتها خطة الإنتاج والتنبؤ وأوامر المبيعات والمخزونات والقدرة. <span class="src">📖 الكتاب ص225</span></div><table class="cmp"><thead><tr><th>البند</th><th>افهمها هيك</th><th>🧠 احفظا هيك</th></tr></thead><tbody><tr><td data-label="البند">MPS</td><td data-label="افهمها هيك">عناصر نهائية فردية، أفق 3-18 شهراً، مراجعة أسبوعية أو شهرية</td><td data-label="🧠 احفظا هيك">منتج نهائي</td></tr><tr><td data-label="البند">MRP وPAC</td><td data-label="افهمها هيك">مكونات MPS كمية وتوقيت، وتنفيذ شراء وإنتاج بأفق يوم لشهر</td><td data-label="🧠 احفظا هيك">مكونات وتنفيذ</td></tr><tr><td data-label="البند">إدارة الطاقة EM</td><td data-label="افهمها هيك">اختبار أولوية مقابل موارد وقدرات وتعديل خطط عند العجز</td><td data-label="🧠 احفظا هيك">قدرة كافية؟</td></tr></tbody></table><div class="example">⚠️ <b>فخ امتحان:</b> بكل مستوى MPC ثلاث أسئلة: ما الأولويات وكم ومتى، ما الطاقة المتاحة، وكيف منحل اختلاف الأولويات والقدرة.</div>
+<div class="men"><span class="tag">🧃 مع الآنسة أمينة مخازن</span>① MPS أمينة: &lt;bdi dir="ltr"&gt;19,000&lt;/bdi&gt; علبة نهائية
+② MRP: أغطية &lt;bdi dir="ltr"&gt;19,000&lt;/bdi&gt; وملصقات &lt;bdi dir="ltr"&gt;38,000&lt;/bdi&gt; بمعدل غطاء وملصقين للعلبة
+③ PAC بيتابع الشراء وتدفق العمل يومياً ✅</div>
+</div>
+<div class="block" id="mrp-erp">
+<h2><span class="idx">10</span> MRP I وMRP II وERP وCRP</h2>
+<div class="key-line"><span class="k">📌 الفكرة</span>مواد، بعدين موارد تصنيع، بعدين مؤسسة كاملة.</div>
+<p>أمينة بتوسع من جدولة برتقال وأغطية، لعمالة ومالية، لنظام واحد بيربط مبيعات ومخزون وموارد بشرية.</p><div class="def-box">📖 <b>تخطيط متطلبات المواد MRP I:</b> نظام قائم على توقعات المبيعات لجدولة تسليم المواد الخام وكمياتها، ووظائفه الرئيسية جدولة الإنتاج الرئيسية وفاتورة المواد وتتبع المخزون. <span class="src">📖 الكتاب ص226</span></div><table class="cmp"><thead><tr><th>البند</th><th>افهمها هيك</th><th>🧠 احفظا هيك</th></tr></thead><tbody><tr><td data-label="البند">MRP I</td><td data-label="افهمها هيك">مواد: MPS وقائمة مواد وتتبع مخزون</td><td data-label="🧠 احفظا هيك">مواد بس</td></tr><tr><td data-label="البند">MRP II</td><td data-label="افهمها هيك">بيضيف عمالة ومالية وقدرة آلة وطلب وجودة ومحاسبة</td><td data-label="🧠 احفظا هيك">موارد تصنيع</td></tr><tr><td data-label="البند">ERP وCRP</td><td data-label="افهمها هيك">دمج عمليات المؤسسة بنظام واحد، وCRP لمواءمة توقعات مع طاقة</td><td data-label="🧠 احفظا هيك">مؤسسة وطاقة</td></tr></tbody></table><div class="example">⚠️ <b>فخ امتحان:</b> MRP I وMRP II سابقان لـERP، وERP بيدمج تخطيط وشراء ومخزون ومبيعات وتسويق وتمويل وموارد بشرية.</div>
+<div class="men"><span class="tag">🧃 مع الآنسة أمينة مخازن</span>إذا قدرة أمينة غير كافية لتوقعاتها، CRP بيقترح تعديل أهداف أو تعاقداً مع شركة عندها قدرة زائدة كما يذكر الكتاب ✅</div>
+</div>
+<div class="block" id="opt">
+<h2><span class="idx">11</span> OPT تكنولوجيا الإنتاج الأمثل وعنق الزجاجة</h2>
+<div class="key-line"><span class="k">📌 الفكرة</span>التدفق بيحددو أضيق محطة، فحسّنها وكرر.</div>
+<p>خط أمينة سريع كلو إلا التعبئة؛ تسريع غيرها ما بيزود العلب، تسريع التعبئة هو الحل.</p><div class="def-box">📖 <b>تكنولوجيا الإنتاج الأمثل OPT:</b> طريقة لإدارة تدفق الإنتاج تعتمد أساساً على تحديد وإزالة عنق الزجاجة والمخزونات غير المفيدة، لتعظيم التدفق في الوقت المناسب عبر السلسلة دون مخزون إضافي. <span class="src">📖 الكتاب ص227</span></div><table class="cmp"><thead><tr><th>البند</th><th>افهمها هيك</th><th>🧠 احفظا هيك</th></tr></thead><tbody><tr><td data-label="البند">عنق الزجاجة</td><td data-label="افهمها هيك">محطة طاقتها الحدية بتحدد تدفق الخط كلو</td><td data-label="🧠 احفظا هيك">الأضيق بيحكم</td></tr><tr><td data-label="البند">خطوات OPT</td><td data-label="افهمها هيك">حدد، زِد استخدام وقدرة، أعد تقييم، وازن واحسب، كرر للتالي</td><td data-label="🧠 احفظا هيك">دورة مستمرة</td></tr><tr><td data-label="البند">سمتها</td><td data-label="افهمها هيك">عزل عمليات الاختناق وبناء خطط وجداول المحل عليها</td><td data-label="🧠 احفظا هيك">ركّز عالاختناق</td></tr></tbody></table><div class="example">⚠️ <b>فخ امتحان:</b> تأخر عنق الزجاجة بيأثر مباشرة بأوقات التصنيع والتسليم؛ الاستثمار بموارد غير عنق الزجاجة ممكن يكون غير مجدٍ.</div>
+<div class="men"><span class="tag">🧃 مع الآنسة أمينة مخازن</span>① طاقات شهرية: عصارة &lt;bdi dir="ltr"&gt;20,000&lt;/bdi&gt; وتعبئة &lt;bdi dir="ltr"&gt;19,000&lt;/bdi&gt; وتغليف &lt;bdi dir="ltr"&gt;21,000&lt;/bdi&gt; علبة
+② التدفق = طاقة عنق الزجاجة &lt;bdi dir="ltr"&gt;19,000&lt;/bdi&gt; علبة
+③ رفع التعبئة لـ&lt;bdi dir="ltr"&gt;20,000&lt;/bdi&gt; بيزود التدفق &lt;bdi dir="ltr"&gt;1,000&lt;/bdi&gt; علبة = &lt;bdi dir="ltr"&gt;5.26%&lt;/bdi&gt; تقريباً ✅</div>
+</div>
+
+<div class="block" id="lab"><h2><span class="idx">🧪</span> 🧪 مختبر أمينة: الأتمتة والكلفة</h2><div id="activity-lab"></div></div>
+<div class="block" id="sort"><h2><span class="idx">🗂️</span> لعبة تصنيف — حط كل بند بمكانو</h2><div id="activity-sort"></div></div>
+<div class="block" id="g-match"><h2><span class="idx">🔗</span> لعبة الوصل — وصّل الفكرة بصاحبها</h2><p class="g-hint">عالموبايل: اضغط الفكرة أو العالم أول، بعدين اضغط الوصل الصح إلو.</p><div id="game-match"></div></div>
+<div class="block" id="mega"><h2><span class="idx">🧩</span> مثال شامل: من تصميم علبة أمينة لتدفق خطها</h2><p>منمشي بالفصل خطوة خطوة، كل خطوة بسطر، من الرسم لعنق الزجاجة.</p><ol><li>① CAD بيصمم علبة العصير وبيعدّل أبعادها وبيحاكيها قبل التنفيذ</li><li>② GT بيجمع العلب المتشابهة بعائلة وحدة وCAPP بيترجم التصميم لورقة توجيه عمليات</li><li>③ CIM بيربط التصميم والتخطيط والتصنيع والمخزن والتسويق بمراقبة حاسوبية</li><li>④ MPS بيحدد &lt;bdi dir="ltr"&gt;19,000&lt;/bdi&gt; علبة وMRP بيحسب أغطية وملصقات وبرتقالاً بمواعيدها</li><li>⑤ روبوت بيناول العلب وOPT بيركّز على تعبئة &lt;bdi dir="ltr"&gt;19,000&lt;/bdi&gt; كعنق زجاجة ويرفعها نحو &lt;bdi dir="ltr"&gt;20,000&lt;/bdi&gt; ✅</li></ol></div>
+<div class="block" id="flash"><h2><span class="idx">🗂️</span> بطاقات فلاش — اضغط على البطاقة لتقلبها</h2><div id="activity-flash"></div></div>
+<div class="next-actions">
+<a href="chapter-12-practice.html" class="btn btn-teal">تدرّب على أسئلة الفصل (20 سؤال)</a>
+<a href="chapter-12-exam.html" class="btn btn-primary">امتحان الفصل (12 سؤال)</a>
+<a href="../pages/book-questions.html#ch-12" class="btn" style="background:#ea580c;color:#fff;border-color:#9a3412;">📘 أسئلة الكتاب لهالفصل</a>
+<a href="../index.html" class="btn btn-ghost">رجوع لخارطة المقرر</a>
+</div>
+</div>
+<div class="wrap" style="margin-bottom:28px"><div id="comments"></div></div>
+<div class="sc-mark" style="text-align:center;color:#8a94a6;font-size:.85rem;margin:2rem auto 0;padding-top:1rem;border-top:1px dashed #d5dbe5;max-width:920px">📚 Support Channel — منصة مراجعة مقررات BSCM</div>
+<footer class="site-footer">
+  <img src="../../../assets/img/support-channel-logo.png" alt="Support Channel" class="footer-logo">
+  <div class="footer-brand">Support Channel</div>
+  <div class="footer-links">
+    <a href="https://t.me/karkinlysupportchannel" target="_blank" rel="noopener">📢 قناة التلغرام</a>
+    <a href="https://t.me/karkinlySupportGroup" target="_blank" rel="noopener">💬 غروب النقاش</a>
+    <a href="https://t.me/SVU_BSCM_BOT" target="_blank" rel="noopener">🎥 بوت المحاضرات المسجلة</a>
+  </div>
+  <div class="prepared-by">Prepared by: Bashar Karkinly</div>
+  <div class="copyright">كلن ع تلغرام 🔵 · جميع الحقوق محفوظة لقناة Support Channel</div>
+</footer><script src="../../../assets/config.js"></script>
+<script src="../../../assets/auth.js"></script>
+<script src="../../../assets/shell.js?v=20261221final"></script>
+<script>SCShell.init();</script>
+<script src="../../../assets/comments.js"></script>
+<script>SCComments.mount(document.getElementById("comments"),{course_id:"BQM501",chapter_id:"12",lazy:true});</script>
+<script>window.SITE_PREFIX = "../";</script>
+<script src="../assets/app.js?v=20261222bqm501"></script>
+<script src="../assets/data/course-manifest.js?v=20261222bqm501"></script>
+<script src="../assets/data/glossary.js?v=20261222bqm501"></script>
+<script src="../assets/extras.js?v=20261222bqm501"></script>
+<script src="../assets/data/ch12-flashcards.js?v=20261222bqm501"></script>
+<script>
+renderAutoLab("activity-lab"); renderSortGame("activity-sort", {"hint": "صنّف كل عنصر بمكانو الصح.", "buckets": [{"key": "design", "label": "تصميم وتخطيط عملية"}, {"key": "execute", "label": "تنفيذ وتصنيع"}, {"key": "integrate", "label": "تكامل وإدارة موارد"}], "items": [{"text": "رسم علبة ثلاثية الأبعاد بـCAD", "bucket": "design", "why": "إنشاء خطة منتج وتعديلها"}, {"text": "ذراع روبوت تناول العلب", "bucket": "execute", "why": "مناولة مواد بالتصنيع"}, {"text": "ERP يربط مبيعات وتمويل وموارد بشرية", "bucket": "integrate", "why": "دمج عمليات المؤسسة"}, {"text": "ورقة توجيه عمليات من CAPP", "bucket": "design", "why": "تسلسل عمليات وآلات"}, {"text": "CAM يتحكم بآلة تشغيل", "bucket": "execute", "why": "تحكم حاسوبي بالماكينات"}, {"text": "CIM يربط تصميماً وتصنيعاً وتسويقاً", "bucket": "integrate", "why": "أتمتة شاملة مترابطة"}]});
+renderMatchGame("game-match", [{"left": "Deming وPDCA", "right": "دورة خطوات OPT القريبة منها"}, {"left": "CAD", "right": "تصميم منتج وتوثيقه بالحاسب"}, {"left": "CAPP", "right": "جسر بين CAD وCAM"}, {"left": "GT", "right": "عائلات أجزاء متشابهة وخلايا"}, {"left": "MRP I", "right": "MPS وقائمة مواد وتتبع مخزون"}, {"left": "OPT", "right": "تحديد عنق الزجاجة وإزالته"}], {right:"الفكرة", left:"المفكر / المصطلح", intro:"كل فكرة إلها صاحب أو معنى واحد صح."});
+renderFlashcards("activity-flash", CH12_FLASHCARDS);
+</script>
+</body>
+</html>

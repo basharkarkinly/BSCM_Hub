@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>الفصل 10: إدارة المخزون والمواد | BQM501</title>
+<meta name="description" content="شرح مبسّط، مختبرات تفاعلية وتدريب وامتحان نهائي شامل لمقرر BQM501 إدارة العمليات — مجاناً على Support Channel.">
+<meta property="og:type" content="website"><meta property="og:site_name" content="Support Channel">
+<meta property="og:title" content="الفصل 10: إدارة المخزون والمواد | BQM501">
+<meta property="og:description" content="إدارة العمليات مع الآنسة أمينة مخازن، وكل سؤال مربوط بفقرة الدرس وصفحة الكتاب.">
+<meta property="og:url" content="https://basharkarkinly.github.io/BSCM_Hub/courses/BQM501/">
+<meta property="og:image" content="https://basharkarkinly.github.io/BSCM_Hub/assets/img/og-cover.jpg?v=2">
+<meta property="og:locale" content="ar_AR">
+<link rel="icon" type="image/png" sizes="192x192" href="../../../assets/img/favicon.png">
+<style>.guard{visibility:hidden}</style>
+<link rel="stylesheet" href="../assets/style.css?v=20261222bqm501">
+<link rel="stylesheet" href="../assets/extras.css?v=20261222bqm501">
+</head>
+<body class="guard">
+<div class="topbar">
+  <div class="brand"><a href="../../../index.html" title="الصفحة الرئيسية" style="display:flex;"><img src="../../../assets/img/support-channel-logo.png" alt="Support Channel" class="brand-logo"></a><a href="../index.html" style="text-decoration:none;">BQM501 — إدارة العمليات</a></div>
+  <nav><a href="../index.html">خارطة المقرر</a></nav>
+</div>
+
+<div class="lesson-header"><div class="wrap">
+<div class="eyebrow">الفصل 10</div>
+<h1>إدارة المخزون والمواد</h1>
+<p>مع الآنسة أمينة مخازن بمعمل عصير «برتقالة الشام»: إيمتى منطلب البرتقال، وقديش منطلب، وكيف ما منجمّد المصاري بالمخزن ولا منوقف الخط.</p>
+</div></div>
+<div class="wrap content">
+<div class="chapter-intro-box">
+<h4>🔑 كلمات مفتاحية</h4><div><span class="keyword-chip">المخزون Inventory</span><span class="keyword-chip">نموذج EOQ</span><span class="keyword-chip">تصنيف ABC</span><span class="keyword-chip">نقطة إعادة الطلب ROP</span><span class="keyword-chip">مخزون الأمان</span><span class="keyword-chip">تكاليف الاحتفاظ</span><span class="keyword-chip">تكاليف النفاد</span><span class="keyword-chip">الطلب المستقل والتابع</span></div>
+<h4 style="margin-top:14px;">🎯 بعد هالفصل لازم تقدر:</h4><ul><li>تميّز المخزون والمخزن والتخزين وتكاليف المخزون الثلاث</li><li>تحسب EOQ ونقطة إعادة الطلب وعدد مرات الشراء ومستويات المخزون</li><li>تقارن الجرد المستمر والدوري والطلب المستقل والتابع وتركيز باريتو/ABC</li></ul>
+</div>
+<div class="block" id="top-ideas"><h2><span class="idx">🎯</span> أهم أفكار الفصل للامتحان</h2>
+<table class="cmp"><tr><th>قديش بتجي</th><th>الفكرة</th></tr><tr><td data-label="قديش بتجي">🔥🔥🔥 كتير كتير</td><td data-label="الفكرة"><a href="#eoq">معادلة EOQ وافتراضاتها وتساوي تكلفتي الطلب والاحتفاظ</a></td></tr><tr><td data-label="قديش بتجي">🔥🔥🔥 كتير كتير</td><td data-label="الفكرة"><a href="#rop">نقطة إعادة الطلب وعدد مرات الشراء D/EOQ</a></td></tr><tr><td data-label="قديش بتجي">🔥🔥 كتير</td><td data-label="الفكرة"><a href="#fixed-qty">نظام الكمية الثابتة: DL وRL والحدان الأدنى والأقصى</a></td></tr><tr><td data-label="قديش بتجي">🔥🔥 كتير</td><td data-label="الفكرة"><a href="#eoq-discount">EOQ مع الخصم بمقارنة التكلفة الإجمالية</a></td></tr><tr><td data-label="قديش بتجي">🔥 أحياناً</td><td data-label="الفكرة"><a href="#abc-pareto">ABC وباريتو 80-20 وتركيز الرقابة</a></td></tr>
+<tr><td data-label="قديش بتجي">🧩</td><td data-label="الفكرة"><a href="#mega">المثال الشامل بنهاية الفصل</a></td></tr></table></div>
+<div class="men"><span class="tag">🧃 الآنسة أمينة مخازن — مثالنا بكل المادة</span>
+<p style="margin:0">الآنسة أمينة مخازن مديرة مخازن وعمليات معمل عصير «برتقالة الشام»: إنتاج 18,000 علبة/شهر، 24 عاملاً (750 علبة للعامل)، طاقة تصميمية 24,000 وفعالة 20,000، طلب متوقع 19,000، مخزون برتقال 6,000 كغ باستهلاك 400 كغ/يوم (15 يوماً)، سعر العلبة 5,000 وتكلفتها 3,500 ل.س. نفس الأرقام بكل الفصول.</p></div>
+<div class="block" id="concept">
+<h2><span class="idx">1</span> المخزون والمخزن وإدارة المخزون</h2>
+<div class="key-line"><span class="k">📌 الفكرة</span>المخزون كمية بتتحرك، والمخزن مكانها، والإدارة قرارها.</div>
+<p>أمينة عندها برتقال بالمخزن، بس الإدارة هي تقرر إيمتى تطلب وقديش حتى ما يخرب ولا ينقطع.</p><div class="def-box">📖 <b>المخزون:</b> موارد قابلة للاستخدام ولكنها خاملة ذات قيمة اقتصادية؛ وهو كمية متغيرة من المواد ترتفع بالمدخلات وتنخفض بالمخرجات. <span class="src">📖 الكتاب ص183</span></div><table class="cmp"><thead><tr><th>البند</th><th>افهمها هيك</th><th>🧠 احفظا هيك</th></tr></thead><tbody><tr><td data-label="البند">المخزون</td><td data-label="افهمها هيك">كمية مواد بتزيد وبتنقص</td><td data-label="🧠 احفظا هيك">كمية متحركة</td></tr><tr><td data-label="البند">المخزن</td><td data-label="افهمها هيك">مكان منظم جاهز للاستعمال</td><td data-label="🧠 احفظا هيك">مكان</td></tr><tr><td data-label="البند">إدارة المخزون</td><td data-label="افهمها هيك">مبادئ علمية لتخطيط أمثل وفعال للمواد</td><td data-label="🧠 احفظا هيك">قرار وتخطيط</td></tr></tbody></table><div class="example">⚠️ <b>فخ امتحان:</b> الخلط بين المخزون والمخزن: الأول كمية، والتاني مكان. واستراتيجية المخزون بتختلف حسب الصناعة، خصوصاً للسلع القابلة للتلف.</div>
+<div class="men"><span class="tag">🧃 مع الآنسة أمينة مخازن</span>عند أمينة: مخزون البرتقال &lt;bdi dir="ltr"&gt;6,000&lt;/bdi&gt; كغ واستهلاكه &lt;bdi dir="ltr"&gt;400&lt;/bdi&gt; كغ/يوم
+① الأيام يلي بيكفيها: &lt;bdi dir="ltr"&gt;6,000 ÷ 400 = 15&lt;/bdi&gt; يوماً ✅</div>
+</div>
+<div class="block" id="why-hold">
+<h2><span class="idx">2</span> ليش منحتفظ بمخزون أصلاً؟</h2>
+<div class="key-line"><span class="k">📌 الفكرة</span>المخزون تأمين ضد الانقطاع، بس التأمين إلو تكلفة.</div>
+<p>لو تأخر المورّد وما في برتقال، خط العصير بيوقف. المخزون بيحمي، والزيادة بتجمّد مصاري.</p><div class="def-box">📖 <b>أسباب الاحتفاظ بالمخزون:</b> الحماية ضد نفاد المخزون، والحفاظ على استقلالية العمليات، والموازنة بين العرض والطلب، والحماية من عدم اليقين، وأوامر الشراء الاقتصادية. <span class="src">📖 الكتاب ص184</span></div><table class="cmp"><thead><tr><th>البند</th><th>افهمها هيك</th><th>🧠 احفظا هيك</th></tr></thead><tbody><tr><td data-label="البند">حماية من النفاد</td><td data-label="افهمها هيك">ما يوقف الشغل فجأة</td><td data-label="🧠 احفظا هيك">ما ننقطع</td></tr><tr><td data-label="البند">استقلالية العمليات</td><td data-label="افهمها هيك">كل مرحلة بتشتغل بلا انتظار التانية</td><td data-label="🧠 احفظا هيك">استقلال</td></tr><tr><td data-label="البند">موازنة عرض وطلب</td><td data-label="افهمها هيك">المخزون بيمتص الفرق بيناتن</td><td data-label="🧠 احفظا هيك">وسادة</td></tr></tbody></table><div class="example">⚠️ <b>فخ امتحان:</b> المخزون الكبير مو دائماً أمان: توقف حركته وارتفاعه بيرفعا تكلفة التشغيل، ولو خفّضا تكاليف تانية أو زادا المبيعات.</div>
+<div class="men"><span class="tag">🧃 مع الآنسة أمينة مخازن</span>① طلب المعمل المتوقع &lt;bdi dir="ltr"&gt;19,000&lt;/bdi&gt; علبة/شهر وإنتاجه &lt;bdi dir="ltr"&gt;18,000&lt;/bdi&gt;
+② الفجوة: &lt;bdi dir="ltr"&gt;19,000 − 18,000 = 1,000&lt;/bdi&gt; علبة لازم تتغطى بمخزون أو طاقة إضافية ✅</div>
+</div>
+<div class="block" id="costs">
+<h2><span class="idx">3</span> تكاليف المخزون الثلاث</h2>
+<div class="key-line"><span class="k">📌 الفكرة</span>كل قرار مخزون موازنة بين طلب واحتفاظ ونفاد.</div>
+<p>أمينة بتوازن: طلبات كتيرة بتكلّف إجراءات، مخزون كبير بيكلّف تخزين، ونفاد بيكلّف مبيعات ضايعة.</p><div class="def-box">📖 <b>تكاليف المخزون:</b> تكاليف تحضير الطلبيات، وتكاليف الاحتفاظ بالمخزون، وتكاليف النفاد. <span class="src">📖 الكتاب ص184</span></div><table class="cmp"><thead><tr><th>البند</th><th>افهمها هيك</th><th>🧠 احفظا هيك</th></tr></thead><tbody><tr><td data-label="البند">تحضير الطلبيات</td><td data-label="افهمها هيك">إعداد ومتابعة واستلام وفحص وفواتير</td><td data-label="🧠 احفظا هيك">لكل طلب</td></tr><tr><td data-label="البند">الاحتفاظ</td><td data-label="افهمها هيك">فائدة رأس المال وإيجار وتأمين وتلف وتقادم</td><td data-label="🧠 احفظا هيك">لكل وحدة محفوظة</td></tr><tr><td data-label="البند">النفاد</td><td data-label="افهمها هيك">مبيعات ضايعة وغرامات وتوقف إنتاج</td><td data-label="🧠 احفظا هيك">عند الانقطاع</td></tr></tbody></table><div class="example">⚠️ <b>فخ امتحان:</b> تكلفة الاحتفاظ مو بس إيجار المخزن: فيها فائدة رأس المال المجمّد والتلف والتقادم والضرائب والتأمين.</div>
+<div class="men"><span class="tag">🧃 مع الآنسة أمينة مخازن</span>① سعر العلبة &lt;bdi dir="ltr"&gt;5,000&lt;/bdi&gt; وتكلفتها &lt;bdi dir="ltr"&gt;3,500&lt;/bdi&gt; ل.س، هامشها &lt;bdi dir="ltr"&gt;1,500&lt;/bdi&gt; ل.س
+② نفاد &lt;bdi dir="ltr"&gt;1,000&lt;/bdi&gt; علبة بيضيّع هامشاً: &lt;bdi dir="ltr"&gt;1,000 × 1,500 = 1,500,000&lt;/bdi&gt; ل.س ✅</div>
+</div>
+<div class="block" id="fixed-qty">
+<h2><span class="idx">4</span> نظام إعادة الطلب بكمية ثابتة</h2>
+<div class="key-line"><span class="k">📌 الفكرة</span>راقب المستوى، ولما يوصل لنقطة الطلب اطلب الكمية الثابتة.</div>
+<p>أمينة ما بتستنى تاريخاً محدداً؛ بس ينزل البرتقال لمستوى الخطر بتطلب فوراً.</p><div class="def-box">📖 <b>مستوى إعادة الطلب RL:</b> مستوى المخزون الذي يُشغَّل عنده الإنذار لتجديد المخزون، ويساوي مخزون الأمان زائد متوسط الطلب في المهلة. <span class="src">📖 الكتاب ص187</span></div><table class="cmp"><thead><tr><th>البند</th><th>افهمها هيك</th><th>🧠 احفظا هيك</th></tr></thead><tbody><tr><td data-label="البند">طلب المهلة DL</td><td data-label="افهمها هيك">متوسط الطلب اليومي × المهلة</td><td data-label="🧠 احفظا هيك">&lt;bdi dir="ltr"&gt;DL = DAv × TL&lt;/bdi&gt;</td></tr><tr><td data-label="البند">مستوى إعادة الطلب RL</td><td data-label="افهمها هيك">مخزون الأمان + طلب المهلة</td><td data-label="🧠 احفظا هيك">&lt;bdi dir="ltr"&gt;RL = SS + DL&lt;/bdi&gt;</td></tr><tr><td data-label="البند">الحدان</td><td data-label="افهمها هيك">الأدنى = الأمان، والأقصى = الأمان + كمية الطلب</td><td data-label="🧠 احفظا هيك">أدنى وأقصى</td></tr></tbody></table><div class="example">⚠️ <b>فخ امتحان:</b> مخزون الأمان SS هو الحد الأدنى، مو نقطة إعادة الطلب؛ النقطة أعلى لأنو الطلب الجديد بدو مهلة ليوصل.</div>
+<div class="men"><span class="tag">🧃 مع الآنسة أمينة مخازن</span>① استهلاك أمينة &lt;bdi dir="ltr"&gt;400&lt;/bdi&gt; كغ/يوم، مهلة &lt;bdi dir="ltr"&gt;3&lt;/bdi&gt; أيام، أمان &lt;bdi dir="ltr"&gt;800&lt;/bdi&gt; كغ، كمية طلب &lt;bdi dir="ltr"&gt;6,000&lt;/bdi&gt; كغ
+② &lt;bdi dir="ltr"&gt;DL = 400 × 3 = 1,200&lt;/bdi&gt; كغ و&lt;bdi dir="ltr"&gt;RL = 800 + 1,200 = 2,000&lt;/bdi&gt; كغ
+③ الأدنى &lt;bdi dir="ltr"&gt;800&lt;/bdi&gt; والأقصى &lt;bdi dir="ltr"&gt;800 + 6,000 = 6,800&lt;/bdi&gt; كغ ✅</div>
+</div>
+<div class="block" id="fixed-period">
+<h2><span class="idx">5</span> نظام إعادة الطلب بفترة ثابتة</h2>
+<div class="key-line"><span class="k">📌 الفكرة</span>الموعد ثابت، والكمية بتتغير حسب الموجود.</div>
+<p>كل خمسة أيام أمينة بتعدّ الموجود وبتطلب الفرق لتوصل للحد الأقصى.</p><div class="def-box">📖 <b>كمية الطلب في نظام الفترة الثابتة:</b> تُراجع المخزونات على فترات منتظمة R، وتكون كمية الطلب مساوية للحد الأقصى M ناقص المخزون الموجود It. <span class="src">📖 الكتاب ص188</span></div><table class="cmp"><thead><tr><th>البند</th><th>افهمها هيك</th><th>🧠 احفظا هيك</th></tr></thead><tbody><tr><td data-label="البند">الفترة R</td><td data-label="افهمها هيك">موعد مراجعة ثابت</td><td data-label="🧠 احفظا هيك">موعد ثابت</td></tr><tr><td data-label="البند">الحد الأقصى M</td><td data-label="افهمها هيك">السقف المسموح للمخزون</td><td data-label="🧠 احفظا هيك">سقف</td></tr><tr><td data-label="البند">كمية الطلب Q</td><td data-label="افهمها هيك">الحد الأقصى ناقص الموجود</td><td data-label="🧠 احفظا هيك">&lt;bdi dir="ltr"&gt;Q = M − It&lt;/bdi&gt;</td></tr></tbody></table><div class="example">⚠️ <b>فخ امتحان:</b> عكس النظامين: كمية ثابتة يعني كمية ثابتة وموعد متغير، وفترة ثابتة يعني موعد ثابت وكمية متغيرة.</div>
+<div class="men"><span class="tag">🧃 مع الآنسة أمينة مخازن</span>① حد أمينة الأقصى &lt;bdi dir="ltr"&gt;6,800&lt;/bdi&gt; كغ والموجود عند المراجعة &lt;bdi dir="ltr"&gt;2,000&lt;/bdi&gt; كغ
+② كمية الطلب: &lt;bdi dir="ltr"&gt;Q = 6,800 − 2,000 = 4,800&lt;/bdi&gt; كغ ✅</div>
+</div>
+<div class="block" id="count-systems">
+<h2><span class="idx">6</span> الجرد المستمر والدوري والنماذج الكلاسيكية</h2>
+<div class="key-line"><span class="k">📌 الفكرة</span>المستمر بيراقب دائماً، والدوري بيعدّ بنهاية الفترة.</div>
+<p>الأصناف القليلة الغالية بدها عين دائمة، والأصناف الكتيرة الرخيصة بيكفيها عدّ دوري.</p><div class="def-box">📖 <b>نماذج الجرد الكلاسيكية:</b> معظم نماذج الجرد الكلاسيكية معيارية في طبيعتها، وأهمها نموذج EOQ ونموذج (Q, r) للمراجعة الدورية كما يسميه الكتاب. <span class="src">📖 الكتاب ص189</span></div><table class="cmp"><thead><tr><th>البند</th><th>افهمها هيك</th><th>🧠 احفظا هيك</th></tr></thead><tbody><tr><td data-label="البند">جرد مستمر</td><td data-label="افهمها هيك">مطابقة فعلي مع سجلات ورقابة دائمة، لأصناف قليلة مكلفة</td><td data-label="🧠 احفظا هيك">دائم وغالي</td></tr><tr><td data-label="البند">جرد دوري</td><td data-label="افهمها هيك">تكلفة بضائع بنهاية الفترة، لأصناف متعددة منخفضة القيمة</td><td data-label="🧠 احفظا هيك">نهاية الفترة</td></tr><tr><td data-label="البند">تكلفة المبيعات</td><td data-label="افهمها هيك">مستمر: بعد كل بيع، دوري: عند الجرد</td><td data-label="🧠 احفظا هيك">توقيت المعرفة</td></tr></tbody></table><div class="example">⚠️ <b>فخ امتحان:</b> الجرد الدوري أسهل بالتسجيل اليدوي، والمستمر بيصير سهلاً ببرنامج محاسبة وباركود؛ السهولة مو معيار الاختيار الوحيد.</div>
+<div class="men"><span class="tag">🧃 مع الآنسة أمينة مخازن</span>عند أمينة: البرتقال صنف أساسي غالي الأثر فبيناسبه تتبع مستمر، وأكياس صغيرة رخيصة بيكفيها جرد دوري — تطبيق على معيار الكتاب: قليل ومكلف مقابل متعدد ومنخفض القيمة ✅</div>
+</div>
+<div class="block" id="demand-type">
+<h2><span class="idx">7</span> الطلب المستقل والتابع وقائمة المواد BOM</h2>
+<div class="key-line"><span class="k">📌 الفكرة</span>المنتج النهائي مستقل، ومكوناته تابعة إلو.</div>
+<p>الزبون بيطلب علبة عصير، فالأغطية والملصقات طلبها تابع لعدد العلب.</p><div class="def-box">📖 <b>الطلب المستقل والتابع:</b> الطلب المستقل هو الطلب على منتج نهائي، والطلب التابع هو الطلب على الأجزاء أو المجموعات الفرعية، وتوضح قائمة المواد BOM العلاقة بينهما. <span class="src">📖 الكتاب ص190</span></div><table class="cmp"><thead><tr><th>البند</th><th>افهمها هيك</th><th>🧠 احفظا هيك</th></tr></thead><tbody><tr><td data-label="البند">مستقل</td><td data-label="افهمها هيك">علبة العصير النهائية</td><td data-label="🧠 احفظا هيك">منتج نهائي</td></tr><tr><td data-label="البند">تابع</td><td data-label="افهمها هيك">غطاء وملصق وبرتقال للعلبة</td><td data-label="🧠 احفظا هيك">مكونات</td></tr><tr><td data-label="البند">MRP</td><td data-label="افهمها هيك">بيحسب كميات التابع وفترات إنتاجها واستلامها</td><td data-label="🧠 احفظا هيك">كمية وتوقيت</td></tr></tbody></table><div class="example">⚠️ <b>فخ امتحان:</b> MRP ما بيحسب الكمية بس؛ بياخد بالحسبان الفترات الزمنية اللازمة للإنتاج والاستلام كمان.</div>
+<div class="men"><span class="tag">🧃 مع الآنسة أمينة مخازن</span>① طلب متوقع &lt;bdi dir="ltr"&gt;19,000&lt;/bdi&gt; علبة، ولكل علبة غطاء واحد وملصقان بمثال أمينة
+② أغطية: &lt;bdi dir="ltr"&gt;19,000 × 1 = 19,000&lt;/bdi&gt;، ملصقات: &lt;bdi dir="ltr"&gt;19,000 × 2 = 38,000&lt;/bdi&gt; ✅</div>
+</div>
+<div class="block" id="abc-pareto">
+<h2><span class="idx">8</span> ABC وباريتو: ركّز على القليل عالي الأثر</h2>
+<div class="key-line"><span class="k">📌 الفكرة</span>مو كل الأصناف بتستاهل نفس الرقابة.</div>
+<p>أمينة بتشدّد الرقابة على الأصناف القليلة يلي بتصنع أغلب القيمة أو المشاكل، وبتخفف عن الباقي.</p><div class="def-box">📖 <b>تحليل باريتو أو ABC:</b> قاعدة 80-20: عشرون بالمئة أو أقل من الأسباب مسؤولة عن ثمانين بالمئة من مشاكل المصنع، ويُستخدم لتحليل الأعطال من حيث التردد والوقت. <span class="src">📖 الكتاب ص205</span></div><table class="cmp"><thead><tr><th>البند</th><th>افهمها هيك</th><th>🧠 احفظا هيك</th></tr></thead><tbody><tr><td data-label="البند">القليل المؤثر</td><td data-label="افهمها هيك">أصناف أو أسباب قليلة بأثر كبير</td><td data-label="🧠 احفظا هيك">&lt;bdi dir="ltr"&gt;20%&lt;/bdi&gt;</td></tr><tr><td data-label="البند">الأثر الكبير</td><td data-label="افهمها هيك">أغلب القيمة أو المشاكل من هالقليل</td><td data-label="🧠 احفظا هيك">&lt;bdi dir="ltr"&gt;80%&lt;/bdi&gt;</td></tr><tr><td data-label="البند">الرقابة</td><td data-label="افهمها هيك">تشديد على المؤثر وتخفيف عن الباقي</td><td data-label="🧠 احفظا هيك">ركّز عينك</td></tr></tbody></table><div class="example">⚠️ <b>فخ امتحان:</b> تنبيه مصدر: فصل 10 بيذكر ABC ككلمة مفتاحية وهدف تعليمي بلا شرح ولا نسب فئات؛ شرح باريتو 80-20 موجود بفصل الصيانة ص205، فما مننسب للكتاب نسب A/B/C ما ذكرها.</div>
+<div class="men"><span class="tag">🧃 مع الآنسة أمينة مخازن</span>① عند أمينة &lt;bdi dir="ltr"&gt;10&lt;/bdi&gt; أصناف قيمتها &lt;bdi dir="ltr"&gt;10,000,000&lt;/bdi&gt; ل.س
+② صنفان = &lt;bdi dir="ltr"&gt;20%&lt;/bdi&gt; من الأصناف وقيمتهما &lt;bdi dir="ltr"&gt;8,000,000&lt;/bdi&gt; = &lt;bdi dir="ltr"&gt;80%&lt;/bdi&gt; من القيمة
+③ الباقي &lt;bdi dir="ltr"&gt;8&lt;/bdi&gt; أصناف بقيمة &lt;bdi dir="ltr"&gt;2,000,000&lt;/bdi&gt; ل.س، فالرقابة الأشد على الصنفين ✅</div>
+</div>
+<div class="block" id="eoq">
+<h2><span class="idx">9</span> نموذج EOQ الأساسي وافتراضاته</h2>
+<div class="key-line"><span class="k">📌 الفكرة</span>الكمية المثلى وين تكلفة الطلب بتساوي تكلفة الاحتفاظ.</div>
+<p>طلبات صغيرة كتيرة بتكلّف إجراءات، وطلبات كبيرة بتكلّف تخزين. EOQ نقطة التوازن.</p><div class="def-box">📖 <b>كمية الطلب الاقتصادية EOQ:</b> حجم أو كمية الأمر لعنصر معين من المخزون الذي يترتب عليه أقل تكاليف مخزون إجمالية خلال الفترة. <span class="src">📖 الكتاب ص191</span></div><table class="cmp"><thead><tr><th>البند</th><th>افهمها هيك</th><th>🧠 احفظا هيك</th></tr></thead><tbody><tr><td data-label="البند">المعادلة</td><td data-label="افهمها هيك">جذر ضعف الطلب × تكلفة الطلب ÷ تكلفة احتفاظ الوحدة</td><td data-label="🧠 احفظا هيك">&lt;bdi dir="ltr"&gt;EOQ = √(2DC/I)&lt;/bdi&gt;</td></tr><tr><td data-label="البند">الافتراضات</td><td data-label="افهمها هيك">طلب معروف ثابت، أسعار وتكاليف ثابتة، طاقة غير محدودة، لا نفاد</td><td data-label="🧠 احفظا هيك">ثبات وانتظام</td></tr><tr><td data-label="البند">التوازن</td><td data-label="افهمها هيك">عند الأمثل تكلفة الطلب = تكلفة الاحتفاظ</td><td data-label="🧠 احفظا هيك">تساوي التكلفتين</td></tr></tbody></table><div class="example">⚠️ <b>فخ امتحان:</b> إذا I نسبة من سعر الوحدة P فالمقام P×I، وإذا I تكلفة احتفاظ الوحدة نفسها فالمقام I فقط؛ الخلط بيناتن غلطة شائعة، والكتاب بيقول غالباً مناخد I فقط.</div>
+<div class="men"><span class="tag">🧃 مع الآنسة أمينة مخازن</span>① طلب سنوي &lt;bdi dir="ltr"&gt;D = 10,000&lt;/bdi&gt; وحدة، تكلفة طلب &lt;bdi dir="ltr"&gt;C = 50,000&lt;/bdi&gt; ل.س، احتفاظ وحدة &lt;bdi dir="ltr"&gt;I = 1,000&lt;/bdi&gt; ل.س
+② &lt;bdi dir="ltr"&gt;EOQ = √(2 × 10,000 × 50,000 ÷ 1,000) = √1,000,000 = 1,000&lt;/bdi&gt; وحدة
+③ عدد الطلبات &lt;bdi dir="ltr"&gt;10&lt;/bdi&gt;، تكلفة الطلب &lt;bdi dir="ltr"&gt;500,000&lt;/bdi&gt; والاحتفاظ &lt;bdi dir="ltr"&gt;(1,000÷2) × 1,000 = 500,000&lt;/bdi&gt; ل.س ✅</div>
+</div>
+<div class="block" id="eoq-discount">
+<h2><span class="idx">10</span> EOQ مع الخصم</h2>
+<div class="key-line"><span class="k">📌 الفكرة</span>الخصم بيغري بالكمية الكبيرة، والحكم للتكلفة الإجمالية.</div>
+<p>أمينة ما بتشتري أكتر بس لأنو في خصم؛ بتقارن مجموع الطلب والتخزين والتأمين والشراء.</p><div class="def-box">📖 <b>كمية الطلب المثلى مع الخصم:</b> إما EOQ أو أي حد أدنى لكمية فوق EOQ مؤهل لخصم إضافي، وتُحدد الكمية المثلى بمقارنة إجمالي تكلفة المخزون للكميات المختلفة. <span class="src">📖 الكتاب ص193</span></div><table class="cmp"><thead><tr><th>البند</th><th>افهمها هيك</th><th>🧠 احفظا هيك</th></tr></thead><tbody><tr><td data-label="البند">مرشحون</td><td data-label="افهمها هيك">EOQ وحدود الخصم الأعلى منها</td><td data-label="🧠 احفظا هيك">قارن المرشحين</td></tr><tr><td data-label="البند">التكلفة الإجمالية</td><td data-label="افهمها هيك">طلب + تخزين + تأمين + شراء</td><td data-label="🧠 احفظا هيك">المجموع بيحكم</td></tr><tr><td data-label="البند">كمية تحت EOQ</td><td data-label="افهمها هيك">بتُهمل ولو عليها خصم أصغر</td><td data-label="🧠 احفظا هيك">تحت الأمثل برا</td></tr></tbody></table><div class="example">⚠️ <b>فخ امتحان:</b> أكبر خصم مو دائماً الأرخص إجمالاً، لأنو التخزين والتأمين بيزيدوا مع الكمية.</div>
+<div class="men"><span class="tag">🧃 مع الآنسة أمينة مخازن</span>بمثال الكتاب BIKO: إجمالي التكلفة عند &lt;bdi dir="ltr"&gt;252&lt;/bdi&gt; وحدة &lt;bdi dir="ltr"&gt;983,975&lt;/bdi&gt;، وعند &lt;bdi dir="ltr"&gt;500&lt;/bdi&gt; وحدة &lt;bdi dir="ltr"&gt;964,900&lt;/bdi&gt;، وعند &lt;bdi dir="ltr"&gt;1,000&lt;/bdi&gt; وحدة &lt;bdi dir="ltr"&gt;948,200&lt;/bdi&gt; دولار
+① الأقل هو &lt;bdi dir="ltr"&gt;948,200&lt;/bdi&gt; فالكمية المثلى &lt;bdi dir="ltr"&gt;1,000&lt;/bdi&gt; وحدة ✅</div>
+</div>
+<div class="block" id="rop">
+<h2><span class="idx">11</span> نقطة إعادة الطلب والعدد الأمثل للأوامر</h2>
+<div class="key-line"><span class="k">📌 الفكرة</span>EOQ بيجاوب قديش نطلب، وROP بيجاوب إيمتى نطلب.</div>
+<p>أمينة بتطلب قبل ما تنزل تحت مخزون الأمان، مع حساب استهلاك أيام المهلة.</p><div class="def-box">📖 <b>نقطة إعادة الطلب ROP:</b> متوسط الاستخدام اليومي مضروباً بمتوسط المهلة الزمنية بالأيام، زائد مخزون الأمان. <span class="src">📖 الكتاب ص195</span></div><table class="cmp"><thead><tr><th>البند</th><th>افهمها هيك</th><th>🧠 احفظا هيك</th></tr></thead><tbody><tr><td data-label="البند">ROP</td><td data-label="افهمها هيك">استهلاك المهلة + مخزون الأمان</td><td data-label="🧠 احفظا هيك">إيمتى نطلب</td></tr><tr><td data-label="البند">عدد مرات الشراء</td><td data-label="افهمها هيك">الطلب السنوي ÷ EOQ</td><td data-label="🧠 احفظا هيك">&lt;bdi dir="ltr"&gt;D ÷ EOQ&lt;/bdi&gt;</td></tr><tr><td data-label="البند">بديل بلا أمان معروف</td><td data-label="افهمها هيك">أقصى استخدام يومي × أقصى مهلة</td><td data-label="🧠 احفظا هيك">الأقصى × الأقصى</td></tr></tbody></table><div class="example">⚠️ <b>فخ امتحان:</b> نقطة إعادة الطلب عادة أعلى بقليل من مخزون الأمان مع مراعاة وقت التسليم، ومو مساوية إلو.</div>
+<div class="men"><span class="tag">🧃 مع الآنسة أمينة مخازن</span>① استهلاك &lt;bdi dir="ltr"&gt;400&lt;/bdi&gt; كغ/يوم، مهلة &lt;bdi dir="ltr"&gt;3&lt;/bdi&gt; أيام، أمان &lt;bdi dir="ltr"&gt;800&lt;/bdi&gt; كغ
+② &lt;bdi dir="ltr"&gt;ROP = 400 × 3 + 800 = 2,000&lt;/bdi&gt; كغ؛ إذا نزل المخزون عنها منطلب
+③ بطلب سنوي &lt;bdi dir="ltr"&gt;10,000&lt;/bdi&gt; وEOQ &lt;bdi dir="ltr"&gt;1,000&lt;/bdi&gt;: مرات الشراء &lt;bdi dir="ltr"&gt;10,000 ÷ 1,000 = 10&lt;/bdi&gt; ✅</div>
+</div>
+
+<div class="block" id="lab"><h2><span class="idx">🧪</span> 🧪 مختبر أمينة: كمية الطلب الاقتصادية</h2><div id="activity-lab"></div></div>
+<div class="block" id="sort"><h2><span class="idx">🗂️</span> لعبة تصنيف — حط كل بند بمكانو</h2><div id="activity-sort"></div></div>
+<div class="block" id="g-match"><h2><span class="idx">🔗</span> لعبة الوصل — وصّل الفكرة بصاحبها</h2><p class="g-hint">عالموبايل: اضغط الفكرة أو العالم أول، بعدين اضغط الوصل الصح إلو.</p><div id="game-match"></div></div>
+<div class="block" id="mega"><h2><span class="idx">🧩</span> مثال شامل: قرار أمينة لطلب البرتقال</h2><p>منجمع الفصل كلو بقرار واحد: قديش تطلب أمينة، وإيمتى، وشو حدود مخزونها.</p><ol><li>① الاستهلاك &lt;bdi dir="ltr"&gt;400&lt;/bdi&gt; كغ/يوم والمهلة &lt;bdi dir="ltr"&gt;3&lt;/bdi&gt; أيام فطلب المهلة &lt;bdi dir="ltr"&gt;1,200&lt;/bdi&gt; كغ</li><li>② مخزون الأمان &lt;bdi dir="ltr"&gt;800&lt;/bdi&gt; كغ فنقطة إعادة الطلب &lt;bdi dir="ltr"&gt;2,000&lt;/bdi&gt; كغ</li><li>③ كمية الطلب &lt;bdi dir="ltr"&gt;6,000&lt;/bdi&gt; كغ فالحد الأقصى &lt;bdi dir="ltr"&gt;6,800&lt;/bdi&gt; كغ والأدنى &lt;bdi dir="ltr"&gt;800&lt;/bdi&gt; كغ</li><li>④ المخزون الحالي &lt;bdi dir="ltr"&gt;6,000&lt;/bdi&gt; كغ بيكفي &lt;bdi dir="ltr"&gt;15&lt;/bdi&gt; يوماً وهو فوق نقطة الطلب فما في طلب فوري</li><li>⑤ بس يوصل &lt;bdi dir="ltr"&gt;2,000&lt;/bdi&gt; كغ بتطلب أمينة، وبتراقب الصنفين عاليي الأثر بمنطق باريتو/ABC ✅</li></ol></div>
+<div class="block" id="flash"><h2><span class="idx">🗂️</span> بطاقات فلاش — اضغط على البطاقة لتقلبها</h2><div id="activity-flash"></div></div>
+<div class="next-actions">
+<a href="chapter-10-practice.html" class="btn btn-teal">تدرّب على أسئلة الفصل (20 سؤال)</a>
+<a href="chapter-10-exam.html" class="btn btn-primary">امتحان الفصل (12 سؤال)</a>
+<a href="../pages/book-questions.html#ch-10" class="btn" style="background:#ea580c;color:#fff;border-color:#9a3412;">📘 أسئلة الكتاب لهالفصل</a>
+<a href="../index.html" class="btn btn-ghost">رجوع لخارطة المقرر</a>
+</div>
+</div>
+<div class="wrap" style="margin-bottom:28px"><div id="comments"></div></div>
+<div class="sc-mark" style="text-align:center;color:#8a94a6;font-size:.85rem;margin:2rem auto 0;padding-top:1rem;border-top:1px dashed #d5dbe5;max-width:920px">📚 Support Channel — منصة مراجعة مقررات BSCM</div>
+<footer class="site-footer">
+  <img src="../../../assets/img/support-channel-logo.png" alt="Support Channel" class="footer-logo">
+  <div class="footer-brand">Support Channel</div>
+  <div class="footer-links">
+    <a href="https://t.me/karkinlysupportchannel" target="_blank" rel="noopener">📢 قناة التلغرام</a>
+    <a href="https://t.me/karkinlySupportGroup" target="_blank" rel="noopener">💬 غروب النقاش</a>
+    <a href="https://t.me/SVU_BSCM_BOT" target="_blank" rel="noopener">🎥 بوت المحاضرات المسجلة</a>
+  </div>
+  <div class="prepared-by">Prepared by: Bashar Karkinly</div>
+  <div class="copyright">كلن ع تلغرام 🔵 · جميع الحقوق محفوظة لقناة Support Channel</div>
+</footer><script src="../../../assets/config.js"></script>
+<script src="../../../assets/auth.js"></script>
+<script src="../../../assets/shell.js?v=20261221final"></script>
+<script>SCShell.init();</script>
+<script src="../../../assets/comments.js"></script>
+<script>SCComments.mount(document.getElementById("comments"),{course_id:"BQM501",chapter_id:"10",lazy:true});</script>
+<script>window.SITE_PREFIX = "../";</script>
+<script src="../assets/app.js?v=20261222bqm501"></script>
+<script src="../assets/data/course-manifest.js?v=20261222bqm501"></script>
+<script src="../assets/data/glossary.js?v=20261222bqm501"></script>
+<script src="../assets/extras.js?v=20261222bqm501"></script>
+<script src="../assets/data/ch10-flashcards.js?v=20261222bqm501"></script>
+<script>
+renderEoqLab("activity-lab"); renderSortGame("activity-sort", {"hint": "صنّف كل عنصر بمكانو الصح.", "buckets": [{"key": "order", "label": "تكلفة تحضير طلب"}, {"key": "hold", "label": "تكلفة احتفاظ"}, {"key": "stockout", "label": "تكلفة نفاد"}], "items": [{"text": "إعداد أمر الشراء ومتابعته", "bucket": "order", "why": "إجراء لكل طلبية"}, {"text": "تأمين المخزون وإيجار المخزن", "bucket": "hold", "why": "أعباء حفظ المخزون"}, {"text": "ربح مبيعات ضائعة عند الانقطاع", "bucket": "stockout", "why": "نفاد خارجي"}, {"text": "فحص الشحنة وتسوية الفاتورة", "bucket": "order", "why": "من إجراءات الطلبية"}, {"text": "تلف البرتقال وتقادمه", "bucket": "hold", "why": "من أعباء التخزين"}, {"text": "غرامة تأخير تنفيذ عقد", "bucket": "stockout", "why": "نتيجة عدم التموين"}]});
+renderMatchGame("game-match", [{"left": "باريتو وABC", "right": "قاعدة 80-20 وتركيز الرقابة"}, {"left": "EOQ", "right": "أقل تكلفة مخزون إجمالية"}, {"left": "ROP", "right": "إيمتى نطلب قبل النفاد"}, {"left": "BOM", "right": "قائمة مواد تربط المستقل بالتابع"}, {"left": "MRP", "right": "كميات المكونات وفتراتها"}, {"left": "مخزون الأمان SS", "right": "الحد الأدنى للمستوى"}], {right:"الفكرة", left:"المفكر / المصطلح", intro:"كل فكرة إلها صاحب أو معنى واحد صح."});
+renderFlashcards("activity-flash", CH10_FLASHCARDS);
+</script>
+</body>
+</html>

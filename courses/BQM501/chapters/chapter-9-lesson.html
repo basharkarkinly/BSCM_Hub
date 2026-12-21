@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>الفصل 9: الجودة والتخطيط والرقابة | BQM501</title>
+<meta name="description" content="شرح مبسّط، مختبرات تفاعلية وتدريب وامتحان نهائي شامل لمقرر BQM501 إدارة العمليات — مجاناً على Support Channel.">
+<meta property="og:type" content="website"><meta property="og:site_name" content="Support Channel">
+<meta property="og:title" content="الفصل 9: الجودة والتخطيط والرقابة | BQM501">
+<meta property="og:description" content="إدارة العمليات مع الآنسة أمينة مخازن، وكل سؤال مربوط بفقرة الدرس وصفحة الكتاب.">
+<meta property="og:url" content="https://basharkarkinly.github.io/BSCM_Hub/courses/BQM501/">
+<meta property="og:image" content="https://basharkarkinly.github.io/BSCM_Hub/assets/img/og-cover.jpg?v=2">
+<meta property="og:locale" content="ar_AR">
+<link rel="icon" type="image/png" sizes="192x192" href="../../../assets/img/favicon.png">
+<style>.guard{visibility:hidden}</style>
+<link rel="stylesheet" href="../assets/style.css?v=20261222bqm501">
+<link rel="stylesheet" href="../assets/extras.css?v=20261222bqm501">
+</head>
+<body class="guard">
+<div class="topbar">
+  <div class="brand"><a href="../../../index.html" title="الصفحة الرئيسية" style="display:flex;"><img src="../../../assets/img/support-channel-logo.png" alt="Support Channel" class="brand-logo"></a><a href="../index.html" style="text-decoration:none;">BQM501 — إدارة العمليات</a></div>
+  <nav><a href="../index.html">خارطة المقرر</a></nav>
+</div>
+
+<div class="lesson-header"><div class="wrap">
+<div class="eyebrow">الفصل 9</div>
+<h1>الجودة والتخطيط والرقابة</h1>
+<p>علبة عصير أمينة سعرها &lt;bdi dir="ltr"&gt;5,000&lt;/bdi&gt; وكلفتها &lt;bdi dir="ltr"&gt;3,500&lt;/bdi&gt; ل.س، فكل علبة معيبة بتاكل الربح ورضا الزبون: شو الجودة، وشو بتكلف، وبأي أدوات منضبطها؟</p>
+</div></div>
+<div class="wrap content">
+<div class="chapter-intro-box">
+<h4>🔑 كلمات مفتاحية</h4><div><span class="keyword-chip">جودة المنتج</span><span class="keyword-chip">جودة الخدمة</span><span class="keyword-chip">تكاليف الجودة</span><span class="keyword-chip">مراقبة الجودة</span><span class="keyword-chip">أدوات ضبط الجودة السبع</span><span class="keyword-chip">باريتو Pareto</span><span class="keyword-chip">خرائط التحكم SPC</span><span class="keyword-chip">Poka-Yoke منع الخطأ</span></div>
+<h4 style="margin-top:14px;">🎯 بعد هالفصل لازم تقدر:</h4><ul><li>تعرّف الجودة ومحدداتها والمسؤولية عنها وفرق المنتج عن الخدمة</li><li>تصنّف تكاليف الجودة وتحسب قرار الفحص أو عدمه</li><li>تستعمل أدوات الجودة السبع والجديدة وتقرأ خرائط التحكم</li></ul>
+</div>
+<div class="block" id="top-ideas"><h2><span class="idx">🎯</span> أهم أفكار الفصل للامتحان</h2>
+<table class="cmp"><tr><th>قديش بتجي</th><th>الفكرة</th></tr><tr><td data-label="قديش بتجي">🔥🔥🔥 كتير كتير</td><td data-label="الفكرة"><a href="#quality-costs">تكاليف الجودة: منع وتقييم وفشل داخلي وخارجي</a></td></tr><tr><td data-label="قديش بتجي">🔥🔥🔥 كتير كتير</td><td data-label="الفكرة"><a href="#inspection">قرار الفحص الكامل أو عدم الفحص EC وAC وM</a></td></tr><tr><td data-label="قديش بتجي">🔥🔥 كتير</td><td data-label="الفكرة"><a href="#pareto-flow">باريتو 80/20 ومخطط التبعثر</a></td></tr><tr><td data-label="قديش بتجي">🔥🔥 كتير</td><td data-label="الفكرة"><a href="#control-charts">خرائط التحكم الإحصائي وحدا UCL وLCL</a></td></tr><tr><td data-label="قديش بتجي">🔥 أحياناً</td><td data-label="الفكرة"><a href="#new-tools">الأدوات السبع الجديدة لإدارة الجودة</a></td></tr>
+<tr><td data-label="قديش بتجي">🧩</td><td data-label="الفكرة"><a href="#mega">المثال الشامل بنهاية الفصل</a></td></tr></table></div>
+<div class="men"><span class="tag">🧃 الآنسة أمينة مخازن — مثالنا بكل المادة</span>
+<p style="margin:0">الآنسة أمينة مخازن مديرة مخازن وعمليات معمل عصير «برتقالة الشام»: إنتاج 18,000 علبة/شهر، 24 عاملاً (750 علبة للعامل)، طاقة تصميمية 24,000 وفعالة 20,000، طلب متوقع 19,000، مخزون برتقال 6,000 كغ باستهلاك 400 كغ/يوم (15 يوماً)، سعر العلبة 5,000 وتكلفتها 3,500 ل.س. نفس الأرقام بكل الفصول.</p></div>
+<div class="block" id="quality-concept">
+<h2><span class="idx">1</span> شو يعني جودة؟ منتج ولا خدمة؟</h2>
+<div class="key-line"><span class="k">📌 الفكرة</span>الزبون بيقارن توقعو مع يلي وصلو، والجودة هي الحكم.</div>
+<p>منتج بيلبي التوقعات أو بيتجاوزها بيعمل رضا. التوافق مع المتطلبات والصلاحية للاستخدام جوهر رضا العملاء ومقياس جودة أداء المنتج بالسوق. Kotler عرّف الخدمة نشاطاً غير ملموس أساساً لا يؤثر على ملكية. جودة المنتج على طبيعتو وجودة الخدمة على مقدمها، ومقارنة الخدمات أصعب.</p><div class="def-box">📖 <b>الجودة (ISO):</b> الدرجة التي تلبي بها مجموعة من الخصائص المتأصلة المتطلبات؛ ومجموع ميزات وخصائص المنتج أو الخدمة التي تؤثر في قدرته على تلبية الاحتياجات المعلنة أو الضمنية. <span class="src">📖 الكتاب ص158</span></div><table class="cmp"><thead><tr><th>البند</th><th>افهمها هيك</th><th>🧠 احفظا هيك</th></tr></thead><tbody><tr><td data-label="البند">جودة منتج</td><td data-label="افهمها هيك">ميزات بتلبي رغبات المستهلك وخالية من العيوب</td><td data-label="🧠 احفظا هيك">ميزات بلا عيوب</td></tr><tr><td data-label="البند">ملموسية وتخزين</td><td data-label="افهمها هيك">منتج بينحمل وبيتخزن، خدمة قابلة للتلف وما بتتخزن</td><td data-label="🧠 احفظا هيك">منتج بيقعد</td></tr><tr><td data-label="البند">ملكية وإرجاع</td><td data-label="افهمها هيك">منتج بينمتلك وبيرجع للبائع، خدمة لا ولا</td><td data-label="🧠 احفظا هيك">خدمة ما بترجع</td></tr></tbody></table><div class="example">⚠️ <b>فخ امتحان:</b> الجودة مو وظيفة كيفية رؤية البائع؛ هي كيفية رؤية العميل للمنتج أو الخدمة يلي تلقاها. جدول الكتاب ص161 بيقول قيمة المنتج بيشتقها العميل وقيمة الخدمة بيقدمها المزود، وفاتورة المنتج مرة وحدة والخدمة اشتراكات مستمرة؛ احفظها كما هي للامتحان.</div>
+<div class="men"><span class="tag">🧃 مع الآنسة أمينة مخازن</span>زبون أمينة بيتوقع عصيراً طازجاً بطعم ثابت؛ علبة حامضة وحدة بتخلي حكمو على الجودة كلها ينزل، ولو المعمل شايف حالو ممتازاً. علبة عصير أمينة منتج بيتخزن وبيرجع إذا معيبة، أما توصيلها للزبون فخدمة: إذا تأخرت ما بتنعاد ولا بتتخزن، وجودتها على السائق والموزع.</div>
+</div>
+<div class="block" id="determinants-benefits">
+<h2><span class="idx">2</span> محددات الجودة وفوائدها والمسؤولية عنها</h2>
+<div class="key-line"><span class="k">📌 الفكرة</span>تصميم ومطابقة وسهولة استخدام وخدمة بعد التسليم.</div>
+<p>جودة التصميم ميزات بينضمّنها المصمم، المطابقة توافق مع نيتو، سهولة الاستخدام بترفع فرص الاستعمال الصحيح والآمن، وبعد التسليم استدعاء وإصلاح واستبدال. الإدارة العليا بتموّل وبتصادق على المعايير، قسم السيطرة على الجودة بيقيس الكلف، التسويق بيستشعر رفض الزبون أولاً، المجهّز مسؤول عن مطابقة مواده، والإدارة التقنية بتحط المعايير الفنية.</p><div class="def-box">📖 <b>جودة المطابقة:</b> الدرجة التي تتوافق بها السلع أو الخدمات مع نية المصممين. <span class="src">📖 الكتاب ص161</span></div><table class="cmp"><thead><tr><th>البند</th><th>افهمها هيك</th><th>🧠 احفظا هيك</th></tr></thead><tbody><tr><td data-label="البند">تصميم ومطابقة</td><td data-label="افهمها هيك">شو صممنا وشو طلع فعلياً</td><td data-label="🧠 احفظا هيك">نية ونتيجة</td></tr><tr><td data-label="البند">فوائد إدارة الجودة</td><td data-label="افهمها هيك">إنتاجية أعلى وكلف أقل وصورة وولاء وربحية</td><td data-label="🧠 احفظا هيك">الكل بيربح</td></tr><tr><td data-label="البند">سيطرة على الجودة وتسويق</td><td data-label="افهمها هيك">قياس كلف، واستشعار فقدان المنتج صفاتو عند الزبون</td><td data-label="🧠 احفظا هيك">قِس واسمع</td></tr></tbody></table><div class="example">⚠️ <b>فخ امتحان:</b> سهولة الاستخدام بتزيد الفرص بس ما بتضمن الاستعمال للغرض المقصود بشكل صحيح وآمن. قرار الرفض أو القبول عند الزبون بيستشعرو التسويق أولاً، مو قسم الإنتاج.</div>
+<div class="men"><span class="tag">🧃 مع الآنسة أمينة مخازن</span>تصميم علبة أمينة بفتحة سهلة (تصميم)، وتعبئة مطابقة للوزن المعلن (مطابقة)، وتعليمات حفظ واضحة، واستبدال فوري للعلبة المعيبة (بعد التسليم). إذا برتقال المورّد حامض، المسؤولية مفوّضة إلو بمعيار تعاقدي واضح ونظام تقييم مجهزين، وأمينة بتساعدو فنياً لين ما يستقر أداؤه.</div>
+</div>
+<div class="block" id="quality-costs">
+<h2><span class="idx">3</span> تكاليف الجودة: منع وتقييم وفشل</h2>
+<div class="key-line"><span class="k">📌 الفكرة</span>ادفع قبل الصنع أو بعده أو عند الزبون؛ الأرخص المنع.</div>
+<p>المنع قبل صنع المنتج (مواصفات وتدريب وتخطيط)، التقييم بعد الصنع وقبل الشحن (كشف واختبار وتفتيش)، والفشل بسبب العيوب داخلياً قبل الزبون أو خارجياً بعد وصولو إلو.</p><div class="def-box">📖 <b>كلف الجودة (BS 6143 وTaguchi):</b> كلفة ضمان الجودة بالإضافة إلى الخسارة الناتجة عن عدم الوصول إلى مستوى الجودة المرغوب (BS 6143)؛ والخسارة المالية المنقولة للمجتمع بعد شحن المنتج (Taguchi). <span class="src">📖 الكتاب ص162</span></div><table class="cmp"><thead><tr><th>البند</th><th>افهمها هيك</th><th>🧠 احفظا هيك</th></tr></thead><tbody><tr><td data-label="البند">منع وتقييم</td><td data-label="افهمها هيك">خاضعة لسيطرة الإدارة وبتزيد مع مستوى الجودة</td><td data-label="🧠 احفظا هيك">ادفع لتضمن</td></tr><tr><td data-label="البند">فشل داخلي</td><td data-label="افهمها هيك">عيب انكشف قبل الزبون: إعادة عمل وخردة</td><td data-label="🧠 احفظا هيك">قبل الشحن</td></tr><tr><td data-label="البند">فشل خارجي</td><td data-label="افهمها هيك">عيب وصل للزبون: جزاءات ومبيعات وسمعة</td><td data-label="🧠 احفظا هيك">عند الزبون أغلى</td></tr></tbody></table><div class="example">⚠️ <b>فخ امتحان:</b> لا تعكس: المنع لمنع الأخطاء والعمل الصحيح من البدء، والتقييم لضمان توافق المنجز مع المتطلبات؛ أسئلة الكتاب بتعكسهما عمداً.</div>
+<div class="men"><span class="tag">🧃 مع الآنسة أمينة مخازن</span>① فرض تمرين: منع 400,000 وتقييم 300,000 ل.س بالشهر
+② فشل داخلي: عيوب 2% من 18,000 = 360 علبة × كلفة 3,500 = 1,260,000 ل.س
+③ فشل خارجي: مرتجعات 90 علبة × سعر 5,000 = 450,000 ل.س
+④ مجموع كلف الجودة: 400,000+300,000+1,260,000+450,000 = 2,410,000 ل.س ✅</div>
+</div>
+<div class="block" id="qc-goals">
+<h2><span class="idx">4</span> مراقبة الجودة: أهداف وفوائد</h2>
+<div class="key-line"><span class="k">📌 الفكرة</span>ضمان تحقيق المعايير الموضوعة بتباين مقبول.</div>
+<p>الكمال مستحيل تقريباً، فمنحط معايير لمقدار التباين المقبول. الأهداف: كلفة وحدة أقل، استعمال أفضل للموارد، خطوات علاجية، رضا مستهلك، تحديد أخطاء، خردة أقل.</p><div class="def-box">📖 <b>مراقبة الجودة Quality Control:</b> مجموعة الأساليب والنشاطات المصممة لتحقيق متطلبات الجودة، ومراقبة الأداء والتخلص من أسباب الأداء غير المقنع في مراحل دورة الجودة للحصول على نتائج اقتصادية فعالة. <span class="src">📖 الكتاب ص164</span></div><table class="cmp"><thead><tr><th>البند</th><th>افهمها هيك</th><th>🧠 احفظا هيك</th></tr></thead><tbody><tr><td data-label="البند">هدف رئيسي</td><td data-label="افهمها هيك">العمل يحقق المعايير ويلبي حاجة العميل</td><td data-label="🧠 احفظا هيك">حقق المعيار</td></tr><tr><td data-label="البند">فوائد داخلية</td><td data-label="افهمها هيك">جودة وإنتاجية وحصة وأرباح وهدر وصيانة أقل</td><td data-label="🧠 احفظا هيك">جوّا المعمل</td></tr><tr><td data-label="البند">فوائد خارجية</td><td data-label="افهمها هيك">رضا وولاء وإقبال متكرر وحصة وأرباح بالسوق</td><td data-label="🧠 احفظا هيك">برّا بالسوق</td></tr></tbody></table><div class="example">⚠️ <b>فخ امتحان:</b> ارتفاع أسعار المنتجات مو فائدة داخلية؛ ضبط الجودة بيخلي الأسعار منافسة وبيزيد الحصة والأرباح.</div>
+<div class="men"><span class="tag">🧃 مع الآنسة أمينة مخازن</span>أمينة بتحط حداً مقبولاً لتباين وزن العلبة وطعمها، وبتتابعو بدل ما تطالب بكمال مستحيل بيوقف الخط كل ساعة.</div>
+</div>
+<div class="block" id="inspection">
+<h2><span class="idx">5</span> قرار الفحص: كامل ولا بلا فحص؟</h2>
+<div class="key-line"><span class="k">📌 الفكرة</span>قارن كلفة فحص الوحدة بكلفة عيبها مضروبة بنسبتو.</div>
+<p>EC كلفة فحص الوحدة وAC كلفة إضافية للمعيبة وM نسبة المعيب المعتادة وN عدد الوحدات. الفحص الكامل بيكلف N×EC وعدم الفحص N×M×AC، وبيتساووا عند M = EC/AC.</p><div class="def-box">📖 <b>نقطة تساوي الفحص وعدمه:</b> يتساوى الفحص وعدمه عندما تكون النسبة المئوية للوحدات المعيبة M مساوية لكلفة فحص الوحدة مقسومة على التكلفة الإضافية للوحدة المعيبة EC/AC. <span class="src">📖 الكتاب ص166</span></div><table class="cmp"><thead><tr><th>البند</th><th>افهمها هيك</th><th>🧠 احفظا هيك</th></tr></thead><tbody><tr><td data-label="البند">فحص كامل</td><td data-label="افهمها هيك">TC = N×EC والمعيب بينكشف كلو</td><td data-label="🧠 احفظا هيك">افحص الكل</td></tr><tr><td data-label="البند">بلا فحص</td><td data-label="افهمها هيك">TC = N×M×AC ومنتحمل كلفة العيوب</td><td data-label="🧠 احفظا هيك">تحمّل العيب</td></tr><tr><td data-label="البند">القرار</td><td data-label="افهمها هيك">إذا M أكبر من EC/AC افحص، وإذا أصغر لا تفحص</td><td data-label="🧠 احفظا هيك">قارن النسبتين</td></tr></tbody></table><div class="example">⚠️ <b>فخ امتحان:</b> مثال الكتاب: EC=0.2 ل.س وAC=10 وM=3%، فـEC/AC=2% أصغر من M ولهيك الفحص الكامل أفضل (200 مقابل 300 ل.س).</div>
+<div class="men"><span class="tag">🧃 مع الآنسة أمينة مخازن</span>① علب أمينة N=18,000 وفرض EC=100 ل.س وAC=3,500 ل.س وM=2%
+② فحص كامل: &lt;bdi dir="ltr"&gt;18,000×100 = 1,800,000&lt;/bdi&gt; ل.س
+③ بلا فحص: &lt;bdi dir="ltr"&gt;18,000×0.02×3,500 = 1,260,000&lt;/bdi&gt; ل.س
+④ EC/AC = 100÷3,500 ≈ 2.86% أكبر من M=2% فعدم الفحص أرخص بهالأرقام ✅</div>
+</div>
+<div class="block" id="tools-overview">
+<h2><span class="idx">6</span> أدوات الجودة وPoka-Yoke</h2>
+<div class="key-line"><span class="k">📌 الفكرة</span>أدوات مصوّرة ورقمية، سهلة وموثوقة، ومنع خطأ قبل حدوثو.</div>
+<p>الأدوات وسائل لأداء مهمة بفعالية وإجراءات محددة، بتشتغل فرادى وبكفاءة أكبر سوا. والمدرسة اليابانية طوّرت Poka-Yoke لمنع الأخطاء واكتشافها قبل ما تصير منتجاً معيباً وصولاً لعيوب صفرية.</p><div class="def-box">📖 <b>أدوات الجودة:</b> وسائل أو طرق مصممة لأداء مهمة معينة على نحو فعال وفقاً لإجراءات محددة، تمكّن من استهداف أنشطة التحسين والتغيير في إدارة الجودة ودعمها. <span class="src">📖 الكتاب ص167</span></div><table class="cmp"><thead><tr><th>البند</th><th>افهمها هيك</th><th>🧠 احفظا هيك</th></tr></thead><tbody><tr><td data-label="البند">مصوّرة ورقمية</td><td data-label="افهمها هيك">عرض بصري سريع وأرقام مفضلة بالقرار</td><td data-label="🧠 احفظا هيك">شوف وقرّر</td></tr><tr><td data-label="البند">شرطان</td><td data-label="افهمها هيك">سهولة استخدام وتعلم وتطبيق، وثقة بالنتائج</td><td data-label="🧠 احفظا هيك">سهلة وموثوقة</td></tr><tr><td data-label="البند">Poka-Yoke يابانية</td><td data-label="افهمها هيك">اكتشف الخطأ واصلحو قبل ما يصير عيباً</td><td data-label="🧠 احفظا هيك">امنع الخطأ</td></tr></tbody></table><div class="example">⚠️ <b>فخ امتحان:</b> أدوات إحصائية بتتأخر بفعلها التصحيحي لجمع العينات ودراستها وبتفحص عينات بس؛ Poka-Yoke بيسبقها بمنع الخطأ أصلاً.</div>
+<div class="men"><span class="tag">🧃 مع الآنسة أمينة مخازن</span>غطاء علبة أمينة مصمم ما بيركب إلا باتجاه واحد: خطأ التركيب بيصير مستحيلاً بدل ما نكتشفو بعد التعبئة، وهاد Poka-Yoke.</div>
+</div>
+<div class="block" id="checksheet-fishbone">
+<h2><span class="idx">7</span> قوائم الفحص ومخطط السبب والأثر</h2>
+<div class="key-line"><span class="k">📌 الفكرة</span>سجّل وعدّ، وبعدين رتّب الأسباب على عظمة سمكة.</div>
+<p>قائمة الفحص بتجمع وبتصنّف البيانات بمجموعات متشابهة وبتحوّل الآراء لحقائق، بأنواع لموقع العيوب والتوزيعات والتدقيق وبأسئلة 5W+H. ومخطط السبب والأثر أداة مرئية لترتيب أسباب المشكلة منطقياً.</p><div class="def-box">📖 <b>مخطط السبب والنتيجة:</b> أداة مرئية تستخدم للترتيب المنطقي للأسباب المحتملة لمشكلة ما، لاكتشاف أسبابها الحقيقية بطريقة منظمة وتشخيص أسبابها الجذرية. <span class="src">📖 الكتاب ص169</span></div><table class="cmp"><thead><tr><th>البند</th><th>افهمها هيك</th><th>🧠 احفظا هيك</th></tr></thead><tbody><tr><td data-label="البند">قائمة فحص</td><td data-label="افهمها هيك">عدّ مرات حدوث المشكلة ونوعها بانتظام</td><td data-label="🧠 احفظا هيك">سجّل وعدّ</td></tr><tr><td data-label="البند">فئات الأسباب</td><td data-label="افهمها هيك">4Ms أو 4Ps أو 4Ss لتنظيم الأفكار</td><td data-label="🧠 احفظا هيك">أربع فئات</td></tr><tr><td data-label="البند">عظمة سمكة</td><td data-label="افهمها هيك">المشكلة يمين والأسباب فروع يسار</td><td data-label="🧠 احفظا هيك">مشكلة وأسباب</td></tr></tbody></table><div class="example">⚠️ <b>فخ امتحان:</b> مخطط السبب والأثر أداة مرئية مو رقمية، والكتاب ما بينسبو لمفكّر بعينه بهالفصل.</div>
+<div class="men"><span class="tag">🧃 مع الآنسة أمينة مخازن</span>① قائمة الكتاب: أخطاء تسليم نيسان مجموعها 63 ورداءة التغليف 19 أكبرها
+② نسبتها: &lt;bdi dir="ltr"&gt;19 ÷ 63 ≈ 30.2%&lt;/bdi&gt;
+③ أمينة بتسجل عيوب علبها بنفس الطريقة قبل ما تحلل أسبابها بالسمكة ✅</div>
+</div>
+<div class="block" id="histogram-scatter">
+<h2><span class="idx">8</span> التوزيع التكراري ومخطط التبعثر</h2>
+<div class="key-line"><span class="k">📌 الفكرة</span>هيستوغرام لشكل البيانات، وتبعثر لعلاقة متغيرين.</div>
+<p>التوزيع التكراري تمثيل بياني بيبين الانحراف عن المواصفات والمتوسط والتشتت. ومخطط التبعثر بيبحث علاقة محتملة بين متغيرين ونوعها وقوة ارتباطها.</p><div class="def-box">📖 <b>مخطط التبعثر Scatter Diagram:</b> مخطط بياني يحلل بيانات العمليات للبحث عن علاقة محتملة بين متغيرين، وتوضيح نوع العلاقة بينهما ومعرفة قوة الارتباط. <span class="src">📖 الكتاب ص171</span></div><table class="cmp"><thead><tr><th>البند</th><th>افهمها هيك</th><th>🧠 احفظا هيك</th></tr></thead><tbody><tr><td data-label="البند">هيستوغرام</td><td data-label="افهمها هيك">فئات وتكرارات ومتوسط وتشتت مقابل مواصفات</td><td data-label="🧠 احفظا هيك">شكل البيانات</td></tr><tr><td data-label="البند">تبعثر</td><td data-label="افهمها هيك">نقاط متغيرين: علاقة وسبب ونتيجة محتملة</td><td data-label="🧠 احفظا هيك">علاقة متغيرين</td></tr><tr><td data-label="البند">مثال الكتاب</td><td data-label="افهمها هيك">سعر آلة بينقص كل ما زاد عمرها</td><td data-label="🧠 احفظا هيك">علاقة عكسية</td></tr></tbody></table><div class="example">⚠️ <b>فخ امتحان:</b> الهيستوغرام بيوصف متغيراً واحداً بفئات، والتبعثر بيربط متغيرين؛ لا تخلط وظيفتيهما.</div>
+<div class="men"><span class="tag">🧃 مع الآنسة أمينة مخازن</span>أمينة بترسم هيستوغرام أوزان العلب لتشوف انحرافها عن المواصفة، وتبعثراً بين حموضة البرتقال وشكاوى الطعم لتشوف إذا العلاقة قوية.</div>
+</div>
+<div class="block" id="pareto-flow">
+<h2><span class="idx">9</span> باريتو ومخطط التدفق</h2>
+<div class="key-line"><span class="k">📌 الفكرة</span>قلة مهمة بتسبب أغلب المشاكل، وارسم العملية خطوة خطوة.</div>
+<p>باريتو بيرتّب المشاكل تنازلياً حسب التكرار والأهمية بمبدأ 80/20: ‏20% أسباب بتخلّصنا من 80% مشاكل. ومخطط التدفق بيوصف خطوات العملية لاقتراح تحسينات.</p><div class="def-box">📖 <b>تحليل باريتو:</b> ترتيب المشاكل تنازلياً من الأكثر حدوثاً إلى الأقل حسب أهميتها وتكرارها، لتحديد أهمها وأبلغها أثراً والتركيز على حلها أولاً وفق مبدأ 80/20. <span class="src">📖 الكتاب ص172</span></div><table class="cmp"><thead><tr><th>البند</th><th>افهمها هيك</th><th>🧠 احفظا هيك</th></tr></thead><tbody><tr><td data-label="البند">باريتو 80/20</td><td data-label="افهمها هيك">القلة المهمة أولاً بأعلى تكلفة وتكرار</td><td data-label="🧠 احفظا هيك">الأهم أولاً</td></tr><tr><td data-label="البند">مخطط تدفق</td><td data-label="افهمها هيك">خطوات وإجراءات المنتج أو الخدمة برموز</td><td data-label="🧠 احفظا هيك">ارسم العملية</td></tr><tr><td data-label="البند">خطوات التدفق</td><td data-label="افهمها هيك">حدد الخطوات ومثّلها وسجّل زمنها وكلفتها وضعفها</td><td data-label="🧠 احفظا هيك">خمس خطوات</td></tr></tbody></table><div class="example">⚠️ <b>فخ امتحان:</b> مثال مشفى الكتاب: مجموع الأخطاء 1,075 وأكبر سبب تشويش التصوير 300 أي نحو 27.9%، ونسب الكتاب مقربة.</div>
+<div class="men"><span class="tag">🧃 مع الآنسة أمينة مخازن</span>① عيوب أمينة 360 علبة: تغليف 144 وتعبئة 90 وطعم 54 وملصق 36 وأخرى 36
+② التغليف: &lt;bdi dir="ltr"&gt;144÷360 = 40%&lt;/bdi&gt; والتعبئة 25%
+③ أكبر سببين سوا 65% من العيوب، فبتبدأ فيهن قبل الباقي ✅</div>
+</div>
+<div class="block" id="control-charts">
+<h2><span class="idx">10</span> خرائط التحكم الإحصائي SPC</h2>
+<div class="key-line"><span class="k">📌 الفكرة</span>فرّق التغير الطبيعي عن تغير بسبب محدد مع الزمن.</div>
+<p>رسم بياني لتغيرات خصائص الجودة مع الزمن بيبين إذا العملية تحت المراقبة الإحصائية. بخريطة X الحد الأعلى UCL = X̄ + A2·R̄ والأدنى LCL = X̄ − A2·R̄.</p><div class="def-box">📖 <b>خرائط التحكم الإحصائي للعمليات:</b> رسم بياني يبين التغيرات والانحرافات في خصائص الجودة مع الزمن، للتمييز بين التغيرات الطبيعية بأسباب عامة والتغيرات بأسباب محددة وتحديد ما إذا كانت العملية تحت المراقبة الإحصائية. <span class="src">📖 الكتاب ص175</span></div><table class="cmp"><thead><tr><th>البند</th><th>افهمها هيك</th><th>🧠 احفظا هيك</th></tr></thead><tbody><tr><td data-label="البند">خط وسط وحدان</td><td data-label="افهمها هيك">X̄ وسطاً وUCL فوق وLCL تحت</td><td data-label="🧠 احفظا هيك">وسط وحدّان</td></tr><tr><td data-label="البند">نقطة برّا الحدين</td><td data-label="افهمها هيك">سبب محدد بده بحث وإجراء تصحيحي</td><td data-label="🧠 احفظا هيك">برّا يعني مشكلة</td></tr><tr><td data-label="البند">شكاوى الورديات</td><td data-label="افهمها هيك">ارتفاع بوردية محددة بيوجّه الدراسة إلها</td><td data-label="🧠 احفظا هيك">مين الوردية؟</td></tr></tbody></table><div class="example">⚠️ <b>فخ امتحان:</b> قيم برّا مدى الرقابة ما بتتعامل كتغير طبيعي؛ لازم بحث عن أسبابها وإجراءات تصحيحية.</div>
+<div class="men"><span class="tag">🧃 مع الآنسة أمينة مخازن</span>① مثال الكتاب: X̄=0.50525 وR̄=0.0095 وA2=1.023
+② UCL = &lt;bdi dir="ltr"&gt;0.50525 + 1.023×0.0095 ≈ 0.515&lt;/bdi&gt;
+③ LCL = &lt;bdi dir="ltr"&gt;0.50525 − 1.023×0.0095 ≈ 0.496&lt;/bdi&gt;
+④ متوسط عينة برّا هالمدى يعني عملية مو منضبطة ✅</div>
+</div>
+<div class="block" id="new-tools">
+<h2><span class="idx">11</span> الأدوات السبع الجديدة لإدارة الجودة</h2>
+<div class="key-line"><span class="k">📌 الفكرة</span>أدوات تخطيط لمشاكل أعقد: أفكار وعلاقات وخيارات وأولويات.</div>
+<p>تقارب لتوليد الأفكار وتنظيمها، علاقات متبادلة لسبب ونتيجة بين أزواج، شجرة لاستكشاف الخيارات، مصفوفة أولويات بمعايير مرجحة، نتائج عملية أخرى، برنامج قرار عملية، وشبكة أنشطة للمهام الحرجة.</p><div class="def-box">📖 <b>الأدوات السبع الجديدة:</b> أدوات التخطيط وإدارة الجودة التي طُوّرت نتيجة زيادة تعقيد المشاكل: مخطط التقارب، العلاقات المتبادلة، الشجرة، مصفوفة تحديد الأولويات، نتائج العملية الأخرى، مخطط برنامج قرار العملية، والرسم التخطيطي لشبكة الأنشطة. <span class="src">📖 الكتاب ص178</span></div><table class="cmp"><thead><tr><th>البند</th><th>افهمها هيك</th><th>🧠 احفظا هيك</th></tr></thead><tbody><tr><td data-label="البند">تقارب وعلاقات وشجرة</td><td data-label="افهمها هيك">أفكار منظمة وسبب ونتيجة وخيارات حل</td><td data-label="🧠 احفظا هيك">فكّر وفرّع</td></tr><tr><td data-label="البند">أولويات ونتائج عملية</td><td data-label="افهمها هيك">اختيار بمعايير مرجحة وربط حاجة عميل بتغيير تصنيع</td><td data-label="🧠 احفظا هيك">رجّح واربط</td></tr><tr><td data-label="البند">قرار عملية وشبكة</td><td data-label="افهمها هيك">شو ممكن يغلط مسبقاً، ومهام حرجة ومتزامنة</td><td data-label="🧠 احفظا هيك">توقّع وجدوِل</td></tr></tbody></table><div class="example">⚠️ <b>فخ امتحان:</b> مصفوفة الأولويات للاختيار بمعايير مرجحة؛ يلي بيحدد شو ممكن يغلط هو مخطط برنامج قرار العملية.</div>
+<div class="men"><span class="tag">🧃 مع الآنسة أمينة مخازن</span>أمينة بدها تختار بين خط تعبئة جديد وتدريب عمال ومورّد برتقال أغلى: مصفوفة أولويات بمعايير مرجحة (كلفة وجودة وسرعة) بتحسم الاختيار.</div>
+</div>
+
+<div class="block" id="lab"><h2><span class="idx">🧪</span> 🧪 مختبر أمينة: تكلفة الفشل</h2><div id="activity-lab"></div></div>
+<div class="block" id="sort"><h2><span class="idx">🗂️</span> لعبة تصنيف — حط كل بند بمكانو</h2><div id="activity-sort"></div></div>
+<div class="block" id="g-match"><h2><span class="idx">🔗</span> لعبة الوصل — وصّل الفكرة بصاحبها</h2><p class="g-hint">عالموبايل: اضغط الفكرة أو العالم أول، بعدين اضغط الوصل الصح إلو.</p><div id="game-match"></div></div>
+<div class="block" id="mega"><h2><span class="idx">🧩</span> مثال شامل: جودة شهر عند أمينة بالأرقام</h2><p>منجمع الفصل: كلف جودة وقرار فحص وباريتو عيوب على إنتاج 18,000 علبة.</p><ol><li>① الإنتاج 18,000 علبة بسعر 5,000 وكلفة 3,500 ل.س، وربح العلبة 1,500 ل.س</li><li>② عيوب داخلية 2% يعني 360 علبة بكلفة فشل داخلي 360×3,500 = 1,260,000 ل.س</li><li>③ باريتو العيوب: تغليف 144 (40%) وتعبئة 90 (25%) سوا 65% فالعلاج بيبدأ فيهن</li><li>④ كلف الجودة: منع 400,000 + تقييم 300,000 + فشل داخلي 1,260,000 + خارجي 450,000 = 2,410,000 ل.س</li><li>⑤ قرار الفحص بـEC=100 وAC=3,500 وM=2%: فحص كامل 1,800,000 مقابل بلا فحص 1,260,000</li><li>⑥ الخلاصة: الاستثمار بالمنع على التغليف والتعبئة أرخص من فحص كل علبة ومن فشل بيوصل للزبون ✅</li></ol></div>
+<div class="block" id="flash"><h2><span class="idx">🗂️</span> بطاقات فلاش — اضغط على البطاقة لتقلبها</h2><div id="activity-flash"></div></div>
+<div class="next-actions">
+<a href="chapter-9-practice.html" class="btn btn-teal">تدرّب على أسئلة الفصل (20 سؤال)</a>
+<a href="chapter-9-exam.html" class="btn btn-primary">امتحان الفصل (12 سؤال)</a>
+<a href="../pages/book-questions.html#ch-9" class="btn" style="background:#ea580c;color:#fff;border-color:#9a3412;">📘 أسئلة الكتاب لهالفصل</a>
+<a href="../index.html" class="btn btn-ghost">رجوع لخارطة المقرر</a>
+</div>
+</div>
+<div class="wrap" style="margin-bottom:28px"><div id="comments"></div></div>
+<div class="sc-mark" style="text-align:center;color:#8a94a6;font-size:.85rem;margin:2rem auto 0;padding-top:1rem;border-top:1px dashed #d5dbe5;max-width:920px">📚 Support Channel — منصة مراجعة مقررات BSCM</div>
+<footer class="site-footer">
+  <img src="../../../assets/img/support-channel-logo.png" alt="Support Channel" class="footer-logo">
+  <div class="footer-brand">Support Channel</div>
+  <div class="footer-links">
+    <a href="https://t.me/karkinlysupportchannel" target="_blank" rel="noopener">📢 قناة التلغرام</a>
+    <a href="https://t.me/karkinlySupportGroup" target="_blank" rel="noopener">💬 غروب النقاش</a>
+    <a href="https://t.me/SVU_BSCM_BOT" target="_blank" rel="noopener">🎥 بوت المحاضرات المسجلة</a>
+  </div>
+  <div class="prepared-by">Prepared by: Bashar Karkinly</div>
+  <div class="copyright">كلن ع تلغرام 🔵 · جميع الحقوق محفوظة لقناة Support Channel</div>
+</footer><script src="../../../assets/config.js"></script>
+<script src="../../../assets/auth.js"></script>
+<script src="../../../assets/shell.js?v=20261221final"></script>
+<script>SCShell.init();</script>
+<script src="../../../assets/comments.js"></script>
+<script>SCComments.mount(document.getElementById("comments"),{course_id:"BQM501",chapter_id:"9",lazy:true});</script>
+<script>window.SITE_PREFIX = "../";</script>
+<script src="../assets/app.js?v=20261222bqm501"></script>
+<script src="../assets/data/course-manifest.js?v=20261222bqm501"></script>
+<script src="../assets/data/glossary.js?v=20261222bqm501"></script>
+<script src="../assets/extras.js?v=20261222bqm501"></script>
+<script src="../assets/data/ch9-flashcards.js?v=20261222bqm501"></script>
+<script>
+renderQualityLab("activity-lab"); renderSortGame("activity-sort", {"hint": "صنّف كل عنصر بمكانو الصح.", "buckets": [{"key": "prevention", "label": "منع وتقييم"}, {"key": "failure", "label": "فشل"}], "items": [{"bucket": "prevention", "text": "تدريب عمال التعبئة", "why": "منع قبل صنع المنتج"}, {"bucket": "failure", "text": "إعادة عمل علب معيبة قبل الشحن", "why": "فشل داخلي انكشف قبل الزبون"}, {"bucket": "prevention", "text": "تفتيش واختبار العلب قبل الشحن", "why": "تقييم بعد الصنع وقبل الشحن"}, {"bucket": "failure", "text": "مرتجعات زبائن وخسارة سمعة", "why": "فشل خارجي وصل للزبون"}, {"bucket": "prevention", "text": "تخطيط جودة ووضع مواصفات", "why": "منع من البداية"}, {"bucket": "failure", "text": "جزاءات بسبب عيب وصل للسوق", "why": "فشل خارجي منظور"}]});
+renderMatchGame("game-match", [{"left": "ISO", "right": "الجودة درجة تلبية الخصائص المتأصلة للمتطلبات"}, {"left": "Kotler (1997)", "right": "الخدمة نشاط غير ملموس لا يؤثر على ملكية"}, {"left": "BS 6143", "right": "كلف الجودة: ضمان الجودة زائد خسارة عدم بلوغها"}, {"left": "Taguchi", "right": "كلف الجودة خسارة مالية منقولة للمجتمع بعد الشحن"}, {"left": "باريتو Pareto", "right": "مبدأ 80/20: قلة مهمة تسبب أغلب المشاكل"}, {"left": "المدرسة اليابانية", "right": "Poka-Yoke منع الأخطاء وصولاً لعيوب صفرية"}], {right:"الفكرة", left:"المفكر / المصطلح", intro:"كل فكرة إلها صاحب أو معنى واحد صح."});
+renderFlashcards("activity-flash", CH9_FLASHCARDS);
+</script>
+</body>
+</html>

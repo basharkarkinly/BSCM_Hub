@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>الفصل 11: إدارة الصيانة والسلامة المهنية | BQM501</title>
+<meta name="description" content="شرح مبسّط، مختبرات تفاعلية وتدريب وامتحان نهائي شامل لمقرر BQM501 إدارة العمليات — مجاناً على Support Channel.">
+<meta property="og:type" content="website"><meta property="og:site_name" content="Support Channel">
+<meta property="og:title" content="الفصل 11: إدارة الصيانة والسلامة المهنية | BQM501">
+<meta property="og:description" content="إدارة العمليات مع الآنسة أمينة مخازن، وكل سؤال مربوط بفقرة الدرس وصفحة الكتاب.">
+<meta property="og:url" content="https://basharkarkinly.github.io/BSCM_Hub/courses/BQM501/">
+<meta property="og:image" content="https://basharkarkinly.github.io/BSCM_Hub/assets/img/og-cover.jpg?v=2">
+<meta property="og:locale" content="ar_AR">
+<link rel="icon" type="image/png" sizes="192x192" href="../../../assets/img/favicon.png">
+<style>.guard{visibility:hidden}</style>
+<link rel="stylesheet" href="../assets/style.css?v=20261222bqm501">
+<link rel="stylesheet" href="../assets/extras.css?v=20261222bqm501">
+</head>
+<body class="guard">
+<div class="topbar">
+  <div class="brand"><a href="../../../index.html" title="الصفحة الرئيسية" style="display:flex;"><img src="../../../assets/img/support-channel-logo.png" alt="Support Channel" class="brand-logo"></a><a href="../index.html" style="text-decoration:none;">BQM501 — إدارة العمليات</a></div>
+  <nav><a href="../index.html">خارطة المقرر</a></nav>
+</div>
+
+<div class="lesson-header"><div class="wrap">
+<div class="eyebrow">الفصل 11</div>
+<h1>إدارة الصيانة والسلامة المهنية</h1>
+<p>مع الآنسة أمينة مخازن بمعمل «برتقالة الشام»: كيف منخلي العصّارة وخط التعبئة جاهزين، ومنعرف العطل قبل ما يوقفنا، ومنحمي العمال.</p>
+</div></div>
+<div class="wrap content">
+<div class="chapter-intro-box">
+<h4>🔑 كلمات مفتاحية</h4><div><span class="keyword-chip">الصيانة العلاجية CM</span><span class="keyword-chip">الصيانة الوقائية</span><span class="keyword-chip">الصيانة التنبؤية</span><span class="keyword-chip">RCM</span><span class="keyword-chip">TPM</span><span class="keyword-chip">باريتو 80-20</span><span class="keyword-chip">FMECA</span><span class="keyword-chip">الموثوقية والسلامة المهنية</span></div>
+<h4 style="margin-top:14px;">🎯 بعد هالفصل لازم تقدر:</h4><ul><li>تميّز مناهج الصيانة الستة وتكتيكاتها الأربعة</li><li>تستخدم أدوات TPM وPDCA وإيشيكاوا وباريتو وFMECA بحساباتها</li><li>تفهم تقديرات الموثوقية كما يعرضها الكتاب وأهداف تفتيش السلامة</li></ul>
+</div>
+<div class="block" id="top-ideas"><h2><span class="idx">🎯</span> أهم أفكار الفصل للامتحان</h2>
+<table class="cmp"><tr><th>قديش بتجي</th><th>الفكرة</th></tr><tr><td data-label="قديش بتجي">🔥🔥🔥 كتير كتير</td><td data-label="الفكرة"><a href="#preventive">الصيانة الوقائية: الهدف والمزايا والسلبيات ووفورات 12-18%</a></td></tr><tr><td data-label="قديش بتجي">🔥🔥🔥 كتير كتير</td><td data-label="الفكرة"><a href="#predictive">الصيانة التنبؤية بالحالة الفعلية لا بالجدول الزمني</a></td></tr><tr><td data-label="قديش بتجي">🔥🔥 كتير</td><td data-label="الفكرة"><a href="#tactics">التكتيكات الأربعة OTF وTBM وCBM وFFM</a></td></tr><tr><td data-label="قديش بتجي">🔥🔥 كتير</td><td data-label="الفكرة"><a href="#tools-b">باريتو 80-20 وFMECA وحساب الخطورة O×S×D</a></td></tr><tr><td data-label="قديش بتجي">🔥 أحياناً</td><td data-label="الفكرة"><a href="#reliability">معامل الموثوقية r بين 0 و1 وأنواع التقديرات الأربعة</a></td></tr>
+<tr><td data-label="قديش بتجي">🧩</td><td data-label="الفكرة"><a href="#mega">المثال الشامل بنهاية الفصل</a></td></tr></table></div>
+<div class="men"><span class="tag">🧃 الآنسة أمينة مخازن — مثالنا بكل المادة</span>
+<p style="margin:0">الآنسة أمينة مخازن مديرة مخازن وعمليات معمل عصير «برتقالة الشام»: إنتاج 18,000 علبة/شهر، 24 عاملاً (750 علبة للعامل)، طاقة تصميمية 24,000 وفعالة 20,000، طلب متوقع 19,000، مخزون برتقال 6,000 كغ باستهلاك 400 كغ/يوم (15 يوماً)، سعر العلبة 5,000 وتكلفتها 3,500 ل.س. نفس الأرقام بكل الفصول.</p></div>
+<div class="block" id="why-maintenance">
+<h2><span class="idx">1</span> ليش الصيانة صارت إدارة؟</h2>
+<div class="key-line"><span class="k">📌 الفكرة</span>الأصول أعقد، وتوقفها أغلى.</div>
+<p>عصّارة أمينة إذا وقفت، 24 عاملاً وطلب 19,000 علبة بينتظروا. الصيانة جزء من استراتيجية الإنتاج مو رد فعل بس.</p><div class="def-box">📖 <b>إدارة الصيانة:</b> نشأت الحاجة إليها من زيادة عدد وحجم وتعقيد الأصول وزيادة التخصص في مهام الصيانة، وهي ضرورية لضمان أن الأصول المادية موثوقة ومتاحة لتقديم المنتجات أو الخدمات. <span class="src">📖 الكتاب ص200</span></div><table class="cmp"><thead><tr><th>البند</th><th>افهمها هيك</th><th>🧠 احفظا هيك</th></tr></thead><tbody><tr><td data-label="البند">سبب الحاجة</td><td data-label="افهمها هيك">أصول أكثر وأكبر وأعقد وتخصص أعلى</td><td data-label="🧠 احفظا هيك">تعقيد متزايد</td></tr><tr><td data-label="البند">هدفها</td><td data-label="افهمها هيك">أصول موثوقة ومتاحة للإنتاج</td><td data-label="🧠 احفظا هيك">موثوقية وإتاحة</td></tr><tr><td data-label="البند">موقعها</td><td data-label="افهمها هيك">جزء من استراتيجية إنتاج شاملة</td><td data-label="🧠 احفظا هيك">مو شغل منفرد</td></tr></tbody></table><div class="example">⚠️ <b>فخ امتحان:</b> الصيانة ما بتشتغل لحالها؛ موظفوها جزء من استراتيجية الإنتاج الشاملة وبدها تدعم أهداف العمل.</div>
+<div class="men"><span class="tag">🧃 مع الآنسة أمينة مخازن</span>① إنتاج المعمل &lt;bdi dir="ltr"&gt;18,000&lt;/bdi&gt; علبة/شهر بـ&lt;bdi dir="ltr"&gt;24&lt;/bdi&gt; عاملاً، إنتاجية العامل &lt;bdi dir="ltr"&gt;750&lt;/bdi&gt; علبة
+② توقف الخط بيهدد هالإنتاج كلو، فجاهزية المعدة قرار إنتاجي مو فني بس ✅</div>
+</div>
+<div class="block" id="corrective">
+<h2><span class="idx">2</span> الصيانة العلاجية CM: شغّل ليتعطل</h2>
+<div class="key-line"><span class="k">📌 الفكرة</span>أبسط منهج: منصلّح عند التعطل.</div>
+<p>أمينة بتترك قطعة رخيصة غير حرجة تشتغل لآخر عمرها، بس ما بتعمل هيك بعصّارة الخط الرئيسي.</p><div class="def-box">📖 <b>الصيانة العلاجية Corrective Maintenance:</b> إصلاح الأشياء عند تعطلها دون تخطيط مسبق للإصلاحات، أي التشغيل حتى التعطل. <span class="src">📖 الكتاب ص200</span></div><table class="cmp"><thead><tr><th>البند</th><th>افهمها هيك</th><th>🧠 احفظا هيك</th></tr></thead><tbody><tr><td data-label="البند">ميزتها</td><td data-label="افهمها هيك">استثمار صيانة منخفض وموظفون أقل</td><td data-label="🧠 احفظا هيك">رخيصة بالبداية</td></tr><tr><td data-label="البند">سلبيتها</td><td data-label="افهمها هيك">تعطل غير مخطط وتكلفة عمالة وإصلاح أعلى</td><td data-label="🧠 احفظا هيك">غالية عند الوقوع</td></tr><tr><td data-label="البند">خطرها</td><td data-label="افهمها هيك">تلف معدات ثانوية أو العملية نفسها</td><td data-label="🧠 احفظا هيك">ضرر متسلسل</td></tr></tbody></table><div class="example">⚠️ <b>فخ امتحان:</b> انخفاض الاستثمار الأولي ما يعني انخفاض التكلفة الكلية؛ التعطل غير المخطط ممكن يكلّف ساعات إضافية وتلفاً ثانوياً.</div>
+<div class="men"><span class="tag">🧃 مع الآنسة أمينة مخازن</span>إذا وقف خط أمينة يوماً واحداً بخسارة إنتاج تقريبية من شهر &lt;bdi dir="ltr"&gt;18,000&lt;/bdi&gt; علبة على &lt;bdi dir="ltr"&gt;30&lt;/bdi&gt; يوماً: &lt;bdi dir="ltr"&gt;18,000 ÷ 30 = 600&lt;/bdi&gt; علبة، هامشها &lt;bdi dir="ltr"&gt;600 × 1,500 = 900,000&lt;/bdi&gt; ل.س ✅</div>
+</div>
+<div class="block" id="preventive">
+<h2><span class="idx">3</span> الصيانة الوقائية: قبل ما يصير العطل</h2>
+<div class="key-line"><span class="k">📌 الفكرة</span>جدول واستباق لمنع الأعطال وإطالة العمر.</div>
+<p>أمينة بتجدول تشحيم وفحص العصّارة قبل موسم الذروة، بدل ما تستنى صوت الخراب.</p><div class="def-box">📖 <b>الصيانة الوقائية Preventive Maintenance:</b> مجموعة أنشطة وإجراءات للحفاظ على الآلات والمعدات في ظروف تشغيل جيدة وتجنب الأعطال والخلل المفاجئ بمعالجة القصور قبل وصوله إلى التعطل. <span class="src">📖 الكتاب ص201</span></div><table class="cmp"><thead><tr><th>البند</th><th>افهمها هيك</th><th>🧠 احفظا هيك</th></tr></thead><tbody><tr><td data-label="البند">هدفها</td><td data-label="افهمها هيك">إطالة العمر الإنتاجي ومنع الأعطال</td><td data-label="🧠 احفظا هيك">امنع قبل الوقوع</td></tr><tr><td data-label="البند">مزاياها</td><td data-label="افهمها هيك">فعالة كلفةً، مرونة دورية، عمر أطول، طاقة أوفر</td><td data-label="🧠 احفظا هيك">وفورات 12-18%</td></tr><tr><td data-label="البند">سلبياتها</td><td data-label="افهمها هيك">فشل فادح محتمل وتلف عرضي بصيانة غير ضرورية</td><td data-label="🧠 احفظا هيك">مو بلا مخاطر</td></tr></tbody></table><div class="example">⚠️ <b>فخ امتحان:</b> الوقائية معتمدة على الوقت والجدول، وهاد فرقها الجوهري عن التنبؤية المعتمدة على الحالة الفعلية.</div>
+<div class="men"><span class="tag">🧃 مع الآنسة أمينة مخازن</span>① كلفة صيانة تفاعلية افتراضية &lt;bdi dir="ltr"&gt;10,000,000&lt;/bdi&gt; ل.س
+② وفورات الكتاب &lt;bdi dir="ltr"&gt;12%&lt;/bdi&gt; إلى &lt;bdi dir="ltr"&gt;18%&lt;/bdi&gt; يعني &lt;bdi dir="ltr"&gt;1,200,000&lt;/bdi&gt; إلى &lt;bdi dir="ltr"&gt;1,800,000&lt;/bdi&gt; ل.س ✅</div>
+</div>
+<div class="block" id="predictive">
+<h2><span class="idx">4</span> الصيانة التنبؤية: الحالة الفعلية بتقرر</h2>
+<div class="key-line"><span class="k">📌 الفكرة</span>قياسات بتكشف بداية التحلل قبل التدهور الكبير.</div>
+<p>أمينة بتراقب اهتزاز وحرارة محرك العصّارة؛ بس تبلش الإشارة بتتدخل قبل ما يكبر الخراب.</p><div class="def-box">📖 <b>الصيانة التنبؤية Predictive Maintenance:</b> قياسات تكشف بداية آلية التحلل، بما يسمح بالتخلص من الضغوط السببية أو السيطرة عليها قبل أي تدهور كبير في الحالة المادية للمكون. <span class="src">📖 الكتاب ص201</span></div><table class="cmp"><thead><tr><th>البند</th><th>افهمها هيك</th><th>🧠 احفظا هيك</th></tr></thead><tbody><tr><td data-label="البند">أساسها</td><td data-label="افهمها هيك">الحالة الفعلية للآلة لا الجدول المسبق</td><td data-label="🧠 احفظا هيك">حالة لا تقويم</td></tr><tr><td data-label="البند">مزاياها</td><td data-label="افهمها هيك">عمر أطول وقطع وعمالة أقل وجودة وسلامة أفضل</td><td data-label="🧠 احفظا هيك">تدخل استباقي</td></tr><tr><td data-label="البند">سلبياتها</td><td data-label="افهمها هيك">استثمار أكبر بمعدات تشخيص وتدريب موظفين</td><td data-label="🧠 احفظا هيك">كلفة بداية</td></tr></tbody></table><div class="example">⚠️ <b>فخ امتحان:</b> زيادة الاستثمار بالتشخيص والتدريب سلبية مو ميزة، وهي فخ متكرر بأسئلة الكتاب.</div>
+<div class="men"><span class="tag">🧃 مع الآنسة أمينة مخازن</span>① فاتورة طاقة افتراضية &lt;bdi dir="ltr"&gt;5,000,000&lt;/bdi&gt; ل.س
+② توفير طاقة الكتاب &lt;bdi dir="ltr"&gt;8%&lt;/bdi&gt; إلى &lt;bdi dir="ltr"&gt;12%&lt;/bdi&gt; يعني &lt;bdi dir="ltr"&gt;400,000&lt;/bdi&gt; إلى &lt;bdi dir="ltr"&gt;600,000&lt;/bdi&gt; ل.س، ويضاف لوفورات الوقائية ✅</div>
+</div>
+<div class="block" id="rcm">
+<h2><span class="idx">5</span> الصيانة المرتكزة على الموثوقية RCM</h2>
+<div class="key-line"><span class="k">📌 الفكرة</span>لكل أصل خطة حسب أوضاع فشله وأهميته الحرجة.</div>
+<p>العصّارة الحرجة بتاخد تحليلاً وخطة لحالها، ومروحة مكتب ما بتستاهل نفس الجهد.</p><div class="def-box">📖 <b>الصيانة التي تركز على الموثوقية RCM:</b> عملية مشاركة تحلل جميع أوضاع الفشل المحتملة لكل قطعة معدات وتخصص خطة صيانة لكل آلة فردية، وهدفها النهائي زيادة توافر المعدات أو الموثوقية. <span class="src">📖 الكتاب ص202</span></div><table class="cmp"><thead><tr><th>البند</th><th>افهمها هيك</th><th>🧠 احفظا هيك</th></tr></thead><tbody><tr><td data-label="البند">تركيزها</td><td data-label="افهمها هيك">أوضاع فشل كل عنصر ونتيجة كل وضع</td><td data-label="🧠 احفظا هيك">فشل بنتيجة</td></tr><tr><td data-label="البند">أولويتها</td><td data-label="افهمها هيك">الأصول الأكثر فشلاً أو الأكبر نتيجة عند الفشل</td><td data-label="🧠 احفظا هيك">الأهمية الحرجة</td></tr><tr><td data-label="البند">صعوبتها</td><td data-label="افهمها هيك">تحليل كل أصل وفريق خبير وبيانات كثيرة</td><td data-label="🧠 احفظا هيك">معقدة ومكلفة جهداً</td></tr></tbody></table><div class="example">⚠️ <b>فخ امتحان:</b> RCM مو تقنية واقعية أو ضرورية لكل منظمة حسب الكتاب؛ تعقيدها بيفرض اختيار الأصول الحرجة.</div>
+<div class="men"><span class="tag">🧃 مع الآنسة أمينة مخازن</span>عند أمينة: عصّارة توقفها بيوقف الخط كلو فهي أولوية RCM، أما قطعة احتياطية متوفرة ونتيجتها صغيرة فخطتها أبسط ✅</div>
+</div>
+<div class="block" id="tpm-bcm">
+<h2><span class="idx">6</span> TPM وBCM: الكل بيشارك، والصيانة بخدمة العمل</h2>
+<div class="key-line"><span class="k">📌 الفكرة</span>TPM صفر عيب وخسارة، وBCM مواءمة مع أهداف الشركة.</div>
+<p>عمال أمينة بيشاركوا بصيانة بسيطة وملاحظة مبكرة، وخطة الصيانة مربوطة بهدف تسليم 19,000 علبة.</p><div class="def-box">📖 <b>الصيانة الإنتاجية الكلية TPM:</b> تركيز على تطوير العاملين واعتماد عيب صفري وخسارة صفر ونهج عدم الفشل، مع القضاء على خسائر الماكينة لزيادة فعالية المعدات OEE إلى أقصى حد. <span class="src">📖 الكتاب ص202</span></div><table class="cmp"><thead><tr><th>البند</th><th>افهمها هيك</th><th>🧠 احفظا هيك</th></tr></thead><tbody><tr><td data-label="البند">TPM</td><td data-label="افهمها هيك">فلسفة كل العاملين ومجموعات عمل صغيرة</td><td data-label="🧠 احفظا هيك">صفر عيب وخسارة</td></tr><tr><td data-label="البند">OEE</td><td data-label="افهمها هيك">فعالية المعدات يلي TPM بيرفعها لأقصى حد</td><td data-label="🧠 احفظا هيك">فعالية قصوى</td></tr><tr><td data-label="البند">BCM</td><td data-label="افهمها هيك">مواءمة وظيفة الصيانة مع أهداف الشركة</td><td data-label="🧠 احفظا هيك">الصيانة للعمل</td></tr></tbody></table><div class="example">⚠️ <b>فخ امتحان:</b> ما في نهج واحد بيناسب كل أنواع الصيانة؛ كل نوع إلو مزاياه وعيوبه حسب الأصل والتوقف ومرحلة الموثوقية.</div>
+<div class="men"><span class="tag">🧃 مع الآنسة أمينة مخازن</span>① طاقة أمينة الفعالة &lt;bdi dir="ltr"&gt;20,000&lt;/bdi&gt; والطلب &lt;bdi dir="ltr"&gt;19,000&lt;/bdi&gt; علبة
+② نسبة الطلب للفعالة: &lt;bdi dir="ltr"&gt;19,000 ÷ 20,000 = 95%&lt;/bdi&gt;، فأي خسارة معدة بتوجع التسليم ✅</div>
+</div>
+<div class="block" id="tactics">
+<h2><span class="idx">7</span> التكتيكات الأربعة الأكثر استخداماً</h2>
+<div class="key-line"><span class="k">📌 الفكرة</span>عطل، وقت، حالة، أو فحص احتياطي.</div>
+<p>أمينة بتختار لكل مكون: نتركو ليفشل، نبدلو بموعد، نراقب حالتو، أو نفحص البديل الاحتياطي.</p><div class="def-box">📖 <b>تكتيكات الصيانة الأربعة:</b> التشغيل عند الفشل OTF، والصيانة على أساس الوقت TBM، والصيانة على أساس الحالة CBM، وصيانة اكتشاف الأخطاء FFM لمعدات النسخ الاحتياطي والحماية. <span class="src">📖 الكتاب ص203</span></div><table class="cmp"><thead><tr><th>البند</th><th>افهمها هيك</th><th>🧠 احفظا هيك</th></tr></thead><tbody><tr><td data-label="البند">OTF</td><td data-label="افهمها هيك">تشغيل حتى الفشل ثم استبدال غالباً</td><td data-label="🧠 احفظا هيك">للفشل</td></tr><tr><td data-label="البند">TBM</td><td data-label="افهمها هيك">استبدال أو تنظيف بوقت محدد مسبقاً</td><td data-label="🧠 احفظا هيك">بالوقت</td></tr><tr><td data-label="البند">CBM وFFM</td><td data-label="افهمها هيك">قياس حالة واستبدال عند عدم قبولها، وفحص دوري للاحتياطي والحماية</td><td data-label="🧠 احفظا هيك">بالحالة والفحص</td></tr></tbody></table><div class="example">⚠️ <b>فخ امتحان:</b> OTF أرخص غالباً لأنه بيستخدم عمر التصميم كاملاً، بس مو ممارسة جيدة إذا نتيجة الفشل شديدة كفقدان حياة أو تسرب مواد ضارة. وTBM عيبو استخدام جزء بس من العمر الإنتاجي.</div>
+<div class="men"><span class="tag">🧃 مع الآنسة أمينة مخازن</span>مولّد أمينة الاحتياطي ما بيشتغل كل يوم، ففحصه الدوري FFM بيأكد إنو جاهز وقت الحاجة، مو انتظار فشله OTF ✅</div>
+</div>
+<div class="block" id="tools-a">
+<h2><span class="idx">8</span> أدوات الصيانة: TPM وPDCA وإيشيكاوا والأسئلة الخمسة</h2>
+<div class="key-line"><span class="k">📌 الفكرة</span>نظّم المكان، دوّر التحسين، وفتّش عن السبب.</div>
+<p>أمينة بترتب المخزن بـ5S، وبتدير التحسين بـPDCA، وبترسم أسباب العطل بإيشيكاوا.</p><div class="def-box">📖 <b>مخطط إيشيكاوا:</b> مخطط هيكل السمكة أو السبب والنتيجة: سرد جميع الأسباب المحتملة للمشكلة وتصنيفها وفق فئات مختلفة. <span class="src">📖 الكتاب ص204</span></div><table class="cmp"><thead><tr><th>البند</th><th>افهمها هيك</th><th>🧠 احفظا هيك</th></tr></thead><tbody><tr><td data-label="البند">5S</td><td data-label="افهمها هيك">فرز وترتيب وتلميع وتوحيد وإدامة</td><td data-label="🧠 احفظا هيك">مكان منظم</td></tr><tr><td data-label="البند">PDCA عجلة Deming</td><td data-label="افهمها هيك">خطط، افعل، افحص، تصرف حسب التقييم</td><td data-label="🧠 احفظا هيك">دورة تحسين</td></tr><tr><td data-label="البند">5Ws</td><td data-label="افهمها هيك">من وماذا وأين ومتى ولماذا</td><td data-label="🧠 احفظا هيك">خمسة أسئلة</td></tr></tbody></table><div class="example">⚠️ <b>فخ امتحان:</b> PDCA مو خطوات لمرة وحدة؛ الفحص بيقارن المنفذ بالمخطط والتصرف بيغذي الدورة التالية.</div>
+<div class="men"><span class="tag">🧃 مع الآنسة أمينة مخازن</span>عطل تعبئة عند أمينة: إيشيكاوا بيصنف الأسباب كهربائية وميكانيكية وهيدروليكية وأتمتة، والأسئلة الخمسة بتجمع مين وشو ووين وإيمتى وليش ✅</div>
+</div>
+<div class="block" id="tools-b">
+<h2><span class="idx">9</span> كايزن وباريتو وFMECA وتقييم المخاطر</h2>
+<div class="key-line"><span class="k">📌 الفكرة</span>حسّن شوي شوي، وركّز على أسباب قليلة خطيرة.</div>
+<p>أمينة بتحسّن باستمرار، وبتعالج سببين بيصنعوا أغلب الأعطال، وبتحسب خطورة كل وضع فشل.</p><div class="def-box">📖 <b>تحليل باريتو أو ABC:</b> قاعدة 80-20: عشرون بالمئة أو أقل من الأسباب مسؤولة عن ثمانين بالمئة من مشاكل المصنع، ويحلل الأعطال من حيث التردد والوقت المستغرق. <span class="src">📖 الكتاب ص205</span></div><table class="cmp"><thead><tr><th>البند</th><th>افهمها هيك</th><th>🧠 احفظا هيك</th></tr></thead><tbody><tr><td data-label="البند">كايزن</td><td data-label="افهمها هيك">تحسين بسيط ومستمر بمشاركة كل الموظفين</td><td data-label="🧠 احفظا هيك">شوي شوي دائماً</td></tr><tr><td data-label="البند">باريتو</td><td data-label="افهمها هيك">أسباب قليلة تصنع أغلب المشاكل</td><td data-label="🧠 احفظا هيك">&lt;bdi dir="ltr"&gt;80-20&lt;/bdi&gt;</td></tr><tr><td data-label="البند">FMECA</td><td data-label="افهمها هيك">أوضاع فشل وتأثيرات وأهمية حرجة، والخطورة O×S×D</td><td data-label="🧠 احفظا هيك">حدوث × شدة × كشف</td></tr></tbody></table><div class="example">⚠️ <b>فخ امتحان:</b> الكتاب بيعرّف N بعدد الأعطال ثم بيكتب الخطورة N = O×S×D؛ انتبه للخلط بالتسمية واحسب الضرب لا الجمع.</div>
+<div class="men"><span class="tag">🧃 مع الآنسة أمينة مخازن</span>① سجل أمينة &lt;bdi dir="ltr"&gt;50&lt;/bdi&gt; عطلاً من &lt;bdi dir="ltr"&gt;10&lt;/bdi&gt; أسباب: باريتو بيتوقع سببين (&lt;bdi dir="ltr"&gt;20%&lt;/bdi&gt;) وراء &lt;bdi dir="ltr"&gt;40&lt;/bdi&gt; عطلاً (&lt;bdi dir="ltr"&gt;80%&lt;/bdi&gt;)
+② وضع فشل حدوثه &lt;bdi dir="ltr"&gt;O=4&lt;/bdi&gt; وشدته &lt;bdi dir="ltr"&gt;S=5&lt;/bdi&gt; وكشفه &lt;bdi dir="ltr"&gt;D=3&lt;/bdi&gt;: الخطورة &lt;bdi dir="ltr"&gt;4 × 5 × 3 = 60&lt;/bdi&gt;
+③ وضع آخر &lt;bdi dir="ltr"&gt;2 × 5 × 2 = 20&lt;/bdi&gt; فالأول أولوية ✅</div>
+</div>
+<div class="block" id="reliability">
+<h2><span class="idx">10</span> حساب تقديرات الموثوقية كما يعرضها الكتاب</h2>
+<div class="key-line"><span class="k">📌 الفكرة</span>الموثوقية هون اتساق قياس، ومعاملها بين صفر وواحد.</div>
+<p>تنبيه أمينة للطالب: فصل الكتاب بيشرح موثوقية الاختبار والقياس، مو معادلة عمر المعدة.</p><div class="def-box">📖 <b>الموثوقية:</b> اتساق أو تكرار المقاييس؛ ويُعبَّر عن معامل الموثوقية r برقم بين 0 و1، حيث 0 عدم موثوقية و1 موثوقية كاملة. <span class="src">📖 الكتاب ص207</span></div><table class="cmp"><thead><tr><th>البند</th><th>افهمها هيك</th><th>🧠 احفظا هيك</th></tr></thead><tbody><tr><td data-label="البند">بين المراقبين</td><td data-label="افهمها هيك">اتساق تقديرات مقيّمين مختلفين لنفس الظاهرة</td><td data-label="🧠 احفظا هيك">مقيّمون</td></tr><tr><td data-label="البند">اختبار وإعادة اختبار</td><td data-label="افهمها هيك">اتساق مقياس من وقت لآخر وارتباط النتيجتين</td><td data-label="🧠 احفظا هيك">زمنان</td></tr><tr><td data-label="البند">نماذج متوازية واتساق داخلي</td><td data-label="افهمها هيك">اختباران بنفس الطريقة، واتساق عبر عناصر الاختبار</td><td data-label="🧠 احفظا هيك">صورتان وعناصر</td></tr></tbody></table><div class="example">⚠️ <b>فخ امتحان:</b> الكتاب ما بيقدم بهالفصل معادلة معدل أعطال أو MTBF للمعدات؛ أي نسبة أعطال/زمن بالمثال تطبيق حسابي مباشر مو معادلة منسوبة للكتاب.</div>
+<div class="men"><span class="tag">🧃 مع الآنسة أمينة مخازن</span>① معامل &lt;bdi dir="ltr"&gt;r = 0.93&lt;/bdi&gt; أعلى من &lt;bdi dir="ltr"&gt;r = 0.80&lt;/bdi&gt; فنتائجه أكثر تكراراً وموثوقية
+② تطبيق مباشر: &lt;bdi dir="ltr"&gt;6&lt;/bdi&gt; أعطال بـ&lt;bdi dir="ltr"&gt;1,200&lt;/bdi&gt; ساعة تشغيل = &lt;bdi dir="ltr"&gt;5&lt;/bdi&gt; أعطال لكل &lt;bdi dir="ltr"&gt;1,000&lt;/bdi&gt; ساعة ✅</div>
+</div>
+<div class="block" id="safety">
+<h2><span class="idx">11</span> هندسة السلامة المهنية والتفتيش</h2>
+<div class="key-line"><span class="k">📌 الفكرة</span>مهندس السلامة بيصمم نظاماً آمناً، والتفتيش بيكشف الخطر قبل الإصابة.</div>
+<p>أمينة بتحمي عمالها الـ24 بتصميم آمن وتدريب وتفتيش دوري، مو بس رد فعل بعد حادث.</p><div class="def-box">📖 <b>هندسة السلامة المهنية:</b> تصميم الأنظمة والتكنولوجيا والبيئات والعمليات التي تسمح بعمل آمن، وتخطيط وتنفيذ وتنسيق برامج السلامة لمنع أو تصحيح ظروف العمل غير الآمنة. <span class="src">📖 الكتاب ص208</span></div><table class="cmp"><thead><tr><th>البند</th><th>افهمها هيك</th><th>🧠 احفظا هيك</th></tr></thead><tbody><tr><td data-label="البند">نظام سلامة</td><td data-label="افهمها هيك">التزام وإشراك موظفين وتحديد مخاطر وتدريب وتحسين مستمر</td><td data-label="🧠 احفظا هيك">مسؤولية الجميع</td></tr><tr><td data-label="البند">أشكال التفتيش</td><td data-label="افهمها هيك">جولات سلامة وأخذ عينات ومسوحات سلامة</td><td data-label="🧠 احفظا هيك">جولة وعينة ومسح</td></tr><tr><td data-label="البند">هدف التفتيش</td><td data-label="افهمها هيك">منع إصابات وأمراض ووفيات وتقليل المخاطر وإزالتها</td><td data-label="🧠 احفظا هيك">وقاية قبل الحادث</td></tr></tbody></table><div class="example">⚠️ <b>فخ امتحان:</b> قيمة مهندسي السلامة لازم تنعرف قبل الحوادث لا بعدها، والتفتيش على الحوادث بيصير بعد وفاة أو إصابة أو قرب وفاة.</div>
+<div class="men"><span class="tag">🧃 مع الآنسة أمينة مخازن</span>خطة أمينة: تفتيش دوري لمعدات وعمليات محددة، تدريب العمال على المخاطر وحماية أنفسهم، وقياس التقدم نحو السيطرة على المخاطر ✅</div>
+</div>
+
+<div class="block" id="lab"><h2><span class="idx">🧪</span> 🧪 مختبر أمينة: الموثوقية</h2><div id="activity-lab"></div></div>
+<div class="block" id="sort"><h2><span class="idx">🗂️</span> لعبة تصنيف — حط كل بند بمكانو</h2><div id="activity-sort"></div></div>
+<div class="block" id="g-match"><h2><span class="idx">🔗</span> لعبة الوصل — وصّل الفكرة بصاحبها</h2><p class="g-hint">عالموبايل: اضغط الفكرة أو العالم أول، بعدين اضغط الوصل الصح إلو.</p><div id="game-match"></div></div>
+<div class="block" id="mega"><h2><span class="idx">🧩</span> مثال شامل: خطة صيانة وسلامة عند أمينة</h2><p>منرتب قرارات الفصل على خط العصير: منهج لكل أصل، وأداة للسبب، ورقم للأولوية.</p><ol><li>① العصّارة الحرجة: وقائية مجدولة وتنبؤية بقياس الحالة، لا علاجية بعد التعطل</li><li>② سجل &lt;bdi dir="ltr"&gt;50&lt;/bdi&gt; عطلاً: باريتو بيركّز على سببين وراء &lt;bdi dir="ltr"&gt;40&lt;/bdi&gt; عطلاً تقريباً</li><li>③ أخطر وضع فشل خطورته &lt;bdi dir="ltr"&gt;4 × 5 × 3 = 60&lt;/bdi&gt; فبيتقدم على وضع خطورته &lt;bdi dir="ltr"&gt;20&lt;/bdi&gt;</li><li>④ تحسين PDCA وكايزن بمشاركة العمال و5S لتنظيم مكان العمل</li><li>⑤ تفتيش سلامة وتدريب قبل الحادث لحماية العمال الـ&lt;bdi dir="ltr"&gt;24&lt;/bdi&gt; ✅</li></ol></div>
+<div class="block" id="flash"><h2><span class="idx">🗂️</span> بطاقات فلاش — اضغط على البطاقة لتقلبها</h2><div id="activity-flash"></div></div>
+<div class="next-actions">
+<a href="chapter-11-practice.html" class="btn btn-teal">تدرّب على أسئلة الفصل (20 سؤال)</a>
+<a href="chapter-11-exam.html" class="btn btn-primary">امتحان الفصل (12 سؤال)</a>
+<a href="../pages/book-questions.html#ch-11" class="btn" style="background:#ea580c;color:#fff;border-color:#9a3412;">📘 أسئلة الكتاب لهالفصل</a>
+<a href="../index.html" class="btn btn-ghost">رجوع لخارطة المقرر</a>
+</div>
+</div>
+<div class="wrap" style="margin-bottom:28px"><div id="comments"></div></div>
+<div class="sc-mark" style="text-align:center;color:#8a94a6;font-size:.85rem;margin:2rem auto 0;padding-top:1rem;border-top:1px dashed #d5dbe5;max-width:920px">📚 Support Channel — منصة مراجعة مقررات BSCM</div>
+<footer class="site-footer">
+  <img src="../../../assets/img/support-channel-logo.png" alt="Support Channel" class="footer-logo">
+  <div class="footer-brand">Support Channel</div>
+  <div class="footer-links">
+    <a href="https://t.me/karkinlysupportchannel" target="_blank" rel="noopener">📢 قناة التلغرام</a>
+    <a href="https://t.me/karkinlySupportGroup" target="_blank" rel="noopener">💬 غروب النقاش</a>
+    <a href="https://t.me/SVU_BSCM_BOT" target="_blank" rel="noopener">🎥 بوت المحاضرات المسجلة</a>
+  </div>
+  <div class="prepared-by">Prepared by: Bashar Karkinly</div>
+  <div class="copyright">كلن ع تلغرام 🔵 · جميع الحقوق محفوظة لقناة Support Channel</div>
+</footer><script src="../../../assets/config.js"></script>
+<script src="../../../assets/auth.js"></script>
+<script src="../../../assets/shell.js?v=20261221final"></script>
+<script>SCShell.init();</script>
+<script src="../../../assets/comments.js"></script>
+<script>SCComments.mount(document.getElementById("comments"),{course_id:"BQM501",chapter_id:"11",lazy:true});</script>
+<script>window.SITE_PREFIX = "../";</script>
+<script src="../assets/app.js?v=20261222bqm501"></script>
+<script src="../assets/data/course-manifest.js?v=20261222bqm501"></script>
+<script src="../assets/data/glossary.js?v=20261222bqm501"></script>
+<script src="../assets/extras.js?v=20261222bqm501"></script>
+<script src="../assets/data/ch11-flashcards.js?v=20261222bqm501"></script>
+<script>
+renderMaintLab("activity-lab"); renderSortGame("activity-sort", {"hint": "صنّف كل عنصر بمكانو الصح.", "buckets": [{"key": "preventive", "label": "وقائية بالوقت"}, {"key": "predictive", "label": "تنبؤية بالحالة"}, {"key": "corrective", "label": "علاجية عند التعطل"}], "items": [{"text": "تشحيم مجدول كل شهر", "bucket": "preventive", "why": "جدول زمني مسبق"}, {"text": "قياس اهتزاز يكشف بداية تحلل", "bucket": "predictive", "why": "حالة فعلية مقاسة"}, {"text": "إصلاح محرك بعد توقفه فجأة", "bucket": "corrective", "why": "تشغيل حتى التعطل"}, {"text": "استبدال حزام بموعد محدد", "bucket": "preventive", "why": "وقت محدد مسبقاً"}, {"text": "مراقبة حرارة لاكتشاف تدهور", "bucket": "predictive", "why": "إشارة حالة مبكرة"}, {"text": "تبديل قطعة رخيصة بعد كسرها", "bucket": "corrective", "why": "لا إجراء قبل الفشل"}]});
+renderMatchGame("game-match", [{"left": "باريتو وABC", "right": "قاعدة 80-20 للأعطال"}, {"left": "Deming", "right": "عجلة PDCA"}, {"left": "إيشيكاوا", "right": "مخطط هيكل السمكة سبب ونتيجة"}, {"left": "كايزن", "right": "تحسين بسيط ومستمر"}, {"left": "FMECA", "right": "خطورة O×S×D"}, {"left": "RCM", "right": "خطة لكل أصل حسب أوضاع فشله"}], {right:"الفكرة", left:"المفكر / المصطلح", intro:"كل فكرة إلها صاحب أو معنى واحد صح."});
+renderFlashcards("activity-flash", CH11_FLASHCARDS);
+</script>
+</body>
+</html>

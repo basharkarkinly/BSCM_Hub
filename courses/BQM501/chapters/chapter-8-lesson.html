@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>الفصل 8: نظام فقط في الوقت المناسب JIT ونظام الإنتاج الرشيق | BQM501</title>
+<meta name="description" content="شرح مبسّط، مختبرات تفاعلية وتدريب وامتحان نهائي شامل لمقرر BQM501 إدارة العمليات — مجاناً على Support Channel.">
+<meta property="og:type" content="website"><meta property="og:site_name" content="Support Channel">
+<meta property="og:title" content="الفصل 8: نظام فقط في الوقت المناسب JIT ونظام الإنتاج الرشيق | BQM501">
+<meta property="og:description" content="إدارة العمليات مع الآنسة أمينة مخازن، وكل سؤال مربوط بفقرة الدرس وصفحة الكتاب.">
+<meta property="og:url" content="https://basharkarkinly.github.io/BSCM_Hub/courses/BQM501/">
+<meta property="og:image" content="https://basharkarkinly.github.io/BSCM_Hub/assets/img/og-cover.jpg?v=2">
+<meta property="og:locale" content="ar_AR">
+<link rel="icon" type="image/png" sizes="192x192" href="../../../assets/img/favicon.png">
+<style>.guard{visibility:hidden}</style>
+<link rel="stylesheet" href="../assets/style.css?v=20261222bqm501">
+<link rel="stylesheet" href="../assets/extras.css?v=20261222bqm501">
+</head>
+<body class="guard">
+<div class="topbar">
+  <div class="brand"><a href="../../../index.html" title="الصفحة الرئيسية" style="display:flex;"><img src="../../../assets/img/support-channel-logo.png" alt="Support Channel" class="brand-logo"></a><a href="../index.html" style="text-decoration:none;">BQM501 — إدارة العمليات</a></div>
+  <nav><a href="../index.html">خارطة المقرر</a></nav>
+</div>
+
+<div class="lesson-header"><div class="wrap">
+<div class="eyebrow">الفصل 8</div>
+<h1>نظام فقط في الوقت المناسب JIT ونظام الإنتاج الرشيق</h1>
+<p>أمينة مخازن عندها برتقال بيكفي &lt;bdi dir="ltr"&gt;15&lt;/bdi&gt; يوماً، واسمها مخازن بس حلمها مخزون أقل: كيف بتشتغل بسحب الزبون وبكانبان تويوتا بلا هدر وبلا نفاد؟</p>
+</div></div>
+<div class="wrap content">
+<div class="chapter-intro-box">
+<h4>🔑 كلمات مفتاحية</h4><div><span class="keyword-chip">JIT فقط في الوقت المناسب</span><span class="keyword-chip">Lean الإنتاج الرشيق</span><span class="keyword-chip">كانبان Kanban</span><span class="keyword-chip">كايزن Kaizen</span><span class="keyword-chip">نظام إنتاج تويوتا TPS</span><span class="keyword-chip">الهدر DOWNTIME</span><span class="keyword-chip">الخطوات الخمس 5S</span><span class="keyword-chip">العمل القياسي</span></div>
+<h4 style="margin-top:14px;">🎯 بعد هالفصل لازم تقدر:</h4><ul><li>تعرّف فلسفة JIT وخصائصها وفوائدها وعيوبها وخطوات تطبيقها</li><li>تطبّق مبادئ الإنتاج الرشيق الخمسة وأدواته على هدر المعمل</li><li>تحسب عدد حاويات كانبان وحجم المخزون</li></ul>
+</div>
+<div class="block" id="top-ideas"><h2><span class="idx">🎯</span> أهم أفكار الفصل للامتحان</h2>
+<table class="cmp"><tr><th>قديش بتجي</th><th>الفكرة</th></tr><tr><td data-label="قديش بتجي">🔥🔥🔥 كتير كتير</td><td data-label="الفكرة"><a href="#kanban">كانبان: عدد الحاويات وحجم المخزون</a></td></tr><tr><td data-label="قديش بتجي">🔥🔥🔥 كتير كتير</td><td data-label="الفكرة"><a href="#wastes-value">أنواع الهدر الثمانية DOWNTIME</a></td></tr><tr><td data-label="قديش بتجي">🔥🔥 كتير</td><td data-label="الفكرة"><a href="#lean-principles">مبادئ الإنتاج الرشيق الخمسة</a></td></tr><tr><td data-label="قديش بتجي">🔥🔥 كتير</td><td data-label="الفكرة"><a href="#jit-benefits">فوائد JIT وعيوبها وخطواتها التسع</a></td></tr><tr><td data-label="قديش بتجي">🔥 أحياناً</td><td data-label="الفكرة"><a href="#five-s-standard">الخطوات الخمس 5S والعمل القياسي</a></td></tr>
+<tr><td data-label="قديش بتجي">🧩</td><td data-label="الفكرة"><a href="#mega">المثال الشامل بنهاية الفصل</a></td></tr></table></div>
+<div class="men"><span class="tag">🧃 الآنسة أمينة مخازن — مثالنا بكل المادة</span>
+<p style="margin:0">الآنسة أمينة مخازن مديرة مخازن وعمليات معمل عصير «برتقالة الشام»: إنتاج 18,000 علبة/شهر، 24 عاملاً (750 علبة للعامل)، طاقة تصميمية 24,000 وفعالة 20,000، طلب متوقع 19,000، مخزون برتقال 6,000 كغ باستهلاك 400 كغ/يوم (15 يوماً)، سعر العلبة 5,000 وتكلفتها 3,500 ل.س. نفس الأرقام بكل الفصول.</p></div>
+<div class="block" id="origin">
+<h2><span class="idx">1</span> من وين إجا JIT وLean؟</h2>
+<div class="key-line"><span class="k">📌 الفكرة</span>تويوتا عملت النظام، ومعهد ماساتشوستس سمّاه رشيقاً.</div>
+<p>الإنتاج في الوقت المناسب وتحديد النفايات وأدوات تانية صارت معروفة جماعياً بنظام إنتاج تويوتا، وفريق أبحاث MIT صاغ مصطلح «الإنتاج الخالي من الهدر». وJIT جزء من Lean بيقلل هدر المخزون المفرط.</p><div class="def-box">📖 <b>نظام إنتاج تويوتا TPS:</b> أصبح الإنتاج في الوقت المناسب وتحديد النفايات السبع، إلى جانب الأدوات والتقنيات الأخرى، يُعرف بشكل جماعي بنظام إنتاج تويوتا. <span class="src">📖 الكتاب ص140</span></div><table class="cmp"><thead><tr><th>البند</th><th>افهمها هيك</th><th>🧠 احفظا هيك</th></tr></thead><tbody><tr><td data-label="البند">تويوتا</td><td data-label="افهمها هيك">صاحبة نظام الإنتاج الأصلي بصناعة السيارات</td><td data-label="🧠 احفظا هيك">الأصل تويوتا</td></tr><tr><td data-label="البند">MIT</td><td data-label="افهمها هيك">فريق أبحاثه صاغ مصطلح الإنتاج الخالي من الهدر Lean</td><td data-label="🧠 احفظا هيك">التسمية MIT</td></tr><tr><td data-label="البند">JIT داخل Lean</td><td data-label="افهمها هيك">Lean نظام كامل وJIT جزء بيقلل هدر المخزون</td><td data-label="🧠 احفظا هيك">الجزء والكل</td></tr></tbody></table><div class="example">⚠️ <b>فخ امتحان:</b> JIT مو مرادف Lean كلو؛ هو جزء منو مركز على المخزون المفرط.</div>
+<div class="men"><span class="tag">🧃 مع الآنسة أمينة مخازن</span>أمينة ما بدها تقلّد سيارات؛ بدها مبدأ تويوتا: برتقال يوصل وقت الحاجة، لا مخزون 15 يوماً بيخرب ولا خط واقف بينطر.</div>
+</div>
+<div class="block" id="jit-features">
+<h2><span class="idx">2</span> خصائص JIT الخمس</h2>
+<div class="key-line"><span class="k">📌 الفكرة</span>منظور طويل وشراء آلي ومورد شريك وكفاءة وتحسين مستمر.</div>
+<p>إمدادات ونقل وتوظيف مجهزين مقدماً، طلب آلي برسالة إلكترونية للمورد، موردين امتداد للشركة، معايير صارمة لأنو ما في مجال للخطأ، وتحسينات مستمرة بتلغي خطوات بلا قيمة.</p><div class="def-box">📖 <b>خصائص نظام فقط في الوقت المناسب:</b> منظور طويل الأجل، شراء آلي، علاقات قوية مع الموردين، كفاءة بمعايير صارمة وتدريب على اكتشاف الأخطاء مبكراً، وتحسينات مستمرة. <span class="src">📖 الكتاب ص140</span></div><table class="cmp"><thead><tr><th>البند</th><th>افهمها هيك</th><th>🧠 احفظا هيك</th></tr></thead><tbody><tr><td data-label="البند">منظور طويل الأجل</td><td data-label="افهمها هيك">إمداد ونقل وتوظيف مؤمّنين قبل ما يعيقوا الإنتاج</td><td data-label="🧠 احفظا هيك">جهّز مقدماً</td></tr><tr><td data-label="البند">شراء آلي وعلاقات قوية</td><td data-label="افهمها هيك">رسالة إلكترونية للمورد عند الحاجة ومعلومات مفتوحة</td><td data-label="🧠 احفظا هيك">المورد امتدادنا</td></tr><tr><td data-label="البند">كفاءة وتحسين</td><td data-label="افهمها هيك">مساحة صغيرة للخطأ وخطوات بلا قيمة بتنلغى</td><td data-label="🧠 احفظا هيك">صح من الأول</td></tr></tbody></table><div class="example">⚠️ <b>فخ امتحان:</b> الشراء بكميات كبيرة مو من خصائص JIT؛ هو نقيضها وسؤال كتاب ص154.</div>
+<div class="men"><span class="tag">🧃 مع الآنسة أمينة مخازن</span>مورّد برتقال أمينة شريك بمعلومات مفتوحة: بيعرف استهلاكها 400 كغ/يوم وبيوصل دفعات صغيرة متكررة بدل شحنة 6,000 كغ دفعة وحدة.</div>
+</div>
+<div class="block" id="jit-benefits">
+<h2><span class="idx">3</span> فوائد JIT وخطوات تطبيقها التسع</h2>
+<div class="key-line"><span class="k">📌 الفكرة</span>مخزون ومساحة ومهلة أقل، وجودة وإنتاجية أعلى.</div>
+<p>الفوائد: دفع أسرع من العميل، كلفة مخزون ومساحة ومهلة وتعقيد تخطيط أقل، جودة وإنتاجية بتحسين 25% أو أكثر عند الكتاب، مشاكل بتنكشف أسرع، وتمكين موظفين.</p><div class="def-box">📖 <b>خطوات تطبيق JIT:</b> إعادة هندسة نظام التصنيع، تقليل فترة الإعداد، دمج مراقبة الجودة، دمج الصيانة الوقائية، تسوية النظام وتوازنه، دمج نظام السحب، مراقبة المخزون، تنفيذ برنامج المبيعات، والاستفادة من التصنيع المتكامل بالكمبيوتر CIM. <span class="src">📖 الكتاب ص141</span></div><table class="cmp"><thead><tr><th>البند</th><th>افهمها هيك</th><th>🧠 احفظا هيك</th></tr></thead><tbody><tr><td data-label="البند">مخزون ومساحة ومهلة</td><td data-label="افهمها هيك">دوران مخزون أحسن ومهلة لساعات أو أيام قليلة</td><td data-label="🧠 احفظا هيك">أقل وأسرع</td></tr><tr><td data-label="البند">جودة وإنتاجية</td><td data-label="افهمها هيك">إلغاء الدفعة الكبيرة بيرفعهما 25% أو أكثر (ادعاء الكتاب)</td><td data-label="🧠 احفظا هيك">25%+</td></tr><tr><td data-label="البند">مشاكل وتمكين</td><td data-label="افهمها هيك">المشكلة بتأثر فوراً فبتنحل فوراً وبمشاركة الموظفين</td><td data-label="🧠 احفظا هيك">انكشف وانحل</td></tr></tbody></table><div class="example">⚠️ <b>فخ امتحان:</b> زيادة حجم المخزون أو زيادة المهلة مو فائدة؛ الفائدة عكسها تماماً.</div>
+<div class="men"><span class="tag">🧃 مع الآنسة أمينة مخازن</span>① لو تحقق تحسين إنتاجية 25%: إنتاجية العامل &lt;bdi dir="ltr"&gt;750 × 1.25 = 937.5&lt;/bdi&gt; علبة
+② عمال لإنتاج 18,000: &lt;bdi dir="ltr"&gt;18,000 ÷ 937.5 = 19.2&lt;/bdi&gt; يعني 20 عاملاً بدل 24
+③ هاد حساب افتراضي على رقم الكتاب، مو وعد مضمون ✅</div>
+</div>
+<div class="block" id="jit-elements">
+<h2><span class="idx">4</span> عناصر فلسفة JIT الأربعة</h2>
+<div class="key-line"><span class="k">📌 الفكرة</span>مخزون وصيانة وقائية وجودة وإنتاجية.</div>
+<p>زيادة المخزون عكس خفض الفاقد: مساحة ونقل ومعدات ومراجعة وخسارة صلاحية. الصيانة الوقائية بتجهّز الآلة وقت الحاجة. الجودة عيوب صفرية. والإنتاجية مخرجات جيدة على مدخلات.</p><div class="def-box">📖 <b>الإنتاجية في JIT:</b> المخرجات الجيدة مقسومة على المدخلات المطلوبة، وجانبها في JIT أن لا شيء يجلس خاملاً مضيّعاً الوقت. <span class="src">📖 الكتاب ص142</span></div><table class="cmp"><thead><tr><th>البند</th><th>افهمها هيك</th><th>🧠 احفظا هيك</th></tr></thead><tbody><tr><td data-label="البند">مراقبة المخزون</td><td data-label="افهمها هيك">مخزون زايد يعني كلف وخسارة صلاحية محدودة</td><td data-label="🧠 احفظا هيك">الزايد هدر</td></tr><tr><td data-label="البند">صيانة وقائية PM</td><td data-label="افهمها هيك">وقت مجدول لتكون الآلة قادرة على جودة عالية وقت الحاجة</td><td data-label="🧠 احفظا هيك">جهّز الآلة</td></tr><tr><td data-label="البند">جودة وإنتاجية</td><td data-label="افهمها هيك">عيوب صفرية يابانية وبلا إعادة عمل</td><td data-label="🧠 احفظا هيك">صفر عيوب</td></tr></tbody></table><div class="example">⚠️ <b>فخ امتحان:</b> «صفر عيوب» ما بيتحقق بين عشية وضحاها ولا بينتظر من كل الموردين فوراً.</div>
+<div class="men"><span class="tag">🧃 مع الآنسة أمينة مخازن</span>برتقال أمينة صلاحيتو محدودة، فمخزون 6,000 كغ (15 يوماً) مخاطرة خسارة؛ تقليلو لثلاثة أيام يعني &lt;bdi dir="ltr"&gt;400 × 3 = 1,200&lt;/bdi&gt; كغ وتخفيض &lt;bdi dir="ltr"&gt;4,800&lt;/bdi&gt; كغ أي 80%.</div>
+</div>
+<div class="block" id="jit-industry-risks">
+<h2><span class="idx">5</span> تنفيذ JIT بالصناعة وعيوبها</h2>
+<div class="key-line"><span class="k">📌 الفكرة</span>تدفق متوازن ومتزامن، بس بلا وسادة أمان.</div>
+<p>تقليل وقت الإعداد بيرفع إنتاجية الآلة وبيقلل الدفعات والمهل والمخزون وبيعلي المرونة. وبالمقابل المخزون الاحتياطي القليل بيخلي كل آلة اختناقاً عند العطل.</p><div class="def-box">📖 <b>عيوب نظام JIT:</b> خطر نفاد المخزون، عدم التحكم في الإطار الزمني، ويتطلب النظام المزيد من التخطيط، مع اضطرابات محتملة في سلسلة التوريد. <span class="src">📖 الكتاب ص143</span></div><table class="cmp"><thead><tr><th>البند</th><th>افهمها هيك</th><th>🧠 احفظا هيك</th></tr></thead><tbody><tr><td data-label="البند">وقت إعداد أقل</td><td data-label="افهمها هيك">دفعات أصغر ومهلة أقصر ومرونة أكبر</td><td data-label="🧠 احفظا هيك">إعداد قصير</td></tr><tr><td data-label="البند">TQC مرافق</td><td data-label="افهمها هيك">مراقبة جودة شاملة بتمنع العيب ومسؤوليتها لصانعي الأجزاء</td><td data-label="🧠 احفظا هيك">امنع لا افحص</td></tr><tr><td data-label="البند">عيوب JIT</td><td data-label="افهمها هيك">نفاد مخزون وإطار زمني وتخطيط أكثر</td><td data-label="🧠 احفظا هيك">بلا وسادة</td></tr></tbody></table><div class="example">⚠️ <b>فخ امتحان:</b> بالتقليدي مخزون مؤقت كبير بيحمي من الأعطال وبطلبات EOQ كبيرة وموردين متعددين بعقود قصيرة؛ بـJIT هالوسادة بتروح.</div>
+<div class="men"><span class="tag">🧃 مع الآنسة أمينة مخازن</span>إذا تأخر مورّد البرتقال يومين ومخزون أمينة صار 3 أيام بس، خطها بيوقف؛ لهيك JIT بدو مورداً موثوقاً وتخطيطاً أكثر، مو بس مخزوناً أقل.</div>
+</div>
+<div class="block" id="lean-principles">
+<h2><span class="idx">6</span> مبادئ الإنتاج الرشيق الخمسة</h2>
+<div class="key-line"><span class="k">📌 الفكرة</span>قيمة، تدفق قيمة، تدفق وسحب، إتمام، تحسين بالعاملين.</div>
+<p>القيمة من عين الزبون، تدفق القيمة كل أنشطة الإنتاج والتسليم من أمر العميل لتسليمو، ما في إنتاج بلا طلب، الفاقد أي شي بيعيق التدفق، والعاملين محفّزين ومدرّبين ومخوّلين لحل المشاكل.</p><div class="def-box">📖 <b>تدفق القيمة Value Stream:</b> كل الأنشطة التي تقوم بها المنشأة لإنتاج وتسليم المنتج أو الخدمة بداية من استلام أمر العميل حتى تسليم المنتج إلى العميل. <span class="src">📖 الكتاب ص144</span></div><table class="cmp"><thead><tr><th>البند</th><th>افهمها هيك</th><th>🧠 احفظا هيك</th></tr></thead><tbody><tr><td data-label="البند">القيمة وتدفقها</td><td data-label="افهمها هيك">افهم متطلبات الزبون وارسم أنشطة التسليم كلها</td><td data-label="🧠 احفظا هيك">من عين الزبون</td></tr><tr><td data-label="البند">تدفق وسحب Flow &amp; Pull</td><td data-label="افهمها هيك">إنتاج عند طلب العميل، عكس دفعات تقليدية كبيرة</td><td data-label="🧠 احفظا هيك">اسحب لا تدفع</td></tr><tr><td data-label="البند">إتمام وتحسين</td><td data-label="افهمها هيك">تدفق مستمر بلا فاقد وبعاملين مخوّلين</td><td data-label="🧠 احفظا هيك">كمال بالفريق</td></tr></tbody></table><div class="example">⚠️ <b>فخ امتحان:</b> إلغاء التدفق أو تطبيق نظام الدفع مو مبادئ رشيقة؛ المبدأ سحب بطلب الزبون.</div>
+<div class="men"><span class="tag">🧃 مع الآنسة أمينة مخازن</span>أمينة بتنتج 18,000 والطلب 19,000 فالسحب بيشدّها لفوق؛ لو أنتجت 24,000 بطاقتها التصميمية بلا طلب لكان إفراط إنتاج ومخزوناً راكداً.</div>
+</div>
+<div class="block" id="lean-tools">
+<h2><span class="idx">7</span> أدوات التحسين: PDCA وHeijunka و5 Whys وجيمبا</h2>
+<div class="key-line"><span class="k">📌 الفكرة</span>خطط ونفّذ وافحص وتصرّف، وسوِّ الحمل، واسأل ليش، وانزل للميدان.</div>
+<p>PDCA إطار تكراري للتحسين المستمر. Heijunka تسوية العمل حسب متوسط طلبات العملاء بدل الدفعات. 5 Whys سؤال لماذا مراراً لجوهر المشكلة. وممشى جيمبا تجوّل وتواصل واحترام خبرة الفريق بلا فحص رسمي.</p><div class="def-box">📖 <b>دورة PDCA:</b> Plan-Do-Check-Act: الإطار الأكثر شيوعاً لتحقيق التحسين المستمر للعمليات، نهج تكراري لتحسين المنتجات والأشخاص والخدمات باستمرار. <span class="src">📖 الكتاب ص145</span></div><table class="cmp"><thead><tr><th>البند</th><th>افهمها هيك</th><th>🧠 احفظا هيك</th></tr></thead><tbody><tr><td data-label="البند">PDCA</td><td data-label="افهمها هيك">خطوات خفيفة بتندمج مع أي طريقة إدارة</td><td data-label="🧠 احفظا هيك">دوّر التحسين</td></tr><tr><td data-label="البند">Heijunka و5 Whys</td><td data-label="افهمها هيك">تسوية بالحجم والنوع، ولماذا لين ما توصل للجذر</td><td data-label="🧠 احفظا هيك">سوِّ واسأل</td></tr><tr><td data-label="البند">جيمبا Gemba</td><td data-label="افهمها هيك">تجوّل وتواصل واحترام آراء، ودوّن الملاحظات</td><td data-label="🧠 احفظا هيك">انزل وشوف</td></tr></tbody></table><div class="example">⚠️ <b>فخ امتحان:</b> الكتاب ما بينسب PDCA لمفكّر بعينه بهالفصل، وجيمبا مو فحص رسمي مستمر.</div>
+<div class="men"><span class="tag">🧃 مع الآنسة أمينة مخازن</span>علب عصير عم تتأخر؟ أمينة بتنزل جيمبا للمخزن، وبتسأل ليش خمس مرات لين توصل للسبب الجذري، وبتجرّب الحل بدورة PDCA صغيرة قبل تعميمو.</div>
+</div>
+<div class="block" id="five-s-standard">
+<h2><span class="idx">8</span> الخطوات الخمس 5S والعمل القياسي</h2>
+<div class="key-line"><span class="k">📌 الفكرة</span>مكان مرتب ومنضبط، وطريقة موحدة هي أساس كايزن.</div>
+<p>تويوتا حددت خمسة مبادئ يابانية بـS: تصفية/تنظيم، ترتيب، تنظيف، معيارية، تدريب/انضباط. والعمل القياسي طريقة متسقة بمحتوى وتسلسل وتوقيت وموقع ونتيجة.</p><div class="def-box">📖 <b>العمل القياسي:</b> إنشاء طريقة متسقة لتنفيذ سلسلة من المهام استناداً إلى الوقت التقريبي (معدل تلبية متطلبات العملاء)، بتوثيق أفضل الممارسات الحالية ليكون أساس كايزن والتحسين المستمر. <span class="src">📖 الكتاب ص146</span></div><table class="cmp"><thead><tr><th>البند</th><th>افهمها هيك</th><th>🧠 احفظا هيك</th></tr></thead><tbody><tr><td data-label="البند">تصفية وترتيب وتنظيف</td><td data-label="افهمها هيك">شيل غير الضروري، كل شي بمكانو، مناخ آمن</td><td data-label="🧠 احفظا هيك">رتّب ونظّف</td></tr><tr><td data-label="البند">معيارية وانضباط</td><td data-label="افهمها هيك">معدات بحالة جيدة وسلوك يومي ملتزم</td><td data-label="🧠 احفظا هيك">ثبّت والتزم</td></tr><tr><td data-label="البند">عمل قياسي</td><td data-label="افهمها هيك">محتوى وتسلسل وتوقيت وموقع ونتيجة بجودة متوقعة</td><td data-label="🧠 احفظا هيك">خمسة عناصر</td></tr></tbody></table><div class="example">⚠️ <b>فخ امتحان:</b> المعيارية عند الكتاب التأكد من بقاء المعدات بحالة عمل جيدة تجنباً للأعطال، مو وضع الأشياء بأماكنها (هاد الترتيب).</div>
+<div class="men"><span class="tag">🧃 مع الآنسة أمينة مخازن</span>مخزن أمينة: برتقال تالف بينشال (تصفية)، صناديق بممرات معلّمة (ترتيب)، وطريقة تعبئة موحدة لكل العمال الـ24 (عمل قياسي) فالجودة بتتناسق.</div>
+</div>
+<div class="block" id="kanban">
+<h2><span class="idx">9</span> نظام كانبان وحساب الحاويات</h2>
+<div class="key-line"><span class="k">📌 الفكرة</span>بطاقة فاضية يعني اطلب، وبطاقة إنتاج يعني اشتغل.</div>
+<p>كانبان باليابانية علامة/بطاقة/إشارة، نظام فرعي من إنتاج تويوتا الآني: بطاقات سحب wk وبطاقات إنتاج pok وحاويات بين مراكز العمل، والإشارة بتطلب إعادة التوريد وقت الحاجة.</p><div class="def-box">📖 <b>نظام كانبان:</b> طريقة في تحويل المواد وحركتها داخل نظام الإنتاج الآني من خطوة للتالية، غرضها الإشارة إلى حاجة لأجزاء مطلوبة وضمان إنتاجها أو توريدها في الوقت المناسب لدعم سلسلة التجميع. <span class="src">📖 الكتاب ص148</span></div><table class="cmp"><thead><tr><th>البند</th><th>افهمها هيك</th><th>🧠 احفظا هيك</th></tr></thead><tbody><tr><td data-label="البند">بطاقة سحب wk</td><td data-label="افهمها هيك">على حاوية فاضية طلباً لتوريد المواد</td><td data-label="🧠 احفظا هيك">اسحب</td></tr><tr><td data-label="البند">بطاقة إنتاج pok</td><td data-label="افهمها هيك">إذن بمعالجة مواد الحاوية القياسية</td><td data-label="🧠 احفظا هيك">أنتج</td></tr><tr><td data-label="البند">عدد الحاويات Y</td><td data-label="افهمها هيك">Y = D×(TC+TP+N)×(1+E) ÷ K ويُقرَّب لأعلى</td><td data-label="🧠 احفظا هيك">طلب×زمن÷سعة</td></tr></tbody></table><div class="example">⚠️ <b>فخ امتحان:</b> D طلب بالساعة والأزمنة TC انتظار وTP معالجة وN نقل للمشتريات الخارجية بالساعة، وE عامل سياسة لمخزون الأمان؛ خلط الوحدات بيخرب الحساب.</div>
+<div class="men"><span class="tag">🧃 مع الآنسة أمينة مخازن</span>① مثال الكتاب: D=250 وK=25 وTC=0.2 وTP=0.15 وE=0.1 وN=0
+② Y = &lt;bdi dir="ltr"&gt;250×0.35×1.1 ÷ 25 = 3.85&lt;/bdi&gt; يعني 4 حاويات
+③ المخزون: &lt;bdi dir="ltr"&gt;4 × 25 = 100&lt;/bdi&gt; جزء
+④ خارجياً بـN=0.25 وE=0.30: Y=7.8 يعني 8 حاويات ومخزون 200 جزء ✅</div>
+</div>
+<div class="block" id="kaizen">
+<h2><span class="idx">10</span> كايزن: التغيير نحو الأفضل</h2>
+<div class="key-line"><span class="k">📌 الفكرة</span>تحسينات صغيرة مستمرة من كل فرد، بالموقع الحقيقي.</div>
+<p>Kai تغيير وZen نحو الأفضل. جيمبا كايزن عند Imai تحسين بموقع العمل الحقيقي لتخفيض الكلف والقضاء على الهدر وتحسين الجودة والإنتاجية بلا تقنيات مكلفة.</p><div class="def-box">📖 <b>كايزن Kaizen:</b> السعي نحو التحسين التدريجي المستمر وأداء الأشياء الصغيرة بطريقة أفضل وإقامة مستويات أعلى للأداء، بجهود غير منتهية من كل فرد داخل المنظمة. <span class="src">📖 الكتاب ص151</span></div><table class="cmp"><thead><tr><th>البند</th><th>افهمها هيك</th><th>🧠 احفظا هيك</th></tr></thead><tbody><tr><td data-label="البند">Kai + Zen</td><td data-label="افهمها هيك">تغيير + نحو الأفضل</td><td data-label="🧠 احفظا هيك">غيّر للأفضل</td></tr><tr><td data-label="البند">جيمبا كايزن Imai</td><td data-label="افهمها هيك">تحسين بمحطة العمل حيث القيمة الحقيقية تضاف</td><td data-label="🧠 احفظا هيك">بالموقع الحقيقي</td></tr><tr><td data-label="البند">سؤالا كايزن</td><td data-label="افهمها هيك">هل هذا ضروري؟ وإذا نعم هل يمكن أداؤه أفضل؟</td><td data-label="🧠 احفظا هيك">ضروري؟ أفضل؟</td></tr></tbody></table><div class="example">⚠️ <b>فخ امتحان:</b> التحسين المستمر مو دائماً منتجات جديدة مبتكرة؛ غالباً تحسين تصاميم وعمليات قائمة بابتكارات صغيرة متراكمة.</div>
+<div class="men"><span class="tag">🧃 مع الآنسة أمينة مخازن</span>عامل عند أمينة بيقترح نقل صناديق البرتقال مترين أقرب لخط العصر: تحسين صغير بيقلل مناولة كل يوم، وهاد كايزن بلا تقنية مكلفة.</div>
+</div>
+<div class="block" id="wastes-value">
+<h2><span class="idx">11</span> الهدر الثمانية وأنشطة القيمة</h2>
+<div class="key-line"><span class="k">📌 الفكرة</span>أي نشاط الزبون ما بيدفع حقو هو هدر.</div>
+<p>هدر تويوتا الثمانية DOWNTIME: عيوب وإفراط إنتاج وانتظار ومواهب غير مستغلة وحركة ومناولة ومخزون زائد ومعالجة زائدة. وخريطة تدفق القيمة VSM بحالة حالية ومستقبلية بتكشفو.</p><div class="def-box">📖 <b>الهدر (النفايات):</b> نشاط لا يقدم قيمة مضافة في العملية على طول تيار القيمة؛ والقيمة شيء يرغب العميل تلقيه مقابل ما دفعه. <span class="src">📖 الكتاب ص152</span></div><table class="cmp"><thead><tr><th>البند</th><th>افهمها هيك</th><th>🧠 احفظا هيك</th></tr></thead><tbody><tr><td data-label="البند">عيوب وإفراط وانتظار</td><td data-label="افهمها هيك">D وO وW: إصلاح وإنتاج زايد وخمول</td><td data-label="🧠 احفظا هيك">لا تعيب ولا تزيد</td></tr><tr><td data-label="البند">مخزون ومعالجة زائدة</td><td data-label="افهمها هيك">I وE: تخزين مكلف وشغل فوق حاجة الزبون</td><td data-label="🧠 احفظا هيك">لا تخزّن ولا تبالغ</td></tr><tr><td data-label="البند">حركة ومناولة ومواهب</td><td data-label="افهمها هيك">T وM وN: نقل ونشاط زايد ومهارات مهدورة</td><td data-label="🧠 احفظا هيك">لا تلفّ ولا تهدِر</td></tr></tbody></table><div class="example">⚠️ <b>فخ امتحان:</b> في أنشطة مطلوبة قانوناً ما بتضيف قيمة بس لازم تنعمل؛ من حسّنها ومنقلل هدرها ما منلغيها.</div>
+<div class="men"><span class="tag">🧃 مع الآنسة أمينة مخازن</span>① مخزون أمينة الزايد عن 3 أيام: &lt;bdi dir="ltr"&gt;6,000 − 1,200 = 4,800&lt;/bdi&gt; كغ هدر مخزون I
+② قيمتو مربوطة بمساحة وصلاحية، وتقليلو بيحرر مكاناً وبيقلل خسارة التلف ✅</div>
+</div>
+
+<div class="block" id="lab"><h2><span class="idx">🧪</span> 🧪 مختبر أمينة: بطاقات كانبان</h2><div id="activity-lab"></div></div>
+<div class="block" id="sort"><h2><span class="idx">🗂️</span> لعبة تصنيف — حط كل بند بمكانو</h2><div id="activity-sort"></div></div>
+<div class="block" id="g-match"><h2><span class="idx">🔗</span> لعبة الوصل — وصّل الفكرة بصاحبها</h2><p class="g-hint">عالموبايل: اضغط الفكرة أو العالم أول، بعدين اضغط الوصل الصح إلو.</p><div id="game-match"></div></div>
+<div class="block" id="mega"><h2><span class="idx">🧩</span> مثال شامل: كانبان برتقال أمينة من 15 يوماً لثلاثة</h2><p>منطبّق JIT وكانبان على مخزون «برتقالة الشام»: حاويات محسوبة ومخزون أمان صغير ومورّد شريك.</p><ol><li>① الوضع الحالي: مخزون 6,000 كغ واستهلاك 400 كغ/يوم يعني 15 يوماً، هدر مخزون وصلاحية</li><li>② فرض التمرين: طلب D=40 كغ/ساعة (400 كغ بيوم عمل 10 ساعات) وحاوية K=100 كغ</li><li>③ أزمنة: انتظار TC=2 ومعالجة TP=1 ونقل N=1 ساعة، وعامل أمان E=0.25</li><li>④ عدد الحاويات: Y = 40×(2+1+1)×1.25 ÷ 100 = 2 حاوية</li><li>⑤ مخزون الحاويات: 2 × 100 = 200 كغ بس بدل 6,000 كغ</li><li>⑥ النتيجة: بطاقة سحب فاضية بتطلب توريداً فورياً من مورّد شريك، ومخزون الأمان محسوب بعامل E مو بتكديس 15 يوماً ✅</li></ol></div>
+<div class="block" id="flash"><h2><span class="idx">🗂️</span> بطاقات فلاش — اضغط على البطاقة لتقلبها</h2><div id="activity-flash"></div></div>
+<div class="next-actions">
+<a href="chapter-8-practice.html" class="btn btn-teal">تدرّب على أسئلة الفصل (20 سؤال)</a>
+<a href="chapter-8-exam.html" class="btn btn-primary">امتحان الفصل (12 سؤال)</a>
+<a href="../pages/book-questions.html#ch-8" class="btn" style="background:#ea580c;color:#fff;border-color:#9a3412;">📘 أسئلة الكتاب لهالفصل</a>
+<a href="../index.html" class="btn btn-ghost">رجوع لخارطة المقرر</a>
+</div>
+</div>
+<div class="wrap" style="margin-bottom:28px"><div id="comments"></div></div>
+<div class="sc-mark" style="text-align:center;color:#8a94a6;font-size:.85rem;margin:2rem auto 0;padding-top:1rem;border-top:1px dashed #d5dbe5;max-width:920px">📚 Support Channel — منصة مراجعة مقررات BSCM</div>
+<footer class="site-footer">
+  <img src="../../../assets/img/support-channel-logo.png" alt="Support Channel" class="footer-logo">
+  <div class="footer-brand">Support Channel</div>
+  <div class="footer-links">
+    <a href="https://t.me/karkinlysupportchannel" target="_blank" rel="noopener">📢 قناة التلغرام</a>
+    <a href="https://t.me/karkinlySupportGroup" target="_blank" rel="noopener">💬 غروب النقاش</a>
+    <a href="https://t.me/SVU_BSCM_BOT" target="_blank" rel="noopener">🎥 بوت المحاضرات المسجلة</a>
+  </div>
+  <div class="prepared-by">Prepared by: Bashar Karkinly</div>
+  <div class="copyright">كلن ع تلغرام 🔵 · جميع الحقوق محفوظة لقناة Support Channel</div>
+</footer><script src="../../../assets/config.js"></script>
+<script src="../../../assets/auth.js"></script>
+<script src="../../../assets/shell.js?v=20261221final"></script>
+<script>SCShell.init();</script>
+<script src="../../../assets/comments.js"></script>
+<script>SCComments.mount(document.getElementById("comments"),{course_id:"BQM501",chapter_id:"8",lazy:true});</script>
+<script>window.SITE_PREFIX = "../";</script>
+<script src="../assets/app.js?v=20261222bqm501"></script>
+<script src="../assets/data/course-manifest.js?v=20261222bqm501"></script>
+<script src="../assets/data/glossary.js?v=20261222bqm501"></script>
+<script src="../assets/extras.js?v=20261222bqm501"></script>
+<script src="../assets/data/ch8-flashcards.js?v=20261222bqm501"></script>
+<script>
+renderKanbanLab("activity-lab"); renderSortGame("activity-sort", {"hint": "صنّف كل عنصر بمكانو الصح.", "buckets": [{"key": "waste", "label": "هدر"}, {"key": "value", "label": "قيمة مضافة"}], "items": [{"bucket": "waste", "text": "انتظار العامل وصول الدفعة التالية", "why": "وقت خمول W ما بيضيف قيمة"}, {"bucket": "value", "text": "عصر البرتقال وتعبئة العلبة", "why": "الزبون بيدفع حق العصير"}, {"bucket": "waste", "text": "مخزون برتقال 15 يوماً", "why": "مخزون زائد I وصلاحية مهددة"}, {"bucket": "waste", "text": "إصلاح علب معيبة", "why": "عيوب D وإعادة عمل"}, {"bucket": "value", "text": "تسليم العصير بموعدو للزبون", "why": "قيمة يرغبها العميل ويدفع مقابلها"}, {"bucket": "waste", "text": "إنتاج 24,000 علبة بلا طلب", "why": "إفراط إنتاج O بيولّد مخزوناً"}]});
+renderMatchGame("game-match", [{"left": "نظام إنتاج تويوتا TPS", "right": "JIT وتحديد النفايات وأدوات التحسين جماعياً"}, {"left": "فريق أبحاث MIT", "right": "صاغ مصطلح الإنتاج الخالي من الهدر Lean"}, {"left": "Imai", "right": "جيمبا كايزن: تحسين بموقع العمل الحقيقي"}, {"left": "تويوتا والخطوات الخمس", "right": "5S لتنظيم منطقة العمل"}, {"left": "كانبان عند تويوتا", "right": "بطاقات وحاويات تسحب الأجزاء وقت الحاجة"}, {"left": "PDCA", "right": "خطط ونفّذ وافحص وتصرّف بدورة تحسين تكرارية"}], {right:"الفكرة", left:"المفكر / المصطلح", intro:"كل فكرة إلها صاحب أو معنى واحد صح."});
+renderFlashcards("activity-flash", CH8_FLASHCARDS);
+</script>
+</body>
+</html>

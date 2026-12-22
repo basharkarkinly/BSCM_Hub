@@ -135,775 +135,1115 @@ const CH7_POOL = [
  {
   "origin": "gen",
   "type": "mcq",
-  "question": "In e-payment, the parties of the e-transaction include:",
-  "options": [
-   "Customers, vendors and financial institutions",
-   "Only banks",
-   "Only customers and governments",
-   "Merchants and shipping companies"
-  ],
-  "answerIndex": 0,
-  "explanation": "✅ الزبائن والبائعون والمؤسسات المالية حسب التعريف. ❌ البنوك وحدها أو الحكومات مو التعريف الكامل.",
-  "ar": {
-   "q": "أطراف العملية الإلكترونية بالدفع الإلكتروني بتشمل:",
-   "o": {
-    "Customers, vendors and financial institutions": "الزبائن والبائعين والمؤسسات المالية",
-    "Only banks": "البنوك بس",
-    "Only customers and governments": "الزبائن والحكومات بس",
-    "Merchants and shipping companies": "التجار وشركات الشحن"
-   }
-  },
-  "ref": {
-   "url": "chapters/chapter-7-lesson.html#definition",
-   "page": 139,
-   "label": "تعريف الدفع الإلكتروني"
-  }
- },
- {
-  "origin": "gen",
-  "type": "tf",
-  "question": "Compared with traditional payment, e-payment works on an open system platform (the Internet).",
-  "answer": true,
-  "explanation": "✅ صح: بيئة مفتوحة هي الإنترنت، بينما التقليدي بنظام مغلق نسبياً. ❌ العكس غلط.",
-  "ar": {
-   "q": "مقارنة بالدفع التقليدي، الدفع الإلكتروني بيشتغل على منصة نظام مفتوح (الإنترنت)."
-  },
-  "ref": {
-   "url": "chapters/chapter-7-lesson.html#definition",
-   "page": 139,
-   "label": "الدفع الإلكتروني مقابل التقليدي"
-  }
- },
- {
-  "origin": "gen",
-  "type": "mcq",
-  "question": "Why are conventional payment instruments a bottleneck in e-commerce?",
-  "options": [
-   "They are too slow and costly, especially for micropayments",
-   "They are too fast",
-   "They need no banks",
-   "They are fully digital"
-  ],
-  "answerIndex": 0,
-  "explanation": "✅ الكاش والشيكات بطيئة وكلفة معالجتها عالية، خاصة للمبالغ الصغيرة. ❌ هي مو رقمية ولا سريعة.",
-  "ar": {
-   "q": "ليه وسائل الدفع التقليدية عنق زجاجة بالتجارة الإلكترونية؟",
-   "o": {
-    "They are too slow and costly, especially for micropayments": "بطيئة ومكلفة، خاصة للدفعات المصغّرة",
-    "They are too fast": "سريعة زيادة",
-    "They need no banks": "ما بتحتاج بنوك",
-    "They are fully digital": "رقمية بالكامل"
-   }
-  },
-  "ref": {
-   "url": "chapters/chapter-7-lesson.html#definition",
-   "page": 139,
-   "label": "عنق زجاجة الدفع"
-  }
- },
- {
-  "origin": "gen",
-  "type": "mcq",
-  "question": "The fifth and latest phase of e-payment development is:",
-  "options": [
-   "Bank-to-bank settlement by computer",
-   "ATM cash withdrawal",
-   "POS automatic deduction",
-   "Direct transfer and settlement through the network, i.e. online payment"
-  ],
-  "answerIndex": 3,
-  "explanation": "✅ المرحلة الخامسة هي الدفع أونلاين بأي مكان ووقت. ❌ الصرّاف مرحلة ثالثة ونقاط البيع رابعة.",
-  "ar": {
-   "q": "المرحلة الخامسة والأحدث بتطوّر الدفع الإلكتروني هي:",
-   "o": {
-    "Bank-to-bank settlement by computer": "تسوية بين البنوك بالحاسوب",
-    "ATM cash withdrawal": "السحب من الصرّاف الآلي",
-    "POS automatic deduction": "الخصم التلقائي بنقاط البيع",
-    "Direct transfer and settlement through the network, i.e. online payment": "التحويل والتسوية المباشرة عبر الشبكة، أي الدفع أونلاين"
-   }
-  },
-  "ref": {
-   "url": "chapters/chapter-7-lesson.html#definition",
-   "page": 141,
-   "label": "مراحل تطوّر الدفع الإلكتروني"
-  }
- },
- {
-  "origin": "gen",
-  "type": "tf",
-  "question": "E-payment is usually accomplished through an exclusive network for banks.",
-  "answer": true,
-  "explanation": "✅ صح: هي الميزة الخامسة بالكتاب. ❌ مو عبر شبكات التواصل الاجتماعي.",
-  "ar": {
-   "q": "الدفع الإلكتروني عادة بيتم عبر شبكة خاصة بالبنوك."
-  },
-  "ref": {
-   "url": "chapters/chapter-7-lesson.html#definition",
-   "page": 140,
-   "label": "ميزات الدفع الإلكتروني"
-  }
- },
- {
-  "origin": "gen",
-  "type": "mcq",
-  "question": "Which characteristic means quick registration and easy navigation in the payment system?",
+  "question": "Which characteristic of e-payment means the system is available at the online point of sale for various payment sizes, from large sums to micropayments, and for destinations such as merchants or private persons?",
   "options": [
    "Applicability",
    "Ease to obtain",
+   "Reliability / ease of use",
+   "Security"
+  ],
+  "answerIndex": 0,
+  "explanation": "✅ قابلية التطبيق هي توفر نظام الدفع عند نقطة البيع الإلكترونية لمبالغ متنوعة، من المبالغ الكبيرة إلى الدفعات المصغّرة، ولجهات كالتجار أو الأفراد. ❌ سهولة الحصول سرعة التسجيل والتنقل، والموثوقية بساطة الاستخدام وشفافيته، والأمان نقلٌ بأدنى مخاطرة؛ الكلمة المفتاحية هنا هي تنوّع المبالغ والجهات.",
+  "ref": {
+   "url": "chapters/chapter-7-lesson.html#characteristics",
+   "page": 141,
+   "label": "خصائص الدفع الإلكتروني"
+  },
+  "ar": {
+   "q": "أيّ خاصية من خصائص الدفع الإلكتروني تعني توفر النظام عند نقطة البيع الإلكترونية لمبالغ متنوعة، من المبالغ الكبيرة إلى الدفعات المصغّرة، ولجهات مثل التجار أو الأفراد؟",
+   "o": {
+    "Applicability": "قابلية التطبيق",
+    "Ease to obtain": "سهولة الحصول عليه",
+    "Reliability / ease of use": "الموثوقية / سهولة الاستخدام",
+    "Security": "الأمان"
+   }
+  },
+  "family": "payment-characteristics",
+  "familyId": "ch7-payment-characteristics",
+  "familyTitle": "خصائص نظام الدفع الإلكتروني الجيد",
+  "familyIntro": [
+   "تعدد المجموعة خصائص الدفع الإلكتروني: قابلية التطبيق على مبالغ ووجهات متنوعة، وسهولة الحصول عليه واستخدامه، وكلفة المعاملة، والأمن، والمسؤولية عن الخسارة، وحماية الخصوصية.",
+   "هدفها التمييز بين سهولة البدء وسهولة الاستعمال، وبين الأمن التقني وحماية المال من الخسارة وحماية البيانات الشخصية."
+  ],
+  "familyOrder": 1,
+  "familySize": 7,
+  "familyIndex": 1
+ },
+ {
+  "origin": "gen",
+  "type": "mcq",
+  "question": "Which characteristic of e-payment means the customer can register quickly to the payment system and navigate it easily?",
+  "options": [
+   "Applicability",
+   "Anonymity",
+   "Ease to obtain",
+   "Liability"
+  ],
+  "answerIndex": 2,
+  "explanation": "✅ سهولة الحصول عليه هي القدرة على التسجيل السريع في نظام الدفع وسهولة التنقل فيه. ❌ قابلية التطبيق تنوّع المبالغ والجهات عند نقطة البيع، وإخفاء الهوية حماية المعلومات الشخصية، والمسؤولية حماية الزبائن من الخسائر المالية المحتملة.",
+  "ref": {
+   "url": "chapters/chapter-7-lesson.html#characteristics",
+   "page": 141,
+   "label": "خصائص الدفع الإلكتروني"
+  },
+  "ar": {
+   "q": "أيّ خاصية من خصائص الدفع الإلكتروني تعني أن الزبون يستطيع التسجيل بسرعة في نظام الدفع والتنقل فيه بسهولة؟",
+   "o": {
+    "Applicability": "قابلية التطبيق",
+    "Anonymity": "إخفاء الهوية",
+    "Ease to obtain": "سهولة الحصول عليه",
+    "Liability": "المسؤولية"
+   }
+  },
+  "family": "payment-characteristics",
+  "familyId": "ch7-payment-characteristics",
+  "familyTitle": "خصائص نظام الدفع الإلكتروني الجيد",
+  "familyIntro": [
+   "تعدد المجموعة خصائص الدفع الإلكتروني: قابلية التطبيق على مبالغ ووجهات متنوعة، وسهولة الحصول عليه واستخدامه، وكلفة المعاملة، والأمن، والمسؤولية عن الخسارة، وحماية الخصوصية.",
+   "هدفها التمييز بين سهولة البدء وسهولة الاستعمال، وبين الأمن التقني وحماية المال من الخسارة وحماية البيانات الشخصية."
+  ],
+  "familyOrder": 1,
+  "familySize": 7,
+  "familyIndex": 2
+ },
+ {
+  "origin": "gen",
+  "type": "mcq",
+  "question": "Which characteristic of e-payment necessitates simplicity, ease of making payments, and transparency of use by customers and merchants?",
+  "options": [
+   "Security",
+   "Reliability / ease of use",
+   "Ease to obtain",
+   "Cost of transaction"
+  ],
+  "answerIndex": 1,
+  "explanation": "✅ الموثوقية/سهولة الاستخدام تتطلب البساطة وسهولة إتمام الدفع وشفافية الاستخدام للزبائن والتجار. ❌ سهولة الحصول عليه هي التسجيل السريع والتنقل، والأمان النقل بأدنى مخاطرة والثقة بتخزين المعلومات، وكلفة العملية رسم ثابت أو نسبة من قيمة المبيعات.",
+  "ref": {
+   "url": "chapters/chapter-7-lesson.html#characteristics",
+   "page": 141,
+   "label": "خصائص الدفع الإلكتروني"
+  },
+  "ar": {
+   "q": "أيّ خاصية من خصائص الدفع الإلكتروني تتطلب البساطة وسهولة إتمام الدفع وشفافية الاستخدام للزبائن والتجار؟",
+   "o": {
+    "Security": "الأمان",
+    "Reliability / ease of use": "الموثوقية / سهولة الاستخدام",
+    "Ease to obtain": "سهولة الحصول عليه",
+    "Cost of transaction": "كلفة العملية"
+   }
+  },
+  "family": "payment-characteristics",
+  "familyId": "ch7-payment-characteristics",
+  "familyTitle": "خصائص نظام الدفع الإلكتروني الجيد",
+  "familyIntro": [
+   "تعدد المجموعة خصائص الدفع الإلكتروني: قابلية التطبيق على مبالغ ووجهات متنوعة، وسهولة الحصول عليه واستخدامه، وكلفة المعاملة، والأمن، والمسؤولية عن الخسارة، وحماية الخصوصية.",
+   "هدفها التمييز بين سهولة البدء وسهولة الاستعمال، وبين الأمن التقني وحماية المال من الخسارة وحماية البيانات الشخصية."
+  ],
+  "familyOrder": 1,
+  "familySize": 7,
+  "familyIndex": 3
+ },
+ {
+  "origin": "gen",
+  "type": "mcq",
+  "question": "Which characteristic of e-payment is based on a fixed fee or a percentage of the sales value, and should be relatively small to allow payments of any size?",
+  "options": [
+   "Liability",
+   "Applicability",
+   "Anonymity",
+   "Cost of transaction"
+  ],
+  "answerIndex": 3,
+  "explanation": "✅ كلفة العملية رسم ثابت أو نسبة من قيمة المبيعات، ويجب أن تكون صغيرة نسبياً لتسمح بدفعات من أي حجم، كبيرة أو مصغّرة. ❌ قابلية التطبيق توفر النظام لمبالغ وجهات متنوعة، والمسؤولية حماية الزبائن من الخسائر، وإخفاء الهوية حماية المعلومات الشخصية.",
+  "ref": {
+   "url": "chapters/chapter-7-lesson.html#characteristics",
+   "page": 141,
+   "label": "خصائص الدفع الإلكتروني"
+  },
+  "ar": {
+   "q": "أيّ خاصية من خصائص الدفع الإلكتروني تقوم على رسم ثابت أو نسبة من قيمة المبيعات، ويجب أن تكون صغيرة نسبياً لتسمح بدفعات من أي حجم؟",
+   "o": {
+    "Liability": "المسؤولية",
+    "Applicability": "قابلية التطبيق",
+    "Anonymity": "إخفاء الهوية",
+    "Cost of transaction": "كلفة العملية"
+   }
+  },
+  "family": "payment-characteristics",
+  "familyId": "ch7-payment-characteristics",
+  "familyTitle": "خصائص نظام الدفع الإلكتروني الجيد",
+  "familyIntro": [
+   "تعدد المجموعة خصائص الدفع الإلكتروني: قابلية التطبيق على مبالغ ووجهات متنوعة، وسهولة الحصول عليه واستخدامه، وكلفة المعاملة، والأمن، والمسؤولية عن الخسارة، وحماية الخصوصية.",
+   "هدفها التمييز بين سهولة البدء وسهولة الاستعمال، وبين الأمن التقني وحماية المال من الخسارة وحماية البيانات الشخصية."
+  ],
+  "familyOrder": 1,
+  "familySize": 7,
+  "familyIndex": 4
+ },
+ {
+  "origin": "gen",
+  "type": "mcq",
+  "question": "Which characteristic of e-payment represents a transmission mechanism from buyer to seller with minimum risk, and customer confidence in storing proprietary information online?",
+  "options": [
+   "Anonymity",
+   "Reliability / ease of use",
+   "Security",
+   "Ease to obtain"
+  ],
+  "answerIndex": 2,
+  "explanation": "✅ الأمان آلية نقل من المشتري إلى البائع بأدنى مخاطرة، وثقة الزبون بتخزين معلوماته الخاصة على الإنترنت. ❌ إخفاء الهوية حماية المعلومات الشخصية من كشف صاحبها، والموثوقية بساطة الاستخدام وشفافيته، وسهولة الحصول سرعة التسجيل والتنقل.",
+  "ref": {
+   "url": "chapters/chapter-7-lesson.html#characteristics",
+   "page": 141,
+   "label": "خصائص الدفع الإلكتروني"
+  },
+  "ar": {
+   "q": "أيّ خاصية من خصائص الدفع الإلكتروني تمثّل آلية نقل من المشتري إلى البائع بأدنى مخاطرة، وثقة الزبون بتخزين معلوماته الخاصة على الإنترنت؟",
+   "o": {
+    "Anonymity": "إخفاء الهوية",
+    "Reliability / ease of use": "الموثوقية / سهولة الاستخدام",
+    "Security": "الأمان",
+    "Ease to obtain": "سهولة الحصول عليه"
+   }
+  },
+  "family": "payment-characteristics",
+  "familyId": "ch7-payment-characteristics",
+  "familyTitle": "خصائص نظام الدفع الإلكتروني الجيد",
+  "familyIntro": [
+   "تعدد المجموعة خصائص الدفع الإلكتروني: قابلية التطبيق على مبالغ ووجهات متنوعة، وسهولة الحصول عليه واستخدامه، وكلفة المعاملة، والأمن، والمسؤولية عن الخسارة، وحماية الخصوصية.",
+   "هدفها التمييز بين سهولة البدء وسهولة الاستعمال، وبين الأمن التقني وحماية المال من الخسارة وحماية البيانات الشخصية."
+  ],
+  "familyOrder": 1,
+  "familySize": 7,
+  "familyIndex": 5
+ },
+ {
+  "origin": "gen",
+  "type": "mcq",
+  "question": "Which characteristic of e-payment should be based on protecting customers from potential monetary losses?",
+  "options": [
+   "Security",
+   "Liability",
+   "Cost of transaction",
+   "Applicability"
+  ],
+  "answerIndex": 1,
+  "explanation": "✅ المسؤولية تقوم على حماية الزبائن من الخسائر المالية المحتملة. ❌ الأمان النقل بأدنى مخاطرة والثقة بتخزين المعلومات، وكلفة العملية الرسم الثابت أو النسبة، وقابلية التطبيق تنوّع المبالغ والجهات؛ فالحماية من الخسارة المالية هي كلمة المسؤولية المفتاحية.",
+  "ref": {
+   "url": "chapters/chapter-7-lesson.html#characteristics",
+   "page": 142,
+   "label": "خصائص الدفع الإلكتروني"
+  },
+  "ar": {
+   "q": "أيّ خاصية من خصائص الدفع الإلكتروني يجب أن تقوم على حماية الزبائن من الخسائر المالية المحتملة؟",
+   "o": {
+    "Security": "الأمان",
+    "Liability": "المسؤولية",
+    "Cost of transaction": "كلفة العملية",
+    "Applicability": "قابلية التطبيق"
+   }
+  },
+  "family": "payment-characteristics",
+  "familyId": "ch7-payment-characteristics",
+  "familyTitle": "خصائص نظام الدفع الإلكتروني الجيد",
+  "familyIntro": [
+   "تعدد المجموعة خصائص الدفع الإلكتروني: قابلية التطبيق على مبالغ ووجهات متنوعة، وسهولة الحصول عليه واستخدامه، وكلفة المعاملة، والأمن، والمسؤولية عن الخسارة، وحماية الخصوصية.",
+   "هدفها التمييز بين سهولة البدء وسهولة الاستعمال، وبين الأمن التقني وحماية المال من الخسارة وحماية البيانات الشخصية."
+  ],
+  "familyOrder": 1,
+  "familySize": 7,
+  "familyIndex": 6
+ },
+ {
+  "origin": "gen",
+  "type": "mcq",
+  "question": "Which characteristic of e-payment requires protection of the customer's personal information by the payment system?",
+  "options": [
+   "Ease to obtain",
+   "Security",
    "Liability",
    "Anonymity"
   ],
-  "answerIndex": 1,
-  "explanation": "✅ Ease to obtain للتسجيل السريع والتنقل السهل. ❌ Applicability للتوفر، ❌ Liability للحماية من الخسارة، ❌ Anonymity للخصوصية.",
+  "answerIndex": 3,
+  "explanation": "✅ إخفاء الهوية يتطلب حماية نظام الدفع للمعلومات الشخصية للزبون. ❌ الأمان أوسع: نقل بأدنى مخاطرة وثقة بتخزين المعلومات الخاصة، والمسؤولية حماية من الخسائر المالية، وسهولة الحصول تسجيل سريع وتنقل سهل؛ فحماية المعلومات الشخصية بحد ذاتها هي إخفاء الهوية.",
+  "ref": {
+   "url": "chapters/chapter-7-lesson.html#characteristics",
+   "page": 142,
+   "label": "خصائص الدفع الإلكتروني"
+  },
   "ar": {
-   "q": "أي خاصية معناها تسجيل سريع وتنقّل سهل بنظام الدفع؟",
+   "q": "أيّ خاصية من خصائص الدفع الإلكتروني تتطلب أن يحمي نظام الدفع المعلومات الشخصية للزبون؟",
    "o": {
-    "Applicability": "قابلية التطبيق",
-    "Ease to obtain": "سهولة الحصول",
+    "Ease to obtain": "سهولة الحصول عليه",
+    "Security": "الأمان",
     "Liability": "المسؤولية",
     "Anonymity": "إخفاء الهوية"
    }
   },
-  "ref": {
-   "url": "chapters/chapter-7-lesson.html#characteristics",
-   "page": 141,
-   "label": "خصائص الدفع الإلكتروني"
-  }
- },
- {
-  "origin": "gen",
-  "type": "mcq",
-  "question": "Liability as an e-payment characteristic is based on:",
-  "options": [
-   "Hiding personal information",
-   "Protecting customers from potential monetary losses",
-   "Fast registration",
-   "Availability at the point of sale"
+  "family": "payment-characteristics",
+  "familyId": "ch7-payment-characteristics",
+  "familyTitle": "خصائص نظام الدفع الإلكتروني الجيد",
+  "familyIntro": [
+   "تعدد المجموعة خصائص الدفع الإلكتروني: قابلية التطبيق على مبالغ ووجهات متنوعة، وسهولة الحصول عليه واستخدامه، وكلفة المعاملة، والأمن، والمسؤولية عن الخسارة، وحماية الخصوصية.",
+   "هدفها التمييز بين سهولة البدء وسهولة الاستعمال، وبين الأمن التقني وحماية المال من الخسارة وحماية البيانات الشخصية."
   ],
-  "answerIndex": 1,
-  "explanation": "✅ Liability حماية الزبائن من الخسائر المالية. ❌ إخفاء المعلومات هو Anonymity، ❌ التوفر هو Applicability.",
-  "ar": {
-   "q": "المسؤولية كخاصية للدفع الإلكتروني قائمة على:",
-   "o": {
-    "Hiding personal information": "إخفاء المعلومات الشخصية",
-    "Protecting customers from potential monetary losses": "حماية الزبائن من الخسائر المالية المحتملة",
-    "Fast registration": "التسجيل السريع",
-    "Availability at the point of sale": "التوفر عند نقطة البيع"
-   }
-  },
-  "ref": {
-   "url": "chapters/chapter-7-lesson.html#characteristics",
-   "page": 142,
-   "label": "خصائص الدفع الإلكتروني"
-  }
- },
- {
-  "origin": "gen",
-  "type": "tf",
-  "question": "The transaction cost of e-payment should be relatively small to allow payments of any size.",
-  "answer": true,
-  "explanation": "✅ صح: رسم ثابت أو نسبة، ولازم يكون صغير ليصلح للكبير والمصغّر. ❌ كلفة كبيرة بتقتل الدفع المصغّر.",
-  "ar": {
-   "q": "كلفة عملية الدفع الإلكتروني لازم تكون صغيرة نسبياً لتسمح بدفعات بأي حجم."
-  },
-  "ref": {
-   "url": "chapters/chapter-7-lesson.html#characteristics",
-   "page": 141,
-   "label": "كلفة العملية"
-  }
+  "familyOrder": 1,
+  "familySize": 7,
+  "familyIndex": 7
  },
  {
   "origin": "gen",
   "type": "mcq",
-  "question": "Account-based e-payment models are based on all of the following EXCEPT:",
+  "question": "In e-payment, the parties of the e-transaction use secure electronic means to make payment or money circulation. These parties are:",
   "options": [
-   "Credit and debit cards online",
-   "Intermediary services",
-   "Mobile/wireless payments and online banking",
-   "Holding an amount of electronic currency"
-  ],
-  "answerIndex": 3,
-  "explanation": "✅ امتلاك عملة إلكترونية هو نموذج العملة الإلكترونية. ❌ الباقي كلّو أمثلة حساب قائم على الحساب.",
-  "ar": {
-   "q": "النماذج القائمة على الحساب بتعتمد على كل التالي ما عدا:",
-   "o": {
-    "Credit and debit cards online": "البطاقات الائتمانية والخصم أونلاين",
-    "Intermediary services": "خدمات الوسطاء",
-    "Mobile/wireless payments and online banking": "الدفع بالموبايل والخدمات البنكية أونلاين",
-    "Holding an amount of electronic currency": "امتلاك مبلغ من العملة الإلكترونية"
-   }
-  },
-  "ref": {
-   "url": "chapters/chapter-7-lesson.html#models",
-   "page": 142,
-   "label": "النماذج القائمة على الحساب"
-  }
- },
- {
-  "origin": "gen",
-  "type": "mcq",
-  "question": "Electronic currency models are divided into payments based on:",
-  "options": [
-   "Smart cards, online cash systems and electronic transfer of funds",
-   "Cash, checks and bank drafts",
-   "SMS, WAP and SIM cards",
-   "Credit, debit and charge cards"
+   "Customers, vendors and financial institutions",
+   "Only banks and governments",
+   "Merchants and shipping companies",
+   "Customers and internet providers only"
   ],
   "answerIndex": 0,
-  "explanation": "✅ بطاقات ذكية وأنظمة نقد أونلاين وتحويل أموال إلكتروني. ❌ الكاش والشيكات تقليدية، ❌ SMS وWAP طرق موبايل.",
+  "explanation": "✅ أطراف العملية الإلكترونية هم الزبائن والبائعون والمؤسسات المالية يستخدمون وسائل إلكترونية آمنة للدفع أو تداول المال. ❌ الحكومات وشركات الشحن ومزوّدو الإنترنت ليسوا أطراف التعريف، والدفع الإلكتروني يعمل على منصة مفتوحة هي الإنترنت لا على نظام مغلق كالتقليدي.",
+  "ref": {
+   "url": "chapters/chapter-7-lesson.html#definition",
+   "page": 139,
+   "label": "تعريف الدفع الإلكتروني"
+  },
   "ar": {
-   "q": "نماذج العملة الإلكترونية بتنقسم لدفعات قائمة على:",
+   "q": "في الدفع الإلكتروني، يستخدم أطراف العملية الإلكترونية وسائل إلكترونية آمنة لإتمام الدفع أو تداول المال. هؤلاء الأطراف هم:",
    "o": {
-    "Smart cards, online cash systems and electronic transfer of funds": "البطاقات الذكية وأنظمة النقد أونلاين وتحويل الأموال إلكترونياً",
-    "Cash, checks and bank drafts": "الكاش والشيكات والحوالات البنكية",
-    "SMS, WAP and SIM cards": "الرسائل وWAP وشرائح SIM",
-    "Credit, debit and charge cards": "بطاقات الائتمان والخصم والشحن"
+    "Customers, vendors and financial institutions": "الزبائن والبائعون والمؤسسات المالية",
+    "Only banks and governments": "البنوك والحكومات فقط",
+    "Merchants and shipping companies": "التجار وشركات الشحن",
+    "Customers and internet providers only": "الزبائن ومزوّدو الإنترنت فقط"
    }
   },
-  "ref": {
-   "url": "chapters/chapter-7-lesson.html#models",
-   "page": 143,
-   "label": "نماذج العملة الإلكترونية"
-  }
+  "family": "definition-and-phases",
+  "familyId": "ch7-definition-and-phases",
+  "familyTitle": "تعريف الدفع الإلكتروني ومراحل تطوره",
+  "familyIntro": [
+   "تعرّف المجموعة الدفع الإلكتروني بأطرافه — الزبائن والبائعون والمؤسسات المالية — يستخدمون وسائل إلكترونية آمنة للدفع وتداول المال، ثم تتتبع مراحل تطوره.",
+   "هدفها تثبيت مَن هم الأطراف أولاً، ثم ترتيب المراحل بدقة حتى لا تُعدّ نقاط البيع POS أحدث مرحلة وهي ليست كذلك."
+  ],
+  "familyOrder": 2,
+  "familySize": 2,
+  "familyIndex": 1
  },
  {
   "origin": "gen",
   "type": "tf",
-  "question": "Most B2C online payments are made using credit or debit cards, with PayPal accounting for most of the remainder.",
-  "answer": true,
-  "explanation": "✅ صح: الكاش والشيكات صعبين أونلاين، فالبطاقات أساسية وPayPal أغلب الباقي. ❌ مو العكس.",
-  "ar": {
-   "q": "أغلب دفعات B2C أونلاين بالبطاقات الائتمانية أو الخصم، وPayPal بيشكّل أغلب الباقي."
+  "question": "The fifth and latest phase of e-payment development is the use of POS terminals to provide automatic deduction services for clients.",
+  "answer": false,
+  "explanation": "❌ خطأ: نقاط البيع POS للخصم التلقائي هي المرحلة الرابعة، وهي وسيلة الدفع الإلكتروني الرئيسة حالياً بحسب الكتاب. ✅ المرحلة الخامسة والأحدث هي التحويل والتسوية المباشران عبر الشبكة في أي مكان وأي وقت، وتسمى الدفع عبر الإنترنت، وأدواتها البطاقة الائتمانية والنقد الرقمي والشيك الإلكتروني والبطاقة الذكية.",
+  "ref": {
+   "url": "chapters/chapter-7-lesson.html#definition",
+   "page": 141,
+   "label": "مراحل تطوّر الدفع الإلكتروني"
   },
+  "ar": {
+   "q": "المرحلة الخامسة والأحدث في تطوّر الدفع الإلكتروني هي استخدام نقاط البيع POS لتقديم خدمات الخصم التلقائي للزبائن."
+  },
+  "family": "definition-and-phases",
+  "familyId": "ch7-definition-and-phases",
+  "familyTitle": "تعريف الدفع الإلكتروني ومراحل تطوره",
+  "familyIntro": [
+   "تعرّف المجموعة الدفع الإلكتروني بأطرافه — الزبائن والبائعون والمؤسسات المالية — يستخدمون وسائل إلكترونية آمنة للدفع وتداول المال، ثم تتتبع مراحل تطوره.",
+   "هدفها تثبيت مَن هم الأطراف أولاً، ثم ترتيب المراحل بدقة حتى لا تُعدّ نقاط البيع POS أحدث مرحلة وهي ليست كذلك."
+  ],
+  "familyOrder": 2,
+  "familySize": 2,
+  "familyIndex": 2
+ },
+ {
+  "origin": "gen",
+  "type": "mcq",
+  "question": "A payment is made through an existing personalized bank or intermediary account, using online credit/debit cards, intermediary services, mobile payments or online banking. This is an example of:",
+  "options": [
+   "Electronic currency models",
+   "Account-based models",
+   "Offline cash storage",
+   "Micropayment aggregation"
+  ],
+  "answerIndex": 1,
+  "explanation": "✅ النماذج القائمة على الحساب تدفع عبر حساب شخصي قائم، مصرفي عادة أو حساب وسيط، وتشمل البطاقات والخدمات الوسيطة والدفع بالهاتف والمصرفية عبر الإنترنت. ❌ نماذج العملة الإلكترونية تشترط أن يملك الدافع مبلغاً مناسباً من العملة الإلكترونية، والتخزين دون اتصال طريقة حفظ نقد رقمي لا نموذج حساب.",
+  "ref": {
+   "url": "chapters/chapter-7-lesson.html#models",
+   "page": 142,
+   "label": "نماذج الدفع الإلكتروني"
+  },
+  "ar": {
+   "q": "يُدفع مبلغ عبر حساب شخصي قائم، مصرفي أو حساب وسيط، باستخدام البطاقات عبر الإنترنت أو الخدمات الوسيطة أو الدفع بالهاتف أو المصرفية عبر الإنترنت. هذا مثال على:",
+   "o": {
+    "Electronic currency models": "نماذج العملة الإلكترونية",
+    "Account-based models": "النماذج القائمة على الحساب",
+    "Offline cash storage": "تخزين النقد دون اتصال",
+    "Micropayment aggregation": "تجميع الدفعات المصغّرة"
+   }
+  },
+  "family": "payment-models",
+  "familyId": "ch7-payment-models",
+  "familyTitle": "نموذجا الدفع: حساب أم عملة إلكترونية؟",
+  "familyIntro": [
+   "تقارن المجموعة نموذجين: الدفع عبر حساب مصرفي أو وسيط قائم بالبطاقات والدفع المحمول والبنوك الإلكترونية، والدفع بعملة إلكترونية يشترط حيازة قيمتها مسبقاً.",
+   "هدفها أن يحسم سؤال واحد التمييز: هل يمر الدفع بحساب موجود، أم بقيمة إلكترونية يحملها الدافع معه؟"
+  ],
+  "familyOrder": 3,
+  "familySize": 2,
+  "familyIndex": 1
+ },
+ {
+  "origin": "gen",
+  "type": "mcq",
+  "question": "A payer can pay only if he holds an appropriate amount of electronic currency, in systems based on smart cards, online cash or electronic transfer of funds. This describes:",
+  "options": [
+   "Account-based models",
+   "Intermediary services",
+   "Electronic currency models",
+   "Online banking payments"
+  ],
+  "answerIndex": 2,
+  "explanation": "✅ نماذج العملة الإلكترونية تسمح بالدفع إذا امتلك الدافع مبلغاً مناسباً من العملة الإلكترونية، وتنقسم إلى دفع قائم على البطاقات الذكية وأنظمة النقد عبر الإنترنت والتحويل الإلكتروني للأموال. ❌ النماذج القائمة على الحساب والخدمات الوسيطة والمصرفية عبر الإنترنت كلها تدفع من حساب شخصي قائم، لا من عملة إلكترونية يملكها الدافع.",
+  "ref": {
+   "url": "chapters/chapter-7-lesson.html#models",
+   "page": 142,
+   "label": "نماذج الدفع الإلكتروني"
+  },
+  "ar": {
+   "q": "لا يستطيع الدافع أن يدفع إلا إذا امتلك مبلغاً مناسباً من العملة الإلكترونية، في أنظمة قائمة على البطاقات الذكية أو النقد عبر الإنترنت أو التحويل الإلكتروني للأموال. هذا يصف:",
+   "o": {
+    "Account-based models": "النماذج القائمة على الحساب",
+    "Intermediary services": "الخدمات الوسيطة",
+    "Electronic currency models": "نماذج العملة الإلكترونية",
+    "Online banking payments": "الدفع بالمصرفية عبر الإنترنت"
+   }
+  },
+  "family": "payment-models",
+  "familyId": "ch7-payment-models",
+  "familyTitle": "نموذجا الدفع: حساب أم عملة إلكترونية؟",
+  "familyIntro": [
+   "تقارن المجموعة نموذجين: الدفع عبر حساب مصرفي أو وسيط قائم بالبطاقات والدفع المحمول والبنوك الإلكترونية، والدفع بعملة إلكترونية يشترط حيازة قيمتها مسبقاً.",
+   "هدفها أن يحسم سؤال واحد التمييز: هل يمر الدفع بحساب موجود، أم بقيمة إلكترونية يحملها الدافع معه؟"
+  ],
+  "familyOrder": 3,
+  "familySize": 2,
+  "familyIndex": 2
+ },
+ {
+  "origin": "gen",
+  "type": "mcq",
+  "question": "A card has a spending limit based on the user's credit history; the user may pay the full balance or a minimum amount each billing period, and interest is charged on any unpaid balance. This card is a:",
+  "options": [
+   "Debit card",
+   "Charge card",
+   "Credit card",
+   "Gift card"
+  ],
+  "answerIndex": 2,
+  "explanation": "✅ البطاقة الائتمانية لها حد إنفاق بحسب التاريخ الائتماني، ويمكن سداد الرصيد كاملاً أو حد أدنى كل فترة فوترة، وتُفرض فائدة على الرصيد غير المسدد. ❌ بطاقة الخصم تسحب من حساب حاملها المصرفي، وبطاقة الشحن بلا حد إنفاق ويستحق مبلغها كاملاً دون فائدة، وبطاقة الهدية مسبقة الدفع للإهداء.",
   "ref": {
    "url": "chapters/chapter-7-lesson.html#methods",
    "page": 143,
-   "label": "وسائل الدفع"
-  }
+   "label": "البطاقة الائتمانية"
+  },
+  "ar": {
+   "q": "بطاقة لها حد إنفاق بحسب التاريخ الائتماني للمستخدم؛ ويمكنه سداد الرصيد كاملاً أو مبلغاً أدنى في كل فترة فوترة، وتُفرض فائدة على أي رصيد غير مسدد. هذه البطاقة هي:",
+   "o": {
+    "Debit card": "بطاقة الخصم",
+    "Charge card": "بطاقة الشحن",
+    "Credit card": "البطاقة الائتمانية",
+    "Gift card": "بطاقة الهدية"
+   }
+  },
+  "family": "payment-cards",
+  "familyId": "ch7-payment-cards",
+  "familyTitle": "أنواع بطاقات الدفع",
+  "familyIntro": [
+   "تستعرض المجموعة البطاقات الائتمانية وبطاقات الخصم الفوري EFTPOS وبطاقات الشحن وبطاقات الهدايا المدفوعة مسبقاً وبطاقات الاستخدام الواحد برقم مؤقت.",
+   "هدفها التمييز بينها بحسب مصدر المال وتوقيت السداد: دين بفائدة، أم خصم فوري من الحساب، أم سداد كامل، أم رصيد مسبق، أم رقم لمرة واحدة."
+  ],
+  "familyOrder": 4,
+  "familySize": 5,
+  "familyIndex": 1
  },
  {
   "origin": "gen",
   "type": "mcq",
-  "question": "A debit card is also called:",
+  "question": "A card looks like a credit card but removes the amount of the sale from the cardholder's bank account and transfers it to the seller's bank account. It is also called an EFTPOS card. This card is a:",
   "options": [
-   "A charge card",
-   "An EFTPOS card",
-   "A single-use card",
-   "A gift card"
+   "Credit card",
+   "Debit card",
+   "Charge card",
+   "Single-use card"
   ],
   "answerIndex": 1,
-  "explanation": "✅ بطاقة الخصم هي EFTPOS. ❌ الشحن والهدية والاستعمال الواحد أنواع تانية.",
-  "ar": {
-   "q": "بطاقة الخصم بينقالها كمان:",
-   "o": {
-    "A charge card": "بطاقة شحن",
-    "An EFTPOS card": "بطاقة EFTPOS",
-    "A single-use card": "بطاقة استعمال واحد",
-    "A gift card": "بطاقة هدية"
-   }
-  },
+  "explanation": "✅ بطاقة الخصم تسحب مبلغ البيع من حساب حاملها المصرفي وتحوّله إلى حساب البائع، وتسمى بطاقة التحويل الإلكتروني للأموال عند نقطة البيع EFTPOS. ❌ الائتمانية تحمّل المشتريات على خط ائتمان بفائدة، وبطاقة الشحن يستحق مبلغها كاملاً نهاية الفترة، وبطاقة الاستخدام الواحد رقم يُستخدم مرة واحدة.",
   "ref": {
    "url": "chapters/chapter-7-lesson.html#methods",
    "page": 144,
    "label": "بطاقة الخصم"
-  }
- },
- {
-  "origin": "gen",
-  "type": "mcq",
-  "question": "Online and telephone card purchases are called ______ transactions and carry extra risk.",
-  "options": [
-   "Card present",
-   "Card not present",
-   "Offline cash",
-   "Stored-value"
-  ],
-  "answerIndex": 1,
-  "explanation": "✅ card not present لأنو حامل البطاقة مو حاضر وما بيقدر يثبت هويتو بسهولة. ❌ card present عكسها.",
+  },
   "ar": {
-   "q": "مشتريات البطاقة أونلاين وبالتلفون بينقالها عمليات ______ وفيها مخاطرة إضافية.",
+   "q": "بطاقة تشبه البطاقة الائتمانية لكنها تسحب مبلغ البيع من حساب حاملها المصرفي وتحوّله إلى حساب البائع المصرفي، وتسمى أيضاً بطاقة EFTPOS. هذه البطاقة هي:",
    "o": {
-    "Card present": "حضور البطاقة",
-    "Card not present": "غياب البطاقة",
-    "Offline cash": "نقد أوفلاين",
-    "Stored-value": "قيمة مخزنة"
+    "Credit card": "البطاقة الائتمانية",
+    "Debit card": "بطاقة الخصم",
+    "Charge card": "بطاقة الشحن",
+    "Single-use card": "بطاقة الاستخدام الواحد"
    }
   },
-  "ref": {
-   "url": "chapters/chapter-7-lesson.html#methods",
-   "page": 144,
-   "label": "البطاقة الائتمانية"
-  }
+  "family": "payment-cards",
+  "familyId": "ch7-payment-cards",
+  "familyTitle": "أنواع بطاقات الدفع",
+  "familyIntro": [
+   "تستعرض المجموعة البطاقات الائتمانية وبطاقات الخصم الفوري EFTPOS وبطاقات الشحن وبطاقات الهدايا المدفوعة مسبقاً وبطاقات الاستخدام الواحد برقم مؤقت.",
+   "هدفها التمييز بينها بحسب مصدر المال وتوقيت السداد: دين بفائدة، أم خصم فوري من الحساب، أم سداد كامل، أم رصيد مسبق، أم رقم لمرة واحدة."
+  ],
+  "familyOrder": 4,
+  "familySize": 5,
+  "familyIndex": 2
  },
  {
   "origin": "gen",
   "type": "tf",
-  "question": "A charge card involves a line of credit and accumulates interest charges.",
+  "question": "A charge card involves a line of credit, and any unpaid balance accumulates interest charges from one billing period to the next.",
   "answer": false,
-  "explanation": "❌ غلط: بطاقة الشحن بلا خط ائتمان وبلا فائدة، والمبلغ كلو آخر الفترة. ✅ الفائدة والحد الأدنى للبطاقة الائتمانية.",
-  "ar": {
-   "q": "بطاقة الشحن فيها خط ائتمان وبتتراكم عليها فوائد."
-  },
+  "explanation": "❌ خطأ: بطاقة الشحن لا تتضمن خط ائتمان ولا تتراكم عليها فوائد، ولا حد لإنفاقها، ويستحق المبلغ المحمّل عليها كاملاً في نهاية فترة الفوترة. ✅ خط الائتمان والفائدة على الرصيد غير المسدد من صفات البطاقة الائتمانية، لا بطاقة الشحن.",
   "ref": {
    "url": "chapters/chapter-7-lesson.html#methods",
    "page": 144,
    "label": "بطاقة الشحن"
-  }
+  },
+  "ar": {
+   "q": "تتضمن بطاقة الشحن خط ائتمان، ويتراكم على أي رصيد غير مسدد فوائد من فترة فوترة إلى أخرى."
+  },
+  "family": "payment-cards",
+  "familyId": "ch7-payment-cards",
+  "familyTitle": "أنواع بطاقات الدفع",
+  "familyIntro": [
+   "تستعرض المجموعة البطاقات الائتمانية وبطاقات الخصم الفوري EFTPOS وبطاقات الشحن وبطاقات الهدايا المدفوعة مسبقاً وبطاقات الاستخدام الواحد برقم مؤقت.",
+   "هدفها التمييز بينها بحسب مصدر المال وتوقيت السداد: دين بفائدة، أم خصم فوري من الحساب، أم سداد كامل، أم رصيد مسبق، أم رقم لمرة واحدة."
+  ],
+  "familyOrder": 4,
+  "familySize": 5,
+  "familyIndex": 3
  },
  {
   "origin": "gen",
   "type": "mcq",
-  "question": "Prepaid cards sold to be given as gifts are called:",
+  "question": "Prepaid cards sold with the intention that they be given to others as gifts, and sometimes used by people who do not want to be tempted to spend more than they can afford, are:",
   "options": [
-   "Gift cards",
+   "Purchasing cards",
    "Charge cards",
-   "Single-use cards",
-   "Debit cards"
+   "Debit cards",
+   "Gift cards"
   ],
-  "answerIndex": 0,
-  "explanation": "✅ بطاقات الهدايا مسبقة الدفع وبتنعطى هدية. ❌ الاستعمال الواحد رقم مؤقت لعملية وحدة.",
-  "ar": {
-   "q": "البطاقات مسبقة الدفع يلي بتنباع لتنعطى هدايا اسمها:",
-   "o": {
-    "Gift cards": "بطاقات هدايا",
-    "Charge cards": "بطاقات شحن",
-    "Single-use cards": "بطاقات استعمال واحد",
-    "Debit cards": "بطاقات خصم"
-   }
-  },
+  "answerIndex": 3,
+  "explanation": "✅ بطاقات الهدية بطاقات مسبقة الدفع تُباع بقصد إهدائها، ويستخدمها أحياناً من لا يريد أن يُغرى بإنفاق أكثر مما يستطيع. ❌ بطاقة الشحن يستحق مبلغها كاملاً نهاية الفترة دون فائدة، وبطاقة الخصم تسحب من الحساب المصرفي؛ كونها مسبقة الدفع ومقصودة للإهداء هو العلامة.",
   "ref": {
    "url": "chapters/chapter-7-lesson.html#methods",
    "page": 144,
    "label": "بطاقة الهدية"
-  }
- },
- {
-  "origin": "gen",
-  "type": "mcq",
-  "question": "Digital cash is created and issued by:",
-  "options": [
-   "Governments only",
-   "A private, nongovernmental entity",
-   "Central banks only",
-   "Card networks"
-  ],
-  "answerIndex": 1,
-  "explanation": "✅ جهة خاصة غير حكومية، وبديل عن عملة الحكومة المادية. ❌ مو إصدار حكومي.",
+  },
   "ar": {
-   "q": "النقد الرقمي بينخلق وبيصدر عن:",
+   "q": "البطاقات مسبقة الدفع التي تُباع بقصد إهدائها للآخرين، ويستخدمها أحياناً من لا يريد أن يُغرى بإنفاق أكثر مما يستطيع، هي:",
    "o": {
-    "Governments only": "الحكومات بس",
-    "A private, nongovernmental entity": "جهة خاصة غير حكومية",
-    "Central banks only": "البنوك المركزية بس",
-    "Card networks": "شبكات البطاقات"
+    "Purchasing cards": "بطاقات الشراء",
+    "Gift cards": "بطاقات الهدية",
+    "Charge cards": "بطاقات الشحن",
+    "Debit cards": "بطاقات الخصم"
    }
   },
-  "ref": {
-   "url": "chapters/chapter-7-lesson.html#methods",
-   "page": 145,
-   "label": "النقد الرقمي"
-  }
+  "family": "payment-cards",
+  "familyId": "ch7-payment-cards",
+  "familyTitle": "أنواع بطاقات الدفع",
+  "familyIntro": [
+   "تستعرض المجموعة البطاقات الائتمانية وبطاقات الخصم الفوري EFTPOS وبطاقات الشحن وبطاقات الهدايا المدفوعة مسبقاً وبطاقات الاستخدام الواحد برقم مؤقت.",
+   "هدفها التمييز بينها بحسب مصدر المال وتوقيت السداد: دين بفائدة، أم خصم فوري من الحساب، أم سداد كامل، أم رصيد مسبق، أم رقم لمرة واحدة."
+  ],
+  "familyOrder": 4,
+  "familySize": 5,
+  "familyIndex": 4
  },
  {
   "origin": "gen",
   "type": "tf",
-  "question": "Bitcoin was created in 2008 by an anonymous person and is independent of banks and government control.",
+  "question": "A single-use card gives the consumer a unique disposable card number that is valid for one transaction only.",
   "answer": true,
-  "explanation": "✅ صح حسب الكتاب. ❌ بيتكوين مو عملة بنك مركزي.",
-  "ar": {
-   "q": "بيتكوين انخلق سنة ٢٠٠٨ من شخص مجهول ومستقل عن البنوك وسيطرة الحكومات."
+  "explanation": "✅ صح: بطاقات الاستخدام الواحد أرقام تُستخدم مرة واحدة لمعالجة قلق المستهلكين من تقديم أرقام بطاقاتهم عبر الإنترنت، والرقم صالح لعملية واحدة فقط. ❌ ليست بطاقة هدية مسبقة الدفع ولا بطاقة خصم مرتبطة بالحساب؛ علامتها هي الرقم المؤقت لعملية واحدة.",
+  "ref": {
+   "url": "chapters/chapter-7-lesson.html#methods",
+   "page": 145,
+   "label": "بطاقة الاستخدام الواحد"
   },
+  "ar": {
+   "q": "تمنح بطاقة الاستخدام الواحد المستهلك رقم بطاقة فريداً مؤقتاً صالحاً لعملية واحدة فقط."
+  },
+  "family": "payment-cards",
+  "familyId": "ch7-payment-cards",
+  "familyTitle": "أنواع بطاقات الدفع",
+  "familyIntro": [
+   "تستعرض المجموعة البطاقات الائتمانية وبطاقات الخصم الفوري EFTPOS وبطاقات الشحن وبطاقات الهدايا المدفوعة مسبقاً وبطاقات الاستخدام الواحد برقم مؤقت.",
+   "هدفها التمييز بينها بحسب مصدر المال وتوقيت السداد: دين بفائدة، أم خصم فوري من الحساب، أم سداد كامل، أم رصيد مسبق، أم رقم لمرة واحدة."
+  ],
+  "familyOrder": 4,
+  "familySize": 5,
+  "familyIndex": 5
+ },
+ {
+  "origin": "gen",
+  "type": "mcq",
+  "question": "A value storage and exchange system created by a private, nongovernmental entity, using no paper documents or coins, that can substitute for government-issued physical currency is:",
+  "options": [
+   "Digital cash",
+   "A debit card",
+   "Online banking",
+   "A charge card"
+  ],
+  "answerIndex": 0,
+  "explanation": "✅ النقد الرقمي نظام تخزين قيمة وتبادل أنشأته جهة خاصة غير حكومية بلا وثائق ورقية أو عملات معدنية، بديلاً عن العملة المادية الحكومية، ويجب ألا يُنفق أكثر من مرة وأن يكون مجهول الهوية كالنقد العادي. ❌ بطاقتا الخصم والشحن والمصرفية عبر الإنترنت تدفع من حسابات، لا عملة إلكترونية خاصة قائمة بذاتها.",
+  "ref": {
+   "url": "chapters/chapter-7-lesson.html#methods",
+   "page": 145,
+   "label": "النقد الرقمي"
+  },
+  "ar": {
+   "q": "نظام لتخزين القيمة وتبادلها أنشأته جهة خاصة غير حكومية، بلا وثائق ورقية أو عملات معدنية، ويمكن أن يحل محل العملة المادية الصادرة عن الحكومة، هو:",
+   "o": {
+    "Digital cash": "النقد الرقمي",
+    "A debit card": "بطاقة الخصم",
+    "Online banking": "المصرفية عبر الإنترنت",
+    "A charge card": "بطاقة الشحن"
+   }
+  },
+  "family": "digital-cash-and-smart-cards",
+  "familyId": "ch7-digital-cash-and-smart-cards",
+  "familyTitle": "النقد الرقمي والبطاقات الذكية",
+  "familyIntro": [
+   "تتناول المجموعة النقد الرقمي كقيمة بلا ورق أو عملات معدنية تصدرها جهة خاصة — وبيتكوين مثالاً مستقلاً عن البنوك والحكومات — وطرق حفظه، والبطاقة الذكية بشريحتها المشفرة ورقمها السري.",
+   "هدفها التمييز بين النقد نفسه ووسيلة تخزينه، وبين البطاقة الذكية وبطاقة الشريط المغناطيسي من حيث السعة والأمان."
+  ],
+  "familyOrder": 5,
+  "familySize": 4,
+  "familyIndex": 1
+ },
+ {
+  "origin": "gen",
+  "type": "tf",
+  "question": "Bitcoin was created in 2008 by a person who remains anonymous, as a digital currency independent of banks and government control.",
+  "answer": true,
+  "explanation": "✅ صح: أنشأ شخص مجهول بيتكوين عام 2008 عملة رقمية مستقلة عن البنوك وسيطرة الحكومة، وسجلّها دفتر عبر الإنترنت أرصدة المشاركين فيه علنية ومعاملاته بين مجهولين. ❌ ليست عملة حكومية ولا صادرة عن بنك، وافتقارها للاستقرار وسند قانوني يحدّ من استخدامها اليومي بحسب الكتاب.",
   "ref": {
    "url": "chapters/chapter-7-lesson.html#methods",
    "page": 145,
    "label": "بيتكوين"
-  }
+  },
+  "ar": {
+   "q": "أُنشئت بيتكوين عام 2008 على يد شخص ما زال مجهولاً، عملةً رقمية مستقلة عن البنوك وسيطرة الحكومة."
+  },
+  "family": "digital-cash-and-smart-cards",
+  "familyId": "ch7-digital-cash-and-smart-cards",
+  "familyTitle": "النقد الرقمي والبطاقات الذكية",
+  "familyIntro": [
+   "تتناول المجموعة النقد الرقمي كقيمة بلا ورق أو عملات معدنية تصدرها جهة خاصة — وبيتكوين مثالاً مستقلاً عن البنوك والحكومات — وطرق حفظه، والبطاقة الذكية بشريحتها المشفرة ورقمها السري.",
+   "هدفها التمييز بين النقد نفسه ووسيلة تخزينه، وبين البطاقة الذكية وبطاقة الشريط المغناطيسي من حيث السعة والأمان."
+  ],
+  "familyOrder": 5,
+  "familySize": 4,
+  "familyIndex": 2
  },
  {
   "origin": "gen",
-  "type": "mcq",
-  "question": "Two key characteristics of physical currency that digital cash must have are:",
-  "options": [
-   "It cannot be spent more than once, and it ought to be anonymous",
-   "It must bear interest and expire",
-   "It must be traceable and reusable",
-   "It needs special hardware"
-  ],
-  "answerIndex": 0,
-  "explanation": "✅ ما بينصرف مرتين ومجهول متل الكاش. ❌ التتبع وإعادة الاستعمال عكس المطلوب.",
-  "ar": {
-   "q": "خاصيتين أساسيتين للعملة المادية لازم يكونوا بالنقد الرقمي:",
-   "o": {
-    "It cannot be spent more than once, and it ought to be anonymous": "ما بينصرف أكتر من مرة، ولازم يكون مجهول الهوية",
-    "It must bear interest and expire": "لازم يحمل فائدة وينتهي",
-    "It must be traceable and reusable": "لازم يكون قابل للتتبع وإعادة الاستعمال",
-    "It needs special hardware": "بيحتاج أجهزة خاصة"
-   }
-  },
-  "ref": {
-   "url": "chapters/chapter-7-lesson.html#methods",
-   "page": 146,
-   "label": "النقد الرقمي"
-  }
- },
- {
-  "origin": "gen",
-  "type": "mcq",
-  "question": "In online cash storage:",
-  "options": [
-   "The customer holds the cash and no other party is involved",
-   "A trusted third party holds the accounts and coordinates transfers",
-   "Cash is kept in a physical wallet",
-   "The merchant never contacts a bank"
-  ],
-  "answerIndex": 1,
-  "explanation": "✅ التخزين أونلاين عند طرف ثالث موثوق بيأكد صحة النقد. ❌ احتفاظ الزبون بالنقد هو التخزين أوفلاين.",
-  "ar": {
-   "q": "بالتخزين النقدي أونلاين:",
-   "o": {
-    "The customer holds the cash and no other party is involved": "الزبون بيحتفظ بالنقد وما في طرف تاني",
-    "A trusted third party holds the accounts and coordinates transfers": "طرف ثالث موثوق بيحتفظ بالحسابات وبينسّق التحويلات",
-    "Cash is kept in a physical wallet": "النقد بينحفظ بمحفظة مادية",
-    "The merchant never contacts a bank": "التاجر ما بيتصل ببنك أبداً"
-   }
-  },
+  "type": "tf",
+  "question": "In offline cash storage, a trusted third party such as an online bank holds the consumer's cash account and coordinates all transfers of digital cash.",
+  "answer": false,
+  "explanation": "❌ خطأ: هذا وصف التخزين عبر الإنترنت، حيث لا يمتلك المستهلك النقد الرقمي بنفسه بل يحتفظ به طرف ثالث موثوق كالبنك الإلكتروني وينسّق التحويلات، فيتصل التاجر ببنك الزبون لقبض الدفع. ✅ التخزين دون اتصال يشبه النقود في المحفظة: الزبون نفسه يحتفظ بالنقد الرقمي ولا يشارك طرف آخر في العملية.",
   "ref": {
    "url": "chapters/chapter-7-lesson.html#methods",
    "page": 146,
    "label": "تخزين النقد الرقمي"
-  }
+  },
+  "ar": {
+   "q": "في تخزين النقد دون اتصال، يحتفظ طرف ثالث موثوق مثل البنك الإلكتروني بحساب نقد المستهلك وينسّق كل تحويلات النقد الرقمي."
+  },
+  "family": "digital-cash-and-smart-cards",
+  "familyId": "ch7-digital-cash-and-smart-cards",
+  "familyTitle": "النقد الرقمي والبطاقات الذكية",
+  "familyIntro": [
+   "تتناول المجموعة النقد الرقمي كقيمة بلا ورق أو عملات معدنية تصدرها جهة خاصة — وبيتكوين مثالاً مستقلاً عن البنوك والحكومات — وطرق حفظه، والبطاقة الذكية بشريحتها المشفرة ورقمها السري.",
+   "هدفها التمييز بين النقد نفسه ووسيلة تخزينه، وبين البطاقة الذكية وبطاقة الشريط المغناطيسي من حيث السعة والأمان."
+  ],
+  "familyOrder": 5,
+  "familySize": 4,
+  "familyIndex": 3
  },
  {
   "origin": "gen",
   "type": "tf",
-  "question": "A smart card can store more than 100 times the information of a magnetic strip card.",
+  "question": "A smart card can store more than 100 times the information of a magnetic strip card, and it is safer because its stored information can be encrypted and unlocked with a PIN.",
   "answer": true,
-  "explanation": "✅ صح: شريحة المعالج بتخزّن أكتر من ١٠٠ ضعف الشريط المغناطيسي. ❌ الشريط سلبي ومحدود.",
-  "ar": {
-   "q": "البطاقة الذكية بتقدر تخزّن أكتر من ١٠٠ ضعف معلومات بطاقة الشريط المغناطيسي."
-  },
+  "explanation": "✅ صح: البطاقة الذكية بشريحة دقيقة تخزّن أكثر من مئة ضعف معلومات بطاقة الشريط المغناطيسي، ومعلوماتها قابلة للتشفير ويفتحها رقم سري PIN بلا رقم ظاهر أو توقيع يمكن تزويره. ❌ بطاقة الشريط المغناطيسي سلبية لا ترسل ولا تستقبل ولا تغيّر القيمة المخزنة، وتعالجها آلة خارجية.",
   "ref": {
    "url": "chapters/chapter-7-lesson.html#methods",
    "page": 148,
    "label": "البطاقة الذكية"
-  }
- },
- {
-  "origin": "gen",
-  "type": "mcq",
-  "question": "Why are smart cards safer than magnetic strip cards?",
-  "options": [
-   "Their data can be encrypted and unlocked with a PIN",
-   "They show the account number on the face",
-   "They carry a visible signature",
-   "They cannot store private data"
+  },
+  "ar": {
+   "q": "تستطيع البطاقة الذكية تخزين أكثر من مئة ضعف المعلومات التي تخزّنها بطاقة الشريط المغناطيسي، وهي أكثر أماناً لأن معلوماتها المخزنة قابلة للتشفير وتُفتح برقم سري PIN."
+  },
+  "family": "digital-cash-and-smart-cards",
+  "familyId": "ch7-digital-cash-and-smart-cards",
+  "familyTitle": "النقد الرقمي والبطاقات الذكية",
+  "familyIntro": [
+   "تتناول المجموعة النقد الرقمي كقيمة بلا ورق أو عملات معدنية تصدرها جهة خاصة — وبيتكوين مثالاً مستقلاً عن البنوك والحكومات — وطرق حفظه، والبطاقة الذكية بشريحتها المشفرة ورقمها السري.",
+   "هدفها التمييز بين النقد نفسه ووسيلة تخزينه، وبين البطاقة الذكية وبطاقة الشريط المغناطيسي من حيث السعة والأمان."
   ],
-  "answerIndex": 0,
-  "explanation": "✅ تشفير وPIN وبلا معلومات ظاهرة أو توقيع. ❌ إظهار الرقم والتوقيع نقطة ضعف البطاقات التقليدية.",
-  "ar": {
-   "q": "ليه البطاقات الذكية أأمن من بطاقات الشريط المغناطيسي؟",
-   "o": {
-    "Their data can be encrypted and unlocked with a PIN": "بياناتها مشفّرة وبتتفتح بـPIN",
-    "They show the account number on the face": "بتعرض رقم الحساب على وجهها",
-    "They carry a visible signature": "عليها توقيع ظاهر",
-    "They cannot store private data": "ما بتقدر تخزّن بيانات خاصة"
-   }
-  },
-  "ref": {
-   "url": "chapters/chapter-7-lesson.html#methods",
-   "page": 148,
-   "label": "البطاقة الذكية"
-  }
- },
- {
-  "origin": "gen",
-  "type": "tf",
-  "question": "Stolen credit card information affects around 0.9% of online card transactions, less than users think.",
-  "answer": true,
-  "explanation": "✅ صح حسب الكتاب، والخوف أكبر من الواقع. ❌ مو أغلب العمليات مسروقة.",
-  "ar": {
-   "q": "سرقة معلومات البطاقات الائتمانية بتصيب حوالي ٠٫٩٪ من عمليات البطاقات أونلاين، أقل مما بيظن المستخدمين."
-  },
-  "ref": {
-   "url": "chapters/chapter-7-lesson.html#methods",
-   "page": 148,
-   "label": "احتيال البطاقات"
-  }
+  "familyOrder": 5,
+  "familySize": 4,
+  "familyIndex": 4
  },
  {
   "origin": "gen",
   "type": "mcq",
-  "question": "Micropayments are small online payments usually:",
+  "question": "Small online payments from a single consumer are accumulated and processed periodically, such as once a month or when a level like $100 is reached; this fits vendors with a high volume of repeat business, like a transportation card. This model is:",
   "options": [
-   "Under $10",
-   "Between $100 and $500",
-   "Over $1,000",
-   "Exactly $25"
-  ],
-  "answerIndex": 0,
-  "explanation": "✅ عادة تحت ١٠ دولار. ❌ المبالغ الكبيرة مو دفع مصغّر.",
-  "ar": {
-   "q": "الدفعات المصغّرة هي دفعات صغيرة أونلاين عادة:",
-   "o": {
-    "Under $10": "تحت ١٠ دولار",
-    "Between $100 and $500": "بين ١٠٠ و٥٠٠ دولار",
-    "Over $1,000": "فوق ١٠٠٠ دولار",
-    "Exactly $25": "٢٥ دولار بالضبط"
-   }
-  },
-  "ref": {
-   "url": "chapters/chapter-7-lesson.html#micropayment-paypal",
-   "page": 149,
-   "label": "الدفع المصغّر"
-  }
- },
- {
-  "origin": "gen",
-  "type": "mcq",
-  "question": "In the aggregation micropayment model, payments are:",
-  "options": [
-   "Added to an existing monthly phone bill",
-   "Accumulated and processed periodically or at a set level",
-   "Paid per transaction with volume discounts",
-   "One monthly payment for content access"
+   "Direct payment",
+   "Aggregation",
+   "Stored-value",
+   "A la carte"
   ],
   "answerIndex": 1,
-  "explanation": "✅ Aggregation تجميع ومعالجة دورية. ❌ الفاتورة الموجودة Direct، ❌ كل عملية لحظتها À la carte، ❌ الاشتراك Subscriptions.",
-  "ar": {
-   "q": "بنموذج التجميع للدفع المصغّر، الدفعات:",
-   "o": {
-    "Added to an existing monthly phone bill": "بتنضاف لفاتورة تلفون شهرية موجودة",
-    "Accumulated and processed periodically or at a set level": "بتتجمع وبتتعالج دورياً أو عند حد معيّن",
-    "Paid per transaction with volume discounts": "بتندفع كل عملية لحظتها مع خصومات حجم",
-    "One monthly payment for content access": "دفعة شهرية وحدة مقابل الوصول للمحتوى"
-   }
-  },
+  "explanation": "✅ التجميع يراكم دفعات المستهلك الواحد المصغّرة، وهي عادة دون عشرة دولارات، ويعالجها دورياً أو عند بلوغ حد معين، ويناسب بائعين بحجم كبير من التعامل المتكرر كبطاقة النقل. ❌ الدفع المباشر يعالج التجميع مع فاتورة شهرية قائمة، والقيمة المخزنة رصيد محمّل يُخصم منه، والدفع عند كل عملية يكون وقت حدوثها.",
   "ref": {
    "url": "chapters/chapter-7-lesson.html#micropayment-paypal",
    "page": 150,
    "label": "نماذج الدفع المصغّر"
-  }
+  },
+  "ar": {
+   "q": "تُجمَع الدفعات الصغيرة عبر الإنترنت من مستهلك واحد وتُعالج دورياً، كمرة في الشهر أو عند بلوغ حد مثل 100 دولار؛ ويناسب هذا بائعين بحجم كبير من التعامل المتكرر، كبطاقة النقل. هذا النموذج هو:",
+   "o": {
+    "Direct payment": "الدفع المباشر",
+    "Aggregation": "التجميع",
+    "Stored-value": "القيمة المخزنة",
+    "A la carte": "الدفع عند كل عملية"
+   }
+  },
+  "family": "micropayment-models",
+  "familyId": "ch7-micropayment-models",
+  "familyTitle": "نماذج الدفعات المصغرة",
+  "familyIntro": [
+   "تقارن المجموعة نماذج تحصيل المبالغ الصغيرة: التجميع الدوري، والإضافة إلى فاتورة شهرية قائمة، والقيمة المخزنة مسبقاً، والاشتراك الشامل، والدفع مقابل كل عنصر على حدة.",
+   "هدفها التمييز بينها بحسب توقيت التحصيل وطريقته، فلا يختلط التجميع المؤجل بالدفع المباشر مع الفاتورة أو بالاشتراك."
+  ],
+  "familyOrder": 6,
+  "familySize": 5,
+  "familyIndex": 1
  },
  {
   "origin": "gen",
   "type": "mcq",
-  "question": "Which micropayment model fits vendors with a high volume of repeat business, like a transportation card?",
+  "question": "Micropayments are accumulated but processed together with an existing monthly bill, such as a mobile phone bill. This model is:",
   "options": [
    "Aggregation",
-   "À la carte",
    "Subscriptions",
+   "Direct payment",
    "Stored-value"
   ],
-  "answerIndex": 0,
-  "explanation": "✅ Aggregation بيناسب التكرار العالي متل بطاقة النقل. ❌ الباقي نماذج تانية بسياقات مختلفة.",
+  "answerIndex": 2,
+  "explanation": "✅ الدفع المباشر يستخدم التجميع لكنه يعالج الدفعات المصغّرة مع فاتورة شهرية قائمة كفاتورة الهاتف المحمول. ❌ التجميع وحده يعالجها دورياً أو عند بلوغ حد، والاشتراك دفعة واحدة للوصول إلى محتوى، والقيمة المخزنة رصيد محمّل في حساب خصم؛ علامة المباشر هي الفاتورة الشهرية القائمة.",
+  "ref": {
+   "url": "chapters/chapter-7-lesson.html#micropayment-paypal",
+   "page": 150,
+   "label": "نماذج الدفع المصغّر"
+  },
   "ar": {
-   "q": "أي نموذج دفع مصغّر بيناسب بائعين بحجم تكرار عالٍ، متل بطاقة النقل؟",
+   "q": "تُجمَع الدفعات المصغّرة لكنها تُعالج مع فاتورة شهرية قائمة، مثل فاتورة الهاتف المحمول. هذا النموذج هو:",
    "o": {
     "Aggregation": "التجميع",
-    "À la carte": "حسب الطلب",
     "Subscriptions": "الاشتراكات",
+    "Direct payment": "الدفع المباشر",
     "Stored-value": "القيمة المخزنة"
    }
   },
+  "family": "micropayment-models",
+  "familyId": "ch7-micropayment-models",
+  "familyTitle": "نماذج الدفعات المصغرة",
+  "familyIntro": [
+   "تقارن المجموعة نماذج تحصيل المبالغ الصغيرة: التجميع الدوري، والإضافة إلى فاتورة شهرية قائمة، والقيمة المخزنة مسبقاً، والاشتراك الشامل، والدفع مقابل كل عنصر على حدة.",
+   "هدفها التمييز بينها بحسب توقيت التحصيل وطريقته، فلا يختلط التجميع المؤجل بالدفع المباشر مع الفاتورة أو بالاشتراك."
+  ],
+  "familyOrder": 6,
+  "familySize": 5,
+  "familyIndex": 2
+ },
+ {
+  "origin": "gen",
+  "type": "mcq",
+  "question": "Funds are loaded into a debit account and the value of purchases is deducted from it when purchases are made, as used by online gaming and social media sites. This model is:",
+  "options": [
+   "Stored-value",
+   "Direct payment",
+   "A la carte",
+   "Aggregation"
+  ],
+  "answerIndex": 0,
+  "explanation": "✅ القيمة المخزنة تُحمَّل فيها الأموال في حساب خصم وتُخصم قيمة المشتريات منه عند الشراء، وتستخدمها شركات الألعاب عبر الإنترنت ومواقع التواصل. ❌ التجميع يراكم الدفعات لمعالجة دورية، والمباشر يلحقها بفاتورة شهرية، والدفع عند كل عملية يكون وقت حدوثها بلا رصيد محمّل مسبقاً.",
   "ref": {
    "url": "chapters/chapter-7-lesson.html#micropayment-paypal",
    "page": 150,
    "label": "نماذج الدفع المصغّر"
-  }
+  },
+  "ar": {
+   "q": "تُحمَّل الأموال في حساب خصم وتُخصم منه قيمة المشتريات عند إتمامها، كما في مواقع الألعاب عبر الإنترنت ومواقع التواصل الاجتماعي. هذا النموذج هو:",
+   "o": {
+    "Stored-value": "القيمة المخزنة",
+    "Direct payment": "الدفع المباشر",
+    "A la carte": "الدفع عند كل عملية",
+    "Aggregation": "التجميع"
+   }
+  },
+  "family": "micropayment-models",
+  "familyId": "ch7-micropayment-models",
+  "familyTitle": "نماذج الدفعات المصغرة",
+  "familyIntro": [
+   "تقارن المجموعة نماذج تحصيل المبالغ الصغيرة: التجميع الدوري، والإضافة إلى فاتورة شهرية قائمة، والقيمة المخزنة مسبقاً، والاشتراك الشامل، والدفع مقابل كل عنصر على حدة.",
+   "هدفها التمييز بينها بحسب توقيت التحصيل وطريقته، فلا يختلط التجميع المؤجل بالدفع المباشر مع الفاتورة أو بالاشتراك."
+  ],
+  "familyOrder": 6,
+  "familySize": 5,
+  "familyIndex": 3
  },
  {
   "origin": "gen",
   "type": "tf",
-  "question": "PayPal eliminates the need for merchants to handle card information and for customers to provide financial information at every transaction.",
+  "question": "In the subscriptions micropayment model, a single payment, such as a monthly one, provides access to content, as with online newspapers and journals.",
   "answer": true,
-  "explanation": "✅ صح: بوابة طرف ثالث كاملة بتتولى التفويض والتسوية. ❌ البيانات المالية بتضل سرية مو مكشوفة.",
-  "ar": {
-   "q": "باي بال بيلغي حاجة التجار للتعامل مع معلومات البطاقات وحاجة الزبائن لتقديم معلوماتهم المالية بكل عملية."
+  "explanation": "✅ صح: الاشتراك دفعة واحدة، شهرية مثلاً، تمنح الوصول إلى المحتوى، وتستخدمه شركات الألعاب والصحف والمجلات عبر الإنترنت. ❌ ليس دفعاً عند كل عملية ولا رصيداً محمّلاً يُخصم منه؛ علامته دفعة واحدة مقابل وصول مستمر إلى المحتوى.",
+  "ref": {
+   "url": "chapters/chapter-7-lesson.html#micropayment-paypal",
+   "page": 150,
+   "label": "نماذج الدفع المصغّر"
   },
+  "ar": {
+   "q": "في نموذج الاشتراكات للدفع المصغّر، تمنح دفعة واحدة، كدفعة شهرية، الوصول إلى المحتوى، كما في الصحف والمجلات عبر الإنترنت."
+  },
+  "family": "micropayment-models",
+  "familyId": "ch7-micropayment-models",
+  "familyTitle": "نماذج الدفعات المصغرة",
+  "familyIntro": [
+   "تقارن المجموعة نماذج تحصيل المبالغ الصغيرة: التجميع الدوري، والإضافة إلى فاتورة شهرية قائمة، والقيمة المخزنة مسبقاً، والاشتراك الشامل، والدفع مقابل كل عنصر على حدة.",
+   "هدفها التمييز بينها بحسب توقيت التحصيل وطريقته، فلا يختلط التجميع المؤجل بالدفع المباشر مع الفاتورة أو بالاشتراك."
+  ],
+  "familyOrder": 6,
+  "familySize": 5,
+  "familyIndex": 4
+ },
+ {
+  "origin": "gen",
+  "type": "tf",
+  "question": "In the a la carte micropayment model, payments are accumulated and processed once a month when they reach a certain level.",
+  "answer": false,
+  "explanation": "❌ خطأ: التراكم والمعالجة الشهرية عند بلوغ حد هو نموذج التجميع. ✅ الدفع عند كل عملية a la carte يكون وقت حدوث العملية، وقد تُتفاوض فيه حسومات على الحجم، ويُستخدم في تداول الأسهم؛ فلا تراكم ولا معالجة دورية فيه.",
+  "ref": {
+   "url": "chapters/chapter-7-lesson.html#micropayment-paypal",
+   "page": 150,
+   "label": "نماذج الدفع المصغّر"
+  },
+  "ar": {
+   "q": "في نموذج الدفع عند كل عملية a la carte، تُجمَع الدفعات وتُعالج مرة في الشهر عند بلوغها حداً معيناً."
+  },
+  "family": "micropayment-models",
+  "familyId": "ch7-micropayment-models",
+  "familyTitle": "نماذج الدفعات المصغرة",
+  "familyIntro": [
+   "تقارن المجموعة نماذج تحصيل المبالغ الصغيرة: التجميع الدوري، والإضافة إلى فاتورة شهرية قائمة، والقيمة المخزنة مسبقاً، والاشتراك الشامل، والدفع مقابل كل عنصر على حدة.",
+   "هدفها التمييز بينها بحسب توقيت التحصيل وطريقته، فلا يختلط التجميع المؤجل بالدفع المباشر مع الفاتورة أو بالاشتراك."
+  ],
+  "familyOrder": 6,
+  "familySize": 5,
+  "familyIndex": 5
+ },
+ {
+  "origin": "gen",
+  "type": "tf",
+  "question": "PayPal eliminates the need for merchants to handle card information and for customers to provide their financial information with every transaction.",
+  "answer": true,
+  "explanation": "✅ صح: باي بال بوابة دفع طرف ثالث كاملة الخدمة تلغي حاجة التاجر للتعامل مع معلومات البطاقة وحاجة الزبون لتقديم معلوماته المالية في كل عملية، وقد بدأ نجاحها من مدفوعات eBay. ❌ لا تعني أن الزبون يكشف رقم بطاقته لكل بائع؛ فحسابا البائع والمشتري لدى باي بال يبقيان الحسابات المصرفية والبطاقات سرية.",
   "ref": {
    "url": "chapters/chapter-7-lesson.html#micropayment-paypal",
    "page": 151,
    "label": "باي بال"
-  }
+  },
+  "ar": {
+   "q": "يلغي باي بال حاجة التجار إلى التعامل مع معلومات البطاقات وحاجة الزبائن إلى تقديم معلوماتهم المالية في كل عملية."
+  },
+  "family": "paypal-gateway",
+  "familyId": "ch7-paypal-gateway",
+  "familyTitle": "باي بال كبوابة دفع وسيطة",
+  "familyIntro": [
+   "تركز المجموعة على دور باي بال وسيطاً يعالج الدفع فلا يتعامل التاجر مع بيانات البطاقة ولا يعيد الزبون إدخال بياناته المالية في كل معاملة.",
+   "هدفها إبراز قيمة الوسيط في حماية البيانات وتقليل الاحتكاك، لا مجرد حفظ اسم خدمة دفع."
+  ],
+  "familyOrder": 7,
+  "familySize": 1,
+  "familyIndex": 1
  },
  {
   "origin": "gen",
   "type": "mcq",
-  "question": "PayPal's initial success came from providing payments for:",
+  "question": "A customer sends an SMS to the retailer, receives a payment request, keys in the bank PIN to approve, and the whole process takes only 10–15 seconds. This is:",
   "options": [
-   "eBay transactions",
-   "Airline tickets",
-   "Government taxes",
-   "ATM withdrawals"
+   "SIM card based payment",
+   "SMS-based payment",
+   "Mobile web payment through WAP",
+   "Smart card based mobile payment"
   ],
-  "answerIndex": 0,
-  "explanation": "✅ مزادات eBay كانت بداية نجاحو. ❌ مو تذاكر طيران أو ضرائب.",
-  "ar": {
-   "q": "نجاح باي بال الأولي إجا من تقديم الدفع لـ:",
-   "o": {
-    "eBay transactions": "عمليات eBay",
-    "Airline tickets": "تذاكر الطيران",
-    "Government taxes": "ضرائب الحكومة",
-    "ATM withdrawals": "سحوبات الصرّاف"
-   }
-  },
-  "ref": {
-   "url": "chapters/chapter-7-lesson.html#micropayment-paypal",
-   "page": 150,
-   "label": "باي بال"
-  }
- },
- {
-  "origin": "gen",
-  "type": "mcq",
-  "question": "In SMS-based mobile payment, after the customer keys in the bank PIN, the whole process takes about:",
-  "options": [
-   "10–15 seconds",
-   "10–15 minutes",
-   "One business day",
-   "One month"
-  ],
-  "answerIndex": 0,
-  "explanation": "✅ ١٠–١٥ ثانية مع تأكيد SMS للطرفين. ❌ مو دقائق أو أيام.",
-  "ar": {
-   "q": "بالدفع عبر الرسائل النصية، بعد ما الزبون يدخّل PIN البنك، العملية كلها بتاخد حوالي:",
-   "o": {
-    "10–15 seconds": "١٠–١٥ ثانية",
-    "10–15 minutes": "١٠–١٥ دقيقة",
-    "One business day": "يوم عمل واحد",
-    "One month": "شهر"
-   }
-  },
+  "answerIndex": 1,
+  "explanation": "✅ الدفع بالرسائل النصية: يرسل الزبون رسالة للبائع، فيرد بطلب دفع، فيدخل الزبون الرقم السري المصرفي، ويُخصم المبلغ وتُرسل رسائل تأكيد، وكل ذلك في 10–15 ثانية. ❌ دفع SIM يضيف المبلغ إلى فاتورة الهاتف أو يخصمه من الرصيد المسبق، ودفع WAP عبر صفحات متصفح الهاتف المصغّر.",
   "ref": {
    "url": "chapters/chapter-7-lesson.html#mobile",
    "page": 152,
-   "label": "الدفع بالرسائل"
-  }
+   "label": "الدفع بالهاتف المحمول"
+  },
+  "ar": {
+   "q": "يرسل زبون رسالة نصية إلى البائع، فيتلقى طلب دفع، فيدخل الرقم السري المصرفي للموافقة، وتستغرق العملية كلها 10–15 ثانية فقط. هذا هو:",
+   "o": {
+    "SIM card based payment": "الدفع القائم على شريحة SIM",
+    "SMS-based payment": "الدفع القائم على الرسائل النصية",
+    "Mobile web payment through WAP": "الدفع عبر ويب الهاتف ببروتوكول WAP",
+    "Smart card based mobile payment": "الدفع بالهاتف القائم على البطاقة الذكية"
+   }
+  },
+  "family": "mobile-payments",
+  "familyId": "ch7-mobile-payments",
+  "familyTitle": "طرق الدفع بالهاتف المحمول",
+  "familyIntro": [
+   "تستعرض المجموعة الدفع بالرسائل النصية مع الرقم السري، والدفع عبر شريحة SIM يُضاف لفاتورة الهاتف أو يُخصم من الرصيد المسبق، والدفع عبر ويب المحمول ببروتوكول WAP وقناة مشفرة.",
+   "هدفها التمييز بينها بحسب قناة الدفع وجهة التحصيل: رسالة وبنك، أم فاتورة مشغّل تتجاوز البنوك والبطاقات، أم صفحة ويب محمولة."
+  ],
+  "familyOrder": 8,
+  "familySize": 3,
+  "familyIndex": 1
  },
  {
   "origin": "gen",
   "type": "tf",
-  "question": "In SIM card based payment, the purchase amount is added to the customer's monthly mobile bill or deducted from the prepaid account.",
+  "question": "In SIM card based payment, the purchase amount is added to the customer's monthly mobile bill or deducted from the prepaid account, bypassing bank and credit card companies.",
   "answer": true,
-  "explanation": "✅ صح، ولمنتجات رقمية متل النغمات والألعاب وبلا بطاقة. ❌ مو خصم بنكي بـPIN متل SMS.",
-  "ar": {
-   "q": "بالدفع القائم على شريحة SIM، مبلغ الشراء بينضاف لفاتورة موبايل الزبون الشهرية أو بينخصم من حسابو المسبق الدفع."
-  },
+  "explanation": "✅ صح: في الدفع القائم على شريحة SIM لشراء مواد رقمية كالنغمات والألعاب، يضاف المبلغ إلى فاتورة الهاتف الشهرية أو يُخصم من الحساب مسبق الدفع، فيتجاوز البنوك وشركات البطاقات. ❌ ليس دفعاً بالرسائل النصية من حساب مصرفي برقم سري، ولا دفعاً عبر صفحات الويب ببروتوكول WAP.",
   "ref": {
    "url": "chapters/chapter-7-lesson.html#mobile",
    "page": 152,
-   "label": "الدفع بشريحة SIM"
-  }
+   "label": "الدفع بالهاتف المحمول"
+  },
+  "ar": {
+   "q": "في الدفع القائم على شريحة SIM، يضاف مبلغ الشراء إلى فاتورة هاتف الزبون الشهرية أو يُخصم من حسابه مسبق الدفع، متجاوزاً البنوك وشركات البطاقات الائتمانية."
+  },
+  "family": "mobile-payments",
+  "familyId": "ch7-mobile-payments",
+  "familyTitle": "طرق الدفع بالهاتف المحمول",
+  "familyIntro": [
+   "تستعرض المجموعة الدفع بالرسائل النصية مع الرقم السري، والدفع عبر شريحة SIM يُضاف لفاتورة الهاتف أو يُخصم من الرصيد المسبق، والدفع عبر ويب المحمول ببروتوكول WAP وقناة مشفرة.",
+   "هدفها التمييز بينها بحسب قناة الدفع وجهة التحصيل: رسالة وبنك، أم فاتورة مشغّل تتجاوز البنوك والبطاقات، أم صفحة ويب محمولة."
+  ],
+  "familyOrder": 8,
+  "familySize": 3,
+  "familyIndex": 2
  },
  {
   "origin": "gen",
   "type": "mcq",
-  "question": "Mobile web payments through WAP are made via:",
+  "question": "Payment is made through web pages displayed in the micro browser of the mobile phone following the Wireless Application Protocol, with card details sent through a secured encrypted channel or a PIN sent for verification. This is:",
   "options": [
-   "Web pages in the mobile phone's micro browser",
-   "A physical card reader only",
-   "Bank cheques",
-   "Paper invoices"
+   "SMS-based payment",
+   "SIM card based payment",
+   "Mobile web payment through WAP",
+   "Credit card based mobile payment"
   ],
-  "answerIndex": 0,
-  "explanation": "✅ صفحات ويب بمتصفح الموبايل المصغّر عبر WAP. ❌ مو شيكات أو فواتير ورقية.",
-  "ar": {
-   "q": "الدفع عبر ويب الموبايل بتقنية WAP بيصير عبر:",
-   "o": {
-    "Web pages in the mobile phone's micro browser": "صفحات ويب بمتصفح الموبايل المصغّر",
-    "A physical card reader only": "قارئ بطاقات مادي بس",
-    "Bank cheques": "شيكات بنكية",
-    "Paper invoices": "فواتير ورقية"
-   }
-  },
+  "answerIndex": 2,
+  "explanation": "✅ الدفع عبر ويب الهاتف ببروتوكول WAP يتم بصفحات متصفح الهاتف المصغّر: يكتب الزبون عنوان موقع التاجر ويطلب، ثم يدخل رقم البطاقة عبر قناة آمنة مشفرة أو الرقم السري للتحقق. ❌ الدفع بالرسائل بلا صفحات ويب، ودفع SIM على فاتورة الهاتف، والدفع القائم على البطاقة يجعل الهاتف نفسه بطاقة ائتمان برقم سري من البنك المصدِر.",
   "ref": {
    "url": "chapters/chapter-7-lesson.html#mobile",
    "page": 153,
-   "label": "الدفع عبر ويب الموبايل"
-  }
+   "label": "الدفع بالهاتف المحمول"
+  },
+  "ar": {
+   "q": "يُدفع عبر صفحات ويب تظهر في متصفح الهاتف المصغّر وفق بروتوكول التطبيقات اللاسلكية WAP، وتُرسل بيانات البطاقة عبر قناة آمنة مشفرة أو يُرسل رقم سري للتحقق. هذا هو:",
+   "o": {
+    "SMS-based payment": "الدفع القائم على الرسائل النصية",
+    "SIM card based payment": "الدفع القائم على شريحة SIM",
+    "Mobile web payment through WAP": "الدفع عبر ويب الهاتف ببروتوكول WAP",
+    "Credit card based mobile payment": "الدفع بالهاتف القائم على البطاقة الائتمانية"
+   }
+  },
+  "family": "mobile-payments",
+  "familyId": "ch7-mobile-payments",
+  "familyTitle": "طرق الدفع بالهاتف المحمول",
+  "familyIntro": [
+   "تستعرض المجموعة الدفع بالرسائل النصية مع الرقم السري، والدفع عبر شريحة SIM يُضاف لفاتورة الهاتف أو يُخصم من الرصيد المسبق، والدفع عبر ويب المحمول ببروتوكول WAP وقناة مشفرة.",
+   "هدفها التمييز بينها بحسب قناة الدفع وجهة التحصيل: رسالة وبنك، أم فاتورة مشغّل تتجاوز البنوك والبطاقات، أم صفحة ويب محمولة."
+  ],
+  "familyOrder": 8,
+  "familySize": 3,
+  "familyIndex": 3
  },
  {
   "origin": "gen",
   "type": "mcq",
-  "question": "The three main objectives of information security are:",
+  "question": "Which objective of information security means information should be available and usable whenever it is required?",
   "options": [
-   "Availability, confidentiality and integrity",
-   "Speed, cost and anonymity",
-   "Applicability, liability and reliability",
-   "Authorization, aggregation and anonymity"
+   "Confidentiality",
+   "Integrity",
+   "Availability",
+   "Authorization"
   ],
-  "answerIndex": 0,
-  "explanation": "✅ التوفر والسرية والسلامة. ❌ الباقي خصائص أو نماذج دفع مو أهداف أمن المعلومات.",
-  "ar": {
-   "q": "الأهداف الثلاثة الأساسية لأمن المعلومات هي:",
-   "o": {
-    "Availability, confidentiality and integrity": "التوفر والسرية والسلامة",
-    "Speed, cost and anonymity": "السرعة والكلفة وإخفاء الهوية",
-    "Applicability, liability and reliability": "قابلية التطبيق والمسؤولية والموثوقية",
-    "Authorization, aggregation and anonymity": "التصريح والتجميع وإخفاء الهوية"
-   }
-  },
+  "answerIndex": 2,
+  "explanation": "✅ التوفر يعني أن المعلومات متاحة وقابلة للاستخدام متى احتيج إليها، وهو أحد أهداف أمن المعلومات الثلاثة. ❌ السرية أن تصل المعلومات لمن له حق الوصول فقط، والسلامة حمايتها من التعديل غير المصرح به، والتفويض أن يأذن الدافع بالدفع ويُتحقق من هويته.",
   "ref": {
    "url": "chapters/chapter-7-lesson.html#security",
    "page": 155,
    "label": "أهداف أمن المعلومات"
-  }
- },
- {
-  "origin": "gen",
-  "type": "tf",
-  "question": "Atomicity means either the whole transaction executes successfully or the system state does not change.",
-  "answer": true,
-  "explanation": "✅ صح: الكل أو لا شيء، مع كشف الانقطاع والتراجع. ❌ نصف عملية منفذة مو مقبولة.",
-  "ar": {
-   "q": "الذرّية معناها يا العملية كلها بتنفذ بنجاح يا حالة النظام ما بتتغير."
   },
-  "ref": {
-   "url": "chapters/chapter-7-lesson.html#security",
-   "page": 156,
-   "label": "الذرّية"
-  }
+  "ar": {
+   "q": "أيّ هدف من أهداف أمن المعلومات يعني أن المعلومات يجب أن تكون متاحة وقابلة للاستخدام متى احتيج إليها؟",
+   "o": {
+    "Confidentiality": "السرية",
+    "Integrity": "السلامة",
+    "Availability": "التوفر",
+    "Authorization": "التفويض"
+   }
+  },
+  "family": "security-objectives-and-requirements",
+  "familyId": "ch7-security-objectives-and-requirements",
+  "familyTitle": "أهداف أمن المعلومات ومتطلبات أمن الدفع",
+  "familyIntro": [
+   "تجمع المجموعة أهداف أمن المعلومات — التوافر عند الحاجة، والسرية لأصحاب الحق، والسلامة من التعديل — ومتطلب ذرّية المعاملة بمبدأ الكل أو لا شيء، وأدوات كجدار الحماية وSSL وSET وPKI.",
+   "هدفها التمييز بين الهدف الأمني ومتطلب تنفيذ المعاملة والأدوات المستخدمة لتحقيقهما."
+  ],
+  "familyOrder": 9,
+  "familySize": 5,
+  "familyIndex": 1
  },
  {
   "origin": "gen",
   "type": "mcq",
-  "question": "Which set lists methods used to manage e-payment security issues?",
+  "question": "Which objective of information security means information should be available only to those who have the right to access it?",
   "options": [
-   "Anti-virus programs, firewalls, SSL, SET and PKI",
-   "Cash, checks and bank drafts",
-   "Aggregation, subscriptions and à la carte",
-   "SMS, SIM and WAP"
+   "Availability",
+   "Confidentiality",
+   "Integrity",
+   "Atomicity"
   ],
-  "answerIndex": 0,
-  "explanation": "✅ مضادات فيروسات وجدران نارية وSSL وSET وPKI. ❌ الباقي وسائل أو نماذج دفع مو حلول أمن.",
-  "ar": {
-   "q": "أي مجموعة بتعدّد طرق إدارة قضايا أمن الدفع الإلكتروني؟",
-   "o": {
-    "Anti-virus programs, firewalls, SSL, SET and PKI": "مضادات الفيروسات والجدران النارية وSSL وSET وPKI",
-    "Cash, checks and bank drafts": "الكاش والشيكات والحوالات البنكية",
-    "Aggregation, subscriptions and à la carte": "التجميع والاشتراكات وحسب الطلب",
-    "SMS, SIM and WAP": "الرسائل والشريحة وWAP"
-   }
-  },
+  "answerIndex": 1,
+  "explanation": "✅ السرية تعني أن المعلومات متاحة فقط لمن له حق الوصول إليها. ❌ التوفر إتاحتها متى احتيج إليها، والسلامة حمايتها من التعديل وسوء الاستخدام غير المصرح بهما، والذرّية تنفيذ العملية كلها أو عدم تغيّر حالة النظام؛ فتقييد الوصول بأصحاب الحق هو السرية.",
   "ref": {
    "url": "chapters/chapter-7-lesson.html#security",
-   "page": 157,
-   "label": "حلول الأمن"
-  }
+   "page": 155,
+   "label": "أهداف أمن المعلومات"
+  },
+  "ar": {
+   "q": "أيّ هدف من أهداف أمن المعلومات يعني أن المعلومات يجب أن تكون متاحة فقط لمن له حق الوصول إليها؟",
+   "o": {
+    "Availability": "التوفر",
+    "Confidentiality": "السرية",
+    "Integrity": "السلامة",
+    "Atomicity": "الذرّية"
+   }
+  },
+  "family": "security-objectives-and-requirements",
+  "familyId": "ch7-security-objectives-and-requirements",
+  "familyTitle": "أهداف أمن المعلومات ومتطلبات أمن الدفع",
+  "familyIntro": [
+   "تجمع المجموعة أهداف أمن المعلومات — التوافر عند الحاجة، والسرية لأصحاب الحق، والسلامة من التعديل — ومتطلب ذرّية المعاملة بمبدأ الكل أو لا شيء، وأدوات كجدار الحماية وSSL وSET وPKI.",
+   "هدفها التمييز بين الهدف الأمني ومتطلب تنفيذ المعاملة والأدوات المستخدمة لتحقيقهما."
+  ],
+  "familyOrder": 9,
+  "familySize": 5,
+  "familyIndex": 2
  },
  {
   "origin": "gen",
   "type": "tf",
-  "question": "In secure e-payment, the merchant does not need to know the customer's account information, and the bank does not need to know what the customer bought.",
-  "answer": true,
-  "explanation": "✅ صح: بعض البيانات لازم تضل مخفية حتى عن أطراف العملية. ❌ كشف كل شي للكل عكس السرية.",
-  "ar": {
-   "q": "بالدفع الإلكتروني الآمن، التاجر ما بيحتاج يعرف معلومات حساب الزبون، والبنك ما بيحتاج يعرف شو اشترى الزبون."
+  "question": "Integrity means information should be available only to those who have the right to access it.",
+  "answer": false,
+  "explanation": "❌ خطأ: إتاحة المعلومات لأصحاب حق الوصول فقط هي السرية. ✅ السلامة تعني حماية المعلومات من التعديل والتغيير وسوء الاستخدام غير المصرح بها؛ فالسرية عن «من يصل» والسلامة عن «ألا تُعدَّل دون إذن».",
+  "ref": {
+   "url": "chapters/chapter-7-lesson.html#security",
+   "page": 155,
+   "label": "أهداف أمن المعلومات"
   },
+  "ar": {
+   "q": "السلامة تعني أن المعلومات يجب أن تكون متاحة فقط لمن له حق الوصول إليها."
+  },
+  "family": "security-objectives-and-requirements",
+  "familyId": "ch7-security-objectives-and-requirements",
+  "familyTitle": "أهداف أمن المعلومات ومتطلبات أمن الدفع",
+  "familyIntro": [
+   "تجمع المجموعة أهداف أمن المعلومات — التوافر عند الحاجة، والسرية لأصحاب الحق، والسلامة من التعديل — ومتطلب ذرّية المعاملة بمبدأ الكل أو لا شيء، وأدوات كجدار الحماية وSSL وSET وPKI.",
+   "هدفها التمييز بين الهدف الأمني ومتطلب تنفيذ المعاملة والأدوات المستخدمة لتحقيقهما."
+  ],
+  "familyOrder": 9,
+  "familySize": 5,
+  "familyIndex": 3
+ },
+ {
+  "origin": "gen",
+  "type": "tf",
+  "question": "Atomicity of transactions follows the all-or-nothing principle: either the whole transaction is executed successfully or the state of the system does not change.",
+  "answer": true,
+  "explanation": "✅ صح: الذرّية مبدأ الكل أو لا شيء؛ إما تنفيذ العملية كاملة بنجاح أو بقاء حالة النظام دون تغيير، مع إمكان كشف الانقطاعات والتراجع عن الخطوات المنفذة. ❌ ليست سرية المعلومات ولا توفر البنية التحتية؛ علامتها مصير العملية الواحدة كاملة.",
   "ref": {
    "url": "chapters/chapter-7-lesson.html#security",
    "page": 156,
-   "label": "متطلبات الأمن"
-  }
+   "label": "متطلبات أمن الدفع الإلكتروني"
+  },
+  "ar": {
+   "q": "تتبع ذرّية العمليات مبدأ الكل أو لا شيء: إما أن تُنفَّذ العملية كاملة بنجاح أو لا تتغير حالة النظام."
+  },
+  "family": "security-objectives-and-requirements",
+  "familyId": "ch7-security-objectives-and-requirements",
+  "familyTitle": "أهداف أمن المعلومات ومتطلبات أمن الدفع",
+  "familyIntro": [
+   "تجمع المجموعة أهداف أمن المعلومات — التوافر عند الحاجة، والسرية لأصحاب الحق، والسلامة من التعديل — ومتطلب ذرّية المعاملة بمبدأ الكل أو لا شيء، وأدوات كجدار الحماية وSSL وSET وPKI.",
+   "هدفها التمييز بين الهدف الأمني ومتطلب تنفيذ المعاملة والأدوات المستخدمة لتحقيقهما."
+  ],
+  "familyOrder": 9,
+  "familySize": 5,
+  "familyIndex": 4
+ },
+ {
+  "origin": "gen",
+  "type": "mcq",
+  "question": "Which set lists methods generally used to manage e-payment security issues?",
+  "options": [
+   "Anti-virus programs, firewalls, SSL, SET and PKI",
+   "Aggregation, direct payment, stored-value and subscriptions",
+   "Applicability, liability, anonymity and ease to obtain",
+   "Availability, confidentiality and integrity"
+  ],
+  "answerIndex": 0,
+  "explanation": "✅ الطرق العامة لإدارة قضايا الأمن هي برامج مكافحة الفيروسات والجدران النارية وبروتوكول SSL ومعيار SET والبنية التحتية للمفتاح العام PKI، إضافة إلى الشهادات الرقمية ونظام إدارة دفع آمن. ❌ المجموعة الثانية نماذج دفع مصغّر، والثالثة خصائص دفع إلكتروني، والرابعة أهداف أمن المعلومات لا وسائل تحقيقها.",
+  "ref": {
+   "url": "chapters/chapter-7-lesson.html#security",
+   "page": 157,
+   "label": "حلول قضايا الأمن"
+  },
+  "ar": {
+   "q": "أيّ مجموعة تسرد الطرق المستخدمة عموماً لإدارة قضايا أمن الدفع الإلكتروني؟",
+   "o": {
+    "Anti-virus programs, firewalls, SSL, SET and PKI": "برامج مكافحة الفيروسات والجدران النارية وSSL وSET وPKI",
+    "Aggregation, direct payment, stored-value and subscriptions": "التجميع والدفع المباشر والقيمة المخزنة والاشتراكات",
+    "Applicability, liability, anonymity and ease to obtain": "قابلية التطبيق والمسؤولية وإخفاء الهوية وسهولة الحصول عليه",
+    "Availability, confidentiality and integrity": "التوفر والسرية والسلامة"
+   }
+  },
+  "family": "security-objectives-and-requirements",
+  "familyId": "ch7-security-objectives-and-requirements",
+  "familyTitle": "أهداف أمن المعلومات ومتطلبات أمن الدفع",
+  "familyIntro": [
+   "تجمع المجموعة أهداف أمن المعلومات — التوافر عند الحاجة، والسرية لأصحاب الحق، والسلامة من التعديل — ومتطلب ذرّية المعاملة بمبدأ الكل أو لا شيء، وأدوات كجدار الحماية وSSL وSET وPKI.",
+   "هدفها التمييز بين الهدف الأمني ومتطلب تنفيذ المعاملة والأدوات المستخدمة لتحقيقهما."
+  ],
+  "familyOrder": 9,
+  "familySize": 5,
+  "familyIndex": 5
  }
 ];

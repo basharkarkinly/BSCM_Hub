@@ -243,745 +243,1013 @@ const CH3_POOL = [
  {
   "origin": "gen",
   "type": "mcq",
-  "question": "Which is a benefit of e-commerce to organizations?",
+  "family": "فوائد المنظمات والمستهلكين والمجتمع والمحركات",
+  "question": "Efficient procurement that saves time and reduces costs, and helping small companies compete against large ones with special business models, are benefits to:",
   "options": [
-   "Find bargains with comparison engines",
-   "Business always open 24/7/365",
-   "Less traffic and pollution",
-   "Comfortable shopping without pushy sales clerks"
+   "Consumers",
+   "Organizations",
+   "Society",
+   "Drivers of e-commerce"
   ],
   "answerIndex": 1,
-  "explanation": "✅ الشغل المفتوح دائماً فائدة شركات بقائمة الكتاب. ❌ Find bargains with comparison engines: الصفقات بمحركات المقارنة فائدة مستهلكين. ❌ Less traffic and pollution: ازدحام وتلوث أقل فائدة مجتمع. ❌ Comfortable shopping without pushy sales clerks: التسوق المريح فائدة مستهلكين.",
-  "ar": {
-   "q": "أي مما يلي فائدة تجارة إلكترونية للشركات؟",
-   "o": {
-    "Find bargains with comparison engines": "إيجاد صفقات بمحركات مقارنة",
-    "Business always open 24/7/365": "شغل مفتوح دائماً 24/7/365",
-    "Less traffic and pollution": "ازدحام وتلوث أقل",
-    "Comfortable shopping without pushy sales clerks": "تسوق مريح بلا بائعين ملحّين"
-   }
-  },
+  "explanation": "✅ Organizations: فوائدها: وصول عالمي، خفض كلفة، حل مشكلات، تحسين سلسلة توريد، مفتوح 24/7/365، شراء كفء، مساعدة SMEs على المنافسة، مخزون أقل — وهاد هو اللي بيطابق الكلمة المفتاحية بالسؤال. ❌ Consumers: فوائدهم: توافر واختيار واسع، انتشار، تهيئة ذاتية self-configuration، صفقات، تسليم فوري رقمي، عمل عن بُعد، تفاعل اجتماعي، أشياء فريدة، تسوق مريح، فما بيطابق الكلمة المفتاحية هون. ❌ Society: فوائدها: عمل عن بُعد بازدحام وتلوث أقل، خدمات عامة أفضل، أمن وطني، مستوى معيشة أعلى، سد الفجوة الرقمية، شحن للبيت، فما بيطابق الكلمة المفتاحية هون. ❌ Drivers of e-commerce: محركات: فوائد للأطراف، نماذج أعمال مبتكرة، منافسة وبيئة أعمال، أعمال واقتصاد اجتماعي ناشئ، تطورات تقنية، مساعدة حكومات، توسع خدمات ووصول عالمي، فما بيطابق الكلمة المفتاحية هون.",
   "ref": {
    "url": "chapters/chapter-3-lesson.html#benefits-drivers",
    "page": 53,
    "label": "فوائد الشركات"
-  }
+  },
+  "ar": {
+   "q": "الشراء الكفء الذي يوفّر الوقت ويخفّض الكلفة، ومساعدة الشركات الصغيرة على منافسة الكبيرة بنماذج أعمال خاصة، فائدتان لـ:",
+   "o": {
+    "Consumers": "المستهلكون",
+    "Organizations": "المنظمات",
+    "Society": "المجتمع",
+    "Drivers of e-commerce": "محركات التجارة الإلكترونية"
+   }
+  },
+  "familyId": "ch3-family-1",
+  "familyTitle": "فوائد التجارة ومحركاتها: لمين وليش عم تنتشر؟",
+  "familyIntro": [
+   "هالمجموعة بتوزّع فوائد التجارة الإلكترونية على المنظمات والمستهلكين والمجتمع، وبتفصلها عن المحركات اللي عم تدفع انتشارها مثل التطور التقني ودعم الحكومات.",
+   "هدفها تنتبه للفائدة اللي بتتكرر عند طرفين، مثل العمل من البيت: راحة للمستهلك، وازدحام وتلوث أقل للمجتمع."
+  ],
+  "familyOrder": 1,
+  "familySize": 4,
+  "familyIndex": 1
  },
  {
   "origin": "gen",
   "type": "mcq",
-  "question": "Which is a benefit of e-commerce to consumers?",
+  "family": "فوائد المنظمات والمستهلكين والمجتمع والمحركات",
+  "question": "Self-configuration to self-customize products, finding bargains with comparison engines, and finding unique collectible items through online auctions are benefits to:",
   "options": [
-   "Efficient procurement",
-   "Lower inventories",
-   "Find unique items through online auctions",
-   "Improved homeland security"
+   "Organizations",
+   "Society",
+   "Consumers",
+   "Drivers of e-commerce"
   ],
   "answerIndex": 2,
-  "explanation": "✅ إيجاد منتجات فريدة بالمزادات فائدة مستهلكين. ❌ Efficient procurement: الشراء الكفء فائدة شركات. ❌ Lower inventories: المخزون الأقل فائدة شركات. ❌ Improved homeland security: الأمن الداخلي فائدة مجتمع.",
-  "ar": {
-   "q": "أي مما يلي فائدة تجارة إلكترونية للمستهلكين؟",
-   "o": {
-    "Efficient procurement": "شراء كفء",
-    "Lower inventories": "مخزون أقل",
-    "Find unique items through online auctions": "إيجاد منتجات فريدة بالمزادات أونلاين",
-    "Improved homeland security": "أمن داخلي أحسن"
-   }
-  },
+  "explanation": "✅ Consumers: فوائدهم: توافر واختيار واسع، انتشار، تهيئة ذاتية self-configuration، صفقات، تسليم فوري رقمي، عمل عن بُعد، تفاعل اجتماعي، أشياء فريدة، تسوق مريح — وهاد هو اللي بيطابق الكلمة المفتاحية بالسؤال. ❌ Organizations: فوائدها: وصول عالمي، خفض كلفة، حل مشكلات، تحسين سلسلة توريد، مفتوح 24/7/365، شراء كفء، مساعدة SMEs على المنافسة، مخزون أقل، فما بيطابق الكلمة المفتاحية هون. ❌ Society: فوائدها: عمل عن بُعد بازدحام وتلوث أقل، خدمات عامة أفضل، أمن وطني، مستوى معيشة أعلى، سد الفجوة الرقمية، شحن للبيت، فما بيطابق الكلمة المفتاحية هون. ❌ Drivers of e-commerce: محركات: فوائد للأطراف، نماذج أعمال مبتكرة، منافسة وبيئة أعمال، أعمال واقتصاد اجتماعي ناشئ، تطورات تقنية، مساعدة حكومات، توسع خدمات ووصول عالمي، فما بيطابق الكلمة المفتاحية هون.",
   "ref": {
    "url": "chapters/chapter-3-lesson.html#benefits-drivers",
    "page": 54,
    "label": "فوائد المستهلكين"
-  }
+  },
+  "ar": {
+   "q": "التهيئة الذاتية لتخصيص المنتجات، وإيجاد صفقات بمحركات المقارنة، وإيجاد أشياء فريدة قابلة للجمع عبر مزادات الإنترنت، فوائد لـ:",
+   "o": {
+    "Organizations": "المنظمات",
+    "Society": "المجتمع",
+    "Consumers": "المستهلكون",
+    "Drivers of e-commerce": "محركات التجارة الإلكترونية"
+   }
+  },
+  "familyId": "ch3-family-1",
+  "familyTitle": "فوائد التجارة ومحركاتها: لمين وليش عم تنتشر؟",
+  "familyIntro": [
+   "هالمجموعة بتوزّع فوائد التجارة الإلكترونية على المنظمات والمستهلكين والمجتمع، وبتفصلها عن المحركات اللي عم تدفع انتشارها مثل التطور التقني ودعم الحكومات.",
+   "هدفها تنتبه للفائدة اللي بتتكرر عند طرفين، مثل العمل من البيت: راحة للمستهلك، وازدحام وتلوث أقل للمجتمع."
+  ],
+  "familyOrder": 1,
+  "familySize": 4,
+  "familyIndex": 2
  },
  {
   "origin": "gen",
   "type": "mcq",
-  "question": "Closing the digital divide is listed as a benefit to:",
+  "family": "فوائد المنظمات والمستهلكين والمجتمع والمحركات",
+  "question": "Telecommuting appears for two stakeholders: working or studying at home is a consumer benefit, but facilitating work at home with less traffic and pollution is listed as a benefit to:",
   "options": [
-   "Organizations",
-   "Consumers",
    "Society",
-   "Suppliers"
+   "Consumers",
+   "Organizations",
+   "Drivers of e-commerce"
   ],
-  "answerIndex": 2,
-  "explanation": "✅ سد الفجوة الرقمية فائدة مجتمع بالكتاب. ❌ Organizations: فوائد الشركات وصول وكلفة وابتكار. ❌ Consumers: فوائد المستهلكين تشكيلة وراحة وصفقات. ❌ Suppliers: المورّدون مو فئة فوائد مستقلة.",
-  "ar": {
-   "q": "سد الفجوة الرقمية مذكور فائدة لـ:",
-   "o": {
-    "Organizations": "الشركات",
-    "Consumers": "المستهلكين",
-    "Society": "المجتمع",
-    "Suppliers": "المورّدين"
-   }
-  },
+  "answerIndex": 0,
+  "explanation": "✅ Society: فوائدها: عمل عن بُعد بازدحام وتلوث أقل، خدمات عامة أفضل، أمن وطني، مستوى معيشة أعلى، سد الفجوة الرقمية، شحن للبيت — وهاد هو اللي بيطابق الكلمة المفتاحية بالسؤال. ❌ Consumers: فوائدهم: توافر واختيار واسع، انتشار، تهيئة ذاتية self-configuration، صفقات، تسليم فوري رقمي، عمل عن بُعد، تفاعل اجتماعي، أشياء فريدة، تسوق مريح، فما بيطابق الكلمة المفتاحية هون. ❌ Organizations: فوائدها: وصول عالمي، خفض كلفة، حل مشكلات، تحسين سلسلة توريد، مفتوح 24/7/365، شراء كفء، مساعدة SMEs على المنافسة، مخزون أقل، فما بيطابق الكلمة المفتاحية هون. ❌ Drivers of e-commerce: محركات: فوائد للأطراف، نماذج أعمال مبتكرة، منافسة وبيئة أعمال، أعمال واقتصاد اجتماعي ناشئ، تطورات تقنية، مساعدة حكومات، توسع خدمات ووصول عالمي، فما بيطابق الكلمة المفتاحية هون.",
   "ref": {
    "url": "chapters/chapter-3-lesson.html#benefits-drivers",
    "page": 54,
    "label": "فوائد المجتمع"
-  }
+  },
+  "ar": {
+   "q": "يظهر العمل عن بُعد لطرفين: العمل أو الدراسة في البيت فائدة للمستهلك، أما تسهيل العمل في البيت بازدحام وتلوث أقل فيُدرج فائدةً لـ:",
+   "o": {
+    "Society": "المجتمع",
+    "Consumers": "المستهلكون",
+    "Organizations": "المنظمات",
+    "Drivers of e-commerce": "محركات التجارة الإلكترونية"
+   }
+  },
+  "familyId": "ch3-family-1",
+  "familyTitle": "فوائد التجارة ومحركاتها: لمين وليش عم تنتشر؟",
+  "familyIntro": [
+   "هالمجموعة بتوزّع فوائد التجارة الإلكترونية على المنظمات والمستهلكين والمجتمع، وبتفصلها عن المحركات اللي عم تدفع انتشارها مثل التطور التقني ودعم الحكومات.",
+   "هدفها تنتبه للفائدة اللي بتتكرر عند طرفين، مثل العمل من البيت: راحة للمستهلك، وازدحام وتلوث أقل للمجتمع."
+  ],
+  "familyOrder": 1,
+  "familySize": 4,
+  "familyIndex": 3
  },
  {
   "origin": "gen",
   "type": "mcq",
-  "question": "Which is a driver of e-commerce?",
+  "family": "فوائد المنظمات والمستهلكين والمجتمع والمحركات",
+  "question": "Emerging social business and economy, technological developments, help by governments, and expansion of service industries and global reach are classified in the book as:",
   "options": [
-   "Price wars",
-   "Help by governments",
-   "Lack of trust",
-   "Wasted resources"
+   "Organizations",
+   "Consumers",
+   "Society",
+   "Drivers of e-commerce"
   ],
-  "answerIndex": 1,
-  "explanation": "✅ مساعدة الحكومات محرك تبنٍّ مذكور بالكتاب. ❌ Price wars: حروب الأسعار قيد شركات. ❌ Lack of trust: نقص الثقة قيد مستهلكين. ❌ Wasted resources: هدر الموارد قيد مجتمع.",
-  "ar": {
-   "q": "أي مما يلي محرك للتجارة الإلكترونية؟",
-   "o": {
-    "Price wars": "حروب أسعار",
-    "Help by governments": "مساعدة الحكومات",
-    "Lack of trust": "نقص ثقة",
-    "Wasted resources": "هدر موارد"
-   }
-  },
+  "answerIndex": 3,
+  "explanation": "✅ Drivers of e-commerce: محركات: فوائد للأطراف، نماذج أعمال مبتكرة، منافسة وبيئة أعمال، أعمال واقتصاد اجتماعي ناشئ، تطورات تقنية، مساعدة حكومات، توسع خدمات ووصول عالمي — وهاد هو اللي بيطابق الكلمة المفتاحية بالسؤال. ❌ Organizations: فوائدها: وصول عالمي، خفض كلفة، حل مشكلات، تحسين سلسلة توريد، مفتوح 24/7/365، شراء كفء، مساعدة SMEs على المنافسة، مخزون أقل، فما بيطابق الكلمة المفتاحية هون. ❌ Consumers: فوائدهم: توافر واختيار واسع، انتشار، تهيئة ذاتية self-configuration، صفقات، تسليم فوري رقمي، عمل عن بُعد، تفاعل اجتماعي، أشياء فريدة، تسوق مريح، فما بيطابق الكلمة المفتاحية هون. ❌ Society: فوائدها: عمل عن بُعد بازدحام وتلوث أقل، خدمات عامة أفضل، أمن وطني، مستوى معيشة أعلى، سد الفجوة الرقمية، شحن للبيت، فما بيطابق الكلمة المفتاحية هون.",
   "ref": {
    "url": "chapters/chapter-3-lesson.html#benefits-drivers",
    "page": 55,
    "label": "المحركات"
-  }
- },
- {
-  "origin": "gen",
-  "type": "mcq",
-  "question": "E-commerce is described as not suitable for perishable commodities such as:",
-  "options": [
-   "Books",
-   "Food items",
-   "Software",
-   "Music downloads"
-  ],
-  "answerIndex": 1,
-  "explanation": "✅ الكتاب بيذكر الأكل مثالاً على بضائع قابلة للتلف الناس بتفضل شراءها تقليدياً. ❌ Books: الكتب منتج كلاسيكي أونلاين. ❌ Software: البرمجيات رقمية قابلة للتسليم الفوري. ❌ Music downloads: الموسيقى رقمية قابلة للتحميل.",
+  },
   "ar": {
-   "q": "التجارة الإلكترونية موصوفة بأنها غير مناسبة لبضائع قابلة للتلف مثل:",
+   "q": "نشوء الأعمال والاقتصاد الاجتماعي، والتطورات التقنية، ومساعدة الحكومات، وتوسّع صناعات الخدمات والوصول العالمي، تُصنَّف في الكتاب:",
    "o": {
-    "Books": "الكتب",
-    "Food items": "المواد الغذائية",
-    "Software": "البرمجيات",
-    "Music downloads": "تحميل الموسيقى"
+    "Organizations": "المنظمات",
+    "Consumers": "المستهلكون",
+    "Society": "المجتمع",
+    "Drivers of e-commerce": "محركات التجارة الإلكترونية"
    }
   },
-  "ref": {
-   "url": "chapters/chapter-3-lesson.html#limitations",
-   "page": 55,
-   "label": "قيود عامة"
-  }
- },
- {
-  "origin": "gen",
-  "type": "mcq",
-  "question": "Returning a product and getting a refund online can be:",
-  "options": [
-   "Always instant",
-   "More troublesome and time consuming than purchasing",
-   "Impossible in all cases",
-   "A benefit to society"
+  "familyId": "ch3-family-1",
+  "familyTitle": "فوائد التجارة ومحركاتها: لمين وليش عم تنتشر؟",
+  "familyIntro": [
+   "هالمجموعة بتوزّع فوائد التجارة الإلكترونية على المنظمات والمستهلكين والمجتمع، وبتفصلها عن المحركات اللي عم تدفع انتشارها مثل التطور التقني ودعم الحكومات.",
+   "هدفها تنتبه للفائدة اللي بتتكرر عند طرفين، مثل العمل من البيت: راحة للمستهلك، وازدحام وتلوث أقل للمجتمع."
   ],
-  "answerIndex": 1,
-  "explanation": "✅ الكتاب بيعتبر الإرجاع والاسترداد أصعب وأبطأ من الشراء عند عدم الرضا. ❌ Always instant: مو فوري دائماً حسب الكتاب. ❌ Impossible in all cases: مو مستحيل، بس أصعب. ❌ A benefit to society: هو قيد مو فائدة مجتمع.",
-  "ar": {
-   "q": "إرجاع منتج واسترداد المصاري أونلاين يمكن أن يكون:",
-   "o": {
-    "Always instant": "فورياً دائماً",
-    "More troublesome and time consuming than purchasing": "أصعب وأكثر استهلاكاً للوقت من الشراء",
-    "Impossible in all cases": "مستحيلاً بكل الحالات",
-    "A benefit to society": "فائدة للمجتمع"
-   }
-  },
-  "ref": {
-   "url": "chapters/chapter-3-lesson.html#limitations",
-   "page": 55,
-   "label": "قيود عامة"
-  }
+  "familyOrder": 1,
+  "familySize": 4,
+  "familyIndex": 4
  },
  {
   "origin": "gen",
   "type": "mcq",
-  "question": "The five components of an e-commerce business model are value proposition, value-added offerings, supporting resources, revenue and cost models, and:",
+  "family": "قيود المنظمات والمستهلكين والمجتمع",
+  "question": "Old business systems cannot communicate with Web-based infrastructures, so the firm runs almost two independent systems whose data cannot be shared. This compatibility problem is a limitation to:",
   "options": [
-   "Price wars",
-   "Value creation",
-   "Social division",
-   "Telecommuting"
-  ],
-  "answerIndex": 1,
-  "explanation": "✅ خلق القيمة هو المكون الخامس والأخير بالتسلسل. ❌ Price wars: حروب الأسعار قيد شركات. ❌ Social division: الانقسام الاجتماعي قيد مجتمع. ❌ Telecommuting: العمل عن بعد فائدة.",
-  "ar": {
-   "q": "المكونات الخمسة لنموذج أعمال التجارة الإلكترونية هي عرض القيمة والعروض ذات القيمة المضافة والموارد الداعمة ونماذج الإيراد والكلفة و:",
-   "o": {
-    "Price wars": "حروب أسعار",
-    "Value creation": "خلق القيمة",
-    "Social division": "انقسام اجتماعي",
-    "Telecommuting": "عمل عن بعد"
-   }
-  },
-  "ref": {
-   "url": "chapters/chapter-3-lesson.html#business-model-value",
-   "page": 59,
-   "label": "مكونات نموذج الأعمال"
-  }
- },
- {
-  "origin": "gen",
-  "type": "mcq",
-  "question": "The value proposition describes two main elements: target market segment and:",
-  "options": [
-   "Core customer benefits",
-   "Transaction fees",
-   "Supporting resources",
-   "Reverse auctions"
-  ],
-  "answerIndex": 0,
-  "explanation": "✅ عنصرا عرض القيمة: الشريحة المستهدفة والفوائد الأساسية للزباين. ❌ Transaction fees: رسوم المعاملات نموذج إيراد. ❌ Supporting resources: الموارد الداعمة مكون مستقل. ❌ Reverse auctions: المزاد العكسي نموذج جهة عرض.",
-  "ar": {
-   "q": "عرض القيمة يصف عنصرين أساسيين: الشريحة السوقية المستهدفة و:",
-   "o": {
-    "Core customer benefits": "الفوائد الأساسية للزبائن",
-    "Transaction fees": "رسوم المعاملات",
-    "Supporting resources": "الموارد الداعمة",
-    "Reverse auctions": "المزادات العكسية"
-   }
-  },
-  "ref": {
-   "url": "chapters/chapter-3-lesson.html#business-model-value",
-   "page": 60,
-   "label": "عرض القيمة"
-  }
- },
- {
-  "origin": "gen",
-  "type": "mcq",
-  "question": "Amazon selling books, toys and many unrelated product clusters illustrates:",
-  "options": [
-   "Category-specific dominance",
-   "Metamarket",
-   "Storefront only",
-   "E-sourcing"
-  ],
-  "answerIndex": 1,
-  "explanation": "✅ Metamarket: هيمنة عبر فئات كتيرة غير مرتبطة، ومثال الكتاب Amazon. ❌ Category-specific dominance: هيمنة الفئة تركيز على فئة وحدة متل YouTube. ❌ Storefront only: Storefront نموذج بيع جهة طلب عام. ❌ E-sourcing: E-sourcing اختيار مورّدين استراتيجياً.",
-  "ar": {
-   "q": "بيع Amazon كتباً وألعاباً وفئات منتجات كثيرة غير مرتبطة يوضّح:",
-   "o": {
-    "Category-specific dominance": "هيمنة فئة محددة",
-    "Metamarket": "سوقاً شاملاً Metamarket",
-    "Storefront only": "واجهة متجر فقط",
-    "E-sourcing": "تعهيداً إلكترونياً"
-   }
-  },
-  "ref": {
-   "url": "chapters/chapter-3-lesson.html#offerings-resources",
-   "page": 61,
-   "label": "نطاق العروض"
-  }
- },
- {
-  "origin": "gen",
-  "type": "mcq",
-  "question": "Information search, evaluation of alternatives, checkout and order tracking are examples of:",
-  "options": [
-   "Supplier processes",
-   "Customer processes",
-   "Internal processes",
-   "Revenue models"
-  ],
-  "answerIndex": 1,
-  "explanation": "✅ هي عمليات زباين بتمشي الزبون بدورة قرار الشراء. ❌ Supplier processes: عمليات المورّدين بحث واختيار مورّدين ودعمهن. ❌ Internal processes: الداخلية تحديث تقنية ومحتوى وصيانة. ❌ Revenue models: نماذج الإيراد طرق توليد دخل.",
-  "ar": {
-   "q": "بحث المعلومات وتقييم البدائل وإتمام الطلب وتتبّعه أمثلة على:",
-   "o": {
-    "Supplier processes": "عمليات مورّدين",
-    "Customer processes": "عمليات زبائن",
-    "Internal processes": "عمليات داخلية",
-    "Revenue models": "نماذج إيراد"
-   }
-  },
-  "ref": {
-   "url": "chapters/chapter-3-lesson.html#offerings-resources",
-   "page": 61,
-   "label": "عمليات الزبائن"
-  }
- },
- {
-  "origin": "gen",
-  "type": "mcq",
-  "question": "Supplier selection, outsourcing and supplier performance are examples of:",
-  "options": [
-   "Customer processes",
-   "Supplier processes",
-   "Internal processes",
-   "Value creation"
-  ],
-  "answerIndex": 1,
-  "explanation": "✅ هي عمليات مورّدين مرتبطة بالتعهيد وعلاقات المورّدين. ❌ Customer processes: عمليات الزباين دورة شراء الزبون. ❌ Internal processes: الداخلية تقنية ومحتوى وصيانة. ❌ Value creation: خلق القيمة نتائج النموذج.",
-  "ar": {
-   "q": "اختيار المورّدين والتعهيد وأداء المورّدين أمثلة على:",
-   "o": {
-    "Customer processes": "عمليات زبائن",
-    "Supplier processes": "عمليات مورّدين",
-    "Internal processes": "عمليات داخلية",
-    "Value creation": "خلق قيمة"
-   }
-  },
-  "ref": {
-   "url": "chapters/chapter-3-lesson.html#offerings-resources",
-   "page": 62,
-   "label": "عمليات المورّدين"
-  }
- },
- {
-  "origin": "gen",
-  "type": "mcq",
-  "question": "Supporting resources are assessed by uniqueness, strong links to the value proposition, links among resources, and:",
-  "options": [
-   "Providing sustainable advantage",
-   "Price wars",
-   "Lack of trust",
-   "Instant gratification"
-  ],
-  "answerIndex": 0,
-  "explanation": "✅ الميزة المستدامة معيار تقييم رابع للموارد الداعمة. ❌ Price wars: حروب الأسعار قيد. ❌ Lack of trust: نقص الثقة قيد مستهلكين. ❌ Instant gratification: الإشباع الفوري حاجة زباين مقيدة بالشحن.",
-  "ar": {
-   "q": "الموارد الداعمة تُقيّم بالفرادة وقوة روابطها بعرض القيمة والروابط بين الموارد و:",
-   "o": {
-    "Providing sustainable advantage": "تقديم ميزة مستدامة",
-    "Price wars": "حروب أسعار",
-    "Lack of trust": "نقص ثقة",
-    "Instant gratification": "إشباع فوري"
-   }
-  },
-  "ref": {
-   "url": "chapters/chapter-3-lesson.html#offerings-resources",
-   "page": 63,
-   "label": "الموارد الداعمة"
-  }
- },
- {
-  "origin": "gen",
-  "type": "mcq",
-  "question": "Charging a percentage of the transaction sum for facilitating a customer-seller transaction is:",
-  "options": [
-   "Subscription fees",
-   "Transaction fees",
-   "Licensing fees",
-   "Advertising"
-  ],
-  "answerIndex": 1,
-  "explanation": "✅ رسوم المعاملات: رسم أو نسبة مقابل تسهيل معاملة زبون وبائع. ❌ Subscription fees: الاشتراك رسوم مجلات وخدمات. ❌ Licensing fees: الترخيص رسوم محتوى وبرمجيات. ❌ Advertising: الإعلان بيع إعلانات وروابط راعية.",
-  "ar": {
-   "q": "فرض نسبة من مبلغ المعاملة مقابل تسهيل معاملة زبون وبائع هو:",
-   "o": {
-    "Subscription fees": "رسوم اشتراك",
-    "Transaction fees": "رسوم معاملات",
-    "Licensing fees": "رسوم ترخيص",
-    "Advertising": "إعلان"
-   }
-  },
-  "ref": {
-   "url": "chapters/chapter-3-lesson.html#revenue-cost-value",
-   "page": 64,
-   "label": "نماذج الإيراد"
-  }
- },
- {
-  "origin": "gen",
-  "type": "mcq",
-  "question": "Commissions for referring customers to other sites are:",
-  "options": [
-   "Affiliate fees",
-   "Transaction fees",
-   "Subscription fees",
-   "Quality costs"
-  ],
-  "answerIndex": 0,
-  "explanation": "✅ رسوم الانتساب عمولات إحالة زباين لمواقع تانية. ❌ Transaction fees:  ❌ Subscription fees: الاشتراك رسوم خدمة دورية. ❌ Quality costs: كلفة الجودة بند بنموذج الكلفة.",
-  "ar": {
-   "q": "العمولات مقابل إحالة زبائن لمواقع أخرى هي:",
-   "o": {
-    "Affiliate fees": "رسوم انتساب Affiliate",
-    "Transaction fees": "رسوم معاملات",
-    "Subscription fees": "رسوم اشتراك",
-    "Quality costs": "كلف جودة"
-   }
-  },
-  "ref": {
-   "url": "chapters/chapter-3-lesson.html#revenue-cost-value",
-   "page": 64,
-   "label": "نماذج الإيراد"
-  }
- },
- {
-  "origin": "gen",
-  "type": "mcq",
-  "question": "For supply-side e-commerce such as e-procurement, the relevant model is mainly:",
-  "options": [
-   "Revenue model only",
-   "Cost model only",
-   "Advertising model",
-   "Subscription model"
-  ],
-  "answerIndex": 1,
-  "explanation": "✅ جهة العرض ما بتولّد إيراداً من التعهيد، فالفائدة تخفيض كلفة بس. ❌ Revenue model only: الإيراد مو ذا صلة بالتعهيد. ❌ Advertising model: الإعلان نموذج إيراد جهة طلب. ❌ Subscription model: الاشتراك نموذج إيراد.",
-  "ar": {
-   "q": "لتجارة جهة العرض مثل الشراء الإلكتروني، النموذج ذو الصلة أساساً هو:",
-   "o": {
-    "Revenue model only": "نموذج الإيراد فقط",
-    "Cost model only": "نموذج الكلفة فقط",
-    "Advertising model": "نموذج الإعلان",
-    "Subscription model": "نموذج الاشتراك"
-   }
-  },
-  "ref": {
-   "url": "chapters/chapter-3-lesson.html#revenue-cost-value",
-   "page": 64,
-   "label": "نموذج الكلفة"
-  }
- },
- {
-  "origin": "gen",
-  "type": "mcq",
-  "question": "Improved customer satisfaction, faster delivery and global outreach are examples of:",
-  "options": [
-   "Monetary value creation",
-   "Non-monetary value creation",
-   "Consumer limitations",
-   "Supporting resources"
-  ],
-  "answerIndex": 1,
-  "explanation": "✅ هي نتائج غير مالية لخلق القيمة بالكتاب. ❌ Monetary value creation: المالية إيراد وكلفة وأصول. ❌ Consumer limitations: هي نتائج إيجابية مو قيود. ❌ Supporting resources: الموارد مدخلات داعمة مو نتائج.",
-  "ar": {
-   "q": "رضا زبائن أحسن وتسليم أسرع ووصول عالمي أمثلة على:",
-   "o": {
-    "Monetary value creation": "خلق قيمة مالي",
-    "Non-monetary value creation": "خلق قيمة غير مالي",
-    "Consumer limitations": "قيود مستهلكين",
-    "Supporting resources": "موارد داعمة"
-   }
-  },
-  "ref": {
-   "url": "chapters/chapter-3-lesson.html#revenue-cost-value",
-   "page": 65,
-   "label": "خلق القيمة"
-  }
- },
- {
-  "origin": "gen",
-  "type": "mcq",
-  "question": "Debeḥ opens her own electronic marketplace to sell olive oil and soap. This demand-side model is:",
-  "options": [
-   "Reverse Auction",
-   "Storefront",
-   "E-sourcing",
-   "Exchange"
-  ],
-  "answerIndex": 1,
-  "explanation": "✅ Storefront: بائعة بتفتح سوقها الإلكتروني تبيع لزباينها. ❌ Reverse Auction: المزاد العكسي شراء بقيادة مشتري. ❌ E-sourcing: E-sourcing اختيار مورّدين. ❌ Exchange: Exchange سوق بيلتقي فيه طرفان أنشأتو شركة.",
-  "ar": {
-   "q": "ديبة تفتح سوقها الإلكتروني الخاص لبيع زيت الزيتون والصابون. نموذج جهة الطلب هذا هو:",
-   "o": {
-    "Reverse Auction": "مزاد عكسي",
-    "Storefront": "واجهة متجر Storefront",
-    "E-sourcing": "تعهيد إلكتروني",
-    "Exchange": "منصة تبادل"
-   }
-  },
-  "ref": {
-   "url": "chapters/chapter-3-lesson.html#classification-demand-supply",
-   "page": 65,
-   "label": "واجهة المتجر"
-  }
- },
- {
-  "origin": "gen",
-  "type": "mcq",
-  "question": "A buyer invites suppliers to bid on an announced request for quotation (RFQ). This is:",
-  "options": [
-   "Forward Auction",
-   "Storefront",
-   "Reverse Auction",
-   "Infomediary"
+   "Consumers",
+   "Society",
+   "Organizations",
+   "Drivers of e-commerce"
   ],
   "answerIndex": 2,
-  "explanation": "✅ Reverse Auction: مشتري بيدعو مورّدين يزايدوا على RFQ. ❌ Forward Auction: Forward Auction بقيادة بائع. ❌ Storefront: Storefront بيع من واجهة متجر. ❌ Infomediary: Infomediary معلومات مجمعة وانتساب.",
-  "ar": {
-   "q": "مشترٍ يدعو مورّدين للمزايدة على طلب عرض أسعار معلن RFQ. هذا:",
-   "o": {
-    "Forward Auction": "مزاد أمامي",
-    "Storefront": "واجهة متجر",
-    "Reverse Auction": "مزاد عكسي",
-    "Infomediary": "وسيط معلومات"
-   }
-  },
-  "ref": {
-   "url": "chapters/chapter-3-lesson.html#classification-demand-supply",
-   "page": 66,
-   "label": "المزاد العكسي"
-  }
- },
- {
-  "origin": "gen",
-  "type": "mcq",
-  "question": "Locating and selecting appropriate suppliers and negotiating contracts online is:",
-  "options": [
-   "E-sourcing",
-   "Forward Auction",
-   "Web Portal",
-   "E-payment"
-  ],
-  "answerIndex": 0,
-  "explanation": "✅ E-sourcing: تعهيد استراتيجي أونلاين واختيار مورّدين وتفاوض عقود. ❌ Forward Auction:  ❌ Web Portal: البوابة نقطة بداية لموارد. ❌ E-payment: الدفع الإلكتروني معاملات مصاري.",
-  "ar": {
-   "q": "إيجاد واختيار مورّدين مناسبين والتفاوض على عقود معهم أونلاين هو:",
-   "o": {
-    "E-sourcing": "تعهيد إلكتروني E-sourcing",
-    "Forward Auction": "مزاد أمامي",
-    "Web Portal": "بوابة ويب",
-    "E-payment": "دفع إلكتروني"
-   }
-  },
-  "ref": {
-   "url": "chapters/chapter-3-lesson.html#classification-demand-supply",
-   "page": 66,
-   "label": "التعهيد الإلكتروني"
-  }
- },
- {
-  "origin": "gen",
-  "type": "mcq",
-  "question": "Suppliers and retailers collaborating in planning and demand forecasting to optimize material flow is:",
-  "options": [
-   "Collaborative Design",
-   "CPFR",
-   "Reverse Auction",
-   "Storefront"
-  ],
-  "answerIndex": 1,
-  "explanation": "✅ CPFR: تخطيط تعاوني وتوقع طلب وتجديد لتحسين تدفق المواد. ❌ Collaborative Design: التصميم التعاوني مشاركة رسوم وبيانات منتج. ❌ Reverse Auction: المزاد العكسي مزايدة مورّدين على RFQ. ❌ Storefront: Storefront بيع من متجر إلكتروني.",
-  "ar": {
-   "q": "تعاون مورّدين وتجار تجزئة بالتخطيط وتوقع الطلب لتحسين تدفق المواد هو:",
-   "o": {
-    "Collaborative Design": "تصميم تعاوني",
-    "CPFR": "CPFR",
-    "Reverse Auction": "مزاد عكسي",
-    "Storefront": "واجهة متجر"
-   }
-  },
-  "ref": {
-   "url": "chapters/chapter-3-lesson.html#collaborative-eservice-trends",
-   "page": 67,
-   "label": "التخطيط التعاوني"
-  }
- },
- {
-  "origin": "gen",
-  "type": "mcq",
-  "question": "Which e-service model allows payments and money transactions using any e-commerce business model?",
-  "options": [
-   "E-logistics",
-   "Web Portal",
-   "E-payment",
-   "ISP/Web Hosting"
-  ],
-  "answerIndex": 2,
-  "explanation": "✅ E-payment: مدفوعات ومعاملات مصاري بأي نموذج. ❌ E-logistics: E-logistics نقل ولوجستيات. ❌ Web Portal: البوابة نقطة بداية لموارد. ❌ ISP/Web Hosting: الاستضافة تخزين محتوى ووصول إنترنت.",
-  "ar": {
-   "q": "أي نموذج خدمة إلكترونية يسمح بمدفوعات ومعاملات مصاري بأي نموذج تجارة إلكترونية؟",
-   "o": {
-    "E-logistics": "لوجستيات إلكترونية",
-    "Web Portal": "بوابة ويب",
-    "E-payment": "دفع إلكتروني",
-    "ISP/Web Hosting": "مزود إنترنت واستضافة"
-   }
-  },
-  "ref": {
-   "url": "chapters/chapter-3-lesson.html#collaborative-eservice-trends",
-   "page": 67,
-   "label": "الدفع الإلكتروني"
-  }
- },
- {
-  "origin": "gen",
-  "type": "mcq",
-  "question": "According to the trends section, which transactions dominate the e-commerce landscape while B2C is on the rise?",
-  "options": [
-   "C2C",
-   "B2B",
-   "G2C",
-   "B2E"
-  ],
-  "answerIndex": 1,
-  "explanation": "✅ B2B بتسيطر بالأرقام المطلقة وB2C عم تصعد وأسرع تبنّياً بقطاعات استهلاكية. ❌ C2C: C2C مو المسيطرة بالكتاب. ❌ G2C: G2C حكومة لمواطنين. ❌ B2E: B2E شركة لموظفينها.",
-  "ar": {
-   "q": "حسب قسم الاتجاهات، أي معاملات تسيطر على مشهد التجارة الإلكترونية بينما B2C تصعد؟",
-   "o": {
-    "C2C": "C2C",
-    "B2B": "B2B",
-    "G2C": "G2C",
-    "B2E": "B2E"
-   }
-  },
-  "ref": {
-   "url": "chapters/chapter-3-lesson.html#collaborative-eservice-trends",
-   "page": 68,
-   "label": "الاتجاهات"
-  }
- },
- {
-  "origin": "gen",
-  "type": "mcq",
-  "question": "A rise in alternative payment methods is accompanying the rise in:",
-  "options": [
-   "Brick-and-mortar only",
-   "Mobile e-commerce",
-   "Paper catalogs",
-   "EDI over VAN"
-  ],
-  "answerIndex": 1,
-  "explanation": "✅ الكتاب بيربط صعود الدفع البديل بصعود تجارة الموبايل. ❌ Brick-and-mortar only: الفيزيائي البحت اتجاه معاكس. ❌ Paper catalogs: الكتالوجات الورقية تقليدية. ❌ EDI over VAN: EDI عبر VAN مرحلة قديمة غالية.",
-  "ar": {
-   "q": "صعود طرق الدفع البديلة يرافق صعود:",
-   "o": {
-    "Brick-and-mortar only": "الفيزيائي البحت فقط",
-    "Mobile e-commerce": "تجارة الموبايل",
-    "Paper catalogs": "الكتالوجات الورقية",
-    "EDI over VAN": "EDI عبر VAN"
-   }
-  },
-  "ref": {
-   "url": "chapters/chapter-3-lesson.html#collaborative-eservice-trends",
-   "page": 68,
-   "label": "الاتجاهات"
-  }
- },
- {
-  "origin": "gen",
-  "type": "mcq",
-  "question": "High delivery and return costs particularly affect:",
-  "options": [
-   "Large firms only",
-   "SMEs",
-   "Governments only",
-   "Consumers with no Internet"
-  ],
-  "answerIndex": 1,
-  "explanation": "✅ كلف التسليم والإرجاع العالية بتأثر خصوصاً بالشركات الصغيرة والمتوسطة. ❌ Large firms only: الكبار بتأثروا أكتر بملاءمة المنتج والوسم. ❌ Governments only: الحكومات مو محور هالنقطة. ❌ Consumers with no Internet: غياب الإنترنت قيد وصول مختلف.",
-  "ar": {
-   "q": "كلف التسليم والإرجاع العالية تؤثر خصوصاً بـ:",
-   "o": {
-    "Large firms only": "الشركات الكبيرة فقط",
-    "SMEs": "الشركات الصغيرة والمتوسطة SMEs",
-    "Governments only": "الحكومات فقط",
-    "Consumers with no Internet": "مستهلكين بلا إنترنت"
-   }
-  },
-  "ref": {
-   "url": "chapters/chapter-3-lesson.html#collaborative-eservice-trends",
-   "page": 69,
-   "label": "اتجاهات الشركات"
-  }
- },
- {
-  "origin": "gen",
-  "type": "mcq",
-  "question": "Convenience, price and availability explain why many individuals participate in e-commerce, according to:",
-  "options": [
-   "The consumer perspective trends",
-   "The limitations to society",
-   "The revenue models",
-   "The EDI phase"
-  ],
-  "answerIndex": 0,
-  "explanation": "✅ هي أسباب مشاركة المستهلكين بقسم اتجاهات المستهلك. ❌ The limitations to society: قيود المجتمع عوائق مو أسباب مشاركة. ❌ The revenue models: نماذج الإيراد طرق دخل شركات. ❌ The EDI phase: EDI مرحلة تاريخية.",
-  "ar": {
-   "q": "الراحة والسعر والتوفر تفسّر مشاركة أفراد كثيرين بالتجارة الإلكترونية، حسب:",
-   "o": {
-    "The consumer perspective trends": "اتجاهات منظور المستهلك",
-    "The limitations to society": "قيود المجتمع",
-    "The revenue models": "نماذج الإيراد",
-    "The EDI phase": "مرحلة EDI"
-   }
-  },
-  "ref": {
-   "url": "chapters/chapter-3-lesson.html#collaborative-eservice-trends",
-   "page": 70,
-   "label": "اتجاهات المستهلك"
-  }
- },
- {
-  "origin": "gen",
-  "type": "tf",
-  "question": "Small e-commerce firms are significantly more likely than large firms to participate in web sales.",
-  "answer": true,
-  "explanation": "✅ صح: هيك بيقول قسم اتجاهات الشركات رغم مشاركة الكبار الأوسع عموماً. ❌ False: الكبار بيشاركوا أكتر عموماً، بس الصغار أميل لمبيعات الويب تحديداً.",
-  "ar": {
-   "q": "شركات التجارة الإلكترونية الصغيرة أكثر ميلاً بشكل ملحوظ من الكبيرة للمشاركة بمبيعات الويب."
-  },
-  "ref": {
-   "url": "chapters/chapter-3-lesson.html#collaborative-eservice-trends",
-   "page": 69,
-   "label": "اتجاهات الشركات"
-  }
- },
- {
-  "origin": "gen",
-  "type": "mcq",
-  "question": "Debeḥ earns commissions by referring her customers to a partner's site. This revenue model is:",
-  "options": [
-   "Subscription fees",
-   "Affiliate fees",
-   "Licensing fees",
-   "Transaction fees"
-  ],
-  "answerIndex": 1,
-  "explanation": "✅ رسوم انتساب: عمولات إحالة زباين لمواقع تانية. ❌ Subscription fees: الاشتراك رسوم خدمة دورية. ❌ Licensing fees: الترخيص رسوم محتوى وبرمجيات. ❌ Transaction fees: رسوم المعاملات نسبة من معاملة ميسّرة.",
-  "ar": {
-   "q": "ديبة تكسب عمولات بإحالة زبائنها لموقع شريك. نموذج الإيراد هذا هو:",
-   "o": {
-    "Subscription fees": "رسوم اشتراك",
-    "Affiliate fees": "رسوم انتساب Affiliate",
-    "Licensing fees": "رسوم ترخيص",
-    "Transaction fees": "رسوم معاملات"
-   }
-  },
-  "ref": {
-   "url": "chapters/chapter-3-lesson.html#revenue-cost-value",
-   "page": 64,
-   "label": "نماذج الإيراد"
-  }
- },
- {
-  "origin": "gen",
-  "type": "mcq",
-  "question": "Which limitation belongs to organizations?",
-  "options": [
-   "No personal contact",
-   "Pressure for innovation and easily copied business models",
-   "Social division",
-   "Cost of Internet access"
-  ],
-  "answerIndex": 1,
-  "explanation": "✅ ضغط الابتكار وسهولة نسخ النماذج قيد شركات. ❌ No personal contact: غياب الاتصال الشخصي قيد مستهلكين. ❌ Social division: الانقسام الاجتماعي قيد مجتمع. ❌ Cost of Internet access: كلفة الإنترنت قيد مستهلكين.",
-  "ar": {
-   "q": "أي قيد يخص الشركات؟",
-   "o": {
-    "No personal contact": "غياب الاتصال الشخصي",
-    "Pressure for innovation and easily copied business models": "ضغط الابتكار وسهولة نسخ نماذج الأعمال",
-    "Social division": "الانقسام الاجتماعي",
-    "Cost of Internet access": "كلفة الوصول للإنترنت"
-   }
-  },
+  "explanation": "✅ Organizations: قيودها: أمن وموثوقية ومعايير غير كافية، ضغط ابتكار ونماذج تُقلَّد، حروب أسعار، توافق تقنية قديمة وجديدة مكلف ومربك — وهاد هو اللي بيطابق الكلمة المفتاحية بالسؤال. ❌ Consumers: قيودهم: التزام مالي بالتجهيزات، معرفة تقنية أساسية، كلفة إنترنت وتجهيزات وتحديث، أمن وخصوصية بيانات، لا تواصل شخصي ولا لمس ولا ثقة، فما بيطابق الكلمة المفتاحية هون. ❌ Society: قيودها: انهيار التفاعل البشري، انقسام اجتماعي، موارد مهدرة، تصنيع JIT يضر بزمن الأزمات، صعوبة ضبط الإنترنت، فما بيطابق الكلمة المفتاحية هون. ❌ Drivers of e-commerce: عوامل تدفع التجارة الإلكترونية، لا قيود على طرف، فما بيطابق الكلمة المفتاحية هون.",
   "ref": {
    "url": "chapters/chapter-3-lesson.html#limitations",
    "page": 56,
    "label": "قيود الشركات"
-  }
+  },
+  "ar": {
+   "q": "لا تستطيع أنظمة الأعمال القديمة التواصل مع بنى الويب، فتدير الشركة نظامين مستقلين تقريباً لا يمكن مشاركة بياناتهما. مشكلة التوافق هذه قيد على:",
+   "o": {
+    "Consumers": "المستهلكون",
+    "Society": "المجتمع",
+    "Organizations": "المنظمات",
+    "Drivers of e-commerce": "محركات التجارة الإلكترونية"
+   }
+  },
+  "familyId": "ch3-family-2",
+  "familyTitle": "قيود التجارة: توافق ومعرفة ومهارات اجتماعية",
+  "familyIntro": [
+   "هالمجموعة بتربط القيود بأصحابها: أنظمة قديمة ما بتتوافق مع الويب عند المنظمات، وكلفة تجهيز ومعرفة تقنية عند المستهلكين، وتآكل المهارات الشخصية والاجتماعية عند المجتمع.",
+   "هدفها تميّز قيد التوافق التقني داخل الشركة عن قيد المعرفة والكلفة عند المستخدم."
+  ],
+  "familyOrder": 2,
+  "familySize": 3,
+  "familyIndex": 1
+ },
+ {
+  "origin": "gen",
+  "type": "mcq",
+  "family": "قيود المنظمات والمستهلكين والمجتمع",
+  "question": "A basic technical knowledge of computing equipment and of navigating the Internet and the World Wide Web is required, on top of the initial capital cost of equipment. This is a limitation to:",
+  "options": [
+   "Organizations",
+   "Consumers",
+   "Society",
+   "Drivers of e-commerce"
+  ],
+  "answerIndex": 1,
+  "explanation": "✅ Consumers: قيودهم: التزام مالي بالتجهيزات، معرفة تقنية أساسية، كلفة إنترنت وتجهيزات وتحديث، أمن وخصوصية بيانات، لا تواصل شخصي ولا لمس ولا ثقة — وهاد هو اللي بيطابق الكلمة المفتاحية بالسؤال. ❌ Organizations: قيودها: أمن وموثوقية ومعايير غير كافية، ضغط ابتكار ونماذج تُقلَّد، حروب أسعار، توافق تقنية قديمة وجديدة مكلف ومربك، فما بيطابق الكلمة المفتاحية هون. ❌ Society: قيودها: انهيار التفاعل البشري، انقسام اجتماعي، موارد مهدرة، تصنيع JIT يضر بزمن الأزمات، صعوبة ضبط الإنترنت، فما بيطابق الكلمة المفتاحية هون. ❌ Drivers of e-commerce: عوامل تدفع التجارة الإلكترونية، لا قيود على طرف، فما بيطابق الكلمة المفتاحية هون.",
+  "ref": {
+   "url": "chapters/chapter-3-lesson.html#limitations",
+   "page": 57,
+   "label": "قيود المستهلكين"
+  },
+  "ar": {
+   "q": "تلزم معرفة تقنية أساسية بالتجهيزات الحاسوبية وبتصفح الإنترنت والويب، فوق كلفة التجهيزات الرأسمالية الأولية. هذا قيد على:",
+   "o": {
+    "Organizations": "المنظمات",
+    "Consumers": "المستهلكون",
+    "Society": "المجتمع",
+    "Drivers of e-commerce": "محركات التجارة الإلكترونية"
+   }
+  },
+  "familyId": "ch3-family-2",
+  "familyTitle": "قيود التجارة: توافق ومعرفة ومهارات اجتماعية",
+  "familyIntro": [
+   "هالمجموعة بتربط القيود بأصحابها: أنظمة قديمة ما بتتوافق مع الويب عند المنظمات، وكلفة تجهيز ومعرفة تقنية عند المستهلكين، وتآكل المهارات الشخصية والاجتماعية عند المجتمع.",
+   "هدفها تميّز قيد التوافق التقني داخل الشركة عن قيد المعرفة والكلفة عند المستخدم."
+  ],
+  "familyOrder": 2,
+  "familySize": 3,
+  "familyIndex": 2
+ },
+ {
+  "origin": "gen",
+  "type": "mcq",
+  "family": "قيود المنظمات والمستهلكين والمجتمع",
+  "question": "As people interact electronically, personal and social skills may erode until they are more comfortable with a screen than face to face. This breakdown is a limitation to:",
+  "options": [
+   "Organizations",
+   "Consumers",
+   "Drivers of e-commerce",
+   "Society"
+  ],
+  "answerIndex": 3,
+  "explanation": "✅ Society: قيودها: انهيار التفاعل البشري، انقسام اجتماعي، موارد مهدرة، تصنيع JIT يضر بزمن الأزمات، صعوبة ضبط الإنترنت — وهاد هو اللي بيطابق الكلمة المفتاحية بالسؤال. ❌ Organizations: قيودها: أمن وموثوقية ومعايير غير كافية، ضغط ابتكار ونماذج تُقلَّد، حروب أسعار، توافق تقنية قديمة وجديدة مكلف ومربك، فما بيطابق الكلمة المفتاحية هون. ❌ Consumers: قيودهم: التزام مالي بالتجهيزات، معرفة تقنية أساسية، كلفة إنترنت وتجهيزات وتحديث، أمن وخصوصية بيانات، لا تواصل شخصي ولا لمس ولا ثقة، فما بيطابق الكلمة المفتاحية هون. ❌ Drivers of e-commerce: عوامل تدفع التجارة الإلكترونية، لا قيود على طرف، فما بيطابق الكلمة المفتاحية هون.",
+  "ref": {
+   "url": "chapters/chapter-3-lesson.html#limitations",
+   "page": 58,
+   "label": "قيود المجتمع"
+  },
+  "ar": {
+   "q": "مع تفاعل الناس إلكترونياً، قد تتآكل المهارات الشخصية والاجتماعية حتى يرتاحوا للشاشة أكثر من اللقاء وجهاً لوجه. هذا الانهيار قيد على:",
+   "o": {
+    "Organizations": "المنظمات",
+    "Consumers": "المستهلكون",
+    "Drivers of e-commerce": "محركات التجارة الإلكترونية",
+    "Society": "المجتمع"
+   }
+  },
+  "familyId": "ch3-family-2",
+  "familyTitle": "قيود التجارة: توافق ومعرفة ومهارات اجتماعية",
+  "familyIntro": [
+   "هالمجموعة بتربط القيود بأصحابها: أنظمة قديمة ما بتتوافق مع الويب عند المنظمات، وكلفة تجهيز ومعرفة تقنية عند المستهلكين، وتآكل المهارات الشخصية والاجتماعية عند المجتمع.",
+   "هدفها تميّز قيد التوافق التقني داخل الشركة عن قيد المعرفة والكلفة عند المستخدم."
+  ],
+  "familyOrder": 2,
+  "familySize": 3,
+  "familyIndex": 3
+ },
+ {
+  "origin": "gen",
+  "type": "mcq",
+  "family": "مكونات نموذج الأعمال وعرض القيمة",
+  "question": "Which component asks: how does the company generate revenue and reduce costs through its e-commerce model?",
+  "options": [
+   "Revenue and cost models",
+   "Value proposition",
+   "Supporting resources",
+   "Value creation"
+  ],
+  "answerIndex": 0,
+  "explanation": "✅ Revenue and cost models: كيف تولّد الشركة إيراداً وتخفّض الكلفة عبر نموذجها الإلكتروني — وهاد هو اللي بيطابق الكلمة المفتاحية بالسؤال. ❌ Value proposition: من الزبائن المستهدفون وما فوائدهم؛ طريقة تحقيق ميزة تنافسية، بعنصرين: شريحة سوق مستهدفة وفوائد أساسية للزبون، فما بيطابق الكلمة المفتاحية هون. ❌ Supporting resources: ما الموارد اللازمة لدعم عرض القيمة والمنتجات/الخدمات والعمليات، فما بيطابق الكلمة المفتاحية هون. ❌ Value creation: ما القيمة النقدية وغير النقدية، أي النتائج، التي يخلقها النموذج، فما بيطابق الكلمة المفتاحية هون.",
+  "ref": {
+   "url": "chapters/chapter-3-lesson.html#revenue-cost-value",
+   "page": 59,
+   "label": "مكونات نموذج الأعمال"
+  },
+  "ar": {
+   "q": "أيُّ مكوّن يسأل: كيف تولّد الشركة إيراداً وتخفّض الكلفة عبر نموذجها للتجارة الإلكترونية؟",
+   "o": {
+    "Revenue and cost models": "نماذج الإيراد والكلفة",
+    "Value proposition": "عرض القيمة",
+    "Supporting resources": "الموارد الداعمة",
+    "Value creation": "خلق القيمة"
+   }
+  },
+  "familyId": "ch3-family-3",
+  "familyTitle": "نموذج الأعمال وعرض القيمة: شو منقدّم ولمين؟",
+  "familyIntro": [
+   "هالمجموعة بتفرّق بين مكوّنات نموذج الأعمال، وخصوصاً نماذج الإيراد والكلفة، وعرض القيمة اللي بيحدد الزبائن المستهدفين والفوائد الأساسية إلهم.",
+   "هدفها تحسم السؤال: عم يسأل «كيف منربح ومنخفّض الكلفة؟» أم «لمين منقدّم وشو بيكسب؟»"
+  ],
+  "familyOrder": 3,
+  "familySize": 4,
+  "familyIndex": 1
+ },
+ {
+  "origin": "gen",
+  "type": "mcq",
+  "family": "مكونات نموذج الأعمال وعرض القيمة",
+  "question": "Which component asks instead: who are the target customers and what are their benefits, as the way to attain competitive advantage?",
+  "options": [
+   "Value-added e-commerce offerings",
+   "Revenue and cost models",
+   "Value proposition",
+   "Value creation"
+  ],
+  "answerIndex": 2,
+  "explanation": "✅ Value proposition: من الزبائن المستهدفون وما فوائدهم؛ طريقة تحقيق ميزة تنافسية، بعنصرين: شريحة سوق مستهدفة وفوائد أساسية للزبون — وهاد هو اللي بيطابق الكلمة المفتاحية بالسؤال. ❌ Value-added e-commerce offerings: ما العروض والأنشطة والعمليات ذات القيمة المضافة اللازمة لتحقيق عرض القيمة، فما بيطابق الكلمة المفتاحية هون. ❌ Revenue and cost models: كيف تولّد الشركة إيراداً وتخفّض الكلفة عبر نموذجها الإلكتروني، فما بيطابق الكلمة المفتاحية هون. ❌ Value creation: ما القيمة النقدية وغير النقدية، أي النتائج، التي يخلقها النموذج، فما بيطابق الكلمة المفتاحية هون.",
+  "ref": {
+   "url": "chapters/chapter-3-lesson.html#business-model-value",
+   "page": 60,
+   "label": "عرض القيمة"
+  },
+  "ar": {
+   "q": "أيُّ مكوّن يسأل بالمقابل: من الزبائن المستهدفون وما فوائدهم، بوصفه طريقة تحقيق ميزة تنافسية؟",
+   "o": {
+    "Value-added e-commerce offerings": "عروض إلكترونية ذات قيمة مضافة",
+    "Revenue and cost models": "نماذج الإيراد والكلفة",
+    "Value proposition": "عرض القيمة",
+    "Value creation": "خلق القيمة"
+   }
+  },
+  "familyId": "ch3-family-3",
+  "familyTitle": "نموذج الأعمال وعرض القيمة: شو منقدّم ولمين؟",
+  "familyIntro": [
+   "هالمجموعة بتفرّق بين مكوّنات نموذج الأعمال، وخصوصاً نماذج الإيراد والكلفة، وعرض القيمة اللي بيحدد الزبائن المستهدفين والفوائد الأساسية إلهم.",
+   "هدفها تحسم السؤال: عم يسأل «كيف منربح ومنخفّض الكلفة؟» أم «لمين منقدّم وشو بيكسب؟»"
+  ],
+  "familyOrder": 3,
+  "familySize": 4,
+  "familyIndex": 2
+ },
+ {
+  "origin": "gen",
+  "type": "mcq",
+  "family": "مكونات نموذج الأعمال وعرض القيمة",
+  "question": "Market size, unmet consumer demands, and insufficient competition in the target market are variables of which element of the value proposition?",
+  "options": [
+   "Core customer benefits",
+   "Supporting resources",
+   "Value creation",
+   "Target market segment"
+  ],
+  "answerIndex": 3,
+  "explanation": "✅ Target market segment: حجم السوق والطلب غير الملبّى وقلة المنافسة متغيرات شريحة السوق المستهدفة — وهاد هو اللي بيطابق الكلمة المفتاحية بالسؤال. ❌ Core customer benefits: الفوائد الأساسية: أرخص، جودة أفضل، وصول أسهل، خيارات أكثر، تخصيص، إزالة وسطاء، فما بيطابق الكلمة المفتاحية هون. ❌ Supporting resources: موارد كالتقنية والعلامة والجودة وشبكات التوزيع والمورّدين، فما بيطابق الكلمة المفتاحية هون. ❌ Value creation: نتائج نقدية وغير نقدية للنموذج، فما بيطابق الكلمة المفتاحية هون.",
+  "ref": {
+   "url": "chapters/chapter-3-lesson.html#business-model-value",
+   "page": 60,
+   "label": "شريحة السوق المستهدفة"
+  },
+  "ar": {
+   "q": "حجم السوق، وطلبات المستهلكين غير الملبّاة، وقلة المنافسة في السوق المستهدفة، متغيرات أيِّ عنصر من عرض القيمة؟",
+   "o": {
+    "Core customer benefits": "الفوائد الأساسية للزبون",
+    "Supporting resources": "الموارد الداعمة",
+    "Value creation": "خلق القيمة",
+    "Target market segment": "شريحة السوق المستهدفة"
+   }
+  },
+  "familyId": "ch3-family-3",
+  "familyTitle": "نموذج الأعمال وعرض القيمة: شو منقدّم ولمين؟",
+  "familyIntro": [
+   "هالمجموعة بتفرّق بين مكوّنات نموذج الأعمال، وخصوصاً نماذج الإيراد والكلفة، وعرض القيمة اللي بيحدد الزبائن المستهدفين والفوائد الأساسية إلهم.",
+   "هدفها تحسم السؤال: عم يسأل «كيف منربح ومنخفّض الكلفة؟» أم «لمين منقدّم وشو بيكسب؟»"
+  ],
+  "familyOrder": 3,
+  "familySize": 4,
+  "familyIndex": 3
+ },
+ {
+  "origin": "gen",
+  "type": "mcq",
+  "family": "مكونات نموذج الأعمال وعرض القيمة",
+  "question": "Less expensive products, ability to choose the best quality, more choices, customization and removal of intermediaries are which element of the value proposition?",
+  "options": [
+   "Target market segment",
+   "Core customer benefits",
+   "Supporting resources",
+   "Value creation"
+  ],
+  "answerIndex": 1,
+  "explanation": "✅ Core customer benefits: أرخص وجودة أفضل وخيارات أكثر وتخصيص وإزالة وسطاء فوائد أساسية للزبون — وهاد هو اللي بيطابق الكلمة المفتاحية بالسؤال. ❌ Target market segment: متغيراتها حجم السوق والطلب غير الملبّى وقلة المنافسة، فما بيطابق الكلمة المفتاحية هون. ❌ Supporting resources: موارد داعمة كالتقنية والعلامة وشبكات التوزيع، فما بيطابق الكلمة المفتاحية هون. ❌ Value creation: نتائج النموذج النقدية وغير النقدية، فما بيطابق الكلمة المفتاحية هون.",
+  "ref": {
+   "url": "chapters/chapter-3-lesson.html#business-model-value",
+   "page": 60,
+   "label": "الفوائد الأساسية للزبون"
+  },
+  "ar": {
+   "q": "منتجات أقل كلفة، وإمكان اختيار أفضل جودة، وخيارات أكثر، وتخصيص، وإزالة الوسطاء، هي أيُّ عنصر من عرض القيمة؟",
+   "o": {
+    "Target market segment": "شريحة السوق المستهدفة",
+    "Core customer benefits": "الفوائد الأساسية للزبون",
+    "Supporting resources": "الموارد الداعمة",
+    "Value creation": "خلق القيمة"
+   }
+  },
+  "familyId": "ch3-family-3",
+  "familyTitle": "نموذج الأعمال وعرض القيمة: شو منقدّم ولمين؟",
+  "familyIntro": [
+   "هالمجموعة بتفرّق بين مكوّنات نموذج الأعمال، وخصوصاً نماذج الإيراد والكلفة، وعرض القيمة اللي بيحدد الزبائن المستهدفين والفوائد الأساسية إلهم.",
+   "هدفها تحسم السؤال: عم يسأل «كيف منربح ومنخفّض الكلفة؟» أم «لمين منقدّم وشو بيكسب؟»"
+  ],
+  "familyOrder": 3,
+  "familySize": 4,
+  "familyIndex": 4
+ },
+ {
+  "origin": "gen",
+  "type": "mcq",
+  "family": "نطاق العروض والعمليات والموارد الداعمة",
+  "question": "A company focuses exclusively on one product category, like YouTube specializing in uploading, streaming and downloading movies. Its scope of offerings is:",
+  "options": [
+   "Category-specific dominance",
+   "Cross-category dominance",
+   "Metamarket",
+   "Storefront"
+  ],
+  "answerIndex": 0,
+  "explanation": "✅ Category-specific dominance: تركيز حصري على فئة منتج واحدة، كـYouTube لبث الأفلام وتنزيلها — وهاد هو اللي بيطابق الكلمة المفتاحية بالسؤال. ❌ Cross-category dominance: توسّع من فئة واحدة إلى فئات إضافية مرتبطة، كـHP يبيع حواسيب وفئات إلكترونية مرتبطة، فما بيطابق الكلمة المفتاحية هون. ❌ Metamarket: هيمنة عبر فئات مع عناقيد كثيرة غير مرتبطة، كـAmazon يبيع كتباً وأقراصاً وألعاباً، فما بيطابق الكلمة المفتاحية هون. ❌ Storefront: نموذج جهة طلب: بائع يفتح سوقاً إلكترونياً، لا نطاق عروض، فما بيطابق الكلمة المفتاحية هون.",
+  "ref": {
+   "url": "chapters/chapter-3-lesson.html#offerings-resources",
+   "page": 61,
+   "label": "نطاق العروض"
+  },
+  "ar": {
+   "q": "تركز شركة حصرياً على فئة منتج واحدة، مثل YouTube المتخصص برفع الأفلام وبثها وتنزيلها. نطاق عروضها هو:",
+   "o": {
+    "Category-specific dominance": "هيمنة على فئة محددة",
+    "Cross-category dominance": "هيمنة عبر فئات",
+    "Metamarket": "سوق شامل متعدد الفئات",
+    "Storefront": "واجهة متجر"
+   }
+  },
+  "familyId": "ch3-family-4",
+  "familyTitle": "نطاق العروض والعمليات والموارد الداعمة",
+  "familyIntro": [
+   "هالمجموعة بتقيس اتساع عروض الشركة من التخصص بفئة وحدة لهيمنة عبر فئات وسوق شامل لعناقيد غير مترابطة، وبتفرّق عمليات المورّدين عن الموارد الداعمة.",
+   "هدفها تربط النطاق بعدد الفئات وترابطها، وتقيّم الموارد الداعمة بفرادتّها وصلتها بعرض القيمة."
+  ],
+  "familyOrder": 4,
+  "familySize": 4,
+  "familyIndex": 1
+ },
+ {
+  "origin": "gen",
+  "type": "mcq",
+  "family": "نطاق العروض والعمليات والموارد الداعمة",
+  "question": "Amazon sells books, CDs, toys and other clusters not always related to each other. Adding 'many unrelated clusters' to cross-category dominance makes it a:",
+  "options": [
+   "Cross-category dominance",
+   "Metamarket",
+   "Category-specific dominance",
+   "Infomediary/Affiliate"
+  ],
+  "answerIndex": 1,
+  "explanation": "✅ Metamarket: هيمنة عبر فئات مع عناقيد كثيرة غير مرتبطة، كـAmazon يبيع كتباً وأقراصاً وألعاباً — وهاد هو اللي بيطابق الكلمة المفتاحية بالسؤال. ❌ Cross-category dominance: توسّع من فئة واحدة إلى فئات إضافية مرتبطة، كـHP يبيع حواسيب وفئات إلكترونية مرتبطة، فما بيطابق الكلمة المفتاحية هون. ❌ Category-specific dominance: تركيز حصري على فئة منتج واحدة، كـYouTube لبث الأفلام وتنزيلها، فما بيطابق الكلمة المفتاحية هون. ❌ Infomediary/Affiliate: نموذج جهة طلب يبيع معلومات مجمّعة، لا نطاق عروض، فما بيطابق الكلمة المفتاحية هون.",
+  "ref": {
+   "url": "chapters/chapter-3-lesson.html#offerings-resources",
+   "page": 61,
+   "label": "نطاق العروض"
+  },
+  "ar": {
+   "q": "تبيع Amazon كتباً وأقراصاً وألعاباً وعناقيد أخرى لا ترتبط دائماً بعضها ببعض. إضافة «عناقيد كثيرة غير مرتبطة» إلى الهيمنة عبر الفئات تجعلها:",
+   "o": {
+    "Cross-category dominance": "هيمنة عبر فئات",
+    "Metamarket": "سوق شامل متعدد الفئات",
+    "Category-specific dominance": "هيمنة على فئة محددة",
+    "Infomediary/Affiliate": "وسيط معلومات/شريك"
+   }
+  },
+  "familyId": "ch3-family-4",
+  "familyTitle": "نطاق العروض والعمليات والموارد الداعمة",
+  "familyIntro": [
+   "هالمجموعة بتقيس اتساع عروض الشركة من التخصص بفئة وحدة لهيمنة عبر فئات وسوق شامل لعناقيد غير مترابطة، وبتفرّق عمليات المورّدين عن الموارد الداعمة.",
+   "هدفها تربط النطاق بعدد الفئات وترابطها، وتقيّم الموارد الداعمة بفرادتّها وصلتها بعرض القيمة."
+  ],
+  "familyOrder": 4,
+  "familySize": 4,
+  "familyIndex": 2
+ },
+ {
+  "origin": "gen",
+  "type": "mcq",
+  "family": "نطاق العروض والعمليات والموارد الداعمة",
+  "question": "Supplier selection, outsourcing supplies, supplier performance and supplier relations are examples of which e-commerce processes?",
+  "options": [
+   "Customer processes",
+   "Internal organizational processes",
+   "Supplier processes",
+   "Core customer benefits"
+  ],
+  "answerIndex": 2,
+  "explanation": "✅ Supplier processes: اختيار المورّد والتعهيد وأداء المورّد وعلاقاته عمليات مورّدين، لنماذج كالشراء والمزاد العكسي — وهاد هو اللي بيطابق الكلمة المفتاحية بالسؤال. ❌ Customer processes: بحث معلومات وتقييم بدائل وقرار شراء ودفع وتتبع طلب وخدمة ما بعد البيع، فما بيطابق الكلمة المفتاحية هون. ❌ Internal organizational processes: تحديث تقنية وتطوير محتوى وصيانة ودعم عبر الإنترنت، فما بيطابق الكلمة المفتاحية هون. ❌ Core customer benefits: فوائد عرض القيمة، لا نوع عمليات، فما بيطابق الكلمة المفتاحية هون.",
+  "ref": {
+   "url": "chapters/chapter-3-lesson.html#offerings-resources",
+   "page": 62,
+   "label": "عمليات المورّدين"
+  },
+  "ar": {
+   "q": "اختيار المورّد، وتعهيد الإمدادات، وأداء المورّد، وعلاقات المورّدين، أمثلة على أيِّ عمليات تجارة إلكترونية؟",
+   "o": {
+    "Customer processes": "عمليات الزبائن",
+    "Internal organizational processes": "العمليات التنظيمية الداخلية",
+    "Supplier processes": "عمليات المورّدين",
+    "Core customer benefits": "الفوائد الأساسية للزبون"
+   }
+  },
+  "familyId": "ch3-family-4",
+  "familyTitle": "نطاق العروض والعمليات والموارد الداعمة",
+  "familyIntro": [
+   "هالمجموعة بتقيس اتساع عروض الشركة من التخصص بفئة وحدة لهيمنة عبر فئات وسوق شامل لعناقيد غير مترابطة، وبتفرّق عمليات المورّدين عن الموارد الداعمة.",
+   "هدفها تربط النطاق بعدد الفئات وترابطها، وتقيّم الموارد الداعمة بفرادتّها وصلتها بعرض القيمة."
+  ],
+  "familyOrder": 4,
+  "familySize": 4,
+  "familyIndex": 3
+ },
+ {
+  "origin": "gen",
+  "type": "tf",
+  "family": "نطاق العروض والعمليات والموارد الداعمة",
+  "question": "Supporting resources are assessed only by market size and insufficient competition, not by uniqueness or links to the value proposition.",
+  "answer": false,
+  "explanation": "✅ خطأ: معايير الموارد الداعمة هي التفرّد، وروابط قوية بعرض القيمة، وروابط تكامل بين الموارد، وتقديم ميزة مستدامة. أما حجم السوق وقلة المنافسة فمتغيرا شريحة السوق المستهدفة. ❌ صح: الخلط بين معايير الموارد ومتغيرات الشريحة هو الفخ.",
+  "ref": {
+   "url": "chapters/chapter-3-lesson.html#offerings-resources",
+   "page": 63,
+   "label": "الموارد الداعمة"
+  },
+  "ar": {
+   "q": "تُقيَّم الموارد الداعمة بحجم السوق وقلة المنافسة فقط، لا بالتفرّد أو الروابط بعرض القيمة."
+  },
+  "familyId": "ch3-family-4",
+  "familyTitle": "نطاق العروض والعمليات والموارد الداعمة",
+  "familyIntro": [
+   "هالمجموعة بتقيس اتساع عروض الشركة من التخصص بفئة وحدة لهيمنة عبر فئات وسوق شامل لعناقيد غير مترابطة، وبتفرّق عمليات المورّدين عن الموارد الداعمة.",
+   "هدفها تربط النطاق بعدد الفئات وترابطها، وتقيّم الموارد الداعمة بفرادتّها وصلتها بعرض القيمة."
+  ],
+  "familyOrder": 4,
+  "familySize": 4,
+  "familyIndex": 4
+ },
+ {
+  "origin": "gen",
+  "type": "mcq",
+  "family": "نماذج الإيراد والكلفة وخلق القيمة",
+  "question": "A platform takes a percentage of the transaction sum for facilitating a customer-seller transaction. This revenue model is:",
+  "options": [
+   "Affiliate fees",
+   "Subscription fees",
+   "Licensing fees",
+   "Transaction fees"
+  ],
+  "answerIndex": 3,
+  "explanation": "✅ Transaction fees: رسم أو نسبة من مبلغ المعاملة مقابل تسهيل معاملة زبون-بائع — وهاد هو اللي بيطابق الكلمة المفتاحية بالسؤال. ❌ Affiliate fees: عمولات مقابل إحالة زبائن إلى مواقع أخرى، فما بيطابق الكلمة المفتاحية هون. ❌ Subscription fees: رسوم مشتركين لمجلات وصحف أو أعمال معلومات/خدمات أخرى، فما بيطابق الكلمة المفتاحية هون. ❌ Licensing fees: رسوم ترخيص محتوى كتطبيقات برمجية، فما بيطابق الكلمة المفتاحية هون.",
+  "ref": {
+   "url": "chapters/chapter-3-lesson.html#revenue-cost-value",
+   "page": 64,
+   "label": "نماذج الإيراد"
+  },
+  "ar": {
+   "q": "تأخذ منصة نسبة من مبلغ المعاملة مقابل تسهيل معاملة بين زبون وبائع. نموذج الإيراد هذا هو:",
+   "o": {
+    "Affiliate fees": "رسوم إحالة/شراكة",
+    "Subscription fees": "رسوم اشتراك",
+    "Licensing fees": "رسوم ترخيص",
+    "Transaction fees": "رسوم معاملات"
+   }
+  },
+  "familyId": "ch3-family-5",
+  "familyTitle": "من وين بيجي المال؟ ووين بتنخفض الكلفة؟",
+  "familyIntro": [
+   "هالمجموعة بتفرّق بين رسوم المعاملات ونسبتها من الصفقة، ورسوم الإحالة، ورسوم الاشتراك، وبين نموذج الكلفة لجهة العرض وخلق القيمة غير النقدي.",
+   "هدفها تنتبه إنو الشراء الإلكتروني والمزادات العكسية فائدتها الأساسية خفض الكلفة، مو توليد إيراد."
+  ],
+  "familyOrder": 5,
+  "familySize": 5,
+  "familyIndex": 1
+ },
+ {
+  "origin": "gen",
+  "type": "mcq",
+  "family": "نماذج الإيراد والكلفة وخلق القيمة",
+  "question": "A company receives commissions for referring its customers to other sites, without taking a share of a transaction it facilitates. This revenue model is:",
+  "options": [
+   "Transaction fees",
+   "Advertising",
+   "Affiliate fees",
+   "Product, service, or information sales"
+  ],
+  "answerIndex": 2,
+  "explanation": "✅ Affiliate fees: عمولات مقابل إحالة زبائن إلى مواقع أخرى — وهاد هو اللي بيطابق الكلمة المفتاحية بالسؤال. ❌ Transaction fees: رسم أو نسبة من مبلغ المعاملة مقابل تسهيل معاملة زبون-بائع، فما بيطابق الكلمة المفتاحية هون. ❌ Advertising: رسوم بيع إعلانات ورعاية روابط ومواقع، فما بيطابق الكلمة المفتاحية هون. ❌ Product, service, or information sales: إيراد من مبيعات عبر مواقع تجزئة أو جملة أو معلومات بالدفع مقابل الاستعمال، فما بيطابق الكلمة المفتاحية هون.",
+  "ref": {
+   "url": "chapters/chapter-3-lesson.html#revenue-cost-value",
+   "page": 64,
+   "label": "نماذج الإيراد"
+  },
+  "ar": {
+   "q": "تتلقى شركة عمولات مقابل إحالة زبائنها إلى مواقع أخرى، دون أخذ حصة من معاملة تسهّلها. نموذج الإيراد هذا هو:",
+   "o": {
+    "Transaction fees": "رسوم معاملات",
+    "Advertising": "إعلانات",
+    "Affiliate fees": "رسوم إحالة/شراكة",
+    "Product, service, or information sales": "مبيعات منتج أو خدمة أو معلومات"
+   }
+  },
+  "familyId": "ch3-family-5",
+  "familyTitle": "من وين بيجي المال؟ ووين بتنخفض الكلفة؟",
+  "familyIntro": [
+   "هالمجموعة بتفرّق بين رسوم المعاملات ونسبتها من الصفقة، ورسوم الإحالة، ورسوم الاشتراك، وبين نموذج الكلفة لجهة العرض وخلق القيمة غير النقدي.",
+   "هدفها تنتبه إنو الشراء الإلكتروني والمزادات العكسية فائدتها الأساسية خفض الكلفة، مو توليد إيراد."
+  ],
+  "familyOrder": 5,
+  "familySize": 5,
+  "familyIndex": 2
+ },
+ {
+  "origin": "gen",
+  "type": "mcq",
+  "family": "نماذج الإيراد والكلفة وخلق القيمة",
+  "question": "Subscriber fees for magazines, newspapers or other information/service businesses are which revenue model, distinct from fees for licensing software content?",
+  "options": [
+   "Licensing fees",
+   "Subscription fees",
+   "Advertising",
+   "Affiliate fees"
+  ],
+  "answerIndex": 1,
+  "explanation": "✅ Subscription fees: رسوم مشتركين لمجلات وصحف أو أعمال معلومات/خدمات أخرى — وهاد هو اللي بيطابق الكلمة المفتاحية بالسؤال. ❌ Licensing fees: رسوم ترخيص محتوى كتطبيقات برمجية، فما بيطابق الكلمة المفتاحية هون. ❌ Advertising: رسوم بيع إعلانات ورعاية روابط ومواقع، فما بيطابق الكلمة المفتاحية هون. ❌ Affiliate fees: عمولات مقابل إحالة زبائن إلى مواقع أخرى، فما بيطابق الكلمة المفتاحية هون.",
+  "ref": {
+   "url": "chapters/chapter-3-lesson.html#revenue-cost-value",
+   "page": 64,
+   "label": "نماذج الإيراد"
+  },
+  "ar": {
+   "q": "رسوم المشتركين في مجلات وصحف أو أعمال معلومات وخدمات أخرى هي أيُّ نموذج إيراد، متميزاً عن رسوم ترخيص محتوى برمجي؟",
+   "o": {
+    "Licensing fees": "رسوم ترخيص",
+    "Subscription fees": "رسوم اشتراك",
+    "Advertising": "إعلانات",
+    "Affiliate fees": "رسوم إحالة/شراكة"
+   }
+  },
+  "familyId": "ch3-family-5",
+  "familyTitle": "من وين بيجي المال؟ ووين بتنخفض الكلفة؟",
+  "familyIntro": [
+   "هالمجموعة بتفرّق بين رسوم المعاملات ونسبتها من الصفقة، ورسوم الإحالة، ورسوم الاشتراك، وبين نموذج الكلفة لجهة العرض وخلق القيمة غير النقدي.",
+   "هدفها تنتبه إنو الشراء الإلكتروني والمزادات العكسية فائدتها الأساسية خفض الكلفة، مو توليد إيراد."
+  ],
+  "familyOrder": 5,
+  "familySize": 5,
+  "familyIndex": 3
+ },
+ {
+  "origin": "gen",
+  "type": "mcq",
+  "family": "نماذج الإيراد والكلفة وخلق القيمة",
+  "question": "For supply-side e-commerce such as e-procurement and reverse auctions, companies do not generate revenue through outsourcing; the benefit is cost reduction. Therefore the relevant model is:",
+  "options": [
+   "The revenue model only",
+   "Both revenue and cost models equally",
+   "The value proposition only",
+   "The cost model only"
+  ],
+  "answerIndex": 3,
+  "explanation": "✅ The cost model only: بجهة العرض قد لا يكون توليد الإيراد ذا صلة، فالمنفعة خفض الكلفة والنموذج الوحيد هو الكلفة — وهاد هو اللي بيطابق الكلمة المفتاحية بالسؤال. ❌ The revenue model only: الإيراد وحده نموذج جهة الطلب أكثر، كالتجزئة والمزادات، فما بيطابق الكلمة المفتاحية هون. ❌ Both revenue and cost models equally: الاثنان معاً لجهة الطلب، لا لجهة العرض بحسب الكتاب، فما بيطابق الكلمة المفتاحية هون. ❌ The value proposition only: عرض القيمة مكوّن آخر: الزبائن وفوائدهم، فما بيطابق الكلمة المفتاحية هون.",
+  "ref": {
+   "url": "chapters/chapter-3-lesson.html#revenue-cost-value",
+   "page": 64,
+   "label": "نموذج الكلفة"
+  },
+  "ar": {
+   "q": "في تجارة جهة العرض كالشراء الإلكتروني والمزادات العكسية، لا تولّد الشركات إيراداً بالتعهيد؛ بل المنفعة خفض الكلفة. لذلك النموذج ذو الصلة هو:",
+   "o": {
+    "The revenue model only": "نموذج الإيراد فقط",
+    "Both revenue and cost models equally": "نموذجا الإيراد والكلفة بالتساوي",
+    "The value proposition only": "عرض القيمة فقط",
+    "The cost model only": "نموذج الكلفة فقط"
+   }
+  },
+  "familyId": "ch3-family-5",
+  "familyTitle": "من وين بيجي المال؟ ووين بتنخفض الكلفة؟",
+  "familyIntro": [
+   "هالمجموعة بتفرّق بين رسوم المعاملات ونسبتها من الصفقة، ورسوم الإحالة، ورسوم الاشتراك، وبين نموذج الكلفة لجهة العرض وخلق القيمة غير النقدي.",
+   "هدفها تنتبه إنو الشراء الإلكتروني والمزادات العكسية فائدتها الأساسية خفض الكلفة، مو توليد إيراد."
+  ],
+  "familyOrder": 5,
+  "familySize": 5,
+  "familyIndex": 4
+ },
+ {
+  "origin": "gen",
+  "type": "mcq",
+  "family": "نماذج الإيراد والكلفة وخلق القيمة",
+  "question": "Improved product and service quality, faster delivery, improved customer satisfaction, global outreach and permanent access to information are:",
+  "options": [
+   "Non-monetary value creation",
+   "Monetary value creation",
+   "Transaction fees",
+   "Cost model examples only"
+  ],
+  "answerIndex": 0,
+  "explanation": "✅ Non-monetary value creation: جودة وتسليم أسرع ورضا وانتشار عالمي ووصول دائم نتائج غير نقدية لخلق القيمة — وهاد هو اللي بيطابق الكلمة المفتاحية بالسؤال. ❌ Monetary value creation: نقدياً: تعزيز إيراد بنمو حجم وتمييز سعر، وخفض كلفة سلع مباعة وتشغيل وأصول، فما بيطابق الكلمة المفتاحية هون. ❌ Transaction fees: نموذج إيراد: نسبة من معاملة ميسَّرة، فما بيطابق الكلمة المفتاحية هون. ❌ Cost model examples only: أمثلة كلفة: مواد مباشرة/غير مباشرة، بيئة بلا ورق، مصاريف إدارية، كلفة جودة، فما بيطابق الكلمة المفتاحية هون.",
+  "ref": {
+   "url": "chapters/chapter-3-lesson.html#revenue-cost-value",
+   "page": 65,
+   "label": "خلق القيمة"
+  },
+  "ar": {
+   "q": "جودة منتجات وخدمات محسَّنة، وتسليم أسرع، ورضا زبائن أفضل، وانتشار عالمي، ووصول دائم إلى المعلومات، هي:",
+   "o": {
+    "Non-monetary value creation": "خلق قيمة غير نقدي",
+    "Monetary value creation": "خلق قيمة نقدي",
+    "Transaction fees": "رسوم معاملات",
+    "Cost model examples only": "أمثلة نموذج كلفة فقط"
+   }
+  },
+  "familyId": "ch3-family-5",
+  "familyTitle": "من وين بيجي المال؟ ووين بتنخفض الكلفة؟",
+  "familyIntro": [
+   "هالمجموعة بتفرّق بين رسوم المعاملات ونسبتها من الصفقة، ورسوم الإحالة، ورسوم الاشتراك، وبين نموذج الكلفة لجهة العرض وخلق القيمة غير النقدي.",
+   "هدفها تنتبه إنو الشراء الإلكتروني والمزادات العكسية فائدتها الأساسية خفض الكلفة، مو توليد إيراد."
+  ],
+  "familyOrder": 5,
+  "familySize": 5,
+  "familyIndex": 5
+ },
+ {
+  "origin": "gen",
+  "type": "mcq",
+  "family": "نماذج جهة الطلب وجهة العرض",
+  "question": "A seller opens its own electronic marketplace to sell to business customers or end consumers, like Dell.com. This demand-side model is:",
+  "options": [
+   "Forward auction",
+   "Infomediary/Affiliate",
+   "Storefront",
+   "Reverse auction"
+  ],
+  "answerIndex": 2,
+  "explanation": "✅ Storefront: بائع يفتح سوقاً إلكترونياً لبيع منتجاته/خدماته لزبائن أعمال أو مستهلكين نهائيين، كـDell.com، جهة طلب — وهاد هو اللي بيطابق الكلمة المفتاحية بالسؤال. ❌ Forward auction: بائع يفتح مزاداً متمحوراً حول البائع لبيع جديد أو مستعمل أو فائض أو متقادم أو صعب التصريف، جهة طلب، فما بيطابق الكلمة المفتاحية هون. ❌ Infomediary/Affiliate: بيع معلومات مجمّعة عن منتجات وخدمات وتقارير بحث، وقد يوفر شراءً من مواقع شريكة، كـGoogle، جهة طلب، فما بيطابق الكلمة المفتاحية هون. ❌ Reverse auction: مشترٍ يفتح سوقاً ويدعو مورّدين محتملين للمزايدة على طلب عرض سعر RFQ معلن، كـProcure.com، جهة عرض، فما بيطابق الكلمة المفتاحية هون.",
+  "ref": {
+   "url": "chapters/chapter-3-lesson.html#classification-demand-supply",
+   "page": 65,
+   "label": "واجهة المتجر"
+  },
+  "ar": {
+   "q": "يفتح بائع سوقه الإلكتروني الخاص ليبيع لزبائن أعمال أو مستهلكين نهائيين، مثل Dell.com. نموذج جهة الطلب هذا هو:",
+   "o": {
+    "Forward auction": "مزاد أمامي",
+    "Infomediary/Affiliate": "وسيط معلومات/شريك",
+    "Storefront": "واجهة متجر",
+    "Reverse auction": "مزاد عكسي"
+   }
+  },
+  "familyId": "ch3-family-6",
+  "familyTitle": "مين فاتح السوق؟ البائع أم المشتري؟",
+  "familyIntro": [
+   "هالمجموعة بتقارن نماذج جهة الطلب مثل واجهة المتجر والمزاد الأمامي، بنماذج جهة العرض مثل المزاد العكسي والتوريد الإلكتروني.",
+   "هدفها تحسم من صاحب المبادرة: بائع عم يعرض ويبيع، أو مشتري عم يطلب عروضاً ويختار مورّدين."
+  ],
+  "familyOrder": 6,
+  "familySize": 4,
+  "familyIndex": 1
+ },
+ {
+  "origin": "gen",
+  "type": "mcq",
+  "family": "نماذج جهة الطلب وجهة العرض",
+  "question": "A seller opens a seller-centric auction to sell overstocked, obsolete or hard-to-move commodities. The word 'seller-centric' makes this a:",
+  "options": [
+   "Reverse auction",
+   "Storefront",
+   "Exchange",
+   "Forward auction"
+  ],
+  "answerIndex": 3,
+  "explanation": "✅ Forward auction: بائع يفتح مزاداً متمحوراً حول البائع لبيع جديد أو مستعمل أو فائض أو متقادم أو صعب التصريف، جهة طلب — وهاد هو اللي بيطابق الكلمة المفتاحية بالسؤال. ❌ Reverse auction: مشترٍ يفتح سوقاً ويدعو مورّدين محتملين للمزايدة على طلب عرض سعر RFQ معلن، كـProcure.com، جهة عرض، فما بيطابق الكلمة المفتاحية هون. ❌ Storefront: بائع يفتح سوقاً إلكترونياً لبيع منتجاته/خدماته لزبائن أعمال أو مستهلكين نهائيين، كـDell.com، جهة طلب، فما بيطابق الكلمة المفتاحية هون. ❌ Exchange: شركة تنشئ سوقاً إلكترونياً يلتقي فيه المشترون والبائعون لممارسة الأعمال، كـInsure.com، جهة عرض، فما بيطابق الكلمة المفتاحية هون.",
+  "ref": {
+   "url": "chapters/chapter-3-lesson.html#classification-demand-supply",
+   "page": 65,
+   "label": "المزاد الأمامي"
+  },
+  "ar": {
+   "q": "يفتح بائع مزاداً متمحوراً حول البائع لبيع سلع فائضة أو متقادمة أو صعبة التصريف. عبارة «متمحور حول البائع» تجعل هذا:",
+   "o": {
+    "Reverse auction": "مزاد عكسي",
+    "Storefront": "واجهة متجر",
+    "Exchange": "بورصة/سوق تبادل",
+    "Forward auction": "مزاد أمامي"
+   }
+  },
+  "familyId": "ch3-family-6",
+  "familyTitle": "مين فاتح السوق؟ البائع أم المشتري؟",
+  "familyIntro": [
+   "هالمجموعة بتقارن نماذج جهة الطلب مثل واجهة المتجر والمزاد الأمامي، بنماذج جهة العرض مثل المزاد العكسي والتوريد الإلكتروني.",
+   "هدفها تحسم من صاحب المبادرة: بائع عم يعرض ويبيع، أو مشتري عم يطلب عروضاً ويختار مورّدين."
+  ],
+  "familyOrder": 6,
+  "familySize": 4,
+  "familyIndex": 2
+ },
+ {
+  "origin": "gen",
+  "type": "mcq",
+  "family": "نماذج جهة الطلب وجهة العرض",
+  "question": "A buyer instead opens the marketplace and invites potential suppliers to bid on an announced request for quotation (RFQ). Reversing who opens it makes this a:",
+  "options": [
+   "Forward auction",
+   "Reverse auction",
+   "E-sourcing",
+   "Storefront"
+  ],
+  "answerIndex": 1,
+  "explanation": "✅ Reverse auction: مشترٍ يفتح سوقاً ويدعو مورّدين محتملين للمزايدة على طلب عرض سعر RFQ معلن، كـProcure.com، جهة عرض — وهاد هو اللي بيطابق الكلمة المفتاحية بالسؤال. ❌ Forward auction: بائع يفتح مزاداً متمحوراً حول البائع لبيع جديد أو مستعمل أو فائض أو متقادم أو صعب التصريف، جهة طلب، فما بيطابق الكلمة المفتاحية هون. ❌ E-sourcing: تعهيد استراتيجي: إيجاد مورّدين مناسبين واختيارهم والتفاوض على عقود معهم، كـAriba.com، جهة عرض، فما بيطابق الكلمة المفتاحية هون. ❌ Storefront: بائع يفتح سوقاً إلكترونياً لبيع منتجاته/خدماته لزبائن أعمال أو مستهلكين نهائيين، كـDell.com، جهة طلب، فما بيطابق الكلمة المفتاحية هون.",
+  "ref": {
+   "url": "chapters/chapter-3-lesson.html#classification-demand-supply",
+   "page": 66,
+   "label": "المزاد العكسي"
+  },
+  "ar": {
+   "q": "يفتح مشترٍ بالمقابل السوق ويدعو مورّدين محتملين للمزايدة على طلب عرض سعر RFQ معلن. عكس من يفتحه يجعل هذا:",
+   "o": {
+    "Forward auction": "مزاد أمامي",
+    "Reverse auction": "مزاد عكسي",
+    "E-sourcing": "تعهيد/توريد إلكتروني",
+    "Storefront": "واجهة متجر"
+   }
+  },
+  "familyId": "ch3-family-6",
+  "familyTitle": "مين فاتح السوق؟ البائع أم المشتري؟",
+  "familyIntro": [
+   "هالمجموعة بتقارن نماذج جهة الطلب مثل واجهة المتجر والمزاد الأمامي، بنماذج جهة العرض مثل المزاد العكسي والتوريد الإلكتروني.",
+   "هدفها تحسم من صاحب المبادرة: بائع عم يعرض ويبيع، أو مشتري عم يطلب عروضاً ويختار مورّدين."
+  ],
+  "familyOrder": 6,
+  "familySize": 4,
+  "familyIndex": 3
+ },
+ {
+  "origin": "gen",
+  "type": "mcq",
+  "family": "نماذج جهة الطلب وجهة العرض",
+  "question": "Strategic sourcing online — locating and selecting appropriate suppliers and negotiating contracts with them, like Ariba.com — is:",
+  "options": [
+   "E-sourcing",
+   "E-procurement with catalog",
+   "Exchange",
+   "Infomediary/Affiliate"
+  ],
+  "answerIndex": 0,
+  "explanation": "✅ E-sourcing: تعهيد استراتيجي: إيجاد مورّدين مناسبين واختيارهم والتفاوض على عقود معهم، كـAriba.com، جهة عرض — وهاد هو اللي بيطابق الكلمة المفتاحية بالسؤال. ❌ E-procurement with catalog: مشترٍ يستعمل سوقاً إلكترونياً للشراء/التعهيد عبر الإنترنت، كـOracle iProcurement، جهة عرض، فما بيطابق الكلمة المفتاحية هون. ❌ Exchange: شركة تنشئ سوقاً إلكترونياً يلتقي فيه المشترون والبائعون لممارسة الأعمال، كـInsure.com، جهة عرض، فما بيطابق الكلمة المفتاحية هون. ❌ Infomediary/Affiliate: بيع معلومات مجمّعة عن منتجات وخدمات وتقارير بحث، وقد يوفر شراءً من مواقع شريكة، كـGoogle، جهة طلب، فما بيطابق الكلمة المفتاحية هون.",
+  "ref": {
+   "url": "chapters/chapter-3-lesson.html#classification-demand-supply",
+   "page": 66,
+   "label": "التعهيد الإلكتروني"
+  },
+  "ar": {
+   "q": "التوريد الاستراتيجي عبر الإنترنت — إيجاد مورّدين مناسبين واختيارهم والتفاوض على عقود معهم، مثل Ariba.com — هو:",
+   "o": {
+    "E-sourcing": "تعهيد/توريد إلكتروني",
+    "E-procurement with catalog": "شراء إلكتروني بكتالوج",
+    "Exchange": "بورصة/سوق تبادل",
+    "Infomediary/Affiliate": "وسيط معلومات/شريك"
+   }
+  },
+  "familyId": "ch3-family-6",
+  "familyTitle": "مين فاتح السوق؟ البائع أم المشتري؟",
+  "familyIntro": [
+   "هالمجموعة بتقارن نماذج جهة الطلب مثل واجهة المتجر والمزاد الأمامي، بنماذج جهة العرض مثل المزاد العكسي والتوريد الإلكتروني.",
+   "هدفها تحسم من صاحب المبادرة: بائع عم يعرض ويبيع، أو مشتري عم يطلب عروضاً ويختار مورّدين."
+  ],
+  "familyOrder": 6,
+  "familySize": 4,
+  "familyIndex": 4
+ },
+ {
+  "origin": "gen",
+  "type": "mcq",
+  "family": "التعاون والخدمات الإلكترونية والاتجاهات",
+  "question": "Suppliers and retailers collaborate in planning and demand forecasting to optimize the flow of materials along the supply chain. This collaborative model is:",
+  "options": [
+   "Collaborative design (CPC)",
+   "Collaborative planning (CPFR)",
+   "E-logistics",
+   "Web portal"
+  ],
+  "answerIndex": 1,
+  "explanation": "✅ Collaborative planning (CPFR): مورّدون وتجار تجزئة يتعاونون بالتخطيط والتنبؤ بالطلب لتحسين تدفق المواد بسلسلة التوريد، كـLogility — وهاد هو اللي بيطابق الكلمة المفتاحية بالسؤال. ❌ Collaborative design (CPC): شركاء تصميم يشاركون معلومات ورسوماً وبيانات تطوير منتج جديد، كـDassault Systems، فما بيطابق الكلمة المفتاحية هون. ❌ E-logistics: يوفر قدرات لوجستية ونقل لأعمال الإنترنت، كـUPS، فما بيطابق الكلمة المفتاحية هون. ❌ Web portal: موقع يوفر نقطة بداية بوابةً لموارد أخرى على الإنترنت أو إنترانت، كـYahoo، فما بيطابق الكلمة المفتاحية هون.",
+  "ref": {
+   "url": "chapters/chapter-3-lesson.html#collaborative-eservice-trends",
+   "page": 67,
+   "label": "التخطيط التعاوني"
+  },
+  "ar": {
+   "q": "يتعاون المورّدون وتجار التجزئة في التخطيط والتنبؤ بالطلب لتحسين تدفق المواد على طول سلسلة التوريد. نموذج التعاون هذا هو:",
+   "o": {
+    "Collaborative design (CPC)": "التصميم التعاوني CPC",
+    "Collaborative planning (CPFR)": "التخطيط التعاوني CPFR",
+    "E-logistics": "لوجستيات إلكترونية",
+    "Web portal": "بوابة ويب"
+   }
+  },
+  "familyId": "ch3-family-7",
+  "familyTitle": "تعاون وخدمات إلكترونية واتجاهات السوق",
+  "familyIntro": [
+   "هالمجموعة بتغطي التخطيط التعاوني والتنبؤ بالطلب بين المورّدين وتجار التجزئة، وخدمات مثل البوابات واللوجستيات الإلكترونية، واتجاهات حجم معاملات B2B وB2C.",
+   "هدفها تفرّق بين تعاون على سلسلة التوريد، وبوابة كبوابة عبور للموارد، ولوجستيات كنقل وتوصيل."
+  ],
+  "familyOrder": 7,
+  "familySize": 4,
+  "familyIndex": 1
+ },
+ {
+  "origin": "gen",
+  "type": "mcq",
+  "family": "التعاون والخدمات الإلكترونية والاتجاهات",
+  "question": "A website provides a starting point, a gateway, to other resources on the Internet or an intranet, like Yahoo.com. This e-service model is:",
+  "options": [
+   "E-payment",
+   "E-logistics",
+   "Web portal",
+   "ISP / Web hosting"
+  ],
+  "answerIndex": 2,
+  "explanation": "✅ Web portal: موقع يوفر نقطة بداية بوابةً لموارد أخرى على الإنترنت أو إنترانت، كـYahoo — وهاد هو اللي بيطابق الكلمة المفتاحية بالسؤال. ❌ E-payment: يتيح مدفوعات ومعاملات مالية بأي نموذج تجارة إلكترونية، كـVerisign، فما بيطابق الكلمة المفتاحية هون. ❌ E-logistics: يوفر قدرات لوجستية ونقل لأعمال الإنترنت، كـUPS، فما بيطابق الكلمة المفتاحية هون. ❌ ISP / Web hosting: مزود إنترنت يوفر وصولاً واستضافة لتخزين معلومات وصور وفيديو متاحة عبر الويب، كـHostway، فما بيطابق الكلمة المفتاحية هون.",
+  "ref": {
+   "url": "chapters/chapter-3-lesson.html#collaborative-eservice-trends",
+   "page": 67,
+   "label": "بوابة الويب"
+  },
+  "ar": {
+   "q": "يوفر موقع نقطة بداية، بوابةً، إلى موارد أخرى على الإنترنت أو شبكة داخلية، مثل Yahoo.com. نموذج الخدمة الإلكترونية هذا هو:",
+   "o": {
+    "E-payment": "دفع إلكتروني",
+    "E-logistics": "لوجستيات إلكترونية",
+    "Web portal": "بوابة ويب",
+    "ISP / Web hosting": "مزود إنترنت/استضافة ويب"
+   }
+  },
+  "familyId": "ch3-family-7",
+  "familyTitle": "تعاون وخدمات إلكترونية واتجاهات السوق",
+  "familyIntro": [
+   "هالمجموعة بتغطي التخطيط التعاوني والتنبؤ بالطلب بين المورّدين وتجار التجزئة، وخدمات مثل البوابات واللوجستيات الإلكترونية، واتجاهات حجم معاملات B2B وB2C.",
+   "هدفها تفرّق بين تعاون على سلسلة التوريد، وبوابة كبوابة عبور للموارد، ولوجستيات كنقل وتوصيل."
+  ],
+  "familyOrder": 7,
+  "familySize": 4,
+  "familyIndex": 2
+ },
+ {
+  "origin": "gen",
+  "type": "mcq",
+  "family": "التعاون والخدمات الإلكترونية والاتجاهات",
+  "question": "UPS providing logistics and transportation capabilities for online businesses, rather than payments or a gateway, is which e-service model?",
+  "options": [
+   "E-logistics",
+   "E-payment",
+   "Web portal",
+   "ISP / Web hosting"
+  ],
+  "answerIndex": 0,
+  "explanation": "✅ E-logistics: يوفر قدرات لوجستية ونقل لأعمال الإنترنت، كـUPS — وهاد هو اللي بيطابق الكلمة المفتاحية بالسؤال. ❌ E-payment: يتيح مدفوعات ومعاملات مالية بأي نموذج تجارة إلكترونية، كـVerisign، فما بيطابق الكلمة المفتاحية هون. ❌ Web portal: موقع يوفر نقطة بداية بوابةً لموارد أخرى على الإنترنت أو إنترانت، كـYahoo، فما بيطابق الكلمة المفتاحية هون. ❌ ISP / Web hosting: مزود إنترنت يوفر وصولاً واستضافة لتخزين معلومات وصور وفيديو متاحة عبر الويب، كـHostway، فما بيطابق الكلمة المفتاحية هون.",
+  "ref": {
+   "url": "chapters/chapter-3-lesson.html#collaborative-eservice-trends",
+   "page": 67,
+   "label": "اللوجستيات الإلكترونية"
+  },
+  "ar": {
+   "q": "توفير UPS قدرات لوجستية ونقلاً لأعمال الإنترنت، لا مدفوعات ولا بوابة، هو أيُّ نموذج خدمة إلكترونية؟",
+   "o": {
+    "E-logistics": "لوجستيات إلكترونية",
+    "E-payment": "دفع إلكتروني",
+    "Web portal": "بوابة ويب",
+    "ISP / Web hosting": "مزود إنترنت/استضافة ويب"
+   }
+  },
+  "familyId": "ch3-family-7",
+  "familyTitle": "تعاون وخدمات إلكترونية واتجاهات السوق",
+  "familyIntro": [
+   "هالمجموعة بتغطي التخطيط التعاوني والتنبؤ بالطلب بين المورّدين وتجار التجزئة، وخدمات مثل البوابات واللوجستيات الإلكترونية، واتجاهات حجم معاملات B2B وB2C.",
+   "هدفها تفرّق بين تعاون على سلسلة التوريد، وبوابة كبوابة عبور للموارد، ولوجستيات كنقل وتوصيل."
+  ],
+  "familyOrder": 7,
+  "familySize": 4,
+  "familyIndex": 3
+ },
+ {
+  "origin": "gen",
+  "type": "tf",
+  "family": "التعاون والخدمات الإلكترونية والاتجاهات",
+  "question": "According to the trends section, B2C transactions dominate the e-commerce landscape in absolute terms while B2B is on the rise.",
+  "answer": false,
+  "explanation": "✅ خطأ: المعكوس هو الصح؛ معاملات الشركات B2B تهيمن مطلقاً وB2C في ازدياد، مع ازدياد تجارة الموبايل وطرق الدفع البديلة المصاحبة لها. ❌ صح: تبديل B2B وB2C يقلب الاتجاه المذكور بالكتاب.",
+  "ref": {
+   "url": "chapters/chapter-3-lesson.html#collaborative-eservice-trends",
+   "page": 68,
+   "label": "الاتجاهات"
+  },
+  "ar": {
+   "q": "بحسب قسم الاتجاهات، تهيمن معاملات B2C على مشهد التجارة الإلكترونية مطلقاً بينما B2B في ازدياد."
+  },
+  "familyId": "ch3-family-7",
+  "familyTitle": "تعاون وخدمات إلكترونية واتجاهات السوق",
+  "familyIntro": [
+   "هالمجموعة بتغطي التخطيط التعاوني والتنبؤ بالطلب بين المورّدين وتجار التجزئة، وخدمات مثل البوابات واللوجستيات الإلكترونية، واتجاهات حجم معاملات B2B وB2C.",
+   "هدفها تفرّق بين تعاون على سلسلة التوريد، وبوابة كبوابة عبور للموارد، ولوجستيات كنقل وتوصيل."
+  ],
+  "familyOrder": 7,
+  "familySize": 4,
+  "familyIndex": 4
  }
 ];

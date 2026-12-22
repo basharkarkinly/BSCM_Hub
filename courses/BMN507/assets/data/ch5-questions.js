@@ -193,901 +193,1150 @@ const CH5_POOL = [
  {
   "origin": "gen",
   "type": "tf",
-  "question": "Social commerce is also known as social business in the book.",
-  "options": [
-   "True",
-   "False"
-  ],
-  "answerIndex": 0,
+  "family": "ch5-definitions",
+  "question": "Social commerce, also known as social business, refers to e-commerce transactions delivered via social media.",
   "answer": true,
-  "explanation": "✅ صح، أول سطر بالتعريف. ❌ مو غلط لأنو الكتاب بيستعمل الاسمين لنفس المفهوم هون.",
-  "ar": {
-   "q": "التجارة الاجتماعية تُعرف أيضاً بالأعمال الاجتماعية في الكتاب.",
-   "o": {
-    "True": "صح",
-    "False": "خطأ"
-   }
-  },
+  "explanation": "✅ صح حرفياً من تعريف الكتاب ص99. ❌ مو غلط لأنو «social business» اسم تاني لنفس المفهوم هون، مو مفهوم منفصل.",
   "ref": {
    "url": "chapters/chapter-5-lesson.html#definition",
    "page": 99,
-   "label": "Social Business"
-  }
+   "label": "تعريف Social Commerce"
+  },
+  "ar": {
+   "q": "التجارة الاجتماعية، المعروفة أيضاً بالأعمال الاجتماعية، هي معاملات تجارة إلكترونية تُقدَّم عبر وسائل التواصل الاجتماعي."
+  },
+  "familyId": "ch5-ch5-definitions",
+  "familyTitle": "تعريفات التجارة الاجتماعية وما حولها",
+  "familyIntro": [
+   "ترسم هذه المجموعة حدود أربعة مفاهيم متقاربة: التجارة الاجتماعية، ووسائل التواصل الاجتماعي، ومواقع الشبكات الاجتماعية، والتسوق الاجتماعي.",
+   "هدفها التمييز بين المعاملة نفسها والمنصة أو التطبيق وتجربة التسوق، لأن الخلط بينها هو الفخ الأول في الأسئلة."
+  ],
+  "familyOrder": 1,
+  "familySize": 4,
+  "familyIndex": 1
  },
  {
   "origin": "gen",
   "type": "mcq",
-  "question": "The term “social commerce” was first used by Yahoo in:",
+  "family": "ch5-definitions",
+  "question": "Which concept is defined as a group of Internet-based applications that build on the ideological and technical foundations of Web 2.0 and allow the creation and exchange of user-generated content?",
   "options": [
-   "1997",
-   "2005",
-   "2011",
-   "2018"
+   "Social Media",
+   "Social Commerce",
+   "Social Networking Site",
+   "Social Shopping"
   ],
-  "answerIndex": 1,
-  "answer": "2005",
-  "explanation": "✅ 2005، لميزة قوائم منتجات قابلة للمشاركة والتعليق. ❌ 1997 Six Degrees، و2011 Google+، و2018 مرجع Turban.",
-  "ar": {
-   "q": "استُخدم مصطلح «التجارة الاجتماعية» أول مرة من Yahoo في:",
-   "o": {
-    "1997": "1997",
-    "2005": "2005",
-    "2011": "2011",
-    "2018": "2018"
-   }
-  },
+  "answerIndex": 0,
+  "explanation": "✅ Social Media: مجموعة تطبيقات قائمة على الإنترنت مبنية على أسس Web 2.0 وتتيح إنشاء محتوى من إنتاج المستخدمين وتبادله. ❌ أما الباقي فغلط: Social Commerce: معاملات تجارة إلكترونية تُقدَّم عبر وسائل التواصل الاجتماعي، وتُمكَّن بالشبكات الاجتماعية والعلاقات الاجتماعية على الإنترنت؛ Social Networking Site: موقع يتيح للأعضاء إنشاء ملف شخصي ونشره، وإنشاء قائمة مستخدمين مرتبطين بهم والتحكم بها ومراقبة قوائم الآخرين؛ Social Shopping: تسوق على الإنترنت بأدوات ومنصات وسائل التواصل الاجتماعي، يقوم على مشاركة تجارب التسوق مع الأصدقاء. الكلمة المفتاح هون: «مجموعة تطبيقات قائمة على الإنترنت مبنية على الأسس الفكرية والتقنية لـWeb 2.0 وتتيح إنشاء محتوى من إنتاج المستخدمين وتبادله».",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#definition",
-   "page": 100,
-   "label": "أصل المصطلح"
-  }
+   "url": "chapters/chapter-5-lesson.html#media-networking",
+   "page": 102,
+   "label": "تعريف Social Media"
+  },
+  "ar": {
+   "q": "أي مفهوم يُعرّف بأنه مجموعة تطبيقات قائمة على الإنترنت مبنية على الأسس الفكرية والتقنية لـWeb 2.0 وتتيح إنشاء محتوى من إنتاج المستخدمين وتبادله؟",
+   "o": {
+    "Social Media": "وسائل التواصل الاجتماعي",
+    "Social Commerce": "التجارة الاجتماعية",
+    "Social Networking Site": "موقع شبكة اجتماعية",
+    "Social Shopping": "التسوق الاجتماعي"
+   }
+  },
+  "familyId": "ch5-ch5-definitions",
+  "familyTitle": "تعريفات التجارة الاجتماعية وما حولها",
+  "familyIntro": [
+   "ترسم هذه المجموعة حدود أربعة مفاهيم متقاربة: التجارة الاجتماعية، ووسائل التواصل الاجتماعي، ومواقع الشبكات الاجتماعية، والتسوق الاجتماعي.",
+   "هدفها التمييز بين المعاملة نفسها والمنصة أو التطبيق وتجربة التسوق، لأن الخلط بينها هو الفخ الأول في الأسئلة."
+  ],
+  "familyOrder": 1,
+  "familySize": 4,
+  "familyIndex": 2
  },
  {
   "origin": "gen",
   "type": "mcq",
-  "question": "Signing onto websites using a Facebook or other social network ID is called:",
+  "family": "ch5-definitions",
+  "question": "Which concept is defined as a site whose members create and publish a profile, create a list of other users with whom they share a connection, control that list, and monitor similar lists made by other users?",
   "options": [
-   "Network notification",
-   "Social sign-on",
-   "Social search",
-   "Group buying"
+   "Social Commerce",
+   "Social Networking Site",
+   "Social Media",
+   "Social Shopping"
   ],
   "answerIndex": 1,
-  "answer": "Social sign-on",
-  "explanation": "✅ Social sign-on: دخول بهوية شبكة اجتماعية. ❌ Network notification مشاركة إعجاب/رفض، وSocial search توصيات أصدقاء موثوقين، وGroup buying شراء جماعي.",
+  "explanation": "✅ Social Networking Site: موقع يتيح للأعضاء إنشاء ملف شخصي ونشره، وإنشاء قائمة مستخدمين مرتبطين بهم والتحكم بها ومراقبة قوائم الآخرين. ❌ أما الباقي فغلط: Social Commerce: معاملات تجارة إلكترونية تُقدَّم عبر وسائل التواصل الاجتماعي، وتُمكَّن بالشبكات الاجتماعية والعلاقات الاجتماعية على الإنترنت؛ Social Media: مجموعة تطبيقات قائمة على الإنترنت مبنية على أسس Web 2.0 وتتيح إنشاء محتوى من إنتاج المستخدمين وتبادله؛ Social Shopping: تسوق على الإنترنت بأدوات ومنصات وسائل التواصل الاجتماعي، يقوم على مشاركة تجارب التسوق مع الأصدقاء. الكلمة المفتاح هون: «موقع ينشئ أعضاؤه ملفاً شخصياً وينشرونه، وينشئون قائمة بمستخدمين آخرين يرتبطون بهم ويتحكمون بها ويراقبون قوائم مماثلة أنشأها آخرون».",
+  "ref": {
+   "url": "chapters/chapter-5-lesson.html#media-networking",
+   "page": 103,
+   "label": "Social Networking Sites"
+  },
   "ar": {
-   "q": "تسجيل الدخول للمواقع باستخدام هوية فيسبوك أو شبكة اجتماعية أخرى يسمى:",
+   "q": "أي مفهوم يُعرّف بأنه موقع ينشئ أعضاؤه ملفاً شخصياً وينشرونه، وينشئون قائمة بمستخدمين آخرين يرتبطون بهم ويتحكمون بها ويراقبون قوائم مماثلة أنشأها آخرون؟",
    "o": {
-    "Network notification": "إشعار الشبكة",
-    "Social sign-on": "تسجيل الدخول الاجتماعي",
-    "Social search": "البحث الاجتماعي",
-    "Group buying": "الشراء الجماعي"
+    "Social Commerce": "التجارة الاجتماعية",
+    "Social Networking Site": "موقع شبكة اجتماعية",
+    "Social Media": "وسائل التواصل الاجتماعي",
+    "Social Shopping": "التسوق الاجتماعي"
    }
   },
+  "familyId": "ch5-ch5-definitions",
+  "familyTitle": "تعريفات التجارة الاجتماعية وما حولها",
+  "familyIntro": [
+   "ترسم هذه المجموعة حدود أربعة مفاهيم متقاربة: التجارة الاجتماعية، ووسائل التواصل الاجتماعي، ومواقع الشبكات الاجتماعية، والتسوق الاجتماعي.",
+   "هدفها التمييز بين المعاملة نفسها والمنصة أو التطبيق وتجربة التسوق، لأن الخلط بينها هو الفخ الأول في الأسئلة."
+  ],
+  "familyOrder": 1,
+  "familySize": 4,
+  "familyIndex": 3
+ },
+ {
+  "origin": "gen",
+  "type": "mcq",
+  "family": "ch5-definitions",
+  "question": "Which concept is defined as online shopping with social media tools and platforms, about sharing shopping experiences with friends, blending e-commerce and social media?",
+  "options": [
+   "Social Commerce",
+   "Social Media",
+   "Social Shopping",
+   "Social Networking Site"
+  ],
+  "answerIndex": 2,
+  "explanation": "✅ Social Shopping: تسوق على الإنترنت بأدوات ومنصات وسائل التواصل الاجتماعي، يقوم على مشاركة تجارب التسوق مع الأصدقاء. ❌ أما الباقي فغلط: Social Commerce: معاملات تجارة إلكترونية تُقدَّم عبر وسائل التواصل الاجتماعي، وتُمكَّن بالشبكات الاجتماعية والعلاقات الاجتماعية على الإنترنت؛ Social Media: مجموعة تطبيقات قائمة على الإنترنت مبنية على أسس Web 2.0 وتتيح إنشاء محتوى من إنتاج المستخدمين وتبادله؛ Social Networking Site: موقع يتيح للأعضاء إنشاء ملف شخصي ونشره، وإنشاء قائمة مستخدمين مرتبطين بهم والتحكم بها ومراقبة قوائم الآخرين. الكلمة المفتاح هون: «تسوق على الإنترنت بأدوات ومنصات وسائل التواصل الاجتماعي، يقوم على مشاركة تجارب التسوق مع الأصدقاء ويمزج التجارة الإلكترونية بوسائل التواصل».",
+  "ref": {
+   "url": "chapters/chapter-5-lesson.html#social-shopping",
+   "page": 109,
+   "label": "تعريف Social Shopping"
+  },
+  "ar": {
+   "q": "أي مفهوم يُعرّف بأنه تسوق على الإنترنت بأدوات ومنصات وسائل التواصل الاجتماعي، يقوم على مشاركة تجارب التسوق مع الأصدقاء ويمزج التجارة الإلكترونية بوسائل التواصل؟",
+   "o": {
+    "Social Commerce": "التجارة الاجتماعية",
+    "Social Media": "وسائل التواصل الاجتماعي",
+    "Social Shopping": "التسوق الاجتماعي",
+    "Social Networking Site": "موقع شبكة اجتماعية"
+   }
+  },
+  "familyId": "ch5-ch5-definitions",
+  "familyTitle": "تعريفات التجارة الاجتماعية وما حولها",
+  "familyIntro": [
+   "ترسم هذه المجموعة حدود أربعة مفاهيم متقاربة: التجارة الاجتماعية، ووسائل التواصل الاجتماعي، ومواقع الشبكات الاجتماعية، والتسوق الاجتماعي.",
+   "هدفها التمييز بين المعاملة نفسها والمنصة أو التطبيق وتجربة التسوق، لأن الخلط بينها هو الفخ الأول في الأسئلة."
+  ],
+  "familyOrder": 1,
+  "familySize": 4,
+  "familyIndex": 4
+ },
+ {
+  "origin": "gen",
+  "type": "mcq",
+  "family": "ch5-growth-drivers",
+  "question": "Which factor driving the growth of social commerce is described as signing onto websites using your Facebook or other social network ID?",
+  "options": [
+   "Network Notification",
+   "Social Search",
+   "Online Collaborative Shopping Tools",
+   "Social Sign-on"
+  ],
+  "answerIndex": 3,
+  "explanation": "✅ Social Sign-on: تسجيل الدخول إلى المواقع باستخدام حساب فيسبوك أو هوية شبكة اجتماعية أخرى. ❌ أما الباقي فغلط: Network Notification: مشاركة القبول أو الرفض للمنتجات والخدمات والمحتوى عبر زر الإعجاب في فيسبوك أو تغريدات تويتر؛ Social Search: توصيات تأتي من أصدقاء موثوقين على الإنترنت؛ Online Collaborative Shopping Tools: أدوات تتيح للمتسوقين التعاون أثناء التسوق على الإنترنت، وهي عامل نمو مذكور بالكتاب إلى جانب العوامل الثلاثة الأخرى. الكلمة المفتاح هون: «تسجيل الدخول إلى المواقع باستخدام حساب فيسبوك أو هوية شبكة اجتماعية أخرى».",
   "ref": {
    "url": "chapters/chapter-5-lesson.html#definition",
    "page": 100,
    "label": "Social Sign-on"
-  }
+  },
+  "ar": {
+   "q": "أي عامل يدفع نمو التجارة الاجتماعية يوصف بأنه تسجيل الدخول إلى المواقع باستخدام حساب فيسبوك أو هوية شبكة اجتماعية أخرى؟",
+   "o": {
+    "Network Notification": "إشعار الشبكة",
+    "Social Search": "البحث الاجتماعي",
+    "Online Collaborative Shopping Tools": "أدوات التسوق التعاوني على الإنترنت",
+    "Social Sign-on": "تسجيل الدخول الاجتماعي"
+   }
+  },
+  "familyId": "ch5-ch5-growth-drivers",
+  "familyTitle": "عوامل نمو التجارة الاجتماعية",
+  "familyIntro": [
+   "تتناول المجموعة ما يدفع التجارة الاجتماعية للنمو: الدخول بهوية اجتماعية، وإشعارات الشبكة، وتوصيات الأصدقاء الموثوقين، وأدوات التسوق التعاوني.",
+   "هدفها التمييز بين تسجيل الدخول والتنبيه، وبين البحث الاجتماعي القائم على التوصية والتعاون المباشر أثناء الشراء."
+  ],
+  "familyOrder": 2,
+  "familySize": 4,
+  "familyIndex": 1
  },
  {
   "origin": "gen",
-  "type": "mcq",
-  "question": "Sharing approval or disapproval of products via a Like button or tweets is:",
-  "options": [
-   "Social sign-on",
-   "Network notification",
-   "Viral blogging",
-   "Flash sales"
-  ],
-  "answerIndex": 1,
-  "answer": "Network notification",
-  "explanation": "✅ Network notification. ❌ Social sign-on للدخول بالهوية، وViral blogging تسويق عبر مدونين، وFlash sales عروض سريعة.",
-  "ar": {
-   "q": "مشاركة القبول أو الرفض لمنتجات عبر زر إعجاب أو تغريدات هي:",
-   "o": {
-    "Social sign-on": "تسجيل الدخول الاجتماعي",
-    "Network notification": "إشعار الشبكة",
-    "Viral blogging": "التدوين الفيروسي",
-    "Flash sales": "المبيعات الخاطفة"
-   }
-  },
+  "type": "tf",
+  "family": "ch5-growth-drivers",
+  "question": "Network notification means signing onto websites using a Facebook or other social network ID.",
+  "answer": false,
+  "explanation": "✅ غلط: تسجيل الدخول بهوية اجتماعية هو Social Sign-on. ❌ Network Notification هو مشاركة القبول أو الرفض بزر الإعجاب أو التغريدات، فتبديل الاسم غيّر الجواب.",
   "ref": {
    "url": "chapters/chapter-5-lesson.html#definition",
    "page": 100,
-   "label": "Network Notification"
-  }
+   "label": "Network Notification مقابل Social Sign-on"
+  },
+  "ar": {
+   "q": "إشعار الشبكة يعني تسجيل الدخول إلى المواقع باستخدام حساب فيسبوك أو هوية شبكة اجتماعية أخرى."
+  },
+  "familyId": "ch5-ch5-growth-drivers",
+  "familyTitle": "عوامل نمو التجارة الاجتماعية",
+  "familyIntro": [
+   "تتناول المجموعة ما يدفع التجارة الاجتماعية للنمو: الدخول بهوية اجتماعية، وإشعارات الشبكة، وتوصيات الأصدقاء الموثوقين، وأدوات التسوق التعاوني.",
+   "هدفها التمييز بين تسجيل الدخول والتنبيه، وبين البحث الاجتماعي القائم على التوصية والتعاون المباشر أثناء الشراء."
+  ],
+  "familyOrder": 2,
+  "familySize": 4,
+  "familyIndex": 2
  },
  {
   "origin": "gen",
   "type": "mcq",
-  "question": "Recommendations from online trusted friends are the driver called:",
+  "family": "ch5-growth-drivers",
+  "question": "Which factor driving the growth of social commerce is described as recommendations from online trusted friends?",
   "options": [
-   "Social search",
-   "Social ads",
-   "Crowdsourcing",
-   "Social support"
+   "Social Search",
+   "Social Sign-on",
+   "Network Notification",
+   "Online Collaborative Shopping Tools"
   ],
   "answerIndex": 0,
-  "answer": "Social search",
-  "explanation": "✅ Social search. ❌ Social ads إعلانات عرض، وCrowdsourcing طلب نصيحة جماعية كنموذج، وSocial support مساعدة الزباين لبعض.",
-  "ar": {
-   "q": "التوصيات من أصدقاء موثوقين أونلاين هي المحرك المسمى:",
-   "o": {
-    "Social search": "البحث الاجتماعي",
-    "Social ads": "إعلانات اجتماعية",
-    "Crowdsourcing": "التمويل/المساهمة الجماعية",
-    "Social support": "الدعم الاجتماعي"
-   }
-  },
+  "explanation": "✅ Social Search: توصيات تأتي من أصدقاء موثوقين على الإنترنت. ❌ أما الباقي فغلط: Social Sign-on: تسجيل الدخول إلى المواقع باستخدام حساب فيسبوك أو هوية شبكة اجتماعية أخرى؛ Network Notification: مشاركة القبول أو الرفض للمنتجات والخدمات والمحتوى عبر زر الإعجاب في فيسبوك أو تغريدات تويتر؛ Online Collaborative Shopping Tools: أدوات تتيح للمتسوقين التعاون أثناء التسوق على الإنترنت، وهي عامل نمو مذكور بالكتاب إلى جانب العوامل الثلاثة الأخرى. الكلمة المفتاح هون: «توصيات من أصدقاء موثوقين على الإنترنت».",
   "ref": {
    "url": "chapters/chapter-5-lesson.html#definition",
    "page": 100,
    "label": "Social Search"
-  }
+  },
+  "ar": {
+   "q": "أي عامل يدفع نمو التجارة الاجتماعية يوصف بأنه توصيات من أصدقاء موثوقين على الإنترنت؟",
+   "o": {
+    "Social Search": "البحث الاجتماعي",
+    "Social Sign-on": "تسجيل الدخول الاجتماعي",
+    "Network Notification": "إشعار الشبكة",
+    "Online Collaborative Shopping Tools": "أدوات التسوق التعاوني على الإنترنت"
+   }
+  },
+  "familyId": "ch5-ch5-growth-drivers",
+  "familyTitle": "عوامل نمو التجارة الاجتماعية",
+  "familyIntro": [
+   "تتناول المجموعة ما يدفع التجارة الاجتماعية للنمو: الدخول بهوية اجتماعية، وإشعارات الشبكة، وتوصيات الأصدقاء الموثوقين، وأدوات التسوق التعاوني.",
+   "هدفها التمييز بين تسجيل الدخول والتنبيه، وبين البحث الاجتماعي القائم على التوصية والتعاون المباشر أثناء الشراء."
+  ],
+  "familyOrder": 2,
+  "familySize": 4,
+  "familyIndex": 3
  },
  {
   "origin": "gen",
   "type": "mcq",
-  "question": "A major origin of social commerce was the development of:",
+  "family": "ch5-growth-drivers",
+  "question": "Which factor driving the growth of social commerce is described as online tools that allow shoppers to collaborate while shopping?",
   "options": [
-   "Web 2.0 technologies",
-   "Desktop publishing",
-   "Paper catalogues",
-   "Television advertising"
-  ],
-  "answerIndex": 0,
-  "answer": "Web 2.0 technologies",
-  "explanation": "✅ Web 2.0 بمدوناتها وويكي وشبكاتها. ❌ النشر المكتبي والكتالوجات الورقية وإعلان التلفزيون مو جذورها بالكتاب.",
-  "ar": {
-   "q": "أصل رئيسي للتجارة الاجتماعية كان تطور:",
-   "o": {
-    "Web 2.0 technologies": "تقنيات الويب 2.0",
-    "Desktop publishing": "النشر المكتبي",
-    "Paper catalogues": "الكتالوجات الورقية",
-    "Television advertising": "الإعلان التلفزيوني"
-   }
-  },
-  "ref": {
-   "url": "chapters/chapter-5-lesson.html#evolution",
-   "page": 100,
-   "label": "جذور التجارة الاجتماعية"
-  }
- },
- {
-  "origin": "gen",
-  "type": "tf",
-  "question": "With social media, marketing communication changed from a monologue controlled by marketers to a dialogue with Internet users.",
-  "options": [
-   "True",
-   "False"
-  ],
-  "answerIndex": 0,
-  "answer": true,
-  "explanation": "✅ صح، هاد التحول الأساسي بالكتاب. ❌ مو غلط لأنو الزباين صاروا يشاركوا ويعلّقوا ويصنعوا محتوى.",
-  "ar": {
-   "q": "مع وسائل التواصل الاجتماعي تغيّر الاتصال التسويقي من مونولوج يتحكم به المسوّقون إلى حوار مع مستخدمي الإنترنت.",
-   "o": {
-    "True": "صح",
-    "False": "خطأ"
-   }
-  },
-  "ref": {
-   "url": "chapters/chapter-5-lesson.html#evolution",
-   "page": 101,
-   "label": "من مونولوج لحوار"
-  }
- },
- {
-  "origin": "gen",
-  "type": "mcq",
-  "question": "Social media facilitated a shift from product-oriented platforms to platforms that are strongly:",
-  "options": [
-   "Seller-oriented only",
-   "Customer-oriented",
-   "Government-oriented",
-   "Technology-oriented only"
+   "Social Sign-on",
+   "Online Collaborative Shopping Tools",
+   "Network Notification",
+   "Social Search"
   ],
   "answerIndex": 1,
-  "answer": "Customer-oriented",
-  "explanation": "✅ منصات موجهة للزبون بقوة. ❌ مو للبائع أو الحكومة، ومو تقنية فقط.",
-  "ar": {
-   "q": "وسائل التواصل الاجتماعي سهّلت التحول من منصات موجهة للمنتج إلى منصات موجهة بقوة نحو:",
-   "o": {
-    "Seller-oriented only": "البائع فقط",
-    "Customer-oriented": "الزبون",
-    "Government-oriented": "الحكومة",
-    "Technology-oriented only": "التقنية فقط"
-   }
-  },
+  "explanation": "✅ Online Collaborative Shopping Tools: أدوات تتيح للمتسوقين التعاون أثناء التسوق على الإنترنت، وهي عامل نمو مذكور بالكتاب إلى جانب العوامل الثلاثة الأخرى. ❌ أما الباقي فغلط: Social Sign-on: تسجيل الدخول إلى المواقع باستخدام حساب فيسبوك أو هوية شبكة اجتماعية أخرى؛ Network Notification: مشاركة القبول أو الرفض للمنتجات والخدمات والمحتوى عبر زر الإعجاب في فيسبوك أو تغريدات تويتر؛ Social Search: توصيات تأتي من أصدقاء موثوقين على الإنترنت. الكلمة المفتاح هون: «أدوات على الإنترنت تتيح للمتسوقين التعاون أثناء التسوق».",
   "ref": {
    "url": "chapters/chapter-5-lesson.html#definition",
    "page": 100,
-   "label": "التحول للزبون"
-  }
+   "label": "Collaborative Shopping Tools"
+  },
+  "ar": {
+   "q": "أي عامل يدفع نمو التجارة الاجتماعية يوصف بأنه أدوات على الإنترنت تتيح للمتسوقين التعاون أثناء التسوق؟",
+   "o": {
+    "Social Sign-on": "تسجيل الدخول الاجتماعي",
+    "Online Collaborative Shopping Tools": "أدوات التسوق التعاوني على الإنترنت",
+    "Network Notification": "إشعار الشبكة",
+    "Social Search": "البحث الاجتماعي"
+   }
+  },
+  "familyId": "ch5-ch5-growth-drivers",
+  "familyTitle": "عوامل نمو التجارة الاجتماعية",
+  "familyIntro": [
+   "تتناول المجموعة ما يدفع التجارة الاجتماعية للنمو: الدخول بهوية اجتماعية، وإشعارات الشبكة، وتوصيات الأصدقاء الموثوقين، وأدوات التسوق التعاوني.",
+   "هدفها التمييز بين تسجيل الدخول والتنبيه، وبين البحث الاجتماعي القائم على التوصية والتعاون المباشر أثناء الشراء."
+  ],
+  "familyOrder": 2,
+  "familySize": 4,
+  "familyIndex": 4
  },
  {
   "origin": "gen",
   "type": "mcq",
-  "question": "Consumers perceive social media sites as more trustworthy mainly because of:",
+  "family": "ch5-benefits-to-whom",
+  "question": "Which of the following is a benefit of social commerce to customers?",
   "options": [
-   "Higher prices",
-   "Erosion of confidence in information from traditional advertising",
-   "Government control",
-   "Lack of user content"
-  ],
-  "answerIndex": 1,
-  "answer": "Erosion of confidence in information from traditional advertising",
-  "explanation": "✅ تراجع الثقة بالإعلان التقليدي. ❌ مو الأسعار ولا سيطرة حكومية، والمحتوى من المستخدمين موجود وبقوة.",
-  "ar": {
-   "q": "المستهلكون يرون مواقع التواصل الاجتماعي أكثر موثوقية أساساً بسبب:",
-   "o": {
-    "Higher prices": "أسعار أعلى",
-    "Erosion of confidence in information from traditional advertising": "تآكل الثقة بالمعلومات من الإعلان التقليدي",
-    "Government control": "سيطرة الحكومة",
-    "Lack of user content": "غياب محتوى المستخدمين"
-   }
-  },
-  "ref": {
-   "url": "chapters/chapter-5-lesson.html#media-networking",
-   "page": 102,
-   "label": "الثقة بالسوشيال ميديا"
-  }
- },
- {
-  "origin": "gen",
-  "type": "mcq",
-  "question": "Six Degrees, started in 1997, closed in 2000 mainly because it:",
-  "options": [
-   "Had too many users",
-   "Was unable to generate sufficient revenue",
-   "Was bought by Facebook",
-   "Became LinkedIn"
-  ],
-  "answerIndex": 1,
-  "answer": "Was unable to generate sufficient revenue",
-  "explanation": "✅ ما قدر يولّد إيراد كافي. ❌ مو كثرة مستخدمين، ومو شراء فيسبوك، وLinkedIn موقع مستقل من 2003.",
-  "ar": {
-   "q": "أغلق موقع Six Degrees الذي بدأ عام 1997 في عام 2000 أساساً لأنه:",
-   "o": {
-    "Had too many users": "كان لديه مستخدمون كثر جداً",
-    "Was unable to generate sufficient revenue": "لم يستطع توليد إيراد كافٍ",
-    "Was bought by Facebook": "اشتراه فيسبوك",
-    "Became LinkedIn": "أصبح LinkedIn"
-   }
-  },
-  "ref": {
-   "url": "chapters/chapter-5-lesson.html#media-networking",
-   "page": 103,
-   "label": "Six Degrees"
-  }
- },
- {
-  "origin": "gen",
-  "type": "mcq",
-  "question": "LinkedIn, founded in 2003, is mainly devoted to:",
-  "options": [
-   "Photo sharing",
-   "Facilitating business contacts",
-   "Expiring photos",
-   "Short tweets"
-  ],
-  "answerIndex": 1,
-  "answer": "Facilitating business contacts",
-  "explanation": "✅ علاقات أعمال ووظائف وفرص. ❌ الصور لـFlickr/Instagram، والمؤقتة Snapchat، والتغريدات Twitter.",
-  "ar": {
-   "q": "LinkedIn الذي تأسس عام 2003 مخصص أساساً لـ:",
-   "o": {
-    "Photo sharing": "مشاركة الصور",
-    "Facilitating business contacts": "تسهيل علاقات الأعمال",
-    "Expiring photos": "صور مؤقتة",
-    "Short tweets": "تغريدات قصيرة"
-   }
-  },
-  "ref": {
-   "url": "chapters/chapter-5-lesson.html#media-networking",
-   "page": 104,
-   "label": "LinkedIn"
-  }
- },
- {
-  "origin": "gen",
-  "type": "tf",
-  "question": "By 2008, Facebook had overtaken MySpace as the leading social networking site in the world.",
-  "options": [
-   "True",
-   "False"
-  ],
-  "answerIndex": 0,
-  "answer": true,
-  "explanation": "✅ صح حسب الكتاب. ❌ مو غلط لأنو فيسبوك توسع 2006 وتجاوز MySpace بـ2008.",
-  "ar": {
-   "q": "بحلول عام 2008 تجاوز فيسبوك MySpace كأهم موقع تواصل اجتماعي في العالم.",
-   "o": {
-    "True": "صح",
-    "False": "خطأ"
-   }
-  },
-  "ref": {
-   "url": "chapters/chapter-5-lesson.html#media-networking",
-   "page": 104,
-   "label": "Facebook"
-  }
- },
- {
-  "origin": "gen",
-  "type": "mcq",
-  "question": "Which is a benefit of social commerce to customers?",
-  "options": [
-   "Free word-of-mouth marketing for vendors",
-   "Better search engine rankings",
-   "Easy recommendations from friends and other customers",
-   "Faster recruitment"
+   "Vendors get free word-of-mouth marketing",
+   "Faster and less costly recruitment with a larger reach to candidates",
+   "It is easy to get recommendations from friends and other customers",
+   "Better search engine rankings"
   ],
   "answerIndex": 2,
-  "answer": "Easy recommendations from friends and other customers",
-  "explanation": "✅ توصيات سهلة فائدة زباين. ❌ الكلامي المجاني وترتيب البحث للبائعين، والتوظيف لشركات تانية.",
-  "ar": {
-   "q": "أي مما يلي فائدة للتجارة الاجتماعية للزبائن؟",
-   "o": {
-    "Free word-of-mouth marketing for vendors": "تسويق كلامي مجاني للبائعين",
-    "Better search engine rankings": "ترتيب أفضل بمحركات البحث",
-    "Easy recommendations from friends and other customers": "توصيات سهلة من الأصدقاء وزبائن آخرين",
-    "Faster recruitment": "توظيف أسرع"
-   }
-  },
+  "explanation": "✅ It is easy to get recommendations from friends and other customers: فائدة للزبائن لأن التوصيات تزيد الثقة وتساعد على قرار الشراء. ❌ أما الباقي فغلط: Vendors get free word-of-mouth marketing: فائدة لتجار التجزئة، وهي فخ سؤال آخر الفصل إذا نُسبت للزبائن؛ Faster and less costly recruitment with a larger reach to candidates: فائدة لأنواع أخرى من المؤسسات؛ Better search engine rankings: فائدة لتجار التجزئة. الكلمة المفتاح هون: «الزبائن».",
   "ref": {
    "url": "chapters/chapter-5-lesson.html#benefits",
    "page": 106,
-   "label": "فوائد الزباين"
-  }
+   "label": "فوائد للزبائن"
+  },
+  "ar": {
+   "q": "أي مما يلي يُعد فائدة من فوائد التجارة الاجتماعية تعود على الزبائن؟",
+   "o": {
+    "Vendors get free word-of-mouth marketing": "يحصل البائعون على تسويق مجاني بالكلام المنقول بين الناس",
+    "Faster and less costly recruitment with a larger reach to candidates": "توظيف أسرع وأقل كلفة مع وصول أوسع إلى المرشحين",
+    "It is easy to get recommendations from friends and other customers": "يسهل الحصول على توصيات من الأصدقاء وزبائن آخرين",
+    "Better search engine rankings": "تحسين ترتيب الموقع في محركات البحث"
+   }
+  },
+  "familyId": "ch5-ch5-benefits-to-whom",
+  "familyTitle": "فوائد التجارة الاجتماعية: لمَن تعود؟",
+  "familyIntro": [
+   "تعرض المجموعة فوائد التجارة الاجتماعية موزعة على الزبائن وتجار التجزئة والمؤسسات الأخرى، من التوصيات والدعم إلى التسويق الشفهي والتوظيف والعثور على الخبراء.",
+   "هدفها ربط كل فائدة بصاحبها بدقة، فلا تُنسب زيادة الزيارات والمبيعات للزبون ولا سهولة التوصيات للتاجر."
+  ],
+  "familyOrder": 3,
+  "familySize": 6,
+  "familyIndex": 1
  },
  {
   "origin": "gen",
   "type": "mcq",
-  "question": "Purchases better matched with needs and tastes mainly increase satisfaction and reduce:",
+  "family": "ch5-benefits-to-whom",
+  "question": "Which of the following is a benefit of social commerce to retailers?",
   "options": [
-   "Product choice decision time",
-   "Website traffic",
-   "Brand awareness",
-   "Recruitment cost"
+   "It is easy to get recommendations from friends and other customers",
+   "Locate experts quickly, both internally and externally",
+   "Purchases are better matched with specific needs, wants, tastes, and wishes of customers",
+   "Vendors get free word-of-mouth marketing"
+  ],
+  "answerIndex": 3,
+  "explanation": "✅ Vendors get free word-of-mouth marketing: فائدة لتجار التجزئة، وهي فخ سؤال آخر الفصل إذا نُسبت للزبائن. ❌ أما الباقي فغلط: It is easy to get recommendations from friends and other customers: فائدة للزبائن لأن التوصيات تزيد الثقة وتساعد على قرار الشراء؛ Locate experts quickly, both internally and externally: فائدة لأنواع أخرى من المؤسسات؛ Purchases are better matched with specific needs, wants, tastes, and wishes of customers: فائدة للزبائن تزيد الرضا وتقلل وقت اتخاذ قرار اختيار المنتج. الكلمة المفتاح هون: «تجار التجزئة».",
+  "ref": {
+   "url": "chapters/chapter-5-lesson.html#benefits",
+   "page": 106,
+   "label": "فوائد لتجار التجزئة"
+  },
+  "ar": {
+   "q": "أي مما يلي يُعد فائدة من فوائد التجارة الاجتماعية تعود على تجار التجزئة؟",
+   "o": {
+    "It is easy to get recommendations from friends and other customers": "يسهل الحصول على توصيات من الأصدقاء وزبائن آخرين",
+    "Locate experts quickly, both internally and externally": "العثور على الخبراء بسرعة، داخلياً وخارجياً",
+    "Purchases are better matched with specific needs, wants, tastes, and wishes of customers": "تتوافق المشتريات بشكل أفضل مع حاجات الزبائن ورغباتهم وأذواقهم وأمنياتهم المحددة",
+    "Vendors get free word-of-mouth marketing": "يحصل البائعون على تسويق مجاني بالكلام المنقول بين الناس"
+   }
+  },
+  "familyId": "ch5-ch5-benefits-to-whom",
+  "familyTitle": "فوائد التجارة الاجتماعية: لمَن تعود؟",
+  "familyIntro": [
+   "تعرض المجموعة فوائد التجارة الاجتماعية موزعة على الزبائن وتجار التجزئة والمؤسسات الأخرى، من التوصيات والدعم إلى التسويق الشفهي والتوظيف والعثور على الخبراء.",
+   "هدفها ربط كل فائدة بصاحبها بدقة، فلا تُنسب زيادة الزيارات والمبيعات للزبون ولا سهولة التوصيات للتاجر."
+  ],
+  "familyOrder": 3,
+  "familySize": 6,
+  "familyIndex": 2
+ },
+ {
+  "origin": "gen",
+  "type": "mcq",
+  "family": "ch5-benefits-to-whom",
+  "question": "Which of the following is a benefit of social commerce to other types of enterprises?",
+  "options": [
+   "Faster and less costly recruitment with a larger reach to candidates",
+   "Improved customer loyalty",
+   "Customers are exposed to special deals for large savings",
+   "Increased website traffic, which increases revenue and sales"
   ],
   "answerIndex": 0,
-  "answer": "Product choice decision time",
-  "explanation": "✅ بيقل وقت قرار اختيار المنتج. ❌ زيارات الموقع والوعي بالعلامة فوائد بائعين، وكلفة التوظيف لشركات تانية.",
+  "explanation": "✅ Faster and less costly recruitment with a larger reach to candidates: فائدة لأنواع أخرى من المؤسسات. ❌ أما الباقي فغلط: Improved customer loyalty: فائدة لتجار التجزئة؛ Customers are exposed to special deals for large savings: فائدة للزبائن؛ Increased website traffic, which increases revenue and sales: فائدة لتجار التجزئة. الكلمة المفتاح هون: «أنواع أخرى من المؤسسات».",
+  "ref": {
+   "url": "chapters/chapter-5-lesson.html#benefits",
+   "page": 107,
+   "label": "فوائد لمؤسسات أخرى"
+  },
   "ar": {
-   "q": "المشتريات الأنسب للحاجات والأذواق تزيد الرضا أساساً وتقلل:",
+   "q": "أي مما يلي يُعد فائدة من فوائد التجارة الاجتماعية تعود على أنواع أخرى من المؤسسات؟",
    "o": {
-    "Product choice decision time": "وقت قرار اختيار المنتج",
-    "Website traffic": "زيارات الموقع",
-    "Brand awareness": "الوعي بالعلامة",
-    "Recruitment cost": "كلفة التوظيف"
+    "Faster and less costly recruitment with a larger reach to candidates": "توظيف أسرع وأقل كلفة مع وصول أوسع إلى المرشحين",
+    "Improved customer loyalty": "تحسين ولاء الزبائن",
+    "Customers are exposed to special deals for large savings": "يتعرض الزبائن لعروض خاصة تتيح توفيراً كبيراً",
+    "Increased website traffic, which increases revenue and sales": "زيادة زيارات الموقع، مما يزيد الإيرادات والمبيعات"
    }
   },
+  "familyId": "ch5-ch5-benefits-to-whom",
+  "familyTitle": "فوائد التجارة الاجتماعية: لمَن تعود؟",
+  "familyIntro": [
+   "تعرض المجموعة فوائد التجارة الاجتماعية موزعة على الزبائن وتجار التجزئة والمؤسسات الأخرى، من التوصيات والدعم إلى التسويق الشفهي والتوظيف والعثور على الخبراء.",
+   "هدفها ربط كل فائدة بصاحبها بدقة، فلا تُنسب زيادة الزيارات والمبيعات للزبون ولا سهولة التوصيات للتاجر."
+  ],
+  "familyOrder": 3,
+  "familySize": 6,
+  "familyIndex": 3
+ },
+ {
+  "origin": "gen",
+  "type": "mcq",
+  "family": "ch5-benefits-to-whom",
+  "question": "Which of the following is another benefit of social commerce to customers, related to support after purchase?",
+  "options": [
+   "Better data and metrics on customer preferences",
+   "Customers can help other customers through social support",
+   "Microsegment to reach very small markets at low cost",
+   "Consumers provide feedback on product and service design"
+  ],
+  "answerIndex": 1,
+  "explanation": "✅ Customers can help other customers through social support: فائدة للزبائن اسمها social support. ❌ أما الباقي فغلط: Better data and metrics on customer preferences: فائدة لتجار التجزئة؛ Microsegment to reach very small markets at low cost: فائدة لأنواع أخرى من المؤسسات؛ Consumers provide feedback on product and service design: فائدة لتجار التجزئة. الكلمة المفتاح هون: «الزبائن».",
   "ref": {
    "url": "chapters/chapter-5-lesson.html#benefits",
    "page": 106,
-   "label": "مطابقة الذوق"
-  }
+   "label": "فوائد للزبائن"
+  },
+  "ar": {
+   "q": "أي مما يلي يُعد فائدة أخرى من فوائد التجارة الاجتماعية تعود على الزبائن، وتتعلق بالدعم بعد الشراء؟",
+   "o": {
+    "Better data and metrics on customer preferences": "بيانات ومقاييس أفضل عن تفضيلات الزبائن",
+    "Customers can help other customers through social support": "يستطيع الزبائن مساعدة زبائن آخرين من خلال الدعم الاجتماعي",
+    "Microsegment to reach very small markets at low cost": "التجزئة الدقيقة للوصول إلى أسواق صغيرة جداً بكلفة منخفضة",
+    "Consumers provide feedback on product and service design": "يقدم المستهلكون تغذية راجعة حول تصميم المنتجات والخدمات"
+   }
+  },
+  "familyId": "ch5-ch5-benefits-to-whom",
+  "familyTitle": "فوائد التجارة الاجتماعية: لمَن تعود؟",
+  "familyIntro": [
+   "تعرض المجموعة فوائد التجارة الاجتماعية موزعة على الزبائن وتجار التجزئة والمؤسسات الأخرى، من التوصيات والدعم إلى التسويق الشفهي والتوظيف والعثور على الخبراء.",
+   "هدفها ربط كل فائدة بصاحبها بدقة، فلا تُنسب زيادة الزيارات والمبيعات للزبون ولا سهولة التوصيات للتاجر."
+  ],
+  "familyOrder": 3,
+  "familySize": 6,
+  "familyIndex": 4
  },
  {
   "origin": "gen",
   "type": "mcq",
-  "question": "Which is a benefit of social commerce to retailers?",
+  "family": "ch5-benefits-to-whom",
+  "question": "Which of the following is another benefit of social commerce to retailers, related to traffic and revenue?",
   "options": [
-   "Meeting new friends for travel",
-   "Improved customer loyalty and increased website traffic",
-   "Social support from other customers",
-   "Authentic interactions only"
+   "Customers can help other customers through social support",
+   "Conduct market research quickly and inexpensively",
+   "Increased website traffic, which increases revenue and sales",
+   "Customers are exposed to special deals for large savings"
   ],
-  "answerIndex": 1,
-  "answer": "Improved customer loyalty and increased website traffic",
-  "explanation": "✅ ولاء وزيارات أكتر فائدتا تجار تجزئة. ❌ أصدقاء السفر والدعم الاجتماعي والتفاعل الأصيل فوائد زباين.",
-  "ar": {
-   "q": "أي مما يلي فائدة للتجارة الاجتماعية لتجار التجزئة؟",
-   "o": {
-    "Meeting new friends for travel": "التعرف على أصدقاء جدد للسفر",
-    "Improved customer loyalty and increased website traffic": "ولاء زبائن أفضل وزيارات موقع أكثر",
-    "Social support from other customers": "دعم اجتماعي من زبائن آخرين",
-    "Authentic interactions only": "تفاعلات أصيلة فقط"
-   }
-  },
+  "answerIndex": 2,
+  "explanation": "✅ Increased website traffic, which increases revenue and sales: فائدة لتجار التجزئة. ❌ أما الباقي فغلط: Customers can help other customers through social support: فائدة للزبائن اسمها social support؛ Conduct market research quickly and inexpensively: فائدة لأنواع أخرى من المؤسسات؛ Customers are exposed to special deals for large savings: فائدة للزبائن. الكلمة المفتاح هون: «تجار التجزئة».",
   "ref": {
    "url": "chapters/chapter-5-lesson.html#benefits",
    "page": 107,
-   "label": "فوائد تجار التجزئة"
-  }
+   "label": "فوائد لتجار التجزئة"
+  },
+  "ar": {
+   "q": "أي مما يلي يُعد فائدة أخرى من فوائد التجارة الاجتماعية تعود على تجار التجزئة، وتتعلق بالزيارات والإيرادات؟",
+   "o": {
+    "Customers can help other customers through social support": "يستطيع الزبائن مساعدة زبائن آخرين من خلال الدعم الاجتماعي",
+    "Conduct market research quickly and inexpensively": "إجراء بحوث السوق بسرعة وبكلفة منخفضة",
+    "Increased website traffic, which increases revenue and sales": "زيادة زيارات الموقع، مما يزيد الإيرادات والمبيعات",
+    "Customers are exposed to special deals for large savings": "يتعرض الزبائن لعروض خاصة تتيح توفيراً كبيراً"
+   }
+  },
+  "familyId": "ch5-ch5-benefits-to-whom",
+  "familyTitle": "فوائد التجارة الاجتماعية: لمَن تعود؟",
+  "familyIntro": [
+   "تعرض المجموعة فوائد التجارة الاجتماعية موزعة على الزبائن وتجار التجزئة والمؤسسات الأخرى، من التوصيات والدعم إلى التسويق الشفهي والتوظيف والعثور على الخبراء.",
+   "هدفها ربط كل فائدة بصاحبها بدقة، فلا تُنسب زيادة الزيارات والمبيعات للزبون ولا سهولة التوصيات للتاجر."
+  ],
+  "familyOrder": 3,
+  "familySize": 6,
+  "familyIndex": 5
  },
  {
   "origin": "gen",
   "type": "mcq",
-  "question": "Faster, less costly recruitment with larger reach is a benefit to:",
+  "family": "ch5-benefits-to-whom",
+  "question": "Which of the following is another benefit of social commerce to other types of enterprises, related to finding expertise?",
   "options": [
-   "Customers",
-   "Other types of enterprises",
-   "Only retailers' customers",
-   "Social networks themselves"
+   "Purchases are better matched with specific needs, wants, tastes, and wishes of customers",
+   "Vendors get free word-of-mouth marketing",
+   "Improved customer loyalty",
+   "Locate experts quickly, both internally and externally"
   ],
-  "answerIndex": 1,
-  "answer": "Other types of enterprises",
-  "explanation": "✅ شركات تانية غير تجار التجزئة. ❌ مو فائدة زباين، ومو للشبكات نفسها بهالتصنيف.",
-  "ar": {
-   "q": "التوظيف الأسرع والأقل كلفة وبوصول أكبر هو فائدة لـ:",
-   "o": {
-    "Customers": "الزبائن",
-    "Other types of enterprises": "أنواع أخرى من الشركات",
-    "Only retailers' customers": "زبائن تجار التجزئة فقط",
-    "Social networks themselves": "الشبكات الاجتماعية نفسها"
-   }
-  },
+  "answerIndex": 3,
+  "explanation": "✅ Locate experts quickly, both internally and externally: فائدة لأنواع أخرى من المؤسسات. ❌ أما الباقي فغلط: Purchases are better matched with specific needs, wants, tastes, and wishes of customers: فائدة للزبائن تزيد الرضا وتقلل وقت اتخاذ قرار اختيار المنتج؛ Vendors get free word-of-mouth marketing: فائدة لتجار التجزئة، وهي فخ سؤال آخر الفصل إذا نُسبت للزبائن؛ Improved customer loyalty: فائدة لتجار التجزئة. الكلمة المفتاح هون: «أنواع أخرى من المؤسسات».",
   "ref": {
    "url": "chapters/chapter-5-lesson.html#benefits",
    "page": 107,
-   "label": "فوائد شركات أخرى"
-  }
+   "label": "فوائد لمؤسسات أخرى"
+  },
+  "ar": {
+   "q": "أي مما يلي يُعد فائدة أخرى من فوائد التجارة الاجتماعية تعود على أنواع أخرى من المؤسسات، وتتعلق بالعثور على الخبراء؟",
+   "o": {
+    "Purchases are better matched with specific needs, wants, tastes, and wishes of customers": "تتوافق المشتريات بشكل أفضل مع حاجات الزبائن ورغباتهم وأذواقهم وأمنياتهم المحددة",
+    "Vendors get free word-of-mouth marketing": "يحصل البائعون على تسويق مجاني بالكلام المنقول بين الناس",
+    "Improved customer loyalty": "تحسين ولاء الزبائن",
+    "Locate experts quickly, both internally and externally": "العثور على الخبراء بسرعة، داخلياً وخارجياً"
+   }
+  },
+  "familyId": "ch5-ch5-benefits-to-whom",
+  "familyTitle": "فوائد التجارة الاجتماعية: لمَن تعود؟",
+  "familyIntro": [
+   "تعرض المجموعة فوائد التجارة الاجتماعية موزعة على الزبائن وتجار التجزئة والمؤسسات الأخرى، من التوصيات والدعم إلى التسويق الشفهي والتوظيف والعثور على الخبراء.",
+   "هدفها ربط كل فائدة بصاحبها بدقة، فلا تُنسب زيادة الزيارات والمبيعات للزبون ولا سهولة التوصيات للتاجر."
+  ],
+  "familyOrder": 3,
+  "familySize": 6,
+  "familyIndex": 6
  },
  {
   "origin": "gen",
   "type": "mcq",
-  "question": "In the comparison table, social commerce improves customer service mainly by:",
+  "family": "ch5-limitations",
+  "question": "Which limitation or risk of social commerce is described as potential risks involving security and privacy, possibilities of fraud, and legal concerns in implementation?",
   "options": [
-   "Removing online support",
-   "Joining the conversation where customers are already talking",
-   "Using only statistical calculations",
-   "Stopping product promotion"
+   "Security and Privacy Issues",
+   "Loss of Control over Brand Image",
+   "Difficulty Measuring ROI",
+   "Time Wasting by Employees"
   ],
-  "answerIndex": 1,
-  "answer": "Joining the conversation where customers are already talking",
-  "explanation": "✅ الانضمام لمحادثة الزباين وين ما عم يحكوا. ❌ مو إلغاء الدعم ولا حسابات إحصائية فقط ولا وقف الترويج.",
-  "ar": {
-   "q": "في جدول المقارنة، تحسّن التجارة الاجتماعية خدمة الزبائن أساساً عن طريق:",
-   "o": {
-    "Removing online support": "إلغاء الدعم أونلاين",
-    "Joining the conversation where customers are already talking": "الانضمام للمحادثة حيث يتحدث الزبائن أصلاً",
-    "Using only statistical calculations": "استخدام حسابات إحصائية فقط",
-    "Stopping product promotion": "إيقاف ترويج المنتجات"
-   }
-  },
-  "ref": {
-   "url": "chapters/chapter-5-lesson.html#benefits",
-   "page": 108,
-   "label": "مقارنة الفوائد"
-  }
- },
- {
-  "origin": "gen",
-  "type": "mcq",
-  "question": "Which is a limitation/risk of social commerce?",
-  "options": [
-   "Free word-of-mouth marketing",
-   "Loss of control over brand image and reputation",
-   "Increased customer loyalty",
-   "Better data on preferences"
-  ],
-  "answerIndex": 1,
-  "answer": "Loss of control over brand image and reputation",
-  "explanation": "✅ فقدان السيطرة على السمعة قيد. ❌ الكلامي المجاني والولاء وبيانات التفضيلات فوائد.",
-  "ar": {
-   "q": "أي مما يلي قيد/خطر للتجارة الاجتماعية؟",
-   "o": {
-    "Free word-of-mouth marketing": "تسويق كلامي مجاني",
-    "Loss of control over brand image and reputation": "فقدان السيطرة على صورة العلامة والسمعة",
-    "Increased customer loyalty": "ولاء زبائن أكبر",
-    "Better data on preferences": "بيانات أفضل عن التفضيلات"
-   }
-  },
+  "answerIndex": 0,
+  "explanation": "✅ Security and Privacy Issues: مخاطر أمنية وخصوصية واحتيال وقضايا قانونية ترافق تطبيق التجارة الاجتماعية. ❌ أما الباقي فغلط: Loss of Control over Brand Image: خطر فقدان السيطرة على صورة العلامة وسمعتها في محادثات وسائل التواصل ومواقع تقييم المنتجات، مما قد يؤثر على المبيعات؛ Difficulty Measuring ROI: حاجز أمام تبني Enterprise 2.0 إلى جانب مقاومة التغيير وصعوبة الدمج مع أنظمة تقنية المعلومات الموجودة والأمن؛ Time Wasting by Employees: إضاعة الموظفين الوقت أثناء ساعات العمل، وهي عامل خطر مذكور بالكتاب. الكلمة المفتاح هون: «مخاطر محتملة تتعلق بالأمن والخصوصية وإمكانيات الاحتيال وقضايا قانونية عند التطبيق».",
   "ref": {
    "url": "chapters/chapter-5-lesson.html#limitations",
    "page": 109,
    "label": "قيود التجارة الاجتماعية"
-  }
+  },
+  "ar": {
+   "q": "أي قيد أو خطر من قيود التجارة الاجتماعية يوصف بأنه مخاطر محتملة تتعلق بالأمن والخصوصية وإمكانيات الاحتيال وقضايا قانونية عند التطبيق؟",
+   "o": {
+    "Security and Privacy Issues": "قضايا الأمن والخصوصية",
+    "Loss of Control over Brand Image": "فقدان السيطرة على صورة العلامة",
+    "Difficulty Measuring ROI": "صعوبة قياس العائد على الاستثمار",
+    "Time Wasting by Employees": "إضاعة الموظفين للوقت"
+   }
+  },
+  "familyId": "ch5-ch5-limitations",
+  "familyTitle": "قيود التجارة الاجتماعية ومخاطرها",
+  "familyIntro": [
+   "تجمع المجموعة الوجه الآخر للتجارة الاجتماعية: قضايا الأمن والخصوصية والاحتيال، وفقدان السيطرة على صورة العلامة، وصعوبة قياس العائد، وإضاعة وقت الموظفين.",
+   "هدفها التمييز بين الخطر الأمني والقانوني وخطر السمعة وعوائق التبنّي داخل المؤسسة كالمقاومة للتغيير وصعوبة التكامل."
+  ],
+  "familyOrder": 4,
+  "familySize": 4,
+  "familyIndex": 1
  },
  {
   "origin": "gen",
-  "type": "tf",
-  "question": "Major barriers to Enterprise 2.0 adoption include resistance to change and difficulty measuring return on investment.",
+  "type": "mcq",
+  "family": "ch5-limitations",
+  "question": "Which limitation or risk of social commerce is described as the risk that companies lose control over their brand images and reputations in social media conversations and product review sites, which can affect product sales?",
   "options": [
-   "True",
-   "False"
+   "Security and Privacy Issues",
+   "Loss of Control over Brand Image",
+   "Difficulty Measuring ROI",
+   "Time Wasting by Employees"
   ],
-  "answerIndex": 0,
-  "answer": true,
-  "explanation": "✅ صح، مع صعوبة الدمج والأمن. ❌ مو غلط لأنو هي الحواجز المذكورة بالكتاب.",
+  "answerIndex": 1,
+  "explanation": "✅ Loss of Control over Brand Image: خطر فقدان السيطرة على صورة العلامة وسمعتها في محادثات وسائل التواصل ومواقع تقييم المنتجات، مما قد يؤثر على المبيعات. ❌ أما الباقي فغلط: Security and Privacy Issues: مخاطر أمنية وخصوصية واحتيال وقضايا قانونية ترافق تطبيق التجارة الاجتماعية؛ Difficulty Measuring ROI: حاجز أمام تبني Enterprise 2.0 إلى جانب مقاومة التغيير وصعوبة الدمج مع أنظمة تقنية المعلومات الموجودة والأمن؛ Time Wasting by Employees: إضاعة الموظفين الوقت أثناء ساعات العمل، وهي عامل خطر مذكور بالكتاب. الكلمة المفتاح هون: «خطر أن تفقد الشركات السيطرة على صور علاماتها وسمعتها في محادثات وسائل التواصل الاجتماعي ومواقع تقييم المنتجات، مما قد يؤثر على مبيعات المنتجات».",
+  "ref": {
+   "url": "chapters/chapter-5-lesson.html#limitations",
+   "page": 109,
+   "label": "فقدان السيطرة على السمعة"
+  },
   "ar": {
-   "q": "حواجز تبنّي Enterprise 2.0 الرئيسية تشمل مقاومة التغيير وصعوبة قياس العائد على الاستثمار.",
+   "q": "أي قيد أو خطر من قيود التجارة الاجتماعية يوصف بأنه خطر أن تفقد الشركات السيطرة على صور علاماتها وسمعتها في محادثات وسائل التواصل الاجتماعي ومواقع تقييم المنتجات، مما قد يؤثر على مبيعات المنتجات؟",
    "o": {
-    "True": "صح",
-    "False": "خطأ"
+    "Security and Privacy Issues": "قضايا الأمن والخصوصية",
+    "Loss of Control over Brand Image": "فقدان السيطرة على صورة العلامة",
+    "Difficulty Measuring ROI": "صعوبة قياس العائد على الاستثمار",
+    "Time Wasting by Employees": "إضاعة الموظفين للوقت"
    }
   },
+  "familyId": "ch5-ch5-limitations",
+  "familyTitle": "قيود التجارة الاجتماعية ومخاطرها",
+  "familyIntro": [
+   "تجمع المجموعة الوجه الآخر للتجارة الاجتماعية: قضايا الأمن والخصوصية والاحتيال، وفقدان السيطرة على صورة العلامة، وصعوبة قياس العائد، وإضاعة وقت الموظفين.",
+   "هدفها التمييز بين الخطر الأمني والقانوني وخطر السمعة وعوائق التبنّي داخل المؤسسة كالمقاومة للتغيير وصعوبة التكامل."
+  ],
+  "familyOrder": 4,
+  "familySize": 4,
+  "familyIndex": 2
+ },
+ {
+  "origin": "gen",
+  "type": "mcq",
+  "family": "ch5-limitations",
+  "question": "Which limitation or risk of social commerce is described as a major barrier to adopting Enterprise 2.0, together with resistance to change and difficulties of integration with existing IT systems and security?",
+  "options": [
+   "Security and Privacy Issues",
+   "Loss of Control over Brand Image",
+   "Difficulty Measuring ROI",
+   "Time Wasting by Employees"
+  ],
+  "answerIndex": 2,
+  "explanation": "✅ Difficulty Measuring ROI: حاجز أمام تبني Enterprise 2.0 إلى جانب مقاومة التغيير وصعوبة الدمج مع أنظمة تقنية المعلومات الموجودة والأمن. ❌ أما الباقي فغلط: Security and Privacy Issues: مخاطر أمنية وخصوصية واحتيال وقضايا قانونية ترافق تطبيق التجارة الاجتماعية؛ Loss of Control over Brand Image: خطر فقدان السيطرة على صورة العلامة وسمعتها في محادثات وسائل التواصل ومواقع تقييم المنتجات، مما قد يؤثر على المبيعات؛ Time Wasting by Employees: إضاعة الموظفين الوقت أثناء ساعات العمل، وهي عامل خطر مذكور بالكتاب. الكلمة المفتاح هون: «حاجز رئيسي أمام تبني Enterprise 2.0، إلى جانب مقاومة التغيير وصعوبات الدمج مع أنظمة تقنية المعلومات الموجودة والأمن».",
   "ref": {
    "url": "chapters/chapter-5-lesson.html#limitations",
    "page": 109,
    "label": "حواجز Enterprise 2.0"
-  }
+  },
+  "ar": {
+   "q": "أي قيد أو خطر من قيود التجارة الاجتماعية يوصف بأنه حاجز رئيسي أمام تبني Enterprise 2.0، إلى جانب مقاومة التغيير وصعوبات الدمج مع أنظمة تقنية المعلومات الموجودة والأمن؟",
+   "o": {
+    "Security and Privacy Issues": "قضايا الأمن والخصوصية",
+    "Loss of Control over Brand Image": "فقدان السيطرة على صورة العلامة",
+    "Difficulty Measuring ROI": "صعوبة قياس العائد على الاستثمار",
+    "Time Wasting by Employees": "إضاعة الموظفين للوقت"
+   }
+  },
+  "familyId": "ch5-ch5-limitations",
+  "familyTitle": "قيود التجارة الاجتماعية ومخاطرها",
+  "familyIntro": [
+   "تجمع المجموعة الوجه الآخر للتجارة الاجتماعية: قضايا الأمن والخصوصية والاحتيال، وفقدان السيطرة على صورة العلامة، وصعوبة قياس العائد، وإضاعة وقت الموظفين.",
+   "هدفها التمييز بين الخطر الأمني والقانوني وخطر السمعة وعوائق التبنّي داخل المؤسسة كالمقاومة للتغيير وصعوبة التكامل."
+  ],
+  "familyOrder": 4,
+  "familySize": 4,
+  "familyIndex": 3
  },
  {
   "origin": "gen",
-  "type": "mcq",
-  "question": "Social shopping is also known as:",
-  "options": [
-   "Sales 2.0",
-   "Web 1.0",
-   "M-business",
-   "E-government"
-  ],
-  "answerIndex": 0,
-  "answer": "Sales 2.0",
-  "explanation": "✅ Sales 2.0. ❌ Web 1.0 قبل التفاعل، وM-business تجارة موبايل، والحكومة الإلكترونية قطاع تاني.",
-  "ar": {
-   "q": "التسوق الاجتماعي يُعرف أيضاً باسم:",
-   "o": {
-    "Sales 2.0": "المبيعات 2.0 (Sales 2.0)",
-    "Web 1.0": "الويب 1.0",
-    "M-business": "أعمال الموبايل",
-    "E-government": "الحكومة الإلكترونية"
-   }
-  },
+  "type": "tf",
+  "family": "ch5-limitations",
+  "question": "Time wasting by employees during work hours is a risk factor of social commerce implementation.",
+  "answer": true,
+  "explanation": "✅ صح: الكتاب بيذكرها صراحة بين عوامل الخطر مع الأمن والخصوصية والاحتيال والقضايا القانونية. ❌ مو غلط لأنها قيد مذكور، مو فائدة.",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#social-shopping",
+   "url": "chapters/chapter-5-lesson.html#limitations",
    "page": 109,
-   "label": "Sales 2.0"
-  }
+   "label": "إضاعة وقت الموظفين"
+  },
+  "ar": {
+   "q": "إضاعة الموظفين الوقت أثناء ساعات العمل عامل خطر عند تطبيق التجارة الاجتماعية."
+  },
+  "familyId": "ch5-ch5-limitations",
+  "familyTitle": "قيود التجارة الاجتماعية ومخاطرها",
+  "familyIntro": [
+   "تجمع المجموعة الوجه الآخر للتجارة الاجتماعية: قضايا الأمن والخصوصية والاحتيال، وفقدان السيطرة على صورة العلامة، وصعوبة قياس العائد، وإضاعة وقت الموظفين.",
+   "هدفها التمييز بين الخطر الأمني والقانوني وخطر السمعة وعوائق التبنّي داخل المؤسسة كالمقاومة للتغيير وصعوبة التكامل."
+  ],
+  "familyOrder": 4,
+  "familySize": 4,
+  "familyIndex": 4
  },
  {
   "origin": "gen",
   "type": "mcq",
-  "question": "Huge discounts through flash sales and group buying are examples of:",
+  "family": "ch5-shopping-models",
+  "question": "Which social shopping model is described as a socially oriented shopping model of deal purchases and daily special offers for a short period, with huge discounts?",
   "options": [
-   "Limitations of social commerce",
-   "Drivers of social shopping",
-   "Social ads",
-   "Enterprise barriers"
+   "Shopping Together in Real Time",
+   "Communities and Clubs",
+   "Marketplaces",
+   "Group Buying"
   ],
-  "answerIndex": 1,
-  "answer": "Drivers of social shopping",
-  "explanation": "✅ محركات تسوق اجتماعي. ❌ مو قيود ولا إعلانات عرض ولا حواجز مؤسسات.",
-  "ar": {
-   "q": "الخصومات الضخمة عبر المبيعات الخاطفة والشراء الجماعي أمثلة على:",
-   "o": {
-    "Limitations of social commerce": "قيود التجارة الاجتماعية",
-    "Drivers of social shopping": "محركات التسوق الاجتماعي",
-    "Social ads": "إعلانات اجتماعية",
-    "Enterprise barriers": "حواجز المؤسسات"
-   }
-  },
-  "ref": {
-   "url": "chapters/chapter-5-lesson.html#social-shopping",
-   "page": 110,
-   "label": "محركات التسوق الاجتماعي"
-  }
- },
- {
-  "origin": "gen",
-  "type": "mcq",
-  "question": "Which model lets shoppers invite friends to shop online at the same time from different locations?",
-  "options": [
-   "Group buying",
-   "Shopping together in real time",
-   "Communities and clubs",
-   "Marketplaces"
-  ],
-  "answerIndex": 1,
-  "answer": "Shopping together in real time",
-  "explanation": "✅ التسوق معاً لحظياً. ❌ الشراء الجماعي للخصم، والمجتمعات للمنتديات، والسوق للحفظ والمشاركة.",
-  "ar": {
-   "q": "أي نموذج يتيح للمتسوقين دعوة أصدقائهم للتسوق أونلاين بنفس الوقت من أماكن مختلفة؟",
-   "o": {
-    "Group buying": "الشراء الجماعي",
-    "Shopping together in real time": "التسوق معاً في الوقت الحقيقي",
-    "Communities and clubs": "المجتمعات والنوادي",
-    "Marketplaces": "الأسواق"
-   }
-  },
+  "answerIndex": 3,
+  "explanation": "✅ Group Buying: نموذج تسوق موجه اجتماعياً يقوم على صفقات وعروض يومية خاصة قصيرة المدة وخصومات كبيرة. ❌ أما الباقي فغلط: Shopping Together in Real Time: دعوة المتسوقين أصدقاءهم للتسوق على الإنترنت في الوقت نفسه من أماكن مختلفة والتفاعل لتبادل الآراء؛ Communities and Clubs: منصات ومنتديات مجتمع تربط الناس ببعضهم وبالشركات وبمجتمعات أخرى؛ Marketplaces: سوق تسوق اجتماعي يجمع بين حفظ المنتجات ومشاركتها، ويتابع فيه الأعضاء آخرين لاكتشاف التسوق الرائج. الكلمة المفتاح هون: «نموذج تسوق موجه اجتماعياً يقوم على شراء الصفقات والعروض اليومية الخاصة لمدة قصيرة، مع خصومات كبيرة».",
   "ref": {
    "url": "chapters/chapter-5-lesson.html#social-shopping",
    "page": 111,
-   "label": "نماذج التسوق الاجتماعي"
-  }
+   "label": "Group Buying / Flash Sales"
+  },
+  "ar": {
+   "q": "أي نموذج تسوق اجتماعي يوصف بأنه نموذج تسوق موجه اجتماعياً يقوم على شراء الصفقات والعروض اليومية الخاصة لمدة قصيرة، مع خصومات كبيرة؟",
+   "o": {
+    "Shopping Together in Real Time": "التسوق معاً في الوقت الحقيقي",
+    "Communities and Clubs": "المجتمعات والنوادي",
+    "Marketplaces": "الأسواق الاجتماعية",
+    "Group Buying": "الشراء الجماعي"
+   }
+  },
+  "familyId": "ch5-ch5-shopping-models",
+  "familyTitle": "نماذج التسوق الاجتماعي",
+  "familyIntro": [
+   "تستعرض المجموعة طرق التسوق الاجتماعي: الشراء الجماعي والعروض القصيرة، والتسوق معاً في الوقت الحقيقي، والمجتمعات والنوادي، والأسواق القائمة على المشاركة والمتابعة.",
+   "هدفها التمييز بين النماذج بحسب آليتها: خصم جماعي، أم رفقة متزامنة عن بُعد، أم مجتمع يربط الناس، أم اكتشاف للمنتجات الرائجة."
+  ],
+  "familyOrder": 5,
+  "familySize": 4,
+  "familyIndex": 1
+ },
+ {
+  "origin": "gen",
+  "type": "tf",
+  "family": "ch5-shopping-models",
+  "question": "It is impossible for shoppers on social networks to invite friends in different locations to shop online together in real time.",
+  "answer": false,
+  "explanation": "✅ غلط: هاد بالضبط نموذج Shopping Together in Real Time بالكتاب، بيقدروا يدعوا أصدقاءن ويتفاعلوا رغم اختلاف الأماكن. ❌ كلمة «لا يستطيع» هي الفخ.",
+  "ref": {
+   "url": "chapters/chapter-5-lesson.html#social-shopping",
+   "page": 111,
+   "label": "Shopping Together in Real Time"
+  },
+  "ar": {
+   "q": "يستحيل على المتسوقين على الشبكات الاجتماعية دعوة أصدقاء في أماكن مختلفة للتسوق معاً على الإنترنت في الوقت الحقيقي."
+  },
+  "familyId": "ch5-ch5-shopping-models",
+  "familyTitle": "نماذج التسوق الاجتماعي",
+  "familyIntro": [
+   "تستعرض المجموعة طرق التسوق الاجتماعي: الشراء الجماعي والعروض القصيرة، والتسوق معاً في الوقت الحقيقي، والمجتمعات والنوادي، والأسواق القائمة على المشاركة والمتابعة.",
+   "هدفها التمييز بين النماذج بحسب آليتها: خصم جماعي، أم رفقة متزامنة عن بُعد، أم مجتمع يربط الناس، أم اكتشاف للمنتجات الرائجة."
+  ],
+  "familyOrder": 5,
+  "familySize": 4,
+  "familyIndex": 2
  },
  {
   "origin": "gen",
   "type": "mcq",
-  "question": "A social shopping marketplace mainly combines:",
+  "family": "ch5-shopping-models",
+  "question": "Which social shopping model is described as community platforms and forums that connect people with each other, with businesses, and with other communities?",
   "options": [
-   "Bookmarking and product sharing, following others to find trendy shopping",
-   "Tax calculators and penalties",
-   "Voice portals and IVR",
-   "Recruitment and training"
+   "Communities and Clubs",
+   "Group Buying",
+   "Shopping Together in Real Time",
+   "Marketplaces"
   ],
   "answerIndex": 0,
-  "answer": "Bookmarking and product sharing, following others to find trendy shopping",
-  "explanation": "✅ حفظ ومشاركة منتجات ومتابعة الآخرين. ❌ الضرائب G2C، والصوت من فصل الموبايل، والتوظيف فائدة شركات.",
+  "explanation": "✅ Communities and Clubs: منصات ومنتديات مجتمع تربط الناس ببعضهم وبالشركات وبمجتمعات أخرى. ❌ أما الباقي فغلط: Group Buying: نموذج تسوق موجه اجتماعياً يقوم على صفقات وعروض يومية خاصة قصيرة المدة وخصومات كبيرة؛ Shopping Together in Real Time: دعوة المتسوقين أصدقاءهم للتسوق على الإنترنت في الوقت نفسه من أماكن مختلفة والتفاعل لتبادل الآراء؛ Marketplaces: سوق تسوق اجتماعي يجمع بين حفظ المنتجات ومشاركتها، ويتابع فيه الأعضاء آخرين لاكتشاف التسوق الرائج. الكلمة المفتاح هون: «منصات ومنتديات مجتمع تربط الناس ببعضهم وبالشركات وبمجتمعات أخرى».",
+  "ref": {
+   "url": "chapters/chapter-5-lesson.html#social-shopping",
+   "page": 111,
+   "label": "Communities and Clubs"
+  },
   "ar": {
-   "q": "سوق التسوق الاجتماعي يجمع أساساً:",
+   "q": "أي نموذج تسوق اجتماعي يوصف بأنه منصات ومنتديات مجتمع تربط الناس ببعضهم وبالشركات وبمجتمعات أخرى؟",
    "o": {
-    "Bookmarking and product sharing, following others to find trendy shopping": "الحفظ ومشاركة المنتجات ومتابعة الآخرين لاكتشاف التسوق الرائج",
-    "Tax calculators and penalties": "حاسبات ضرائب ومخالفات",
-    "Voice portals and IVR": "بوابات صوتية وIVR",
-    "Recruitment and training": "توظيف وتدريب"
+    "Communities and Clubs": "المجتمعات والنوادي",
+    "Group Buying": "الشراء الجماعي",
+    "Shopping Together in Real Time": "التسوق معاً في الوقت الحقيقي",
+    "Marketplaces": "الأسواق الاجتماعية"
    }
   },
+  "familyId": "ch5-ch5-shopping-models",
+  "familyTitle": "نماذج التسوق الاجتماعي",
+  "familyIntro": [
+   "تستعرض المجموعة طرق التسوق الاجتماعي: الشراء الجماعي والعروض القصيرة، والتسوق معاً في الوقت الحقيقي، والمجتمعات والنوادي، والأسواق القائمة على المشاركة والمتابعة.",
+   "هدفها التمييز بين النماذج بحسب آليتها: خصم جماعي، أم رفقة متزامنة عن بُعد، أم مجتمع يربط الناس، أم اكتشاف للمنتجات الرائجة."
+  ],
+  "familyOrder": 5,
+  "familySize": 4,
+  "familyIndex": 3
+ },
+ {
+  "origin": "gen",
+  "type": "mcq",
+  "family": "ch5-shopping-models",
+  "question": "Which social shopping model is described as a social shopping marketplace combining bookmarking and product sharing, where members follow others to find trendy shopping?",
+  "options": [
+   "Group Buying",
+   "Marketplaces",
+   "Shopping Together in Real Time",
+   "Communities and Clubs"
+  ],
+  "answerIndex": 1,
+  "explanation": "✅ Marketplaces: سوق تسوق اجتماعي يجمع بين حفظ المنتجات ومشاركتها، ويتابع فيه الأعضاء آخرين لاكتشاف التسوق الرائج. ❌ أما الباقي فغلط: Group Buying: نموذج تسوق موجه اجتماعياً يقوم على صفقات وعروض يومية خاصة قصيرة المدة وخصومات كبيرة؛ Shopping Together in Real Time: دعوة المتسوقين أصدقاءهم للتسوق على الإنترنت في الوقت نفسه من أماكن مختلفة والتفاعل لتبادل الآراء؛ Communities and Clubs: منصات ومنتديات مجتمع تربط الناس ببعضهم وبالشركات وبمجتمعات أخرى. الكلمة المفتاح هون: «سوق تسوق اجتماعي يجمع بين حفظ المنتجات ومشاركتها، يتابع فيه الأعضاء آخرين لاكتشاف التسوق الرائج».",
   "ref": {
    "url": "chapters/chapter-5-lesson.html#social-shopping",
    "page": 111,
    "label": "Marketplaces"
-  }
+  },
+  "ar": {
+   "q": "أي نموذج تسوق اجتماعي يوصف بأنه سوق تسوق اجتماعي يجمع بين حفظ المنتجات ومشاركتها، يتابع فيه الأعضاء آخرين لاكتشاف التسوق الرائج؟",
+   "o": {
+    "Group Buying": "الشراء الجماعي",
+    "Marketplaces": "الأسواق الاجتماعية",
+    "Shopping Together in Real Time": "التسوق معاً في الوقت الحقيقي",
+    "Communities and Clubs": "المجتمعات والنوادي"
+   }
+  },
+  "familyId": "ch5-ch5-shopping-models",
+  "familyTitle": "نماذج التسوق الاجتماعي",
+  "familyIntro": [
+   "تستعرض المجموعة طرق التسوق الاجتماعي: الشراء الجماعي والعروض القصيرة، والتسوق معاً في الوقت الحقيقي، والمجتمعات والنوادي، والأسواق القائمة على المشاركة والمتابعة.",
+   "هدفها التمييز بين النماذج بحسب آليتها: خصم جماعي، أم رفقة متزامنة عن بُعد، أم مجتمع يربط الناس، أم اكتشاف للمنتجات الرائجة."
+  ],
+  "familyOrder": 5,
+  "familySize": 4,
+  "familyIndex": 4
  },
  {
   "origin": "gen",
-  "type": "mcq",
-  "question": "Ratings and reviews in social shopping can come from:",
-  "options": [
-   "Only the seller",
-   "Friends, strangers, experts or independent third-party evaluators",
-   "Only government agencies",
-   "Only advertisers"
-  ],
-  "answerIndex": 1,
-  "answer": "Friends, strangers, experts or independent third-party evaluators",
-  "explanation": "✅ من أصدقاء وحتى غرباء وخبراء ومقيّمين مستقلين. ❌ مو البائع أو الحكومة أو المعلنين فقط.",
-  "ar": {
-   "q": "التقييمات والمراجعات في التسوق الاجتماعي يمكن أن تأتي من:",
-   "o": {
-    "Only the seller": "البائع فقط",
-    "Friends, strangers, experts or independent third-party evaluators": "أصدقاء أو غرباء أو خبراء أو مقيّمين مستقلين",
-    "Only government agencies": "جهات حكومية فقط",
-    "Only advertisers": "المعلنين فقط"
-   }
-  },
+  "type": "tf",
+  "family": "ch5-shopping-aids",
+  "question": "Ratings and reviews are available only from friends whom the shopper personally knows.",
+  "answer": false,
+  "explanation": "✅ غلط: الكتاب بيقول التقييمات من أصدقاء وحتى من ناس ما بتعرفن كالخبراء والمقيّمين المستقلين، وأي مستخدم بيقدر يساهم. ❌ كلمة «فقط» هي الفخ.",
   "ref": {
    "url": "chapters/chapter-5-lesson.html#social-shopping",
    "page": 112,
    "label": "Ratings and Reviews"
-  }
+  },
+  "ar": {
+   "q": "التقييمات والمراجعات متاحة فقط من أصدقاء يعرفهم المتسوق شخصياً."
+  },
+  "familyId": "ch5-ch5-shopping-aids",
+  "familyTitle": "أدوات تساعد على قرار الشراء",
+  "familyIntro": [
+   "تتناول المجموعة مساعدات التسوق الاجتماعي: التقييمات والمراجعات، والتوصيات والإحالات بين المتسوقين، ومحركات مقارنة الأسعار.",
+   "هدفها التمييز بين رأي المشترين العام ونصيحة الأقران المتبادلة والمقارنة الرقمية للسعر، مع الانتباه أن المراجعات ليست حكراً على المعارف."
+  ],
+  "familyOrder": 6,
+  "familySize": 3,
+  "familyIndex": 1
  },
  {
   "origin": "gen",
   "type": "mcq",
-  "question": "The major current revenue source for many social commerce companies is:",
+  "family": "ch5-shopping-aids",
+  "question": "Which social shopping aid is described as recommendation engines that allow shoppers to receive advice from other shoppers and to give advice to others, sometimes combining recommendations in a social network platform with actual sales?",
   "options": [
-   "Subscriptions",
-   "Advertising",
-   "Tax payments",
-   "Recruitment fees"
+   "Ratings and Reviews",
+   "Price Comparison Engines",
+   "Social Recommendations and Referrals",
+   "Discussion Forums"
   ],
-  "answerIndex": 1,
-  "answer": "Advertising",
-  "explanation": "✅ الإعلان، بسبب كثرة الأعضاء والوقت بالشبكات. ❌ الاشتراكات نموذج تطبيقات، والضرائب G2C، ورسوم التوظيف مو المصدر الرئيسي.",
-  "ar": {
-   "q": "مصدر الدخل الحالي الرئيسي لكثير من شركات التجارة الاجتماعية هو:",
-   "o": {
-    "Subscriptions": "الاشتراكات",
-    "Advertising": "الإعلان",
-    "Tax payments": "مدفوعات الضرائب",
-    "Recruitment fees": "رسوم التوظيف"
-   }
-  },
+  "answerIndex": 2,
+  "explanation": "✅ Social Recommendations and Referrals: محركات توصية تتيح للمتسوقين تلقي نصيحة من متسوقين آخرين وتقديمها لهم، وقد تجمع التوصيات في منصة اجتماعية مع مبيعات فعلية. ❌ أما الباقي فغلط: Ratings and Reviews: تقييمات ومراجعات من أصدقاء وحتى من غرباء كالخبراء والمقيّمين المستقلين، ويستطيع أي مستخدم المساهمة بمراجعة؛ Price Comparison Engines: مساعدة تسوق تقليدية في التجارة الإلكترونية لمقارنة الأسعار، مذكورة بالكتاب كمثال على المساعدات المعتادة لا الخاصة بالتجارة الاجتماعية؛ Discussion Forums: منتديات شبكات اجتماعية يفحصها المتسوق ويشارك فيها لمقارنة الأسعار وقراءة مراجعات المنتجات والخدمات. الكلمة المفتاح هون: «محركات توصية تتيح للمتسوقين تلقي نصيحة من متسوقين آخرين وتقديمها لغيرهم، وتجمع أحياناً التوصيات في منصة شبكة اجتماعية مع مبيعات فعلية».",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#social-advertising",
+   "url": "chapters/chapter-5-lesson.html#social-shopping",
    "page": 112,
-   "label": "دخل التجارة الاجتماعية"
-  }
+   "label": "Social Recommendations and Referrals"
+  },
+  "ar": {
+   "q": "أي مساعدة تسوق اجتماعي توصف بأنها محركات توصية تتيح للمتسوقين تلقي نصيحة من متسوقين آخرين وتقديمها لغيرهم، وتجمع أحياناً التوصيات في منصة شبكة اجتماعية مع مبيعات فعلية؟",
+   "o": {
+    "Ratings and Reviews": "التقييمات والمراجعات",
+    "Price Comparison Engines": "محركات مقارنة الأسعار",
+    "Social Recommendations and Referrals": "التوصيات والإحالات الاجتماعية",
+    "Discussion Forums": "منتديات النقاش"
+   }
+  },
+  "familyId": "ch5-ch5-shopping-aids",
+  "familyTitle": "أدوات تساعد على قرار الشراء",
+  "familyIntro": [
+   "تتناول المجموعة مساعدات التسوق الاجتماعي: التقييمات والمراجعات، والتوصيات والإحالات بين المتسوقين، ومحركات مقارنة الأسعار.",
+   "هدفها التمييز بين رأي المشترين العام ونصيحة الأقران المتبادلة والمقارنة الرقمية للسعر، مع الانتباه أن المراجعات ليست حكراً على المعارف."
+  ],
+  "familyOrder": 6,
+  "familySize": 3,
+  "familyIndex": 2
  },
  {
   "origin": "gen",
   "type": "mcq",
-  "question": "Display ads and banners placed in social games and discussion boards are:",
+  "family": "ch5-shopping-aids",
+  "question": "Which social shopping aid is described as a typical e-commerce shopping aid used to compare prices?",
   "options": [
-   "Social apps",
-   "Social ads",
-   "Viral videos",
-   "Group buying"
+   "Ratings and Reviews",
+   "Social Recommendations and Referrals",
+   "Discussion Forums",
+   "Price Comparison Engines"
   ],
-  "answerIndex": 1,
-  "answer": "Social ads",
-  "explanation": "✅ Social ads: إعلان عرض بتشوفو. ❌ Social apps تطبيقات تفاعلية أعقد، والفيديو الفيروسي انتشار كلامي، والشراء الجماعي نموذج تسوق.",
+  "answerIndex": 3,
+  "explanation": "✅ Price Comparison Engines: مساعدة تسوق تقليدية في التجارة الإلكترونية لمقارنة الأسعار، مذكورة بالكتاب كمثال على المساعدات المعتادة لا الخاصة بالتجارة الاجتماعية. ❌ أما الباقي فغلط: Ratings and Reviews: تقييمات ومراجعات من أصدقاء وحتى من غرباء كالخبراء والمقيّمين المستقلين، ويستطيع أي مستخدم المساهمة بمراجعة؛ Social Recommendations and Referrals: محركات توصية تتيح للمتسوقين تلقي نصيحة من متسوقين آخرين وتقديمها لهم، وقد تجمع التوصيات في منصة اجتماعية مع مبيعات فعلية؛ Discussion Forums: منتديات شبكات اجتماعية يفحصها المتسوق ويشارك فيها لمقارنة الأسعار وقراءة مراجعات المنتجات والخدمات. الكلمة المفتاح هون: «مساعدة تسوق تقليدية في التجارة الإلكترونية تُستخدم لمقارنة الأسعار».",
+  "ref": {
+   "url": "chapters/chapter-5-lesson.html#social-shopping",
+   "page": 112,
+   "label": "Shopping Aids"
+  },
   "ar": {
-   "q": "إعلانات العرض والبانرات الموضوعة في ألعاب اجتماعية ولوحات نقاش هي:",
+   "q": "أي مساعدة تسوق اجتماعي توصف بأنها مساعدة تسوق تقليدية في التجارة الإلكترونية تُستخدم لمقارنة الأسعار؟",
    "o": {
-    "Social apps": "تطبيقات اجتماعية",
-    "Social ads": "إعلانات اجتماعية",
-    "Viral videos": "فيديوهات فيروسية",
-    "Group buying": "شراء جماعي"
+    "Ratings and Reviews": "التقييمات والمراجعات",
+    "Social Recommendations and Referrals": "التوصيات والإحالات الاجتماعية",
+    "Discussion Forums": "منتديات النقاش",
+    "Price Comparison Engines": "محركات مقارنة الأسعار"
    }
   },
+  "familyId": "ch5-ch5-shopping-aids",
+  "familyTitle": "أدوات تساعد على قرار الشراء",
+  "familyIntro": [
+   "تتناول المجموعة مساعدات التسوق الاجتماعي: التقييمات والمراجعات، والتوصيات والإحالات بين المتسوقين، ومحركات مقارنة الأسعار.",
+   "هدفها التمييز بين رأي المشترين العام ونصيحة الأقران المتبادلة والمقارنة الرقمية للسعر، مع الانتباه أن المراجعات ليست حكراً على المعارف."
+  ],
+  "familyOrder": 6,
+  "familySize": 3,
+  "familyIndex": 3
+ },
+ {
+  "origin": "gen",
+  "type": "mcq",
+  "family": "ch5-ads-viral",
+  "question": "Which social advertising form is described as display ads and banners placed in social games and discussion boards in social networks?",
+  "options": [
+   "Social Ads",
+   "Social Apps",
+   "Viral Marketing",
+   "Viral Blogging"
+  ],
+  "answerIndex": 0,
+  "explanation": "✅ Social Ads: إعلانات عرض ولافتات توضع في الألعاب الاجتماعية ولوحات النقاش في الشبكات الاجتماعية. ❌ أما الباقي فغلط: Social Apps: تطبيقات تدعم التفاعلات الاجتماعية ومساهمات المستخدمين، وهي أعقد في التنفيذ من الإعلانات الاجتماعية؛ Viral Marketing: طريقة كلام منقول إلكترونياً يخبر فيها الناس غيرهم، غالباً أصدقاءهم، عن منتج أعجبهم أو لم يعجبهم، فينتشر بسرعة وبكلفة قليلة؛ Viral Blogging: تسويق فيروسي يقوم به المدوّنون، مع تنبيه أن المدوّن المدفوع قد يكون منحازاً لمن وظّفه. الكلمة المفتاح هون: «إعلانات عرض ولافتات توضع في الألعاب الاجتماعية ولوحات النقاش في الشبكات الاجتماعية».",
   "ref": {
    "url": "chapters/chapter-5-lesson.html#social-advertising",
    "page": 113,
    "label": "Social Ads"
-  }
+  },
+  "ar": {
+   "q": "أي شكل إعلان اجتماعي يوصف بأنه إعلانات عرض ولافتات توضع في الألعاب الاجتماعية ولوحات النقاش في الشبكات الاجتماعية؟",
+   "o": {
+    "Social Ads": "الإعلانات الاجتماعية",
+    "Social Apps": "التطبيقات الاجتماعية",
+    "Viral Marketing": "التسويق الفيروسي",
+    "Viral Blogging": "التدوين الفيروسي"
+   }
+  },
+  "familyId": "ch5-ch5-ads-viral",
+  "familyTitle": "الإعلان الاجتماعي والانتشار الفيروسي",
+  "familyIntro": [
+   "تعرض المجموعة أشكال الترويج الاجتماعي: الإعلانات الاجتماعية، والتطبيقات الاجتماعية، والتسويق الفيروسي، والتدوين الفيروسي، والفيديو الفيروسي.",
+   "هدفها التمييز بين الإعلان أو التطبيق الذي تصنعه الشركة وانتقال الكلام بين الناس أنفسهم، وبين نسختيه عبر المدوّنين والفيديو."
+  ],
+  "familyOrder": 7,
+  "familySize": 5,
+  "familyIndex": 1
  },
  {
   "origin": "gen",
-  "type": "tf",
-  "question": "Social apps are more complex to implement than social ads because they support social interactions and user contributions.",
+  "type": "mcq",
+  "family": "ch5-ads-viral",
+  "question": "Which social advertising form is described as applications that support social interactions and user contributions, more complex to implement than social ads?",
   "options": [
-   "True",
-   "False"
+   "Social Ads",
+   "Social Apps",
+   "Viral Marketing",
+   "Viral Video"
   ],
-  "answerIndex": 0,
-  "answer": true,
-  "explanation": "✅ صح حسب الكتاب. ❌ مو غلط لأنو التفاعل ومساهمات المستخدمين أعقد من بانر إعلاني.",
-  "ar": {
-   "q": "التطبيقات الاجتماعية أعقد بالتنفيذ من الإعلانات الاجتماعية لأنها تدعم التفاعلات الاجتماعية ومساهمات المستخدمين.",
-   "o": {
-    "True": "صح",
-    "False": "خطأ"
-   }
-  },
+  "answerIndex": 1,
+  "explanation": "✅ Social Apps: تطبيقات تدعم التفاعلات الاجتماعية ومساهمات المستخدمين، وهي أعقد في التنفيذ من الإعلانات الاجتماعية. ❌ أما الباقي فغلط: Social Ads: إعلانات عرض ولافتات توضع في الألعاب الاجتماعية ولوحات النقاش في الشبكات الاجتماعية؛ Viral Marketing: طريقة كلام منقول إلكترونياً يخبر فيها الناس غيرهم، غالباً أصدقاءهم، عن منتج أعجبهم أو لم يعجبهم، فينتشر بسرعة وبكلفة قليلة؛ Viral Video: فيديو يُمرَّر بسرعة من شخص لآخر، أحياناً مع توصية بمشاهدته، وطريقته غير مكلفة. الكلمة المفتاح هون: «تطبيقات تدعم التفاعلات الاجتماعية ومساهمات المستخدمين، وهي أعقد في التنفيذ من الإعلانات الاجتماعية».",
   "ref": {
    "url": "chapters/chapter-5-lesson.html#social-advertising",
    "page": 113,
    "label": "Social Apps"
-  }
+  },
+  "ar": {
+   "q": "أي شكل إعلان اجتماعي يوصف بأنه تطبيقات تدعم التفاعلات الاجتماعية ومساهمات المستخدمين، وهي أعقد في التنفيذ من الإعلانات الاجتماعية؟",
+   "o": {
+    "Social Ads": "الإعلانات الاجتماعية",
+    "Social Apps": "التطبيقات الاجتماعية",
+    "Viral Marketing": "التسويق الفيروسي",
+    "Viral Video": "الفيديو الفيروسي"
+   }
+  },
+  "familyId": "ch5-ch5-ads-viral",
+  "familyTitle": "الإعلان الاجتماعي والانتشار الفيروسي",
+  "familyIntro": [
+   "تعرض المجموعة أشكال الترويج الاجتماعي: الإعلانات الاجتماعية، والتطبيقات الاجتماعية، والتسويق الفيروسي، والتدوين الفيروسي، والفيديو الفيروسي.",
+   "هدفها التمييز بين الإعلان أو التطبيق الذي تصنعه الشركة وانتقال الكلام بين الناس أنفسهم، وبين نسختيه عبر المدوّنين والفيديو."
+  ],
+  "familyOrder": 7,
+  "familySize": 5,
+  "familyIndex": 2
  },
  {
   "origin": "gen",
   "type": "mcq",
-  "question": "Viral marketing is best described as:",
+  "family": "ch5-ads-viral",
+  "question": "Which social advertising form is described as an electronic word-of-mouth method by which people tell others, frequently their friends, about a product they like or dislike, spreading rapidly at minimal cost?",
   "options": [
-   "Paid television advertising",
-   "Electronic word-of-mouth where people tell others about a product they like or dislike",
-   "A tax on social networks",
-   "Group buying only"
+   "Social Ads",
+   "Viral Blogging",
+   "Viral Marketing",
+   "Viral Video"
   ],
-  "answerIndex": 1,
-  "answer": "Electronic word-of-mouth where people tell others about a product they like or dislike",
-  "explanation": "✅ كلامي إلكتروني بينتشر بين الناس. ❌ مو إعلان تلفزيوني مدفوع ولا ضريبة ولا شراء جماعي فقط.",
-  "ar": {
-   "q": "أفضل وصف للتسويق الفيروسي هو:",
-   "o": {
-    "Paid television advertising": "إعلان تلفزيوني مدفوع",
-    "Electronic word-of-mouth where people tell others about a product they like or dislike": "تسويق كلامي إلكتروني يخبر فيه الناس غيرهم عن منتج يعجبهم أو لا يعجبهم",
-    "A tax on social networks": "ضريبة على الشبكات الاجتماعية",
-    "Group buying only": "شراء جماعي فقط"
-   }
-  },
+  "answerIndex": 2,
+  "explanation": "✅ Viral Marketing: طريقة كلام منقول إلكترونياً يخبر فيها الناس غيرهم، غالباً أصدقاءهم، عن منتج أعجبهم أو لم يعجبهم، فينتشر بسرعة وبكلفة قليلة. ❌ أما الباقي فغلط: Social Ads: إعلانات عرض ولافتات توضع في الألعاب الاجتماعية ولوحات النقاش في الشبكات الاجتماعية؛ Viral Blogging: تسويق فيروسي يقوم به المدوّنون، مع تنبيه أن المدوّن المدفوع قد يكون منحازاً لمن وظّفه؛ Viral Video: فيديو يُمرَّر بسرعة من شخص لآخر، أحياناً مع توصية بمشاهدته، وطريقته غير مكلفة. الكلمة المفتاح هون: «طريقة كلام منقول إلكترونياً يخبر فيها الناس غيرهم، غالباً أصدقاءهم، عن منتج أعجبهم أو لم يعجبهم، فينتشر بسرعة وبكلفة قليلة».",
   "ref": {
    "url": "chapters/chapter-5-lesson.html#social-advertising",
    "page": 113,
    "label": "Viral Marketing"
-  }
+  },
+  "ar": {
+   "q": "أي شكل إعلان اجتماعي يوصف بأنه طريقة كلام منقول إلكترونياً يخبر فيها الناس غيرهم، غالباً أصدقاءهم، عن منتج أعجبهم أو لم يعجبهم، فينتشر بسرعة وبكلفة قليلة؟",
+   "o": {
+    "Social Ads": "الإعلانات الاجتماعية",
+    "Viral Blogging": "التدوين الفيروسي",
+    "Viral Marketing": "التسويق الفيروسي",
+    "Viral Video": "الفيديو الفيروسي"
+   }
+  },
+  "familyId": "ch5-ch5-ads-viral",
+  "familyTitle": "الإعلان الاجتماعي والانتشار الفيروسي",
+  "familyIntro": [
+   "تعرض المجموعة أشكال الترويج الاجتماعي: الإعلانات الاجتماعية، والتطبيقات الاجتماعية، والتسويق الفيروسي، والتدوين الفيروسي، والفيديو الفيروسي.",
+   "هدفها التمييز بين الإعلان أو التطبيق الذي تصنعه الشركة وانتقال الكلام بين الناس أنفسهم، وبين نسختيه عبر المدوّنين والفيديو."
+  ],
+  "familyOrder": 7,
+  "familySize": 5,
+  "familyIndex": 3
  },
  {
   "origin": "gen",
   "type": "mcq",
-  "question": "When viral marketing is done by bloggers, it is called:",
+  "family": "ch5-ads-viral",
+  "question": "Which social advertising form is described as viral marketing done by bloggers, where paid bloggers may be biased in favour of those who hire them?",
   "options": [
-   "Viral video",
-   "Viral blogging",
-   "Social sign-on",
-   "Network notification"
+   "Social Apps",
+   "Viral Marketing",
+   "Viral Video",
+   "Viral Blogging"
   ],
-  "answerIndex": 1,
-  "answer": "Viral blogging",
-  "explanation": "✅ Viral blogging، وانتبه لانحياز المدون المدفوع. ❌ الفيديو الفيروسي انتشار فيديو، والدخول الاجتماعي وإشعار الشبكة محركا نمو.",
-  "ar": {
-   "q": "عندما يقوم المدونون بالتسويق الفيروسي يسمى:",
-   "o": {
-    "Viral video": "فيديو فيروسي",
-    "Viral blogging": "تدوين فيروسي",
-    "Social sign-on": "تسجيل دخول اجتماعي",
-    "Network notification": "إشعار شبكة"
-   }
-  },
+  "answerIndex": 3,
+  "explanation": "✅ Viral Blogging: تسويق فيروسي يقوم به المدوّنون، مع تنبيه أن المدوّن المدفوع قد يكون منحازاً لمن وظّفه. ❌ أما الباقي فغلط: Social Apps: تطبيقات تدعم التفاعلات الاجتماعية ومساهمات المستخدمين، وهي أعقد في التنفيذ من الإعلانات الاجتماعية؛ Viral Marketing: طريقة كلام منقول إلكترونياً يخبر فيها الناس غيرهم، غالباً أصدقاءهم، عن منتج أعجبهم أو لم يعجبهم، فينتشر بسرعة وبكلفة قليلة؛ Viral Video: فيديو يُمرَّر بسرعة من شخص لآخر، أحياناً مع توصية بمشاهدته، وطريقته غير مكلفة. الكلمة المفتاح هون: «تسويق فيروسي يقوم به المدوّنون، حيث قد يكون المدوّنون المدفوعون منحازين لمن وظّفهم».",
   "ref": {
    "url": "chapters/chapter-5-lesson.html#social-advertising",
    "page": 113,
    "label": "Viral Blogging"
-  }
+  },
+  "ar": {
+   "q": "أي شكل إعلان اجتماعي يوصف بأنه تسويق فيروسي يقوم به المدوّنون، حيث قد يكون المدوّنون المدفوعون منحازين لمن وظّفهم؟",
+   "o": {
+    "Social Apps": "التطبيقات الاجتماعية",
+    "Viral Marketing": "التسويق الفيروسي",
+    "Viral Video": "الفيديو الفيروسي",
+    "Viral Blogging": "التدوين الفيروسي"
+   }
+  },
+  "familyId": "ch5-ch5-ads-viral",
+  "familyTitle": "الإعلان الاجتماعي والانتشار الفيروسي",
+  "familyIntro": [
+   "تعرض المجموعة أشكال الترويج الاجتماعي: الإعلانات الاجتماعية، والتطبيقات الاجتماعية، والتسويق الفيروسي، والتدوين الفيروسي، والفيديو الفيروسي.",
+   "هدفها التمييز بين الإعلان أو التطبيق الذي تصنعه الشركة وانتقال الكلام بين الناس أنفسهم، وبين نسختيه عبر المدوّنين والفيديو."
+  ],
+  "familyOrder": 7,
+  "familySize": 5,
+  "familyIndex": 4
  },
  {
   "origin": "gen",
   "type": "tf",
-  "question": "Paid bloggers may be biased in favour of those who hire them, which can concern blog readers.",
-  "options": [
-   "True",
-   "False"
-  ],
-  "answerIndex": 0,
+  "family": "ch5-ads-viral",
+  "question": "A viral video is an inexpensive method because people forward the video or its URL to friends and acquaintances.",
   "answer": true,
-  "explanation": "✅ صح، تحذير صريح بالكتاب. ❌ مو غلط لأنو الدفع ممكن يأثر على حياد المدون.",
-  "ar": {
-   "q": "المدونون المدفوعون قد ينحازون لمن وظّفهم، ما قد يقلق قراء المدونة.",
-   "o": {
-    "True": "صح",
-    "False": "خطأ"
-   }
-  },
-  "ref": {
-   "url": "chapters/chapter-5-lesson.html#social-advertising",
-   "page": 113,
-   "label": "انحياز المدونين"
-  }
- },
- {
-  "origin": "gen",
-  "type": "mcq",
-  "question": "A video forwarded rapidly from person to person, sometimes with a recommendation, is:",
-  "options": [
-   "A social app",
-   "A viral video",
-   "A flash sale",
-   "A marketplace"
-  ],
-  "answerIndex": 1,
-  "answer": "A viral video",
-  "explanation": "✅ Viral video. ❌ التطبيق الاجتماعي أداة تفاعل، والمبيعات الخاطفة عرض سريع، والسوق نموذج تسوق.",
-  "ar": {
-   "q": "فيديو يُمرَّر بسرعة من شخص لآخر، أحياناً مع توصية، هو:",
-   "o": {
-    "A social app": "تطبيق اجتماعي",
-    "A viral video": "فيديو فيروسي",
-    "A flash sale": "مبيعات خاطفة",
-    "A marketplace": "سوق"
-   }
-  },
+  "explanation": "✅ صح: الانتشار بيصير بتمرير الناس للفيديو أو رابطه، لهيك الطريقة غير مكلفة. ❌ مو غلط لأنو الكلفة القليلة هي جوهر التسويق الفيروسي بالكتاب.",
   "ref": {
    "url": "chapters/chapter-5-lesson.html#social-advertising",
    "page": 114,
-   "label": "Viral Video"
-  }
+   "label": "Viral Videos"
+  },
+  "ar": {
+   "q": "الفيديو الفيروسي طريقة غير مكلفة لأن الناس يمررون الفيديو أو رابطه إلى الأصدقاء والمعارف."
+  },
+  "familyId": "ch5-ch5-ads-viral",
+  "familyTitle": "الإعلان الاجتماعي والانتشار الفيروسي",
+  "familyIntro": [
+   "تعرض المجموعة أشكال الترويج الاجتماعي: الإعلانات الاجتماعية، والتطبيقات الاجتماعية، والتسويق الفيروسي، والتدوين الفيروسي، والفيديو الفيروسي.",
+   "هدفها التمييز بين الإعلان أو التطبيق الذي تصنعه الشركة وانتقال الكلام بين الناس أنفسهم، وبين نسختيه عبر المدوّنين والفيديو."
+  ],
+  "familyOrder": 7,
+  "familySize": 5,
+  "familyIndex": 5
  },
  {
   "origin": "gen",
   "type": "mcq",
-  "question": "Debeḥ's customers share reviews and invite friends to choose gifts together online. This mainly illustrates:",
+  "family": "ch5-networking-sites",
+  "question": "Which social networking site is described as a site devoted to facilitating business contacts, where users build a list of trusted business contacts to find jobs, employees, or business opportunities?",
   "options": [
-   "Social shopping",
-   "G2C",
-   "Mobile IP",
-   "Enterprise barriers"
+   "LinkedIn",
+   "Twitter",
+   "Snapchat",
+   "YouTube"
   ],
   "answerIndex": 0,
-  "answer": "Social shopping",
-  "explanation": "✅ تسوق اجتماعي: مراجعات ومشاركة وتسوق مع أصدقاء. ❌ G2C حكومة لمواطن، وMobile IP تقنية موبايل، والحواجز قيود تبنّي.",
+  "explanation": "✅ LinkedIn: موقع مخصص لتسهيل اتصالات الأعمال، يبني فيه المستخدم قائمة اتصالات موثوقة للوظائف وفرص الأعمال. ❌ أما الباقي فغلط: Twitter: موقع يتيح إرسال رسائل قصيرة لمن يشتركون في متابعتها وتسمى تغريدات؛ Snapchat: موقع يتيح إرسال صور وفيديوهات مرفقة بنص ورسوم تنتهي بعد وقت قصير؛ YouTube: موقع عمّم إدراج الفيديوهات في مواقع الشبكات الاجتماعية. الكلمة المفتاح هون: «موقع مخصص لتسهيل اتصالات الأعمال، يبني فيه المستخدمون قائمة اتصالات أعمال موثوقة للعثور على وظائف أو موظفين أو فرص أعمال».",
+  "ref": {
+   "url": "chapters/chapter-5-lesson.html#media-networking",
+   "page": 104,
+   "label": "LinkedIn"
+  },
   "ar": {
-   "q": "زبائن ديبة يشاركون المراجعات ويدعون أصدقاءهم لاختيار الهدايا معاً أونلاين. هذا يوضح أساساً:",
+   "q": "أي موقع شبكة اجتماعية يوصف بأنه موقع مخصص لتسهيل اتصالات الأعمال، يبني فيه المستخدمون قائمة اتصالات أعمال موثوقة للعثور على وظائف أو موظفين أو فرص أعمال؟",
    "o": {
-    "Social shopping": "التسوق الاجتماعي",
-    "G2C": "من الحكومة إلى المستهلك",
-    "Mobile IP": "IP المتنقل",
-    "Enterprise barriers": "حواجز المؤسسات"
+    "LinkedIn": "لينكدإن",
+    "Twitter": "تويتر",
+    "Snapchat": "سناب شات",
+    "YouTube": "يوتيوب"
    }
   },
-  "ref": {
-   "url": "chapters/chapter-5-lesson.html#social-shopping",
-   "page": 109,
-   "label": "مثال ديبة"
-  }
+  "familyId": "ch5-ch5-networking-sites",
+  "familyTitle": "مواقع شبكات اجتماعية بوظائف مختلفة",
+  "familyIntro": [
+   "تقارن المجموعة ثلاثة مواقع من زاوية وظيفتها: لينكدإن للعلاقات المهنية، وتويتر للرسائل القصيرة والمتابعة، وسناب شات للصور والفيديو المؤقت.",
+   "هدفها ربط كل موقع بما يميّزه فعلاً — عمل، أم تغريد، أم محتوى يختفي — لا بمجرد شهرته."
+  ],
+  "familyOrder": 8,
+  "familySize": 3,
+  "familyIndex": 1
  },
  {
   "origin": "gen",
   "type": "mcq",
-  "question": "Which benefit belongs to other enterprises rather than customers or retailers?",
+  "family": "ch5-networking-sites",
+  "question": "Which social networking site is described as a site offering a way to send short messages, called tweets, to other users who sign up to follow them?",
   "options": [
-   "Easy recommendations from friends",
-   "Free word-of-mouth marketing",
-   "Conducting market research quickly and inexpensively",
-   "Added shopping convenience"
+   "LinkedIn",
+   "Twitter",
+   "Snapchat",
+   "YouTube"
   ],
-  "answerIndex": 2,
-  "answer": "Conducting market research quickly and inexpensively",
-  "explanation": "✅ بحث سوق سريع ورخيص فائدة شركات تانية. ❌ التوصيات والراحة للزباين، والكلامي المجاني لتجار التجزئة.",
+  "answerIndex": 1,
+  "explanation": "✅ Twitter: موقع يتيح إرسال رسائل قصيرة لمن يشتركون في متابعتها وتسمى تغريدات. ❌ أما الباقي فغلط: LinkedIn: موقع مخصص لتسهيل اتصالات الأعمال، يبني فيه المستخدم قائمة اتصالات موثوقة للوظائف وفرص الأعمال؛ Snapchat: موقع يتيح إرسال صور وفيديوهات مرفقة بنص ورسوم تنتهي بعد وقت قصير؛ YouTube: موقع عمّم إدراج الفيديوهات في مواقع الشبكات الاجتماعية. الكلمة المفتاح هون: «موقع يقدم طريقة لإرسال رسائل قصيرة تسمى تغريدات إلى مستخدمين آخرين يشتركون في متابعتها».",
+  "ref": {
+   "url": "chapters/chapter-5-lesson.html#media-networking",
+   "page": 105,
+   "label": "Twitter"
+  },
   "ar": {
-   "q": "أي فائدة تخص شركات أخرى لا الزبائن أو تجار التجزئة؟",
+   "q": "أي موقع شبكة اجتماعية يوصف بأنه موقع يقدم طريقة لإرسال رسائل قصيرة تسمى تغريدات إلى مستخدمين آخرين يشتركون في متابعتها؟",
    "o": {
-    "Easy recommendations from friends": "توصيات سهلة من الأصدقاء",
-    "Free word-of-mouth marketing": "تسويق كلامي مجاني",
-    "Conducting market research quickly and inexpensively": "إجراء بحث سوق بسرعة وكلفة قليلة",
-    "Added shopping convenience": "راحة تسوق إضافية"
+    "LinkedIn": "لينكدإن",
+    "Twitter": "تويتر",
+    "Snapchat": "سناب شات",
+    "YouTube": "يوتيوب"
    }
   },
+  "familyId": "ch5-ch5-networking-sites",
+  "familyTitle": "مواقع شبكات اجتماعية بوظائف مختلفة",
+  "familyIntro": [
+   "تقارن المجموعة ثلاثة مواقع من زاوية وظيفتها: لينكدإن للعلاقات المهنية، وتويتر للرسائل القصيرة والمتابعة، وسناب شات للصور والفيديو المؤقت.",
+   "هدفها ربط كل موقع بما يميّزه فعلاً — عمل، أم تغريد، أم محتوى يختفي — لا بمجرد شهرته."
+  ],
+  "familyOrder": 8,
+  "familySize": 3,
+  "familyIndex": 2
+ },
+ {
+  "origin": "gen",
+  "type": "mcq",
+  "family": "ch5-networking-sites",
+  "question": "Which social networking site is described as a site allowing users to send text- and drawing-annotated photos and videos that expire after a short amount of time?",
+  "options": [
+   "LinkedIn",
+   "Twitter",
+   "Snapchat",
+   "YouTube"
+  ],
+  "answerIndex": 2,
+  "explanation": "✅ Snapchat: موقع يتيح إرسال صور وفيديوهات مرفقة بنص ورسوم تنتهي بعد وقت قصير. ❌ أما الباقي فغلط: LinkedIn: موقع مخصص لتسهيل اتصالات الأعمال، يبني فيه المستخدم قائمة اتصالات موثوقة للوظائف وفرص الأعمال؛ Twitter: موقع يتيح إرسال رسائل قصيرة لمن يشتركون في متابعتها وتسمى تغريدات؛ YouTube: موقع عمّم إدراج الفيديوهات في مواقع الشبكات الاجتماعية. الكلمة المفتاح هون: «موقع يتيح للمستخدمين إرسال صور وفيديوهات مرفقة بنص ورسوم تنتهي بعد وقت قصير».",
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#benefits",
-   "page": 107,
-   "label": "فوائد شركات أخرى"
-  }
+   "url": "chapters/chapter-5-lesson.html#media-networking",
+   "page": 105,
+   "label": "Snapchat"
+  },
+  "ar": {
+   "q": "أي موقع شبكة اجتماعية يوصف بأنه موقع يتيح للمستخدمين إرسال صور وفيديوهات مرفقة بنص ورسوم تنتهي بعد وقت قصير؟",
+   "o": {
+    "LinkedIn": "لينكدإن",
+    "Twitter": "تويتر",
+    "Snapchat": "سناب شات",
+    "YouTube": "يوتيوب"
+   }
+  },
+  "familyId": "ch5-ch5-networking-sites",
+  "familyTitle": "مواقع شبكات اجتماعية بوظائف مختلفة",
+  "familyIntro": [
+   "تقارن المجموعة ثلاثة مواقع من زاوية وظيفتها: لينكدإن للعلاقات المهنية، وتويتر للرسائل القصيرة والمتابعة، وسناب شات للصور والفيديو المؤقت.",
+   "هدفها ربط كل موقع بما يميّزه فعلاً — عمل، أم تغريد، أم محتوى يختفي — لا بمجرد شهرته."
+  ],
+  "familyOrder": 8,
+  "familySize": 3,
+  "familyIndex": 3
  }
 ];

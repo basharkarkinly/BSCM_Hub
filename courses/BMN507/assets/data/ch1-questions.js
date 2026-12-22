@@ -189,763 +189,1075 @@ const CH1_POOL = [
  {
   "origin": "gen",
   "type": "mcq",
-  "question": "Debeḥ orders packaging materials online from her supplier. This is an example of:",
+  "family": "التعريفات والنطاق",
+  "question": "Which concept is the broader one, covering internal processes such as procurement, logistics, stock control and order tracking as well as transactions with customers and suppliers?",
   "options": [
-   "Sell-side e-commerce",
-   "Buy-side e-commerce",
-   "Social commerce",
-   "M-commerce only"
+   "E-commerce",
+   "E-business",
+   "M-commerce",
+   "Social commerce"
   ],
   "answerIndex": 1,
-  "explanation": "✅ Buy-side: ديبة عم تشتري موارد لشغلها من مورّد. ❌ Sell-side e-commerce: Sell-side لو عم تبيع لزباينها. ❌ Social commerce: ما في ويب اجتماعي ولا محتوى مستخدمين هون. ❌ M-commerce only: الجهاز ما انذكر، والتصنيف هون حسب اتجاه المعاملة.",
-  "ar": {
-   "q": "ديبة تطلب مواد التغليف أونلاين من مورّدها. هذا مثال على:",
-   "o": {
-    "Sell-side e-commerce": "تجارة جانب البيع",
-    "Buy-side e-commerce": "تجارة جانب الشراء",
-    "Social commerce": "التجارة الاجتماعية",
-    "M-commerce only": "تجارة الموبايل فقط"
-   }
-  },
-  "ref": {
-   "url": "chapters/chapter-1-lesson.html#buy-sell",
-   "page": 14,
-   "label": "جانب الشراء"
-  }
- },
- {
-  "origin": "gen",
-  "type": "mcq",
-  "question": "Which benefit is tangible?",
-  "options": [
-   "Corporate image communication",
-   "Enhancement of brand",
-   "Increased sales from new customers and new markets",
-   "Learning for the future"
-  ],
-  "answerIndex": 2,
-  "explanation": "✅ زيادة المبيعات إيراد بينحسب بالمال، فهي Tangible. ❌ Corporate image communication: صورة الشركة فائدة غير ملموسة بالكتاب. ❌ Enhancement of brand: تعزيز العلامة غير ملموس. ❌ Learning for the future: التعلم للمستقبل غير ملموس.",
-  "ar": {
-   "q": "أي فائدة تُعتبر ملموسة؟",
-   "o": {
-    "Corporate image communication": "تواصل صورة الشركة",
-    "Enhancement of brand": "تعزيز العلامة",
-    "Increased sales from new customers and new markets": "زيادة المبيعات من زبائن وأسواق جديدة",
-    "Learning for the future": "التعلم للمستقبل"
-   }
-  },
-  "ref": {
-   "url": "chapters/chapter-1-lesson.html#tangible-intangible",
-   "page": 19,
-   "label": "فوائد ملموسة"
-  }
- },
- {
-  "origin": "gen",
-  "type": "mcq",
-  "question": "Which is a limitation of e-commerce to consumers?",
-  "options": [
-   "Price wars from international competition",
-   "Customers cannot touch and feel goods sold online",
-   "Compatibility of older and newer technology",
-   "Ease of copying business models"
-  ],
-  "answerIndex": 1,
-  "explanation": "✅ غياب اللمس والاتصال الفيزيائي قيد مستهلكين مذكور بالكتاب. ❌ Price wars from international competition: حروب الأسعار قيد منظمات. ❌ Compatibility of older and newer technology: توافق التقنية قيد منظمات. ❌ Ease of copying business models: سهولة نسخ النماذج ضغط على المنظمات.",
-  "ar": {
-   "q": "أي مما يلي قيد للتجارة الإلكترونية على المستهلكين؟",
-   "o": {
-    "Price wars from international competition": "حروب أسعار من المنافسة العالمية",
-    "Customers cannot touch and feel goods sold online": "الزبائن ما بيقدروا يلمسوا البضاعة المباعة أونلاين",
-    "Compatibility of older and newer technology": "توافق التقنية القديمة والجديدة",
-    "Ease of copying business models": "سهولة نسخ نماذج الأعمال"
-   }
-  },
-  "ref": {
-   "url": "chapters/chapter-1-lesson.html#limitations",
-   "page": 21,
-   "label": "قيود المستهلكين"
-  }
- },
- {
-  "origin": "gen",
-  "type": "mcq",
-  "question": "Cost/efficiency drivers include all of the following EXCEPT:",
-  "options": [
-   "Increasing speed with which supplies can be obtained",
-   "Reduced sales and purchasing costs",
-   "Avoiding losing market share to businesses already using e-commerce",
-   "Reduced operating costs"
-  ],
-  "answerIndex": 2,
-  "explanation": "✅ تجنّب خسارة الحصة السوقية محرك تنافسية، مو كلفة وكفاءة. ❌ Increasing speed with which supplies can be obtained: هاد محرك كلفة وكفاءة بالكتاب. ❌ Reduced sales and purchasing costs: هاد محرك كلفة وكفاءة بالكتاب. ❌ Reduced operating costs: هاد محرك كلفة وكفاءة بالكتاب.",
-  "ar": {
-   "q": "محركات الكلفة والكفاءة تشمل كل ما يلي ما عدا:",
-   "o": {
-    "Increasing speed with which supplies can be obtained": "زيادة سرعة الحصول على المستلزمات",
-    "Reduced sales and purchasing costs": "تخفيض كلف البيع والشراء",
-    "Avoiding losing market share to businesses already using e-commerce": "تجنّب خسارة الحصة السوقية لشركات تستخدم التجارة الإلكترونية أصلاً",
-    "Reduced operating costs": "تخفيض كلف التشغيل"
-   }
-  },
-  "ref": {
-   "url": "chapters/chapter-1-lesson.html#drivers-trends",
-   "page": 24,
-   "label": "محركات التنافسية"
-  }
- },
- {
-  "origin": "gen",
-  "type": "mcq",
-  "question": "M-commerce is best described as:",
-  "options": [
-   "E-commerce through the social web",
-   "A subset of e-commerce limited to mobile networks and wireless hand-held devices",
-   "All internal business processes online",
-   "Buying only from suppliers"
-  ],
-  "answerIndex": 1,
-  "explanation": "✅ M-commerce جزء من E-commerce، والفرق هو تقنية الموبايل اللاسلكية. ❌ E-commerce through the social web: هاد وصف Social commerce. ❌ All internal business processes online: هاد أقرب لوصف E-business الواسع. ❌ Buying only from suppliers: هاد وصف Buy-side.",
-  "ar": {
-   "q": "أفضل وصف للتجارة عبر الموبايل هو:",
-   "o": {
-    "E-commerce through the social web": "تجارة إلكترونية عبر الويب الاجتماعي",
-    "A subset of e-commerce limited to mobile networks and wireless hand-held devices": "جزء من التجارة الإلكترونية محصور بشبكات الموبايل والأجهزة اللاسلكية المحمولة",
-    "All internal business processes online": "كل عمليات الشركة الداخلية أونلاين",
-    "Buying only from suppliers": "الشراء من المورّدين فقط"
-   }
-  },
-  "ref": {
-   "url": "chapters/chapter-1-lesson.html#mobile-social",
-   "page": 16,
-   "label": "التجارة عبر الموبايل"
-  }
- },
- {
-  "origin": "gen",
-  "type": "mcq",
-  "question": "A customer buys from Debeḥ's store through a link shared with reviews on a social platform. The social element mainly illustrates:",
-  "options": [
-   "Social commerce",
-   "Buy-side e-commerce",
-   "Tangible benefits",
-   "Drivers"
-  ],
-  "answerIndex": 0,
-  "explanation": "✅ المشاركة والتقييمات ومحتوى المستخدمين هي قلب Social commerce. ❌ Buy-side e-commerce: الشراء هون من زبونة، مو تأمين موارد من مورّد. ❌ Tangible benefits: الفوائد تصنيف نتائج، مو وصف هالعنصر الاجتماعي. ❌ Drivers: المحركات عوامل تبنّي، مو هالموقف.",
-  "ar": {
-   "q": "زبونة تشتري من متجر ديبة عبر رابط منشور مع تقييمات على منصة اجتماعية. العنصر الاجتماعي يوضّح أساساً:",
-   "o": {
-    "Social commerce": "التجارة الاجتماعية",
-    "Buy-side e-commerce": "تجارة جانب الشراء",
-    "Tangible benefits": "الفوائد الملموسة",
-    "Drivers": "المحركات"
-   }
-  },
-  "ref": {
-   "url": "chapters/chapter-1-lesson.html#mobile-social",
-   "page": 17,
-   "label": "التجارة الاجتماعية"
-  }
- },
- {
-  "origin": "gen",
-  "type": "tf",
-  "question": "E-commerce can best be conceived of as a subset of e-business.",
-  "answer": true,
-  "explanation": "✅ صح: هيك بيقول الكتاب، وهاد المنظور المعتمد بالمقرر. ❌ False: العكس هو الغلط الشائع بأسئلة الصح والغلط.",
-  "ar": {
-   "q": "أفضل تصوّر للتجارة الإلكترونية إنها جزء من الأعمال الإلكترونية."
-  },
-  "ref": {
-   "url": "chapters/chapter-1-lesson.html#definitions",
-   "page": 16,
-   "label": "التجارة جزء من الأعمال"
-  }
- },
- {
-  "origin": "gen",
-  "type": "mcq",
-  "question": "Which activities belong to e-business but go beyond e-commerce?",
-  "options": [
-   "Buying and selling products online",
-   "Procurement, logistics, stock control and order tracking inside the organization",
-   "Marketing products via computer networks",
-   "Servicing customers online"
-  ],
-  "answerIndex": 1,
-  "explanation": "✅ المعاملات الداخلية متل المشتريات واللوجستيات والمخزون وتتبّع الطلبات هي يلي بتوسّع E-business عن E-commerce. ❌ Buying and selling products online: البيع والشراء هو قلب E-commerce نفسها. ❌ Marketing products via computer networks: التسويق عبر الشبكات داخل تعريف E-commerce. ❌ Servicing customers online: خدمة الزباين أونلاين داخل تعريف E-commerce.",
-  "ar": {
-   "q": "أي أنشطة تنتمي للأعمال الإلكترونية وتتجاوز التجارة الإلكترونية؟",
-   "o": {
-    "Buying and selling products online": "بيع وشراء المنتجات أونلاين",
-    "Procurement, logistics, stock control and order tracking inside the organization": "المشتريات واللوجستيات وضبط المخزون وتتبّع الطلبات داخل الشركة",
-    "Marketing products via computer networks": "تسويق المنتجات عبر شبكات الحاسوب",
-    "Servicing customers online": "خدمة الزبائن أونلاين"
-   }
-  },
+  "explanation": "✅ E-business: الأوسع: شبكة العمليات والتواصل والتعاون داخل الشركة ومع الزبائن والمورّدين وأصحاب المصلحة — وهاد هو اللي بيطابق الكلمة المفتاحية بالسؤال. ❌ E-commerce: الشراء والبيع والتسويق وخدمة المنتجات والخدمات عبر شبكات الحاسوب، وهو جزء من الأعمال الإلكترونية، فما بيطابق الكلمة المفتاحية هون. ❌ M-commerce: جزء من التجارة الإلكترونية محدود بشبكات الموبايل والأجهزة اللاسلكية المحمولة، فما بيطابق الكلمة المفتاحية هون. ❌ Social commerce: استعمال الويب الاجتماعي ومحتوى المستخدمين ومشاركة المحتوى لتنفيذ أنشطة ومعاملات التجارة، فما بيطابق الكلمة المفتاحية هون.",
   "ref": {
    "url": "chapters/chapter-1-lesson.html#definitions",
    "page": 14,
    "label": "نطاق الأعمال الإلكترونية"
-  }
+  },
+  "ar": {
+   "q": "أيُّ مفهوم هو الأوسع، إذ يشمل عمليات داخلية مثل الشراء واللوجستيات وضبط المخزون وتتبُّع الطلبات، إضافةً إلى معاملات الزبائن والمورّدين؟",
+   "o": {
+    "E-commerce": "التجارة الإلكترونية",
+    "E-business": "الأعمال الإلكترونية",
+    "M-commerce": "تجارة الموبايل",
+    "Social commerce": "التجارة الاجتماعية"
+   }
+  },
+  "familyId": "ch1-family-1",
+  "familyTitle": "الأعمال الإلكترونية أوسع من التجارة الإلكترونية",
+  "familyIntro": [
+   "هالمجموعة بترسم حدود المفهومين: التجارة الإلكترونية بيع وشراء وتسويق وخدمة عبر الشبكات، أما الأعمال الإلكترونية فبتشمل العمليات الداخلية كمان.",
+   "هدفها تميّز السؤال من إشارة «داخلي» مثل المشتريات واللوجستيات وضبط المخزون وتتبّع الطلب، فهيدا أعمال إلكترونية مو تجارة."
+  ],
+  "familyOrder": 1,
+  "familySize": 3,
+  "familyIndex": 1
  },
  {
   "origin": "gen",
   "type": "mcq",
-  "question": "E-commerce is defined in the book as:",
+  "family": "التعريفات والنطاق",
+  "question": "The buying and selling, marketing and servicing of products and services via computer networks is the book's definition of:",
   "options": [
-   "The buying and selling, marketing and servicing of products and services via computer networks",
-   "Only the internal communication of a company",
-   "Only buying from suppliers",
-   "Only selling through social networks"
+   "E-business",
+   "M-commerce",
+   "E-commerce",
+   "Social commerce"
   ],
-  "answerIndex": 0,
-  "explanation": "✅ هاد تعريف الكتاب حرفياً للتجارة الإلكترونية. ❌ Only the internal communication of a company: التواصل الداخلي جزء من E-business الأوسع. ❌ Only buying from suppliers: الشراء من المورّدين هو Buy-side بس. ❌ Only selling through social networks: البيع الاجتماعي هو Social commerce بس.",
-  "ar": {
-   "q": "التجارة الإلكترونية معرّفة بالكتاب بأنها:",
-   "o": {
-    "The buying and selling, marketing and servicing of products and services via computer networks": "البيع والشراء والتسويق وخدمة المنتجات والخدمات عبر شبكات الحاسوب",
-    "Only the internal communication of a company": "التواصل الداخلي للشركة فقط",
-    "Only buying from suppliers": "الشراء من المورّدين فقط",
-    "Only selling through social networks": "البيع عبر الشبكات الاجتماعية فقط"
-   }
-  },
+  "answerIndex": 2,
+  "explanation": "✅ E-commerce: الشراء والبيع والتسويق وخدمة المنتجات والخدمات عبر شبكات الحاسوب، وهو جزء من الأعمال الإلكترونية — وهاد هو اللي بيطابق الكلمة المفتاحية بالسؤال. ❌ E-business: الأوسع: شبكة العمليات والتواصل والتعاون داخل الشركة ومع الزبائن والمورّدين وأصحاب المصلحة، فما بيطابق الكلمة المفتاحية هون. ❌ M-commerce: جزء من التجارة الإلكترونية محدود بشبكات الموبايل والأجهزة اللاسلكية المحمولة، فما بيطابق الكلمة المفتاحية هون. ❌ Social commerce: استعمال الويب الاجتماعي ومحتوى المستخدمين ومشاركة المحتوى لتنفيذ أنشطة ومعاملات التجارة، فما بيطابق الكلمة المفتاحية هون.",
   "ref": {
    "url": "chapters/chapter-1-lesson.html#definitions",
    "page": 14,
    "label": "تعريف التجارة الإلكترونية"
-  }
+  },
+  "ar": {
+   "q": "الشراء والبيع والتسويق وخدمة المنتجات والخدمات عبر شبكات الحاسوب هو تعريف الكتاب لـ:",
+   "o": {
+    "E-business": "الأعمال الإلكترونية",
+    "M-commerce": "تجارة الموبايل",
+    "E-commerce": "التجارة الإلكترونية",
+    "Social commerce": "التجارة الاجتماعية"
+   }
+  },
+  "familyId": "ch1-family-1",
+  "familyTitle": "الأعمال الإلكترونية أوسع من التجارة الإلكترونية",
+  "familyIntro": [
+   "هالمجموعة بترسم حدود المفهومين: التجارة الإلكترونية بيع وشراء وتسويق وخدمة عبر الشبكات، أما الأعمال الإلكترونية فبتشمل العمليات الداخلية كمان.",
+   "هدفها تميّز السؤال من إشارة «داخلي» مثل المشتريات واللوجستيات وضبط المخزون وتتبّع الطلب، فهيدا أعمال إلكترونية مو تجارة."
+  ],
+  "familyOrder": 1,
+  "familySize": 3,
+  "familyIndex": 2
+ },
+ {
+  "origin": "gen",
+  "type": "tf",
+  "family": "التعريفات والنطاق",
+  "question": "E-commerce does not refer to many transactions within a business, such as processing a purchasing order, that are part of e-business.",
+  "answer": true,
+  "explanation": "✅ صح: لهيك التجارة الإلكترونية جزء من الأعمال الإلكترونية، ومعالجة طلب شراء داخلياً من الأعمال لا من التجارة. ❌ خطأ: لو عكسنا العلاقة وقلنا الأعمال جزء من التجارة بيكون غلط.",
+  "ref": {
+   "url": "chapters/chapter-1-lesson.html#definitions",
+   "page": 16,
+   "label": "التجارة جزء من الأعمال"
+  },
+  "ar": {
+   "q": "التجارة الإلكترونية لا تشير لكثير من المعاملات داخل الشركة، مثل معالجة طلب شراء، وهي جزء من الأعمال الإلكترونية."
+  },
+  "familyId": "ch1-family-1",
+  "familyTitle": "الأعمال الإلكترونية أوسع من التجارة الإلكترونية",
+  "familyIntro": [
+   "هالمجموعة بترسم حدود المفهومين: التجارة الإلكترونية بيع وشراء وتسويق وخدمة عبر الشبكات، أما الأعمال الإلكترونية فبتشمل العمليات الداخلية كمان.",
+   "هدفها تميّز السؤال من إشارة «داخلي» مثل المشتريات واللوجستيات وضبط المخزون وتتبّع الطلب، فهيدا أعمال إلكترونية مو تجارة."
+  ],
+  "familyOrder": 1,
+  "familySize": 3,
+  "familyIndex": 3
  },
  {
   "origin": "gen",
   "type": "mcq",
-  "question": "The same B2B transaction is sell-side for the supplier and buy-side for Debeḥ because classification depends on:",
+  "family": "جانب الشراء مقابل جانب البيع",
+  "question": "Transactions to procure resources needed by an organization from its suppliers are called:",
   "options": [
-   "The device used",
-   "The perspective of each organization in the transaction",
-   "The price of the order",
-   "Whether social media was used"
+   "Sell-side e-commerce",
+   "Social commerce",
+   "M-commerce",
+   "Buy-side e-commerce"
   ],
-  "answerIndex": 1,
-  "explanation": "✅ الكتاب بيقول المعاملة بتنشاف من منظور البائع ومن منظور المشتري. ❌ The device used: الجهاز بيحدد M-commerce، مو جانب المعاملة. ❌ The price of the order: السعر ما بيغيّر اتجاه المعاملة. ❌ Whether social media was used: الوسيلة الاجتماعية بتحدد Social commerce، مو الجانب.",
+  "answerIndex": 3,
+  "explanation": "✅ Buy-side e-commerce: معاملات شراء الموارد التي تحتاجها المنظمة من مورّديها — وهاد هو اللي بيطابق الكلمة المفتاحية بالسؤال. ❌ Sell-side e-commerce: معاملات بيع المنتجات لزبائن المنظمة، فما بيطابق الكلمة المفتاحية هون. ❌ Social commerce: تجارة عبر الويب الاجتماعي ومحتوى المستخدمين، لا علاقة لها باتجاه الشراء/البيع هون، فما بيطابق الكلمة المفتاحية هون. ❌ M-commerce: تصنيف حسب شبكة/جهاز الموبايل، لا حسب كون المنظمة مشترية أو بائعة، فما بيطابق الكلمة المفتاحية هون.",
+  "ref": {
+   "url": "chapters/chapter-1-lesson.html#buy-sell",
+   "page": 14,
+   "label": "جانب الشراء"
+  },
   "ar": {
-   "q": "نفس معاملة الشركات هي جانب بيع للمورّد وجانب شراء لديبة لأن التصنيف يعتمد على:",
+   "q": "معاملات شراء الموارد التي تحتاجها منظمة من مورّديها تسمى:",
    "o": {
-    "The device used": "الجهاز المستخدم",
-    "The perspective of each organization in the transaction": "منظور كل شركة بالمعاملة",
-    "The price of the order": "سعر الطلب",
-    "Whether social media was used": "استخدام وسائل التواصل من عدمه"
+    "Sell-side e-commerce": "تجارة جانب البيع",
+    "Social commerce": "التجارة الاجتماعية",
+    "M-commerce": "تجارة الموبايل",
+    "Buy-side e-commerce": "تجارة جانب الشراء"
    }
   },
+  "familyId": "ch1-family-2",
+  "familyTitle": "نفس الصفقة: شراء من جهة وبيع من جهة تانية",
+  "familyIntro": [
+   "هالمجموعة بتصنّف معاملات المنظمة بحسب اتجاهها: تأمين الموارد من المورّدين جانب شراء، وبيع المنتجات للزبائن جانب بيع.",
+   "هدفها تنتبه إنو الصفقة الوحدة بين منظمتين إلها وصفين، والحسم دايماً لمنظور المنظمة اللي عم نسأل عنها."
+  ],
+  "familyOrder": 2,
+  "familySize": 3,
+  "familyIndex": 1
+ },
+ {
+  "origin": "gen",
+  "type": "mcq",
+  "family": "جانب الشراء مقابل جانب البيع",
+  "question": "Transactions involved with selling products to an organization's customers are called:",
+  "options": [
+   "Buy-side e-commerce",
+   "Social commerce",
+   "Sell-side e-commerce",
+   "M-commerce"
+  ],
+  "answerIndex": 2,
+  "explanation": "✅ Sell-side e-commerce: معاملات بيع المنتجات لزبائن المنظمة — وهاد هو اللي بيطابق الكلمة المفتاحية بالسؤال. ❌ Buy-side e-commerce: معاملات شراء الموارد التي تحتاجها المنظمة من مورّديها، فما بيطابق الكلمة المفتاحية هون. ❌ Social commerce: تجارة عبر الويب الاجتماعي ومحتوى المستخدمين، لا علاقة لها باتجاه الشراء/البيع هون، فما بيطابق الكلمة المفتاحية هون. ❌ M-commerce: تصنيف حسب شبكة/جهاز الموبايل، لا حسب كون المنظمة مشترية أو بائعة، فما بيطابق الكلمة المفتاحية هون.",
+  "ref": {
+   "url": "chapters/chapter-1-lesson.html#buy-sell",
+   "page": 15,
+   "label": "جانب البيع"
+  },
+  "ar": {
+   "q": "المعاملات المتعلقة ببيع المنتجات لزبائن منظمة تسمى:",
+   "o": {
+    "Buy-side e-commerce": "تجارة جانب الشراء",
+    "Social commerce": "التجارة الاجتماعية",
+    "Sell-side e-commerce": "تجارة جانب البيع",
+    "M-commerce": "تجارة الموبايل"
+   }
+  },
+  "familyId": "ch1-family-2",
+  "familyTitle": "نفس الصفقة: شراء من جهة وبيع من جهة تانية",
+  "familyIntro": [
+   "هالمجموعة بتصنّف معاملات المنظمة بحسب اتجاهها: تأمين الموارد من المورّدين جانب شراء، وبيع المنتجات للزبائن جانب بيع.",
+   "هدفها تنتبه إنو الصفقة الوحدة بين منظمتين إلها وصفين، والحسم دايماً لمنظور المنظمة اللي عم نسأل عنها."
+  ],
+  "familyOrder": 2,
+  "familySize": 3,
+  "familyIndex": 2
+ },
+ {
+  "origin": "gen",
+  "type": "mcq",
+  "family": "جانب الشراء مقابل جانب البيع",
+  "question": "The same transaction between two organizations is sell-side for one and buy-side for the other because the classification depends on:",
+  "options": [
+   "The device used to place the order",
+   "The perspective of each organization in the transaction",
+   "Whether user-generated content is shared",
+   "Whether the product is tangible"
+  ],
+  "answerIndex": 1,
+  "explanation": "✅ The perspective of each organization in the transaction: منظور البائع sell-side ومنظور المشتري buy-side لنفس المعاملة — وهاد هو اللي بيطابق الكلمة المفتاحية بالسؤال. ❌ The device used to place the order: الجهاز بيحدد m-commerce مثلاً، مو جانب الشراء/البيع، فما بيطابق الكلمة المفتاحية هون. ❌ Whether user-generated content is shared: محتوى المستخدمين بيحدد social commerce، مو جانب المعاملة، فما بيطابق الكلمة المفتاحية هون. ❌ Whether the product is tangible: ملموسية المنتج ما بتغيّر مين البائع ومين المشتري، فما بيطابق الكلمة المفتاحية هون.",
   "ref": {
    "url": "chapters/chapter-1-lesson.html#buy-sell",
    "page": 15,
    "label": "منظورا المعاملة"
-  }
+  },
+  "ar": {
+   "q": "المعاملة نفسها بين منظمتين تُعدّ جانبَ بيعٍ لإحداهما وجانبَ شراءٍ للأخرى، لأن التصنيف يعتمد على:",
+   "o": {
+    "The device used to place the order": "الجهاز المستعمل للطلب",
+    "The perspective of each organization in the transaction": "منظور كل منظمة بالمعاملة",
+    "Whether user-generated content is shared": "مشاركة محتوى من المستخدمين",
+    "Whether the product is tangible": "كون المنتج ملموساً"
+   }
+  },
+  "familyId": "ch1-family-2",
+  "familyTitle": "نفس الصفقة: شراء من جهة وبيع من جهة تانية",
+  "familyIntro": [
+   "هالمجموعة بتصنّف معاملات المنظمة بحسب اتجاهها: تأمين الموارد من المورّدين جانب شراء، وبيع المنتجات للزبائن جانب بيع.",
+   "هدفها تنتبه إنو الصفقة الوحدة بين منظمتين إلها وصفين، والحسم دايماً لمنظور المنظمة اللي عم نسأل عنها."
+  ],
+  "familyOrder": 2,
+  "familySize": 3,
+  "familyIndex": 3
  },
  {
   "origin": "gen",
   "type": "mcq",
-  "question": "Which is an intangible benefit?",
+  "family": "تجارة الموبايل مقابل التجارة الاجتماعية",
+  "question": "Online activities similar to e-commerce but limited to mobile telecommunication networks accessed through wireless hand-held devices are:",
   "options": [
-   "Reduced printing and distribution costs of marketing communications",
-   "Lower inventory levels",
-   "Improved customer service",
-   "Shorter cycle time in ordering"
+   "E-commerce",
+   "E-business",
+   "Social commerce",
+   "M-commerce"
   ],
-  "answerIndex": 2,
-  "explanation": "✅ خدمة الزباين الأحسن فائدة غير ملموسة بقائمة الكتاب. ❌ Reduced printing and distribution costs of marketing communications: تخفيض كلف الطباعة والتوزيع وفورات ملموسة. ❌ Lower inventory levels: تخفيض المخزون وفورات سلسلة توريد ملموسة. ❌ Shorter cycle time in ordering: تقصير دورة الطلب وفورات ملموسة.",
-  "ar": {
-   "q": "أي مما يلي فائدة غير ملموسة؟",
-   "o": {
-    "Reduced printing and distribution costs of marketing communications": "تخفيض كلف طباعة وتوزيع الاتصالات التسويقية",
-    "Lower inventory levels": "مستويات مخزون أخفض",
-    "Improved customer service": "خدمة زبائن أحسن",
-    "Shorter cycle time in ordering": "دورة طلب أقصر"
-   }
-  },
-  "ref": {
-   "url": "chapters/chapter-1-lesson.html#tangible-intangible",
-   "page": 19,
-   "label": "فوائد غير ملموسة"
-  }
- },
- {
-  "origin": "gen",
-  "type": "mcq",
-  "question": "Supply-chain cost reductions are tangible benefits because they come from:",
-  "options": [
-   "Better corporate image",
-   "Reduced inventory, increased supplier competition and shorter ordering cycle",
-   "Learning for the future",
-   "Meeting customer expectations of a website"
-  ],
-  "answerIndex": 1,
-  "explanation": "✅ هيك بيعدّد الكتاب وفورات سلسلة التوريد الملموسة. ❌ Better corporate image: صورة الشركة فائدة غير ملموسة. ❌ Learning for the future: التعلم للمستقبل غير ملموس. ❌ Meeting customer expectations of a website: تلبية توقع وجود موقع غير ملموسة.",
-  "ar": {
-   "q": "تخفيض كلف سلسلة التوريد فائدة ملموسة لأنه يأتي من:",
-   "o": {
-    "Better corporate image": "صورة شركة أحسن",
-    "Reduced inventory, increased supplier competition and shorter ordering cycle": "مخزون أقل ومنافسة مورّدين أكبر ودورة طلب أقصر",
-    "Learning for the future": "التعلم للمستقبل",
-    "Meeting customer expectations of a website": "تلبية توقع الزبائن بوجود موقع"
-   }
-  },
-  "ref": {
-   "url": "chapters/chapter-1-lesson.html#tangible-intangible",
-   "page": 19,
-   "label": "وفورات سلسلة التوريد"
-  }
- },
- {
-  "origin": "gen",
-  "type": "mcq",
-  "question": "Which is a limitation of e-commerce to society?",
-  "options": [
-   "Cost of Internet access for a customer",
-   "Social division between technical haves and have-nots",
-   "Price wars",
-   "Lack of trust in faceless computers"
-  ],
-  "answerIndex": 1,
-  "explanation": "✅ الانقسام الاجتماعي بين أصحاب المهارات التقنية وغيرهم قيد مجتمع. ❌ Cost of Internet access for a customer: كلفة الإنترنت قيد مستهلكين. ❌ Price wars: حروب الأسعار قيد منظمات. ❌ Lack of trust in faceless computers: نقص الثقة قيد مستهلكين.",
-  "ar": {
-   "q": "أي مما يلي قيد للتجارة الإلكترونية على المجتمع؟",
-   "o": {
-    "Cost of Internet access for a customer": "كلفة الوصول للإنترنت على الزبون",
-    "Social division between technical haves and have-nots": "الانقسام الاجتماعي بين أصحاب المهارات التقنية وغيرهم",
-    "Price wars": "حروب الأسعار",
-    "Lack of trust in faceless computers": "نقص الثقة بالكمبيوترات بلا وجه"
-   }
-  },
-  "ref": {
-   "url": "chapters/chapter-1-lesson.html#limitations",
-   "page": 21,
-   "label": "قيود المجتمع"
-  }
- },
- {
-  "origin": "gen",
-  "type": "mcq",
-  "question": "Difficulty in policing the Internet is classified in the book as a limitation to:",
-  "options": [
-   "Organizations",
-   "Consumers",
-   "Society",
-   "Suppliers only"
-  ],
-  "answerIndex": 2,
-  "explanation": "✅ صعوبة ضبط الإنترنت والجرائم عليه قيد على المجتمع. ❌ Organizations: قيود المنظمات أمن وتقنية ومنافسة وتوافق. ❌ Consumers: قيود المستهلكين كلفة وخصوصية ولمس وثقة. ❌ Suppliers only: المورّدون مو فئة قيود مستقلة بالكتاب.",
-  "ar": {
-   "q": "صعوبة ضبط الإنترنت مصنّفة بالكتاب قيداً على:",
-   "o": {
-    "Organizations": "المنظمات",
-    "Consumers": "المستهلكين",
-    "Society": "المجتمع",
-    "Suppliers only": "المورّدين فقط"
-   }
-  },
-  "ref": {
-   "url": "chapters/chapter-1-lesson.html#limitations",
-   "page": 22,
-   "label": "قيود المجتمع"
-  }
- },
- {
-  "origin": "gen",
-  "type": "mcq",
-  "question": "Which driver is a competitiveness driver?",
-  "options": [
-   "Reduced operating costs",
-   "Customer demand",
-   "Faster dispatch of goods",
-   "Reduced purchasing costs"
-  ],
-  "answerIndex": 1,
-  "explanation": "✅ طلب الزباين أول محركات التنافسية بالكتاب. ❌ Reduced operating costs: تخفيض كلف التشغيل محرك كلفة وكفاءة. ❌ Faster dispatch of goods: سرعة الشحن محرك كلفة وكفاءة. ❌ Reduced purchasing costs: تخفيض كلف الشراء محرك كلفة وكفاءة.",
-  "ar": {
-   "q": "أي محرك يُعتبر محرك تنافسية؟",
-   "o": {
-    "Reduced operating costs": "تخفيض كلف التشغيل",
-    "Customer demand": "طلب الزبائن",
-    "Faster dispatch of goods": "شحن بضاعة أسرع",
-    "Reduced purchasing costs": "تخفيض كلف الشراء"
-   }
-  },
-  "ref": {
-   "url": "chapters/chapter-1-lesson.html#drivers-trends",
-   "page": 24,
-   "label": "محركات التنافسية"
-  }
- },
- {
-  "origin": "gen",
-  "type": "mcq",
-  "question": "At country level, drivers of e-commerce include:",
-  "options": [
-   "Technological, political, social and economic factors",
-   "Only price wars",
-   "Only customer trust",
-   "Only brand enhancement"
-  ],
-  "answerIndex": 0,
-  "explanation": "✅ الكتاب بيعدّد أربع فئات عوامل على مستوى البلد. ❌ Only price wars: حروب الأسعار قيد منظمات، مو محرك بلد. ❌ Only customer trust: الثقة قيد مستهلكين عند غيابها. ❌ Only brand enhancement: تعزيز العلامة فائدة غير ملموسة.",
-  "ar": {
-   "q": "على مستوى البلد، محركات التجارة الإلكترونية تشمل:",
-   "o": {
-    "Technological, political, social and economic factors": "عوامل تقنية وسياسية واجتماعية واقتصادية",
-    "Only price wars": "حروب الأسعار فقط",
-    "Only customer trust": "ثقة الزبائن فقط",
-    "Only brand enhancement": "تعزيز العلامة فقط"
-   }
-  },
-  "ref": {
-   "url": "chapters/chapter-1-lesson.html#drivers-trends",
-   "page": 22,
-   "label": "محركات على مستوى البلد"
-  }
- },
- {
-  "origin": "gen",
-  "type": "mcq",
-  "question": "Before initiating e-business, a business should evaluate benefits together with:",
-  "options": [
-   "Only its logo",
-   "Capability, resourcing, demand and alignment with organization goals",
-   "Only competitors' prices",
-   "Only social media followers"
-  ],
-  "answerIndex": 1,
-  "explanation": "✅ الكتاب بيربط قرار التبنّي بالقدرة والموارد والطلب والانسجام مع الأهداف. ❌ Only its logo: الشعار مو معيار قرار مذكور. ❌ Only competitors' prices: أسعار المنافسين عامل واحد مو التقييم الكامل. ❌ Only social media followers: المتابعون مو معيار مذكور بالكتاب.",
-  "ar": {
-   "q": "قبل بدء الأعمال الإلكترونية، يجب على الشركة تقييم الفوائد مع:",
-   "o": {
-    "Only its logo": "شعارها فقط",
-    "Capability, resourcing, demand and alignment with organization goals": "القدرة والموارد والطلب والانسجام مع أهداف الشركة",
-    "Only competitors' prices": "أسعار المنافسين فقط",
-    "Only social media followers": "متابعي التواصل الاجتماعي فقط"
-   }
-  },
-  "ref": {
-   "url": "chapters/chapter-1-lesson.html#benefits-adoption",
-   "page": 17,
-   "label": "قرار التبنّي"
-  }
- },
- {
-  "origin": "gen",
-  "type": "mcq",
-  "question": "Virtual teams meeting and working online illustrate which adoption benefit?",
-  "options": [
-   "Worldwide connection",
-   "Organization communication and process",
-   "Environment",
-   "Value creation through low cost"
-  ],
-  "answerIndex": 1,
-  "explanation": "✅ الفرق الافتراضية مثال الكتاب على تواصل وعمليات المنظمة. ❌ Worldwide connection: الاتصال العالمي عن ربط معلومات وناس حول العالم. ❌ Environment: البيئة عن الشفافية والحساسية للتغيّر. ❌ Value creation through low cost: القيمة بالكلفة المنخفضة عن كلفة الدخول.",
-  "ar": {
-   "q": "الفرق الافتراضية التي تجتمع وتعمل أونلاين توضّح أي فائدة تبنٍّ؟",
-   "o": {
-    "Worldwide connection": "الاتصال العالمي",
-    "Organization communication and process": "تواصل وعمليات المنظمة",
-    "Environment": "البيئة",
-    "Value creation through low cost": "خلق القيمة بالكلفة المنخفضة"
-   }
-  },
-  "ref": {
-   "url": "chapters/chapter-1-lesson.html#benefits-adoption",
-   "page": 18,
-   "label": "تواصل المنظمة"
-  }
- },
- {
-  "origin": "gen",
-  "type": "tf",
-  "question": "Social commerce can strengthen business relationships with customers and increase website traffic.",
-  "answer": true,
-  "explanation": "✅ صح: هيك بيعدد الكتاب فوائد التجارة الاجتماعية للشركة. ❌ False: نفيها بيناقض نص الكتاب صراحة.",
-  "ar": {
-   "q": "التجارة الاجتماعية يمكن أن تقوّي علاقات الشركة مع الزبائن وتزيد زيارات الموقع."
-  },
-  "ref": {
-   "url": "chapters/chapter-1-lesson.html#mobile-social",
-   "page": 17,
-   "label": "فوائد التجارة الاجتماعية"
-  }
- },
- {
-  "origin": "gen",
-  "type": "tf",
-  "question": "M-commerce is wider than e-commerce because it includes all computer networks.",
-  "answer": false,
-  "explanation": "✅ خطأ: M-commerce جزء أضيق من E-commerce محصور بشبكات الموبايل. ❌ True: الأوسع هي E-commerce، والموبايل حالة خاصة منها.",
-  "ar": {
-   "q": "التجارة عبر الموبايل أوسع من التجارة الإلكترونية لأنها تشمل كل شبكات الحاسوب."
-  },
+  "answerIndex": 3,
+  "explanation": "✅ M-commerce: جزء من التجارة الإلكترونية محدود بشبكات الموبايل والأجهزة اللاسلكية المحمولة — وهاد هو اللي بيطابق الكلمة المفتاحية بالسؤال. ❌ E-commerce: الشراء والبيع والتسويق وخدمة المنتجات والخدمات عبر شبكات الحاسوب، وهو جزء من الأعمال الإلكترونية، فما بيطابق الكلمة المفتاحية هون. ❌ E-business: الأوسع: شبكة العمليات والتواصل والتعاون داخل الشركة ومع الزبائن والمورّدين وأصحاب المصلحة، فما بيطابق الكلمة المفتاحية هون. ❌ Social commerce: استعمال الويب الاجتماعي ومحتوى المستخدمين ومشاركة المحتوى لتنفيذ أنشطة ومعاملات التجارة، فما بيطابق الكلمة المفتاحية هون.",
   "ref": {
    "url": "chapters/chapter-1-lesson.html#mobile-social",
    "page": 16,
    "label": "التجارة عبر الموبايل"
-  }
- },
- {
-  "origin": "gen",
-  "type": "mcq",
-  "question": "Which trend does the book list under business trends?",
-  "options": [
-   "Decline of mobile retail e-commerce",
-   "Mobile retail e-commerce explodes and accounts for over 30% of total retail e-commerce",
-   "Disappearance of B2B e-commerce",
-   "End of social advertising"
-  ],
-  "answerIndex": 1,
-  "explanation": "✅ الكتاب بيذكر انفجار تجارة التجزئة عبر الموبايل وتجاوزها 30% من تجارة التجزئة الإلكترونية. ❌ Decline of mobile retail e-commerce: الاتجاه عكس التراجع تماماً. ❌ Disappearance of B2B e-commerce: الكتاب بيقول B2B عم تقوى وتنمو. ❌ End of social advertising: إعلانات الموبايل والاجتماعية عم تنمو وتنافس إعلانات البحث.",
+  },
   "ar": {
-   "q": "أي اتجاه يذكره الكتاب ضمن اتجاهات الأعمال؟",
+   "q": "أنشطة عبر الإنترنت تشبه التجارة الإلكترونية، لكنها محدودة بشبكات اتصالات الهاتف المحمول عبر أجهزة لاسلكية محمولة، هي:",
    "o": {
-    "Decline of mobile retail e-commerce": "تراجع تجارة التجزئة عبر الموبايل",
-    "Mobile retail e-commerce explodes and accounts for over 30% of total retail e-commerce": "انفجار تجارة التجزئة عبر الموبايل وتجاوزها 30% من تجارة التجزئة الإلكترونية",
-    "Disappearance of B2B e-commerce": "اختفاء تجارة الشركات B2B",
-    "End of social advertising": "انتهاء الإعلان الاجتماعي"
+    "E-commerce": "التجارة الإلكترونية",
+    "E-business": "الأعمال الإلكترونية",
+    "Social commerce": "التجارة الاجتماعية",
+    "M-commerce": "تجارة الموبايل"
    }
   },
-  "ref": {
-   "url": "chapters/chapter-1-lesson.html#drivers-trends",
-   "page": 25,
-   "label": "اتجاهات الأعمال"
-  }
- },
- {
-  "origin": "gen",
-  "type": "mcq",
-  "question": "Big Data and business analytics appear in the book under which trend group?",
-  "options": [
-   "Business",
-   "Technology",
-   "Society",
-   "Limitations"
+  "familyId": "ch1-family-3",
+  "familyTitle": "الموبايل وسيلة، والسوشال تفاعل ومحتوى مشترك",
+  "familyIntro": [
+   "هالمجموعة بتفرّق بين التجارة عبر شبكات وأجهزة موبايل لاسلكية، والتجارة اللي بتستعمل الويب الاجتماعي والمحتوى اللي بينتجه المستخدمون.",
+   "هدفها ما تخلط بين أداة الوصول وطبيعة التفاعل: جهاز محمول يعني M-commerce، ومشاركة وخلق قيمة جماعي يعني تجارة اجتماعية."
   ],
-  "answerIndex": 1,
-  "explanation": "✅ البيانات الضخمة وتحليلات الأعمال اتجاه تقني بالكتاب. ❌ Business: اتجاهات الأعمال عن نمو القنوات والنماذج. ❌ Society: اتجاهات المجتمع عن المحتوى والخصوصية والمراقبة. ❌ Limitations: القيود مو مجموعة اتجاهات.",
-  "ar": {
-   "q": "البيانات الضخمة وتحليلات الأعمال تظهر بالكتاب ضمن أي مجموعة اتجاهات؟",
-   "o": {
-    "Business": "الأعمال",
-    "Technology": "التقنية",
-    "Society": "المجتمع",
-    "Limitations": "القيود"
-   }
-  },
-  "ref": {
-   "url": "chapters/chapter-1-lesson.html#drivers-trends",
-   "page": 26,
-   "label": "اتجاهات التقنية"
-  }
+  "familyOrder": 3,
+  "familySize": 3,
+  "familyIndex": 1
  },
  {
   "origin": "gen",
   "type": "mcq",
-  "question": "Debeḥ's sales rise because existing customers buy again and buy additional products. In the book these are:",
+  "family": "تجارة الموبايل مقابل التجارة الاجتماعية",
+  "question": "Using the social web, particularly user-generated content and content sharing, to deliver e-commerce activities and transactions is:",
   "options": [
-   "Repeat-selling and cross-selling within tangible increased sales",
-   "Intangible corporate image",
-   "Consumer limitations",
-   "Competitiveness drivers"
+   "Social commerce",
+   "M-commerce",
+   "E-commerce",
+   "E-business"
   ],
   "answerIndex": 0,
-  "explanation": "✅ البيع المتكرر والمتقاطع لزباين حاليين مصدر مبيعات ملموسة بالكتاب. ❌ Intangible corporate image: صورة الشركة فائدة غير ملموسة مختلفة. ❌ Consumer limitations: هي نتيجة إيجابية مو قيد مستهلكين. ❌ Competitiveness drivers: المحركات أسباب تبنٍّ مو تصنيف هالمبيعات.",
+  "explanation": "✅ Social commerce: استعمال الويب الاجتماعي ومحتوى المستخدمين ومشاركة المحتوى لتنفيذ أنشطة ومعاملات التجارة — وهاد هو اللي بيطابق الكلمة المفتاحية بالسؤال. ❌ M-commerce: جزء من التجارة الإلكترونية محدود بشبكات الموبايل والأجهزة اللاسلكية المحمولة، فما بيطابق الكلمة المفتاحية هون. ❌ E-commerce: الشراء والبيع والتسويق وخدمة المنتجات والخدمات عبر شبكات الحاسوب، وهو جزء من الأعمال الإلكترونية، فما بيطابق الكلمة المفتاحية هون. ❌ E-business: الأوسع: شبكة العمليات والتواصل والتعاون داخل الشركة ومع الزبائن والمورّدين وأصحاب المصلحة، فما بيطابق الكلمة المفتاحية هون.",
+  "ref": {
+   "url": "chapters/chapter-1-lesson.html#mobile-social",
+   "page": 17,
+   "label": "التجارة الاجتماعية"
+  },
   "ar": {
-   "q": "مبيعات ديبة ترتفع لأن زبائن حاليين يشترون مجدداً ويشترون منتجات إضافية. بالكتاب هذا:",
+   "q": "استعمال الويب الاجتماعي، خصوصاً محتوى المستخدمين ومشاركة المحتوى، لتنفيذ أنشطة ومعاملات التجارة الإلكترونية هو:",
    "o": {
-    "Repeat-selling and cross-selling within tangible increased sales": "بيع متكرر وبيع متقاطع ضمن مبيعات ملموسة متزايدة",
-    "Intangible corporate image": "صورة شركة غير ملموسة",
-    "Consumer limitations": "قيود مستهلكين",
-    "Competitiveness drivers": "محركات تنافسية"
+    "Social commerce": "التجارة الاجتماعية",
+    "M-commerce": "تجارة الموبايل",
+    "E-commerce": "التجارة الإلكترونية",
+    "E-business": "الأعمال الإلكترونية"
    }
   },
-  "ref": {
-   "url": "chapters/chapter-1-lesson.html#tangible-intangible",
-   "page": 19,
-   "label": "مبيعات ملموسة"
-  }
- },
- {
-  "origin": "gen",
-  "type": "mcq",
-  "question": "Administrative cost reductions in the book come from more efficient routine processes such as:",
-  "options": [
-   "Recruitment, invoice payment and holiday authorization",
-   "Price wars",
-   "Social division",
-   "Touching goods"
+  "familyId": "ch1-family-3",
+  "familyTitle": "الموبايل وسيلة، والسوشال تفاعل ومحتوى مشترك",
+  "familyIntro": [
+   "هالمجموعة بتفرّق بين التجارة عبر شبكات وأجهزة موبايل لاسلكية، والتجارة اللي بتستعمل الويب الاجتماعي والمحتوى اللي بينتجه المستخدمون.",
+   "هدفها ما تخلط بين أداة الوصول وطبيعة التفاعل: جهاز محمول يعني M-commerce، ومشاركة وخلق قيمة جماعي يعني تجارة اجتماعية."
   ],
-  "answerIndex": 0,
-  "explanation": "✅ هي أمثلة الكتاب على وفورات إدارية ملموسة. ❌ Price wars: حروب الأسعار قيد منظمات. ❌ Social division: الانقسام الاجتماعي قيد مجتمع. ❌ Touching goods: لمس البضاعة قيد مستهلكين عند غيابو.",
-  "ar": {
-   "q": "تخفيض الكلف الإدارية بالكتاب يأتي من عمليات روتينية أكفأ مثل:",
-   "o": {
-    "Recruitment, invoice payment and holiday authorization": "التوظيف ودفع الفواتير وإجازات الموظفين",
-    "Price wars": "حروب الأسعار",
-    "Social division": "الانقسام الاجتماعي",
-    "Touching goods": "لمس البضاعة"
-   }
-  },
-  "ref": {
-   "url": "chapters/chapter-1-lesson.html#tangible-intangible",
-   "page": 19,
-   "label": "وفورات إدارية"
-  }
- },
- {
-  "origin": "gen",
-  "type": "mcq",
-  "question": "Which consumer limitation concerns personal data?",
-  "options": [
-   "Lack of security and privacy of personal data",
-   "Rapidly changing technology",
-   "Wasted resources",
-   "Compatibility of old and new systems"
-  ],
-  "answerIndex": 0,
-  "explanation": "✅ نقص أمن وخصوصية البيانات قيد مستهلكين، وقوانين الحماية مو عالمية. ❌ Rapidly changing technology: التقنية المتغيرة قيد منظمات. ❌ Wasted resources: هدر الموارد قيد مجتمع. ❌ Compatibility of old and new systems: التوافق قيد منظمات.",
-  "ar": {
-   "q": "أي قيد مستهلكين يتعلق بالبيانات الشخصية؟",
-   "o": {
-    "Lack of security and privacy of personal data": "نقص أمن وخصوصية البيانات الشخصية",
-    "Rapidly changing technology": "تقنية تتغير بسرعة",
-    "Wasted resources": "هدر الموارد",
-    "Compatibility of old and new systems": "توافق الأنظمة القديمة والجديدة"
-   }
-  },
-  "ref": {
-   "url": "chapters/chapter-1-lesson.html#limitations",
-   "page": 21,
-   "label": "قيود المستهلكين"
-  }
- },
- {
-  "origin": "gen",
-  "type": "mcq",
-  "question": "The essence of successfully managing e-business, according to the introduction, is:",
-  "options": [
-   "Owning the largest warehouse",
-   "The organization's capability to manage technology-enabled change",
-   "Avoiding all innovation",
-   "Selling only through social networks"
-  ],
-  "answerIndex": 1,
-  "explanation": "✅ الكتاب بيعتبر إدارة التغيّر المدعوم بالتقنية جوهر نجاح إدارة الأعمال الإلكترونية. ❌ Owning the largest warehouse: حجم المستودع مو الجوهر المذكور. ❌ Avoiding all innovation: الابتكار مستمر ولازم مراجعتو مو تجنّبو. ❌ Selling only through social networks: القناة الاجتماعية وحدة من قنوات كتيرة.",
-  "ar": {
-   "q": "جوهر إدارة الأعمال الإلكترونية بنجاح، حسب المقدمة، هو:",
-   "o": {
-    "Owning the largest warehouse": "امتلاك أكبر مستودع",
-    "The organization's capability to manage technology-enabled change": "قدرة الشركة على إدارة التغيّر المدعوم بالتقنية",
-    "Avoiding all innovation": "تجنّب كل ابتكار",
-    "Selling only through social networks": "البيع عبر الشبكات الاجتماعية فقط"
-   }
-  },
-  "ref": {
-   "url": "chapters/chapter-1-lesson.html#definitions",
-   "page": 13,
-   "label": "إدارة التغيّر"
-  }
- },
- {
-  "origin": "gen",
-  "type": "mcq",
-  "question": "Which is NOT a firm-level driver listed in the book?",
-  "options": [
-   "Organizational culture and willingness to innovate",
-   "Skilled and committed workforce",
-   "Requirements of customers and suppliers",
-   "Wasted resources from outdated hardware"
-  ],
-  "answerIndex": 3,
-  "explanation": "✅ هدر الموارد قيد مجتمع، مو محرك على مستوى الشركة. ❌ Organizational culture and willingness to innovate: ثقافة الابتكار محرك شركة مذكور. ❌ Skilled and committed workforce: القوى العاملة الماهرة محرك مذكور. ❌ Requirements of customers and suppliers: متطلبات الزباين والمورّدين محرك مذكور.",
-  "ar": {
-   "q": "أي مما يلي ليس محركاً على مستوى الشركة بالكتاب؟",
-   "o": {
-    "Organizational culture and willingness to innovate": "ثقافة الشركة واستعدادها للابتكار",
-    "Skilled and committed workforce": "قوى عاملة ماهرة وملتزمة",
-    "Requirements of customers and suppliers": "متطلبات الزبائن والمورّدين",
-    "Wasted resources from outdated hardware": "هدر الموارد من أجهزة قديمة"
-   }
-  },
-  "ref": {
-   "url": "chapters/chapter-1-lesson.html#drivers-trends",
-   "page": 23,
-   "label": "محركات الشركة"
-  }
+  "familyOrder": 3,
+  "familySize": 3,
+  "familyIndex": 2
  },
  {
   "origin": "gen",
   "type": "tf",
-  "question": "Lower entry cost is one reason e-business can create value through differentiation or low cost.",
+  "family": "تجارة الموبايل مقابل التجارة الاجتماعية",
+  "question": "Compared with e-commerce, social commerce enables users to interact with others and create value jointly through multiple actors, rather than only a two-way collaboration between a customer and a business.",
   "answer": true,
-  "explanation": "✅ صح: كلفة الدخول الأقل من الشغل التقليدي نقطة أساسية بالكتاب. ❌ False: نفيها بيناقض فائدة خلق القيمة المذكورة.",
-  "ar": {
-   "q": "كلفة الدخول الأقل أحد أسباب قدرة الأعمال الإلكترونية على خلق قيمة بالتميّز أو الكلفة المنخفضة."
-  },
+  "explanation": "✅ صح: هيك بيفرّق الكتاب التجارة الاجتماعية، وفيها كمان تقوية العلاقات وزيادة زيارات الموقع واكتشاف فرص وتطوير المنتج والعلامة. ❌ خطأ: التعاون الثنائي زبون-شركة فقط هو وصف أضيق ما بيكفي للاجتماعية.",
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#benefits-adoption",
-   "page": 18,
-   "label": "خلق القيمة"
-  }
+   "url": "chapters/chapter-1-lesson.html#mobile-social",
+   "page": 17,
+   "label": "التجارة الاجتماعية"
+  },
+  "ar": {
+   "q": "مقارنةً بالتجارة الإلكترونية، تتيح التجارة الاجتماعية للمستخدمين التفاعل وخلق القيمة معاً عبر أطراف متعددة، لا تعاوناً ثنائياً فقط بين زبون وشركة."
+  },
+  "familyId": "ch1-family-3",
+  "familyTitle": "الموبايل وسيلة، والسوشال تفاعل ومحتوى مشترك",
+  "familyIntro": [
+   "هالمجموعة بتفرّق بين التجارة عبر شبكات وأجهزة موبايل لاسلكية، والتجارة اللي بتستعمل الويب الاجتماعي والمحتوى اللي بينتجه المستخدمون.",
+   "هدفها ما تخلط بين أداة الوصول وطبيعة التفاعل: جهاز محمول يعني M-commerce، ومشاركة وخلق قيمة جماعي يعني تجارة اجتماعية."
+  ],
+  "familyOrder": 3,
+  "familySize": 3,
+  "familyIndex": 3
  },
  {
   "origin": "gen",
   "type": "mcq",
-  "question": "In the book's society trends, social networks encourage self-revelation while threatening:",
+  "family": "فوائد تبنّي الأعمال الإلكترونية الخمس",
+  "question": "Connecting worldwide information, content, knowledge and people to a business, often at an extremely low cost, is which adoption benefit?",
   "options": [
-   "Privacy",
-   "Inventory levels",
-   "Supplier competition",
-   "Order tracking"
+   "Organization communication and process",
+   "Core business (product/service)",
+   "Environment",
+   "Worldwide connection"
   ],
-  "answerIndex": 0,
-  "explanation": "✅ الكتاب بيربط الشبكات الاجتماعية بكشف الذات وتهديد الخصوصية. ❌ Inventory levels: المخزون موضوع سلسلة توريد. ❌ Supplier competition: منافسة المورّدين وفورات ملموسة. ❌ Order tracking: تتبّع الطلبات عملية داخلية.",
+  "answerIndex": 3,
+  "explanation": "✅ Worldwide connection: ربط المعلومات والمحتوى والمعرفة والناس حول العالم بالشركة، غالباً بكلفة منخفضة جداً — وهاد هو اللي بيطابق الكلمة المفتاحية بالسؤال. ❌ Organization communication and process: تواصل الموظفين داخلياً ومع شركات أخرى أونلاين، مثل فرق افتراضية باجتماعات Skype، فما بيطابق الكلمة المفتاحية هون. ❌ Core business (product/service): توسيع الحصة السوقية أونلاين وتجاوز حواجز اللقاء الفيزيائي والرد من أي مكان فوراً ومنافسة عابرة للحدود، فما بيطابق الكلمة المفتاحية هون. ❌ Environment: شفافية أكبر: المزيج التسويقي يُستنتج من الملف أونلاين فتصير الشركة أشد حساسية لتغيرات بيئتها، فما بيطابق الكلمة المفتاحية هون.",
+  "ref": {
+   "url": "chapters/chapter-1-lesson.html#benefits-adoption",
+   "page": 18,
+   "label": "فوائد التبنّي"
+  },
   "ar": {
-   "q": "باتجاهات المجتمع بالكتاب، الشبكات الاجتماعية تشجع كشف الذات وتهدد:",
+   "q": "ربط المعلومات والمحتوى والمعرفة والناس حول العالم بشركة ما، غالباً بكلفة منخفضة جداً، فأيُّ فائدة من فوائد التبنّي هذه؟",
    "o": {
-    "Privacy": "الخصوصية",
-    "Inventory levels": "مستويات المخزون",
-    "Supplier competition": "منافسة المورّدين",
-    "Order tracking": "تتبّع الطلبات"
+    "Organization communication and process": "تواصل المنظمة وعملياتها",
+    "Core business (product/service)": "العمل الأساسي (منتج/خدمة)",
+    "Environment": "البيئة",
+    "Worldwide connection": "الاتصال العالمي"
    }
   },
+  "familyId": "ch1-family-4",
+  "familyTitle": "فوائد التبنّي الخمس: وين عم تكسب الشركة؟",
+  "familyIntro": [
+   "هالمجموعة بتوزّع فوائد التبنّي على الاتصال العالمي، والتواصل والعمليات التنظيمية، والنشاط الأساسي، والبيئة، وخلق القيمة بالتميّز أو الكلفة المنخفضة.",
+   "هدفها تربط كل مثال بمجال الفائدة: فريق افتراضي للتنظيم، وتوسّع السوق للنشاط الأساسي، وانخفاض حواجز الدخول لخلق القيمة."
+  ],
+  "familyOrder": 4,
+  "familySize": 5,
+  "familyIndex": 1
+ },
+ {
+  "origin": "gen",
+  "type": "mcq",
+  "family": "فوائد تبنّي الأعمال الإلكترونية الخمس",
+  "question": "Virtual teams of staff meeting colleagues online to discuss projects illustrate which adoption benefit?",
+  "options": [
+   "Worldwide connection",
+   "Organization communication and process",
+   "Environment",
+   "Value creation through differentiation or low cost"
+  ],
+  "answerIndex": 1,
+  "explanation": "✅ Organization communication and process: تواصل الموظفين داخلياً ومع شركات أخرى أونلاين، مثل فرق افتراضية باجتماعات Skype — وهاد هو اللي بيطابق الكلمة المفتاحية بالسؤال. ❌ Worldwide connection: ربط المعلومات والمحتوى والمعرفة والناس حول العالم بالشركة، غالباً بكلفة منخفضة جداً، فما بيطابق الكلمة المفتاحية هون. ❌ Environment: شفافية أكبر: المزيج التسويقي يُستنتج من الملف أونلاين فتصير الشركة أشد حساسية لتغيرات بيئتها، فما بيطابق الكلمة المفتاحية هون. ❌ Value creation through differentiation or low cost: كلفة دخول أدنى، حواجز دخول وكلفة معاملات أقل وعدم تماثل معلومات أقل، فيُخلق قيمة بالتميّز أو الكلفة المنخفضة، فما بيطابق الكلمة المفتاحية هون.",
+  "ref": {
+   "url": "chapters/chapter-1-lesson.html#benefits-adoption",
+   "page": 18,
+   "label": "فوائد التبنّي"
+  },
+  "ar": {
+   "q": "فرق افتراضية من الموظفين تجتمع بالزملاء عبر الإنترنت لمناقشة المشاريع، فأيُّ فائدة من فوائد التبنّي توضّحها؟",
+   "o": {
+    "Worldwide connection": "الاتصال العالمي",
+    "Organization communication and process": "تواصل المنظمة وعملياتها",
+    "Environment": "البيئة",
+    "Value creation through differentiation or low cost": "خلق القيمة بالتميّز أو الكلفة المنخفضة"
+   }
+  },
+  "familyId": "ch1-family-4",
+  "familyTitle": "فوائد التبنّي الخمس: وين عم تكسب الشركة؟",
+  "familyIntro": [
+   "هالمجموعة بتوزّع فوائد التبنّي على الاتصال العالمي، والتواصل والعمليات التنظيمية، والنشاط الأساسي، والبيئة، وخلق القيمة بالتميّز أو الكلفة المنخفضة.",
+   "هدفها تربط كل مثال بمجال الفائدة: فريق افتراضي للتنظيم، وتوسّع السوق للنشاط الأساسي، وانخفاض حواجز الدخول لخلق القيمة."
+  ],
+  "familyOrder": 4,
+  "familySize": 5,
+  "familyIndex": 2
+ },
+ {
+  "origin": "gen",
+  "type": "mcq",
+  "family": "فوائد تبنّي الأعمال الإلكترونية الخمس",
+  "question": "Expanding market share through online channels, overcoming physical face-to-face barriers and responding to customers anywhere instantly is which adoption benefit?",
+  "options": [
+   "Core business (product/service)",
+   "Worldwide connection",
+   "Organization communication and process",
+   "Environment"
+  ],
+  "answerIndex": 0,
+  "explanation": "✅ Core business (product/service): توسيع الحصة السوقية أونلاين وتجاوز حواجز اللقاء الفيزيائي والرد من أي مكان فوراً ومنافسة عابرة للحدود — وهاد هو اللي بيطابق الكلمة المفتاحية بالسؤال. ❌ Worldwide connection: ربط المعلومات والمحتوى والمعرفة والناس حول العالم بالشركة، غالباً بكلفة منخفضة جداً، فما بيطابق الكلمة المفتاحية هون. ❌ Organization communication and process: تواصل الموظفين داخلياً ومع شركات أخرى أونلاين، مثل فرق افتراضية باجتماعات Skype، فما بيطابق الكلمة المفتاحية هون. ❌ Environment: شفافية أكبر: المزيج التسويقي يُستنتج من الملف أونلاين فتصير الشركة أشد حساسية لتغيرات بيئتها، فما بيطابق الكلمة المفتاحية هون.",
+  "ref": {
+   "url": "chapters/chapter-1-lesson.html#benefits-adoption",
+   "page": 18,
+   "label": "فوائد التبنّي"
+  },
+  "ar": {
+   "q": "توسيع الحصة السوقية عبر قنوات الإنترنت، وتجاوز حواجز اللقاء المادي، والرد على الزبائن من أي مكان فوراً، فأيُّ فائدة من فوائد التبنّي هذه؟",
+   "o": {
+    "Core business (product/service)": "العمل الأساسي (منتج/خدمة)",
+    "Worldwide connection": "الاتصال العالمي",
+    "Organization communication and process": "تواصل المنظمة وعملياتها",
+    "Environment": "البيئة"
+   }
+  },
+  "familyId": "ch1-family-4",
+  "familyTitle": "فوائد التبنّي الخمس: وين عم تكسب الشركة؟",
+  "familyIntro": [
+   "هالمجموعة بتوزّع فوائد التبنّي على الاتصال العالمي، والتواصل والعمليات التنظيمية، والنشاط الأساسي، والبيئة، وخلق القيمة بالتميّز أو الكلفة المنخفضة.",
+   "هدفها تربط كل مثال بمجال الفائدة: فريق افتراضي للتنظيم، وتوسّع السوق للنشاط الأساسي، وانخفاض حواجز الدخول لخلق القيمة."
+  ],
+  "familyOrder": 4,
+  "familySize": 5,
+  "familyIndex": 3
+ },
+ {
+  "origin": "gen",
+  "type": "mcq",
+  "family": "فوائد تبنّي الأعمال الإلكترونية الخمس",
+  "question": "Because anyone can access the public platform and glean the marketing mix from the online profile, the firm becomes more sensitive to changes in its surroundings. This benefit is:",
+  "options": [
+   "Core business (product/service)",
+   "Environment",
+   "Value creation through differentiation or low cost",
+   "Worldwide connection"
+  ],
+  "answerIndex": 1,
+  "explanation": "✅ Environment: شفافية أكبر: المزيج التسويقي يُستنتج من الملف أونلاين فتصير الشركة أشد حساسية لتغيرات بيئتها — وهاد هو اللي بيطابق الكلمة المفتاحية بالسؤال. ❌ Core business (product/service): توسيع الحصة السوقية أونلاين وتجاوز حواجز اللقاء الفيزيائي والرد من أي مكان فوراً ومنافسة عابرة للحدود، فما بيطابق الكلمة المفتاحية هون. ❌ Value creation through differentiation or low cost: كلفة دخول أدنى، حواجز دخول وكلفة معاملات أقل وعدم تماثل معلومات أقل، فيُخلق قيمة بالتميّز أو الكلفة المنخفضة، فما بيطابق الكلمة المفتاحية هون. ❌ Worldwide connection: ربط المعلومات والمحتوى والمعرفة والناس حول العالم بالشركة، غالباً بكلفة منخفضة جداً، فما بيطابق الكلمة المفتاحية هون.",
+  "ref": {
+   "url": "chapters/chapter-1-lesson.html#benefits-adoption",
+   "page": 18,
+   "label": "فوائد التبنّي"
+  },
+  "ar": {
+   "q": "لأن أي شخص يستطيع الوصول إلى المنصة العامة واستنتاج المزيج التسويقي من الملف المنشور عبر الإنترنت، تصبح الشركة أشدّ حساسية لتغيّرات محيطها. هذه الفائدة هي:",
+   "o": {
+    "Core business (product/service)": "العمل الأساسي (منتج/خدمة)",
+    "Environment": "البيئة",
+    "Value creation through differentiation or low cost": "خلق القيمة بالتميّز أو الكلفة المنخفضة",
+    "Worldwide connection": "الاتصال العالمي"
+   }
+  },
+  "familyId": "ch1-family-4",
+  "familyTitle": "فوائد التبنّي الخمس: وين عم تكسب الشركة؟",
+  "familyIntro": [
+   "هالمجموعة بتوزّع فوائد التبنّي على الاتصال العالمي، والتواصل والعمليات التنظيمية، والنشاط الأساسي، والبيئة، وخلق القيمة بالتميّز أو الكلفة المنخفضة.",
+   "هدفها تربط كل مثال بمجال الفائدة: فريق افتراضي للتنظيم، وتوسّع السوق للنشاط الأساسي، وانخفاض حواجز الدخول لخلق القيمة."
+  ],
+  "familyOrder": 4,
+  "familySize": 5,
+  "familyIndex": 4
+ },
+ {
+  "origin": "gen",
+  "type": "mcq",
+  "family": "فوائد تبنّي الأعمال الإلكترونية الخمس",
+  "question": "Lower entry cost, reduced barriers to entry and transaction costs, and reduced information asymmetry belong to which adoption benefit?",
+  "options": [
+   "Environment",
+   "Core business (product/service)",
+   "Value creation through differentiation or low cost",
+   "Organization communication and process"
+  ],
+  "answerIndex": 2,
+  "explanation": "✅ Value creation through differentiation or low cost: كلفة دخول أدنى، حواجز دخول وكلفة معاملات أقل وعدم تماثل معلومات أقل، فيُخلق قيمة بالتميّز أو الكلفة المنخفضة — وهاد هو اللي بيطابق الكلمة المفتاحية بالسؤال. ❌ Environment: شفافية أكبر: المزيج التسويقي يُستنتج من الملف أونلاين فتصير الشركة أشد حساسية لتغيرات بيئتها، فما بيطابق الكلمة المفتاحية هون. ❌ Core business (product/service): توسيع الحصة السوقية أونلاين وتجاوز حواجز اللقاء الفيزيائي والرد من أي مكان فوراً ومنافسة عابرة للحدود، فما بيطابق الكلمة المفتاحية هون. ❌ Organization communication and process: تواصل الموظفين داخلياً ومع شركات أخرى أونلاين، مثل فرق افتراضية باجتماعات Skype، فما بيطابق الكلمة المفتاحية هون.",
+  "ref": {
+   "url": "chapters/chapter-1-lesson.html#benefits-adoption",
+   "page": 18,
+   "label": "فوائد التبنّي"
+  },
+  "ar": {
+   "q": "كلفة دخول أدنى، وحواجز دخول وكلفة معاملات أقل، وعدم تماثل في المعلومات أقل، فإلى أيِّ فائدة من فوائد التبنّي تنتمي؟",
+   "o": {
+    "Environment": "البيئة",
+    "Core business (product/service)": "العمل الأساسي (منتج/خدمة)",
+    "Value creation through differentiation or low cost": "خلق القيمة بالتميّز أو الكلفة المنخفضة",
+    "Organization communication and process": "تواصل المنظمة وعملياتها"
+   }
+  },
+  "familyId": "ch1-family-4",
+  "familyTitle": "فوائد التبنّي الخمس: وين عم تكسب الشركة؟",
+  "familyIntro": [
+   "هالمجموعة بتوزّع فوائد التبنّي على الاتصال العالمي، والتواصل والعمليات التنظيمية، والنشاط الأساسي، والبيئة، وخلق القيمة بالتميّز أو الكلفة المنخفضة.",
+   "هدفها تربط كل مثال بمجال الفائدة: فريق افتراضي للتنظيم، وتوسّع السوق للنشاط الأساسي، وانخفاض حواجز الدخول لخلق القيمة."
+  ],
+  "familyOrder": 4,
+  "familySize": 5,
+  "familyIndex": 5
+ },
+ {
+  "origin": "gen",
+  "type": "mcq",
+  "family": "فوائد ملموسة مقابل غير ملموسة",
+  "question": "Which of the following is a tangible benefit, for which monetary savings or revenues can be identified?",
+  "options": [
+   "Increased sales from new customers and new markets",
+   "Enhancement of brand",
+   "Corporate image communication",
+   "Feedback from customers on products"
+  ],
+  "answerIndex": 0,
+  "explanation": "✅ Increased sales from new customers and new markets: مبيعات/إيراد قابل للقياس بالمال من زبائن وأسواق جدد، ومعها repeat-selling وcross-selling للزبائن الحاليين — وهاد هو اللي بيطابق الكلمة المفتاحية بالسؤال. ❌ Enhancement of brand: تعزيز العلامة فائدة غير ملموسة صعب حساب توفيرها، فما بيطابق الكلمة المفتاحية هون. ❌ Corporate image communication: تواصل صورة الشركة فائدة غير ملموسة، فما بيطابق الكلمة المفتاحية هون. ❌ Feedback from customers on products: تغذية راجعة من الزبائن فائدة غير ملموسة، فما بيطابق الكلمة المفتاحية هون.",
+  "ref": {
+   "url": "chapters/chapter-1-lesson.html#tangible-intangible",
+   "page": 19,
+   "label": "فوائد ملموسة"
+  },
+  "ar": {
+   "q": "أي مما يلي فائدة ملموسة يمكن تحديد وفورات أو إيرادات نقدية لها؟",
+   "o": {
+    "Increased sales from new customers and new markets": "مبيعات متزايدة من زبائن وأسواق جدد",
+    "Enhancement of brand": "تعزيز العلامة",
+    "Corporate image communication": "تواصل صورة الشركة",
+    "Feedback from customers on products": "تغذية راجعة من الزبائن عن المنتجات"
+   }
+  },
+  "familyId": "ch1-family-5",
+  "familyTitle": "فائدة بتنقاس بالمال، وفائدة أثرها صعب ينحسب",
+  "familyIntro": [
+   "هالمجموعة بتفرّق بين فوائد إلها وفورات أو إيرادات نقدية واضحة، وفوائد مهمة بس حساب وفرها أصعب مثل سرعة تطوير المنتج والاستجابة للسوق.",
+   "هدفها تميّز كمان مصدر الوفر: خفض كلف سلسلة التوريد من المخزون والطلب، وخفض الكلف الإدارية من أتمتة العمليات الروتينية."
+  ],
+  "familyOrder": 5,
+  "familySize": 4,
+  "familyIndex": 1
+ },
+ {
+  "origin": "gen",
+  "type": "mcq",
+  "family": "فوائد ملموسة مقابل غير ملموسة",
+  "question": "Which of the following is an intangible benefit, for which it is more difficult to calculate cost savings?",
+  "options": [
+   "Marketing cost reductions from reduced printing and distribution",
+   "Supply-chain cost reductions from reduced inventory",
+   "Administrative cost reductions from invoice payment",
+   "Faster product development lifecycle enabling faster response to market needs"
+  ],
+  "answerIndex": 3,
+  "explanation": "✅ Faster product development lifecycle enabling faster response to market needs: دورة تطوير أسرع واستجابة أسرع للسوق، مذكورة بقائمة غير الملموسة — وهاد هو اللي بيطابق الكلمة المفتاحية بالسؤال. ❌ Marketing cost reductions from reduced printing and distribution: وفورات تسويق ملموسة قابلة للحساب، فما بيطابق الكلمة المفتاحية هون. ❌ Supply-chain cost reductions from reduced inventory: وفورات سلسلة توريد ملموسة، فما بيطابق الكلمة المفتاحية هون. ❌ Administrative cost reductions from invoice payment: وفورات إدارية ملموسة من عمليات روتينية أكفأ، فما بيطابق الكلمة المفتاحية هون.",
+  "ref": {
+   "url": "chapters/chapter-1-lesson.html#tangible-intangible",
+   "page": 19,
+   "label": "فوائد غير ملموسة"
+  },
+  "ar": {
+   "q": "أي مما يلي فائدة غير ملموسة يصعب حساب وفورات كلفتها؟",
+   "o": {
+    "Marketing cost reductions from reduced printing and distribution": "خفض كلفة التسويق من طباعة وتوزيع أقل",
+    "Supply-chain cost reductions from reduced inventory": "خفض كلفة سلسلة التوريد من مخزون أقل",
+    "Administrative cost reductions from invoice payment": "خفض كلفة إدارية من دفع الفواتير",
+    "Faster product development lifecycle enabling faster response to market needs": "دورة تطوير منتج أسرع واستجابة أسرع لحاجات السوق"
+   }
+  },
+  "familyId": "ch1-family-5",
+  "familyTitle": "فائدة بتنقاس بالمال، وفائدة أثرها صعب ينحسب",
+  "familyIntro": [
+   "هالمجموعة بتفرّق بين فوائد إلها وفورات أو إيرادات نقدية واضحة، وفوائد مهمة بس حساب وفرها أصعب مثل سرعة تطوير المنتج والاستجابة للسوق.",
+   "هدفها تميّز كمان مصدر الوفر: خفض كلف سلسلة التوريد من المخزون والطلب، وخفض الكلف الإدارية من أتمتة العمليات الروتينية."
+  ],
+  "familyOrder": 5,
+  "familySize": 4,
+  "familyIndex": 2
+ },
+ {
+  "origin": "gen",
+  "type": "mcq",
+  "family": "فوائد ملموسة مقابل غير ملموسة",
+  "question": "Reduced levels of inventory, increased competition from suppliers and shorter cycle time in ordering are sources of:",
+  "options": [
+   "Administrative cost reductions",
+   "Marketing cost reductions",
+   "Supply-chain cost reductions",
+   "Increased sales from existing customers"
+  ],
+  "answerIndex": 2,
+  "explanation": "✅ Supply-chain cost reductions: مخزون أقل ومنافسة مورّدين أكبر ودورة طلب أقصر هي مصادر وفورات سلسلة التوريد بالكتاب — وهاد هو اللي بيطابق الكلمة المفتاحية بالسؤال. ❌ Administrative cost reductions: مصدرها عمليات روتينية مثل التوظيف ودفع الفواتير وإجازات، فما بيطابق الكلمة المفتاحية هون. ❌ Marketing cost reductions: مصدرها وقت خدمة أقل ومبيعات أونلاين وطباعة/توزيع أقل، فما بيطابق الكلمة المفتاحية هون. ❌ Increased sales from existing customers: هي repeat-selling وcross-selling، لا وفورات سلسلة توريد، فما بيطابق الكلمة المفتاحية هون.",
+  "ref": {
+   "url": "chapters/chapter-1-lesson.html#tangible-intangible",
+   "page": 19,
+   "label": "وفورات سلسلة التوريد"
+  },
+  "ar": {
+   "q": "مستويات مخزون أقل ومنافسة أكبر من المورّدين ودورة طلب أقصر هي مصادر:",
+   "o": {
+    "Administrative cost reductions": "خفض الكلفة الإدارية",
+    "Marketing cost reductions": "خفض كلفة التسويق",
+    "Supply-chain cost reductions": "خفض كلفة سلسلة التوريد",
+    "Increased sales from existing customers": "مبيعات متزايدة من زبائن حاليين"
+   }
+  },
+  "familyId": "ch1-family-5",
+  "familyTitle": "فائدة بتنقاس بالمال، وفائدة أثرها صعب ينحسب",
+  "familyIntro": [
+   "هالمجموعة بتفرّق بين فوائد إلها وفورات أو إيرادات نقدية واضحة، وفوائد مهمة بس حساب وفرها أصعب مثل سرعة تطوير المنتج والاستجابة للسوق.",
+   "هدفها تميّز كمان مصدر الوفر: خفض كلف سلسلة التوريد من المخزون والطلب، وخفض الكلف الإدارية من أتمتة العمليات الروتينية."
+  ],
+  "familyOrder": 5,
+  "familySize": 4,
+  "familyIndex": 3
+ },
+ {
+  "origin": "gen",
+  "type": "mcq",
+  "family": "فوائد ملموسة مقابل غير ملموسة",
+  "question": "More efficient routine processes such as recruitment, invoice payment and holiday authorization produce:",
+  "options": [
+   "Supply-chain cost reductions",
+   "Administrative cost reductions",
+   "Marketing cost reductions",
+   "Intangible benefits only"
+  ],
+  "answerIndex": 1,
+  "explanation": "✅ Administrative cost reductions: التوظيف ودفع الفواتير واعتماد الإجازات أمثلة الكتاب على وفورات إدارية ملموسة — وهاد هو اللي بيطابق الكلمة المفتاحية بالسؤال. ❌ Supply-chain cost reductions: مصدرها مخزون أقل ومنافسة مورّدين ودورة طلب أقصر، فما بيطابق الكلمة المفتاحية هون. ❌ Marketing cost reductions: مصدرها خدمة أسرع ومبيعات أونلاين وطباعة/توزيع أقل، فما بيطابق الكلمة المفتاحية هون. ❌ Intangible benefits only: هي وفورات نقدية قابلة للتحديد فملموسة، مو غير ملموسة فقط، فما بيطابق الكلمة المفتاحية هون.",
+  "ref": {
+   "url": "chapters/chapter-1-lesson.html#tangible-intangible",
+   "page": 19,
+   "label": "وفورات إدارية"
+  },
+  "ar": {
+   "q": "عمليات روتينية أكفأ مثل التوظيف ودفع الفواتير واعتماد الإجازات تنتج:",
+   "o": {
+    "Supply-chain cost reductions": "خفض كلفة سلسلة التوريد",
+    "Administrative cost reductions": "خفض الكلفة الإدارية",
+    "Marketing cost reductions": "خفض كلفة التسويق",
+    "Intangible benefits only": "فوائد غير ملموسة فقط"
+   }
+  },
+  "familyId": "ch1-family-5",
+  "familyTitle": "فائدة بتنقاس بالمال، وفائدة أثرها صعب ينحسب",
+  "familyIntro": [
+   "هالمجموعة بتفرّق بين فوائد إلها وفورات أو إيرادات نقدية واضحة، وفوائد مهمة بس حساب وفرها أصعب مثل سرعة تطوير المنتج والاستجابة للسوق.",
+   "هدفها تميّز كمان مصدر الوفر: خفض كلف سلسلة التوريد من المخزون والطلب، وخفض الكلف الإدارية من أتمتة العمليات الروتينية."
+  ],
+  "familyOrder": 5,
+  "familySize": 4,
+  "familyIndex": 4
+ },
+ {
+  "origin": "gen",
+  "type": "mcq",
+  "family": "قيود المنظمات والمستهلكين والمجتمع",
+  "question": "Lack of sufficient system security, reliability, standards and communication protocols is a limitation of e-commerce to:",
+  "options": [
+   "Consumers",
+   "Society",
+   "Governments as a separate stakeholder group",
+   "Organizations"
+  ],
+  "answerIndex": 3,
+  "explanation": "✅ Organizations: قيودها: أمن/موثوقية/معايير غير كافية، تقنية متغيرة وضغط ابتكار ونماذج تُنسخ، منافسة وحروب أسعار، توافق تقنية قديمة/جديدة — وهاد هو اللي بيطابق الكلمة المفتاحية بالسؤال. ❌ Consumers: قيودهم: كلفة تجهيزات وإنترنت ومعرفة تقنية، أمن وخصوصية بيانات، لا لمس للبضاعة ولا ثقة بحواسيب بلا وجه، فما بيطابق الكلمة المفتاحية هون. ❌ Society: قيودها: انهيار التفاعل البشري، انقسام اجتماعي haves/have-nots، موارد مهدرة، JIT، صعوبة ضبط الإنترنت، فما بيطابق الكلمة المفتاحية هون. ❌ Governments as a separate stakeholder group: الحكومات مو مجموعة منفصلة بتصنيف الكتاب هون؛ الأطراف الثلاثة منظمات ومستهلكون ومجتمع، فما بيطابق الكلمة المفتاحية هون.",
+  "ref": {
+   "url": "chapters/chapter-1-lesson.html#limitations",
+   "page": 20,
+   "label": "قيود الشركات"
+  },
+  "ar": {
+   "q": "نقص أمن النظام وموثوقيته ومعاييره وبروتوكولات اتصاله قيد تجارة إلكترونية على:",
+   "o": {
+    "Consumers": "المستهلكون",
+    "Society": "المجتمع",
+    "Governments as a separate stakeholder group": "الحكومات كمجموعة منفصلة",
+    "Organizations": "المنظمات"
+   }
+  },
+  "familyId": "ch1-family-6",
+  "familyTitle": "قيود التجارة الإلكترونية: مين المتضرر؟",
+  "familyIntro": [
+   "هالمجموعة بتصنّف القيود بحسب الطرف المتأثر: أمن ومعايير وسرعة تغيّر التقنية على المنظمات، وغياب اللمس والثقة على المستهلكين، والفجوة الرقمية وصعوبة ضبط الجرائم على المجتمع.",
+   "هدفها ما تحفظ القيد لحالو، بل تسأل دايماً: هالمشكلة عم توقع على مين؟"
+  ],
+  "familyOrder": 6,
+  "familySize": 5,
+  "familyIndex": 1
+ },
+ {
+  "origin": "gen",
+  "type": "mcq",
+  "family": "قيود المنظمات والمستهلكين والمجتمع",
+  "question": "Rapidly evolving technology, pressure to innovate, and business models that are easily copied and emulated over the Internet are limitations to:",
+  "options": [
+   "Organizations",
+   "Consumers",
+   "Society",
+   "Governments as a separate stakeholder group"
+  ],
+  "answerIndex": 0,
+  "explanation": "✅ Organizations: قيودها: أمن/موثوقية/معايير غير كافية، تقنية متغيرة وضغط ابتكار ونماذج تُنسخ، منافسة وحروب أسعار، توافق تقنية قديمة/جديدة — وهاد هو اللي بيطابق الكلمة المفتاحية بالسؤال. ❌ Consumers: قيودهم: كلفة تجهيزات وإنترنت ومعرفة تقنية، أمن وخصوصية بيانات، لا لمس للبضاعة ولا ثقة بحواسيب بلا وجه، فما بيطابق الكلمة المفتاحية هون. ❌ Society: قيودها: انهيار التفاعل البشري، انقسام اجتماعي haves/have-nots، موارد مهدرة، JIT، صعوبة ضبط الإنترنت، فما بيطابق الكلمة المفتاحية هون. ❌ Governments as a separate stakeholder group: الحكومات مو مجموعة منفصلة بتصنيف الكتاب هون؛ الأطراف الثلاثة منظمات ومستهلكون ومجتمع، فما بيطابق الكلمة المفتاحية هون.",
+  "ref": {
+   "url": "chapters/chapter-1-lesson.html#limitations",
+   "page": 20,
+   "label": "قيود الشركات"
+  },
+  "ar": {
+   "q": "تقنية سريعة التطور وضغط ابتكار ونماذج أعمال تُنسخ وتُقلَّد بسهولة عبر الإنترنت قيود على:",
+   "o": {
+    "Organizations": "المنظمات",
+    "Consumers": "المستهلكون",
+    "Society": "المجتمع",
+    "Governments as a separate stakeholder group": "الحكومات كمجموعة منفصلة"
+   }
+  },
+  "familyId": "ch1-family-6",
+  "familyTitle": "قيود التجارة الإلكترونية: مين المتضرر؟",
+  "familyIntro": [
+   "هالمجموعة بتصنّف القيود بحسب الطرف المتأثر: أمن ومعايير وسرعة تغيّر التقنية على المنظمات، وغياب اللمس والثقة على المستهلكين، والفجوة الرقمية وصعوبة ضبط الجرائم على المجتمع.",
+   "هدفها ما تحفظ القيد لحالو، بل تسأل دايماً: هالمشكلة عم توقع على مين؟"
+  ],
+  "familyOrder": 6,
+  "familySize": 5,
+  "familyIndex": 2
+ },
+ {
+  "origin": "gen",
+  "type": "mcq",
+  "family": "قيود المنظمات والمستهلكين والمجتمع",
+  "question": "Customers are unable to touch and feel goods sold online and lack trust because they interact with faceless computers. This is a limitation to:",
+  "options": [
+   "Organizations",
+   "Society",
+   "Consumers",
+   "Governments as a separate stakeholder group"
+  ],
+  "answerIndex": 2,
+  "explanation": "✅ Consumers: قيودهم: كلفة تجهيزات وإنترنت ومعرفة تقنية، أمن وخصوصية بيانات، لا لمس للبضاعة ولا ثقة بحواسيب بلا وجه — وهاد هو اللي بيطابق الكلمة المفتاحية بالسؤال. ❌ Organizations: قيودها: أمن/موثوقية/معايير غير كافية، تقنية متغيرة وضغط ابتكار ونماذج تُنسخ، منافسة وحروب أسعار، توافق تقنية قديمة/جديدة، فما بيطابق الكلمة المفتاحية هون. ❌ Society: قيودها: انهيار التفاعل البشري، انقسام اجتماعي haves/have-nots، موارد مهدرة، JIT، صعوبة ضبط الإنترنت، فما بيطابق الكلمة المفتاحية هون. ❌ Governments as a separate stakeholder group: الحكومات مو مجموعة منفصلة بتصنيف الكتاب هون؛ الأطراف الثلاثة منظمات ومستهلكون ومجتمع، فما بيطابق الكلمة المفتاحية هون.",
+  "ref": {
+   "url": "chapters/chapter-1-lesson.html#limitations",
+   "page": 21,
+   "label": "قيود المستهلكين"
+  },
+  "ar": {
+   "q": "لا يستطيع الزبائن لمس البضاعة المباعة عبر الإنترنت أو تفقُّدها، وتنقصهم الثقة لأنهم يتعاملون مع حواسيب بلا وجه. هذا قيد على:",
+   "o": {
+    "Organizations": "المنظمات",
+    "Society": "المجتمع",
+    "Consumers": "المستهلكون",
+    "Governments as a separate stakeholder group": "الحكومات كمجموعة منفصلة"
+   }
+  },
+  "familyId": "ch1-family-6",
+  "familyTitle": "قيود التجارة الإلكترونية: مين المتضرر؟",
+  "familyIntro": [
+   "هالمجموعة بتصنّف القيود بحسب الطرف المتأثر: أمن ومعايير وسرعة تغيّر التقنية على المنظمات، وغياب اللمس والثقة على المستهلكين، والفجوة الرقمية وصعوبة ضبط الجرائم على المجتمع.",
+   "هدفها ما تحفظ القيد لحالو، بل تسأل دايماً: هالمشكلة عم توقع على مين؟"
+  ],
+  "familyOrder": 6,
+  "familySize": 5,
+  "familyIndex": 3
+ },
+ {
+  "origin": "gen",
+  "type": "mcq",
+  "family": "قيود المنظمات والمستهلكين والمجتمع",
+  "question": "An increase in the social divide between technical haves and have-nots, who may be unable to secure better-paid jobs, is a limitation to:",
+  "options": [
+   "Organizations",
+   "Consumers",
+   "Governments as a separate stakeholder group",
+   "Society"
+  ],
+  "answerIndex": 3,
+  "explanation": "✅ Society: قيودها: انهيار التفاعل البشري، انقسام اجتماعي haves/have-nots، موارد مهدرة، JIT، صعوبة ضبط الإنترنت — وهاد هو اللي بيطابق الكلمة المفتاحية بالسؤال. ❌ Organizations: قيودها: أمن/موثوقية/معايير غير كافية، تقنية متغيرة وضغط ابتكار ونماذج تُنسخ، منافسة وحروب أسعار، توافق تقنية قديمة/جديدة، فما بيطابق الكلمة المفتاحية هون. ❌ Consumers: قيودهم: كلفة تجهيزات وإنترنت ومعرفة تقنية، أمن وخصوصية بيانات، لا لمس للبضاعة ولا ثقة بحواسيب بلا وجه، فما بيطابق الكلمة المفتاحية هون. ❌ Governments as a separate stakeholder group: الحكومات مو مجموعة منفصلة بتصنيف الكتاب هون؛ الأطراف الثلاثة منظمات ومستهلكون ومجتمع، فما بيطابق الكلمة المفتاحية هون.",
+  "ref": {
+   "url": "chapters/chapter-1-lesson.html#limitations",
+   "page": 21,
+   "label": "قيود المجتمع"
+  },
+  "ar": {
+   "q": "ازدياد الانقسام الاجتماعي بين من يملكون التقنية ومن لا يملكونها، ممن قد يعجزون عن الحصول على وظائف أفضل أجراً، قيد على:",
+   "o": {
+    "Organizations": "المنظمات",
+    "Consumers": "المستهلكون",
+    "Governments as a separate stakeholder group": "الحكومات كمجموعة منفصلة",
+    "Society": "المجتمع"
+   }
+  },
+  "familyId": "ch1-family-6",
+  "familyTitle": "قيود التجارة الإلكترونية: مين المتضرر؟",
+  "familyIntro": [
+   "هالمجموعة بتصنّف القيود بحسب الطرف المتأثر: أمن ومعايير وسرعة تغيّر التقنية على المنظمات، وغياب اللمس والثقة على المستهلكين، والفجوة الرقمية وصعوبة ضبط الجرائم على المجتمع.",
+   "هدفها ما تحفظ القيد لحالو، بل تسأل دايماً: هالمشكلة عم توقع على مين؟"
+  ],
+  "familyOrder": 6,
+  "familySize": 5,
+  "familyIndex": 4
+ },
+ {
+  "origin": "gen",
+  "type": "mcq",
+  "family": "قيود المنظمات والمستهلكين والمجتمع",
+  "question": "Difficulty in policing the Internet, so numerous crimes can be perpetrated and often go undetected, is a limitation to:",
+  "options": [
+   "Organizations",
+   "Society",
+   "Consumers",
+   "Governments as a separate stakeholder group"
+  ],
+  "answerIndex": 1,
+  "explanation": "✅ Society: قيودها: انهيار التفاعل البشري، انقسام اجتماعي haves/have-nots، موارد مهدرة، JIT، صعوبة ضبط الإنترنت — وهاد هو اللي بيطابق الكلمة المفتاحية بالسؤال. ❌ Organizations: قيودها: أمن/موثوقية/معايير غير كافية، تقنية متغيرة وضغط ابتكار ونماذج تُنسخ، منافسة وحروب أسعار، توافق تقنية قديمة/جديدة، فما بيطابق الكلمة المفتاحية هون. ❌ Consumers: قيودهم: كلفة تجهيزات وإنترنت ومعرفة تقنية، أمن وخصوصية بيانات، لا لمس للبضاعة ولا ثقة بحواسيب بلا وجه، فما بيطابق الكلمة المفتاحية هون. ❌ Governments as a separate stakeholder group: الحكومات مو مجموعة منفصلة بتصنيف الكتاب هون؛ الأطراف الثلاثة منظمات ومستهلكون ومجتمع، فما بيطابق الكلمة المفتاحية هون.",
+  "ref": {
+   "url": "chapters/chapter-1-lesson.html#limitations",
+   "page": 22,
+   "label": "قيود المجتمع"
+  },
+  "ar": {
+   "q": "صعوبة ضبط الإنترنت بحيث تُرتكب جرائم كثيرة وغالباً بلا اكتشاف قيد على:",
+   "o": {
+    "Organizations": "المنظمات",
+    "Society": "المجتمع",
+    "Consumers": "المستهلكون",
+    "Governments as a separate stakeholder group": "الحكومات كمجموعة منفصلة"
+   }
+  },
+  "familyId": "ch1-family-6",
+  "familyTitle": "قيود التجارة الإلكترونية: مين المتضرر؟",
+  "familyIntro": [
+   "هالمجموعة بتصنّف القيود بحسب الطرف المتأثر: أمن ومعايير وسرعة تغيّر التقنية على المنظمات، وغياب اللمس والثقة على المستهلكين، والفجوة الرقمية وصعوبة ضبط الجرائم على المجتمع.",
+   "هدفها ما تحفظ القيد لحالو، بل تسأل دايماً: هالمشكلة عم توقع على مين؟"
+  ],
+  "familyOrder": 6,
+  "familySize": 5,
+  "familyIndex": 5
+ },
+ {
+  "origin": "gen",
+  "type": "mcq",
+  "family": "المحركات: بلد وكلفة/كفاءة وتنافسية",
+  "question": "At country level, the degree of advancement of the telecommunications infrastructure providing access to the new technology is which driver factor?",
+  "options": [
+   "Technological factors",
+   "Political factors",
+   "Social factors",
+   "Economic factors"
+  ],
+  "answerIndex": 0,
+  "explanation": "✅ Technological factors: تقدم بنية الاتصالات التحتية هو العامل التقني على مستوى البلد — وهاد هو اللي بيطابق الكلمة المفتاحية بالسؤال. ❌ Political factors: دور الحكومة بالتشريع والمبادرات والتمويل، فما بيطابق الكلمة المفتاحية هون. ❌ Social factors: مستوى التعليم والتدريب بتقنية المعلومات للمشترين والقوى العاملة، فما بيطابق الكلمة المفتاحية هون. ❌ Economic factors: ثروة الأمة العامة وصحتها التجارية، فما بيطابق الكلمة المفتاحية هون.",
+  "ref": {
+   "url": "chapters/chapter-1-lesson.html#drivers-trends",
+   "page": 22,
+   "label": "محركات على مستوى البلد"
+  },
+  "ar": {
+   "q": "على مستوى البلد، درجة تقدم بنية الاتصالات التحتية التي توفر الوصول للتقنية الجديدة أي عامل محرّك؟",
+   "o": {
+    "Technological factors": "عوامل تقنية",
+    "Political factors": "عوامل سياسية",
+    "Social factors": "عوامل اجتماعية",
+    "Economic factors": "عوامل اقتصادية"
+   }
+  },
+  "familyId": "ch1-family-7",
+  "familyTitle": "محركات التبنّي: بلد وكلفة وتنافسية",
+  "familyIntro": [
+   "هالمجموعة بتشرح ليش بتتبنّى الشركات الأعمال الإلكترونية: عوامل تقنية وسياسية على مستوى البلد، ودوافع خفض الكلفة ورفع الكفاءة، ودوافع الحفاظ على القدرة التنافسية.",
+   "هدفها تفرّق بين «منوفّر ومنشتغل أكفأ» وبين «منخسر حصتنا السوقية إذا ما لحقنا المنافسين»."
+  ],
+  "familyOrder": 7,
+  "familySize": 4,
+  "familyIndex": 1
+ },
+ {
+  "origin": "gen",
+  "type": "mcq",
+  "family": "المحركات: بلد وكلفة/كفاءة وتنافسية",
+  "question": "At country level, the role of government in creating legislation, initiatives and funding to support e-commerce and IT is which driver factor?",
+  "options": [
+   "Technological factors",
+   "Political factors",
+   "Social factors",
+   "Economic factors"
+  ],
+  "answerIndex": 1,
+  "explanation": "✅ Political factors: تشريع الحكومة ومبادراتها وتمويلها هو العامل السياسي — وهاد هو اللي بيطابق الكلمة المفتاحية بالسؤال. ❌ Technological factors: تقدم بنية الاتصالات التحتية، فما بيطابق الكلمة المفتاحية هون. ❌ Social factors: تعليم وتدريب تقنية المعلومات، فما بيطابق الكلمة المفتاحية هون. ❌ Economic factors: الثروة العامة والصحة التجارية للأمة، فما بيطابق الكلمة المفتاحية هون.",
+  "ref": {
+   "url": "chapters/chapter-1-lesson.html#drivers-trends",
+   "page": 22,
+   "label": "محركات على مستوى البلد"
+  },
+  "ar": {
+   "q": "على مستوى البلد، دور الحكومة في وضع التشريعات والمبادرات والتمويل لدعم التجارة الإلكترونية وتقنية المعلومات، فأيُّ عامل محرّك هذا؟",
+   "o": {
+    "Technological factors": "عوامل تقنية",
+    "Political factors": "عوامل سياسية",
+    "Social factors": "عوامل اجتماعية",
+    "Economic factors": "عوامل اقتصادية"
+   }
+  },
+  "familyId": "ch1-family-7",
+  "familyTitle": "محركات التبنّي: بلد وكلفة وتنافسية",
+  "familyIntro": [
+   "هالمجموعة بتشرح ليش بتتبنّى الشركات الأعمال الإلكترونية: عوامل تقنية وسياسية على مستوى البلد، ودوافع خفض الكلفة ورفع الكفاءة، ودوافع الحفاظ على القدرة التنافسية.",
+   "هدفها تفرّق بين «منوفّر ومنشتغل أكفأ» وبين «منخسر حصتنا السوقية إذا ما لحقنا المنافسين»."
+  ],
+  "familyOrder": 7,
+  "familySize": 4,
+  "familyIndex": 2
+ },
+ {
+  "origin": "gen",
+  "type": "mcq",
+  "family": "المحركات: بلد وكلفة/كفاءة وتنافسية",
+  "question": "Which of the following is a cost/efficiency driver of e-business adoption?",
+  "options": [
+   "Customer demand",
+   "Improving the range and quality of services offered",
+   "Reduced sales and purchasing costs",
+   "Avoiding losing market share to businesses already using e-commerce"
+  ],
+  "answerIndex": 2,
+  "explanation": "✅ Reduced sales and purchasing costs: محرّك كلفة/كفاءة: خفض كلفة البيع والشراء، ومعه خفض كلفة التشغيل وسرعة الإرسال — وهاد هو اللي بيطابق الكلمة المفتاحية بالسؤال. ❌ Customer demand: محرّك تنافسية: طلب الزبائن، فما بيطابق الكلمة المفتاحية هون. ❌ Improving the range and quality of services offered: محرّك تنافسية: تحسين نطاق الخدمات وجودتها، فما بيطابق الكلمة المفتاحية هون. ❌ Avoiding losing market share to businesses already using e-commerce: محرّك تنافسية: تجنب خسارة حصة سوقية لمن يستعملون التجارة الإلكترونية أصلاً، فما بيطابق الكلمة المفتاحية هون.",
+  "ref": {
+   "url": "chapters/chapter-1-lesson.html#drivers-trends",
+   "page": 24,
+   "label": "محركات الكلفة والكفاءة"
+  },
+  "ar": {
+   "q": "أي مما يلي محرّك كلفة/كفاءة لتبنّي الأعمال الإلكترونية؟",
+   "o": {
+    "Customer demand": "طلب الزبائن",
+    "Improving the range and quality of services offered": "تحسين نطاق الخدمات وجودتها",
+    "Reduced sales and purchasing costs": "خفض كلفة البيع والشراء",
+    "Avoiding losing market share to businesses already using e-commerce": "تجنب خسارة حصة سوقية لشركات تستعمل التجارة الإلكترونية أصلاً"
+   }
+  },
+  "familyId": "ch1-family-7",
+  "familyTitle": "محركات التبنّي: بلد وكلفة وتنافسية",
+  "familyIntro": [
+   "هالمجموعة بتشرح ليش بتتبنّى الشركات الأعمال الإلكترونية: عوامل تقنية وسياسية على مستوى البلد، ودوافع خفض الكلفة ورفع الكفاءة، ودوافع الحفاظ على القدرة التنافسية.",
+   "هدفها تفرّق بين «منوفّر ومنشتغل أكفأ» وبين «منخسر حصتنا السوقية إذا ما لحقنا المنافسين»."
+  ],
+  "familyOrder": 7,
+  "familySize": 4,
+  "familyIndex": 3
+ },
+ {
+  "origin": "gen",
+  "type": "mcq",
+  "family": "المحركات: بلد وكلفة/كفاءة وتنافسية",
+  "question": "Which of the following is a competitiveness driver of e-business adoption?",
+  "options": [
+   "Avoiding losing market share to businesses already using e-commerce",
+   "Increasing speed with which supplies can be obtained",
+   "Reduced sales and purchasing costs",
+   "Reduced operating costs"
+  ],
+  "answerIndex": 0,
+  "explanation": "✅ Avoiding losing market share to businesses already using e-commerce: محرّك تنافسية: تجنب خسارة حصة سوقية لمن يستعملون التجارة الإلكترونية أصلاً — وهاد هو اللي بيطابق الكلمة المفتاحية بالسؤال. ❌ Increasing speed with which supplies can be obtained: محرّك كلفة/كفاءة: سرعة الحصول على الإمدادات، فما بيطابق الكلمة المفتاحية هون. ❌ Reduced sales and purchasing costs: محرّك كلفة/كفاءة: خفض كلفة البيع والشراء، ومعه خفض كلفة التشغيل وسرعة الإرسال، فما بيطابق الكلمة المفتاحية هون. ❌ Reduced operating costs: محرّك كلفة/كفاءة: خفض كلفة التشغيل، فما بيطابق كلمة تنافسية هون.",
+  "ref": {
+   "url": "chapters/chapter-1-lesson.html#drivers-trends",
+   "page": 24,
+   "label": "محركات التنافسية"
+  },
+  "ar": {
+   "q": "أي مما يلي محرّك تنافسية لتبنّي الأعمال الإلكترونية؟",
+   "o": {
+    "Avoiding losing market share to businesses already using e-commerce": "تجنب خسارة حصة سوقية لشركات تستعمل التجارة الإلكترونية أصلاً",
+    "Increasing speed with which supplies can be obtained": "زيادة سرعة الحصول على الإمدادات",
+    "Reduced sales and purchasing costs": "خفض كلفة البيع والشراء",
+    "Reduced operating costs": "خفض كلفة التشغيل"
+   }
+  },
+  "familyId": "ch1-family-7",
+  "familyTitle": "محركات التبنّي: بلد وكلفة وتنافسية",
+  "familyIntro": [
+   "هالمجموعة بتشرح ليش بتتبنّى الشركات الأعمال الإلكترونية: عوامل تقنية وسياسية على مستوى البلد، ودوافع خفض الكلفة ورفع الكفاءة، ودوافع الحفاظ على القدرة التنافسية.",
+   "هدفها تفرّق بين «منوفّر ومنشتغل أكفأ» وبين «منخسر حصتنا السوقية إذا ما لحقنا المنافسين»."
+  ],
+  "familyOrder": 7,
+  "familySize": 4,
+  "familyIndex": 4
+ },
+ {
+  "origin": "gen",
+  "type": "mcq",
+  "family": "اتجاهات الأعمال والتقنية والمجتمع",
+  "question": "Mobile retail e-commerce explodes and accounts for over 30% of total retail e-commerce. The book lists this under:",
+  "options": [
+   "Technology trends",
+   "Society trends",
+   "Cost/efficiency drivers",
+   "Business trends"
+  ],
+  "answerIndex": 3,
+  "explanation": "✅ Business trends: اتجاهات أعمال: نمو تجارة التجزئة، انفجار موبايل التجزئة فوق 30%، اجتماعية/محلية، on-demand، B2B يقوى — وهاد هو اللي بيطابق الكلمة المفتاحية بالسؤال. ❌ Technology trends: اتجاهات تقنية: منصة موبايل، حوسبة سحابية، أسعار مكونات تنخفض، Big Data وbusiness analytics، فما بيطابق الكلمة المفتاحية هون. ❌ Society trends: اتجاهات مجتمع: محتوى مستخدمين، كشف ذات يهدد الخصوصية، حقوق نشر، ضرائب، مراقبة، سبام، وظائف مؤقتة، فما بيطابق الكلمة المفتاحية هون. ❌ Cost/efficiency drivers: محركات تبنٍّ (سرعة وكلفة) مو مجموعة اتجاهات، فما بيطابق الكلمة المفتاحية هون.",
+  "ref": {
+   "url": "chapters/chapter-1-lesson.html#drivers-trends",
+   "page": 25,
+   "label": "اتجاهات الأعمال"
+  },
+  "ar": {
+   "q": "تجارة التجزئة عبر الهاتف المحمول تنمو بسرعة كبيرة وتشكّل أكثر من 30% من إجمالي تجارة التجزئة الإلكترونية. يدرجها الكتاب تحت:",
+   "o": {
+    "Technology trends": "اتجاهات التقنية",
+    "Society trends": "اتجاهات المجتمع",
+    "Cost/efficiency drivers": "محركات الكلفة والكفاءة",
+    "Business trends": "اتجاهات الأعمال"
+   }
+  },
+  "familyId": "ch1-family-8",
+  "familyTitle": "اتجاهات الأعمال والتقنية والمجتمع",
+  "familyIntro": [
+   "هالمجموعة بتصنّف الاتجاهات المؤثرة بالأعمال الإلكترونية إلى اتجاهات أعمال مثل نمو تجارة الموبايل بالتجزئة، وتقنية مثل البيانات الضخمة والتحليلات، واجتماعية مثل الشبكات والخصوصية.",
+   "هدفها تميّز مجال الاتجاه من موضوعه، مو من كونه حديث أو منتشر."
+  ],
+  "familyOrder": 8,
+  "familySize": 3,
+  "familyIndex": 1
+ },
+ {
+  "origin": "gen",
+  "type": "mcq",
+  "family": "اتجاهات الأعمال والتقنية والمجتمع",
+  "question": "Firms track trillions of online interactions producing Big Data, and turn to business analytics to identify purchase patterns in milliseconds. The book lists this under:",
+  "options": [
+   "Business trends",
+   "Society trends",
+   "Technology trends",
+   "Competitiveness drivers"
+  ],
+  "answerIndex": 2,
+  "explanation": "✅ Technology trends: اتجاهات تقنية: منصة موبايل، حوسبة سحابية، أسعار مكونات تنخفض، Big Data وbusiness analytics — وهاد هو اللي بيطابق الكلمة المفتاحية بالسؤال. ❌ Business trends: اتجاهات أعمال: نمو تجارة التجزئة، انفجار موبايل التجزئة فوق 30%، اجتماعية/محلية، on-demand، B2B يقوى، فما بيطابق الكلمة المفتاحية هون. ❌ Society trends: اتجاهات مجتمع: محتوى مستخدمين، كشف ذات يهدد الخصوصية، حقوق نشر، ضرائب، مراقبة، سبام، وظائف مؤقتة، فما بيطابق الكلمة المفتاحية هون. ❌ Competitiveness drivers: محركات تبنٍّ (طلب زبائن وحصة سوقية) مو مجموعة اتجاهات، فما بيطابق الكلمة المفتاحية هون.",
+  "ref": {
+   "url": "chapters/chapter-1-lesson.html#drivers-trends",
+   "page": 26,
+   "label": "اتجاهات التقنية"
+  },
+  "ar": {
+   "q": "تتتبّع الشركات تريليونات التفاعلات عبر الإنترنت فتنتج بيانات ضخمة، وتلجأ إلى تحليلات الأعمال لتحديد أنماط الشراء في أجزاء من الثانية. يدرجها الكتاب تحت:",
+   "o": {
+    "Business trends": "اتجاهات الأعمال",
+    "Society trends": "اتجاهات المجتمع",
+    "Technology trends": "اتجاهات التقنية",
+    "Competitiveness drivers": "محركات التنافسية"
+   }
+  },
+  "familyId": "ch1-family-8",
+  "familyTitle": "اتجاهات الأعمال والتقنية والمجتمع",
+  "familyIntro": [
+   "هالمجموعة بتصنّف الاتجاهات المؤثرة بالأعمال الإلكترونية إلى اتجاهات أعمال مثل نمو تجارة الموبايل بالتجزئة، وتقنية مثل البيانات الضخمة والتحليلات، واجتماعية مثل الشبكات والخصوصية.",
+   "هدفها تميّز مجال الاتجاه من موضوعه، مو من كونه حديث أو منتشر."
+  ],
+  "familyOrder": 8,
+  "familySize": 3,
+  "familyIndex": 2
+ },
+ {
+  "origin": "gen",
+  "type": "tf",
+  "family": "اتجاهات الأعمال والتقنية والمجتمع",
+  "question": "In the book's society trends, social networks encourage self-revelation while strengthening privacy.",
+  "answer": false,
+  "explanation": "✅ خطأ: الكتاب بيقول الشبكات الاجتماعية تشجع كشف الذات بينما تهدد الخصوصية، ومخاوف انتهاك الخصوصية التجارية والحكومية بتزيد. ❌ صح: تقوية الخصوصية عكس الاتجاه المذكور.",
   "ref": {
    "url": "chapters/chapter-1-lesson.html#drivers-trends",
    "page": 26,
    "label": "اتجاهات المجتمع"
-  }
- },
- {
-  "origin": "gen",
-  "type": "mcq",
-  "question": "Debeḥ improves her brand and gets customer feedback on a new soap. These are mainly:",
-  "options": [
-   "Tangible benefits",
-   "Intangible benefits",
-   "Organization limitations",
-   "Cost/efficiency drivers"
-  ],
-  "answerIndex": 1,
-  "explanation": "✅ تعزيز العلامة والتغذية الراجعة فوائد غير ملموسة بقائمة الكتاب. ❌ Tangible benefits: الملموسة لازم تنحسب إيراداً أو وفورات. ❌ Organization limitations: هي نتائج إيجابية مو قيود. ❌ Cost/efficiency drivers: المحركات أسباب تبنٍّ سابقة مو هالنتائج.",
-  "ar": {
-   "q": "ديبة تحسّن علامتها وتحصل على تغذية راجعة عن صابون جديد. هذا أساساً:",
-   "o": {
-    "Tangible benefits": "فوائد ملموسة",
-    "Intangible benefits": "فوائد غير ملموسة",
-    "Organization limitations": "قيود منظمات",
-    "Cost/efficiency drivers": "محركات كلفة وكفاءة"
-   }
   },
-  "ref": {
-   "url": "chapters/chapter-1-lesson.html#tangible-intangible",
-   "page": 20,
-   "label": "فوائد غير ملموسة"
-  }
+  "ar": {
+   "q": "في اتجاهات المجتمع في الكتاب، تشجّع الشبكات الاجتماعية كشف الذات بينما تقوّي الخصوصية."
+  },
+  "familyId": "ch1-family-8",
+  "familyTitle": "اتجاهات الأعمال والتقنية والمجتمع",
+  "familyIntro": [
+   "هالمجموعة بتصنّف الاتجاهات المؤثرة بالأعمال الإلكترونية إلى اتجاهات أعمال مثل نمو تجارة الموبايل بالتجزئة، وتقنية مثل البيانات الضخمة والتحليلات، واجتماعية مثل الشبكات والخصوصية.",
+   "هدفها تميّز مجال الاتجاه من موضوعه، مو من كونه حديث أو منتشر."
+  ],
+  "familyOrder": 8,
+  "familySize": 3,
+  "familyIndex": 3
  }
 ];

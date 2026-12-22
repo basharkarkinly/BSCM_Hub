@@ -627,3 +627,12 @@ details.accordion .accordion-body{ padding:16px 18px; }
   .mg-card.ok::before{ width:17px; height:17px; line-height:17px; font-size:.66rem; inset-inline-start:4px; }
   .mg-howto{ font-size:.84rem; padding:10px; }
 }
+
+/* 🧩 مجموعات الأسئلة (العائلات) بالتدريب */
+.family-group{border:2px solid #7C5CFC;border-radius:18px;padding:14px;margin:18px 0;background:#F6F2FF}
+.family-head{margin-bottom:12px}
+.family-badge{display:inline-block;background:#7C5CFC;color:#fff;border-radius:999px;padding:3px 12px;font-weight:700;font-size:.85rem}
+.family-head h3{margin:8px 0 4px}
+.family-head p{margin:2px 0;color:#444;line-height:1.7}
+.family-group .question-card{margin:10px 0}
+@media(max-width:640px){.family-group{padding:10px;border-radius:14px}}

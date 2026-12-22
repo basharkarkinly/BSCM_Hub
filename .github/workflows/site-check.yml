@@ -1,4 +1,4 @@
-# فحص تلقائي لكل PR: روابط محلية مكسورة + أغلاط HTML + أغلاط JS + تذكير بـ ?v=
+# فحص تلقائي لكل PR: روابط محلية مكسورة + أسئلة المحرّك ما بيصحّحها + أغلاط HTML + أغلاط JS + تذكير بـ ?v=
 name: فحص الموقع
 
 on:
@@ -26,6 +26,9 @@ jobs:
 
       - name: 🔍 فهرس البحث محدّث
         run: node tools/build-search-index.js --check
+
+      - name: 🎯 كل سؤال بيتصحّح صح على محرّك مادتو
+        run: node tools/check-questions.js
 
       - name: 📄 أغلاط HTML (كل الصفحات)
         run: npx --yes html-validate@9 "**/*.html"

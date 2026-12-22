@@ -345,7 +345,7 @@ function renderQuiz(containerId, pool, opts){
   if(!isTest && saved && Object.keys(savedAns).length){
     const note = document.createElement("div");
     note.className = "resource-box";
-    note.innerHTML = `<b>رجّعنالك تدريبك</b> متل ما تركتو (جاوبت ${Object.keys(savedAns).length} من ${questions.length})، فكمّل من وين وقفت. <button class="btn btn-ghost" data-qz="reset" style="margin-inline-start:8px; padding:6px 14px;">🔄 تدريب جديد بأسئلة تانية</button>`;
+    note.innerHTML = `<b>رجّعنالك تدريبك</b> متل ما تركتو (جاوبت ${Object.keys(savedAns).length} من ${questions.length})، فكمّل من وين وقفت. <button class="btn btn-ghost" data-qz="reset" style="margin-inline-start:8px; padding:6px 14px;">🧩 مجموعات جديدة</button>`;
     container.appendChild(note);
     note.querySelector('[data-qz="reset"]').addEventListener("click", newPractice);
   }
@@ -443,12 +443,10 @@ function renderQuiz(containerId, pool, opts){
   }
 
   // رجّع الإجابات المحفوظة (نفس الاختيارات، مع التصحيح والشرح متل ما كانوا)
-  let restoring = true;
   questions.forEach((q, idx) => {
     const key = String(idx);
     if(key in savedAns && cards[idx].__answer) cards[idx].__answer(savedAns[key]);
   });
-  restoring = false;
 
   function onAnswered(isCorrect){
     answered += 1;
@@ -464,32 +462,13 @@ function renderQuiz(containerId, pool, opts){
       practiceEnd.innerHTML = `
         <h2>خلّصت هالتدريب 👏</h2>
         <p>جاوبت صح على <b>${correctCount}</b> من <b>${questions.length}</b>.</p>
-        <p style="font-size:.92rem;">بدك تتدرّب أكتر؟ التدريب الجديد بيجيبلك أسئلة تانية عن نفس أفكار الفصل.</p>
+        <p style="font-size:.92rem;">بدك تتدرّب أكتر؟ الدفعة الجديدة بتجيبلك مجموعات أسئلة تانية عن أفكار الفصل.</p>
         <div class="cta-row" style="justify-content:center; display:flex; gap:14px; flex-wrap:wrap;">
-          <button class="btn btn-teal" data-qz="again">🔄 تدريب جديد بأسئلة تانية</button>
+          <button class="btn btn-teal" data-qz="again">🧩 مجموعات جديدة</button>
           ${hasExam ? `<a class="btn btn-primary" href="${examUrl}">📝 روح عامتحان الفصل</a>` : ""}
         </div>`;
       practiceEnd.style.display = "";
       practiceEnd.querySelector('[data-qz="again"]').addEventListener("click", newPractice);
-      if(!restoring){
-        // بوب أب نهاية الدفعة: رسالة قصيرة + مجموعات جديدة أو إغلاق
-        const pop = document.createElement("div");
-        pop.className = "practice-popup-overlay";
-        pop.innerHTML = `
-          <div class="practice-popup" role="dialog" aria-modal="true" aria-label="خلصت الدفعة">
-            <div class="practice-popup-emoji">🧩</div>
-            <h2>خلّصت هالدفعة، برافو! 👏</h2>
-            <p>جاوبت صح على <b>${correctCount}</b> من <b>${questions.length}</b>. جاهز لمجموعات جديدة؟</p>
-            <div class="practice-popup-actions">
-              <button type="button" class="btn btn-teal practice-popup-btn" data-qz="new-groups">🧩 مجموعات جديدة</button>
-              <button type="button" class="btn btn-ghost practice-popup-btn" data-qz="close-popup">إغلاق</button>
-            </div>
-          </div>`;
-        document.body.appendChild(pop);
-        pop.querySelector('[data-qz="close-popup"]').addEventListener("click", () => pop.remove());
-        pop.addEventListener("click", e => { if(e.target === pop) pop.remove(); });
-        pop.querySelector('[data-qz="new-groups"]').addEventListener("click", () => { pop.remove(); newPractice(); });
-      }
     }
   }
 

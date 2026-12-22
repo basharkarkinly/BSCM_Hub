@@ -14,6 +14,76 @@
 <style>.guard{visibility:hidden}</style>
 <link rel="stylesheet" href="../assets/style.css?v=20261223fam1">
 <link rel="stylesheet" href="../assets/extras.css?v=20261218bmn1">
+<style>
+:root{--ink:#0F1C2E;--card:#fff;--text:#16232E;--muted:#5B6478;--border:#E3E7F0;--teal:#1FB6A8;--teal-dark:#12897E;--amber:#FF9F1C;--success:#12B886;--success-bg:#E7F9F3;--danger:#EF476F;--danger-bg:#FDECF1;--radius:16px;--shadow:0 10px 30px -12px rgba(15,28,46,.18)}
+/* Tabs — large touch targets */
+.en-tabs{display:flex;gap:10px;margin:0 0 22px}
+.en-tab{flex:1;min-height:60px;padding:12px 10px;border:2px solid var(--border);border-radius:14px;background:var(--card);
+font-family:inherit;font-size:1.05rem;font-weight:800;color:var(--muted);cursor:pointer;line-height:1.5}
+.en-tab small{display:block;font-size:.8rem;font-weight:600}
+.en-tab[aria-selected="true"]{background:var(--ink);color:#fff;border-color:var(--ink)}
+.en-tab[aria-selected="true"] small{color:var(--amber)}
+.en-panel{display:none}.en-panel.active{display:block}
+/* Quiz */
+.en-card{background:var(--card);border:1px solid var(--border);border-radius:var(--radius);box-shadow:var(--shadow);padding:24px}
+.progress{height:10px;background:#E9EEF6;border-radius:99px;overflow:hidden;margin-bottom:14px}
+.progress>div{height:100%;background:var(--teal);border-radius:99px;transition:width .3s}
+.en-meta{display:flex;flex-wrap:wrap;gap:8px;align-items:center;color:var(--muted);font-weight:700;font-size:.9rem;margin-bottom:6px}
+.en-src{background:#EFFBF8;border:1px solid #BFEDE6;color:var(--teal-dark);border-radius:99px;padding:2px 12px;font-size:.82rem}
+.en-qtext{font-size:1.25rem;font-weight:800;margin:6px 0 18px;line-height:1.7}
+.en-opts{display:grid;gap:10px}
+.en-opt{min-height:56px;text-align:right;font-family:inherit;font-size:1rem;font-weight:600;line-height:1.7;
+background:#FBFCFE;border:2px solid var(--border);border-radius:12px;padding:12px 16px;cursor:pointer;color:var(--text);width:100%}
+.en-opt:hover:not(:disabled){border-color:var(--teal)}
+.en-opt:disabled{cursor:default;opacity:.92}
+.en-opt.correct{background:var(--success-bg);border-color:var(--success)}
+.en-opt.wrong{background:var(--danger-bg);border-color:var(--danger)}
+.en-feedback{margin-top:16px;border-radius:12px;padding:14px 16px;display:none}
+.en-feedback.show{display:block}
+.en-feedback.ok{background:var(--success-bg);border:1px solid var(--success)}
+.en-feedback.no{background:var(--danger-bg);border:1px solid var(--danger)}
+.en-feedback b.head{display:block;font-size:1.05rem}
+.en-nav{display:flex;gap:10px;margin-top:18px;flex-wrap:wrap}
+.en-btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:52px;padding:12px 26px;border-radius:999px;
+font-family:inherit;font-weight:800;font-size:1rem;border:none;cursor:pointer;background:var(--amber);color:#1A1200}
+.en-btn.ghost{background:var(--card);border:2px solid var(--border);color:var(--text)}
+.en-btn:disabled{opacity:.45;cursor:default}
+.en-score{font-size:1.15rem;font-weight:800}
+.en-list{display:grid;gap:18px}
+.result-card{margin-top:18px;text-align:center}
+.result-card .en-nav{justify-content:center}
+/* Cheat table — 3 isolated-direction columns */
+.en-block{background:var(--card);border:1px solid var(--border);border-radius:var(--radius);box-shadow:var(--shadow);padding:20px 22px;margin-bottom:20px}
+.en-block h2{margin:0 0 14px;font-size:1.3rem;display:flex;align-items:center;gap:10px}
+.en-idx{display:inline-flex;align-items:center;justify-content:center;width:34px;height:34px;border-radius:10px;background:var(--teal);color:#fff;font-size:1rem;flex:none}
+table.cs{width:100%;border-collapse:collapse;table-layout:fixed}
+table.cs th,table.cs td{border:1px solid var(--border);padding:10px 12px;vertical-align:top;line-height:1.75;overflow-wrap:break-word}
+table.cs th{background:#EFF6F8;font-weight:800}
+table.cs col.c-en{width:30%}table.cs col.c-ar{width:28%}table.cs col.c-ans{width:42%}
+td.idea-en,th.idea-en{text-align:left;font-weight:700;color:var(--ink)}
+td.idea-ar{font-weight:700}
+td.answer b{font-weight:700}
+bdi{unicode-bidi:isolate}
+.sc-mark{text-align:center;color:#8a94a6;font-size:.85rem;margin:2rem auto 0;padding-top:1rem;border-top:1px dashed #d5dbe5;max-width:920px}
+footer{text-align:center;color:var(--muted);font-size:.85rem;padding:18px 0 34px}
+/* Mobile first: stacked cards, no horizontal overflow, no broken Arabic words */
+@media (max-width:680px){
+  
+  
+  
+  .en-tab{font-size:.98rem;min-height:64px}
+  .en-card{padding:18px 16px}.en-qtext{font-size:1.12rem}
+  .en-block{padding:16px 14px}
+  table.cs,table.cs tbody,table.cs tr,table.cs td{display:block;width:100%}
+  table.cs thead{display:none}
+  table.cs tr{border:1px solid var(--border);border-radius:12px;padding:8px 4px;margin-bottom:12px;background:#FBFCFE}
+  table.cs td{border:none;padding:6px 12px}
+  table.cs td::before{content:attr(data-label);display:block;font-size:.78rem;font-weight:800;color:var(--teal-dark);margin-bottom:2px}
+  table.cs td.idea-en::before{text-align:right;direction:rtl}
+  td.idea-en{text-align:left}
+}
+@media print{.topbar,.en-tabs,.en-nav,.preview-note{display:none!important}.en-panel{display:block!important}}
+</style>
 </head>
 <body class="guard">
 <div class="topbar">
@@ -21,7 +91,20 @@
   <nav><a href="../index.html">خارطة المقرر</a></nav>
 </div>
 <div class="lesson-header"><div class="wrap"><h1>📄 ورقة ليلة الامتحان</h1></div></div>
-<div class="wrap content"><p>إذا شفت هالكلمات بالسؤال → هاد الجواب. بتنطبع أو بتنحفظ PDF.</p><div id="cheat"></div></div>
+<div class="wrap content">
+<p>تاب للقوانين: اختبر حالك بالقواعد الثابتة من الكتاب، بلا حل مسائل. وتاب «إذا شفت»: الفكرة بالإنجليزي والعربي وجوابها.</p>
+<div class="en-tabs" role="tablist" aria-label="أقسام ورقة ليلة الامتحان">
+  <button class="en-tab" role="tab" id="tab-quiz" aria-selected="true" aria-controls="panel-quiz">⚖️ اختبار القوانين<small id="quiz-count"></small></button>
+  <button class="en-tab" role="tab" id="tab-table" aria-selected="false" aria-controls="panel-table">👀 إذا شفت…<small id="table-count"></small></button>
+</div>
+<section class="en-panel active" id="panel-quiz" role="tabpanel" aria-labelledby="tab-quiz">
+  <div class="en-card" id="quiz"></div>
+</section>
+<section class="en-panel" id="panel-table" role="tabpanel" aria-labelledby="tab-table">
+  <p style="margin-top:0">إذا شفت هالفكرة بالسؤال → هاد الجواب. الفكرة بالإنجليزي متل ما بتجي بالامتحان، وجنبها بالعربي، والجواب بالعربي.</p>
+  <div id="cheat"></div>
+</section>
+</div>
 <div class="sc-mark" style="text-align:center;color:#8a94a6;font-size:.85rem;margin:2rem auto 0;padding-top:1rem;border-top:1px dashed #d5dbe5;max-width:920px">📚 Support Channel — منصة مراجعة مقررات BSCM</div>
 <footer class="site-footer">
   <img src="../../../assets/img/support-channel-logo.png" alt="Support Channel" class="footer-logo">
@@ -43,7 +126,88 @@
 <script src="../assets/data/course-manifest.js?v=20261218bmn1"></script>
 <script src="../assets/data/glossary.js?v=20261218bmn1"></script>
 <script src="../assets/extras.js?v=20261218bmn1"></script>
-<script src="../assets/data/cheat-sheet.js?v=20261218bmn1"></script>
-<script>renderCheatSheet("cheat", CHEAT_SHEETS);</script>
+<script src="../assets/data/cheat-sheet.js?v=20261223en1"></script>
+<script>
+const esc = s => s.replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+
+/* ---- Tabs ---- */
+const tabs = [...document.querySelectorAll(".tab")];
+function selectTab(tab){
+  tabs.forEach(t => {
+    const on = t === tab;
+    t.setAttribute("aria-selected", on);
+    document.getElementById(t.getAttribute("aria-controls")).classList.toggle("active", on);
+  });
+}
+tabs.forEach(t => t.addEventListener("click", () => selectTab(t)));
+
+/* ---- Tab 2: إذا شفت — en (ltr, isolated) | ar (rtl) | answer (rtl) ---- */
+const totalRows = CHEAT_SHEETS.reduce((n, s) => n + s.rows.length, 0);
+document.getElementById("table-count").textContent = totalRows + " فكرة بـ" + CHEAT_SHEETS.length + " فصل";
+document.getElementById("cheat").innerHTML = CHEAT_SHEETS.map(sh => `
+  <div class="en-block"><h2><span class="en-idx">${sh.ch}</span> ${esc(sh.title)}</h2>
+  <table class="cs"><colgroup><col class="c-en"><col class="c-ar"><col class="c-ans"></colgroup>
+  <thead><tr>
+    <th class="idea-en" dir="ltr" lang="en">If you see…</th>
+    <th dir="rtl" lang="ar">الفكرة بالعربي</th>
+    <th dir="rtl" lang="ar">الجواب</th>
+  </tr></thead><tbody>
+  ${sh.rows.map(r => `<tr>
+    <td class="idea-en" dir="ltr" lang="en" data-label="الفكرة بالإنجليزي"><bdi dir="ltr">${esc(r.en)}</bdi></td>
+    <td class="idea-ar" dir="rtl" lang="ar" data-label="الفكرة بالعربي">${esc(r.ar)}</td>
+    <td class="answer" dir="rtl" lang="ar" data-label="الجواب"><b>${esc(r.a)}</b></td>
+  </tr>`).join("")}
+  </tbody></table></div>`).join("");
+
+/* ---- Tab 1: اختبار القوانين — كل الأسئلة ورا بعض، جواب فوري بمكانو ---- */
+const Q = LAW_QUESTIONS;
+document.getElementById("quiz-count").textContent = Q.length + " سؤال قانون من الكتاب";
+const quiz = document.getElementById("quiz");
+let answeredCount = 0, score = 0;
+function renderAll(){
+  answeredCount = 0; score = 0;
+  quiz.outerHTML = `<div id="quiz"><div class="en-list">` + Q.map((q, i) => `
+    <div class="en-card" data-qi="${i}">
+      <div class="en-meta"><span>سؤال ${i + 1} من ${Q.length}</span>
+        <span class="en-src">📖 الفصل ${q.ch} · صفحة ${q.p} من الكتاب</span></div>
+      <div class="en-qtext" dir="rtl" lang="ar">${esc(q.q)}</div>
+      <div class="en-opts">${q.o.map((o, k) =>
+        `<button class="en-opt" dir="rtl" lang="ar" data-k="${k}">${"أبجد"[k]}. ${esc(o)}</button>`).join("")}</div>
+      <div class="en-feedback" dir="rtl" lang="ar"></div>
+    </div>`).join("") + `</div>
+    <div class="en-card result-card" id="result">
+      <div class="en-qtext">نتيجتك بتطلع هون بس تجاوب عالكل ⚖️</div>
+      <p class="en-score" id="score-line">جاوبت 0 من ${Q.length}</p>
+      <div class="en-nav"><button class="en-btn" id="restart">🔁 عيد الاختبار</button>
+      <button class="en-btn ghost" id="go-table">👀 روح لجدول «إذا شفت»</button></div>
+    </div></div>`;
+  const root = document.getElementById("quiz");
+  root.querySelectorAll(".en-card[data-qi]").forEach(card => {
+    const q = Q[+card.dataset.qi];
+    let done = false;
+    card.querySelectorAll(".en-opt").forEach(btn => btn.onclick = () => {
+      if (done) return; done = true;
+      const k = +btn.dataset.k, ok = k === q.a;
+      answeredCount++; if (ok) score++;
+      card.querySelectorAll(".en-opt").forEach(b => {
+        b.disabled = true;
+        if (+b.dataset.k === q.a) b.classList.add("correct");
+        else if (b === btn) b.classList.add("wrong");
+      });
+      const fb = card.querySelector(".en-feedback");
+      fb.className = "en-feedback show " + (ok ? "ok" : "no");
+      fb.innerHTML = `<b class="head">${ok ? "✅ صح! هيك القانون" : "❌ غلط — القانون غير هيك"}</b>
+        ${esc(q.x)} <span class="en-src">📖 فصل ${q.ch} · ص${q.p}</span>`;
+      const line = document.getElementById("score-line");
+      if (answeredCount < Q.length) line.textContent = `جاوبت ${answeredCount} من ${Q.length} · صح ${score}`;
+      else line.textContent = `نتيجتك: ${score} من ${Q.length}` +
+        (score === Q.length ? " — كامل! القوانين ثابتة، روح نام مرتاح 😴" : " — راجع الشروحات يلي غلطت فيها، وبعدين عيد الاختبار.");
+    });
+  });
+  document.getElementById("restart").onclick = () => { renderAll(); document.getElementById("panel-quiz").scrollIntoView({behavior:"smooth"}); };
+  document.getElementById("go-table").onclick = () => selectTab(document.getElementById("tab-table"));
+}
+renderAll();
+</script>
 </body>
 </html>

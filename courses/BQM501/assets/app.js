@@ -152,7 +152,7 @@ function qzRebuild(st, pool){
   const byHash = {};
   pool.forEach(q => { byHash[qHash(q)] = q; });
   const out = [];
-  for(const s of st.qs){
+  for(const [i, s] of st.qs.entries()){
     const q = byHash[s.h];
     if(!q) return null;
     const c = {...q};
@@ -161,6 +161,9 @@ function qzRebuild(st, pool){
       c.options = s.o.slice();
       c.answerIndex = c.options.indexOf(q.options[q.answerIndex]);
     }
+    // محاولة محفوظة من قبل ما تنعرض خيارات صح/خطأ من options: إذا أول خيارين غير «صح، خطأ» فالجواب القديم ما بيطابق، ومنرجّع السؤال بلا جواب
+    if(c.type === "tf" && Array.isArray(q.options) && !Array.isArray(s.o) && st.ans
+       && !/^(صح,خطأ|True,False)$/.test(q.options.slice(0, 2).join(","))) delete st.ans[String(i)];
     out.push(c);
   }
   return out;
@@ -300,7 +303,7 @@ function renderQuiz(containerId, pool, opts){
   }
 
   // حالة المحاولة اللي بتنحفظ أول بأول
-  const state = { mode, qs: questions.map(q => ({ h: qHash(q), o: q.type === "mcq" ? q.options : null })), ans: {}, elapsed: (saved && saved.elapsed) || 0 };
+  const state = { mode, qs: questions.map(q => ({ h: qHash(q), o: q.options || null })), ans: {}, elapsed: (saved && saved.elapsed) || 0 };
   const savedAns = (saved && saved.ans) || {};
   let finished = false;
 
@@ -537,17 +540,19 @@ function buildQuestionCard(q, idx, mode, onAnswered){
   if(q.type === "tf"){
     const list = document.createElement("div");
     list.className = "opt-list";
-    ["صح", "خطأ"].forEach((label, i) => {
-      const boolVal = i === 0;
+    // السؤال ممكن يجي بصيغتين: options + answerIndex (وممكن أكتر من خيارين)، أو answer بوليني (true/false)
+    const hasIdx = Number.isInteger(q.answerIndex);
+    const labels = hasIdx && Array.isArray(q.options) ? q.options : ["صح", "خطأ"];
+    const correctIdx = hasIdx ? q.answerIndex : (q.answer ? 0 : 1);
+    labels.forEach((label, i) => {
       const el = document.createElement("label");
       el.className = "opt";
       el.innerHTML = `<input type="radio" name="tf-${idx}"> <span>${label}</span>`;
       el.addEventListener("click", () => {
         if(el.classList.contains("locked-answer")) return;
         Array.from(list.children).forEach(c => c.classList.add("locked-answer"));
-        const isCorrect = boolVal === q.answer;
+        const isCorrect = i === correctIdx;
         el.classList.add("selected", isCorrect ? "correct" : "wrong");
-        const correctIdx = q.answer ? 0 : 1;
         list.children[correctIdx].classList.add("correct");
         showFeedback(feedback, isCorrect, q.explanation, null, q.ref, q.type === "mcq" ? q.options[q.answerIndex] : "");
         onAnswered(isCorrect, i);

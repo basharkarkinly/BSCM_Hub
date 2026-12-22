@@ -194,942 +194,1186 @@ const CH10_POOL = [
  {
   "origin": "gen",
   "type": "mcq",
-  "question": "Direct e-mail marketing messages are sent to:",
+  "question": "A company e-mails its list an offer of a free trial and a gated white paper to generate leads and tee up sales. Which type of marketing email is this?",
   "options": [
-   "An opt-in audience that expressed interest",
-   "Competitors",
-   "Anyone with an address",
-   "Only purchased lists"
+   "Promotional email",
+   "Relational email",
+   "Transactional email",
+   "Spam"
   ],
   "answerIndex": 0,
-  "answer": "An opt-in audience that expressed interest",
-  "explanation": "✅ Opt-in هو أساس الاستهداف المهتم. ❌ ليش الباقي غلط؟ «Anyone with an address»: هاد سبام.؛ «Only purchased lists»: القوائم المشتراة أضعف وسيئة الاستهداف أحياناً.؛ «Competitors»: مو جمهور الرسالة..",
-  "ar": {
-   "q": "رسائل التسويق بالإيميل المباشر تُرسل إلى:",
-   "o": {
-    "An opt-in audience that expressed interest": "جمهور وافق وعبّر عن اهتمام",
-    "Competitors": "المنافسين",
-    "Anyone with an address": "أي شخص عنده عنوان",
-    "Only purchased lists": "قوائم مشتراة فقط"
-   }
-  },
-  "book": null,
+  "explanation": "الإجابة الصحيحة «Promotional email»: يقدّم للعملاء المحتملين والحاليين عرضًا، كمحتوى ترويجي أو عرض محجوب كدراسة أو ندوة أو إعلان عن منتج أو تجربة مجانية، ويهيّئ للمبيعات. أما الخيارات الأخرى: «Relational email» غير صحيح؛ إذ يقدّم قيمة عبر محتوى ومعلومات مجانية كرسائل الترحيب والنشرات ومقالات المدونة والاستطلاعات، ويبني العلاقة دون بيع مباشر بالضرورة؛ «Transactional email» غير صحيح؛ إذ يُرسل ردًا على إجراء قام به العميل مع العلامة، كتأكيد الطلب والإيصالات وإشعارات الشحن وتذكير كلمة المرور وتأكيد إلغاء الاشتراك؛ «Spam» غير صحيح؛ إذ هو بريد تجاري غير مرغوب فيه يُرسل إلى جمهور واسع لم يُبدِ أي اهتمام بالمنتج.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#s10-1",
-   "page": 208,
-   "label": "Email Marketing"
-  }
- },
- {
-  "origin": "gen",
-  "type": "tf",
-  "question": "In-house e-mail lists are more effective than purchased e-mail lists.",
-  "options": [
-   "True",
-   "False"
-  ],
-  "answerIndex": 0,
-  "answer": "True",
-  "explanation": "✅ الكتاب بيقول «by far» أكتر فعالية. ❌ ليش الباقي غلط؟ «False»: المشتراة باردة وسيئة الاستهداف غالباً..",
-  "ar": {
-   "q": "القوائم البريدية الداخلية أكثر فعالية من القوائم المشتراة.",
-   "o": {
-    "True": "صح",
-    "False": "خطأ"
-   }
-  },
-  "book": null,
-  "ref": {
-   "url": "chapters/chapter-10-lesson.html#s10-1",
-   "page": 208,
-   "label": "Email Marketing"
-  }
- },
- {
-  "origin": "gen",
-  "type": "mcq",
-  "question": "Which is a benefit of e-mail marketing?",
-  "options": [
-   "No traffic to websites",
-   "High cost per extra e-mail",
-   "No measurement possible",
-   "Tracking response, personalizing content and targeting by region or time"
-  ],
-  "answerIndex": 3,
-  "answer": "Tracking response, personalizing content and targeting by region or time",
-  "explanation": "✅ زائد وصول واسع واختبار وتحسين. ❌ ليش الباقي غلط؟ «No measurement possible»: القياس من أهم منافعو.؛ «High cost per extra e-mail»: الكلفة شبه ثابتة مهما زاد العدد.؛ «No traffic to websites»: بيجذب زيارات للموقع..",
-  "ar": {
-   "q": "أي مما يلي منفعة للتسويق بالإيميل؟",
-   "o": {
-    "No traffic to websites": "غياب زيارات للمواقع",
-    "High cost per extra e-mail": "كلفة عالية لكل إيميل إضافي",
-    "No measurement possible": "استحالة القياس",
-    "Tracking response, personalizing content and targeting by region or time": "تتبع الاستجابة وشخصنة المحتوى والاستهداف حسب المنطقة أو الوقت"
-   }
-  },
-  "book": null,
-  "ref": {
-   "url": "chapters/chapter-10-lesson.html#s10-1",
-   "page": 208,
-   "label": "Email Marketing"
-  }
- },
- {
-  "origin": "gen",
-  "type": "mcq",
-  "question": "The primary cost of e-mail marketing is:",
-  "options": [
-   "Printing envelopes",
-   "Renting a shop",
-   "Purchasing the list of names",
-   "Sending each e-mail"
-  ],
-  "answerIndex": 2,
-  "answer": "Purchasing the list of names",
-  "explanation": "✅ الإرسال شبه مجاني، والقائمة 5–20 سنتاً للاسم. ❌ ليش الباقي غلط؟ «Sending each e-mail»: الإرسال شبه بلا كلفة.؛ «Printing envelopes»: ما في طباعة.؛ «Renting a shop»: مو كلفة إيميل..",
-  "ar": {
-   "q": "الكلفة الأساسية للتسويق بالإيميل هي:",
-   "o": {
-    "Printing envelopes": "طباعة المظاريف",
-    "Renting a shop": "استئجار محل",
-    "Purchasing the list of names": "شراء قائمة الأسماء",
-    "Sending each e-mail": "إرسال كل إيميل"
-   }
-  },
-  "book": null,
-  "ref": {
-   "url": "chapters/chapter-10-lesson.html#s10-1",
-   "page": 208,
-   "label": "Email Marketing"
-  }
- },
- {
-  "origin": "gen",
-  "type": "mcq",
-  "question": "The three main challenges facing e-mail marketing are:",
-  "options": [
-   "Product, price, place",
-   "Weather, traffic, rent",
-   "Fans, community, sales",
-   "Spam, anti-spam tools deleting mail, poorly targeted purchased lists"
-  ],
-  "answerIndex": 3,
-  "answer": "Spam, anti-spam tools deleting mail, poorly targeted purchased lists",
-  "explanation": "✅ هي الثلاثة بالكتاب. ❌ ليش الباقي غلط؟ «Weather, traffic, rent»: مو تحديات إيميل.؛ «Product, price, place»: هي عناصر مزيج.؛ «Fans, community, sales»: هي خطوات اجتماعية..",
-  "ar": {
-   "q": "التحديات الثلاثة الرئيسية أمام التسويق بالإيميل هي:",
-   "o": {
-    "Product, price, place": "المنتج، السعر، المكان",
-    "Weather, traffic, rent": "الطقس، المرور، الإيجار",
-    "Fans, community, sales": "المعجبون، المجتمع، المبيعات",
-    "Spam, anti-spam tools deleting mail, poorly targeted purchased lists": "السبام، أدوات مكافحته التي تحذف البريد، قوائم مشتراة سيئة الاستهداف"
-   }
-  },
-  "book": null,
-  "ref": {
-   "url": "chapters/chapter-10-lesson.html#s10-1",
+   "url": "chapters/chapter-10-lesson.html#s10-2",
    "page": 209,
-   "label": "Email Challenges"
-  }
- },
- {
-  "origin": "gen",
-  "type": "tf",
-  "question": "E-mail works well for maintaining customer relationships but poorly for acquiring new customers.",
-  "options": [
-   "True",
-   "False"
-  ],
-  "answerIndex": 0,
-  "answer": "True",
-  "explanation": "✅ قاعدة الكتاب الصريحة. ❌ ليش الباقي غلط؟ «False»: عكسها هو الفخ الشائع..",
+   "label": "Email Types"
+  },
   "ar": {
-   "q": "الإيميل يعمل جيداً للحفاظ على علاقات الزبائن لكنه ضعيف في اكتساب زبائن جدد.",
+   "q": "ترسل شركة إلى قائمتها البريدية عرضًا لتجربة مجانية ودراسة محجوبة خلف تسجيل، لتوليد عملاء محتملين والتهيئة للمبيعات. ما نوع هذا البريد التسويقي؟",
    "o": {
-    "True": "صح",
-    "False": "خطأ"
+    "Relational email": "بريد علاقات",
+    "Transactional email": "بريد معاملات",
+    "Spam": "بريد مزعج (سبام)",
+    "Promotional email": "بريد ترويجي"
    }
   },
-  "book": null,
-  "ref": {
-   "url": "chapters/chapter-10-lesson.html#s10-1",
-   "page": 209,
-   "label": "Email Marketing"
-  }
+  "family": "ch10-email-type-scenario",
+  "familyId": "ch10-ch10-email-type-scenario",
+  "familyTitle": "أنواع البريد التسويقي بحسب غرض الرسالة",
+  "familyIntro": [
+   "تعرض هذه المجموعة رسائل لتوليد العملاء المحتملين، ونشرات محتوى، وتأكيدات طلب وشحن، وإعلانات إطلاق، ورسائل ترحيب، وردودًا على إجراءات العملاء.",
+   "هدفها التمييزي أن تفرّق بين البريد الترويجي والمحتوى وبريد المعاملات وبريد العلاقة انطلاقًا من سبب الإرسال وتوقيته."
+  ],
+  "familyOrder": 1,
+  "familySize": 6,
+  "familyIndex": 1
  },
  {
   "origin": "gen",
   "type": "mcq",
-  "question": "Promotional emails mainly:",
+  "question": "Subscribers receive a newsletter with a high-quality blog article and a survey, with no direct attempt to sell a product. Which type of marketing email is this?",
   "options": [
-   "Remind passwords",
-   "Present leads and customers with an offer",
-   "Confirm orders",
-   "Only welcome subscribers"
+   "Promotional email",
+   "Relational email",
+   "Transactional email",
+   "Spam"
   ],
   "answerIndex": 1,
-  "answer": "Present leads and customers with an offer",
-  "explanation": "✅ عروض وإعلانات منتجات وفعاليات وتجارب. ❌ ليش الباقي غلط؟ «Confirm orders»: هاد معاملاتي.؛ «Only welcome subscribers»: الترحيب علائقي.؛ «Remind passwords»: هاد معاملاتي..",
-  "ar": {
-   "q": "الإيميلات الترويجية أساساً:",
-   "o": {
-    "Remind passwords": "تذكّر بكلمات السر",
-    "Present leads and customers with an offer": "تقدم للعملاء المحتملين والزبائن عرضاً",
-    "Confirm orders": "تؤكد الطلبات",
-    "Only welcome subscribers": "ترحب بالمشتركين فقط"
-   }
-  },
-  "book": null,
-  "ref": {
-   "url": "chapters/chapter-10-lesson.html#s10-2",
-   "page": 209,
-   "label": "Promotional Emails"
-  }
- },
- {
-  "origin": "gen",
-  "type": "mcq",
-  "question": "According to the book, what share of consumers made a purchase as a direct result of an e-mail marketing message?",
-  "options": [
-   "6 percent",
-   "26 percent",
-   "66 percent",
-   "96 percent"
-  ],
-  "answerIndex": 2,
-  "answer": "66 percent",
-  "explanation": "✅ رقم الكتاب 66%. ❌ ليش الباقي غلط؟ «6 percent»: أقل من رقم الكتاب.؛ «26 percent»: أقل من رقم الكتاب.؛ «96 percent»: أعلى من رقم الكتاب..",
-  "ar": {
-   "q": "حسب الكتاب، ما نسبة المستهلكين الذين اشتروا نتيجة مباشرة لرسالة إيميل تسويقية؟",
-   "o": {
-    "6 percent": "6 بالمئة",
-    "26 percent": "26 بالمئة",
-    "66 percent": "66 بالمئة",
-    "96 percent": "96 بالمئة"
-   }
-  },
-  "book": null,
+  "explanation": "الإجابة الصحيحة «Relational email»: يقدّم قيمة عبر محتوى ومعلومات مجانية كرسائل الترحيب والنشرات ومقالات المدونة والاستطلاعات، ويبني العلاقة دون بيع مباشر بالضرورة. أما الخيارات الأخرى: «Promotional email» غير صحيح؛ إذ يقدّم للعملاء المحتملين والحاليين عرضًا، كمحتوى ترويجي أو عرض محجوب كدراسة أو ندوة أو إعلان عن منتج أو تجربة مجانية، ويهيّئ للمبيعات؛ «Transactional email» غير صحيح؛ إذ يُرسل ردًا على إجراء قام به العميل مع العلامة، كتأكيد الطلب والإيصالات وإشعارات الشحن وتذكير كلمة المرور وتأكيد إلغاء الاشتراك؛ «Spam» غير صحيح؛ إذ هو بريد تجاري غير مرغوب فيه يُرسل إلى جمهور واسع لم يُبدِ أي اهتمام بالمنتج.",
   "ref": {
    "url": "chapters/chapter-10-lesson.html#s10-2",
    "page": 210,
-   "label": "Promotional Emails"
-  }
- },
- {
-  "origin": "gen",
-  "type": "mcq",
-  "question": "Relational emails build relationships by:",
-  "options": [
-   "Sending spam",
-   "Confirming shipping",
-   "Selling directly every time",
-   "Adding value upfront with free content and information"
-  ],
-  "answerIndex": 3,
-  "answer": "Adding value upfront with free content and information",
-  "explanation": "✅ نشرات ومقالات وأدلة واستطلاعات. ❌ ليش الباقي غلط؟ «Selling directly every time»: هاد ترويجي.؛ «Sending spam»: السبام بلا إذن وبيضر العلاقة.؛ «Confirming shipping»: هاد معاملاتي..",
+   "label": "Email Types"
+  },
   "ar": {
-   "q": "الإيميلات العلائقية تبني العلاقات عبر:",
+   "q": "يتلقّى المشتركون نشرة بريدية فيها مقال مدونة عالي الجودة واستطلاع رأي، دون محاولة مباشرة لبيع منتج. ما نوع هذا البريد التسويقي؟",
    "o": {
-    "Sending spam": "إرسال سبام",
-    "Confirming shipping": "تأكيد الشحن",
-    "Selling directly every time": "البيع المباشر كل مرة",
-    "Adding value upfront with free content and information": "إضافة قيمة مقدماً بمحتوى ومعلومات مجانية"
+    "Promotional email": "بريد ترويجي",
+    "Transactional email": "بريد معاملات",
+    "Spam": "بريد مزعج (سبام)",
+    "Relational email": "بريد علاقات"
    }
   },
-  "book": null,
-  "ref": {
-   "url": "chapters/chapter-10-lesson.html#s10-2",
-   "page": 210,
-   "label": "Relational Emails"
-  }
+  "family": "ch10-email-type-scenario",
+  "familyId": "ch10-ch10-email-type-scenario",
+  "familyTitle": "أنواع البريد التسويقي بحسب غرض الرسالة",
+  "familyIntro": [
+   "تعرض هذه المجموعة رسائل لتوليد العملاء المحتملين، ونشرات محتوى، وتأكيدات طلب وشحن، وإعلانات إطلاق، ورسائل ترحيب، وردودًا على إجراءات العملاء.",
+   "هدفها التمييزي أن تفرّق بين البريد الترويجي والمحتوى وبريد المعاملات وبريد العلاقة انطلاقًا من سبب الإرسال وتوقيته."
+  ],
+  "familyOrder": 1,
+  "familySize": 6,
+  "familyIndex": 2
  },
  {
   "origin": "gen",
   "type": "mcq",
-  "question": "An order confirmation and shipping notification are:",
+  "question": "After a customer orders, the firm sends an order confirmation, a receipt and later a shipping notification. Which type of marketing email is this?",
   "options": [
-   "Relational emails",
-   "Promotional emails",
-   "Transactional emails",
+   "Promotional email",
+   "Relational email",
+   "Transactional email",
    "Spam"
   ],
   "answerIndex": 2,
-  "answer": "Transactional emails",
-  "explanation": "✅ رد على فعل الزبونة. ❌ ليش الباقي غلط؟ «Promotional emails»: ما بيقدموا عرض بيع أساساً.؛ «Relational emails»: مو محتوى مجاني لبناء علاقة.؛ «Spam»: الزبونة طلبت واشترت، فمو غير مرغوب..",
-  "ar": {
-   "q": "تأكيد الطلب وإشعار الشحن هما:",
-   "o": {
-    "Relational emails": "إيميلات علائقية",
-    "Promotional emails": "إيميلات ترويجية",
-    "Transactional emails": "إيميلات معاملاتية",
-    "Spam": "سبام"
-   }
-  },
-  "book": null,
+  "explanation": "الإجابة الصحيحة «Transactional email»: يُرسل ردًا على إجراء قام به العميل مع العلامة، كتأكيد الطلب والإيصالات وإشعارات الشحن وتذكير كلمة المرور وتأكيد إلغاء الاشتراك. أما الخيارات الأخرى: «Promotional email» غير صحيح؛ إذ يقدّم للعملاء المحتملين والحاليين عرضًا، كمحتوى ترويجي أو عرض محجوب كدراسة أو ندوة أو إعلان عن منتج أو تجربة مجانية، ويهيّئ للمبيعات؛ «Relational email» غير صحيح؛ إذ يقدّم قيمة عبر محتوى ومعلومات مجانية كرسائل الترحيب والنشرات ومقالات المدونة والاستطلاعات، ويبني العلاقة دون بيع مباشر بالضرورة؛ «Spam» غير صحيح؛ إذ هو بريد تجاري غير مرغوب فيه يُرسل إلى جمهور واسع لم يُبدِ أي اهتمام بالمنتج.",
   "ref": {
    "url": "chapters/chapter-10-lesson.html#s10-2",
    "page": 210,
-   "label": "Transactional Emails"
-  }
- },
- {
-  "origin": "gen",
-  "type": "tf",
-  "question": "Transactional emails have the highest open rates of the three e-mail types.",
-  "options": [
-   "True",
-   "False"
-  ],
-  "answerIndex": 0,
-  "answer": "True",
-  "explanation": "✅ وبيولدوا إيراداً أكتر بـ2–5% من الإيميل الجماعي القياسي. ❌ ليش الباقي غلط؟ «False»: الأعلى فتحاً مو الترويجية رغم شيوعها..",
+   "label": "Email Types"
+  },
   "ar": {
-   "q": "الإيميلات المعاملاتية لديها أعلى معدلات فتح بين أنواع الإيميل الثلاثة.",
+   "q": "بعد أن يطلب العميل، ترسل الشركة تأكيدًا للطلب وإيصالًا ثم إشعارًا بالشحن. ما نوع هذا البريد التسويقي؟",
    "o": {
-    "True": "صح",
-    "False": "خطأ"
+    "Promotional email": "بريد ترويجي",
+    "Relational email": "بريد علاقات",
+    "Spam": "بريد مزعج (سبام)",
+    "Transactional email": "بريد معاملات"
    }
   },
-  "book": null,
-  "ref": {
-   "url": "chapters/chapter-10-lesson.html#s10-2",
-   "page": 211,
-   "label": "Transactional Emails"
-  }
+  "family": "ch10-email-type-scenario",
+  "familyId": "ch10-ch10-email-type-scenario",
+  "familyTitle": "أنواع البريد التسويقي بحسب غرض الرسالة",
+  "familyIntro": [
+   "تعرض هذه المجموعة رسائل لتوليد العملاء المحتملين، ونشرات محتوى، وتأكيدات طلب وشحن، وإعلانات إطلاق، ورسائل ترحيب، وردودًا على إجراءات العملاء.",
+   "هدفها التمييزي أن تفرّق بين البريد الترويجي والمحتوى وبريد المعاملات وبريد العلاقة انطلاقًا من سبب الإرسال وتوقيته."
+  ],
+  "familyOrder": 1,
+  "familySize": 6,
+  "familyIndex": 3
  },
  {
   "origin": "gen",
   "type": "mcq",
-  "question": "The correct order of direct e-mail campaign elements begins with:",
+  "question": "A brand announcement and product release, with an event invitation, are sent to leads and customers on the e-mail list. Which type of marketing email is this?",
   "options": [
-   "Determine objectives, develop mailing list, develop content",
-   "Send, then measure",
-   "Landing page before objectives",
-   "Measure, then objectives"
+   "Relational email",
+   "Transactional email",
+   "Spam",
+   "Promotional email"
   ],
-  "answerIndex": 0,
-  "answer": "Determine objectives, develop mailing list, develop content",
-  "explanation": "✅ وبعدين صفحة هبوط واختبار وإرسال وقياس. ❌ ليش الباقي غلط؟ «Send, then measure»: الإرسال سادساً والقياس أخيراً.؛ «Measure, then objectives»: القياس آخر خطوة.؛ «Landing page before objectives»: الأهداف أولاً..",
+  "answerIndex": 3,
+  "explanation": "الإجابة الصحيحة «Promotional email»: يقدّم للعملاء المحتملين والحاليين عرضًا، كمحتوى ترويجي أو عرض محجوب كدراسة أو ندوة أو إعلان عن منتج أو تجربة مجانية، ويهيّئ للمبيعات. أما الخيارات الأخرى: «Relational email» غير صحيح؛ إذ يقدّم قيمة عبر محتوى ومعلومات مجانية كرسائل الترحيب والنشرات ومقالات المدونة والاستطلاعات، ويبني العلاقة دون بيع مباشر بالضرورة؛ «Transactional email» غير صحيح؛ إذ يُرسل ردًا على إجراء قام به العميل مع العلامة، كتأكيد الطلب والإيصالات وإشعارات الشحن وتذكير كلمة المرور وتأكيد إلغاء الاشتراك؛ «Spam» غير صحيح؛ إذ هو بريد تجاري غير مرغوب فيه يُرسل إلى جمهور واسع لم يُبدِ أي اهتمام بالمنتج.",
+  "ref": {
+   "url": "chapters/chapter-10-lesson.html#s10-2",
+   "page": 209,
+   "label": "Email Types"
+  },
   "ar": {
-   "q": "الترتيب الصحيح لعناصر حملة الإيميل المباشر يبدأ بـ:",
+   "q": "يُرسل إعلان عن علامة تجارية وإطلاق منتج، مع دعوة إلى فعالية، إلى العملاء المحتملين والحاليين في القائمة البريدية. ما نوع هذا البريد التسويقي؟",
    "o": {
-    "Determine objectives, develop mailing list, develop content": "تحديد الأهداف، تطوير القائمة، تطوير المحتوى",
-    "Send, then measure": "الإرسال ثم القياس",
-    "Landing page before objectives": "صفحة الهبوط قبل الأهداف",
-    "Measure, then objectives": "القياس ثم الأهداف"
+    "Relational email": "بريد علاقات",
+    "Transactional email": "بريد معاملات",
+    "Spam": "بريد مزعج (سبام)",
+    "Promotional email": "بريد ترويجي"
    }
   },
-  "book": null,
+  "family": "ch10-email-type-scenario",
+  "familyId": "ch10-ch10-email-type-scenario",
+  "familyTitle": "أنواع البريد التسويقي بحسب غرض الرسالة",
+  "familyIntro": [
+   "تعرض هذه المجموعة رسائل لتوليد العملاء المحتملين، ونشرات محتوى، وتأكيدات طلب وشحن، وإعلانات إطلاق، ورسائل ترحيب، وردودًا على إجراءات العملاء.",
+   "هدفها التمييزي أن تفرّق بين البريد الترويجي والمحتوى وبريد المعاملات وبريد العلاقة انطلاقًا من سبب الإرسال وتوقيته."
+  ],
+  "familyOrder": 1,
+  "familySize": 6,
+  "familyIndex": 4
+ },
+ {
+  "origin": "gen",
+  "type": "mcq",
+  "question": "A subscriber welcome message, a webinar guide and a contest announcement deliver free content and information to build the relationship. Which type of marketing email is this?",
+  "options": [
+   "Relational email",
+   "Promotional email",
+   "Transactional email",
+   "Spam"
+  ],
+  "answerIndex": 0,
+  "explanation": "الإجابة الصحيحة «Relational email»: يقدّم قيمة عبر محتوى ومعلومات مجانية كرسائل الترحيب والنشرات ومقالات المدونة والاستطلاعات، ويبني العلاقة دون بيع مباشر بالضرورة. أما الخيارات الأخرى: «Promotional email» غير صحيح؛ إذ يقدّم للعملاء المحتملين والحاليين عرضًا، كمحتوى ترويجي أو عرض محجوب كدراسة أو ندوة أو إعلان عن منتج أو تجربة مجانية، ويهيّئ للمبيعات؛ «Transactional email» غير صحيح؛ إذ يُرسل ردًا على إجراء قام به العميل مع العلامة، كتأكيد الطلب والإيصالات وإشعارات الشحن وتذكير كلمة المرور وتأكيد إلغاء الاشتراك؛ «Spam» غير صحيح؛ إذ هو بريد تجاري غير مرغوب فيه يُرسل إلى جمهور واسع لم يُبدِ أي اهتمام بالمنتج.",
+  "ref": {
+   "url": "chapters/chapter-10-lesson.html#s10-2",
+   "page": 210,
+   "label": "Email Types"
+  },
+  "ar": {
+   "q": "تقدّم رسالة ترحيب بالمشترك ودليل ندوة عبر الإنترنت وإعلان مسابقة محتوى ومعلومات مجانية لبناء العلاقة. ما نوع هذا البريد التسويقي؟",
+   "o": {
+    "Promotional email": "بريد ترويجي",
+    "Transactional email": "بريد معاملات",
+    "Spam": "بريد مزعج (سبام)",
+    "Relational email": "بريد علاقات"
+   }
+  },
+  "family": "ch10-email-type-scenario",
+  "familyId": "ch10-ch10-email-type-scenario",
+  "familyTitle": "أنواع البريد التسويقي بحسب غرض الرسالة",
+  "familyIntro": [
+   "تعرض هذه المجموعة رسائل لتوليد العملاء المحتملين، ونشرات محتوى، وتأكيدات طلب وشحن، وإعلانات إطلاق، ورسائل ترحيب، وردودًا على إجراءات العملاء.",
+   "هدفها التمييزي أن تفرّق بين البريد الترويجي والمحتوى وبريد المعاملات وبريد العلاقة انطلاقًا من سبب الإرسال وتوقيته."
+  ],
+  "familyOrder": 1,
+  "familySize": 6,
+  "familyIndex": 5
+ },
+ {
+  "origin": "gen",
+  "type": "mcq",
+  "question": "Password reminders, support-ticket replies and an unsubscribe confirmation are sent in response to actions customers have taken. Which type of marketing email is this?",
+  "options": [
+   "Promotional email",
+   "Transactional email",
+   "Relational email",
+   "Spam"
+  ],
+  "answerIndex": 1,
+  "explanation": "الإجابة الصحيحة «Transactional email»: يُرسل ردًا على إجراء قام به العميل مع العلامة، كتأكيد الطلب والإيصالات وإشعارات الشحن وتذكير كلمة المرور وتأكيد إلغاء الاشتراك. أما الخيارات الأخرى: «Promotional email» غير صحيح؛ إذ يقدّم للعملاء المحتملين والحاليين عرضًا، كمحتوى ترويجي أو عرض محجوب كدراسة أو ندوة أو إعلان عن منتج أو تجربة مجانية، ويهيّئ للمبيعات؛ «Relational email» غير صحيح؛ إذ يقدّم قيمة عبر محتوى ومعلومات مجانية كرسائل الترحيب والنشرات ومقالات المدونة والاستطلاعات، ويبني العلاقة دون بيع مباشر بالضرورة؛ «Spam» غير صحيح؛ إذ هو بريد تجاري غير مرغوب فيه يُرسل إلى جمهور واسع لم يُبدِ أي اهتمام بالمنتج.",
+  "ref": {
+   "url": "chapters/chapter-10-lesson.html#s10-2",
+   "page": 210,
+   "label": "Email Types"
+  },
+  "ar": {
+   "q": "تُرسل تذكيرات بكلمة المرور وردود على تذاكر الدعم وتأكيد لإلغاء الاشتراك، ردًا على إجراءات قام بها العملاء. ما نوع هذا البريد التسويقي؟",
+   "o": {
+    "Promotional email": "بريد ترويجي",
+    "Relational email": "بريد علاقات",
+    "Spam": "بريد مزعج (سبام)",
+    "Transactional email": "بريد معاملات"
+   }
+  },
+  "family": "ch10-email-type-scenario",
+  "familyId": "ch10-ch10-email-type-scenario",
+  "familyTitle": "أنواع البريد التسويقي بحسب غرض الرسالة",
+  "familyIntro": [
+   "تعرض هذه المجموعة رسائل لتوليد العملاء المحتملين، ونشرات محتوى، وتأكيدات طلب وشحن، وإعلانات إطلاق، ورسائل ترحيب، وردودًا على إجراءات العملاء.",
+   "هدفها التمييزي أن تفرّق بين البريد الترويجي والمحتوى وبريد المعاملات وبريد العلاقة انطلاقًا من سبب الإرسال وتوقيته."
+  ],
+  "familyOrder": 1,
+  "familySize": 6,
+  "familyIndex": 6
+ },
+ {
+  "origin": "gen",
+  "type": "mcq",
+  "question": "In a direct marketing e-mail campaign, what is done first, before developing the mailing list?",
+  "options": [
+   "Develop a mailing list",
+   "Determine objectives of the campaign",
+   "Develop the content",
+   "Test content and technology"
+  ],
+  "answerIndex": 1,
+  "explanation": "الإجابة الصحيحة «Determine objectives of the campaign»: هي الخطوة الأولى زمنيًا في حملة البريد التسويقي المباشر. أما الخيارات الأخرى: «Develop a mailing list» غير صحيح؛ إذ هي الخطوة الثانية، بعد تحديد الأهداف وقبل تطوير المحتوى؛ «Develop the content» غير صحيح؛ إذ هي الخطوة الثالثة، بعد القائمة البريدية وقبل صفحة الهبوط؛ «Test content and technology» غير صحيح؛ إذ هي الخطوة الخامسة، قبل الإرسال مباشرة.",
   "ref": {
    "url": "chapters/chapter-10-lesson.html#s10-2",
    "page": 211,
    "label": "Email Campaign"
-  }
+  },
+  "ar": {
+   "q": "في حملة بريد تسويقي مباشر، ما الذي يُفعل أولًا، قبل تطوير القائمة البريدية؟",
+   "o": {
+    "Develop a mailing list": "تطوير القائمة البريدية",
+    "Develop the content": "تطوير المحتوى",
+    "Test content and technology": "اختبار المحتوى والتقنية",
+    "Determine objectives of the campaign": "تحديد أهداف الحملة"
+   }
+  },
+  "family": "ch10-email-campaign-step-order",
+  "familyId": "ch10-ch10-email-campaign-step-order",
+  "familyTitle": "ترتيب خطوات حملة البريد التسويقي المباشر",
+  "familyIntro": [
+   "ترتّب هذه المجموعة تسلسل الحملة من تحديد الهدف وتطوير القائمة والمحتوى إلى الاختبار والإرسال ثم التقييم.",
+   "هدفها التمييزي أن تعرف الخطوة السابقة والتالية مباشرة، لا أن تكتفي بمعرفة أسماء الخطوات دون مواضعها."
+  ],
+  "familyOrder": 2,
+  "familySize": 4,
+  "familyIndex": 1
  },
  {
   "origin": "gen",
   "type": "mcq",
-  "question": "Social media marketing can:",
+  "question": "In a direct marketing e-mail campaign, which step comes immediately after developing the content?",
   "options": [
-   "Facilitate social commerce, increase brand exposure and foster long-term relationships",
-   "Replace customer service entirely",
-   "Only post ads",
-   "Prevent brand reputation damage always"
+   "Develop a mailing list",
+   "Test content and technology",
+   "Develop the landing page",
+   "Send"
   ],
-  "answerIndex": 0,
-  "answer": "Facilitate social commerce, increase brand exposure and foster long-term relationships",
-  "explanation": "✅ وبيصلّح ضرر السمعة كمان. ❌ ليش الباقي غلط؟ «Only post ads»: أوسع من إعلانات.؛ «Replace customer service entirely»: الخدمة بتتكامل ما بتختفي.؛ «Prevent brand reputation damage always»: بيساعد بالإصلاح، مو منع مضمون..",
-  "ar": {
-   "q": "التسويق عبر السوشيال ميديا يستطيع:",
-   "o": {
-    "Facilitate social commerce, increase brand exposure and foster long-term relationships": "تسهيل التجارة الاجتماعية وزيادة تعرض العلامة وبناء علاقات طويلة",
-    "Replace customer service entirely": "استبدال خدمة الزبائن كلياً",
-    "Only post ads": "نشر إعلانات فقط",
-    "Prevent brand reputation damage always": "منع ضرر سمعة العلامة دائماً"
-   }
-  },
-  "book": null,
+  "answerIndex": 2,
+  "explanation": "الإجابة الصحيحة «Develop the landing page»: هي الخطوة الرابعة، بعد المحتوى وقبل اختبار المحتوى والتقنية. أما الخيارات الأخرى: «Develop a mailing list» غير صحيح؛ إذ هي الخطوة الثانية، بعد تحديد الأهداف وقبل تطوير المحتوى؛ «Test content and technology» غير صحيح؛ إذ هي الخطوة الخامسة، قبل الإرسال مباشرة؛ «Send» غير صحيح؛ إذ هي الخطوة السادسة، بعد الاختبار وقبل قياس النتائج.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#s10-3",
+   "url": "chapters/chapter-10-lesson.html#s10-2",
    "page": 211,
-   "label": "Social Media Marketing"
-  }
- },
- {
-  "origin": "gen",
-  "type": "mcq",
-  "question": "Traditional online marketing mainly measures:",
-  "options": [
-   "Community stability",
-   "Share of online conversation",
-   "Impressions and unique visitors",
-   "Fan amplification only"
-  ],
-  "answerIndex": 2,
-  "answer": "Impressions and unique visitors",
-  "explanation": "✅ هدفو رسالة قدام أكتر زوار وزيارات موقع. ❌ ليش الباقي غلط؟ «Share of online conversation»: هاد هدف اجتماعي.؛ «Community stability»: هاد خطوة مجتمع اجتماعية.؛ «Fan amplification only»: هاد خطوة تضخيم اجتماعية..",
+   "label": "Email Campaign"
+  },
   "ar": {
-   "q": "التسويق التقليدي أونلاين يقيس أساساً:",
+   "q": "في حملة بريد تسويقي مباشر، أيّ خطوة تأتي مباشرة بعد تطوير المحتوى؟",
    "o": {
-    "Community stability": "استقرار المجتمع",
-    "Share of online conversation": "حصة المحادثة أونلاين",
-    "Impressions and unique visitors": "الانطباعات والزوار الفريدين",
-    "Fan amplification only": "تضخيم المعجبين فقط"
+    "Develop a mailing list": "تطوير القائمة البريدية",
+    "Test content and technology": "اختبار المحتوى والتقنية",
+    "Send": "الإرسال",
+    "Develop the landing page": "تطوير صفحة الهبوط"
    }
   },
-  "book": null,
-  "ref": {
-   "url": "chapters/chapter-10-lesson.html#s10-3",
-   "page": 212,
-   "label": "Social vs Traditional"
-  }
+  "family": "ch10-email-campaign-step-order",
+  "familyId": "ch10-ch10-email-campaign-step-order",
+  "familyTitle": "ترتيب خطوات حملة البريد التسويقي المباشر",
+  "familyIntro": [
+   "ترتّب هذه المجموعة تسلسل الحملة من تحديد الهدف وتطوير القائمة والمحتوى إلى الاختبار والإرسال ثم التقييم.",
+   "هدفها التمييزي أن تعرف الخطوة السابقة والتالية مباشرة، لا أن تكتفي بمعرفة أسماء الخطوات دون مواضعها."
+  ],
+  "familyOrder": 2,
+  "familySize": 4,
+  "familyIndex": 2
  },
  {
   "origin": "gen",
   "type": "mcq",
-  "question": "Social marketing aims to increase:",
+  "question": "In a direct marketing e-mail campaign, which step is carried out immediately before sending?",
   "options": [
-   "Print circulation",
-   "Purchased lists",
-   "Share of online conversation through fans and community",
-   "Spam"
+   "Develop the landing page",
+   "Send",
+   "Measure the results",
+   "Test content and technology"
   ],
-  "answerIndex": 2,
-  "answer": "Share of online conversation through fans and community",
-  "explanation": "✅ معجبين بيتحاوروا وبيشاركوا حماسن. ❌ ليش الباقي غلط؟ «Spam»: السبام ضرر.؛ «Print circulation»: مو قناة اجتماعية.؛ «Purchased lists»: القوائم للإيميل..",
+  "answerIndex": 3,
+  "explanation": "الإجابة الصحيحة «Test content and technology»: هي الخطوة الخامسة، قبل الإرسال مباشرة. أما الخيارات الأخرى: «Develop the landing page» غير صحيح؛ إذ هي الخطوة الرابعة، بعد المحتوى وقبل اختبار المحتوى والتقنية؛ «Send» غير صحيح؛ إذ هي الخطوة السادسة، بعد الاختبار وقبل قياس النتائج؛ «Measure the results» غير صحيح؛ إذ هي الخطوة السابعة والأخيرة، بعد الإرسال.",
+  "ref": {
+   "url": "chapters/chapter-10-lesson.html#s10-2",
+   "page": 211,
+   "label": "Email Campaign"
+  },
   "ar": {
-   "q": "التسويق الاجتماعي يهدف لزيادة:",
+   "q": "في حملة بريد تسويقي مباشر، أيّ خطوة تُنفَّذ مباشرة قبل الإرسال؟",
    "o": {
-    "Print circulation": "توزيع المطبوعات",
-    "Purchased lists": "القوائم المشتراة",
-    "Share of online conversation through fans and community": "حصة المحادثة أونلاين عبر المعجبين والمجتمع",
-    "Spam": "السبام"
+    "Develop the landing page": "تطوير صفحة الهبوط",
+    "Send": "الإرسال",
+    "Measure the results": "قياس النتائج",
+    "Test content and technology": "اختبار المحتوى والتقنية"
    }
   },
-  "book": null,
-  "ref": {
-   "url": "chapters/chapter-10-lesson.html#s10-3",
-   "page": 212,
-   "label": "Social Marketing"
-  }
+  "family": "ch10-email-campaign-step-order",
+  "familyId": "ch10-ch10-email-campaign-step-order",
+  "familyTitle": "ترتيب خطوات حملة البريد التسويقي المباشر",
+  "familyIntro": [
+   "ترتّب هذه المجموعة تسلسل الحملة من تحديد الهدف وتطوير القائمة والمحتوى إلى الاختبار والإرسال ثم التقييم.",
+   "هدفها التمييزي أن تعرف الخطوة السابقة والتالية مباشرة، لا أن تكتفي بمعرفة أسماء الخطوات دون مواضعها."
+  ],
+  "familyOrder": 2,
+  "familySize": 4,
+  "familyIndex": 3
  },
  {
   "origin": "gen",
   "type": "mcq",
-  "question": "Engagement is best measured by:",
+  "question": "In a direct marketing e-mail campaign, which step follows sending and closes the sequence?",
   "options": [
-   "Amount and intensity of user involvement, such as time on site",
-   "Price of products",
-   "Number of e-mails sent",
-   "Unique visitors only"
+   "Measure the results",
+   "Send",
+   "Test content and technology",
+   "Develop the content"
   ],
   "answerIndex": 0,
-  "answer": "Amount and intensity of user involvement, such as time on site",
-  "explanation": "✅ الزوار الفريدين وصول، مو انخراط. ❌ ليش الباقي غلط؟ «Unique visitors only»: هاد مقياس وصول.؛ «Number of e-mails sent»: هاد نشاط إيميل.؛ «Price of products»: السعر مو انخراط..",
+  "explanation": "الإجابة الصحيحة «Measure the results»: هي الخطوة السابعة والأخيرة، بعد الإرسال. أما الخيارات الأخرى: «Send» غير صحيح؛ إذ هي الخطوة السادسة، بعد الاختبار وقبل قياس النتائج؛ «Test content and technology» غير صحيح؛ إذ هي الخطوة الخامسة، قبل الإرسال مباشرة؛ «Develop the content» غير صحيح؛ إذ هي الخطوة الثالثة، بعد القائمة البريدية وقبل صفحة الهبوط.",
+  "ref": {
+   "url": "chapters/chapter-10-lesson.html#s10-2",
+   "page": 211,
+   "label": "Email Campaign"
+  },
   "ar": {
-   "q": "الانخراط يُقاس أفضل بـ:",
+   "q": "في حملة بريد تسويقي مباشر، أيّ خطوة تلي الإرسال وتختم التسلسل؟",
    "o": {
-    "Amount and intensity of user involvement, such as time on site": "كمية وشدة مشاركة المستخدم، كالوقت على الموقع",
-    "Price of products": "سعر المنتجات",
-    "Number of e-mails sent": "عدد الإيميلات المرسلة",
-    "Unique visitors only": "الزوار الفريدين فقط"
+    "Send": "الإرسال",
+    "Test content and technology": "اختبار المحتوى والتقنية",
+    "Develop the content": "تطوير المحتوى",
+    "Measure the results": "قياس النتائج"
    }
   },
-  "book": null,
-  "ref": {
-   "url": "chapters/chapter-10-lesson.html#s10-3",
-   "page": 212,
-   "label": "Engagement"
-  }
+  "family": "ch10-email-campaign-step-order",
+  "familyId": "ch10-ch10-email-campaign-step-order",
+  "familyTitle": "ترتيب خطوات حملة البريد التسويقي المباشر",
+  "familyIntro": [
+   "ترتّب هذه المجموعة تسلسل الحملة من تحديد الهدف وتطوير القائمة والمحتوى إلى الاختبار والإرسال ثم التقييم.",
+   "هدفها التمييزي أن تعرف الخطوة السابقة والتالية مباشرة، لا أن تكتفي بمعرفة أسماء الخطوات دون مواضعها."
+  ],
+  "familyOrder": 2,
+  "familySize": 4,
+  "familyIndex": 4
  },
  {
   "origin": "gen",
   "type": "mcq",
-  "question": "Amplification means encouraging visitors to:",
+  "question": "A firm attracts people to its marketing messages on social sites so they become fans. Which step of the social marketing process is this?",
   "options": [
-   "Buy immediately",
-   "Leave the site",
-   "Share Likes and comments with friends",
-   "Ignore the brand"
+   "Engagement",
+   "Amplification",
+   "Fan acquisition",
+   "Community"
   ],
   "answerIndex": 2,
-  "answer": "Share Likes and comments with friends",
-  "explanation": "✅ المشاركة بتوسّع الوصول عبر الأصدقاء. ❌ ليش الباقي غلط؟ «Buy immediately»: المبيعات قوة العلامة.؛ «Leave the site»: المغادرة عكس الانخراط.؛ «Ignore the brand»: التجاهل عكس الهدف..",
-  "ar": {
-   "q": "التضخيم يعني تشجيع الزوار على:",
-   "o": {
-    "Buy immediately": "الشراء فوراً",
-    "Leave the site": "مغادرة الموقع",
-    "Share Likes and comments with friends": "مشاركة الإعجاب والتعليقات مع الأصدقاء",
-    "Ignore the brand": "تجاهل العلامة"
-   }
-  },
-  "book": null,
+  "explanation": "الإجابة الصحيحة «Fan acquisition»: يعني جذب الناس إلى رسائلك التسويقية، وهو الخطوة الأولى. أما الخيارات الأخرى: «Engagement» غير صحيح؛ إذ يعني تشجيع الزوّار على التفاعل مع المحتوى والعلامة التجارية؛ «Amplification» غير صحيح؛ إذ يعني تشجيع الزوّار على مشاركة إعجابهم وتعليقاتهم مع أصدقائهم؛ «Community» غير صحيح؛ إذ يعني مجموعة مستقرة من المعجبين يتفاعلون ويتواصلون فيما بينهم مدة طويلة حول العلامة.",
   "ref": {
    "url": "chapters/chapter-10-lesson.html#s10-4",
    "page": 213,
    "label": "Social Marketing Process"
-  }
+  },
+  "ar": {
+   "q": "تجذب شركة الناس إلى رسائلها التسويقية على مواقع التواصل ليصبحوا من معجبيها. أيّ خطوة من خطوات عملية التسويق الاجتماعي هي هذه؟",
+   "o": {
+    "Engagement": "التفاعل",
+    "Amplification": "التضخيم (الانتشار)",
+    "Community": "المجتمع",
+    "Fan acquisition": "اكتساب المعجبين"
+   }
+  },
+  "family": "ch10-social-process-step",
+  "familyId": "ch10-ch10-social-process-step",
+  "familyTitle": "خطوات عملية التسويق الاجتماعي من المعجب إلى البيع",
+  "familyIntro": [
+   "تتتبّع هذه المجموعة مسار الجمهور: جذب المعجبين، ثم تشجيع التفاعل والمشاركة، ثم بناء مجتمع مستقر، وصولًا إلى المبيعات.",
+   "هدفها التمييزي أن تفرّق بين التفاعل مع المحتوى ونشره للأصدقاء واستقرار المجتمع، فلكلٍّ منها موضع مختلف في العملية."
+  ],
+  "familyOrder": 3,
+  "familySize": 5,
+  "familyIndex": 1
  },
  {
   "origin": "gen",
   "type": "mcq",
-  "question": "The final step of the social marketing process, brand strength, means:",
+  "question": "Visitors are encouraged to interact with the firm’s content and brand, increasing the amount and intensity of their involvement. Which step of the social marketing process is this?",
   "options": [
+   "Amplification",
    "Community",
-   "Sales",
-   "Fan acquisition",
+   "Brand strength (sales)",
    "Engagement"
   ],
-  "answerIndex": 1,
-  "answer": "Sales",
-  "explanation": "✅ الكتاب بيكتب brand strength (sales). ❌ ليش الباقي غلط؟ «Fan acquisition»: أول خطوة.؛ «Community»: رابع خطوة.؛ «Engagement»: ثاني خطوة..",
-  "ar": {
-   "q": "الخطوة الأخيرة في عملية التسويق الاجتماعي، قوة العلامة، تعني:",
-   "o": {
-    "Community": "المجتمع",
-    "Sales": "المبيعات",
-    "Fan acquisition": "اكتساب معجبين",
-    "Engagement": "الانخراط"
-   }
-  },
-  "book": null,
+  "answerIndex": 3,
+  "explanation": "الإجابة الصحيحة «Engagement»: يعني تشجيع الزوّار على التفاعل مع المحتوى والعلامة التجارية. أما الخيارات الأخرى: «Amplification» غير صحيح؛ إذ يعني تشجيع الزوّار على مشاركة إعجابهم وتعليقاتهم مع أصدقائهم؛ «Community» غير صحيح؛ إذ يعني مجموعة مستقرة من المعجبين يتفاعلون ويتواصلون فيما بينهم مدة طويلة حول العلامة؛ «Brand strength (sales)» غير صحيح؛ إذ هي الخطوة الأخيرة وتعني المبيعات.",
   "ref": {
    "url": "chapters/chapter-10-lesson.html#s10-4",
    "page": 213,
    "label": "Social Marketing Process"
-  }
- },
- {
-  "origin": "gen",
-  "type": "mcq",
-  "question": "Brand is:",
-  "options": [
-   "A purchased list",
-   "Sum of product/service characteristics perceived by a user",
-   "Only price",
-   "Only a logo"
-  ],
-  "answerIndex": 1,
-  "answer": "Sum of product/service characteristics perceived by a user",
-  "explanation": "✅ الإدراك هو الأساس. ❌ ليش الباقي غلط؟ «Only a logo»: الشعار رمز بس.؛ «Only price»: السعر بيتأثر بالعلامة مو هي.؛ «A purchased list»: القائمة أداة إيميل..",
+  },
   "ar": {
-   "q": "العلامة هي:",
+   "q": "يُشجَّع الزوّار على التفاعل مع محتوى الشركة وعلامتها التجارية، فيزداد مقدار مشاركتهم وشدّتها. أيّ خطوة من خطوات عملية التسويق الاجتماعي هي هذه؟",
    "o": {
-    "A purchased list": "قائمة مشتراة",
-    "Sum of product/service characteristics perceived by a user": "مجموع خصائص المنتج/الخدمة كما يدركها المستخدم",
-    "Only price": "السعر فقط",
-    "Only a logo": "شعار فقط"
+    "Amplification": "التضخيم (الانتشار)",
+    "Community": "المجتمع",
+    "Brand strength (sales)": "قوة العلامة (المبيعات)",
+    "Engagement": "التفاعل"
    }
   },
-  "book": null,
-  "ref": {
-   "url": "chapters/chapter-10-lesson.html#s10-5",
-   "page": 213,
-   "label": "Online Branding"
-  }
+  "family": "ch10-social-process-step",
+  "familyId": "ch10-ch10-social-process-step",
+  "familyTitle": "خطوات عملية التسويق الاجتماعي من المعجب إلى البيع",
+  "familyIntro": [
+   "تتتبّع هذه المجموعة مسار الجمهور: جذب المعجبين، ثم تشجيع التفاعل والمشاركة، ثم بناء مجتمع مستقر، وصولًا إلى المبيعات.",
+   "هدفها التمييزي أن تفرّق بين التفاعل مع المحتوى ونشره للأصدقاء واستقرار المجتمع، فلكلٍّ منها موضع مختلف في العملية."
+  ],
+  "familyOrder": 3,
+  "familySize": 5,
+  "familyIndex": 2
  },
  {
   "origin": "gen",
   "type": "mcq",
-  "question": "A credible brand signal helps by:",
+  "question": "Visitors are encouraged to share their Likes and comments with their friends, spreading the message beyond the firm’s own audience. Which step of the social marketing process is this?",
   "options": [
-   "Increasing perceived risk",
-   "Raising search costs",
-   "Reducing perceived risk and information search costs",
-   "Hiding information"
+   "Amplification",
+   "Fan acquisition",
+   "Engagement",
+   "Community"
+  ],
+  "answerIndex": 0,
+  "explanation": "الإجابة الصحيحة «Amplification»: يعني تشجيع الزوّار على مشاركة إعجابهم وتعليقاتهم مع أصدقائهم. أما الخيارات الأخرى: «Fan acquisition» غير صحيح؛ إذ يعني جذب الناس إلى رسائلك التسويقية، وهو الخطوة الأولى؛ «Engagement» غير صحيح؛ إذ يعني تشجيع الزوّار على التفاعل مع المحتوى والعلامة التجارية؛ «Community» غير صحيح؛ إذ يعني مجموعة مستقرة من المعجبين يتفاعلون ويتواصلون فيما بينهم مدة طويلة حول العلامة.",
+  "ref": {
+   "url": "chapters/chapter-10-lesson.html#s10-4",
+   "page": 213,
+   "label": "Social Marketing Process"
+  },
+  "ar": {
+   "q": "يُشجَّع الزوّار على مشاركة إعجابهم وتعليقاتهم مع أصدقائهم، فينتشر المحتوى إلى ما وراء جمهور الشركة نفسه. أيّ خطوة من خطوات عملية التسويق الاجتماعي هي هذه؟",
+   "o": {
+    "Fan acquisition": "اكتساب المعجبين",
+    "Engagement": "التفاعل",
+    "Community": "المجتمع",
+    "Amplification": "التضخيم (الانتشار)"
+   }
+  },
+  "family": "ch10-social-process-step",
+  "familyId": "ch10-ch10-social-process-step",
+  "familyTitle": "خطوات عملية التسويق الاجتماعي من المعجب إلى البيع",
+  "familyIntro": [
+   "تتتبّع هذه المجموعة مسار الجمهور: جذب المعجبين، ثم تشجيع التفاعل والمشاركة، ثم بناء مجتمع مستقر، وصولًا إلى المبيعات.",
+   "هدفها التمييزي أن تفرّق بين التفاعل مع المحتوى ونشره للأصدقاء واستقرار المجتمع، فلكلٍّ منها موضع مختلف في العملية."
+  ],
+  "familyOrder": 3,
+  "familySize": 5,
+  "familyIndex": 3
+ },
+ {
+  "origin": "gen",
+  "type": "mcq",
+  "question": "A stable group of fans stays engaged and communicates with one another over a substantial period of time about the brand. Which step of the social marketing process is this?",
+  "options": [
+   "Engagement",
+   "Community",
+   "Amplification",
+   "Brand strength (sales)"
+  ],
+  "answerIndex": 1,
+  "explanation": "الإجابة الصحيحة «Community»: يعني مجموعة مستقرة من المعجبين يتفاعلون ويتواصلون فيما بينهم مدة طويلة حول العلامة. أما الخيارات الأخرى: «Engagement» غير صحيح؛ إذ يعني تشجيع الزوّار على التفاعل مع المحتوى والعلامة التجارية؛ «Amplification» غير صحيح؛ إذ يعني تشجيع الزوّار على مشاركة إعجابهم وتعليقاتهم مع أصدقائهم؛ «Brand strength (sales)» غير صحيح؛ إذ هي الخطوة الأخيرة وتعني المبيعات.",
+  "ref": {
+   "url": "chapters/chapter-10-lesson.html#s10-4",
+   "page": 213,
+   "label": "Social Marketing Process"
+  },
+  "ar": {
+   "q": "تبقى مجموعة مستقرة من المعجبين متفاعلة وتتواصل فيما بينها مدة طويلة حول العلامة التجارية. أيّ خطوة من خطوات عملية التسويق الاجتماعي هي هذه؟",
+   "o": {
+    "Engagement": "التفاعل",
+    "Amplification": "التضخيم (الانتشار)",
+    "Brand strength (sales)": "قوة العلامة (المبيعات)",
+    "Community": "المجتمع"
+   }
+  },
+  "family": "ch10-social-process-step",
+  "familyId": "ch10-ch10-social-process-step",
+  "familyTitle": "خطوات عملية التسويق الاجتماعي من المعجب إلى البيع",
+  "familyIntro": [
+   "تتتبّع هذه المجموعة مسار الجمهور: جذب المعجبين، ثم تشجيع التفاعل والمشاركة، ثم بناء مجتمع مستقر، وصولًا إلى المبيعات.",
+   "هدفها التمييزي أن تفرّق بين التفاعل مع المحتوى ونشره للأصدقاء واستقرار المجتمع، فلكلٍّ منها موضع مختلف في العملية."
+  ],
+  "familyOrder": 3,
+  "familySize": 5,
+  "familyIndex": 4
+ },
+ {
+  "origin": "gen",
+  "type": "mcq",
+  "question": "After fans, interaction, sharing and community, the process ends in sales. Which step of the social marketing process is this?",
+  "options": [
+   "Fan acquisition",
+   "Engagement",
+   "Brand strength (sales)",
+   "Amplification"
   ],
   "answerIndex": 2,
-  "answer": "Reducing perceived risk and information search costs",
-  "explanation": "✅ وبتخلق انطباعاً موثوقاً. ❌ ليش الباقي غلط؟ «Increasing perceived risk»: العكس.؛ «Hiding information»: الثقة بدها وضوح.؛ «Raising search costs»: العكس..",
-  "ar": {
-   "q": "إشارة العلامة الموثوقة تساعد عبر:",
-   "o": {
-    "Increasing perceived risk": "زيادة الخطر المدرك",
-    "Raising search costs": "رفع تكاليف البحث",
-    "Reducing perceived risk and information search costs": "تقليل الخطر المدرك وتكاليف بحث المعلومات",
-    "Hiding information": "إخفاء المعلومات"
-   }
-  },
-  "book": null,
+  "explanation": "الإجابة الصحيحة «Brand strength (sales)»: هي الخطوة الأخيرة وتعني المبيعات. أما الخيارات الأخرى: «Fan acquisition» غير صحيح؛ إذ يعني جذب الناس إلى رسائلك التسويقية، وهو الخطوة الأولى؛ «Engagement» غير صحيح؛ إذ يعني تشجيع الزوّار على التفاعل مع المحتوى والعلامة التجارية؛ «Amplification» غير صحيح؛ إذ يعني تشجيع الزوّار على مشاركة إعجابهم وتعليقاتهم مع أصدقائهم.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#s10-5",
+   "url": "chapters/chapter-10-lesson.html#s10-4",
    "page": 213,
-   "label": "Brand Credibility"
-  }
- },
- {
-  "origin": "gen",
-  "type": "mcq",
-  "question": "The three essential characteristics of a successful brand are:",
-  "options": [
-   "Perception-based, added-value influenced, sustainable added value",
-   "Spam, lists, banners",
-   "Local, printed, offline",
-   "Cheap, loud, repeated"
-  ],
-  "answerIndex": 0,
-  "answer": "Perception-based, added-value influenced, sustainable added value",
-  "explanation": "✅ إدراك وقيمة مضافة واستدامة. ❌ ليش الباقي غلط؟ «Cheap, loud, repeated»: مو صفات الكتاب.؛ «Local, printed, offline»: مو شرط نجاح.؛ «Spam, lists, banners»: أدوات ومشاكل مو صفات..",
+   "label": "Social Marketing Process"
+  },
   "ar": {
-   "q": "الصفات الأساسية الثلاث للعلامة الناجحة هي:",
+   "q": "بعد المعجبين والتفاعل والمشاركة والمجتمع، تنتهي العملية بالمبيعات. أيّ خطوة من خطوات عملية التسويق الاجتماعي هي هذه؟",
    "o": {
-    "Perception-based, added-value influenced, sustainable added value": "قائمة على الإدراك، متأثرة بالقيمة المضافة، قيمة مضافة مستدامة",
-    "Spam, lists, banners": "سبام، قوائم، بانرات",
-    "Local, printed, offline": "محلية، مطبوعة، أوفلاين",
-    "Cheap, loud, repeated": "رخيصة، صاخبة، مكررة"
+    "Fan acquisition": "اكتساب المعجبين",
+    "Engagement": "التفاعل",
+    "Amplification": "التضخيم (الانتشار)",
+    "Brand strength (sales)": "قوة العلامة (المبيعات)"
    }
   },
-  "book": null,
-  "ref": {
-   "url": "chapters/chapter-10-lesson.html#s10-5",
-   "page": 214,
-   "label": "Online Branding"
-  }
- },
- {
-  "origin": "gen",
-  "type": "mcq",
-  "question": "The brand promise of belonging is provided by:",
-  "options": [
-   "Online communities",
-   "Personalization services",
-   "Convenient checkout",
-   "Investor decision support"
+  "family": "ch10-social-process-step",
+  "familyId": "ch10-ch10-social-process-step",
+  "familyTitle": "خطوات عملية التسويق الاجتماعي من المعجب إلى البيع",
+  "familyIntro": [
+   "تتتبّع هذه المجموعة مسار الجمهور: جذب المعجبين، ثم تشجيع التفاعل والمشاركة، ثم بناء مجتمع مستقر، وصولًا إلى المبيعات.",
+   "هدفها التمييزي أن تفرّق بين التفاعل مع المحتوى ونشره للأصدقاء واستقرار المجتمع، فلكلٍّ منها موضع مختلف في العملية."
   ],
-  "answerIndex": 0,
-  "answer": "Online communities",
-  "explanation": "✅ المجتمع بيخلق انتماء. ❌ ليش الباقي غلط؟ «Personalization services»: هاد تعبير عن الذات.؛ «Convenient checkout»: هاد راحة.؛ «Investor decision support»: هاد إنجاز..",
-  "ar": {
-   "q": "وعد العلامة بالانتماء تقدمه:",
-   "o": {
-    "Online communities": "المجتمعات أونلاين",
-    "Personalization services": "خدمات الشخصنة",
-    "Convenient checkout": "دفع مريح",
-    "Investor decision support": "دعم قرار المستثمر"
-   }
-  },
-  "book": null,
-  "ref": {
-   "url": "chapters/chapter-10-lesson.html#s10-5",
-   "page": 214,
-   "label": "Brand Promises"
-  }
+  "familyOrder": 3,
+  "familySize": 5,
+  "familyIndex": 5
  },
  {
   "origin": "gen",
   "type": "mcq",
-  "question": "The brand promise of self-expression and recognition is provided by:",
+  "question": "A firm defines the types of customers it will market to, segmenting them by value and life cycle and targeting those who have adopted e-channels. Which e-CRM element is this?",
   "options": [
-   "Convenience",
-   "Personalization services",
-   "Online communities",
-   "Fun adventures"
-  ],
-  "answerIndex": 1,
-  "answer": "Personalization services",
-  "explanation": "✅ متل بناء موقعك الشخصي بالكتاب. ❌ ليش الباقي غلط؟ «Online communities»: هاد انتماء.؛ «Fun adventures»: هاد مرح ومغامرة.؛ «Convenience»: هاد راحة..",
-  "ar": {
-   "q": "وعد العلامة بالتعبير عن الذات والتقدير تقدمه:",
-   "o": {
-    "Convenience": "الراحة",
-    "Personalization services": "خدمات الشخصنة",
-    "Online communities": "المجتمعات أونلاين",
-    "Fun adventures": "مغامرات ممتعة"
-   }
-  },
-  "book": null,
-  "ref": {
-   "url": "chapters/chapter-10-lesson.html#s10-5",
-   "page": 214,
-   "label": "Brand Promises"
-  }
- },
- {
-  "origin": "gen",
-  "type": "mcq",
-  "question": "CRM considers the customer as:",
-  "options": [
-   "A single transaction",
-   "A spam target",
-   "A cost only",
-   "A strategic asset"
+   "Customer acquisition",
+   "Customer retention",
+   "Customer extension",
+   "Customer selection"
   ],
   "answerIndex": 3,
-  "answer": "A strategic asset",
-  "explanation": "✅ والزبون المنتظم هو الأكتر ربحية. ❌ ليش الباقي غلط؟ «A single transaction»: التركيز مو على صفقة وحدة.؛ «A spam target»: السبام بيضر العلاقة.؛ «A cost only»: العلاقة قيمة طويلة..",
-  "ar": {
-   "q": "CRM يعتبر الزبون:",
-   "o": {
-    "A single transaction": "صفقة واحدة",
-    "A spam target": "هدف سبام",
-    "A cost only": "كلفة فقط",
-    "A strategic asset": "أصلاً استراتيجياً"
-   }
-  },
-  "book": null,
-  "ref": {
-   "url": "chapters/chapter-10-lesson.html#s10-6",
-   "page": 215,
-   "label": "CRM"
-  }
- },
- {
-  "origin": "gen",
-  "type": "mcq",
-  "question": "Customer retention is achieved primarily through:",
-  "options": [
-   "Spam and purchased lists",
-   "Personalisation and communities",
-   "Closing channels",
-   "Raising switching ease"
-  ],
-  "answerIndex": 1,
-  "answer": "Personalisation and communities",
-  "explanation": "✅ شخصنة بتلزّق ومجتمع بيخلق آثار شبكة. ❌ ليش الباقي غلط؟ «Spam and purchased lists»: بيطفّش الزبائن.؛ «Closing channels»: الإغلاق بيقضي على العلاقة.؛ «Raising switching ease»: تكاليف التبديل بتساعد الاحتفاظ..",
-  "ar": {
-   "q": "الاحتفاظ بالزبائن يتحقق أساساً عبر:",
-   "o": {
-    "Spam and purchased lists": "السبام والقوائم المشتراة",
-    "Personalisation and communities": "الشخصنة والمجتمعات",
-    "Closing channels": "إغلاق القنوات",
-    "Raising switching ease": "زيادة سهولة التبديل"
-   }
-  },
-  "book": null,
-  "ref": {
-   "url": "chapters/chapter-10-lesson.html#s10-6",
-   "page": 217,
-   "label": "Customer Retention"
-  }
- },
- {
-  "origin": "gen",
-  "type": "mcq",
-  "question": "Customer extension focuses on:",
-  "options": [
-   "Deleting profiles",
-   "Selecting segments only",
-   "Acquiring first e-mail only",
-   "Maximising lifetime value, mainly through cross-selling"
-  ],
-  "answerIndex": 3,
-  "answer": "Maximising lifetime value, mainly through cross-selling",
-  "explanation": "✅ توسيع نطاق العلاقة الحالية. ❌ ليش الباقي غلط؟ «Acquiring first e-mail only»: هاد اكتساب.؛ «Selecting segments only»: هاد اختيار.؛ «Deleting profiles»: الحذف عكس التوسيع..",
-  "ar": {
-   "q": "توسيع الزبون يركز على:",
-   "o": {
-    "Deleting profiles": "حذف الملفات",
-    "Selecting segments only": "اختيار الشرائح فقط",
-    "Acquiring first e-mail only": "اكتساب أول إيميل فقط",
-    "Maximising lifetime value, mainly through cross-selling": "تعظيم القيمة العمرية، أساساً بالبيع المتقاطع"
-   }
-  },
-  "book": null,
-  "ref": {
-   "url": "chapters/chapter-10-lesson.html#s10-6",
-   "page": 217,
-   "label": "Customer Extension"
-  }
- },
- {
-  "origin": "gen",
-  "type": "mcq",
-  "question": "Cross-selling and up-selling mainly increase:",
-  "options": [
-   "Spam",
-   "Share of wallet",
-   "Customer defections",
-   "Search costs"
-  ],
-  "answerIndex": 1,
-  "answer": "Share of wallet",
-  "explanation": "✅ من أهداف e-CRM. ❌ ليش الباقي غلط؟ «Customer defections»: الهدف تقليل الهروب.؛ «Spam»: مو هدف.؛ «Search costs»: العلامة بتقللها..",
-  "ar": {
-   "q": "البيع المتقاطع والإضافي يزيدان أساساً:",
-   "o": {
-    "Spam": "السبام",
-    "Share of wallet": "حصة المحفظة",
-    "Customer defections": "هروب الزبائن",
-    "Search costs": "تكاليف البحث"
-   }
-  },
-  "book": null,
+  "explanation": "الإجابة الصحيحة «Customer selection»: يعني تحديد أنواع العملاء الذين ستسوّق لهم الشركة وتقسيمهم بحسب القيمة ودورة الحياة. أما الخيارات الأخرى: «Customer acquisition» غير صحيح؛ إذ يشمل العروض والحوافز لاكتساب عملاء جدد واستدراج الحاليين لاستخدام العرض عبر الإنترنت؛ «Customer retention» غير صحيح؛ إذ يهدف إلى تحويل عملاء المرة الواحدة إلى مشترين متكررين وإبقائهم في القناة الإلكترونية أطول مدة ممكنة، عبر التخصيص والمجتمعات؛ «Customer extension» غير صحيح؛ إذ يركّز على تعظيم القيمة العمرية للعميل بتوسيع العلاقة، أساسًا عبر البيع المتقاطع.",
   "ref": {
    "url": "chapters/chapter-10-lesson.html#s10-6",
    "page": 216,
-   "label": "e-CRM Aims"
-  }
+   "label": "e-CRM Elements"
+  },
+  "ar": {
+   "q": "تحدّد شركة أنواع العملاء الذين ستسوّق لهم، وتقسّمهم بحسب القيمة ودورة الحياة، وتستهدف من تبنّوا القنوات الإلكترونية. أيّ عنصر من عناصر إدارة علاقات العملاء الإلكترونية هو هذا؟",
+   "o": {
+    "Customer acquisition": "اكتساب العملاء",
+    "Customer retention": "الاحتفاظ بالعملاء",
+    "Customer extension": "توسيع علاقة العملاء",
+    "Customer selection": "اختيار العملاء"
+   }
+  },
+  "family": "ch10-ecrm-element",
+  "familyId": "ch10-ch10-ecrm-element",
+  "familyTitle": "عناصر إدارة علاقات العملاء الإلكترونية",
+  "familyIntro": [
+   "تقارن هذه المجموعة تحديد العملاء المستهدفين، وكسبهم بالحوافز، والاحتفاظ بهم بالتخصيص والمجتمعات، وتنميتهم بالبيع المتقاطع والتنقيب في البيانات.",
+   "هدفها التمييزي أن تميّز بين اختيار العميل واكتسابه والاحتفاظ به وتوسيع قيمته عبر دورة حياته."
+  ],
+  "familyOrder": 4,
+  "familySize": 4,
+  "familyIndex": 1
+ },
+ {
+  "origin": "gen",
+  "type": "mcq",
+  "question": "Promotions and incentives, such as a gift certificate or free sample in exchange for an e-mail address and profile, are used to win new customers and entice existing ones online. Which e-CRM element is this?",
+  "options": [
+   "Customer acquisition",
+   "Customer selection",
+   "Customer retention",
+   "Customer extension"
+  ],
+  "answerIndex": 0,
+  "explanation": "الإجابة الصحيحة «Customer acquisition»: يشمل العروض والحوافز لاكتساب عملاء جدد واستدراج الحاليين لاستخدام العرض عبر الإنترنت. أما الخيارات الأخرى: «Customer selection» غير صحيح؛ إذ يعني تحديد أنواع العملاء الذين ستسوّق لهم الشركة وتقسيمهم بحسب القيمة ودورة الحياة؛ «Customer retention» غير صحيح؛ إذ يهدف إلى تحويل عملاء المرة الواحدة إلى مشترين متكررين وإبقائهم في القناة الإلكترونية أطول مدة ممكنة، عبر التخصيص والمجتمعات؛ «Customer extension» غير صحيح؛ إذ يركّز على تعظيم القيمة العمرية للعميل بتوسيع العلاقة، أساسًا عبر البيع المتقاطع.",
+  "ref": {
+   "url": "chapters/chapter-10-lesson.html#s10-6",
+   "page": 217,
+   "label": "e-CRM Elements"
+  },
+  "ar": {
+   "q": "تُستخدم العروض والحوافز، كقسيمة هدية أو عيّنة مجانية مقابل عنوان البريد والبيانات الشخصية، لكسب عملاء جدد واستدراج الحاليين إلى الإنترنت. أيّ عنصر من عناصر إدارة علاقات العملاء الإلكترونية هو هذا؟",
+   "o": {
+    "Customer selection": "اختيار العملاء",
+    "Customer retention": "الاحتفاظ بالعملاء",
+    "Customer extension": "توسيع علاقة العملاء",
+    "Customer acquisition": "اكتساب العملاء"
+   }
+  },
+  "family": "ch10-ecrm-element",
+  "familyId": "ch10-ch10-ecrm-element",
+  "familyTitle": "عناصر إدارة علاقات العملاء الإلكترونية",
+  "familyIntro": [
+   "تقارن هذه المجموعة تحديد العملاء المستهدفين، وكسبهم بالحوافز، والاحتفاظ بهم بالتخصيص والمجتمعات، وتنميتهم بالبيع المتقاطع والتنقيب في البيانات.",
+   "هدفها التمييزي أن تميّز بين اختيار العميل واكتسابه والاحتفاظ به وتوسيع قيمته عبر دورة حياته."
+  ],
+  "familyOrder": 4,
+  "familySize": 4,
+  "familyIndex": 2
+ },
+ {
+  "origin": "gen",
+  "type": "mcq",
+  "question": "Personalisation that creates stickiness and switching costs, together with strong online communities, turns one-time customers into repeat buyers. Which e-CRM element is this?",
+  "options": [
+   "Customer selection",
+   "Customer retention",
+   "Customer acquisition",
+   "Customer extension"
+  ],
+  "answerIndex": 1,
+  "explanation": "الإجابة الصحيحة «Customer retention»: يهدف إلى تحويل عملاء المرة الواحدة إلى مشترين متكررين وإبقائهم في القناة الإلكترونية أطول مدة ممكنة، عبر التخصيص والمجتمعات. أما الخيارات الأخرى: «Customer selection» غير صحيح؛ إذ يعني تحديد أنواع العملاء الذين ستسوّق لهم الشركة وتقسيمهم بحسب القيمة ودورة الحياة؛ «Customer acquisition» غير صحيح؛ إذ يشمل العروض والحوافز لاكتساب عملاء جدد واستدراج الحاليين لاستخدام العرض عبر الإنترنت؛ «Customer extension» غير صحيح؛ إذ يركّز على تعظيم القيمة العمرية للعميل بتوسيع العلاقة، أساسًا عبر البيع المتقاطع.",
+  "ref": {
+   "url": "chapters/chapter-10-lesson.html#s10-6",
+   "page": 217,
+   "label": "e-CRM Elements"
+  },
+  "ar": {
+   "q": "يحوّل التخصيص الذي يجعل العميل مرتبطًا بالموقع ويخلق تكاليف للتحوّل عنه، مع مجتمعات إلكترونية قوية، عملاءَ المرة الواحدة إلى مشترين متكررين. أيّ عنصر من عناصر إدارة علاقات العملاء الإلكترونية هو هذا؟",
+   "o": {
+    "Customer selection": "اختيار العملاء",
+    "Customer acquisition": "اكتساب العملاء",
+    "Customer extension": "توسيع علاقة العملاء",
+    "Customer retention": "الاحتفاظ بالعملاء"
+   }
+  },
+  "family": "ch10-ecrm-element",
+  "familyId": "ch10-ch10-ecrm-element",
+  "familyTitle": "عناصر إدارة علاقات العملاء الإلكترونية",
+  "familyIntro": [
+   "تقارن هذه المجموعة تحديد العملاء المستهدفين، وكسبهم بالحوافز، والاحتفاظ بهم بالتخصيص والمجتمعات، وتنميتهم بالبيع المتقاطع والتنقيب في البيانات.",
+   "هدفها التمييزي أن تميّز بين اختيار العميل واكتسابه والاحتفاظ به وتوسيع قيمته عبر دورة حياته."
+  ],
+  "familyOrder": 4,
+  "familySize": 4,
+  "familyIndex": 3
+ },
+ {
+  "origin": "gen",
+  "type": "mcq",
+  "question": "Triggered data mining after a large money transfer or address change is used to cross-sell additional financial products and maximise lifetime value. Which e-CRM element is this?",
+  "options": [
+   "Customer selection",
+   "Customer acquisition",
+   "Customer extension",
+   "Customer retention"
+  ],
+  "answerIndex": 2,
+  "explanation": "الإجابة الصحيحة «Customer extension»: يركّز على تعظيم القيمة العمرية للعميل بتوسيع العلاقة، أساسًا عبر البيع المتقاطع. أما الخيارات الأخرى: «Customer selection» غير صحيح؛ إذ يعني تحديد أنواع العملاء الذين ستسوّق لهم الشركة وتقسيمهم بحسب القيمة ودورة الحياة؛ «Customer acquisition» غير صحيح؛ إذ يشمل العروض والحوافز لاكتساب عملاء جدد واستدراج الحاليين لاستخدام العرض عبر الإنترنت؛ «Customer retention» غير صحيح؛ إذ يهدف إلى تحويل عملاء المرة الواحدة إلى مشترين متكررين وإبقائهم في القناة الإلكترونية أطول مدة ممكنة، عبر التخصيص والمجتمعات.",
+  "ref": {
+   "url": "chapters/chapter-10-lesson.html#s10-6",
+   "page": 217,
+   "label": "e-CRM Elements"
+  },
+  "ar": {
+   "q": "يُستخدم التنقيب المُحفَّز في البيانات بعد تحويل مالي كبير أو تغيير عنوان لبيع منتجات مالية إضافية بيعًا متقاطعًا وتعظيم القيمة العمرية للعميل. أيّ عنصر من عناصر إدارة علاقات العملاء الإلكترونية هو هذا؟",
+   "o": {
+    "Customer selection": "اختيار العملاء",
+    "Customer acquisition": "اكتساب العملاء",
+    "Customer retention": "الاحتفاظ بالعملاء",
+    "Customer extension": "توسيع علاقة العملاء"
+   }
+  },
+  "family": "ch10-ecrm-element",
+  "familyId": "ch10-ch10-ecrm-element",
+  "familyTitle": "عناصر إدارة علاقات العملاء الإلكترونية",
+  "familyIntro": [
+   "تقارن هذه المجموعة تحديد العملاء المستهدفين، وكسبهم بالحوافز، والاحتفاظ بهم بالتخصيص والمجتمعات، وتنميتهم بالبيع المتقاطع والتنقيب في البيانات.",
+   "هدفها التمييزي أن تميّز بين اختيار العميل واكتسابه والاحتفاظ به وتوسيع قيمته عبر دورة حياته."
+  ],
+  "familyOrder": 4,
+  "familySize": 4,
+  "familyIndex": 4
+ },
+ {
+  "origin": "gen",
+  "type": "mcq",
+  "question": "Small files are written to the user’s hard drive after a website visit; when the user returns, the server looks for them to personalize the site. Which e-CRM technology is this?",
+  "options": [
+   "Cookies",
+   "Web log analysis",
+   "Data mining",
+   "Behavioral targeting"
+  ],
+  "answerIndex": 0,
+  "explanation": "الإجابة الصحيحة «Cookies»: هي ملفات صغيرة تُكتب على القرص الصلب للمستخدم بعد زيارة موقع، ويبحث عنها الخادم عند عودته لتخصيص الموقع. أما الخيارات الأخرى: «Web log analysis» غير صحيح؛ إذ فيه تُسجَّل كل زيارة في ملف سجلّ خادم الويب: الصفحات المُزارة ومدة البقاء وما إذا اشترى الزائر؛ «Data mining» غير صحيح؛ إذ يعني استخراج معلومات تنبؤية خفية من قواعد بيانات كبيرة عبر التحليل الإحصائي؛ «Behavioral targeting» غير صحيح؛ إذ فيه تتبع البرمجيات تحركات المستخدم في موقع ثم ترسل محتوى مناسبًا في لحظتها.",
+  "ref": {
+   "url": "chapters/chapter-10-lesson.html#s10-7",
+   "page": 222,
+   "label": "e-CRM Technology"
+  },
+  "ar": {
+   "q": "تُكتب ملفات صغيرة على القرص الصلب للمستخدم بعد زيارة موقع؛ وعند عودته يبحث الخادم عنها لتخصيص الموقع له. ما تقنية إدارة علاقات العملاء الإلكترونية هذه؟",
+   "o": {
+    "Web log analysis": "تحليل سجلّ الويب",
+    "Data mining": "التنقيب في البيانات",
+    "Behavioral targeting": "الاستهداف السلوكي",
+    "Cookies": "ملفات تعريف الارتباط (الكوكيز)"
+   }
+  },
+  "family": "ch10-ecrm-technology",
+  "familyId": "ch10-ch10-ecrm-technology",
+  "familyTitle": "تقنيات إدارة علاقات العملاء الإلكترونية",
+  "familyIntro": [
+   "تعرض هذه المجموعة ملفات تعريف الارتباط، وسجلّات الخادم، والتنقيب في البيانات، والترشيح التعاوني بوصفها أدوات لمعرفة العميل وتخصيص تجربته.",
+   "هدفها التمييزي أن تفرّق بين تخزين بيانات الزيارة، وتسجيل السلوك، واستخراج أنماط تنبؤية، وتجميع آراء مستخدمين متشابهين."
+  ],
+  "familyOrder": 5,
+  "familySize": 4,
+  "familyIndex": 1
+ },
+ {
+  "origin": "gen",
+  "type": "mcq",
+  "question": "Every visit is recorded in the server’s log file, tracking which pages were visited, how long the visitor stayed and whether they purchased. Which e-CRM technology is this?",
+  "options": [
+   "Cookies",
+   "Web log analysis",
+   "Data mining",
+   "Collaborative filtering"
+  ],
+  "answerIndex": 1,
+  "explanation": "الإجابة الصحيحة «Web log analysis»: فيه تُسجَّل كل زيارة في ملف سجلّ خادم الويب: الصفحات المُزارة ومدة البقاء وما إذا اشترى الزائر. أما الخيارات الأخرى: «Cookies» غير صحيح؛ إذ هي ملفات صغيرة تُكتب على القرص الصلب للمستخدم بعد زيارة موقع، ويبحث عنها الخادم عند عودته لتخصيص الموقع؛ «Data mining» غير صحيح؛ إذ يعني استخراج معلومات تنبؤية خفية من قواعد بيانات كبيرة عبر التحليل الإحصائي؛ «Collaborative filtering» غير صحيح؛ إذ فيه تجمع البرمجيات آراء مستخدمين متشابهين في التفكير وتعيدها إلى الفرد في الزمن الحقيقي.",
+  "ref": {
+   "url": "chapters/chapter-10-lesson.html#s10-7",
+   "page": 222,
+   "label": "e-CRM Technology"
+  },
+  "ar": {
+   "q": "تُسجَّل كل زيارة في ملف سجلّ الخادم، فيتتبع الصفحات المُزارة ومدة بقاء الزائر وما إذا اشترى. ما تقنية إدارة علاقات العملاء الإلكترونية هذه؟",
+   "o": {
+    "Cookies": "ملفات تعريف الارتباط (الكوكيز)",
+    "Data mining": "التنقيب في البيانات",
+    "Collaborative filtering": "الترشيح التعاوني",
+    "Web log analysis": "تحليل سجلّ الويب"
+   }
+  },
+  "family": "ch10-ecrm-technology",
+  "familyId": "ch10-ch10-ecrm-technology",
+  "familyTitle": "تقنيات إدارة علاقات العملاء الإلكترونية",
+  "familyIntro": [
+   "تعرض هذه المجموعة ملفات تعريف الارتباط، وسجلّات الخادم، والتنقيب في البيانات، والترشيح التعاوني بوصفها أدوات لمعرفة العميل وتخصيص تجربته.",
+   "هدفها التمييزي أن تفرّق بين تخزين بيانات الزيارة، وتسجيل السلوك، واستخراج أنماط تنبؤية، وتجميع آراء مستخدمين متشابهين."
+  ],
+  "familyOrder": 5,
+  "familySize": 4,
+  "familyIndex": 2
+ },
+ {
+  "origin": "gen",
+  "type": "mcq",
+  "question": "Hidden predictive information is extracted from large databases through statistical analysis. Which e-CRM technology is this?",
+  "options": [
+   "Web log analysis",
+   "Collaborative filtering",
+   "Data mining",
+   "Cookies"
+  ],
+  "answerIndex": 2,
+  "explanation": "الإجابة الصحيحة «Data mining»: يعني استخراج معلومات تنبؤية خفية من قواعد بيانات كبيرة عبر التحليل الإحصائي. أما الخيارات الأخرى: «Web log analysis» غير صحيح؛ إذ فيه تُسجَّل كل زيارة في ملف سجلّ خادم الويب: الصفحات المُزارة ومدة البقاء وما إذا اشترى الزائر؛ «Collaborative filtering» غير صحيح؛ إذ فيه تجمع البرمجيات آراء مستخدمين متشابهين في التفكير وتعيدها إلى الفرد في الزمن الحقيقي؛ «Cookies» غير صحيح؛ إذ هي ملفات صغيرة تُكتب على القرص الصلب للمستخدم بعد زيارة موقع، ويبحث عنها الخادم عند عودته لتخصيص الموقع.",
+  "ref": {
+   "url": "chapters/chapter-10-lesson.html#s10-7",
+   "page": 222,
+   "label": "e-CRM Technology"
+  },
+  "ar": {
+   "q": "تُستخرج معلومات تنبؤية خفية من قواعد بيانات كبيرة عبر التحليل الإحصائي. ما تقنية إدارة علاقات العملاء الإلكترونية هذه؟",
+   "o": {
+    "Web log analysis": "تحليل سجلّ الويب",
+    "Collaborative filtering": "الترشيح التعاوني",
+    "Cookies": "ملفات تعريف الارتباط (الكوكيز)",
+    "Data mining": "التنقيب في البيانات"
+   }
+  },
+  "family": "ch10-ecrm-technology",
+  "familyId": "ch10-ch10-ecrm-technology",
+  "familyTitle": "تقنيات إدارة علاقات العملاء الإلكترونية",
+  "familyIntro": [
+   "تعرض هذه المجموعة ملفات تعريف الارتباط، وسجلّات الخادم، والتنقيب في البيانات، والترشيح التعاوني بوصفها أدوات لمعرفة العميل وتخصيص تجربته.",
+   "هدفها التمييزي أن تفرّق بين تخزين بيانات الزيارة، وتسجيل السلوك، واستخراج أنماط تنبؤية، وتجميع آراء مستخدمين متشابهين."
+  ],
+  "familyOrder": 5,
+  "familySize": 4,
+  "familyIndex": 3
+ },
+ {
+  "origin": "gen",
+  "type": "mcq",
+  "question": "Software gathers opinions of like-minded users and returns those opinions to the individual in real time. Which e-CRM technology is this?",
+  "options": [
+   "Behavioral targeting",
+   "Data mining",
+   "Cookies",
+   "Collaborative filtering"
+  ],
+  "answerIndex": 3,
+  "explanation": "الإجابة الصحيحة «Collaborative filtering»: فيه تجمع البرمجيات آراء مستخدمين متشابهين في التفكير وتعيدها إلى الفرد في الزمن الحقيقي. أما الخيارات الأخرى: «Behavioral targeting» غير صحيح؛ إذ فيه تتبع البرمجيات تحركات المستخدم في موقع ثم ترسل محتوى مناسبًا في لحظتها؛ «Data mining» غير صحيح؛ إذ يعني استخراج معلومات تنبؤية خفية من قواعد بيانات كبيرة عبر التحليل الإحصائي؛ «Cookies» غير صحيح؛ إذ هي ملفات صغيرة تُكتب على القرص الصلب للمستخدم بعد زيارة موقع، ويبحث عنها الخادم عند عودته لتخصيص الموقع.",
+  "ref": {
+   "url": "chapters/chapter-10-lesson.html#s10-7",
+   "page": 222,
+   "label": "e-CRM Technology"
+  },
+  "ar": {
+   "q": "تجمع برمجيات آراء مستخدمين متشابهين في التفكير وتعيد هذه الآراء إلى الفرد في الزمن الحقيقي. ما تقنية إدارة علاقات العملاء الإلكترونية هذه؟",
+   "o": {
+    "Behavioral targeting": "الاستهداف السلوكي",
+    "Data mining": "التنقيب في البيانات",
+    "Cookies": "ملفات تعريف الارتباط (الكوكيز)",
+    "Collaborative filtering": "الترشيح التعاوني"
+   }
+  },
+  "family": "ch10-ecrm-technology",
+  "familyId": "ch10-ch10-ecrm-technology",
+  "familyTitle": "تقنيات إدارة علاقات العملاء الإلكترونية",
+  "familyIntro": [
+   "تعرض هذه المجموعة ملفات تعريف الارتباط، وسجلّات الخادم، والتنقيب في البيانات، والترشيح التعاوني بوصفها أدوات لمعرفة العميل وتخصيص تجربته.",
+   "هدفها التمييزي أن تفرّق بين تخزين بيانات الزيارة، وتسجيل السلوك، واستخراج أنماط تنبؤية، وتجميع آراء مستخدمين متشابهين."
+  ],
+  "familyOrder": 5,
+  "familySize": 4,
+  "familyIndex": 4
+ },
+ {
+  "origin": "gen",
+  "type": "mcq",
+  "question": "An online brand is built on making the purchase experience more convenient than the real-world one, or than rivals’. Which brand promise is this?",
+  "options": [
+   "Promise of achievement",
+   "Promise of convenience",
+   "Promise of belonging",
+   "Promise of self-expression and recognition"
+  ],
+  "answerIndex": 1,
+  "explanation": "الإجابة الصحيحة «Promise of convenience»: يعني جعل تجربة الشراء أيسر من التجربة في العالم الحقيقي أو من تجربة المنافسين. أما الخيارات الأخرى: «Promise of achievement» غير صحيح؛ إذ يعني مساعدة المستهلكين على تحقيق أهدافهم، كدعم المستثمرين عبر الإنترنت في قرارهم أو رجال الأعمال في عملهم اليومي؛ «Promise of belonging» غير صحيح؛ إذ تقدّمه المجتمعات الإلكترونية التي يشعر فيها العميل بالانتماء؛ «Promise of self-expression and recognition» غير صحيح؛ إذ تقدّمه خدمات التخصيص كأن يبني المستهلك موقعه الخاص.",
+  "ref": {
+   "url": "chapters/chapter-10-lesson.html#s10-5",
+   "page": 214,
+   "label": "Brand Promises"
+  },
+  "ar": {
+   "q": "تُبنى علامة إلكترونية على جعل تجربة الشراء أيسر من التجربة في العالم الحقيقي أو من تجربة المنافسين. ما وعد العلامة هذا؟",
+   "o": {
+    "Promise of achievement": "وعد الإنجاز",
+    "Promise of belonging": "وعد الانتماء",
+    "Promise of self-expression and recognition": "وعد التعبير عن الذات والتقدير",
+    "Promise of convenience": "وعد الراحة"
+   }
+  },
+  "family": "ch10-brand-promise",
+  "familyId": "ch10-ch10-brand-promise",
+  "familyTitle": "وعود العلامة الإلكترونية: السهولة والدعم والانتماء",
+  "familyIntro": [
+   "تقارن هذه المجموعة علامات تعد بتجربة شراء أيسر، أو بدعم المستثمرين ورجال الأعمال في بلوغ أهدافهم، أو بشعور الانتماء إلى مجتمع.",
+   "هدفها التمييزي أن تربط كلّ وعد بالمنفعة الجوهرية التي يتلقّاها العميل، لا بقناة التواصل أو شكل المحتوى."
+  ],
+  "familyOrder": 6,
+  "familySize": 3,
+  "familyIndex": 1
+ },
+ {
+  "origin": "gen",
+  "type": "mcq",
+  "question": "An online brand supports investors in their decisions and business people in their day-to-day work so they reach their goals. Which brand promise is this?",
+  "options": [
+   "Promise of convenience",
+   "Promise of belonging",
+   "Promise of achievement",
+   "Promise of self-expression and recognition"
+  ],
+  "answerIndex": 2,
+  "explanation": "الإجابة الصحيحة «Promise of achievement»: يعني مساعدة المستهلكين على تحقيق أهدافهم، كدعم المستثمرين عبر الإنترنت في قرارهم أو رجال الأعمال في عملهم اليومي. أما الخيارات الأخرى: «Promise of convenience» غير صحيح؛ إذ يعني جعل تجربة الشراء أيسر من التجربة في العالم الحقيقي أو من تجربة المنافسين؛ «Promise of belonging» غير صحيح؛ إذ تقدّمه المجتمعات الإلكترونية التي يشعر فيها العميل بالانتماء؛ «Promise of self-expression and recognition» غير صحيح؛ إذ تقدّمه خدمات التخصيص كأن يبني المستهلك موقعه الخاص.",
+  "ref": {
+   "url": "chapters/chapter-10-lesson.html#s10-5",
+   "page": 214,
+   "label": "Brand Promises"
+  },
+  "ar": {
+   "q": "تدعم علامة إلكترونية المستثمرين في قراراتهم ورجال الأعمال في عملهم اليومي ليبلغوا أهدافهم. ما وعد العلامة هذا؟",
+   "o": {
+    "Promise of convenience": "وعد الراحة",
+    "Promise of belonging": "وعد الانتماء",
+    "Promise of self-expression and recognition": "وعد التعبير عن الذات والتقدير",
+    "Promise of achievement": "وعد الإنجاز"
+   }
+  },
+  "family": "ch10-brand-promise",
+  "familyId": "ch10-ch10-brand-promise",
+  "familyTitle": "وعود العلامة الإلكترونية: السهولة والدعم والانتماء",
+  "familyIntro": [
+   "تقارن هذه المجموعة علامات تعد بتجربة شراء أيسر، أو بدعم المستثمرين ورجال الأعمال في بلوغ أهدافهم، أو بشعور الانتماء إلى مجتمع.",
+   "هدفها التمييزي أن تربط كلّ وعد بالمنفعة الجوهرية التي يتلقّاها العميل، لا بقناة التواصل أو شكل المحتوى."
+  ],
+  "familyOrder": 6,
+  "familySize": 3,
+  "familyIndex": 2
+ },
+ {
+  "origin": "gen",
+  "type": "mcq",
+  "question": "An online brand is built through online communities in which customers feel part of a group. Which brand promise is this?",
+  "options": [
+   "Promise of self-expression and recognition",
+   "Promise of convenience",
+   "Promise of achievement",
+   "Promise of belonging"
+  ],
+  "answerIndex": 3,
+  "explanation": "الإجابة الصحيحة «Promise of belonging»: تقدّمه المجتمعات الإلكترونية التي يشعر فيها العميل بالانتماء. أما الخيارات الأخرى: «Promise of self-expression and recognition» غير صحيح؛ إذ تقدّمه خدمات التخصيص كأن يبني المستهلك موقعه الخاص؛ «Promise of convenience» غير صحيح؛ إذ يعني جعل تجربة الشراء أيسر من التجربة في العالم الحقيقي أو من تجربة المنافسين؛ «Promise of achievement» غير صحيح؛ إذ يعني مساعدة المستهلكين على تحقيق أهدافهم، كدعم المستثمرين عبر الإنترنت في قرارهم أو رجال الأعمال في عملهم اليومي.",
+  "ref": {
+   "url": "chapters/chapter-10-lesson.html#s10-5",
+   "page": 214,
+   "label": "Brand Promises"
+  },
+  "ar": {
+   "q": "تُبنى علامة إلكترونية عبر مجتمعات إلكترونية يشعر فيها العملاء بأنهم جزء من مجموعة. ما وعد العلامة هذا؟",
+   "o": {
+    "Promise of self-expression and recognition": "وعد التعبير عن الذات والتقدير",
+    "Promise of convenience": "وعد الراحة",
+    "Promise of achievement": "وعد الإنجاز",
+    "Promise of belonging": "وعد الانتماء"
+   }
+  },
+  "family": "ch10-brand-promise",
+  "familyId": "ch10-ch10-brand-promise",
+  "familyTitle": "وعود العلامة الإلكترونية: السهولة والدعم والانتماء",
+  "familyIntro": [
+   "تقارن هذه المجموعة علامات تعد بتجربة شراء أيسر، أو بدعم المستثمرين ورجال الأعمال في بلوغ أهدافهم، أو بشعور الانتماء إلى مجتمع.",
+   "هدفها التمييزي أن تربط كلّ وعد بالمنفعة الجوهرية التي يتلقّاها العميل، لا بقناة التواصل أو شكل المحتوى."
+  ],
+  "familyOrder": 6,
+  "familySize": 3,
+  "familyIndex": 3
+ },
+ {
+  "origin": "gen",
+  "type": "mcq",
+  "question": "Direct e-mail messages are sent to Internet users who have at some time expressed an interest in receiving messages from the advertiser. This audience is called what?",
+  "options": [
+   "Spam",
+   "Purchased e-mail list",
+   "Opt-in audience",
+   "In-house e-mail list"
+  ],
+  "answerIndex": 2,
+  "explanation": "الإجابة الصحيحة «Opt-in audience»: هم مستخدمو إنترنت عبّروا في وقت ما عن اهتمامهم بتلقّي رسائل المعلن، فاستهدافهم يستهدف مهتمين فعلًا. أما الخيارات الأخرى: «Spam» غير صحيح؛ إذ هو بريد تجاري غير مرغوب فيه يُرسل إلى جمهور واسع لم يُبدِ اهتمامًا بالمنتج، وهو من تحديات البريد التسويقي؛ «Purchased e-mail list» غير صحيح؛ إذ القوائم المشتراة سيئة الاستهداف غالبًا، وهي من تحديات البريد التسويقي وأقل فعالية بكثير من الداخلية؛ «In-house e-mail list» غير صحيح؛ إذ هي قائمة الشركة نفسها، وهي بحسب الكتاب أكثر فعالية بكثير من القوائم المشتراة.",
+  "ref": {
+   "url": "chapters/chapter-10-lesson.html#s10-1",
+   "page": 208,
+   "label": "Email Marketing"
+  },
+  "ar": {
+   "q": "تُرسل رسائل البريد المباشر إلى مستخدمي إنترنت عبّروا في وقت ما عن اهتمامهم بتلقّي رسائل المعلن. ماذا يُسمّى هذا الجمهور؟",
+   "o": {
+    "Spam": "بريد مزعج (سبام)",
+    "Purchased e-mail list": "قائمة بريدية مشتراة",
+    "In-house e-mail list": "قائمة بريدية داخلية",
+    "Opt-in audience": "جمهور موافق (Opt-in)"
+   }
+  },
+  "family": "ch10-email-audience-list",
+  "familyId": "ch10-ch10-email-audience-list",
+  "familyTitle": "جمهور البريد وقوائمه: الإذن والاستهداف والبريد المزعج",
+  "familyIntro": [
+   "تميّز هذه المجموعة بين جمهور عبّر عن اهتمامه بتلقّي الرسائل، وبريد تجاري غير مرغوب فيه، وأنواع القوائم البريدية وفعاليتها وتحدّيات استهدافها.",
+   "هدفها التمييزي أن تفرّق بين التسويق بالإذن والبريد المزعج، وبين قائمة داخلية جيدة الاستهداف وقوائم خارجية ضعيفة الاستهداف."
+  ],
+  "familyOrder": 7,
+  "familySize": 4,
+  "familyIndex": 1
+ },
+ {
+  "origin": "gen",
+  "type": "mcq",
+  "question": "Unsolicited commercial e-mail is sent to a mass audience that has expressed no interest in the product. This is called what?",
+  "options": [
+   "Opt-in audience",
+   "In-house e-mail list",
+   "Purchased e-mail list",
+   "Spam"
+  ],
+  "answerIndex": 3,
+  "explanation": "الإجابة الصحيحة «Spam»: هو بريد تجاري غير مرغوب فيه يُرسل إلى جمهور واسع لم يُبدِ اهتمامًا بالمنتج، وهو من تحديات البريد التسويقي. أما الخيارات الأخرى: «Opt-in audience» غير صحيح؛ إذ هم مستخدمو إنترنت عبّروا في وقت ما عن اهتمامهم بتلقّي رسائل المعلن، فاستهدافهم يستهدف مهتمين فعلًا؛ «In-house e-mail list» غير صحيح؛ إذ هي قائمة الشركة نفسها، وهي بحسب الكتاب أكثر فعالية بكثير من القوائم المشتراة؛ «Purchased e-mail list» غير صحيح؛ إذ القوائم المشتراة سيئة الاستهداف غالبًا، وهي من تحديات البريد التسويقي وأقل فعالية بكثير من الداخلية.",
+  "ref": {
+   "url": "chapters/chapter-10-lesson.html#s10-1",
+   "page": 208,
+   "label": "Email Marketing"
+  },
+  "ar": {
+   "q": "يُرسل بريد تجاري غير مرغوب فيه إلى جمهور واسع لم يُبدِ أي اهتمام بالمنتج. ماذا يُسمّى هذا؟",
+   "o": {
+    "Opt-in audience": "جمهور موافق (Opt-in)",
+    "In-house e-mail list": "قائمة بريدية داخلية",
+    "Purchased e-mail list": "قائمة بريدية مشتراة",
+    "Spam": "بريد مزعج (سبام)"
+   }
+  },
+  "family": "ch10-email-audience-list",
+  "familyId": "ch10-ch10-email-audience-list",
+  "familyTitle": "جمهور البريد وقوائمه: الإذن والاستهداف والبريد المزعج",
+  "familyIntro": [
+   "تميّز هذه المجموعة بين جمهور عبّر عن اهتمامه بتلقّي الرسائل، وبريد تجاري غير مرغوب فيه، وأنواع القوائم البريدية وفعاليتها وتحدّيات استهدافها.",
+   "هدفها التمييزي أن تفرّق بين التسويق بالإذن والبريد المزعج، وبين قائمة داخلية جيدة الاستهداف وقوائم خارجية ضعيفة الاستهداف."
+  ],
+  "familyOrder": 7,
+  "familySize": 4,
+  "familyIndex": 2
+ },
+ {
+  "origin": "gen",
+  "type": "mcq",
+  "question": "Which kind of e-mail list is, by far, the more effective one for direct e-mail marketing?",
+  "options": [
+   "In-house e-mail list",
+   "Purchased e-mail list",
+   "Opt-in audience",
+   "Spam"
+  ],
+  "answerIndex": 0,
+  "explanation": "الإجابة الصحيحة «In-house e-mail list»: هي قائمة الشركة نفسها، وهي بحسب الكتاب أكثر فعالية بكثير من القوائم المشتراة. أما الخيارات الأخرى: «Purchased e-mail list» غير صحيح؛ إذ القوائم المشتراة سيئة الاستهداف غالبًا، وهي من تحديات البريد التسويقي وأقل فعالية بكثير من الداخلية؛ «Opt-in audience» غير صحيح؛ إذ هم مستخدمو إنترنت عبّروا في وقت ما عن اهتمامهم بتلقّي رسائل المعلن، فاستهدافهم يستهدف مهتمين فعلًا؛ «Spam» غير صحيح؛ إذ هو بريد تجاري غير مرغوب فيه يُرسل إلى جمهور واسع لم يُبدِ اهتمامًا بالمنتج، وهو من تحديات البريد التسويقي.",
+  "ref": {
+   "url": "chapters/chapter-10-lesson.html#s10-1",
+   "page": 208,
+   "label": "Email Marketing"
+  },
+  "ar": {
+   "q": "أيّ نوع من القوائم البريدية هو الأكثر فعالية بكثير في التسويق بالبريد المباشر؟",
+   "o": {
+    "Purchased e-mail list": "قائمة بريدية مشتراة",
+    "Opt-in audience": "جمهور موافق (Opt-in)",
+    "Spam": "بريد مزعج (سبام)",
+    "In-house e-mail list": "قائمة بريدية داخلية"
+   }
+  },
+  "family": "ch10-email-audience-list",
+  "familyId": "ch10-ch10-email-audience-list",
+  "familyTitle": "جمهور البريد وقوائمه: الإذن والاستهداف والبريد المزعج",
+  "familyIntro": [
+   "تميّز هذه المجموعة بين جمهور عبّر عن اهتمامه بتلقّي الرسائل، وبريد تجاري غير مرغوب فيه، وأنواع القوائم البريدية وفعاليتها وتحدّيات استهدافها.",
+   "هدفها التمييزي أن تفرّق بين التسويق بالإذن والبريد المزعج، وبين قائمة داخلية جيدة الاستهداف وقوائم خارجية ضعيفة الاستهداف."
+  ],
+  "familyOrder": 7,
+  "familySize": 4,
+  "familyIndex": 3
+ },
+ {
+  "origin": "gen",
+  "type": "mcq",
+  "question": "Poorly targeted lists of this kind are named in the book as one of the three main challenges facing e-mail marketing, alongside spam and spam-control tools. Which kind is it?",
+  "options": [
+   "In-house e-mail list",
+   "Purchased e-mail list",
+   "Opt-in audience",
+   "Spam"
+  ],
+  "answerIndex": 1,
+  "explanation": "الإجابة الصحيحة «Purchased e-mail list»: القوائم المشتراة سيئة الاستهداف غالبًا، وهي من تحديات البريد التسويقي وأقل فعالية بكثير من الداخلية. أما الخيارات الأخرى: «In-house e-mail list» غير صحيح؛ إذ هي قائمة الشركة نفسها، وهي بحسب الكتاب أكثر فعالية بكثير من القوائم المشتراة؛ «Opt-in audience» غير صحيح؛ إذ هم مستخدمو إنترنت عبّروا في وقت ما عن اهتمامهم بتلقّي رسائل المعلن، فاستهدافهم يستهدف مهتمين فعلًا؛ «Spam» غير صحيح؛ إذ هو بريد تجاري غير مرغوب فيه يُرسل إلى جمهور واسع لم يُبدِ اهتمامًا بالمنتج، وهو من تحديات البريد التسويقي.",
+  "ref": {
+   "url": "chapters/chapter-10-lesson.html#s10-1",
+   "page": 209,
+   "label": "Email Marketing"
+  },
+  "ar": {
+   "q": "يذكر الكتاب القوائم سيئة الاستهداف من هذا النوع ضمن التحديات الرئيسة الثلاثة التي تواجه التسويق بالبريد، إلى جانب البريد المزعج وأدوات ضبطه. ما هذا النوع؟",
+   "o": {
+    "In-house e-mail list": "قائمة بريدية داخلية",
+    "Opt-in audience": "جمهور موافق (Opt-in)",
+    "Spam": "بريد مزعج (سبام)",
+    "Purchased e-mail list": "قائمة بريدية مشتراة"
+   }
+  },
+  "family": "ch10-email-audience-list",
+  "familyId": "ch10-ch10-email-audience-list",
+  "familyTitle": "جمهور البريد وقوائمه: الإذن والاستهداف والبريد المزعج",
+  "familyIntro": [
+   "تميّز هذه المجموعة بين جمهور عبّر عن اهتمامه بتلقّي الرسائل، وبريد تجاري غير مرغوب فيه، وأنواع القوائم البريدية وفعاليتها وتحدّيات استهدافها.",
+   "هدفها التمييزي أن تفرّق بين التسويق بالإذن والبريد المزعج، وبين قائمة داخلية جيدة الاستهداف وقوائم خارجية ضعيفة الاستهداف."
+  ],
+  "familyOrder": 7,
+  "familySize": 4,
+  "familyIndex": 4
  },
  {
   "origin": "gen",
   "type": "tf",
-  "question": "Acquiring online retail customers can cost 20–30% more than for traditional businesses.",
-  "options": [
-   "True",
-   "False"
-  ],
-  "answerIndex": 0,
-  "answer": "True",
-  "explanation": "✅ ولهيك ممكن تضل الشركة الناشئة بلا ربح سنتين لثلاث. ❌ ليش الباقي غلط؟ «False»: الرقم من الكتاب..",
-  "ar": {
-   "q": "اكتساب زبائن التجزئة أونلاين قد يكلف أكثر بـ20–30% من الشركات التقليدية.",
-   "o": {
-    "True": "صح",
-    "False": "خطأ"
-   }
-  },
-  "book": null,
+  "question": "In social marketing, the objective is to encourage potential customers to become fans, converse with the business, share their enthusiasm with friends and form a community.",
+  "answer": true,
+  "explanation": "العبارة صحيحة: هذا هو هدف التسويق الاجتماعي في الكتاب، وغايته تقوية العلامة ودفع المبيعات بزيادة «حصة المحادثة عبر الإنترنت».",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#s10-6",
-   "page": 215,
-   "label": "CRM"
-  }
+   "url": "chapters/chapter-10-lesson.html#s10-3",
+   "page": 212,
+   "label": "Social Marketing"
+  },
+  "ar": {
+   "q": "في التسويق الاجتماعي، الهدف هو تشجيع العملاء المحتملين على أن يصبحوا معجبين، وأن يتحاوروا مع الشركة، وأن يشاركوا حماسهم مع أصدقائهم، وأن يكوّنوا مجتمعًا."
+  },
+  "family": "ch10-social-tf-swap",
+  "familyId": "ch10-ch10-social-tf-swap",
+  "familyTitle": "صح أم خطأ: مفاهيم التسويق الاجتماعي والتفاعل",
+  "familyIntro": [
+   "تختبر هذه المجموعة هدف التسويق الاجتماعي، وعلاقة التسويق التقليدي بالإصغاء والحوار، وكيفية قياس التفاعل على المواقع الاجتماعية.",
+   "هدفها التمييزي أن تكشف العبارات التي تساوي خطأً بين التسويق الاجتماعي والتقليدي، أو تختصر التفاعل في عدد الزوّار وحده."
+  ],
+  "familyOrder": 8,
+  "familySize": 3,
+  "familyIndex": 1
  },
  {
   "origin": "gen",
-  "type": "mcq",
-  "question": "Mass customization is:",
-  "options": [
-   "Tailored messages/products for individuals or groups using technology while retaining economies of scale",
-   "Only manual craft",
-   "Spam at scale",
-   "One message for everyone"
-  ],
-  "answerIndex": 0,
-  "answer": "Tailored messages/products for individuals or groups using technology while retaining economies of scale",
-  "explanation": "✅ تخصيص بلا فقدان كفاءة الحجم. ❌ ليش الباقي غلط؟ «One message for everyone»: هاد جماهيري بلا تخصيص.؛ «Only manual craft»: التقنية أساسية بالتعريف.؛ «Spam at scale»: الإذن والقيمة غايبين..",
-  "ar": {
-   "q": "التخصيص الجماهيري هو:",
-   "o": {
-    "Tailored messages/products for individuals or groups using technology while retaining economies of scale": "رسائل/منتجات مصممة لأفراد أو مجموعات بالتقنية مع الحفاظ على وفورات الحجم",
-    "Only manual craft": "حرفة يدوية فقط",
-    "Spam at scale": "سبام على نطاق واسع",
-    "One message for everyone": "رسالة واحدة للجميع"
-   }
-  },
-  "book": null,
+  "type": "tf",
+  "question": "Traditional online marketing expected to listen to customers and have a conversation with them, just as TV advertisers expected to hear from viewers.",
+  "answer": false,
+  "explanation": "العبارة خاطئة: التسويق التقليدي عبر الإنترنت لم يتوقع قط الإصغاء إلى العملاء أو محاورتهم، كما لم يتوقع معلنو التلفزيون سماع المشاهدين؛ هدفه وضع الرسالة أمام أكبر عدد من الزوّار وزيادة مرات الظهور والزيارات.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#s10-7",
-   "page": 218,
-   "label": "Mass Customization"
-  }
+   "url": "chapters/chapter-10-lesson.html#s10-3",
+   "page": 212,
+   "label": "Social vs Traditional"
+  },
+  "ar": {
+   "q": "كان التسويق التقليدي عبر الإنترنت يتوقع الإصغاء إلى العملاء ومحاورتهم، تمامًا كما كان معلنو التلفزيون يتوقعون سماع المشاهدين."
+  },
+  "family": "ch10-social-tf-swap",
+  "familyId": "ch10-ch10-social-tf-swap",
+  "familyTitle": "صح أم خطأ: مفاهيم التسويق الاجتماعي والتفاعل",
+  "familyIntro": [
+   "تختبر هذه المجموعة هدف التسويق الاجتماعي، وعلاقة التسويق التقليدي بالإصغاء والحوار، وكيفية قياس التفاعل على المواقع الاجتماعية.",
+   "هدفها التمييزي أن تكشف العبارات التي تساوي خطأً بين التسويق الاجتماعي والتقليدي، أو تختصر التفاعل في عدد الزوّار وحده."
+  ],
+  "familyOrder": 8,
+  "familySize": 3,
+  "familyIndex": 2
  },
  {
   "origin": "gen",
-  "type": "mcq",
-  "question": "In MASTER, the correct sequence is:",
-  "options": [
-   "Test, Monitor, Review, Embed, Assess, Strategise",
-   "Review first, then Monitor only",
-   "Monitor, Assess/analyse, Strategise/structure, Test, Embed, Review",
-   "Embed before Test always"
-  ],
-  "answerIndex": 2,
-  "answer": "Monitor, Assess/analyse, Strategise/structure, Test, Embed, Review",
-  "explanation": "✅ اختصار MASTER بيعطي الترتيب. ❌ ليش الباقي غلط؟ «Test, Monitor, Review, Embed, Assess, Strategise»: ترتيب مخربط.؛ «Review first, then Monitor only»: المراجعة أخيرة.؛ «Embed before Test always»: الاختبار قبل الترسيخ..",
-  "ar": {
-   "q": "في MASTER، الترتيب الصحيح هو:",
-   "o": {
-    "Test, Monitor, Review, Embed, Assess, Strategise": "اختبر، راقب، راجع، رسّخ، قيّم، ضع استراتيجية",
-    "Review first, then Monitor only": "المراجعة أولاً ثم المراقبة فقط",
-    "Monitor, Assess/analyse, Strategise/structure, Test, Embed, Review": "راقب، قيّم/حلّل، ضع استراتيجية/هيكل، اختبر، رسّخ، راجع",
-    "Embed before Test always": "الترسيخ قبل الاختبار دائماً"
-   }
-  },
-  "book": null,
+  "type": "tf",
+  "question": "Engagement is measured simply by the number of monthly unique visitors to a social site.",
+  "answer": false,
+  "explanation": "العبارة خاطئة: عدد الزوّار الفريدين شهريًا مقياس جيد لمدى الوصول إلى السوق، لكنه لا يفيد في فهم التفاعل؛ فالتفاعل هو مقدار مشاركة المستخدم وشدّتها، ومن مقاييسه الوقت الذي يقضيه في الموقع.",
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#s10-7",
-   "page": 220,
-   "label": "Social CRM"
-  }
- },
- {
-  "origin": "gen",
-  "type": "mcq",
-  "question": "Cookies are:",
-  "options": [
-   "Small files written to the user’s hard drive used to personalize the site on return",
-   "Social communities",
-   "E-mail lists",
-   "Data-mining programs"
-  ],
-  "answerIndex": 0,
-  "answer": "Small files written to the user’s hard drive used to personalize the site on return",
-  "explanation": "✅ الخادم بيدور عليها عند الرجوع. ❌ ليش الباقي غلط؟ «Data-mining programs»: التنقيب تحليل إحصائي.؛ «E-mail lists»: القائمة عناوين.؛ «Social communities»: المجتمع ناس وتفاعل..",
-  "ar": {
-   "q": "الكوكيز هي:",
-   "o": {
-    "Small files written to the user’s hard drive used to personalize the site on return": "ملفات صغيرة تُكتب على قرص المستخدم وتُستعمل لشخصنة الموقع عند الرجوع",
-    "Social communities": "مجتمعات اجتماعية",
-    "E-mail lists": "قوائم إيميل",
-    "Data-mining programs": "برامج تنقيب بيانات"
-   }
+   "url": "chapters/chapter-10-lesson.html#s10-3",
+   "page": 212,
+   "label": "Engagement"
   },
-  "book": null,
-  "ref": {
-   "url": "chapters/chapter-10-lesson.html#s10-7",
-   "page": 221,
-   "label": "e-CRM Technology"
-  }
- },
- {
-  "origin": "gen",
-  "type": "mcq",
-  "question": "Data mining involves:",
-  "options": [
-   "Sending newsletters",
-   "Extracting hidden predictive information from large databases through statistical analysis",
-   "Rating content",
-   "Writing cookies"
-  ],
-  "answerIndex": 1,
-  "answer": "Extracting hidden predictive information from large databases through statistical analysis",
-  "explanation": "✅ تنبؤ خفي من بيانات كبيرة. ❌ ليش الباقي غلط؟ «Writing cookies»: الكوكيز ملفات ذاكرة.؛ «Sending newsletters»: النشرة إيميل علائقي.؛ «Rating content»: التقييم تفاعل اجتماعي..",
   "ar": {
-   "q": "تنقيب البيانات يتضمن:",
-   "o": {
-    "Sending newsletters": "إرسال نشرات",
-    "Extracting hidden predictive information from large databases through statistical analysis": "استخراج معلومات تنبؤية خفية من قواعد بيانات كبيرة بتحليل إحصائي",
-    "Rating content": "تقييم المحتوى",
-    "Writing cookies": "كتابة الكوكيز"
-   }
+   "q": "يُقاس التفاعل ببساطة بعدد الزوّار الفريدين شهريًا لموقع اجتماعي."
   },
-  "book": null,
-  "ref": {
-   "url": "chapters/chapter-10-lesson.html#s10-7",
-   "page": 222,
-   "label": "e-CRM Technology"
-  }
- },
- {
-  "origin": "gen",
-  "type": "mcq",
-  "question": "Collaborative filtering software:",
-  "options": [
-   "Deletes inboxes",
-   "Prints catalogs",
-   "Tracks movements only",
-   "Gathers opinions of like-minded users and returns them in real time"
+  "family": "ch10-social-tf-swap",
+  "familyId": "ch10-ch10-social-tf-swap",
+  "familyTitle": "صح أم خطأ: مفاهيم التسويق الاجتماعي والتفاعل",
+  "familyIntro": [
+   "تختبر هذه المجموعة هدف التسويق الاجتماعي، وعلاقة التسويق التقليدي بالإصغاء والحوار، وكيفية قياس التفاعل على المواقع الاجتماعية.",
+   "هدفها التمييزي أن تكشف العبارات التي تساوي خطأً بين التسويق الاجتماعي والتقليدي، أو تختصر التفاعل في عدد الزوّار وحده."
   ],
-  "answerIndex": 3,
-  "answer": "Gathers opinions of like-minded users and returns them in real time",
-  "explanation": "✅ ناس بيشبهوك حبّوا هاد. ❌ ليش الباقي غلط؟ «Tracks movements only»: هاد استهداف سلوكي.؛ «Deletes inboxes»: هاد مكافحة سبام.؛ «Prints catalogs»: مو تقنية e-CRM هون..",
-  "ar": {
-   "q": "برمجيات الترشيح التعاوني:",
-   "o": {
-    "Deletes inboxes": "تحذف صناديق الوارد",
-    "Prints catalogs": "تطبع كتالوجات",
-    "Tracks movements only": "تتبع الحركات فقط",
-    "Gathers opinions of like-minded users and returns them in real time": "تجمع آراء مستخدمين متشابهين وتعيدها بوقت حقيقي"
-   }
-  },
-  "book": null,
-  "ref": {
-   "url": "chapters/chapter-10-lesson.html#s10-7",
-   "page": 222,
-   "label": "e-CRM Technology"
-  }
+  "familyOrder": 8,
+  "familySize": 3,
+  "familyIndex": 3
  }
 ];

@@ -193,961 +193,1236 @@ const CH6_POOL = [
  {
   "origin": "gen",
   "type": "mcq",
-  "question": "A key infrastructure decision is:",
+  "family": "ch6-five-layers",
+  "question": "In the five-layer model of e-business infrastructure, which layer is described as a specific program, such as a human resources application created to enable a holiday to be booked and forwarded to the manager and HR for approval?",
   "options": [
-   "Which elements are inside the company and which are managed externally by third parties",
-   "The colour of the logo",
-   "How many products to photograph",
-   "The shop's opening hours"
+   "Level I: Applications",
+   "Level II: Systems Software",
+   "Level III: Network / Transport",
+   "Level IV: Storage"
   ],
   "answerIndex": 0,
-  "answer": "Which elements are inside the company and which are managed externally by third parties",
-  "explanation": "✅ قرار داخلي مقابل طرف تالت. ❌ الشعار والصور وساعات الدوام مو قرارات بنية تحتية.",
-  "ar": {
-   "q": "قرار رئيسي في البنية التحتية هو:",
-   "o": {
-    "Which elements are inside the company and which are managed externally by third parties": "أي عناصر داخل الشركة وأيها يديرها طرف ثالث خارجياً",
-    "The colour of the logo": "لون الشعار",
-    "How many products to photograph": "كم منتجاً نصور",
-    "The shop's opening hours": "ساعات دوام المتجر"
-   }
-  },
+  "explanation": "✅ Level I: Applications: برنامج محدد كتطبيق موارد بشرية لحجز إجازة يدخل فيه الموظف الطلب فيُرسل للمدير وقسم الموارد البشرية للموافقة. ❌ أما الباقي فغلط: Level II: Systems Software: متصفح الويب ونظام التشغيل اللذان يستعملهما الموظف للوصول إلى التطبيق؛ Level III: Network / Transport: طبقة الشبكة أو النقل التي تطلب برمجيات الأنظمة عبرها نقل معلومات طلب الإجازة؛ Level IV: Storage: ذاكرة الحاسوب RAM أو التخزين المغناطيسي طويل الأجل على خادم ويب حيث تُخزن المعلومات. الكلمة المفتاح هون: «برنامج محدد، كتطبيق موارد بشرية أُنشئ لتمكين حجز إجازة وإرسال الطلب إلى المدير وقسم الموارد البشرية للموافقة».",
   "ref": {
    "url": "chapters/chapter-6-lesson.html#infrastructure",
-   "page": 120,
-   "label": "قرار البنية التحتية"
-  }
+   "page": 121,
+   "label": "نموذج الطبقات الخمس"
+  },
+  "ar": {
+   "q": "في نموذج الطبقات الخمس للبنية التحتية للأعمال الإلكترونية، أي طبقة توصف بأنها برنامج محدد، كتطبيق موارد بشرية أُنشئ لتمكين حجز إجازة وإرسال الطلب إلى المدير وقسم الموارد البشرية للموافقة؟",
+   "o": {
+    "Level I: Applications": "المستوى الأول: التطبيقات",
+    "Level II: Systems Software": "المستوى الثاني: برمجيات الأنظمة",
+    "Level III: Network / Transport": "المستوى الثالث: الشبكة / النقل",
+    "Level IV: Storage": "المستوى الرابع: التخزين"
+   }
+  },
+  "familyId": "ch6-ch6-five-layers",
+  "familyTitle": "نموذج الطبقات الخمس للبنية التحتية",
+  "familyIntro": [
+   "تشرح المجموعة بنية الأعمال الإلكترونية عبر مثال حجز إجازة موزعاً على خمس طبقات: التطبيقات، وبرمجيات النظام، والشبكة أو النقل، والتخزين، والمحتوى أو البيانات.",
+   "هدفها التمييز بين ما يستخدمه الموظف مباشرة وما يشغّله وينقله ويخزّنه، وبين كل ذلك والمعلومة نفسها."
+  ],
+  "familyOrder": 1,
+  "familySize": 5,
+  "familyIndex": 1
  },
  {
   "origin": "gen",
   "type": "mcq",
-  "question": "In the five-layer model, a web browser and operating system belong to:",
+  "family": "ch6-five-layers",
+  "question": "In the five-layer model of e-business infrastructure, which layer is described as the web browser and operating system the employee uses to access the application?",
   "options": [
-   "Level I: application",
-   "Level II: systems software",
-   "Level III: network/transport",
-   "Level IV: storage"
+   "Level I: Applications",
+   "Level II: Systems Software",
+   "Level III: Network / Transport",
+   "Level V: Content / Data"
   ],
   "answerIndex": 1,
-  "answer": "Level II: systems software",
-  "explanation": "✅ المستوى II برمجيات أنظمة. ❌ I التطبيق نفسه، وIII النقل، وIV التخزين على الخادم.",
-  "ar": {
-   "q": "في نموذج الطبقات الخمس، المتصفح ونظام التشغيل ينتميان إلى:",
-   "o": {
-    "Level I: application": "المستوى I: التطبيق",
-    "Level II: systems software": "المستوى II: برمجيات الأنظمة",
-    "Level III: network/transport": "المستوى III: الشبكة/النقل",
-    "Level IV: storage": "المستوى IV: التخزين"
-   }
-  },
+  "explanation": "✅ Level II: Systems Software: متصفح الويب ونظام التشغيل اللذان يستعملهما الموظف للوصول إلى التطبيق. ❌ أما الباقي فغلط: Level I: Applications: برنامج محدد كتطبيق موارد بشرية لحجز إجازة يدخل فيه الموظف الطلب فيُرسل للمدير وقسم الموارد البشرية للموافقة؛ Level III: Network / Transport: طبقة الشبكة أو النقل التي تطلب برمجيات الأنظمة عبرها نقل معلومات طلب الإجازة؛ Level V: Content / Data: صفحات الويب والمحتوى الذي يشاهده الموظف وبيانات طلب إجازته نفسها. الكلمة المفتاح هون: «متصفح الويب ونظام التشغيل اللذان يستعملهما الموظف للوصول إلى التطبيق».",
   "ref": {
    "url": "chapters/chapter-6-lesson.html#infrastructure",
    "page": 121,
    "label": "نموذج الطبقات الخمس"
-  }
+  },
+  "ar": {
+   "q": "في نموذج الطبقات الخمس للبنية التحتية للأعمال الإلكترونية، أي طبقة توصف بأنها متصفح الويب ونظام التشغيل اللذان يستعملهما الموظف للوصول إلى التطبيق؟",
+   "o": {
+    "Level I: Applications": "المستوى الأول: التطبيقات",
+    "Level II: Systems Software": "المستوى الثاني: برمجيات الأنظمة",
+    "Level III: Network / Transport": "المستوى الثالث: الشبكة / النقل",
+    "Level V: Content / Data": "المستوى الخامس: المحتوى / البيانات"
+   }
+  },
+  "familyId": "ch6-ch6-five-layers",
+  "familyTitle": "نموذج الطبقات الخمس للبنية التحتية",
+  "familyIntro": [
+   "تشرح المجموعة بنية الأعمال الإلكترونية عبر مثال حجز إجازة موزعاً على خمس طبقات: التطبيقات، وبرمجيات النظام، والشبكة أو النقل، والتخزين، والمحتوى أو البيانات.",
+   "هدفها التمييز بين ما يستخدمه الموظف مباشرة وما يشغّله وينقله ويخزّنه، وبين كل ذلك والمعلومة نفسها."
+  ],
+  "familyOrder": 1,
+  "familySize": 5,
+  "familyIndex": 2
  },
  {
   "origin": "gen",
   "type": "mcq",
-  "question": "In the five-layer model, information stored in RAM or long-term storage on a web server is:",
+  "family": "ch6-five-layers",
+  "question": "In the five-layer model of e-business infrastructure, which layer is described as the network or transport layer across which the systems software requests transfer of the holiday request information?",
   "options": [
-   "Level II",
-   "Level III",
-   "Level IV",
-   "Level V"
+   "Level II: Systems Software",
+   "Level IV: Storage",
+   "Level III: Network / Transport",
+   "Level V: Content / Data"
   ],
   "answerIndex": 2,
-  "answer": "Level IV",
-  "explanation": "✅ المستوى IV التخزين. ❌ II المتصفح ونظام التشغيل، وIII الشبكة، وV المحتوى والبيانات.",
-  "ar": {
-   "q": "في نموذج الطبقات الخمس، المعلومات المخزنة في الذاكرة أو تخزين طويل الأمد على خادم ويب هي:",
-   "o": {
-    "Level II": "المستوى II",
-    "Level III": "المستوى III",
-    "Level IV": "المستوى IV",
-    "Level V": "المستوى V"
-   }
-  },
+  "explanation": "✅ Level III: Network / Transport: طبقة الشبكة أو النقل التي تطلب برمجيات الأنظمة عبرها نقل معلومات طلب الإجازة. ❌ أما الباقي فغلط: Level II: Systems Software: متصفح الويب ونظام التشغيل اللذان يستعملهما الموظف للوصول إلى التطبيق؛ Level IV: Storage: ذاكرة الحاسوب RAM أو التخزين المغناطيسي طويل الأجل على خادم ويب حيث تُخزن المعلومات؛ Level V: Content / Data: صفحات الويب والمحتوى الذي يشاهده الموظف وبيانات طلب إجازته نفسها. الكلمة المفتاح هون: «طبقة الشبكة أو النقل التي تطلب برمجيات الأنظمة عبرها نقل معلومات طلب الإجازة».",
   "ref": {
    "url": "chapters/chapter-6-lesson.html#infrastructure",
    "page": 121,
    "label": "نموذج الطبقات الخمس"
-  }
+  },
+  "ar": {
+   "q": "في نموذج الطبقات الخمس للبنية التحتية للأعمال الإلكترونية، أي طبقة توصف بأنها طبقة الشبكة أو النقل التي تطلب برمجيات الأنظمة عبرها نقل معلومات طلب الإجازة؟",
+   "o": {
+    "Level II: Systems Software": "المستوى الثاني: برمجيات الأنظمة",
+    "Level IV: Storage": "المستوى الرابع: التخزين",
+    "Level III: Network / Transport": "المستوى الثالث: الشبكة / النقل",
+    "Level V: Content / Data": "المستوى الخامس: المحتوى / البيانات"
+   }
+  },
+  "familyId": "ch6-ch6-five-layers",
+  "familyTitle": "نموذج الطبقات الخمس للبنية التحتية",
+  "familyIntro": [
+   "تشرح المجموعة بنية الأعمال الإلكترونية عبر مثال حجز إجازة موزعاً على خمس طبقات: التطبيقات، وبرمجيات النظام، والشبكة أو النقل، والتخزين، والمحتوى أو البيانات.",
+   "هدفها التمييز بين ما يستخدمه الموظف مباشرة وما يشغّله وينقله ويخزّنه، وبين كل ذلك والمعلومة نفسها."
+  ],
+  "familyOrder": 1,
+  "familySize": 5,
+  "familyIndex": 3
+ },
+ {
+  "origin": "gen",
+  "type": "mcq",
+  "family": "ch6-five-layers",
+  "question": "In the five-layer model of e-business infrastructure, which layer is described as computer memory (RAM) or long-term magnetic storage on a web server where the information is stored?",
+  "options": [
+   "Level I: Applications",
+   "Level III: Network / Transport",
+   "Level V: Content / Data",
+   "Level IV: Storage"
+  ],
+  "answerIndex": 3,
+  "explanation": "✅ Level IV: Storage: ذاكرة الحاسوب RAM أو التخزين المغناطيسي طويل الأجل على خادم ويب حيث تُخزن المعلومات. ❌ أما الباقي فغلط: Level I: Applications: برنامج محدد كتطبيق موارد بشرية لحجز إجازة يدخل فيه الموظف الطلب فيُرسل للمدير وقسم الموارد البشرية للموافقة؛ Level III: Network / Transport: طبقة الشبكة أو النقل التي تطلب برمجيات الأنظمة عبرها نقل معلومات طلب الإجازة؛ Level V: Content / Data: صفحات الويب والمحتوى الذي يشاهده الموظف وبيانات طلب إجازته نفسها. الكلمة المفتاح هون: «ذاكرة الحاسوب (RAM) أو التخزين المغناطيسي طويل الأجل على خادم ويب حيث تُخزن المعلومات».",
+  "ref": {
+   "url": "chapters/chapter-6-lesson.html#infrastructure",
+   "page": 121,
+   "label": "نموذج الطبقات الخمس"
+  },
+  "ar": {
+   "q": "في نموذج الطبقات الخمس للبنية التحتية للأعمال الإلكترونية، أي طبقة توصف بأنها ذاكرة الحاسوب (RAM) أو التخزين المغناطيسي طويل الأجل على خادم ويب حيث تُخزن المعلومات؟",
+   "o": {
+    "Level I: Applications": "المستوى الأول: التطبيقات",
+    "Level III: Network / Transport": "المستوى الثالث: الشبكة / النقل",
+    "Level V: Content / Data": "المستوى الخامس: المحتوى / البيانات",
+    "Level IV: Storage": "المستوى الرابع: التخزين"
+   }
+  },
+  "familyId": "ch6-ch6-five-layers",
+  "familyTitle": "نموذج الطبقات الخمس للبنية التحتية",
+  "familyIntro": [
+   "تشرح المجموعة بنية الأعمال الإلكترونية عبر مثال حجز إجازة موزعاً على خمس طبقات: التطبيقات، وبرمجيات النظام، والشبكة أو النقل، والتخزين، والمحتوى أو البيانات.",
+   "هدفها التمييز بين ما يستخدمه الموظف مباشرة وما يشغّله وينقله ويخزّنه، وبين كل ذلك والمعلومة نفسها."
+  ],
+  "familyOrder": 1,
+  "familySize": 5,
+  "familyIndex": 4
+ },
+ {
+  "origin": "gen",
+  "type": "mcq",
+  "family": "ch6-five-layers",
+  "question": "In the five-layer model of e-business infrastructure, which layer is described as the web pages and content viewed by the employee and the data about their holiday request itself?",
+  "options": [
+   "Level V: Content / Data",
+   "Level I: Applications",
+   "Level II: Systems Software",
+   "Level IV: Storage"
+  ],
+  "answerIndex": 0,
+  "explanation": "✅ Level V: Content / Data: صفحات الويب والمحتوى الذي يشاهده الموظف وبيانات طلب إجازته نفسها. ❌ أما الباقي فغلط: Level I: Applications: برنامج محدد كتطبيق موارد بشرية لحجز إجازة يدخل فيه الموظف الطلب فيُرسل للمدير وقسم الموارد البشرية للموافقة؛ Level II: Systems Software: متصفح الويب ونظام التشغيل اللذان يستعملهما الموظف للوصول إلى التطبيق؛ Level IV: Storage: ذاكرة الحاسوب RAM أو التخزين المغناطيسي طويل الأجل على خادم ويب حيث تُخزن المعلومات. الكلمة المفتاح هون: «صفحات الويب والمحتوى الذي يشاهده الموظف وبيانات طلب إجازته نفسها».",
+  "ref": {
+   "url": "chapters/chapter-6-lesson.html#infrastructure",
+   "page": 121,
+   "label": "نموذج الطبقات الخمس"
+  },
+  "ar": {
+   "q": "في نموذج الطبقات الخمس للبنية التحتية للأعمال الإلكترونية، أي طبقة توصف بأنها صفحات الويب والمحتوى الذي يشاهده الموظف وبيانات طلب إجازته نفسها؟",
+   "o": {
+    "Level V: Content / Data": "المستوى الخامس: المحتوى / البيانات",
+    "Level I: Applications": "المستوى الأول: التطبيقات",
+    "Level II: Systems Software": "المستوى الثاني: برمجيات الأنظمة",
+    "Level IV: Storage": "المستوى الرابع: التخزين"
+   }
+  },
+  "familyId": "ch6-ch6-five-layers",
+  "familyTitle": "نموذج الطبقات الخمس للبنية التحتية",
+  "familyIntro": [
+   "تشرح المجموعة بنية الأعمال الإلكترونية عبر مثال حجز إجازة موزعاً على خمس طبقات: التطبيقات، وبرمجيات النظام، والشبكة أو النقل، والتخزين، والمحتوى أو البيانات.",
+   "هدفها التمييز بين ما يستخدمه الموظف مباشرة وما يشغّله وينقله ويخزّنه، وبين كل ذلك والمعلومة نفسها."
+  ],
+  "familyOrder": 1,
+  "familySize": 5,
+  "familyIndex": 5
  },
  {
   "origin": "gen",
   "type": "tf",
+  "family": "ch6-internet-web-web2",
   "question": "No single organization controls the Internet or how it functions, nor is it owned by anybody.",
-  "options": [
-   "True",
-   "False"
-  ],
-  "answerIndex": 0,
   "answer": true,
-  "explanation": "✅ صح حسب الكتاب. ❌ مو غلط لأنو الإنترنت شبكة شبكات بلا مالك أو متحكم واحد.",
-  "ar": {
-   "q": "لا توجد منظمة واحدة تتحكم بالإنترنت أو بكيفية عمله، ولا يملكه أحد.",
-   "o": {
-    "True": "صح",
-    "False": "خطأ"
-   }
-  },
+  "explanation": "✅ صح حرفياً من الكتاب. ❌ مو غلط لأنو الإنترنت شبكة شبكات بلا مالك ولا متحكم واحد، وهاد بيفرّقو عن الإنترانت الخاصة بشركة.",
   "ref": {
    "url": "chapters/chapter-6-lesson.html#internet-web",
    "page": 122,
    "label": "الإنترنت"
-  }
+  },
+  "ar": {
+   "q": "لا توجد منظمة واحدة تتحكم بالإنترنت أو بكيفية عمله، ولا يملكه أحد."
+  },
+  "familyId": "ch6-ch6-internet-web-web2",
+  "familyTitle": "الإنترنت والويب وWeb 2.0",
+  "familyIntro": [
+   "تفرّق المجموعة بين الإنترنت كشبكة لا يملكها ولا يتحكم بها أحد، والويب كخدمة صفحات وروابط تُتصفح بالمتصفح، وWeb 2.0 كجيل تفاعلي بمحتوى يصنعه المستخدمون.",
+   "هدفها التمييز بين البنية التحتية والخدمة التي تعمل فوقها والجيل التعاوني من تلك الخدمة."
+  ],
+  "familyOrder": 2,
+  "familySize": 3,
+  "familyIndex": 1
  },
  {
   "origin": "gen",
   "type": "mcq",
-  "question": "The word Internet is derived from:",
+  "family": "ch6-internet-web-web2",
+  "question": "Which concept is described as one of the Internet’s most popular services, providing access to billions of Web pages created in HTML containing hyperlinks, navigated using browser software?",
   "options": [
-   "International television",
-   "Internetwork, connecting two or more computer networks",
-   "Internal newspaper",
-   "Interactive telephone"
+   "The Internet",
+   "The Web",
+   "Web 2.0",
+   "Intranet"
   ],
   "answerIndex": 1,
-  "answer": "Internetwork, connecting two or more computer networks",
-  "explanation": "✅ من internetwork: ربط شبكتين أو أكتر. ❌ مو تلفزيون دولي ولا صحيفة داخلية ولا هاتف تفاعلي.",
-  "ar": {
-   "q": "كلمة Internet مشتقة من:",
-   "o": {
-    "International television": "تلفزيون دولي",
-    "Internetwork, connecting two or more computer networks": "Internetwork، ربط شبكتي كمبيوتر أو أكثر",
-    "Internal newspaper": "صحيفة داخلية",
-    "Interactive telephone": "هاتف تفاعلي"
-   }
-  },
+  "explanation": "✅ The Web: إحدى أشهر خدمات الإنترنت، تتيح الوصول إلى مليارات صفحات الويب المكتوبة بـHTML وفيها روابط تشعبية، وتُتصفح ببرمجيات المتصفح. ❌ أما الباقي فغلط: The Internet: شبكة مترابطة من آلاف الشبكات وملايين الحواسيب تربط الشركات والمؤسسات التعليمية والجهات الحكومية والأفراد، ولا تملكها أو تتحكم بها منظمة واحدة؛ Web 2.0: جيل ثانٍ من أدوات وخدمات الإنترنت: محتوى من إنتاج المستخدمين وتعاون ومشاركة بيانات تفاعلياً، ويُعد منصة لتشغيل وسائل التواصل الاجتماعي؛ Intranet: شبكة خاصة داخل شركة واحدة تستعمل معايير الإنترنت ليصل الموظفون إلى المعلومات ويشاركوها. الكلمة المفتاح هون: «إحدى أشهر خدمات الإنترنت، تتيح الوصول إلى مليارات صفحات الويب المنشأة بـHTML والمحتوية على روابط تشعبية، وتُتصفح باستخدام برمجيات المتصفح».",
   "ref": {
    "url": "chapters/chapter-6-lesson.html#internet-web",
    "page": 122,
-   "label": "أصل كلمة Internet"
-  }
- },
- {
-  "origin": "gen",
-  "type": "mcq",
-  "question": "Web pages are documents created in:",
-  "options": [
-   "SMTP",
-   "HTML",
-   "FTP",
-   "XML only"
-  ],
-  "answerIndex": 1,
-  "answer": "HTML",
-  "explanation": "✅ HTML لغة صفحات الويب. ❌ SMTP للإيميل، وFTP لنقل الملفات، وXML لبيانات منظمة.",
+   "label": "الويب"
+  },
   "ar": {
-   "q": "صفحات الويب مستندات تُنشأ بـ:",
+   "q": "أي مفهوم يوصف بأنه إحدى أشهر خدمات الإنترنت، تتيح الوصول إلى مليارات صفحات الويب المنشأة بـHTML والمحتوية على روابط تشعبية، وتُتصفح باستخدام برمجيات المتصفح؟",
    "o": {
-    "SMTP": "SMTP",
-    "HTML": "HTML",
-    "FTP": "FTP",
-    "XML only": "XML فقط"
+    "The Internet": "الإنترنت",
+    "The Web": "الويب",
+    "Web 2.0": "الويب 2.0",
+    "Intranet": "الإنترانت"
    }
   },
-  "ref": {
-   "url": "chapters/chapter-6-lesson.html#internet-web",
-   "page": 122,
-   "label": "صفحات الويب وHTML"
-  }
+  "familyId": "ch6-ch6-internet-web-web2",
+  "familyTitle": "الإنترنت والويب وWeb 2.0",
+  "familyIntro": [
+   "تفرّق المجموعة بين الإنترنت كشبكة لا يملكها ولا يتحكم بها أحد، والويب كخدمة صفحات وروابط تُتصفح بالمتصفح، وWeb 2.0 كجيل تفاعلي بمحتوى يصنعه المستخدمون.",
+   "هدفها التمييز بين البنية التحتية والخدمة التي تعمل فوقها والجيل التعاوني من تلك الخدمة."
+  ],
+  "familyOrder": 2,
+  "familySize": 3,
+  "familyIndex": 2
  },
  {
   "origin": "gen",
   "type": "mcq",
-  "question": "Which is a disadvantage of the Web listed in the book?",
+  "family": "ch6-internet-web-web2",
+  "question": "Which concept is described as a second generation of Internet-based tools and services with user-generated content, online collaboration, and interactive data sharing, considered a platform for running social media?",
   "options": [
-   "Business access 24×7",
-   "Faster communication",
-   "Theft of personal information and virus threats",
-   "Files to download"
+   "The Internet",
+   "The Web",
+   "Web 2.0",
+   "Intranet"
   ],
   "answerIndex": 2,
-  "answer": "Theft of personal information and virus threats",
-  "explanation": "✅ سرقة معلومات وفيروسات عيوب. ❌ الشغل 24×7 وسرعة الاتصال وتنزيل الملفات مزايا.",
-  "ar": {
-   "q": "أي مما يلي عيب للويب مذكور في الكتاب؟",
-   "o": {
-    "Business access 24×7": "وصول أعمال 24×7",
-    "Faster communication": "اتصال أسرع",
-    "Theft of personal information and virus threats": "سرقة معلومات شخصية وتهديدات فيروسات",
-    "Files to download": "ملفات للتنزيل"
-   }
-  },
-  "ref": {
-   "url": "chapters/chapter-6-lesson.html#internet-web",
-   "page": 124,
-   "label": "عيوب الويب"
-  }
- },
- {
-  "origin": "gen",
-  "type": "tf",
-  "question": "Web 2.0 is considered a platform for running social media.",
-  "options": [
-   "True",
-   "False"
-  ],
-  "answerIndex": 0,
-  "answer": true,
-  "explanation": "✅ صح حسب الكتاب. ❌ مو غلط لأنو محتوى المستخدمين والتعاون أساس السوشيال ميديا.",
-  "ar": {
-   "q": "يُعتبر الويب 2.0 منصة لتشغيل وسائل التواصل الاجتماعي.",
-   "o": {
-    "True": "صح",
-    "False": "خطأ"
-   }
-  },
+  "explanation": "✅ Web 2.0: جيل ثانٍ من أدوات وخدمات الإنترنت: محتوى من إنتاج المستخدمين وتعاون ومشاركة بيانات تفاعلياً، ويُعد منصة لتشغيل وسائل التواصل الاجتماعي. ❌ أما الباقي فغلط: The Internet: شبكة مترابطة من آلاف الشبكات وملايين الحواسيب تربط الشركات والمؤسسات التعليمية والجهات الحكومية والأفراد، ولا تملكها أو تتحكم بها منظمة واحدة؛ The Web: إحدى أشهر خدمات الإنترنت، تتيح الوصول إلى مليارات صفحات الويب المكتوبة بـHTML وفيها روابط تشعبية، وتُتصفح ببرمجيات المتصفح؛ Intranet: شبكة خاصة داخل شركة واحدة تستعمل معايير الإنترنت ليصل الموظفون إلى المعلومات ويشاركوها. الكلمة المفتاح هون: «جيل ثانٍ من الأدوات والخدمات القائمة على الإنترنت فيه محتوى من إنتاج المستخدمين وتعاون على الإنترنت ومشاركة بيانات تفاعلياً، ويُعد منصة لتشغيل وسائل التواصل الاجتماعي».",
   "ref": {
    "url": "chapters/chapter-6-lesson.html#web2-tools",
    "page": 122,
    "label": "Web 2.0"
-  }
+  },
+  "ar": {
+   "q": "أي مفهوم يوصف بأنه جيل ثانٍ من الأدوات والخدمات القائمة على الإنترنت فيه محتوى من إنتاج المستخدمين وتعاون على الإنترنت ومشاركة بيانات تفاعلياً، ويُعد منصة لتشغيل وسائل التواصل الاجتماعي؟",
+   "o": {
+    "The Internet": "الإنترنت",
+    "The Web": "الويب",
+    "Web 2.0": "الويب 2.0",
+    "Intranet": "الإنترانت"
+   }
+  },
+  "familyId": "ch6-ch6-internet-web-web2",
+  "familyTitle": "الإنترنت والويب وWeb 2.0",
+  "familyIntro": [
+   "تفرّق المجموعة بين الإنترنت كشبكة لا يملكها ولا يتحكم بها أحد، والويب كخدمة صفحات وروابط تُتصفح بالمتصفح، وWeb 2.0 كجيل تفاعلي بمحتوى يصنعه المستخدمون.",
+   "هدفها التمييز بين البنية التحتية والخدمة التي تعمل فوقها والجيل التعاوني من تلك الخدمة."
+  ],
+  "familyOrder": 2,
+  "familySize": 3,
+  "familyIndex": 3
  },
  {
   "origin": "gen",
   "type": "mcq",
-  "question": "The more users contribute and the more valuable a Web 2.0 site becomes refers to tapping into:",
+  "family": "ch6-internet-tools",
+  "question": "Which Internet tool is described as an electronic message sent from one computer to another, possibly with attachments, in inbound form from outside the organization and outbound form from the company?",
   "options": [
-   "Collective intelligence of users",
-   "Static pages",
-   "Domain names",
-   "Plug-ins"
+   "Search Engine",
+   "Newsgroups",
+   "Internet Relay Chat (IRC)",
+   "E-mail"
   ],
-  "answerIndex": 0,
-  "answer": "Collective intelligence of users",
-  "explanation": "✅ الذكاء الجماعي للمستخدمين. ❌ الصفحات الثابتة والدومين والإضافات مو هالمفهوم.",
-  "ar": {
-   "q": "كلما ساهم مستخدمون أكثر وأصبح موقع الويب 2.0 أكثر قيمة يشير إلى الاستفادة من:",
-   "o": {
-    "Collective intelligence of users": "الذكاء الجماعي للمستخدمين",
-    "Static pages": "صفحات ثابتة",
-    "Domain names": "أسماء نطاقات",
-    "Plug-ins": "إضافات برمجية"
-   }
-  },
-  "ref": {
-   "url": "chapters/chapter-6-lesson.html#web2-tools",
-   "page": 122,
-   "label": "الذكاء الجماعي"
-  }
- },
- {
-  "origin": "gen",
-  "type": "mcq",
-  "question": "E-mail received from outside the organization, such as customer and supplier enquiries, is:",
-  "options": [
-   "Outbound e-mail",
-   "Inbound e-mail",
-   "Newsgroup mail",
-   "IRC mail"
-  ],
-  "answerIndex": 1,
-  "answer": "Inbound e-mail",
-  "explanation": "✅ وارد Inbound. ❌ الصادر Outbound من الشركة لبرّا، والباقي أدوات نقاش ودردشة.",
-  "ar": {
-   "q": "البريد الوارد من خارج المنظمة، كاستفسارات الزبائن والموردين، هو:",
-   "o": {
-    "Outbound e-mail": "بريد صادر",
-    "Inbound e-mail": "بريد وارد",
-    "Newsgroup mail": "بريد مجموعات نقاش",
-    "IRC mail": "بريد IRC"
-   }
-  },
+  "answerIndex": 3,
+  "explanation": "✅ E-mail: رسالة إلكترونية تُرسل من حاسوب لآخر، ويمكن أن تحمل مرفقات كصور أو مستندات، وله نوعان: وارد من خارج المنظمة وصادر منها. ❌ أما الباقي فغلط: Search Engine: موقع يساعد على بحث الإنترنت عن مواقع أخرى بكلمات مفتاحية، مستخدماً قواعد بيانات وعناكب أو روبوتات تفهرس صفحات الويب؛ Newsgroups: مجموعات نقاش على الإنترنت مصنفة حسب الموضوع ولا تتعلق بالضرورة بالصحافة أو الأخبار، ينشر فيها المشاركون رسائل ليقرأها الآخرون ويردوا عليها؛ Internet Relay Chat (IRC): خوادم تتجمع في شبكة لتشارك قنوات اتصال، كالاتصال بشخص أو مجموعة على تردد راديوي واحد. الكلمة المفتاح هون: «رسالة إلكترونية تُرسل من حاسوب إلى آخر، وقد تحمل مرفقات، وتكون واردة من خارج المنظمة أو صادرة من الشركة».",
   "ref": {
    "url": "chapters/chapter-6-lesson.html#web2-tools",
    "page": 124,
-   "label": "Inbound E-mail"
-  }
+   "label": "E-mail"
+  },
+  "ar": {
+   "q": "أي أداة إنترنت توصف بأنها رسالة إلكترونية تُرسل من حاسوب إلى آخر، وقد تحمل مرفقات، وتكون واردة من خارج المنظمة أو صادرة من الشركة؟",
+   "o": {
+    "Search Engine": "محرك البحث",
+    "Newsgroups": "مجموعات الأخبار",
+    "Internet Relay Chat (IRC)": "الدردشة عبر الإنترنت (IRC)",
+    "E-mail": "البريد الإلكتروني"
+   }
+  },
+  "familyId": "ch6-ch6-internet-tools",
+  "familyTitle": "أدوات الإنترنت الأساسية",
+  "familyIntro": [
+   "تستعرض المجموعة أدوات إنترنت أساسية: البريد الإلكتروني، ومحركات البحث، ومجموعات الأخبار المصنفة بالموضوع، والمحادثة عبر IRC بقنواتها.",
+   "هدفها التمييز بين إرسال رسالة والبحث عن معلومة والنقاش الموضوعي والمحادثة الفورية على قناة مشتركة."
+  ],
+  "familyOrder": 3,
+  "familySize": 4,
+  "familyIndex": 1
  },
  {
   "origin": "gen",
-  "type": "mcq",
-  "question": "Search engines catalogue web pages using:",
-  "options": [
-   "Spiders or robots",
-   "Hyperlinks only",
-   "Plug-ins",
-   "Domain extensions"
-  ],
-  "answerIndex": 0,
-  "answer": "Spiders or robots",
-  "explanation": "✅ عناكب/روبوتات بتفتش وبتفهرس. ❌ الروابط للتنقل، والإضافات للمتصفح، والامتدادات لنوع الدومين.",
-  "ar": {
-   "q": "محركات البحث تفهرس صفحات الويب باستخدام:",
-   "o": {
-    "Spiders or robots": "عناكب أو روبوتات",
-    "Hyperlinks only": "روابط تشعبية فقط",
-    "Plug-ins": "إضافات",
-    "Domain extensions": "امتدادات نطاقات"
-   }
-  },
+  "type": "tf",
+  "family": "ch6-internet-tools",
+  "question": "The term \"search engine\" means an electronic message sent from one computer to another.",
+  "answer": false,
+  "explanation": "✅ غلط: هاد تعريف البريد الإلكتروني بالكتاب. ❌ محرك البحث موقع بيساعدك تبحث بكلمات مفتاحية عن مواقع تانية بعناكب أو روبوتات تفهرس الصفحات، فتبديل الاسم غيّر الجواب.",
   "ref": {
    "url": "chapters/chapter-6-lesson.html#web2-tools",
    "page": 124,
-   "label": "Search Engine"
-  }
+   "label": "Search Engine مقابل E-mail"
+  },
+  "ar": {
+   "q": "مصطلح «محرك البحث» يعني رسالة إلكترونية تُرسل من حاسوب إلى آخر."
+  },
+  "familyId": "ch6-ch6-internet-tools",
+  "familyTitle": "أدوات الإنترنت الأساسية",
+  "familyIntro": [
+   "تستعرض المجموعة أدوات إنترنت أساسية: البريد الإلكتروني، ومحركات البحث، ومجموعات الأخبار المصنفة بالموضوع، والمحادثة عبر IRC بقنواتها.",
+   "هدفها التمييز بين إرسال رسالة والبحث عن معلومة والنقاش الموضوعي والمحادثة الفورية على قناة مشتركة."
+  ],
+  "familyOrder": 3,
+  "familySize": 4,
+  "familyIndex": 2
  },
  {
   "origin": "gen",
   "type": "mcq",
-  "question": "Video conferencing is valued in the book mainly because it:",
+  "family": "ch6-internet-tools",
+  "question": "Which Internet tool is described as discussion groups on the Internet classified by subject matter, not necessarily dealing with journalism or news, where participants post messages for others to read and respond to?",
   "options": [
-   "Replaces all meetings completely",
-   "Can save companies large travel costs",
-   "Works without Internet",
-   "Is a search engine"
+   "Newsgroups",
+   "E-mail",
+   "Search Engine",
+   "Internet Relay Chat (IRC)"
   ],
-  "answerIndex": 1,
-  "answer": "Can save companies large travel costs",
-  "explanation": "✅ بيوفّر كلف سفر كبيرة. ❌ الكتاب بيقول ما بيستبدل اللقاء الشخصي كلياً، وبيحتاج اتصال، ومو محرك بحث.",
+  "answerIndex": 0,
+  "explanation": "✅ Newsgroups: مجموعات نقاش على الإنترنت مصنفة حسب الموضوع ولا تتعلق بالضرورة بالصحافة أو الأخبار، ينشر فيها المشاركون رسائل ليقرأها الآخرون ويردوا عليها. ❌ أما الباقي فغلط: E-mail: رسالة إلكترونية تُرسل من حاسوب لآخر، ويمكن أن تحمل مرفقات كصور أو مستندات، وله نوعان: وارد من خارج المنظمة وصادر منها؛ Search Engine: موقع يساعد على بحث الإنترنت عن مواقع أخرى بكلمات مفتاحية، مستخدماً قواعد بيانات وعناكب أو روبوتات تفهرس صفحات الويب؛ Internet Relay Chat (IRC): خوادم تتجمع في شبكة لتشارك قنوات اتصال، كالاتصال بشخص أو مجموعة على تردد راديوي واحد. الكلمة المفتاح هون: «مجموعات نقاش على الإنترنت مصنفة حسب الموضوع، لا تتعلق بالضرورة بالصحافة أو الأخبار، ينشر فيها المشاركون رسائل ليقرأها الآخرون ويردوا عليها».",
+  "ref": {
+   "url": "chapters/chapter-6-lesson.html#web2-tools",
+   "page": 124,
+   "label": "Newsgroups"
+  },
   "ar": {
-   "q": "مؤتمرات الفيديو قيّمة في الكتاب أساساً لأنها:",
+   "q": "أي أداة إنترنت توصف بأنها مجموعات نقاش على الإنترنت مصنفة حسب الموضوع، لا تتعلق بالضرورة بالصحافة أو الأخبار، ينشر فيها المشاركون رسائل ليقرأها الآخرون ويردوا عليها؟",
    "o": {
-    "Replaces all meetings completely": "تستبدل كل الاجتماعات كلياً",
-    "Can save companies large travel costs": "يمكن أن توفر على الشركات كلف سفر كبيرة",
-    "Works without Internet": "تعمل بلا إنترنت",
-    "Is a search engine": "محرك بحث"
+    "Newsgroups": "مجموعات الأخبار",
+    "E-mail": "البريد الإلكتروني",
+    "Search Engine": "محرك البحث",
+    "Internet Relay Chat (IRC)": "الدردشة عبر الإنترنت (IRC)"
    }
   },
+  "familyId": "ch6-ch6-internet-tools",
+  "familyTitle": "أدوات الإنترنت الأساسية",
+  "familyIntro": [
+   "تستعرض المجموعة أدوات إنترنت أساسية: البريد الإلكتروني، ومحركات البحث، ومجموعات الأخبار المصنفة بالموضوع، والمحادثة عبر IRC بقنواتها.",
+   "هدفها التمييز بين إرسال رسالة والبحث عن معلومة والنقاش الموضوعي والمحادثة الفورية على قناة مشتركة."
+  ],
+  "familyOrder": 3,
+  "familySize": 4,
+  "familyIndex": 3
+ },
+ {
+  "origin": "gen",
+  "type": "mcq",
+  "family": "ch6-internet-tools",
+  "question": "Which Internet tool is described as servers banding together in a network to share channels of communication, like communicating with someone or a group on a single radio frequency?",
+  "options": [
+   "E-mail",
+   "Internet Relay Chat (IRC)",
+   "Search Engine",
+   "Newsgroups"
+  ],
+  "answerIndex": 1,
+  "explanation": "✅ Internet Relay Chat (IRC): خوادم تتجمع في شبكة لتشارك قنوات اتصال، كالاتصال بشخص أو مجموعة على تردد راديوي واحد. ❌ أما الباقي فغلط: E-mail: رسالة إلكترونية تُرسل من حاسوب لآخر، ويمكن أن تحمل مرفقات كصور أو مستندات، وله نوعان: وارد من خارج المنظمة وصادر منها؛ Search Engine: موقع يساعد على بحث الإنترنت عن مواقع أخرى بكلمات مفتاحية، مستخدماً قواعد بيانات وعناكب أو روبوتات تفهرس صفحات الويب؛ Newsgroups: مجموعات نقاش على الإنترنت مصنفة حسب الموضوع ولا تتعلق بالضرورة بالصحافة أو الأخبار، ينشر فيها المشاركون رسائل ليقرأها الآخرون ويردوا عليها. الكلمة المفتاح هون: «خوادم تتجمع في شبكة لتشارك قنوات اتصال، كالاتصال بشخص أو مجموعة على تردد راديوي واحد».",
   "ref": {
    "url": "chapters/chapter-6-lesson.html#web2-tools",
    "page": 125,
-   "label": "Video Conferencing"
-  }
+   "label": "IRC"
+  },
+  "ar": {
+   "q": "أي أداة إنترنت توصف بأنها خوادم تتجمع في شبكة لتشارك قنوات اتصال، كالاتصال بشخص أو مجموعة على تردد راديوي واحد؟",
+   "o": {
+    "E-mail": "البريد الإلكتروني",
+    "Internet Relay Chat (IRC)": "الدردشة عبر الإنترنت (IRC)",
+    "Search Engine": "محرك البحث",
+    "Newsgroups": "مجموعات الأخبار"
+   }
+  },
+  "familyId": "ch6-ch6-internet-tools",
+  "familyTitle": "أدوات الإنترنت الأساسية",
+  "familyIntro": [
+   "تستعرض المجموعة أدوات إنترنت أساسية: البريد الإلكتروني، ومحركات البحث، ومجموعات الأخبار المصنفة بالموضوع، والمحادثة عبر IRC بقنواتها.",
+   "هدفها التمييز بين إرسال رسالة والبحث عن معلومة والنقاش الموضوعي والمحادثة الفورية على قناة مشتركة."
+  ],
+  "familyOrder": 3,
+  "familySize": 4,
+  "familyIndex": 4
  },
  {
   "origin": "gen",
   "type": "mcq",
-  "question": "A web site is:",
+  "family": "ch6-web-technologies",
+  "question": "Which web technology concept is described as a page on the web server that is invariant?",
   "options": [
-   "A single document",
-   "Several connected web pages",
-   "A browser",
-   "A protocol"
+   "Dynamic Web Page",
+   "Hyperlink",
+   "Static Web Page",
+   "Web Site"
   ],
-  "answerIndex": 1,
-  "answer": "Several connected web pages",
-  "explanation": "✅ مجموعة صفحات مترابطة. ❌ الصفحة وحدة وحدة، والمتصفح تطبيق عرض، والبروتوكول قواعد اتصال.",
+  "answerIndex": 2,
+  "explanation": "✅ Static Web Page: صفحة على خادم الويب لا تتغير (invariant). ❌ أما الباقي فغلط: Dynamic Web Page: صفحة تُنشأ في الوقت الحقيقي، غالباً بالرجوع إلى استعلام قاعدة بيانات، استجابة لطلب مستخدم؛ Hyperlink: عنصر يتيح للمستخدمين الانتقال بسهولة من مستند أو موقع إلى آخر؛ Web Site: مجموعة من عدة صفحات ويب مترابطة، وقد يحتوي صفحات ثابتة وديناميكية. الكلمة المفتاح هون: «صفحة على خادم الويب لا تتغير».",
+  "ref": {
+   "url": "chapters/chapter-6-lesson.html#web-technologies",
+   "page": 125,
+   "label": "Static Web Page"
+  },
   "ar": {
-   "q": "موقع الويب هو:",
+   "q": "أي مفهوم من تقنيات الويب يوصف بأنه صفحة على خادم الويب لا تتغير؟",
    "o": {
-    "A single document": "مستند واحد",
-    "Several connected web pages": "عدة صفحات ويب مترابطة",
-    "A browser": "متصفح",
-    "A protocol": "بروتوكول"
+    "Dynamic Web Page": "صفحة ويب ديناميكية",
+    "Hyperlink": "الرابط التشعبي",
+    "Static Web Page": "صفحة ويب ثابتة",
+    "Web Site": "موقع الويب"
    }
   },
+  "familyId": "ch6-ch6-web-technologies",
+  "familyTitle": "تقنيات الويب: صفحة ورابط وموقع",
+  "familyIntro": [
+   "تتناول المجموعة لبنات الويب: الصفحة الثابتة التي لا تتغير، والديناميكية التي تُنشأ استجابة لطلب المستخدم، والرابط الذي ينقل بين المستندات، والموقع كمجموعة صفحات مترابطة.",
+   "هدفها التمييز بين ثبات المحتوى وتوليده لحظة الطلب، وبين العنصر الرابط والكلّ الذي يضم الصفحات."
+  ],
+  "familyOrder": 4,
+  "familySize": 4,
+  "familyIndex": 1
+ },
+ {
+  "origin": "gen",
+  "type": "tf",
+  "family": "ch6-web-technologies",
+  "question": "A dynamic web page is a page on the web server that is invariant and never created in response to a user request.",
+  "answer": false,
+  "explanation": "✅ غلط: «لا تتغير» هي الصفحة الثابتة. ❌ الديناميكية تُنشأ بالوقت الحقيقي غالباً باستعلام قاعدة بيانات استجابة لطلب المستخدم، فتبديل الاسم غيّر الجواب.",
+  "ref": {
+   "url": "chapters/chapter-6-lesson.html#web-technologies",
+   "page": 125,
+   "label": "Dynamic مقابل Static"
+  },
+  "ar": {
+   "q": "صفحة الويب الديناميكية هي صفحة على خادم الويب لا تتغير ولا تُنشأ أبداً استجابة لطلب مستخدم."
+  },
+  "familyId": "ch6-ch6-web-technologies",
+  "familyTitle": "تقنيات الويب: صفحة ورابط وموقع",
+  "familyIntro": [
+   "تتناول المجموعة لبنات الويب: الصفحة الثابتة التي لا تتغير، والديناميكية التي تُنشأ استجابة لطلب المستخدم، والرابط الذي ينقل بين المستندات، والموقع كمجموعة صفحات مترابطة.",
+   "هدفها التمييز بين ثبات المحتوى وتوليده لحظة الطلب، وبين العنصر الرابط والكلّ الذي يضم الصفحات."
+  ],
+  "familyOrder": 4,
+  "familySize": 4,
+  "familyIndex": 2
+ },
+ {
+  "origin": "gen",
+  "type": "mcq",
+  "family": "ch6-web-technologies",
+  "question": "Which web technology concept is described as an element that allows users to move readily from one document or web site to another?",
+  "options": [
+   "Static Web Page",
+   "Dynamic Web Page",
+   "Web Site",
+   "Hyperlink"
+  ],
+  "answerIndex": 3,
+  "explanation": "✅ Hyperlink: عنصر يتيح للمستخدمين الانتقال بسهولة من مستند أو موقع إلى آخر. ❌ أما الباقي فغلط: Static Web Page: صفحة على خادم الويب لا تتغير (invariant)؛ Dynamic Web Page: صفحة تُنشأ في الوقت الحقيقي، غالباً بالرجوع إلى استعلام قاعدة بيانات، استجابة لطلب مستخدم؛ Web Site: مجموعة من عدة صفحات ويب مترابطة، وقد يحتوي صفحات ثابتة وديناميكية. الكلمة المفتاح هون: «عنصر يتيح للمستخدمين الانتقال بسهولة من مستند أو موقع ويب إلى آخر».",
+  "ref": {
+   "url": "chapters/chapter-6-lesson.html#web-technologies",
+   "page": 125,
+   "label": "Hyperlink"
+  },
+  "ar": {
+   "q": "أي مفهوم من تقنيات الويب يوصف بأنه عنصر يتيح للمستخدمين الانتقال بسهولة من مستند أو موقع ويب إلى آخر؟",
+   "o": {
+    "Static Web Page": "صفحة ويب ثابتة",
+    "Dynamic Web Page": "صفحة ويب ديناميكية",
+    "Web Site": "موقع الويب",
+    "Hyperlink": "الرابط التشعبي"
+   }
+  },
+  "familyId": "ch6-ch6-web-technologies",
+  "familyTitle": "تقنيات الويب: صفحة ورابط وموقع",
+  "familyIntro": [
+   "تتناول المجموعة لبنات الويب: الصفحة الثابتة التي لا تتغير، والديناميكية التي تُنشأ استجابة لطلب المستخدم، والرابط الذي ينقل بين المستندات، والموقع كمجموعة صفحات مترابطة.",
+   "هدفها التمييز بين ثبات المحتوى وتوليده لحظة الطلب، وبين العنصر الرابط والكلّ الذي يضم الصفحات."
+  ],
+  "familyOrder": 4,
+  "familySize": 4,
+  "familyIndex": 3
+ },
+ {
+  "origin": "gen",
+  "type": "mcq",
+  "family": "ch6-web-technologies",
+  "question": "Which web technology concept is described as a compound of several connected web pages, which can contain both static and dynamic pages?",
+  "options": [
+   "Web Site",
+   "Static Web Page",
+   "Dynamic Web Page",
+   "Hyperlink"
+  ],
+  "answerIndex": 0,
+  "explanation": "✅ Web Site: مجموعة من عدة صفحات ويب مترابطة، وقد يحتوي صفحات ثابتة وديناميكية. ❌ أما الباقي فغلط: Static Web Page: صفحة على خادم الويب لا تتغير (invariant)؛ Dynamic Web Page: صفحة تُنشأ في الوقت الحقيقي، غالباً بالرجوع إلى استعلام قاعدة بيانات، استجابة لطلب مستخدم؛ Hyperlink: عنصر يتيح للمستخدمين الانتقال بسهولة من مستند أو موقع إلى آخر. الكلمة المفتاح هون: «مجموعة من عدة صفحات ويب مترابطة، يمكن أن تحتوي صفحات ثابتة وديناميكية معاً».",
   "ref": {
    "url": "chapters/chapter-6-lesson.html#web-technologies",
    "page": 125,
    "label": "Web Site"
-  }
+  },
+  "ar": {
+   "q": "أي مفهوم من تقنيات الويب يوصف بأنه مجموعة من عدة صفحات ويب مترابطة، يمكن أن تحتوي صفحات ثابتة وديناميكية معاً؟",
+   "o": {
+    "Web Site": "موقع الويب",
+    "Static Web Page": "صفحة ويب ثابتة",
+    "Dynamic Web Page": "صفحة ويب ديناميكية",
+    "Hyperlink": "الرابط التشعبي"
+   }
+  },
+  "familyId": "ch6-ch6-web-technologies",
+  "familyTitle": "تقنيات الويب: صفحة ورابط وموقع",
+  "familyIntro": [
+   "تتناول المجموعة لبنات الويب: الصفحة الثابتة التي لا تتغير، والديناميكية التي تُنشأ استجابة لطلب المستخدم، والرابط الذي ينقل بين المستندات، والموقع كمجموعة صفحات مترابطة.",
+   "هدفها التمييز بين ثبات المحتوى وتوليده لحظة الطلب، وبين العنصر الرابط والكلّ الذي يضم الصفحات."
+  ],
+  "familyOrder": 4,
+  "familySize": 4,
+  "familyIndex": 4
  },
  {
   "origin": "gen",
   "type": "mcq",
-  "question": "A page created in real time, often from a database query in response to a user request, is:",
+  "family": "ch6-addressing",
+  "question": "Which concept is described as a language defining heading levels, bold, italics, images, paragraph breaks, and hypertext links, and the placement of graphics in a web page?",
   "options": [
-   "Static",
-   "Dynamic",
-   "A plug-in",
-   "A domain"
+   "URL",
+   "HTML",
+   "Domain Name",
+   "Web Browser"
   ],
   "answerIndex": 1,
-  "answer": "Dynamic",
-  "explanation": "✅ ديناميكية بتنعمل لحظياً. ❌ الثابتة ما بتتغير، والإضافة برنامج مساعد، والدومين اسم خادم.",
-  "ar": {
-   "q": "صفحة تُنشأ في الوقت الحقيقي، غالباً من استعلام قاعدة بيانات استجابة لطلب مستخدم، هي:",
-   "o": {
-    "Static": "ثابتة",
-    "Dynamic": "ديناميكية",
-    "A plug-in": "إضافة برمجية",
-    "A domain": "نطاق"
-   }
-  },
-  "ref": {
-   "url": "chapters/chapter-6-lesson.html#web-technologies",
-   "page": 125,
-   "label": "Dynamic Page"
-  }
- },
- {
-  "origin": "gen",
-  "type": "tf",
-  "question": "A static web page is a page on the web server that is invariant.",
-  "options": [
-   "True",
-   "False"
-  ],
-  "answerIndex": 0,
-  "answer": true,
-  "explanation": "✅ صح: ثابتة ما بتتغير. ❌ مو غلط لأنو المتغيرة لحظياً هي الديناميكية.",
-  "ar": {
-   "q": "الصفحة الثابتة هي صفحة على خادم الويب لا تتغير.",
-   "o": {
-    "True": "صح",
-    "False": "خطأ"
-   }
-  },
-  "ref": {
-   "url": "chapters/chapter-6-lesson.html#web-technologies",
-   "page": 125,
-   "label": "Static Page"
-  }
- },
- {
-  "origin": "gen",
-  "type": "mcq",
-  "question": "Web browsers mainly:",
-  "options": [
-   "Retrieve HTML content from web servers and present it",
-   "Send e-mail by SMTP",
-   "Transfer files by FTP only",
-   "Assign domain names"
-  ],
-  "answerIndex": 0,
-  "answer": "Retrieve HTML content from web servers and present it",
-  "explanation": "✅ بيجيب HTML وبيعرضو. ❌ SMTP للإيميل، وFTP للملفات، والدومين اسم خادم.",
-  "ar": {
-   "q": "متصفحات الويب أساساً:",
-   "o": {
-    "Retrieve HTML content from web servers and present it": "تجلب محتوى HTML من خوادم الويب وتعرضه",
-    "Send e-mail by SMTP": "ترسل البريد عبر SMTP",
-    "Transfer files by FTP only": "تنقل الملفات عبر FTP فقط",
-    "Assign domain names": "تخصص أسماء نطاقات"
-   }
-  },
-  "ref": {
-   "url": "chapters/chapter-6-lesson.html#web-technologies",
-   "page": 126,
-   "label": "Web Browser"
-  }
- },
- {
-  "origin": "gen",
-  "type": "mcq",
-  "question": "HTML mainly defines:",
-  "options": [
-   "Headings, bold, italics, images, paragraph breaks and hypertext links",
-   "E-mail delivery",
-   "File transfer rules",
-   "Voice calls"
-  ],
-  "answerIndex": 0,
-  "answer": "Headings, bold, italics, images, paragraph breaks and hypertext links",
-  "explanation": "✅ تنسيق وبنية الصفحة وروابطها. ❌ الإيميل SMTP، ونقل الملفات FTP، والمكالمات VoIP.",
-  "ar": {
-   "q": "HTML يعرّف أساساً:",
-   "o": {
-    "Headings, bold, italics, images, paragraph breaks and hypertext links": "عناوين وعريض ومائل وصور وفواصل فقرات وروابط تشعبية",
-    "E-mail delivery": "تسليم البريد",
-    "File transfer rules": "قواعد نقل الملفات",
-    "Voice calls": "مكالمات صوتية"
-   }
-  },
+  "explanation": "✅ HTML: لغة تحدد جوانب صفحة الويب كمستويات العناوين والعريض والمائل والصور وفواصل الفقرات والروابط التشعبية وتنسيق النص ومواضع الرسوم. ❌ أما الباقي فغلط: URL: الاسم التقني لعنوان الويب الذي يشير إلى صفحة معينة على خادم ويب تستضيفه شركة أو منظمة؛ Domain Name: اسم خادم الويب، ويُختار عادة ليكون اسم الشركة نفسه، وامتداده يدل على نوعه؛ Web Browser: تطبيق يسترجع المحتوى بصيغة HTML من خوادم الويب ويتتبع أفعال المستخدم كالنقر على الأزرار أو الروابط وينفذها. الكلمة المفتاح هون: «لغة تحدد مستويات العناوين والعريض والمائل والصور وفواصل الفقرات والروابط التشعبية ومواضع الرسوم في صفحة الويب».",
   "ref": {
    "url": "chapters/chapter-6-lesson.html#web-technologies",
    "page": 126,
    "label": "HTML"
-  }
+  },
+  "ar": {
+   "q": "أي مفهوم يوصف بأنه لغة تحدد مستويات العناوين والعريض والمائل والصور وفواصل الفقرات والروابط التشعبية ومواضع الرسوم في صفحة الويب؟",
+   "o": {
+    "URL": "محدد موقع الموارد الموحد",
+    "HTML": "لغة ترميز النص التشعبي",
+    "Domain Name": "اسم النطاق",
+    "Web Browser": "متصفح الويب"
+   }
+  },
+  "familyId": "ch6-ch6-addressing",
+  "familyTitle": "HTML وعنوان URL واسم النطاق",
+  "familyIntro": [
+   "تجمع المجموعة ثلاثة عناصر متجاورة: HTML كلغة تنسيق وعناصر للصفحة، وURL كعنوان لصفحة محددة على خادم، واسم النطاق كاسم للخادم يدل امتداده على نوعه.",
+   "هدفها التمييز بين ما يبني الصفحة وما يحدد مكانها بالضبط وما يسمّي موقعها."
+  ],
+  "familyOrder": 5,
+  "familySize": 3,
+  "familyIndex": 1
  },
  {
   "origin": "gen",
   "type": "mcq",
-  "question": "The technical name for a web address is:",
+  "family": "ch6-addressing",
+  "question": "Which concept is described as the technical name for a web address referring to a particular page on a web server hosted by a company or organization?",
   "options": [
-   "Domain extension",
-   "Uniform resource locator (URL)",
-   "Hyperlink",
-   "Plug-in"
+   "HTML",
+   "Domain Name",
+   "URL",
+   "Web Browser"
   ],
-  "answerIndex": 1,
-  "answer": "Uniform resource locator (URL)",
-  "explanation": "✅ URL عنوان موحد. ❌ الامتداد جزء من الدومين، والرابط للتنقل، والإضافة برنامج مساعد.",
-  "ar": {
-   "q": "الاسم التقني لعنوان الويب هو:",
-   "o": {
-    "Domain extension": "امتداد نطاق",
-    "Uniform resource locator (URL)": "محدد موقع موحد (URL)",
-    "Hyperlink": "رابط تشعبي",
-    "Plug-in": "إضافة برمجية"
-   }
-  },
+  "answerIndex": 2,
+  "explanation": "✅ URL: الاسم التقني لعنوان الويب الذي يشير إلى صفحة معينة على خادم ويب تستضيفه شركة أو منظمة. ❌ أما الباقي فغلط: HTML: لغة تحدد جوانب صفحة الويب كمستويات العناوين والعريض والمائل والصور وفواصل الفقرات والروابط التشعبية وتنسيق النص ومواضع الرسوم؛ Domain Name: اسم خادم الويب، ويُختار عادة ليكون اسم الشركة نفسه، وامتداده يدل على نوعه؛ Web Browser: تطبيق يسترجع المحتوى بصيغة HTML من خوادم الويب ويتتبع أفعال المستخدم كالنقر على الأزرار أو الروابط وينفذها. الكلمة المفتاح هون: «الاسم التقني لعنوان الويب الذي يشير إلى صفحة معينة على خادم ويب تستضيفه شركة أو منظمة».",
   "ref": {
    "url": "chapters/chapter-6-lesson.html#web-technologies",
    "page": 126,
    "label": "URL"
-  }
+  },
+  "ar": {
+   "q": "أي مفهوم يوصف بأنه الاسم التقني لعنوان الويب الذي يشير إلى صفحة معينة على خادم ويب تستضيفه شركة أو منظمة؟",
+   "o": {
+    "HTML": "لغة ترميز النص التشعبي",
+    "Domain Name": "اسم النطاق",
+    "URL": "محدد موقع الموارد الموحد",
+    "Web Browser": "متصفح الويب"
+   }
+  },
+  "familyId": "ch6-ch6-addressing",
+  "familyTitle": "HTML وعنوان URL واسم النطاق",
+  "familyIntro": [
+   "تجمع المجموعة ثلاثة عناصر متجاورة: HTML كلغة تنسيق وعناصر للصفحة، وURL كعنوان لصفحة محددة على خادم، واسم النطاق كاسم للخادم يدل امتداده على نوعه.",
+   "هدفها التمييز بين ما يبني الصفحة وما يحدد مكانها بالضبط وما يسمّي موقعها."
+  ],
+  "familyOrder": 5,
+  "familySize": 3,
+  "familyIndex": 2
  },
  {
   "origin": "gen",
   "type": "mcq",
-  "question": "The domain extension .org indicates:",
+  "family": "ch6-addressing",
+  "question": "Which concept is described as the name of the web server, usually selected to be the same as the name of the company, whose extension indicates its type?",
   "options": [
-   "Commercial companies",
-   "Not-for-profit organizations",
-   "Mobile phone sites",
-   "Network providers"
+   "HTML",
+   "URL",
+   "Web Browser",
+   "Domain Name"
   ],
-  "answerIndex": 1,
-  "answer": "Not-for-profit organizations",
-  "explanation": "✅ .org لغير الربحية. ❌ .com تجارية، و.mobi موبايل، و.net مزوّد شبكة.",
+  "answerIndex": 3,
+  "explanation": "✅ Domain Name: اسم خادم الويب، ويُختار عادة ليكون اسم الشركة نفسه، وامتداده يدل على نوعه. ❌ أما الباقي فغلط: HTML: لغة تحدد جوانب صفحة الويب كمستويات العناوين والعريض والمائل والصور وفواصل الفقرات والروابط التشعبية وتنسيق النص ومواضع الرسوم؛ URL: الاسم التقني لعنوان الويب الذي يشير إلى صفحة معينة على خادم ويب تستضيفه شركة أو منظمة؛ Web Browser: تطبيق يسترجع المحتوى بصيغة HTML من خوادم الويب ويتتبع أفعال المستخدم كالنقر على الأزرار أو الروابط وينفذها. الكلمة المفتاح هون: «اسم خادم الويب، يُختار عادة ليكون اسم الشركة نفسه، ويدل امتداده على نوعه».",
+  "ref": {
+   "url": "chapters/chapter-6-lesson.html#web-technologies",
+   "page": 126,
+   "label": "Domain Name"
+  },
   "ar": {
-   "q": "امتداد النطاق .org يشير إلى:",
+   "q": "أي مفهوم يوصف بأنه اسم خادم الويب، يُختار عادة ليكون اسم الشركة نفسه، ويدل امتداده على نوعه؟",
    "o": {
-    "Commercial companies": "شركات تجارية",
-    "Not-for-profit organizations": "منظمات غير ربحية",
-    "Mobile phone sites": "مواقع هواتف محمولة",
-    "Network providers": "مزودو شبكات"
+    "HTML": "لغة ترميز النص التشعبي",
+    "URL": "محدد موقع الموارد الموحد",
+    "Web Browser": "متصفح الويب",
+    "Domain Name": "اسم النطاق"
    }
   },
+  "familyId": "ch6-ch6-addressing",
+  "familyTitle": "HTML وعنوان URL واسم النطاق",
+  "familyIntro": [
+   "تجمع المجموعة ثلاثة عناصر متجاورة: HTML كلغة تنسيق وعناصر للصفحة، وURL كعنوان لصفحة محددة على خادم، واسم النطاق كاسم للخادم يدل امتداده على نوعه.",
+   "هدفها التمييز بين ما يبني الصفحة وما يحدد مكانها بالضبط وما يسمّي موقعها."
+  ],
+  "familyOrder": 5,
+  "familySize": 3,
+  "familyIndex": 3
+ },
+ {
+  "origin": "gen",
+  "type": "mcq",
+  "family": "ch6-domain-extensions",
+  "question": "Which domain name extension is used for commercial companies?",
+  "options": [
+   ".com",
+   ".org",
+   ".mobi",
+   ".net"
+  ],
+  "answerIndex": 0,
+  "explanation": "✅ .com: امتداد الشركات التجارية. ❌ أما الباقي فغلط: .org: امتداد المنظمات غير الربحية؛ .mobi: امتداد المواقع المهيأة للهواتف المحمولة؛ .net: امتداد مزودي الشبكات. الكلمة المفتاح هون: «الشركات التجارية».",
   "ref": {
    "url": "chapters/chapter-6-lesson.html#web-technologies",
    "page": 126,
    "label": "Domain Extensions"
-  }
+  },
+  "ar": {
+   "q": "أي امتداد اسم نطاق يدل على الشركات التجارية؟",
+   "o": {
+    ".com": "‎.com",
+    ".org": "‎.org",
+    ".mobi": "‎.mobi",
+    ".net": "‎.net"
+   }
+  },
+  "familyId": "ch6-ch6-domain-extensions",
+  "familyTitle": "امتدادات أسماء النطاقات",
+  "familyIntro": [
+   "تربط المجموعة كل امتداد نطاق بنوع الجهة أو الاستخدام: ‎.com‎ للشركات التجارية، و‎.org‎ للمنظمات غير الربحية، و‎.mobi‎ للمواقع المهيأة للهواتف.",
+   "هدفها تثبيت هذه المقابلات حتى لا يختلط التجاري بغير الربحي أو بالمخصص للمحمول."
+  ],
+  "familyOrder": 6,
+  "familySize": 3,
+  "familyIndex": 1
  },
  {
   "origin": "gen",
   "type": "mcq",
-  "question": "Streaming media are used because they enable audio or video to:",
+  "family": "ch6-domain-extensions",
+  "question": "Which domain name extension is used for not-for-profit organizations?",
   "options": [
-   "Start playing within a few seconds without waiting for full download",
-   "Be sent by SMS",
-   "Replace HTML",
-   "Work only offline"
+   ".com",
+   ".org",
+   ".mobi",
+   ".net"
   ],
-  "answerIndex": 0,
-  "answer": "Start playing within a few seconds without waiting for full download",
-  "explanation": "✅ بيبلش التشغيل بثواني. ❌ مو SMS ولا بيستبدل HTML ولا أوفلاين فقط.",
+  "answerIndex": 1,
+  "explanation": "✅ .org: امتداد المنظمات غير الربحية. ❌ أما الباقي فغلط: .com: امتداد الشركات التجارية؛ .mobi: امتداد المواقع المهيأة للهواتف المحمولة؛ .net: امتداد مزودي الشبكات. الكلمة المفتاح هون: «المنظمات غير الربحية».",
+  "ref": {
+   "url": "chapters/chapter-6-lesson.html#web-technologies",
+   "page": 126,
+   "label": "Domain Extensions"
+  },
   "ar": {
-   "q": "تُستخدم وسائط البث لأنها تتيح للصوت أو الفيديو أن:",
+   "q": "أي امتداد اسم نطاق يدل على المنظمات غير الربحية؟",
    "o": {
-    "Start playing within a few seconds without waiting for full download": "يبدأ التشغيل خلال ثوانٍ دون انتظار التنزيل الكامل",
-    "Be sent by SMS": "يُرسل عبر SMS",
-    "Replace HTML": "يستبدل HTML",
-    "Work only offline": "يعمل دون اتصال فقط"
+    ".com": "‎.com",
+    ".org": "‎.org",
+    ".mobi": "‎.mobi",
+    ".net": "‎.net"
    }
   },
+  "familyId": "ch6-ch6-domain-extensions",
+  "familyTitle": "امتدادات أسماء النطاقات",
+  "familyIntro": [
+   "تربط المجموعة كل امتداد نطاق بنوع الجهة أو الاستخدام: ‎.com‎ للشركات التجارية، و‎.org‎ للمنظمات غير الربحية، و‎.mobi‎ للمواقع المهيأة للهواتف.",
+   "هدفها تثبيت هذه المقابلات حتى لا يختلط التجاري بغير الربحي أو بالمخصص للمحمول."
+  ],
+  "familyOrder": 6,
+  "familySize": 3,
+  "familyIndex": 2
+ },
+ {
+  "origin": "gen",
+  "type": "mcq",
+  "family": "ch6-domain-extensions",
+  "question": "Which domain name extension is used for sites configured for mobile phones?",
+  "options": [
+   ".com",
+   ".org",
+   ".mobi",
+   ".net"
+  ],
+  "answerIndex": 2,
+  "explanation": "✅ .mobi: امتداد المواقع المهيأة للهواتف المحمولة. ❌ أما الباقي فغلط: .com: امتداد الشركات التجارية؛ .org: امتداد المنظمات غير الربحية؛ .net: امتداد مزودي الشبكات. الكلمة المفتاح هون: «المواقع المهيأة للهواتف المحمولة».",
   "ref": {
    "url": "chapters/chapter-6-lesson.html#web-technologies",
    "page": 127,
-   "label": "Streaming"
-  }
+   "label": "Domain Extensions"
+  },
+  "ar": {
+   "q": "أي امتداد اسم نطاق يدل على المواقع المهيأة للهواتف المحمولة؟",
+   "o": {
+    ".com": "‎.com",
+    ".org": "‎.org",
+    ".mobi": "‎.mobi",
+    ".net": "‎.net"
+   }
+  },
+  "familyId": "ch6-ch6-domain-extensions",
+  "familyTitle": "امتدادات أسماء النطاقات",
+  "familyIntro": [
+   "تربط المجموعة كل امتداد نطاق بنوع الجهة أو الاستخدام: ‎.com‎ للشركات التجارية، و‎.org‎ للمنظمات غير الربحية، و‎.mobi‎ للمواقع المهيأة للهواتف.",
+   "هدفها تثبيت هذه المقابلات حتى لا يختلط التجاري بغير الربحي أو بالمخصص للمحمول."
+  ],
+  "familyOrder": 6,
+  "familySize": 3,
+  "familyIndex": 3
  },
  {
   "origin": "gen",
   "type": "mcq",
-  "question": "Plug-ins are:",
+  "family": "ch6-wireless",
+  "question": "Which wireless technology is described as a standard that transfers data and information to wireless devices, the first effective standard aimed at mobile devices using WML, a stripped-down version of HTML for small hand-held devices?",
   "options": [
-   "Helper applications working with the browser to provide extra features",
-   "Domain names",
-   "Search spiders",
-   "Voice portals"
+   "Bluetooth",
+   "Wi-Fi",
+   "WiMAX",
+   "WAP"
   ],
-  "answerIndex": 0,
-  "answer": "Helper applications working with the browser to provide extra features",
-  "explanation": "✅ برامج مساعدة للمتصفح، متل عارض PDF. ❌ الدومين اسم، والعناكب للبحث، والبوابات الصوتية خدمة صوت.",
-  "ar": {
-   "q": "الإضافات البرمجية هي:",
-   "o": {
-    "Helper applications working with the browser to provide extra features": "تطبيقات مساعدة تعمل مع المتصفح لتقديم مزايا إضافية",
-    "Domain names": "أسماء نطاقات",
-    "Search spiders": "عناكب بحث",
-    "Voice portals": "بوابات صوتية"
-   }
-  },
-  "ref": {
-   "url": "chapters/chapter-6-lesson.html#web-technologies",
-   "page": 127,
-   "label": "Plug-ins"
-  }
- },
- {
-  "origin": "gen",
-  "type": "mcq",
-  "question": "WAP uses a stripped-down version of HTML called:",
-  "options": [
-   "XML",
-   "WML (Wireless Markup Language)",
-   "SMTP",
-   "VoIP"
-  ],
-  "answerIndex": 1,
-  "answer": "WML (Wireless Markup Language)",
-  "explanation": "✅ WML لشاشات صغيرة. ❌ XML بيانات منظمة، وSMTP إيميل، وVoIP صوت.",
-  "ar": {
-   "q": "يستخدم WAP نسخة مختصرة من HTML تسمى:",
-   "o": {
-    "XML": "XML",
-    "WML (Wireless Markup Language)": "WML (لغة ترميز لاسلكية)",
-    "SMTP": "SMTP",
-    "VoIP": "VoIP"
-   }
-  },
+  "answerIndex": 3,
+  "explanation": "✅ WAP: معيار ينقل البيانات والمعلومات إلى الأجهزة اللاسلكية، وكان أول معيار فعّال مخصص للأجهزة المحمولة مستخدماً WML نسخة مختصرة من HTML. ❌ أما الباقي فغلط: Bluetooth: مواصفة اتصالات راديوية قصيرة المدى بين الأجهزة المحمولة تتصل ضمن النطاق دون كابلات، وفيها تشفير ومصادقة مدمجان؛ Wi-Fi: شبكة محلية عالية السرعة تتيح وصولاً لاسلكياً إلى الإنترنت، وسعتها الأساسية المرونة دون اتصال ثابت، وتوجد كنقاط ساخنة في المطارات والمطاعم والفنادق؛ WiMAX: خدمة نطاق عريض تدعم نقل بيانات حتى 10 ميغابت بالثانية، عشرين ضعف 512 كيلوبت بالثانية على الأسلاك النحاسية، ومداها أكبر من واي فاي. الكلمة المفتاح هون: «معيار ينقل البيانات والمعلومات إلى الأجهزة اللاسلكية، وهو أول معيار فعّال موجه للأجهزة المحمولة مستخدماً WML وهي نسخة مختصرة من HTML للأجهزة اليدوية الصغيرة».",
   "ref": {
    "url": "chapters/chapter-6-lesson.html#wireless",
    "page": 128,
-   "label": "WAP وWML"
-  }
- },
- {
-  "origin": "gen",
-  "type": "mcq",
-  "question": "The main difference between 3G, 4G and 5G generations in the book is:",
-  "options": [
-   "Screen size",
-   "Rate of wireless broadband",
-   "Number of apps",
-   "Battery colour"
-  ],
-  "answerIndex": 1,
-  "answer": "Rate of wireless broadband",
-  "explanation": "✅ سرعة النطاق العريض اللاسلكي. ❌ مو حجم شاشة ولا عدد تطبيقات ولا لون بطارية.",
+   "label": "WAP"
+  },
   "ar": {
-   "q": "الفرق الرئيسي بين أجيال 3G و4G و5G في الكتاب هو:",
+   "q": "أي تقنية لاسلكية توصف بأنها معيار ينقل البيانات والمعلومات إلى الأجهزة اللاسلكية، وهو أول معيار فعّال موجه للأجهزة المحمولة مستخدماً WML وهي نسخة مختصرة من HTML للأجهزة اليدوية الصغيرة؟",
    "o": {
-    "Screen size": "حجم الشاشة",
-    "Rate of wireless broadband": "سرعة النطاق العريض اللاسلكي",
-    "Number of apps": "عدد التطبيقات",
-    "Battery colour": "لون البطارية"
+    "Bluetooth": "بلوتوث",
+    "Wi-Fi": "واي فاي",
+    "WiMAX": "واي ماكس",
+    "WAP": "بروتوكول التطبيقات اللاسلكية"
    }
   },
-  "ref": {
-   "url": "chapters/chapter-6-lesson.html#wireless",
-   "page": 128,
-   "label": "أجيال الموبايل"
-  }
- },
- {
-  "origin": "gen",
-  "type": "mcq",
-  "question": "Wi-Fi hotspots are found in public places and provide:",
-  "options": [
-   "Internet access without a fixed wire",
-   "E-mail delivery only",
-   "Domain registration",
-   "Inventory tracking"
+  "familyId": "ch6-ch6-wireless",
+  "familyTitle": "تقنيات الاتصال اللاسلكي",
+  "familyIntro": [
+   "تقارن المجموعة تقنيات لاسلكية: WAP بلغة WML للهواتف، وBluetooth للاتصال القريب بلا كابلات، وWi-Fi لشبكة محلية عالية السرعة، وWiMAX لخدمة نطاق عريض أوسع.",
+   "هدفها التمييز بينها بحسب المدى والغرض: جهاز قريب، أم شبكة محلية، أم وصول عريض، أم معيار عرض للمحمول."
   ],
-  "answerIndex": 0,
-  "answer": "Internet access without a fixed wire",
-  "explanation": "✅ وصول إنترنت بلا سلك ثابت. ❌ مو إيميل فقط ولا تسجيل دومين ولا تتبع مخزون.",
-  "ar": {
-   "q": "نقاط Wi-Fi الساخنة توجد في أماكن عامة وتوفر:",
-   "o": {
-    "Internet access without a fixed wire": "وصول إنترنت دون سلك ثابت",
-    "E-mail delivery only": "تسليم بريد فقط",
-    "Domain registration": "تسجيل نطاقات",
-    "Inventory tracking": "تتبع مخزون"
-   }
-  },
-  "ref": {
-   "url": "chapters/chapter-6-lesson.html#wireless",
-   "page": 129,
-   "label": "Wi-Fi Hotspots"
-  }
+  "familyOrder": 7,
+  "familySize": 4,
+  "familyIndex": 1
  },
  {
   "origin": "gen",
   "type": "tf",
-  "question": "WiMAX offers greater reach than Wi-Fi broadband technology.",
+  "family": "ch6-wireless",
+  "question": "Bluetooth is a specification for long-range radio communications that requires cables to connect mobile devices.",
+  "answer": false,
+  "explanation": "✅ غلط بكلمتين: بلوتوث قصير المدى وبلا كابلات ضمن نطاق الاتصال، وفيه تشفير ومصادقة. ❌ «بعيد المدى» و«يتطلب كابلات» عكس الكتاب.",
+  "ref": {
+   "url": "chapters/chapter-6-lesson.html#wireless",
+   "page": 128,
+   "label": "Bluetooth"
+  },
+  "ar": {
+   "q": "بلوتوث هو مواصفة اتصالات راديوية بعيدة المدى تتطلب كابلات لربط الأجهزة المحمولة."
+  },
+  "familyId": "ch6-ch6-wireless",
+  "familyTitle": "تقنيات الاتصال اللاسلكي",
+  "familyIntro": [
+   "تقارن المجموعة تقنيات لاسلكية: WAP بلغة WML للهواتف، وBluetooth للاتصال القريب بلا كابلات، وWi-Fi لشبكة محلية عالية السرعة، وWiMAX لخدمة نطاق عريض أوسع.",
+   "هدفها التمييز بينها بحسب المدى والغرض: جهاز قريب، أم شبكة محلية، أم وصول عريض، أم معيار عرض للمحمول."
+  ],
+  "familyOrder": 7,
+  "familySize": 4,
+  "familyIndex": 2
+ },
+ {
+  "origin": "gen",
+  "type": "mcq",
+  "family": "ch6-wireless",
+  "question": "Which wireless technology is described as a high-speed local-area network enabling wireless access to the Internet, whose main attribute is flexibility without a fixed connection, found as hotspots in airports, restaurants, hotels, and hospitals?",
   "options": [
-   "True",
-   "False"
+   "Wi-Fi",
+   "WAP",
+   "Bluetooth",
+   "WiMAX"
   ],
   "answerIndex": 0,
-  "answer": true,
-  "explanation": "✅ صح حسب الكتاب، ولحد 10 ميغابت/ثانية. ❌ مو غلط لأنو مداه أكبر من Wi-Fi.",
+  "explanation": "✅ Wi-Fi: شبكة محلية عالية السرعة تتيح وصولاً لاسلكياً إلى الإنترنت، وسعتها الأساسية المرونة دون اتصال ثابت، وتوجد كنقاط ساخنة في المطارات والمطاعم والفنادق. ❌ أما الباقي فغلط: WAP: معيار ينقل البيانات والمعلومات إلى الأجهزة اللاسلكية، وكان أول معيار فعّال مخصص للأجهزة المحمولة مستخدماً WML نسخة مختصرة من HTML؛ Bluetooth: مواصفة اتصالات راديوية قصيرة المدى بين الأجهزة المحمولة تتصل ضمن النطاق دون كابلات، وفيها تشفير ومصادقة مدمجان؛ WiMAX: خدمة نطاق عريض تدعم نقل بيانات حتى 10 ميغابت بالثانية، عشرين ضعف 512 كيلوبت بالثانية على الأسلاك النحاسية، ومداها أكبر من واي فاي. الكلمة المفتاح هون: «شبكة محلية عالية السرعة تتيح وصولاً لاسلكياً إلى الإنترنت، سمتها الأساسية المرونة دون اتصال ثابت، وتوجد كنقاط ساخنة في المطارات والمطاعم والفنادق والمستشفيات».",
+  "ref": {
+   "url": "chapters/chapter-6-lesson.html#wireless",
+   "page": 129,
+   "label": "Wi-Fi"
+  },
   "ar": {
-   "q": "يوفر WiMAX مدى أكبر من تقنية النطاق العريض Wi-Fi.",
+   "q": "أي تقنية لاسلكية توصف بأنها شبكة محلية عالية السرعة تتيح وصولاً لاسلكياً إلى الإنترنت، سمتها الأساسية المرونة دون اتصال ثابت، وتوجد كنقاط ساخنة في المطارات والمطاعم والفنادق والمستشفيات؟",
    "o": {
-    "True": "صح",
-    "False": "خطأ"
+    "Wi-Fi": "واي فاي",
+    "WAP": "بروتوكول التطبيقات اللاسلكية",
+    "Bluetooth": "بلوتوث",
+    "WiMAX": "واي ماكس"
    }
   },
+  "familyId": "ch6-ch6-wireless",
+  "familyTitle": "تقنيات الاتصال اللاسلكي",
+  "familyIntro": [
+   "تقارن المجموعة تقنيات لاسلكية: WAP بلغة WML للهواتف، وBluetooth للاتصال القريب بلا كابلات، وWi-Fi لشبكة محلية عالية السرعة، وWiMAX لخدمة نطاق عريض أوسع.",
+   "هدفها التمييز بينها بحسب المدى والغرض: جهاز قريب، أم شبكة محلية، أم وصول عريض، أم معيار عرض للمحمول."
+  ],
+  "familyOrder": 7,
+  "familySize": 4,
+  "familyIndex": 3
+ },
+ {
+  "origin": "gen",
+  "type": "mcq",
+  "family": "ch6-wireless",
+  "question": "Which wireless technology is described as a broadband service supporting data transmission at speeds of up to 10 Mb a second, twenty times faster than 512 kb/s on copper wires, with greater reach than Wi-Fi?",
+  "options": [
+   "WAP",
+   "WiMAX",
+   "Bluetooth",
+   "Wi-Fi"
+  ],
+  "answerIndex": 1,
+  "explanation": "✅ WiMAX: خدمة نطاق عريض تدعم نقل بيانات حتى 10 ميغابت بالثانية، عشرين ضعف 512 كيلوبت بالثانية على الأسلاك النحاسية، ومداها أكبر من واي فاي. ❌ أما الباقي فغلط: WAP: معيار ينقل البيانات والمعلومات إلى الأجهزة اللاسلكية، وكان أول معيار فعّال مخصص للأجهزة المحمولة مستخدماً WML نسخة مختصرة من HTML؛ Bluetooth: مواصفة اتصالات راديوية قصيرة المدى بين الأجهزة المحمولة تتصل ضمن النطاق دون كابلات، وفيها تشفير ومصادقة مدمجان؛ Wi-Fi: شبكة محلية عالية السرعة تتيح وصولاً لاسلكياً إلى الإنترنت، وسعتها الأساسية المرونة دون اتصال ثابت، وتوجد كنقاط ساخنة في المطارات والمطاعم والفنادق. الكلمة المفتاح هون: «خدمة نطاق عريض تدعم نقل بيانات بسرعات حتى 10 ميغابت بالثانية، أسرع عشرين مرة من 512 كيلوبت بالثانية على الأسلاك النحاسية، ومداها أكبر من واي فاي».",
   "ref": {
    "url": "chapters/chapter-6-lesson.html#wireless",
    "page": 129,
    "label": "WiMAX"
-  }
+  },
+  "ar": {
+   "q": "أي تقنية لاسلكية توصف بأنها خدمة نطاق عريض تدعم نقل بيانات بسرعات حتى 10 ميغابت بالثانية، أسرع عشرين مرة من 512 كيلوبت بالثانية على الأسلاك النحاسية، ومداها أكبر من واي فاي؟",
+   "o": {
+    "WAP": "بروتوكول التطبيقات اللاسلكية",
+    "WiMAX": "واي ماكس",
+    "Bluetooth": "بلوتوث",
+    "Wi-Fi": "واي فاي"
+   }
+  },
+  "familyId": "ch6-ch6-wireless",
+  "familyTitle": "تقنيات الاتصال اللاسلكي",
+  "familyIntro": [
+   "تقارن المجموعة تقنيات لاسلكية: WAP بلغة WML للهواتف، وBluetooth للاتصال القريب بلا كابلات، وWi-Fi لشبكة محلية عالية السرعة، وWiMAX لخدمة نطاق عريض أوسع.",
+   "هدفها التمييز بينها بحسب المدى والغرض: جهاز قريب، أم شبكة محلية، أم وصول عريض، أم معيار عرض للمحمول."
+  ],
+  "familyOrder": 7,
+  "familySize": 4,
+  "familyIndex": 4
  },
  {
   "origin": "gen",
   "type": "mcq",
-  "question": "TCP/IP mainly deals with:",
+  "family": "ch6-protocols",
+  "question": "Which communication protocol or standard is described as the most commonly used protocol in the Internet, slicing data into small packets and routing them from node to node to be assembled in order at the destination?",
   "options": [
-   "Slicing data into packets, routing them node to node, and reassembling them in order",
-   "Displaying web page headings",
-   "Sending voice only",
-   "Registering domains"
+   "HTTP",
+   "FTP",
+   "TCP/IP",
+   "SMTP"
   ],
-  "answerIndex": 0,
-  "answer": "Slicing data into packets, routing them node to node, and reassembling them in order",
-  "explanation": "✅ تقطيع حزم وتوجيه وتجميع بالترتيب. ❌ العناوين HTML، والصوت VoIP، والدومين تسمية.",
-  "ar": {
-   "q": "TCP/IP يتعامل أساساً مع:",
-   "o": {
-    "Slicing data into packets, routing them node to node, and reassembling them in order": "تقطيع البيانات لحزم وتوجيهها من عقدة لعقدة وإعادة تجميعها بالترتيب",
-    "Displaying web page headings": "عرض عناوين صفحات الويب",
-    "Sending voice only": "إرسال الصوت فقط",
-    "Registering domains": "تسجيل النطاقات"
-   }
-  },
+  "answerIndex": 2,
+  "explanation": "✅ TCP/IP: أكثر بروتوكولات الإنترنت استعمالاً: يقطّع البيانات إلى حزم صغيرة ويوجّهها عبر قناة الاتصال من عقدة لعقدة ثم يجمعها بالترتيب عند الوجهة. ❌ أما الباقي فغلط: HTTP: بروتوكول عميل/خادم تُنقل عبره ملفات النص التشعبي كصفحات الويب، يطلب العميل الصفحة برابط أو URL فيرسلها الخادم ويفسرها المتصفح؛ FTP: جزء من حزمة TCP/IP: قواعد تتيح نقل الملفات بين الحواسيب بمبدأ العميل/الخادم، والملفات على خوادم FTP ويصلها عميل FTP؛ SMTP: بروتوكول تسليم البريد الإلكتروني: يتصل برنامج نقل البريد بالجهاز البعيد باتصال TCP ويعرّف بالمرسل ويحدد المستلم وينقل الرسالة. الكلمة المفتاح هون: «أكثر بروتوكولات الإنترنت استعمالاً، يقطّع البيانات إلى حزم صغيرة ويوجّهها من عقدة إلى عقدة لتُجمّع بالترتيب عند الوجهة».",
   "ref": {
    "url": "chapters/chapter-6-lesson.html#protocols",
    "page": 130,
    "label": "TCP/IP"
-  }
+  },
+  "ar": {
+   "q": "أي بروتوكول اتصال أو معيار يوصف بأنه أكثر بروتوكولات الإنترنت استعمالاً، يقطّع البيانات إلى حزم صغيرة ويوجّهها من عقدة إلى عقدة لتُجمّع بالترتيب عند الوجهة؟",
+   "o": {
+    "HTTP": "HTTP",
+    "FTP": "FTP",
+    "TCP/IP": "TCP/IP",
+    "SMTP": "SMTP"
+   }
+  },
+  "familyId": "ch6-ch6-protocols",
+  "familyTitle": "بروتوكولات الاتصال ومعاييره",
+  "familyIntro": [
+   "تستعرض المجموعة بروتوكولات ومعايير: TCP/IP لتقطيع البيانات حزماً وتوجيهها، وHTTP للصفحات، وFTP للملفات، وSMTP للبريد، وXML للبيانات المنظمة، وVoIP للصوت عبر IP.",
+   "هدفها التمييز بين كل بروتوكول بحسب ما ينقله: حزم، أم صفحة، أم ملف، أم رسالة، أم بيانات منظمة، أم مكالمة صوتية."
+  ],
+  "familyOrder": 8,
+  "familySize": 6,
+  "familyIndex": 1
  },
  {
   "origin": "gen",
   "type": "mcq",
-  "question": "A web page is transferred to a user's computer via:",
+  "family": "ch6-protocols",
+  "question": "Which communication protocol or standard is described as a client/server protocol through which hypertext files such as web pages are transferred, when the browser requests a page by clicking a link or designating a URL?",
   "options": [
+   "TCP/IP",
    "FTP",
-   "SMTP",
-   "HTTP",
-   "Bluetooth"
+   "XML",
+   "HTTP"
   ],
-  "answerIndex": 2,
-  "answer": "HTTP",
-  "explanation": "✅ HTTP ناقل الصفحات. ❌ FTP للملفات، وSMTP للإيميل، وBluetooth اتصال قريب.",
-  "ar": {
-   "q": "تُنقل صفحة الويب لكمبيوتر المستخدم عبر:",
-   "o": {
-    "FTP": "FTP",
-    "SMTP": "SMTP",
-    "HTTP": "HTTP",
-    "Bluetooth": "بلوتوث"
-   }
-  },
+  "answerIndex": 3,
+  "explanation": "✅ HTTP: بروتوكول عميل/خادم تُنقل عبره ملفات النص التشعبي كصفحات الويب، يطلب العميل الصفحة برابط أو URL فيرسلها الخادم ويفسرها المتصفح. ❌ أما الباقي فغلط: TCP/IP: أكثر بروتوكولات الإنترنت استعمالاً: يقطّع البيانات إلى حزم صغيرة ويوجّهها عبر قناة الاتصال من عقدة لعقدة ثم يجمعها بالترتيب عند الوجهة؛ FTP: جزء من حزمة TCP/IP: قواعد تتيح نقل الملفات بين الحواسيب بمبدأ العميل/الخادم، والملفات على خوادم FTP ويصلها عميل FTP؛ XML: معيار نقل بيانات منظمة قابل للتوسع، يمكن إنشاء وسوم ترميز جديدة فيه تسهّل البحث وتبادل المعلومات، بخلاف HTML العرضي بحتاً. الكلمة المفتاح هون: «بروتوكول عميل/خادم تُنقل عبره ملفات النص التشعبي كصفحات الويب، عندما يطلب المتصفح صفحة بالنقر على رابط أو تحديد URL».",
   "ref": {
    "url": "chapters/chapter-6-lesson.html#protocols",
    "page": 130,
    "label": "HTTP"
-  }
+  },
+  "ar": {
+   "q": "أي بروتوكول اتصال أو معيار يوصف بأنه بروتوكول عميل/خادم تُنقل عبره ملفات النص التشعبي كصفحات الويب، عندما يطلب المتصفح صفحة بالنقر على رابط أو تحديد URL؟",
+   "o": {
+    "TCP/IP": "TCP/IP",
+    "FTP": "FTP",
+    "XML": "XML",
+    "HTTP": "HTTP"
+   }
+  },
+  "familyId": "ch6-ch6-protocols",
+  "familyTitle": "بروتوكولات الاتصال ومعاييره",
+  "familyIntro": [
+   "تستعرض المجموعة بروتوكولات ومعايير: TCP/IP لتقطيع البيانات حزماً وتوجيهها، وHTTP للصفحات، وFTP للملفات، وSMTP للبريد، وXML للبيانات المنظمة، وVoIP للصوت عبر IP.",
+   "هدفها التمييز بين كل بروتوكول بحسب ما ينقله: حزم، أم صفحة، أم ملف، أم رسالة، أم بيانات منظمة، أم مكالمة صوتية."
+  ],
+  "familyOrder": 8,
+  "familySize": 6,
+  "familyIndex": 2
  },
  {
   "origin": "gen",
   "type": "mcq",
-  "question": "FTP is a protocol that enables:",
+  "family": "ch6-protocols",
+  "question": "Which communication protocol or standard is described as part of the TCP/IP suite, a set of rules enabling files to be transferred between computers on the client/server principle, using FTP servers and an FTP client?",
   "options": [
-   "Files to be transferred between computers",
-   "Voice calls over IP",
-   "Web page formatting",
-   "E-mail delivery"
+   "FTP",
+   "HTTP",
+   "SMTP",
+   "VoIP"
   ],
   "answerIndex": 0,
-  "answer": "Files to be transferred between computers",
-  "explanation": "✅ نقل ملفات بين كمبيوترات. ❌ الصوت VoIP، وتنسيق الصفحة HTML، والإيميل SMTP.",
-  "ar": {
-   "q": "FTP بروتوكول يتيح:",
-   "o": {
-    "Files to be transferred between computers": "نقل الملفات بين الكمبيوترات",
-    "Voice calls over IP": "مكالمات صوتية عبر IP",
-    "Web page formatting": "تنسيق صفحات الويب",
-    "E-mail delivery": "تسليم البريد"
-   }
-  },
+  "explanation": "✅ FTP: جزء من حزمة TCP/IP: قواعد تتيح نقل الملفات بين الحواسيب بمبدأ العميل/الخادم، والملفات على خوادم FTP ويصلها عميل FTP. ❌ أما الباقي فغلط: HTTP: بروتوكول عميل/خادم تُنقل عبره ملفات النص التشعبي كصفحات الويب، يطلب العميل الصفحة برابط أو URL فيرسلها الخادم ويفسرها المتصفح؛ SMTP: بروتوكول تسليم البريد الإلكتروني: يتصل برنامج نقل البريد بالجهاز البعيد باتصال TCP ويعرّف بالمرسل ويحدد المستلم وينقل الرسالة؛ VoIP: نقل حركة الصوت عبر شبكات قائمة على IP، يتيح مكالمات صوتية باتصال إنترنت عريض النطاق بدل خط هاتف عادي. الكلمة المفتاح هون: «جزء من حزمة TCP/IP، مجموعة قواعد تتيح نقل الملفات بين الحواسيب بمبدأ العميل/الخادم، باستخدام خوادم FTP وعميل FTP».",
   "ref": {
    "url": "chapters/chapter-6-lesson.html#protocols",
    "page": 130,
    "label": "FTP"
-  }
+  },
+  "ar": {
+   "q": "أي بروتوكول اتصال أو معيار يوصف بأنه جزء من حزمة TCP/IP، مجموعة قواعد تتيح نقل الملفات بين الحواسيب بمبدأ العميل/الخادم، باستخدام خوادم FTP وعميل FTP؟",
+   "o": {
+    "FTP": "FTP",
+    "HTTP": "HTTP",
+    "SMTP": "SMTP",
+    "VoIP": "الصوت عبر IP"
+   }
+  },
+  "familyId": "ch6-ch6-protocols",
+  "familyTitle": "بروتوكولات الاتصال ومعاييره",
+  "familyIntro": [
+   "تستعرض المجموعة بروتوكولات ومعايير: TCP/IP لتقطيع البيانات حزماً وتوجيهها، وHTTP للصفحات، وFTP للملفات، وSMTP للبريد، وXML للبيانات المنظمة، وVoIP للصوت عبر IP.",
+   "هدفها التمييز بين كل بروتوكول بحسب ما ينقله: حزم، أم صفحة، أم ملف، أم رسالة، أم بيانات منظمة، أم مكالمة صوتية."
+  ],
+  "familyOrder": 8,
+  "familySize": 6,
+  "familyIndex": 3
  },
  {
   "origin": "gen",
   "type": "mcq",
-  "question": "SMTP is used for:",
+  "family": "ch6-protocols",
+  "question": "Which communication protocol or standard is described as the protocol used for delivery of e-mail, in which the mail transfer program forms a TCP connection, identifies the sender, specifies the recipient, and transfers the message?",
   "options": [
-   "Delivery of e-mail",
-   "Transferring web pages",
-   "Short-range radio",
-   "Streaming video"
+   "TCP/IP",
+   "SMTP",
+   "FTP",
+   "XML"
   ],
-  "answerIndex": 0,
-  "answer": "Delivery of e-mail",
-  "explanation": "✅ تسليم الإيميل. ❌ الصفحات HTTP، والراديو القصير Bluetooth، والبث وسائط.",
-  "ar": {
-   "q": "يُستخدم SMTP من أجل:",
-   "o": {
-    "Delivery of e-mail": "تسليم البريد الإلكتروني",
-    "Transferring web pages": "نقل صفحات الويب",
-    "Short-range radio": "راديو قصير المدى",
-    "Streaming video": "بث فيديو"
-   }
-  },
+  "answerIndex": 1,
+  "explanation": "✅ SMTP: بروتوكول تسليم البريد الإلكتروني: يتصل برنامج نقل البريد بالجهاز البعيد باتصال TCP ويعرّف بالمرسل ويحدد المستلم وينقل الرسالة. ❌ أما الباقي فغلط: TCP/IP: أكثر بروتوكولات الإنترنت استعمالاً: يقطّع البيانات إلى حزم صغيرة ويوجّهها عبر قناة الاتصال من عقدة لعقدة ثم يجمعها بالترتيب عند الوجهة؛ FTP: جزء من حزمة TCP/IP: قواعد تتيح نقل الملفات بين الحواسيب بمبدأ العميل/الخادم، والملفات على خوادم FTP ويصلها عميل FTP؛ XML: معيار نقل بيانات منظمة قابل للتوسع، يمكن إنشاء وسوم ترميز جديدة فيه تسهّل البحث وتبادل المعلومات، بخلاف HTML العرضي بحتاً. الكلمة المفتاح هون: «البروتوكول المستخدم لتسليم البريد الإلكتروني، حيث يشكّل برنامج نقل البريد اتصال TCP ويعرّف بالمرسل ويحدد المستلم وينقل الرسالة».",
   "ref": {
    "url": "chapters/chapter-6-lesson.html#protocols",
    "page": 130,
    "label": "SMTP"
-  }
- },
- {
-  "origin": "gen",
-  "type": "mcq",
-  "question": "XML differs from HTML because XML is for structured data and is:",
-  "options": [
-   "Purely presentational",
-   "Extensible: new markup tags can be created",
-   "Only for e-mail",
-   "A wireless standard"
-  ],
-  "answerIndex": 1,
-  "answer": "Extensible: new markup tags can be created",
-  "explanation": "✅ قابل للتوسع بوسوم جديدة لبيانات منظمة. ❌ العرضي هو HTML، ومو إيميل ولا معيار لاسلكي.",
+  },
   "ar": {
-   "q": "يختلف XML عن HTML لأن XML لبيانات منظمة وهو:",
+   "q": "أي بروتوكول اتصال أو معيار يوصف بأنه البروتوكول المستخدم لتسليم البريد الإلكتروني، حيث يشكّل برنامج نقل البريد اتصال TCP ويعرّف بالمرسل ويحدد المستلم وينقل الرسالة؟",
    "o": {
-    "Purely presentational": "عرضي بحت",
-    "Extensible: new markup tags can be created": "قابل للتوسع: يمكن إنشاء وسوم ترميز جديدة",
-    "Only for e-mail": "للبريد فقط",
-    "A wireless standard": "معيار لاسلكي"
+    "TCP/IP": "TCP/IP",
+    "SMTP": "SMTP",
+    "FTP": "FTP",
+    "XML": "XML"
    }
   },
-  "ref": {
-   "url": "chapters/chapter-6-lesson.html#protocols",
-   "page": 131,
-   "label": "XML مقابل HTML"
-  }
- },
- {
-  "origin": "gen",
-  "type": "mcq",
-  "question": "VoIP allows voice calls using:",
-  "options": [
-   "A regular phone line only",
-   "A broadband Internet connection instead of a regular phone line",
-   "SMS messages",
-   "A web browser plug-in only"
+  "familyId": "ch6-ch6-protocols",
+  "familyTitle": "بروتوكولات الاتصال ومعاييره",
+  "familyIntro": [
+   "تستعرض المجموعة بروتوكولات ومعايير: TCP/IP لتقطيع البيانات حزماً وتوجيهها، وHTTP للصفحات، وFTP للملفات، وSMTP للبريد، وXML للبيانات المنظمة، وVoIP للصوت عبر IP.",
+   "هدفها التمييز بين كل بروتوكول بحسب ما ينقله: حزم، أم صفحة، أم ملف، أم رسالة، أم بيانات منظمة، أم مكالمة صوتية."
   ],
-  "answerIndex": 1,
-  "answer": "A broadband Internet connection instead of a regular phone line",
-  "explanation": "✅ مكالمة بإنترنت عريض بدل خط عادي. ❌ مو خط عادي فقط ولا SMS ولا إضافة متصفح فقط.",
-  "ar": {
-   "q": "VoIP يتيح مكالمات صوتية باستخدام:",
-   "o": {
-    "A regular phone line only": "خط هاتف عادي فقط",
-    "A broadband Internet connection instead of a regular phone line": "اتصال إنترنت عريض النطاق بدل خط هاتف عادي",
-    "SMS messages": "رسائل SMS",
-    "A web browser plug-in only": "إضافة متصفح فقط"
-   }
-  },
-  "ref": {
-   "url": "chapters/chapter-6-lesson.html#protocols",
-   "page": 131,
-   "label": "VoIP"
-  }
- },
- {
-  "origin": "gen",
-  "type": "mcq",
-  "question": "Extending access to some customers and suppliers, but not everyone, creates:",
-  "options": [
-   "An intranet",
-   "An extranet",
-   "The public Internet",
-   "A newsgroup"
-  ],
-  "answerIndex": 1,
-  "answer": "An extranet",
-  "explanation": "✅ إكسترانت لشركاء محددين. ❌ إنترانت للموظفين بس، والإنترنت للكل، ومجموعة النقاش حسب الموضوع.",
-  "ar": {
-   "q": "تمديد الوصول لبعض الزبائن والموردين، لا للجميع، يخلق:",
-   "o": {
-    "An intranet": "إنترانت",
-    "An extranet": "إكسترانت",
-    "The public Internet": "الإنترنت العام",
-    "A newsgroup": "مجموعة نقاش"
-   }
-  },
-  "ref": {
-   "url": "chapters/chapter-6-lesson.html#intranet-extranet",
-   "page": 132,
-   "label": "Extranet"
-  }
- },
- {
-  "origin": "gen",
-  "type": "mcq",
-  "question": "Connecting a retailer's point-of-sale terminals to a supplier's delivery system for prompt replenishment is a benefit of:",
-  "options": [
-   "Intranets",
-   "Extranets",
-   "Newsgroups",
-   "Plug-ins"
-  ],
-  "answerIndex": 1,
-  "answer": "Extranets",
-  "explanation": "✅ إكسترانت: طلبات وتوزيع مع المورّد. ❌ إنترانت داخلي، ومجموعات النقاش والإضافات مو لهالربط.",
-  "ar": {
-   "q": "ربط نقاط بيع تاجر تجزئة بنظام تسليم مورّد لتجديد سريع للمخزون هو فائدة لـ:",
-   "o": {
-    "Intranets": "الإنترانت",
-    "Extranets": "الإكسترانت",
-    "Newsgroups": "مجموعات النقاش",
-    "Plug-ins": "الإضافات"
-   }
-  },
-  "ref": {
-   "url": "chapters/chapter-6-lesson.html#intranet-extranet",
-   "page": 132,
-   "label": "فوائد Extranet"
-  }
+  "familyOrder": 8,
+  "familySize": 6,
+  "familyIndex": 4
  },
  {
   "origin": "gen",
   "type": "tf",
-  "question": "Improved information sharing, consistency and accuracy are benefits of intranets.",
-  "options": [
-   "True",
-   "False"
-  ],
-  "answerIndex": 0,
+  "family": "ch6-protocols",
+  "question": "XML is a standard for transferring structured data and is extensible, unlike HTML which is purely presentational.",
   "answer": true,
-  "explanation": "✅ صح من قائمة الكتاب. ❌ مو غلط لأنو الإنترانت بيحسّن مشاركة المعلومات واتساقها ودقتها.",
-  "ar": {
-   "q": "تحسين مشاركة المعلومات واتساقها ودقتها فوائد للإنترانت.",
-   "o": {
-    "True": "صح",
-    "False": "خطأ"
-   }
-  },
+  "explanation": "✅ صح: كلمة XML المفتاح «قابل للتوسع» لأنو فيك تنشئ وسوم ترميز جديدة تسهّل البحث والتبادل. ❌ مو غلط لأنو العرضي بحتاً هو HTML، مو XML.",
   "ref": {
-   "url": "chapters/chapter-6-lesson.html#intranet-extranet",
+   "url": "chapters/chapter-6-lesson.html#protocols",
    "page": 131,
-   "label": "فوائد Intranet"
-  }
+   "label": "XML مقابل HTML"
+  },
+  "ar": {
+   "q": "لغة XML معيار لنقل البيانات المنظمة وهي قابلة للتوسع، بخلاف HTML العرضية بحتاً."
+  },
+  "familyId": "ch6-ch6-protocols",
+  "familyTitle": "بروتوكولات الاتصال ومعاييره",
+  "familyIntro": [
+   "تستعرض المجموعة بروتوكولات ومعايير: TCP/IP لتقطيع البيانات حزماً وتوجيهها، وHTTP للصفحات، وFTP للملفات، وSMTP للبريد، وXML للبيانات المنظمة، وVoIP للصوت عبر IP.",
+   "هدفها التمييز بين كل بروتوكول بحسب ما ينقله: حزم، أم صفحة، أم ملف، أم رسالة، أم بيانات منظمة، أم مكالمة صوتية."
+  ],
+  "familyOrder": 8,
+  "familySize": 6,
+  "familyIndex": 5
  },
  {
   "origin": "gen",
   "type": "mcq",
-  "question": "Debeḥ's supplier logs in to see her orders and stock needs, while the public cannot. This is:",
+  "family": "ch6-protocols",
+  "question": "Which communication protocol or standard is described as transmission of voice traffic over IP-based networks, allowing voice calls using a broadband Internet connection instead of a regular phone line?",
   "options": [
-   "An intranet",
-   "An extranet",
-   "The Web only",
-   "A search engine"
+   "HTTP",
+   "SMTP",
+   "VoIP",
+   "XML"
   ],
-  "answerIndex": 1,
-  "answer": "An extranet",
-  "explanation": "✅ إكسترانت لشريك محدد. ❌ إنترانت للموظفين بس، ومو ويب عام ولا محرك بحث.",
+  "answerIndex": 2,
+  "explanation": "✅ VoIP: نقل حركة الصوت عبر شبكات قائمة على IP، يتيح مكالمات صوتية باتصال إنترنت عريض النطاق بدل خط هاتف عادي. ❌ أما الباقي فغلط: HTTP: بروتوكول عميل/خادم تُنقل عبره ملفات النص التشعبي كصفحات الويب، يطلب العميل الصفحة برابط أو URL فيرسلها الخادم ويفسرها المتصفح؛ SMTP: بروتوكول تسليم البريد الإلكتروني: يتصل برنامج نقل البريد بالجهاز البعيد باتصال TCP ويعرّف بالمرسل ويحدد المستلم وينقل الرسالة؛ XML: معيار نقل بيانات منظمة قابل للتوسع، يمكن إنشاء وسوم ترميز جديدة فيه تسهّل البحث وتبادل المعلومات، بخلاف HTML العرضي بحتاً. الكلمة المفتاح هون: «نقل حركة الصوت عبر شبكات قائمة على IP، بما يتيح مكالمات صوتية باستخدام اتصال إنترنت عريض النطاق بدل خط هاتف عادي».",
+  "ref": {
+   "url": "chapters/chapter-6-lesson.html#protocols",
+   "page": 131,
+   "label": "VoIP"
+  },
   "ar": {
-   "q": "مورّد ديبة يسجل دخوله ليرى طلباتها وحاجات مخزونها، بينما العامة لا يستطيعون. هذا:",
+   "q": "أي بروتوكول اتصال أو معيار يوصف بأنه نقل حركة الصوت عبر شبكات قائمة على IP، بما يتيح مكالمات صوتية باستخدام اتصال إنترنت عريض النطاق بدل خط هاتف عادي؟",
    "o": {
-    "An intranet": "إنترانت",
-    "An extranet": "إكسترانت",
-    "The Web only": "الويب فقط",
-    "A search engine": "محرك بحث"
+    "HTTP": "HTTP",
+    "SMTP": "SMTP",
+    "VoIP": "الصوت عبر IP",
+    "XML": "XML"
    }
   },
+  "familyId": "ch6-ch6-protocols",
+  "familyTitle": "بروتوكولات الاتصال ومعاييره",
+  "familyIntro": [
+   "تستعرض المجموعة بروتوكولات ومعايير: TCP/IP لتقطيع البيانات حزماً وتوجيهها، وHTTP للصفحات، وFTP للملفات، وSMTP للبريد، وXML للبيانات المنظمة، وVoIP للصوت عبر IP.",
+   "هدفها التمييز بين كل بروتوكول بحسب ما ينقله: حزم، أم صفحة، أم ملف، أم رسالة، أم بيانات منظمة، أم مكالمة صوتية."
+  ],
+  "familyOrder": 8,
+  "familySize": 6,
+  "familyIndex": 6
+ },
+ {
+  "origin": "gen",
+  "type": "mcq",
+  "family": "ch6-intranet-extranet",
+  "question": "Which network arrangement is described as a private network within a single company using Internet standards, where access to sensitive information is restricted to employees inside the organization?",
+  "options": [
+   "Extranet",
+   "The Internet",
+   "E-Business Infrastructure",
+   "Intranet"
+  ],
+  "answerIndex": 3,
+  "explanation": "✅ Intranet: شبكة خاصة داخل شركة واحدة بمعايير الإنترنت، الوصول فيها للمعلومات الحساسة مقتصر على الموظفين داخل المنظمة. ❌ أما الباقي فغلط: Extranet: توسيع الإنترانت إلى ما وراء الشركة لزبائن وموردين ومتعاونين محددين، لا للجميع، وغالباً تطبيق أعمال بين شركات بوصول مشترك؛ The Internet: خدماته متاحة لأي شركة أو مستهلك لديه وصول إليه، شبكة شبكات لا يملكها ولا يتحكم بها أحد؛ E-Business Infrastructure: مزيج العتاد والشبكة وتطبيقات البرمجيات التي تقدم خدمات للعاملين والشركاء والزبائن، لا ترتيب وصول لشبكة واحدة. الكلمة المفتاح هون: «شبكة خاصة داخل شركة واحدة تستخدم معايير الإنترنت، حيث يقتصر الوصول إلى المعلومات الحساسة على الموظفين داخل المنظمة».",
+  "ref": {
+   "url": "chapters/chapter-6-lesson.html#intranet-extranet",
+   "page": 131,
+   "label": "Intranet"
+  },
+  "ar": {
+   "q": "أي ترتيب شبكي يوصف بأنه شبكة خاصة داخل شركة واحدة تستخدم معايير الإنترنت، حيث يقتصر الوصول إلى المعلومات الحساسة على الموظفين داخل المنظمة؟",
+   "o": {
+    "Extranet": "الإكسترانت",
+    "The Internet": "الإنترنت",
+    "E-Business Infrastructure": "البنية التحتية للأعمال الإلكترونية",
+    "Intranet": "الإنترانت"
+   }
+  },
+  "familyId": "ch6-ch6-intranet-extranet",
+  "familyTitle": "الإنترنت والإنترانت والإكسترانت",
+  "familyIntro": [
+   "تقارن المجموعة ثلاث شبكات بمعايير الإنترنت: إنترانت خاصة داخل شركة واحدة، وإكسترانت تمدّها لزبائن ومورّدين وشركاء محددين، وإنترنت مفتوح لا يملكه أحد.",
+   "هدفها أن يكون معيار التمييز هو حدود الوصول: موظفون فقط، أم شركاء مختارون، أم الجميع."
+  ],
+  "familyOrder": 9,
+  "familySize": 3,
+  "familyIndex": 1
+ },
+ {
+  "origin": "gen",
+  "type": "mcq",
+  "family": "ch6-intranet-extranet",
+  "question": "Which network arrangement is described as extending an intranet beyond a company to some customers, suppliers, and collaborators, but not everyone, often a business-to-business application with shared access?",
+  "options": [
+   "Extranet",
+   "Intranet",
+   "The Internet",
+   "E-Business Infrastructure"
+  ],
+  "answerIndex": 0,
+  "explanation": "✅ Extranet: توسيع الإنترانت إلى ما وراء الشركة لزبائن وموردين ومتعاونين محددين، لا للجميع، وغالباً تطبيق أعمال بين شركات بوصول مشترك. ❌ أما الباقي فغلط: Intranet: شبكة خاصة داخل شركة واحدة بمعايير الإنترنت، الوصول فيها للمعلومات الحساسة مقتصر على الموظفين داخل المنظمة؛ The Internet: خدماته متاحة لأي شركة أو مستهلك لديه وصول إليه، شبكة شبكات لا يملكها ولا يتحكم بها أحد؛ E-Business Infrastructure: مزيج العتاد والشبكة وتطبيقات البرمجيات التي تقدم خدمات للعاملين والشركاء والزبائن، لا ترتيب وصول لشبكة واحدة. الكلمة المفتاح هون: «توسيع إنترانت إلى ما وراء الشركة لبعض الزبائن والموردين والمتعاونين، لا للجميع، وغالباً تطبيق أعمال بين شركات بوصول مشترك».",
   "ref": {
    "url": "chapters/chapter-6-lesson.html#intranet-extranet",
    "page": 132,
-   "label": "مثال ديبة Extranet"
-  }
+   "label": "Extranet"
+  },
+  "ar": {
+   "q": "أي ترتيب شبكي يوصف بأنه توسيع إنترانت إلى ما وراء الشركة لبعض الزبائن والموردين والمتعاونين، لا للجميع، وغالباً تطبيق أعمال بين شركات بوصول مشترك؟",
+   "o": {
+    "Extranet": "الإكسترانت",
+    "Intranet": "الإنترانت",
+    "The Internet": "الإنترنت",
+    "E-Business Infrastructure": "البنية التحتية للأعمال الإلكترونية"
+   }
+  },
+  "familyId": "ch6-ch6-intranet-extranet",
+  "familyTitle": "الإنترنت والإنترانت والإكسترانت",
+  "familyIntro": [
+   "تقارن المجموعة ثلاث شبكات بمعايير الإنترنت: إنترانت خاصة داخل شركة واحدة، وإكسترانت تمدّها لزبائن ومورّدين وشركاء محددين، وإنترنت مفتوح لا يملكه أحد.",
+   "هدفها أن يكون معيار التمييز هو حدود الوصول: موظفون فقط، أم شركاء مختارون، أم الجميع."
+  ],
+  "familyOrder": 9,
+  "familySize": 3,
+  "familyIndex": 2
+ },
+ {
+  "origin": "gen",
+  "type": "mcq",
+  "family": "ch6-intranet-extranet",
+  "question": "Which network arrangement is described as the network whose majority of services are available to any business or consumer that has access to it, owned and controlled by no single organization?",
+  "options": [
+   "Intranet",
+   "The Internet",
+   "Extranet",
+   "E-Business Infrastructure"
+  ],
+  "answerIndex": 1,
+  "explanation": "✅ The Internet: خدماته متاحة لأي شركة أو مستهلك لديه وصول إليه، شبكة شبكات لا يملكها ولا يتحكم بها أحد. ❌ أما الباقي فغلط: Intranet: شبكة خاصة داخل شركة واحدة بمعايير الإنترنت، الوصول فيها للمعلومات الحساسة مقتصر على الموظفين داخل المنظمة؛ Extranet: توسيع الإنترانت إلى ما وراء الشركة لزبائن وموردين ومتعاونين محددين، لا للجميع، وغالباً تطبيق أعمال بين شركات بوصول مشترك؛ E-Business Infrastructure: مزيج العتاد والشبكة وتطبيقات البرمجيات التي تقدم خدمات للعاملين والشركاء والزبائن، لا ترتيب وصول لشبكة واحدة. الكلمة المفتاح هون: «الشبكة التي تتاح غالبية خدماتها لأي شركة أو مستهلك لديه وصول إليها، ولا تملكها ولا تتحكم بها منظمة واحدة».",
+  "ref": {
+   "url": "chapters/chapter-6-lesson.html#intranet-extranet",
+   "page": 131,
+   "label": "Internet مقابل Intranet/Extranet"
+  },
+  "ar": {
+   "q": "أي ترتيب شبكي يوصف بأنه الشبكة التي تتاح غالبية خدماتها لأي شركة أو مستهلك لديه وصول إليها، ولا تملكها ولا تتحكم بها منظمة واحدة؟",
+   "o": {
+    "Intranet": "الإنترانت",
+    "The Internet": "الإنترنت",
+    "Extranet": "الإكسترانت",
+    "E-Business Infrastructure": "البنية التحتية للأعمال الإلكترونية"
+   }
+  },
+  "familyId": "ch6-ch6-intranet-extranet",
+  "familyTitle": "الإنترنت والإنترانت والإكسترانت",
+  "familyIntro": [
+   "تقارن المجموعة ثلاث شبكات بمعايير الإنترنت: إنترانت خاصة داخل شركة واحدة، وإكسترانت تمدّها لزبائن ومورّدين وشركاء محددين، وإنترنت مفتوح لا يملكه أحد.",
+   "هدفها أن يكون معيار التمييز هو حدود الوصول: موظفون فقط، أم شركاء مختارون، أم الجميع."
+  ],
+  "familyOrder": 9,
+  "familySize": 3,
+  "familyIndex": 3
  }
 ];

@@ -180,8 +180,10 @@ function qzMarksLabel(m){
   return m ? m + " علامات" : "";
 }
 
-/* التدريب الحر: 20–25 سؤال موزّعين على أقسام الدرس (سؤالين أو تلاتة عن كل فكرة).
-   الأسئلة اللي ما انحلّت بالتدريبات السابقة أولاً، وأسئلة الدورات قبل أسئلة الشرح. */
+/* التدريب الحر: 20–25 سؤالاً على مستوى المجموعات الكاملة.
+   أسئلة العائلة (familyId) بتنسحب كاملة ومتتالية بترتيبها وما بتتفرق،
+   وأسئلة الفصول/البنك (بلا familyId) بتنسحب مفردة.
+   الأولوية للمجموعات/الأسئلة اللي ما انحلّت قبل (seen)، وبعدين جزئياً، وبعدين المحلولة. */
 function pickPractice(pool, scope){
   const MIN = 20, MAX = 25;
   if(pool.length <= MAX) return pool.map(q => ({...q}));
@@ -190,35 +192,32 @@ function pickPractice(pool, scope){
   if(!pool.some(q => !seen.has(qHash(q)))){
     d[scope] = []; saveSeen(d); seen = new Set();   // انحلّت كل أسئلة البنك بالتدريب: دورة جديدة
   }
-  const groups = [], byKey = {};
+  const units = [], byFamily = {};
   pool.forEach(q => {
-    const k = (q.ref && q.ref.url) || "_";
-    if(!byKey[k]){ byKey[k] = []; groups.push(byKey[k]); }
-    byKey[k].push(q);
-  });
-  const pri = a => a.filter(q => q.origin === "bank").concat(a.filter(q => q.origin !== "bank"));
-  const ordered = groups.map(g => pri(shuffle(g.filter(q => !seen.has(qHash(q))))).concat(pri(shuffle(g.filter(q => seen.has(qHash(q)))))));
-  const per = Math.max(2, Math.ceil(MIN / groups.length));
-  const take = ordered.map(g => Math.min(per, g.length));
-  let total = take.reduce((a, b) => a + b, 0);
-  while(total < MIN){
-    let best = -1;
-    ordered.forEach((g, i) => { if(take[i] < g.length && (best < 0 || g.length - take[i] > ordered[best].length - take[best])) best = i; });
-    if(best < 0) break;
-    take[best]++; total++;
-  }
-  while(total > MAX){
-    let best = -1;
-    take.forEach((t, i) => { if(t > 1 && (best < 0 || t > take[best])) best = i; });
-    if(best < 0){
-      // أقسام كتيرة (أكتر من 25): منشيل سؤال من الأقسام الأصغر لحد ما نوصل للحد
-      shuffle(take.map((t, i) => i)).forEach(i => { if(take[i] > 0 && (best < 0 || ordered[i].length < ordered[best].length)) best = i; });
-      if(best < 0) break;
+    if(q.familyId){
+      if(!byFamily[q.familyId]){ byFamily[q.familyId] = []; units.push(byFamily[q.familyId]); }
+      byFamily[q.familyId].push(q);
+    } else {
+      units.push([q]);
     }
-    take[best]--; total--;
-  }
+  });
+  units.forEach(u => u.sort((a, b) => (a.familyIndex || 0) - (b.familyIndex || 0)));
+  const tier = u => {
+    const fresh = u.filter(q => !seen.has(qHash(q))).length;
+    return fresh === u.length ? 0 : fresh > 0 ? 1 : 2;
+  };
+  const ordered = shuffle(units).sort((a, b) => tier(a) - tier(b));
   const out = [];
-  ordered.forEach((g, i) => { g.slice(0, take[i]).forEach(q => out.push({...q})); });
+  ordered.forEach(u => {
+    if(out.length >= MIN) return;
+    if(out.length + u.length <= MAX) u.forEach(q => out.push({...q}));
+  });
+  if(out.length < MIN){
+    // ما وصلنا للحد لأنو الباقي مجموعات كبيرة: منضيف أصغر مجموعة باقية كاملة
+    const used = new Set(out.map(qHash));
+    const rest = ordered.filter(u => !used.has(qHash(u[0]))).sort((a, b) => a.length - b.length);
+    if(rest.length) rest[0].forEach(q => out.push({...q}));
+  }
   return out;
 }
 
@@ -376,7 +375,12 @@ function renderQuiz(containerId, pool, opts){
   container.appendChild(list);
 
   const cards = [];
+  let familyBox = null, familyBoxId = null;
   questions.forEach((q, idx) => {
+    // بالتدريب بس: أسئلة العائلة داخل إطار مجموعة واحد مع ترويسة (شارة + عنوان + سطرا مقدمة).
+    // الامتحان والنهائي بلا ترويسة وبلا مقدمة، والسؤال بيوقف لحالو.
+    const famLabel = (!isTest && q.familyId)
+      ? `سؤال ${q.familyIndex} من ${q.familySize} بالمجموعة` : null;
     const card = buildQuestionCard(q, idx, mode, (ok, val) => {
       if(!isTest) markSeen(practiceScope, q);
       else if(opts._scopeOf) markSeen(opts._scopeOf(q), q); else if(seenScope) markSeen(seenScope, q);
@@ -384,9 +388,36 @@ function renderQuiz(containerId, pool, opts){
       if(isTest && !finished) qzDirty = true;
       onAnswered(ok);
       persist();
-    });
+    }, famLabel);
     cards.push(card);
-    list.appendChild(card);
+    if(!isTest && q.familyId){
+      if(familyBoxId !== q.familyId){
+        familyBoxId = q.familyId;
+        familyBox = document.createElement("section");
+        familyBox.className = "family-group";
+        const head = document.createElement("div");
+        head.className = "family-head";
+        const badge = document.createElement("span");
+        badge.className = "family-badge";
+        badge.textContent = `🧩 مجموعة أسئلة · ${q.familySize} أسئلة`;
+        const title = document.createElement("h3");
+        title.textContent = q.familyTitle || "";
+        head.appendChild(badge);
+        head.appendChild(title);
+        (q.familyIntro || []).forEach(line => {
+          const p = document.createElement("p");
+          p.textContent = line;
+          head.appendChild(p);
+        });
+        familyBox.appendChild(head);
+        list.appendChild(familyBox);
+      }
+      familyBox.appendChild(card);
+    } else {
+      familyBox = null;
+      familyBoxId = null;
+      list.appendChild(card);
+    }
   });
 
   // آخر التدريب الحر: النتيجة + تدريب جديد بأسئلة تانية
@@ -412,10 +443,12 @@ function renderQuiz(containerId, pool, opts){
   }
 
   // رجّع الإجابات المحفوظة (نفس الاختيارات، مع التصحيح والشرح متل ما كانوا)
+  let restoring = true;
   questions.forEach((q, idx) => {
     const key = String(idx);
     if(key in savedAns && cards[idx].__answer) cards[idx].__answer(savedAns[key]);
   });
+  restoring = false;
 
   function onAnswered(isCorrect){
     answered += 1;
@@ -438,6 +471,25 @@ function renderQuiz(containerId, pool, opts){
         </div>`;
       practiceEnd.style.display = "";
       practiceEnd.querySelector('[data-qz="again"]').addEventListener("click", newPractice);
+      if(!restoring){
+        // بوب أب نهاية الدفعة: رسالة قصيرة + مجموعات جديدة أو إغلاق
+        const pop = document.createElement("div");
+        pop.className = "practice-popup-overlay";
+        pop.innerHTML = `
+          <div class="practice-popup" role="dialog" aria-modal="true" aria-label="خلصت الدفعة">
+            <div class="practice-popup-emoji">🧩</div>
+            <h2>خلّصت هالدفعة، برافو! 👏</h2>
+            <p>جاوبت صح على <b>${correctCount}</b> من <b>${questions.length}</b>. جاهز لمجموعات جديدة؟</p>
+            <div class="practice-popup-actions">
+              <button type="button" class="btn btn-teal practice-popup-btn" data-qz="new-groups">🧩 مجموعات جديدة</button>
+              <button type="button" class="btn btn-ghost practice-popup-btn" data-qz="close-popup">إغلاق</button>
+            </div>
+          </div>`;
+        document.body.appendChild(pop);
+        pop.querySelector('[data-qz="close-popup"]').addEventListener("click", () => pop.remove());
+        pop.addEventListener("click", e => { if(e.target === pop) pop.remove(); });
+        pop.querySelector('[data-qz="new-groups"]').addEventListener("click", () => { pop.remove(); newPractice(); });
+      }
     }
   }
 
@@ -501,7 +553,7 @@ function prepQuestionForExam(q){
   return clone;
 }
 
-function buildQuestionCard(q, idx, mode, onAnswered){
+function buildQuestionCard(q, idx, mode, onAnswered, famLabel){
   const card = document.createElement("div");
   card.className = "question-card";
 
@@ -511,7 +563,7 @@ function buildQuestionCard(q, idx, mode, onAnswered){
   // BMN507: الأسئلة بالإنكليزي متل الامتحان، و q.ar = {q, o:{"English option":"ترجمتو"}} لزر «عربي»
   const en = !!q.ar;
   card.innerHTML = `
-    <span class="q-tag ${tagClass}">${tagLabel} · سؤال ${idx + 1}</span>
+    <span class="q-tag ${tagClass}">${tagLabel} · سؤال ${idx + 1}${famLabel ? " · " + famLabel : ""}</span>
     <div class="q-text${en ? " en" : ""}"${en ? ' dir="ltr" lang="en"' : ""}>${q.question}</div>
   `;
 

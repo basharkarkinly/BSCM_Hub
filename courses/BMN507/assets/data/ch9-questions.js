@@ -165,1000 +165,1260 @@ const CH9_POOL = [
  {
   "origin": "gen",
   "type": "mcq",
-  "question": "E-marketing is best described as:",
+  "question": "In SOSTAC, which stage asks “Where are we now?” and reviews growth in users and change in the marketplace?",
   "options": [
-   "Only building a website",
-   "Information technology applied to traditional marketing",
-   "Replacing all offline marketing",
-   "Selling only through social media"
-  ],
-  "answerIndex": 1,
-  "answer": "Information technology applied to traditional marketing",
-  "explanation": "✅ التعريف بيربط التقنية بالتسويق وخلق القيمة وتبادلها. ❌ ليش الباقي غلط؟ «Only building a website»: الموقع قناة وحدة والتسويق أوسع من الويب.؛ «Selling only through social media»: السوشيال قناة وحدة.؛ «Replacing all offline marketing»: الخطة متعددة القنوات بتشمل أوفلاين..",
-  "ar": {
-   "q": "أفضل وصف للتسويق الإلكتروني هو:",
-   "o": {
-    "Only building a website": "بناء موقع فقط",
-    "Information technology applied to traditional marketing": "تقنية المعلومات مطبقة على التسويق التقليدي",
-    "Replacing all offline marketing": "استبدال كل التسويق أوفلاين",
-    "Selling only through social media": "البيع عبر السوشيال ميديا فقط"
-   }
-  },
-  "book": null,
-  "ref": {
-   "url": "chapters/chapter-9-lesson.html#s9-1",
-   "page": 187,
-   "label": "E-Marketing Defined"
-  }
- },
- {
-  "origin": "gen",
-  "type": "tf",
-  "question": "E-marketing is one part of an organization’s e-business activities.",
-  "options": [
-   "True",
-   "False"
-  ],
-  "answerIndex": 0,
-  "answer": "True",
-  "explanation": "✅ الكتاب بيقول إنو جزء واحد من أنشطة e-business. ❌ ليش الباقي غلط؟ «False»: لو كان الكل، لشمل العمليات الداخلية وسلاسل التوريد كلها..",
-  "ar": {
-   "q": "التسويق الإلكتروني جزء من أنشطة الأعمال الإلكترونية للمنظمة.",
-   "o": {
-    "True": "صح",
-    "False": "خطأ"
-   }
-  },
-  "book": null,
-  "ref": {
-   "url": "chapters/chapter-9-lesson.html#s9-1",
-   "page": 187,
-   "label": "E-Marketing Defined"
-  }
- },
- {
-  "origin": "gen",
-  "type": "mcq",
-  "question": "Which is NOT another name for e-marketing in the book?",
-  "options": [
-   "Online marketing",
-   "Print marketing",
-   "Web marketing",
-   "Internet marketing"
-  ],
-  "answerIndex": 1,
-  "answer": "Print marketing",
-  "explanation": "✅ الأسماء البديلة كلها رقمية: Internet/Web/online/digital marketing. ❌ ليش الباقي غلط؟ «Internet marketing»: اسم بديل مذكور.؛ «Web marketing»: اسم بديل مذكور.؛ «Online marketing»: اسم بديل مذكور..",
-  "ar": {
-   "q": "أي مما يلي ليس اسماً آخر للتسويق الإلكتروني في الكتاب؟",
-   "o": {
-    "Online marketing": "التسويق أونلاين",
-    "Print marketing": "التسويق المطبوع",
-    "Web marketing": "تسويق الويب",
-    "Internet marketing": "التسويق عبر الإنترنت"
-   }
-  },
-  "book": null,
-  "ref": {
-   "url": "chapters/chapter-9-lesson.html#s9-1",
-   "page": 187,
-   "label": "E-Marketing Defined"
-  }
- },
- {
-  "origin": "gen",
-  "type": "mcq",
-  "question": "E-marketing affects traditional marketing by:",
-  "options": [
-   "Only reducing prices",
-   "Removing the need for objectives",
-   "Eliminating customer value",
-   "Increasing efficiency/effectiveness and transforming strategies into new business models"
-  ],
-  "answerIndex": 3,
-  "answer": "Increasing efficiency/effectiveness and transforming strategies into new business models",
-  "explanation": "✅ هدول الطريقتين المذكورتين بالكتاب. ❌ ليش الباقي غلط؟ «Only reducing prices»: السعر عنصر واحد بس.؛ «Eliminating customer value»: بالعكس، نماذج جديدة بتضيف قيمة.؛ «Removing the need for objectives»: الأهداف أساس الاستراتيجية..",
-  "ar": {
-   "q": "يؤثر التسويق الإلكتروني في التسويق التقليدي عبر:",
-   "o": {
-    "Only reducing prices": "تخفيض الأسعار فقط",
-    "Removing the need for objectives": "إزالة الحاجة إلى الأهداف",
-    "Eliminating customer value": "إلغاء قيمة الزبون",
-    "Increasing efficiency/effectiveness and transforming strategies into new business models": "زيادة الكفاءة والفعالية وتحويل الاستراتيجيات إلى نماذج أعمال جديدة"
-   }
-  },
-  "book": null,
-  "ref": {
-   "url": "chapters/chapter-9-lesson.html#s9-1",
-   "page": 187,
-   "label": "E-Marketing Defined"
-  }
- },
- {
-  "origin": "gen",
-  "type": "mcq",
-  "question": "Which example shows e-marketing beyond the Web?",
-  "options": [
-   "A printed newspaper ad with no data use",
-   "A complaint stored in a database and sent to marketing managers",
-   "A shop sign",
-   "Only a homepage banner"
-  ],
-  "answerIndex": 1,
-  "answer": "A complaint stored in a database and sent to marketing managers",
-  "explanation": "✅ أنظمة CRM وقواعد البيانات بتشتغل بلا ويب وبتخدم التسويق. ❌ ليش الباقي غلط؟ «Only a homepage banner»: هاد ويب تحديداً.؛ «A printed newspaper ad with no data use»: ما فيه تقنية معلومات تسويقية.؛ «A shop sign»: ما فيه تقنية ولا بيانات..",
-  "ar": {
-   "q": "أي مثال يوضح أن التسويق الإلكتروني يتجاوز الويب؟",
-   "o": {
-    "A printed newspaper ad with no data use": "إعلان صحيفة مطبوع بلا استخدام بيانات",
-    "A complaint stored in a database and sent to marketing managers": "شكوى تُحفظ في قاعدة بيانات وتُرسل إلى مديري التسويق",
-    "A shop sign": "لافتة محل",
-    "Only a homepage banner": "بانر بالصفحة الرئيسية فقط"
-   }
-  },
-  "book": null,
-  "ref": {
-   "url": "chapters/chapter-9-lesson.html#s9-1",
-   "page": 188,
-   "label": "E-Marketing and the Web"
-  }
- },
- {
-  "origin": "gen",
-  "type": "mcq",
-  "question": "A good marketing objective usually includes:",
-  "options": [
-   "A vague wish",
-   "A competitor’s logo",
-   "Only a tactic",
-   "A measurable task and a time frame"
-  ],
-  "answerIndex": 3,
-  "answer": "A measurable task and a time frame",
-  "explanation": "✅ مثال الكتاب: زيادة مبيعات الموقع 15% خلال 12 شهراً. ❌ ليش الباقي غلط؟ «A vague wish»: الغموض ما بينقاس.؛ «Only a tactic»: التكتيك خطوة تنفيذية، مو هدف.؛ «A competitor’s logo»: ما إلو علاقة بصياغة الهدف..",
-  "ar": {
-   "q": "الهدف التسويقي الجيد يتضمن عادة:",
-   "o": {
-    "A vague wish": "أمنية غامضة",
-    "A competitor’s logo": "شعار منافس",
-    "Only a tactic": "تكتيكاً فقط",
-    "A measurable task and a time frame": "مهمة قابلة للقياس وإطاراً زمنياً"
-   }
-  },
-  "book": null,
-  "ref": {
-   "url": "chapters/chapter-9-lesson.html#s9-2",
-   "page": 188,
-   "label": "E-Marketing Strategy"
-  }
- },
- {
-  "origin": "gen",
-  "type": "mcq",
-  "question": "Debeḥ aims to grow from 300 to 345 orders per month within 12 months. This is mainly:",
-  "options": [
-   "A portal site",
-   "A tactic",
-   "An objective",
-   "A pricing model"
-  ],
-  "answerIndex": 2,
-  "answer": "An objective",
-  "explanation": "✅ رقم قابل للقياس + مدة = هدف، و345 هي 300 زائد 15%. ❌ ليش الباقي غلط؟ «A tactic»: التكتيك متل إرسال إيميل مخصص.؛ «A portal site»: البوابة نوع حضور أونلاين.؛ «A pricing model»: نموذج التسعير متل المزاد أو الإيجار..",
-  "ar": {
-   "q": "تهدف ديبة للنمو من 300 إلى 345 طلباً شهرياً خلال 12 شهراً. هذا أساساً:",
-   "o": {
-    "A portal site": "موقع بوابة",
-    "A tactic": "تكتيك",
-    "An objective": "هدف",
-    "A pricing model": "نموذج تسعير"
-   }
-  },
-  "book": null,
-  "ref": {
-   "url": "chapters/chapter-9-lesson.html#s9-2",
-   "page": 188,
-   "label": "E-Marketing Strategy"
-  }
- },
- {
-  "origin": "gen",
-  "type": "mcq",
-  "question": "In the hotel example, sending special e-mails to high-value recent visitors was the:",
-  "options": [
-   "Business model",
    "Situation analysis",
-   "Objective",
-   "Key e-marketing tactic"
-  ],
-  "answerIndex": 3,
-  "answer": "Key e-marketing tactic",
-  "explanation": "✅ الهدف كان زيادة الحجوزات والأرباح، والاستراتيجية الاستهداف، والإيميل تكتيك. ❌ ليش الباقي غلط؟ «Objective»: الهدف حجوزات وأرباح أكتر.؛ «Business model»: نموذج العمل طريقة الاستمرار والإيراد.؛ «Situation analysis»: تحليل الوضع مرحلة تخطيط أولى..",
-  "ar": {
-   "q": "في مثال الفندق، إرسال إيميلات خاصة للزوار الجدد عاليي القيمة كان:",
-   "o": {
-    "Business model": "نموذج العمل",
-    "Situation analysis": "تحليل الوضع",
-    "Objective": "الهدف",
-    "Key e-marketing tactic": "التكتيك التسويقي الإلكتروني الأساسي"
-   }
-  },
-  "book": null,
-  "ref": {
-   "url": "chapters/chapter-9-lesson.html#s9-2",
-   "page": 189,
-   "label": "E-Marketing Strategy"
-  }
- },
- {
-  "origin": "gen",
-  "type": "mcq",
-  "question": "A business model includes:",
-  "options": [
-   "Only advertising",
-   "Value proposition and revenue streams for long-term sustainability",
-   "Customer complaints only",
-   "Only a website design"
-  ],
-  "answerIndex": 1,
-  "answer": "Value proposition and revenue streams for long-term sustainability",
-  "explanation": "✅ هيك بيعرّفو الكتاب: استمرارية + قيمة + إيرادات. ❌ ليش الباقي غلط؟ «Only advertising»: الإعلان مصدر إيراد محتمل بس مو النموذج كلو.؛ «Only a website design»: التصميم وسيلة.؛ «Customer complaints only»: الشكاوى بيانات ممكن تفيد، مو تعريف النموذج..",
-  "ar": {
-   "q": "نموذج العمل يتضمن:",
-   "o": {
-    "Only advertising": "الإعلان فقط",
-    "Value proposition and revenue streams for long-term sustainability": "عرض القيمة ومصادر الإيراد للاستمرار على المدى الطويل",
-    "Customer complaints only": "شكاوى الزبائن فقط",
-    "Only a website design": "تصميم موقع فقط"
-   }
-  },
-  "book": null,
-  "ref": {
-   "url": "chapters/chapter-9-lesson.html#s9-2",
-   "page": 189,
-   "label": "Business Models"
-  }
- },
- {
-  "origin": "gen",
-  "type": "mcq",
-  "question": "Customer value is reduced when:",
-  "options": [
-   "Ordering is self-service 24/7",
-   "Search is easy from home",
-   "The website is complex and information is hard to locate",
-   "Offers are personalized"
-  ],
-  "answerIndex": 2,
-  "answer": "The website is complex and information is hard to locate",
-  "explanation": "✅ التعقيد بيرفع وقت الزبون وطاقتو وتكلفتو النفسية. ❌ ليش الباقي غلط؟ «Search is easy from home»: هاد بيخفّض كلفة البحث وبيزيد القيمة.؛ «Ordering is self-service 24/7»: الخدمة الذاتية منفعة.؛ «Offers are personalized»: الشخصنة منفعة..",
-  "ar": {
-   "q": "تنخفض قيمة الزبون عندما:",
-   "o": {
-    "Ordering is self-service 24/7": "الطلب ذاتي على مدار الساعة",
-    "Search is easy from home": "البحث سهل من البيت",
-    "The website is complex and information is hard to locate": "الموقع معقد والمعلومة صعب إيجادها",
-    "Offers are personalized": "العروض مخصصة"
-   }
-  },
-  "book": null,
-  "ref": {
-   "url": "chapters/chapter-9-lesson.html#s9-2",
-   "page": 189,
-   "label": "Value Proposition"
-  }
- },
- {
-  "origin": "gen",
-  "type": "mcq",
-  "question": "Which is a way e-marketing increases benefits?",
-  "options": [
-   "Higher transaction costs",
-   "Less customer learning",
-   "Online mass customization and personalization",
-   "Slower service"
-  ],
-  "answerIndex": 2,
-  "answer": "Online mass customization and personalization",
-  "explanation": "✅ التخصيص والشخصنة أول منفعتين بالقائمة. ❌ ليش الباقي غلط؟ «Higher transaction costs»: هاد عكس تخفيض التكاليف.؛ «Slower service»: الراحة 24/7 والخدمة الذاتية منافع.؛ «Less customer learning»: التعلم والتفاعل الاجتماعي منفعة..",
-  "ar": {
-   "q": "أي مما يلي طريقة يزيد بها التسويق الإلكتروني المنافع؟",
-   "o": {
-    "Higher transaction costs": "تكاليف معاملات أعلى",
-    "Less customer learning": "تعلّم أقل من الزبائن",
-    "Online mass customization and personalization": "التخصيص الجماهيري أونلاين والشخصنة",
-    "Slower service": "خدمة أبطأ"
-   }
-  },
-  "book": null,
-  "ref": {
-   "url": "chapters/chapter-9-lesson.html#s9-2",
-   "page": 190,
-   "label": "Contributes to Business Models"
-  }
- },
- {
-  "origin": "gen",
-  "type": "mcq",
-  "question": "Which is a way e-marketing decreases costs?",
-  "options": [
-   "Higher customer-service cost",
-   "Costlier research",
-   "Expensive message distribution",
-   "Low-cost e-mail distribution and cheaper transaction processing"
-  ],
-  "answerIndex": 3,
-  "answer": "Low-cost e-mail distribution and cheaper transaction processing",
-  "explanation": "✅ القائمة بتشمل رسائل ومعاملات وخدمة ومعرفة أرخص. ❌ ليش الباقي غلط؟ «Expensive message distribution»: العكس تماماً.؛ «Higher customer-service cost»: خدمة الزبون أرخص بالقائمة.؛ «Costlier research»: كلفة اكتساب المعرفة بتنخفض..",
-  "ar": {
-   "q": "أي مما يلي طريقة يخفّض بها التسويق الإلكتروني التكاليف؟",
-   "o": {
-    "Higher customer-service cost": "كلفة خدمة زبائن أعلى",
-    "Costlier research": "بحث أغلى",
-    "Expensive message distribution": "توزيع رسائل مكلف",
-    "Low-cost e-mail distribution and cheaper transaction processing": "توزيع إيميل منخفض الكلفة ومعالجة معاملات أرخص"
-   }
-  },
-  "book": null,
-  "ref": {
-   "url": "chapters/chapter-9-lesson.html#s9-2",
-   "page": 190,
-   "label": "Contributes to Business Models"
-  }
- },
- {
-  "origin": "gen",
-  "type": "mcq",
-  "question": "“Share of wallet” grows mainly through:",
-  "options": [
-   "Avoiding new markets",
-   "Closing the website",
-   "Raising search costs",
-   "Building customer relationships that increase current customer spending"
-  ],
-  "answerIndex": 3,
-  "answer": "Building customer relationships that increase current customer spending",
-  "explanation": "✅ العلاقات بتخلي الزبون الحالي يصرف أكتر عندك. ❌ ليش الباقي غلط؟ «Closing the website»: الإغلاق بيقضي على الإيراد.؛ «Avoiding new markets»: الأسواق الجديدة بتزيد قاعدة الزبائن، مو حصة محفظة الحاليين تحديداً.؛ «Raising search costs»: رفع كلف البحث بينقّص القيمة..",
-  "ar": {
-   "q": "تنمو «حصة المحفظة» أساساً عبر:",
-   "o": {
-    "Avoiding new markets": "تجنّب أسواق جديدة",
-    "Closing the website": "إغلاق الموقع",
-    "Raising search costs": "رفع تكاليف البحث",
-    "Building customer relationships that increase current customer spending": "بناء علاقات زبائن تزيد إنفاق الزبائن الحاليين"
-   }
-  },
-  "book": null,
-  "ref": {
-   "url": "chapters/chapter-9-lesson.html#s9-2",
-   "page": 190,
-   "label": "Contributes to Business Models"
-  }
- },
- {
-  "origin": "gen",
-  "type": "mcq",
-  "question": "The four features distinguishing e-marketing are:",
-  "options": [
-   "Printed, televised, radio, outdoor",
-   "Personalized, participatory, peer-to-peer, communal",
-   "Local, national, regional, global",
-   "Cheap, fast, loud, repeated"
-  ],
-  "answerIndex": 1,
-  "answer": "Personalized, participatory, peer-to-peer, communal",
-  "explanation": "✅ هي الأربع كلمات بالكتاب. ❌ ليش الباقي غلط؟ «Printed, televised, radio, outdoor»: هي قنوات تقليدية.؛ «Cheap, fast, loud, repeated»: مو صفات الكتاب.؛ «Local, national, regional, global»: هي نطاقات جغرافية..",
-  "ar": {
-   "q": "الصفات الأربع المميزة للتسويق الإلكتروني هي:",
-   "o": {
-    "Printed, televised, radio, outdoor": "مطبوع، تلفزيوني، إذاعي، خارجي",
-    "Personalized, participatory, peer-to-peer, communal": "شخصي، تشاركي، ندّ لندّ، مجتمعي",
-    "Local, national, regional, global": "محلي، وطني، إقليمي، عالمي",
-    "Cheap, fast, loud, repeated": "رخيص، سريع، صاخب، مكرر"
-   }
-  },
-  "book": null,
-  "ref": {
-   "url": "chapters/chapter-9-lesson.html#s9-3",
-   "page": 191,
-   "label": "Four Features"
-  }
- },
- {
-  "origin": "gen",
-  "type": "tf",
-  "question": "Every type of e-marketing has all four distinguishing features.",
-  "options": [
-   "True",
-   "False"
-  ],
-  "answerIndex": 1,
-  "answer": "False",
-  "explanation": "✅ الكتاب بيقول مو كل الأنواع عندها الصفات الأربع؛ فيديو قسري بيشبه إعلان تلفزيون. ❌ ليش الباقي غلط؟ «True»: التعميم هو الفخ..",
-  "ar": {
-   "q": "كل نوع من التسويق الإلكتروني يمتلك الصفات الأربع المميزة كلها.",
-   "o": {
-    "True": "صح",
-    "False": "خطأ"
-   }
-  },
-  "book": null,
-  "ref": {
-   "url": "chapters/chapter-9-lesson.html#s9-3",
-   "page": 191,
-   "label": "Four Features"
-  }
- },
- {
-  "origin": "gen",
-  "type": "mcq",
-  "question": "A comprehensive multi-channel marketing plan includes:",
-  "options": [
-   "Offline marketing only",
-   "Website, traditional online, social, mobile and offline marketing",
-   "Social media only",
-   "Website only"
-  ],
-  "answerIndex": 1,
-  "answer": "Website, traditional online, social, mobile and offline marketing",
-  "explanation": "✅ هي العناصر الخمسة بالكتاب. ❌ ليش الباقي غلط؟ «Website only»: ناقص أربع قنوات.؛ «Social media only»: ناقص الباقي.؛ «Offline marketing only»: أوفلاين عنصر واحد من خمسة..",
-  "ar": {
-   "q": "الخطة التسويقية الشاملة متعددة القنوات تتضمن:",
-   "o": {
-    "Offline marketing only": "التسويق أوفلاين فقط",
-    "Website, traditional online, social, mobile and offline marketing": "الموقع والتسويق التقليدي أونلاين والاجتماعي والموبايل وأوفلاين",
-    "Social media only": "السوشيال ميديا فقط",
-    "Website only": "الموقع فقط"
-   }
-  },
-  "book": null,
-  "ref": {
-   "url": "chapters/chapter-9-lesson.html#s9-3",
-   "page": 192,
-   "label": "Multi-Channel Plan"
-  }
- },
- {
-  "origin": "gen",
-  "type": "mcq",
-  "question": "The three steps of the marketing process are:",
-  "options": [
-   "Pricing, place, promotion",
-   "Search, click, buy",
-   "Plan creation, implementation, evaluation/corrective action",
-   "Segmentation, targeting, positioning"
-  ],
-  "answerIndex": 2,
-  "answer": "Plan creation, implementation, evaluation/corrective action",
-  "explanation": "✅ وبيستعمل التقييم مقاييس أداء. ❌ ليش الباقي غلط؟ «Pricing, place, promotion»: هي عناصر مزيج.؛ «Segmentation, targeting, positioning»: هي جزء من Tier 1.؛ «Search, click, buy»: هي سلوك زبون، مو عملية تخطيط..",
-  "ar": {
-   "q": "خطوات عملية التسويق الثلاث هي:",
-   "o": {
-    "Pricing, place, promotion": "التسعير، المكان، الترويج",
-    "Search, click, buy": "بحث، نقر، شراء",
-    "Plan creation, implementation, evaluation/corrective action": "إنشاء الخطة، التنفيذ، التقييم والإجراء التصحيحي",
-    "Segmentation, targeting, positioning": "التجزئة، الاستهداف، التموضع"
-   }
-  },
-  "book": null,
-  "ref": {
-   "url": "chapters/chapter-9-lesson.html#s9-4",
-   "page": 192,
-   "label": "Planning Process"
-  }
- },
- {
-  "origin": "gen",
-  "type": "mcq",
-  "question": "In SOSTAC, “Where are we now?” is:",
-  "options": [
-   "Strategy",
    "Objectives",
-   "Situation analysis",
+   "Strategy",
    "Control"
   ],
-  "answerIndex": 2,
-  "answer": "Situation analysis",
-  "explanation": "✅ تحليل الوضع بيوصف الحاضر والسوق. ❌ ليش الباقي غلط؟ «Objectives»: الأهداف: وين بدنا نكون؟؛ «Strategy»: الاستراتيجية: كيف منوصل؟؛ «Control»: الرقابة: كيف منعرف نجحنا؟.",
+  "answerIndex": 0,
+  "explanation": "الإجابة الصحيحة «Situation analysis»: هذه المرحلة تجيب عن سؤال «أين نحن الآن؟» وتراجع نمو المستخدمين وتغيّر السوق. أما الخيارات الأخرى: «Objectives» غير صحيح؛ إذ هذه المرحلة تجيب عن سؤال «إلى أين نريد الوصول؟» وتحدّد ما نريد تحقيقه عبر القنوات الرقمية؛ «Strategy» غير صحيح؛ إذ هذه المرحلة تجيب عن سؤال «كيف نصل إلى هناك؟» وتلخّص كيفية تحقيق الأهداف وعرض القيمة والتموضع؛ «Control» غير صحيح؛ إذ هذه المرحلة تتحقق مما إذا كانت الجهود الإلكترونية تعمل وما التحسينات الممكنة.",
+  "ref": {
+   "url": "chapters/chapter-9-lesson.html#s9-4",
+   "page": 193,
+   "label": "SOSTAC"
+  },
   "ar": {
-   "q": "في SOSTAC، سؤال «أين نحن الآن؟» هو:",
+   "q": "في إطار SOSTAC، أيّ مرحلة تسأل «أين نحن الآن؟» وتراجع نموّ المستخدمين وتغيّر السوق؟",
+   "o": {
+    "Objectives": "الأهداف",
+    "Strategy": "الاستراتيجية",
+    "Control": "الرقابة",
+    "Situation analysis": "تحليل الوضع"
+   }
+  },
+  "family": "ch9-sostac-stage-meaning",
+  "familyId": "ch9-ch9-sostac-stage-meaning",
+  "familyTitle": "مراحل SOSTAC الستّ: سؤال كلّ مرحلة",
+  "familyIntro": [
+   "تربط هذه المجموعة كلّ مرحلة من إطار SOSTAC بسؤالها المركزي، من «أين نحن الآن؟» إلى التحقق من النتائج والتحسين.",
+   "هدفها التمييزي أن تفرّق بين الأهداف والاستراتيجية والتكتيكات والإجراءات والرقابة بحسب نوع القرار في كلّ مرحلة."
+  ],
+  "familyOrder": 1,
+  "familySize": 6,
+  "familyIndex": 1
+ },
+ {
+  "origin": "gen",
+  "type": "mcq",
+  "question": "In SOSTAC, which stage asks “Where do we want to be?” and defines what should be achieved through online channels combined with physical channels?",
+  "options": [
+   "Situation analysis",
+   "Objectives",
+   "Strategy",
+   "Tactics"
+  ],
+  "answerIndex": 1,
+  "explanation": "الإجابة الصحيحة «Objectives»: هذه المرحلة تجيب عن سؤال «إلى أين نريد الوصول؟» وتحدّد ما نريد تحقيقه عبر القنوات الرقمية. أما الخيارات الأخرى: «Situation analysis» غير صحيح؛ إذ هذه المرحلة تجيب عن سؤال «أين نحن الآن؟» وتراجع نمو المستخدمين وتغيّر السوق؛ «Strategy» غير صحيح؛ إذ هذه المرحلة تجيب عن سؤال «كيف نصل إلى هناك؟» وتلخّص كيفية تحقيق الأهداف وعرض القيمة والتموضع؛ «Tactics» غير صحيح؛ إذ هذه المرحلة تراجع الأدوات التكتيكية وتفاصيل المزيج التسويقي ومزيج الاتصالات.",
+  "ref": {
+   "url": "chapters/chapter-9-lesson.html#s9-4",
+   "page": 193,
+   "label": "SOSTAC"
+  },
+  "ar": {
+   "q": "في إطار SOSTAC، أيّ مرحلة تسأل «إلى أين نريد الوصول؟» وتحدّد ما ينبغي تحقيقه عبر القنوات الإلكترونية مجتمعةً مع القنوات المادية؟",
+   "o": {
+    "Situation analysis": "تحليل الوضع",
+    "Strategy": "الاستراتيجية",
+    "Tactics": "التكتيكات",
+    "Objectives": "الأهداف"
+   }
+  },
+  "family": "ch9-sostac-stage-meaning",
+  "familyId": "ch9-ch9-sostac-stage-meaning",
+  "familyTitle": "مراحل SOSTAC الستّ: سؤال كلّ مرحلة",
+  "familyIntro": [
+   "تربط هذه المجموعة كلّ مرحلة من إطار SOSTAC بسؤالها المركزي، من «أين نحن الآن؟» إلى التحقق من النتائج والتحسين.",
+   "هدفها التمييزي أن تفرّق بين الأهداف والاستراتيجية والتكتيكات والإجراءات والرقابة بحسب نوع القرار في كلّ مرحلة."
+  ],
+  "familyOrder": 1,
+  "familySize": 6,
+  "familyIndex": 2
+ },
+ {
+  "origin": "gen",
+  "type": "mcq",
+  "question": "In SOSTAC, which stage asks “How do we get there?” and covers the online value proposition, positioning and choice of digital media channels?",
+  "options": [
+   "Objectives",
+   "Tactics",
+   "Strategy",
+   "Actions"
+  ],
+  "answerIndex": 2,
+  "explanation": "الإجابة الصحيحة «Strategy»: هذه المرحلة تجيب عن سؤال «كيف نصل إلى هناك؟» وتلخّص كيفية تحقيق الأهداف وعرض القيمة والتموضع. أما الخيارات الأخرى: «Objectives» غير صحيح؛ إذ هذه المرحلة تجيب عن سؤال «إلى أين نريد الوصول؟» وتحدّد ما نريد تحقيقه عبر القنوات الرقمية؛ «Tactics» غير صحيح؛ إذ هذه المرحلة تراجع الأدوات التكتيكية وتفاصيل المزيج التسويقي ومزيج الاتصالات؛ «Actions» غير صحيح؛ إذ هذه المرحلة تتعلق بخطط العمل ومهارات إدارة المشاريع لتنفيذ ما تقرّر.",
+  "ref": {
+   "url": "chapters/chapter-9-lesson.html#s9-4",
+   "page": 193,
+   "label": "SOSTAC"
+  },
+  "ar": {
+   "q": "في إطار SOSTAC، أيّ مرحلة تسأل «كيف نصل إلى هناك؟» وتشمل عرض القيمة الإلكتروني والتموضع واختيار قنوات الإعلام الرقمي؟",
+   "o": {
+    "Objectives": "الأهداف",
+    "Tactics": "التكتيكات",
+    "Actions": "الإجراءات",
+    "Strategy": "الاستراتيجية"
+   }
+  },
+  "family": "ch9-sostac-stage-meaning",
+  "familyId": "ch9-ch9-sostac-stage-meaning",
+  "familyTitle": "مراحل SOSTAC الستّ: سؤال كلّ مرحلة",
+  "familyIntro": [
+   "تربط هذه المجموعة كلّ مرحلة من إطار SOSTAC بسؤالها المركزي، من «أين نحن الآن؟» إلى التحقق من النتائج والتحسين.",
+   "هدفها التمييزي أن تفرّق بين الأهداف والاستراتيجية والتكتيكات والإجراءات والرقابة بحسب نوع القرار في كلّ مرحلة."
+  ],
+  "familyOrder": 1,
+  "familySize": 6,
+  "familyIndex": 3
+ },
+ {
+  "origin": "gen",
+  "type": "mcq",
+  "question": "In SOSTAC, which stage reviews the tactical tools and the details of the marketing mix and the communications mix?",
+  "options": [
+   "Strategy",
+   "Actions",
+   "Control",
+   "Tactics"
+  ],
+  "answerIndex": 3,
+  "explanation": "الإجابة الصحيحة «Tactics»: هذه المرحلة تراجع الأدوات التكتيكية وتفاصيل المزيج التسويقي ومزيج الاتصالات. أما الخيارات الأخرى: «Strategy» غير صحيح؛ إذ هذه المرحلة تجيب عن سؤال «كيف نصل إلى هناك؟» وتلخّص كيفية تحقيق الأهداف وعرض القيمة والتموضع؛ «Actions» غير صحيح؛ إذ هذه المرحلة تتعلق بخطط العمل ومهارات إدارة المشاريع لتنفيذ ما تقرّر؛ «Control» غير صحيح؛ إذ هذه المرحلة تتحقق مما إذا كانت الجهود الإلكترونية تعمل وما التحسينات الممكنة.",
+  "ref": {
+   "url": "chapters/chapter-9-lesson.html#s9-4",
+   "page": 193,
+   "label": "SOSTAC"
+  },
+  "ar": {
+   "q": "في إطار SOSTAC، أيّ مرحلة تراجع الأدوات التكتيكية وتفاصيل المزيج التسويقي ومزيج الاتصالات؟",
    "o": {
     "Strategy": "الاستراتيجية",
+    "Actions": "الإجراءات",
+    "Control": "الرقابة",
+    "Tactics": "التكتيكات"
+   }
+  },
+  "family": "ch9-sostac-stage-meaning",
+  "familyId": "ch9-ch9-sostac-stage-meaning",
+  "familyTitle": "مراحل SOSTAC الستّ: سؤال كلّ مرحلة",
+  "familyIntro": [
+   "تربط هذه المجموعة كلّ مرحلة من إطار SOSTAC بسؤالها المركزي، من «أين نحن الآن؟» إلى التحقق من النتائج والتحسين.",
+   "هدفها التمييزي أن تفرّق بين الأهداف والاستراتيجية والتكتيكات والإجراءات والرقابة بحسب نوع القرار في كلّ مرحلة."
+  ],
+  "familyOrder": 1,
+  "familySize": 6,
+  "familyIndex": 4
+ },
+ {
+  "origin": "gen",
+  "type": "mcq",
+  "question": "In SOSTAC, which stage refers to action plans and project-management skills needed to carry the plan out?",
+  "options": [
+   "Actions",
+   "Tactics",
+   "Strategy",
+   "Control"
+  ],
+  "answerIndex": 0,
+  "explanation": "الإجابة الصحيحة «Actions»: هذه المرحلة تتعلق بخطط العمل ومهارات إدارة المشاريع لتنفيذ ما تقرّر. أما الخيارات الأخرى: «Tactics» غير صحيح؛ إذ هذه المرحلة تراجع الأدوات التكتيكية وتفاصيل المزيج التسويقي ومزيج الاتصالات؛ «Strategy» غير صحيح؛ إذ هذه المرحلة تجيب عن سؤال «كيف نصل إلى هناك؟» وتلخّص كيفية تحقيق الأهداف وعرض القيمة والتموضع؛ «Control» غير صحيح؛ إذ هذه المرحلة تتحقق مما إذا كانت الجهود الإلكترونية تعمل وما التحسينات الممكنة.",
+  "ref": {
+   "url": "chapters/chapter-9-lesson.html#s9-4",
+   "page": 194,
+   "label": "SOSTAC"
+  },
+  "ar": {
+   "q": "في إطار SOSTAC، أيّ مرحلة تتعلق بخطط العمل ومهارات إدارة المشاريع اللازمة لتنفيذ الخطة؟",
+   "o": {
+    "Tactics": "التكتيكات",
+    "Strategy": "الاستراتيجية",
+    "Control": "الرقابة",
+    "Actions": "الإجراءات"
+   }
+  },
+  "family": "ch9-sostac-stage-meaning",
+  "familyId": "ch9-ch9-sostac-stage-meaning",
+  "familyTitle": "مراحل SOSTAC الستّ: سؤال كلّ مرحلة",
+  "familyIntro": [
+   "تربط هذه المجموعة كلّ مرحلة من إطار SOSTAC بسؤالها المركزي، من «أين نحن الآن؟» إلى التحقق من النتائج والتحسين.",
+   "هدفها التمييزي أن تفرّق بين الأهداف والاستراتيجية والتكتيكات والإجراءات والرقابة بحسب نوع القرار في كلّ مرحلة."
+  ],
+  "familyOrder": 1,
+  "familySize": 6,
+  "familyIndex": 5
+ },
+ {
+  "origin": "gen",
+  "type": "mcq",
+  "question": "In SOSTAC, which stage looks at how you know whether your e-efforts are working and what improvements can be made?",
+  "options": [
+   "Actions",
+   "Control",
+   "Objectives",
+   "Situation analysis"
+  ],
+  "answerIndex": 1,
+  "explanation": "الإجابة الصحيحة «Control»: هذه المرحلة تتحقق مما إذا كانت الجهود الإلكترونية تعمل وما التحسينات الممكنة. أما الخيارات الأخرى: «Actions» غير صحيح؛ إذ هذه المرحلة تتعلق بخطط العمل ومهارات إدارة المشاريع لتنفيذ ما تقرّر؛ «Objectives» غير صحيح؛ إذ هذه المرحلة تجيب عن سؤال «إلى أين نريد الوصول؟» وتحدّد ما نريد تحقيقه عبر القنوات الرقمية؛ «Situation analysis» غير صحيح؛ إذ هذه المرحلة تجيب عن سؤال «أين نحن الآن؟» وتراجع نمو المستخدمين وتغيّر السوق.",
+  "ref": {
+   "url": "chapters/chapter-9-lesson.html#s9-4",
+   "page": 194,
+   "label": "SOSTAC"
+  },
+  "ar": {
+   "q": "في إطار SOSTAC، أيّ مرحلة تتحقق من كيفية معرفة ما إذا كانت الجهود الإلكترونية تعمل، وما التحسينات التي يمكن إجراؤها؟",
+   "o": {
+    "Actions": "الإجراءات",
     "Objectives": "الأهداف",
     "Situation analysis": "تحليل الوضع",
     "Control": "الرقابة"
    }
   },
-  "book": null,
-  "ref": {
-   "url": "chapters/chapter-9-lesson.html#s9-4",
-   "page": 193,
-   "label": "SOSTAC"
-  }
+  "family": "ch9-sostac-stage-meaning",
+  "familyId": "ch9-ch9-sostac-stage-meaning",
+  "familyTitle": "مراحل SOSTAC الستّ: سؤال كلّ مرحلة",
+  "familyIntro": [
+   "تربط هذه المجموعة كلّ مرحلة من إطار SOSTAC بسؤالها المركزي، من «أين نحن الآن؟» إلى التحقق من النتائج والتحسين.",
+   "هدفها التمييزي أن تفرّق بين الأهداف والاستراتيجية والتكتيكات والإجراءات والرقابة بحسب نوع القرار في كلّ مرحلة."
+  ],
+  "familyOrder": 1,
+  "familySize": 6,
+  "familyIndex": 6
  },
  {
   "origin": "gen",
   "type": "mcq",
-  "question": "In SOSTAC, Tactics mainly reviews:",
+  "question": "A team reviews the firm’s environmental and SWOT analyses, the existing marketing plan, and its e-business objectives and performance metrics. Which element of the e-marketing plan is this?",
   "options": [
-   "Performance metrics only",
-   "Details of the marketing and communications mix tools",
-   "Where we are now",
-   "Project management only"
+   "E-marketing strategic planning",
+   "Situation analysis",
+   "Implementation plan",
+   "Evaluation plan"
   ],
   "answerIndex": 1,
-  "answer": "Details of the marketing and communications mix tools",
-  "explanation": "✅ التكتيكات تفاصيل الأدوات، والإجراءات إدارة التنفيذ. ❌ ليش الباقي غلط؟ «Where we are now»: هاد تحليل الوضع.؛ «Project management only»: هاد Actions.؛ «Performance metrics only»: هاد Control..",
-  "ar": {
-   "q": "في SOSTAC، التكتيكات تراجع أساساً:",
-   "o": {
-    "Performance metrics only": "مقاييس الأداء فقط",
-    "Details of the marketing and communications mix tools": "تفاصيل أدوات المزيج التسويقي والتواصلي",
-    "Where we are now": "أين نحن الآن",
-    "Project management only": "إدارة المشروع فقط"
-   }
-  },
-  "book": null,
-  "ref": {
-   "url": "chapters/chapter-9-lesson.html#s9-4",
-   "page": 193,
-   "label": "SOSTAC"
-  }
- },
- {
-  "origin": "gen",
-  "type": "tf",
-  "question": "SOSTAC stages are completely discrete with no overlap or revisiting.",
-  "options": [
-   "True",
-   "False"
-  ],
-  "answerIndex": 1,
-  "answer": "False",
-  "explanation": "✅ المراحل متداخلة وممكن نرجع نراجع ونحسّن المراحل السابقة. ❌ ليش الباقي غلط؟ «True»: الأسهم العكسية بالشكل بتدل على المراجعة..",
-  "ar": {
-   "q": "مراحل SOSTAC منفصلة تماماً بلا تداخل أو مراجعة.",
-   "o": {
-    "True": "صح",
-    "False": "خطأ"
-   }
-  },
-  "book": null,
-  "ref": {
-   "url": "chapters/chapter-9-lesson.html#s9-4",
-   "page": 193,
-   "label": "SOSTAC"
-  }
- },
- {
-  "origin": "gen",
-  "type": "mcq",
-  "question": "Tier 1 strategies are:",
-  "options": [
-   "Segmentation, targeting, differentiation, positioning",
-   "Budget and evaluation",
-   "Product, price, place, promotion",
-   "E-mail, social, mobile, offline"
-  ],
-  "answerIndex": 0,
-  "answer": "Segmentation, targeting, differentiation, positioning",
-  "explanation": "✅ هي ضمن التخطيط الاستراتيجي للتسويق الإلكتروني. ❌ ليش الباقي غلط؟ «Product, price, place, promotion»: هي 4Ps.؛ «Budget and evaluation»: هي عناصر خطة أخيرة.؛ «E-mail, social, mobile, offline»: هي قنوات..",
-  "ar": {
-   "q": "استراتيجيات Tier 1 هي:",
-   "o": {
-    "Segmentation, targeting, differentiation, positioning": "التجزئة، الاستهداف، التمايز، التموضع",
-    "Budget and evaluation": "الميزانية والتقييم",
-    "Product, price, place, promotion": "المنتج، السعر، المكان، الترويج",
-    "E-mail, social, mobile, offline": "الإيميل، الاجتماعي، الموبايل، أوفلاين"
-   }
-  },
-  "book": null,
+  "explanation": "الإجابة الصحيحة «Situation analysis»: مهمته مراجعة التحليل البيئي وSWOT والخطة التسويقية الحالية وأهداف الأعمال الإلكترونية ومقاييس أدائها. أما الخيارات الأخرى: «E-marketing strategic planning» غير صحيح؛ إذ مهمته تحليل الفرص والطلب والعرض والشرائح، ويشمل استراتيجيات المستوى الأول: التجزئة والاستهداف والتمييز والتموضع؛ «Implementation plan» غير صحيح؛ إذ مهمتها تصميم تكتيكات المزيج التسويقي وإدارة العلاقات وجمع المعلومات والهياكل التنظيمية للتنفيذ؛ «Evaluation plan» غير صحيح؛ إذ مهمتها تحديد مقاييس الأداء المناسبة للحكم على نجاح الخطة.",
   "ref": {
    "url": "chapters/chapter-9-lesson.html#s9-5",
    "page": 195,
    "label": "Seven Elements"
-  }
+  },
+  "ar": {
+   "q": "يراجع فريقٌ التحليلَ البيئي وتحليل SWOT والخطة التسويقية الحالية وأهداف الأعمال الإلكترونية ومقاييس أدائها. إلى أيّ عنصر من عناصر خطة التسويق الإلكتروني تنتمي هذه المهمة؟",
+   "o": {
+    "E-marketing strategic planning": "التخطيط الاستراتيجي للتسويق الإلكتروني",
+    "Implementation plan": "خطة التنفيذ",
+    "Evaluation plan": "خطة التقييم",
+    "Situation analysis": "تحليل الوضع"
+   }
+  },
+  "family": "ch9-plan-element-task",
+  "familyId": "ch9-ch9-plan-element-task",
+  "familyTitle": "عناصر خطة التسويق الإلكتروني بحسب مهمّتها",
+  "familyIntro": [
+   "تعرض هذه المجموعة مهامّ عملية، من مراجعة SWOT وتحديد الشرائح إلى التنبؤ بالإيرادات وقياس الأداء، وتطلب نسبتها إلى عنصر الخطة الصحيح.",
+   "هدفها التمييزي أن تميّز التخطيط الاستراتيجي من الاستراتيجية نفسها، وخطة التنفيذ من خطتي الميزانية والتقييم."
+  ],
+  "familyOrder": 2,
+  "familySize": 6,
+  "familyIndex": 1
  },
  {
   "origin": "gen",
   "type": "mcq",
-  "question": "Tier 2 strategies design:",
+  "question": "Segmentation, targeting, differentiation and positioning are decided as Tier 1 strategies, after market-opportunity, demand, supply and segment analyses. Which plan element is this?",
   "options": [
-   "Only SWOT",
-   "Only the budget",
-   "Offer, value, distribution, communication and relationship management",
-   "Only website colours"
+   "E-marketing strategy",
+   "Situation analysis",
+   "E-marketing strategic planning",
+   "Objectives"
   ],
   "answerIndex": 2,
-  "answer": "Offer, value, distribution, communication and relationship management",
-  "explanation": "✅ هدفها خلق ميزة تنافسية. ❌ ليش الباقي غلط؟ «Only the budget»: الميزانية عنصر مستقل.؛ «Only SWOT»: SWOT بتحليل الوضع.؛ «Only website colours»: التصميم جزء تنفيذي ضيق..",
-  "ar": {
-   "q": "استراتيجيات Tier 2 تصمم:",
-   "o": {
-    "Only SWOT": "SWOT فقط",
-    "Only the budget": "الميزانية فقط",
-    "Offer, value, distribution, communication and relationship management": "العرض والقيمة والتوزيع والتواصل وإدارة العلاقات",
-    "Only website colours": "ألوان الموقع فقط"
-   }
-  },
-  "book": null,
+  "explanation": "الإجابة الصحيحة «E-marketing strategic planning»: مهمته تحليل الفرص والطلب والعرض والشرائح، ويشمل استراتيجيات المستوى الأول: التجزئة والاستهداف والتمييز والتموضع. أما الخيارات الأخرى: «E-marketing strategy» غير صحيح؛ إذ مهمتها تحديد مصادر الإيرادات واستراتيجيات المستوى الثاني: العرض والقيمة والتوزيع والاتصال وإدارة العلاقات؛ «Situation analysis» غير صحيح؛ إذ مهمته مراجعة التحليل البيئي وSWOT والخطة التسويقية الحالية وأهداف الأعمال الإلكترونية ومقاييس أدائها؛ «Objectives» غير صحيح؛ إذ مهمتها تحديد الأهداف العامة المنبثقة من استراتيجية الأعمال الإلكترونية.",
   "ref": {
    "url": "chapters/chapter-9-lesson.html#s9-5",
    "page": 195,
    "label": "Seven Elements"
-  }
+  },
+  "ar": {
+   "q": "تُحسم التجزئة والاستهداف والتمييز والتموضع بوصفها استراتيجيات من المستوى الأول، بعد تحليل فرص السوق والطلب والعرض والشرائح. إلى أيّ عنصر من عناصر الخطة تنتمي هذه المهمة؟",
+   "o": {
+    "E-marketing strategy": "استراتيجية التسويق الإلكتروني",
+    "Situation analysis": "تحليل الوضع",
+    "Objectives": "الأهداف",
+    "E-marketing strategic planning": "التخطيط الاستراتيجي للتسويق الإلكتروني"
+   }
+  },
+  "family": "ch9-plan-element-task",
+  "familyId": "ch9-ch9-plan-element-task",
+  "familyTitle": "عناصر خطة التسويق الإلكتروني بحسب مهمّتها",
+  "familyIntro": [
+   "تعرض هذه المجموعة مهامّ عملية، من مراجعة SWOT وتحديد الشرائح إلى التنبؤ بالإيرادات وقياس الأداء، وتطلب نسبتها إلى عنصر الخطة الصحيح.",
+   "هدفها التمييزي أن تميّز التخطيط الاستراتيجي من الاستراتيجية نفسها، وخطة التنفيذ من خطتي الميزانية والتقييم."
+  ],
+  "familyOrder": 2,
+  "familySize": 6,
+  "familyIndex": 2
  },
  {
   "origin": "gen",
   "type": "mcq",
-  "question": "The budget element of the plan involves:",
+  "question": "Revenue streams suggested by the e-business model are identified, and Tier 2 strategies design the basic offer, value, distribution, communication and relationship management. Which plan element is this?",
   "options": [
-   "Forecasting revenues and evaluating costs to reach goals",
-   "Choosing a logo",
-   "Segmenting customers only",
-   "Reviewing SWOT only"
+   "E-marketing strategic planning",
+   "Implementation plan",
+   "Budget",
+   "E-marketing strategy"
   ],
-  "answerIndex": 0,
-  "answer": "Forecasting revenues and evaluating costs to reach goals",
-  "explanation": "✅ هي مهمتا الميزانية بالكتاب. ❌ ليش الباقي غلط؟ «Reviewing SWOT only»: SWOT بتحليل الوضع.؛ «Segmenting customers only»: التجزئة Tier 1.؛ «Choosing a logo»: مو من مهام الميزانية..",
+  "answerIndex": 3,
+  "explanation": "الإجابة الصحيحة «E-marketing strategy»: مهمتها تحديد مصادر الإيرادات واستراتيجيات المستوى الثاني: العرض والقيمة والتوزيع والاتصال وإدارة العلاقات. أما الخيارات الأخرى: «E-marketing strategic planning» غير صحيح؛ إذ مهمته تحليل الفرص والطلب والعرض والشرائح، ويشمل استراتيجيات المستوى الأول: التجزئة والاستهداف والتمييز والتموضع؛ «Implementation plan» غير صحيح؛ إذ مهمتها تصميم تكتيكات المزيج التسويقي وإدارة العلاقات وجمع المعلومات والهياكل التنظيمية للتنفيذ؛ «Budget» غير صحيح؛ إذ مهمتها التنبؤ بالإيرادات وتقييم التكاليف اللازمة لتحقيق الأهداف.",
+  "ref": {
+   "url": "chapters/chapter-9-lesson.html#s9-5",
+   "page": 195,
+   "label": "Seven Elements"
+  },
   "ar": {
-   "q": "عنصر الميزانية في الخطة يتضمن:",
+   "q": "تُحدَّد مصادر الإيرادات التي يقترحها نموذج الأعمال الإلكترونية، وتصمّم استراتيجيات المستوى الثاني العرضَ الأساسي والقيمة والتوزيع والاتصال وإدارة العلاقات. إلى أيّ عنصر من عناصر الخطة تنتمي هذه المهمة؟",
    "o": {
-    "Forecasting revenues and evaluating costs to reach goals": "توقع الإيرادات وتقييم تكاليف تحقيق الأهداف",
-    "Choosing a logo": "اختيار شعار",
-    "Segmenting customers only": "تجزئة الزبائن فقط",
-    "Reviewing SWOT only": "مراجعة SWOT فقط"
+    "E-marketing strategic planning": "التخطيط الاستراتيجي للتسويق الإلكتروني",
+    "Implementation plan": "خطة التنفيذ",
+    "Budget": "الميزانية",
+    "E-marketing strategy": "استراتيجية التسويق الإلكتروني"
    }
   },
-  "book": null,
+  "family": "ch9-plan-element-task",
+  "familyId": "ch9-ch9-plan-element-task",
+  "familyTitle": "عناصر خطة التسويق الإلكتروني بحسب مهمّتها",
+  "familyIntro": [
+   "تعرض هذه المجموعة مهامّ عملية، من مراجعة SWOT وتحديد الشرائح إلى التنبؤ بالإيرادات وقياس الأداء، وتطلب نسبتها إلى عنصر الخطة الصحيح.",
+   "هدفها التمييزي أن تميّز التخطيط الاستراتيجي من الاستراتيجية نفسها، وخطة التنفيذ من خطتي الميزانية والتقييم."
+  ],
+  "familyOrder": 2,
+  "familySize": 6,
+  "familyIndex": 3
+ },
+ {
+  "origin": "gen",
+  "type": "mcq",
+  "question": "E-marketing mix tactics, relationship-management tactics, information-gathering tactics and the organizational structures for carrying out the plan are designed. Which plan element is this?",
+  "options": [
+   "Implementation plan",
+   "E-marketing strategy",
+   "Evaluation plan",
+   "Situation analysis"
+  ],
+  "answerIndex": 0,
+  "explanation": "الإجابة الصحيحة «Implementation plan»: مهمتها تصميم تكتيكات المزيج التسويقي وإدارة العلاقات وجمع المعلومات والهياكل التنظيمية للتنفيذ. أما الخيارات الأخرى: «E-marketing strategy» غير صحيح؛ إذ مهمتها تحديد مصادر الإيرادات واستراتيجيات المستوى الثاني: العرض والقيمة والتوزيع والاتصال وإدارة العلاقات؛ «Evaluation plan» غير صحيح؛ إذ مهمتها تحديد مقاييس الأداء المناسبة للحكم على نجاح الخطة؛ «Situation analysis» غير صحيح؛ إذ مهمته مراجعة التحليل البيئي وSWOT والخطة التسويقية الحالية وأهداف الأعمال الإلكترونية ومقاييس أدائها.",
   "ref": {
    "url": "chapters/chapter-9-lesson.html#s9-5",
    "page": 196,
    "label": "Seven Elements"
-  }
+  },
+  "ar": {
+   "q": "تُصمَّم تكتيكات المزيج التسويقي الإلكتروني وتكتيكات إدارة العلاقات وجمع المعلومات والهياكل التنظيمية اللازمة لتنفيذ الخطة. إلى أيّ عنصر من عناصر الخطة تنتمي هذه المهمة؟",
+   "o": {
+    "E-marketing strategy": "استراتيجية التسويق الإلكتروني",
+    "Evaluation plan": "خطة التقييم",
+    "Situation analysis": "تحليل الوضع",
+    "Implementation plan": "خطة التنفيذ"
+   }
+  },
+  "family": "ch9-plan-element-task",
+  "familyId": "ch9-ch9-plan-element-task",
+  "familyTitle": "عناصر خطة التسويق الإلكتروني بحسب مهمّتها",
+  "familyIntro": [
+   "تعرض هذه المجموعة مهامّ عملية، من مراجعة SWOT وتحديد الشرائح إلى التنبؤ بالإيرادات وقياس الأداء، وتطلب نسبتها إلى عنصر الخطة الصحيح.",
+   "هدفها التمييزي أن تميّز التخطيط الاستراتيجي من الاستراتيجية نفسها، وخطة التنفيذ من خطتي الميزانية والتقييم."
+  ],
+  "familyOrder": 2,
+  "familySize": 6,
+  "familyIndex": 4
  },
  {
   "origin": "gen",
   "type": "mcq",
-  "question": "Debeḥ’s store sells olive oil online and also tells brand stories. Its online presence is mainly:",
+  "question": "Revenues are forecast and the costs needed to reach the goals are evaluated. Which plan element is this?",
   "options": [
-   "Lead-generation only",
-   "Social network only",
-   "Portal",
-   "Transactional, blended with brand-building"
+   "Evaluation plan",
+   "Budget",
+   "Objectives",
+   "Implementation plan"
   ],
-  "answerIndex": 3,
-  "answer": "Transactional, blended with brand-building",
-  "explanation": "✅ البيع أونلاين معاملاتي، والقصص بناء علامة، والمزج طبيعي. ❌ ليش الباقي غلط؟ «Portal»: البوابة محتوى وروابط لغيرها.؛ «Lead-generation only»: المنتج بينشرى أونلاين فعلاً.؛ «Social network only»: التعليقات لمحة، مو الأساس..",
+  "answerIndex": 1,
+  "explanation": "الإجابة الصحيحة «Budget»: مهمتها التنبؤ بالإيرادات وتقييم التكاليف اللازمة لتحقيق الأهداف. أما الخيارات الأخرى: «Evaluation plan» غير صحيح؛ إذ مهمتها تحديد مقاييس الأداء المناسبة للحكم على نجاح الخطة؛ «Objectives» غير صحيح؛ إذ مهمتها تحديد الأهداف العامة المنبثقة من استراتيجية الأعمال الإلكترونية؛ «Implementation plan» غير صحيح؛ إذ مهمتها تصميم تكتيكات المزيج التسويقي وإدارة العلاقات وجمع المعلومات والهياكل التنظيمية للتنفيذ.",
+  "ref": {
+   "url": "chapters/chapter-9-lesson.html#s9-5",
+   "page": 196,
+   "label": "Seven Elements"
+  },
   "ar": {
-   "q": "متجر ديبة يبيع زيت الزيتون أونلاين ويروي قصص العلامة أيضاً. حضوره أونلاين أساساً:",
+   "q": "يُتنبَّأ بالإيرادات وتُقيَّم التكاليف اللازمة لتحقيق الأهداف. إلى أيّ عنصر من عناصر الخطة تنتمي هذه المهمة؟",
    "o": {
-    "Lead-generation only": "توليد عملاء محتملين فقط",
-    "Social network only": "شبكة اجتماعية فقط",
-    "Portal": "بوابة",
-    "Transactional, blended with brand-building": "معاملاتي ممزوج ببناء العلامة"
+    "Evaluation plan": "خطة التقييم",
+    "Objectives": "الأهداف",
+    "Implementation plan": "خطة التنفيذ",
+    "Budget": "الميزانية"
    }
   },
-  "book": null,
+  "family": "ch9-plan-element-task",
+  "familyId": "ch9-ch9-plan-element-task",
+  "familyTitle": "عناصر خطة التسويق الإلكتروني بحسب مهمّتها",
+  "familyIntro": [
+   "تعرض هذه المجموعة مهامّ عملية، من مراجعة SWOT وتحديد الشرائح إلى التنبؤ بالإيرادات وقياس الأداء، وتطلب نسبتها إلى عنصر الخطة الصحيح.",
+   "هدفها التمييزي أن تميّز التخطيط الاستراتيجي من الاستراتيجية نفسها، وخطة التنفيذ من خطتي الميزانية والتقييم."
+  ],
+  "familyOrder": 2,
+  "familySize": 6,
+  "familyIndex": 5
+ },
+ {
+  "origin": "gen",
+  "type": "mcq",
+  "question": "Appropriate performance metrics are identified so that success can be judged. Which plan element is this?",
+  "options": [
+   "Budget",
+   "Situation analysis",
+   "Evaluation plan",
+   "E-marketing strategic planning"
+  ],
+  "answerIndex": 2,
+  "explanation": "الإجابة الصحيحة «Evaluation plan»: مهمتها تحديد مقاييس الأداء المناسبة للحكم على نجاح الخطة. أما الخيارات الأخرى: «Budget» غير صحيح؛ إذ مهمتها التنبؤ بالإيرادات وتقييم التكاليف اللازمة لتحقيق الأهداف؛ «Situation analysis» غير صحيح؛ إذ مهمته مراجعة التحليل البيئي وSWOT والخطة التسويقية الحالية وأهداف الأعمال الإلكترونية ومقاييس أدائها؛ «E-marketing strategic planning» غير صحيح؛ إذ مهمته تحليل الفرص والطلب والعرض والشرائح، ويشمل استراتيجيات المستوى الأول: التجزئة والاستهداف والتمييز والتموضع.",
+  "ref": {
+   "url": "chapters/chapter-9-lesson.html#s9-5",
+   "page": 196,
+   "label": "Seven Elements"
+  },
+  "ar": {
+   "q": "تُحدَّد مقاييس الأداء المناسبة للحكم على نجاح الخطة. إلى أيّ عنصر من عناصر الخطة تنتمي هذه المهمة؟",
+   "o": {
+    "Budget": "الميزانية",
+    "Situation analysis": "تحليل الوضع",
+    "E-marketing strategic planning": "التخطيط الاستراتيجي للتسويق الإلكتروني",
+    "Evaluation plan": "خطة التقييم"
+   }
+  },
+  "family": "ch9-plan-element-task",
+  "familyId": "ch9-ch9-plan-element-task",
+  "familyTitle": "عناصر خطة التسويق الإلكتروني بحسب مهمّتها",
+  "familyIntro": [
+   "تعرض هذه المجموعة مهامّ عملية، من مراجعة SWOT وتحديد الشرائح إلى التنبؤ بالإيرادات وقياس الأداء، وتطلب نسبتها إلى عنصر الخطة الصحيح.",
+   "هدفها التمييزي أن تميّز التخطيط الاستراتيجي من الاستراتيجية نفسها، وخطة التنفيذ من خطتي الميزانية والتقييم."
+  ],
+  "familyOrder": 2,
+  "familySize": 6,
+  "familyIndex": 6
+ },
+ {
+  "origin": "gen",
+  "type": "mcq",
+  "question": "An online retailer makes its products available for online purchase, and its main business contribution is through sales of these products. Which type of online presence is this?",
+  "options": [
+   "Lead-generation site",
+   "Brand-building site",
+   "Transactional e-commerce site",
+   "Portal or media site"
+  ],
+  "answerIndex": 2,
+  "explanation": "الإجابة الصحيحة «Transactional e-commerce site»: فيه تُتاح المنتجات للشراء عبر الإنترنت ومساهمته الرئيسة هي المبيعات. أما الخيارات الأخرى: «Lead-generation site» غير صحيح؛ إذ يقدّم معلومات لتحفيز الشراء وبناء العلاقات، والمنتجات لا تُشترى عادةً عبر الإنترنت، ومساهمته تشجيع المبيعات خارج الإنترنت وتوليد الاستفسارات؛ «Brand-building site» غير صحيح؛ إذ يقدّم تجربة تدعم العلامة والحملات الحالية، والمنتجات لا تُشترى عادةً عبر الإنترنت، وهو شائع في السلع الاستهلاكية سريعة الحركة منخفضة القيمة عالية الحجم؛ «Portal or media site» غير صحيح؛ إذ هو بوابة إلى المعلومات والخدمات كمحرك بحث وأدلة وأخبار ومقارنة تسوّق، داخل الموقع وعبر روابط لمواقع أخرى.",
   "ref": {
    "url": "chapters/chapter-9-lesson.html#s9-6",
    "page": 196,
    "label": "Online Presence"
-  }
+  },
+  "ar": {
+   "q": "يتيح متجر إلكتروني منتجاته للشراء عبر الإنترنت، ومساهمته الرئيسة في العمل تأتي من مبيعات هذه المنتجات. ما نوع هذا الحضور الإلكتروني؟",
+   "o": {
+    "Lead-generation site": "موقع توليد العملاء المحتملين",
+    "Brand-building site": "موقع بناء العلامة التجارية",
+    "Portal or media site": "موقع بوابة أو وسائط",
+    "Transactional e-commerce site": "موقع تجارة إلكترونية للمعاملات"
+   }
+  },
+  "family": "ch9-online-presence-type",
+  "familyId": "ch9-ch9-online-presence-type",
+  "familyTitle": "أنواع الحضور الإلكتروني ووظيفة كلّ نوع",
+  "familyIntro": [
+   "تقارن هذه المجموعة مواقع تبيع مباشرة، أو تدعم المبيعات خارج الإنترنت، أو تبني العلامة، أو تعمل كبوّابة، أو تجمع المستهلكين للتفاعل.",
+   "هدفها التمييزي أن تحسم النوع من مصدر المساهمة الرئيس ووظيفة الموقع، لا من مجرّد وجود محتوى أو روابط فيه."
+  ],
+  "familyOrder": 3,
+  "familySize": 5,
+  "familyIndex": 1
  },
  {
   "origin": "gen",
   "type": "mcq",
-  "question": "A car manufacturer site that informs buyers and generates enquiries, without online purchase, is typically:",
+  "question": "A car manufacturer’s site provides information to stimulate purchase and build relationships; cars are not bought online, and the site mainly encourages offline sales and generates enquiries. Which type of online presence is this?",
   "options": [
-   "Services-oriented / lead-generation",
-   "Transactional",
-   "Community",
-   "Portal"
+   "Transactional e-commerce site",
+   "Brand-building site",
+   "Social network or community site",
+   "Lead-generation site"
   ],
-  "answerIndex": 0,
-  "answer": "Services-oriented / lead-generation",
-  "explanation": "✅ الكتاب بيذكر مصنّعي السيارات كمثال. ❌ ليش الباقي غلط؟ «Transactional»: ما في شراء أونلاين عادة.؛ «Portal»: مو بوابة روابط عامة.؛ «Community»: مو تفاعل C2C أساساً..",
+  "answerIndex": 3,
+  "explanation": "الإجابة الصحيحة «Lead-generation site»: يقدّم معلومات لتحفيز الشراء وبناء العلاقات، والمنتجات لا تُشترى عادةً عبر الإنترنت، ومساهمته تشجيع المبيعات خارج الإنترنت وتوليد الاستفسارات. أما الخيارات الأخرى: «Transactional e-commerce site» غير صحيح؛ إذ فيه تُتاح المنتجات للشراء عبر الإنترنت ومساهمته الرئيسة هي المبيعات؛ «Brand-building site» غير صحيح؛ إذ يقدّم تجربة تدعم العلامة والحملات الحالية، والمنتجات لا تُشترى عادةً عبر الإنترنت، وهو شائع في السلع الاستهلاكية سريعة الحركة منخفضة القيمة عالية الحجم؛ «Social network or community site» غير صحيح؛ إذ يتيح تفاعلات مجتمعية بين المستهلكين أنفسهم كالتعليقات والرسائل والتقييم والوسم.",
+  "ref": {
+   "url": "chapters/chapter-9-lesson.html#s9-6",
+   "page": 196,
+   "label": "Online Presence"
+  },
   "ar": {
-   "q": "موقع مصنّع سيارات يُعلم المشترين ويولّد استفسارات دون شراء أونلاين هو عادة:",
+   "q": "يقدّم موقع شركة لصناعة السيارات معلومات لتحفيز الشراء وبناء العلاقات؛ فالسيارات لا تُشترى عبر الإنترنت، والموقع يشجّع أساسًا المبيعات خارج الإنترنت ويولّد الاستفسارات. ما نوع هذا الحضور الإلكتروني؟",
    "o": {
-    "Services-oriented / lead-generation": "موجه للخدمات / توليد عملاء محتملين",
-    "Transactional": "معاملاتي",
-    "Community": "مجتمع",
-    "Portal": "بوابة"
+    "Transactional e-commerce site": "موقع تجارة إلكترونية للمعاملات",
+    "Brand-building site": "موقع بناء العلامة التجارية",
+    "Social network or community site": "موقع شبكة اجتماعية أو مجتمع",
+    "Lead-generation site": "موقع توليد العملاء المحتملين"
    }
   },
-  "book": null,
+  "family": "ch9-online-presence-type",
+  "familyId": "ch9-ch9-online-presence-type",
+  "familyTitle": "أنواع الحضور الإلكتروني ووظيفة كلّ نوع",
+  "familyIntro": [
+   "تقارن هذه المجموعة مواقع تبيع مباشرة، أو تدعم المبيعات خارج الإنترنت، أو تبني العلامة، أو تعمل كبوّابة، أو تجمع المستهلكين للتفاعل.",
+   "هدفها التمييزي أن تحسم النوع من مصدر المساهمة الرئيس ووظيفة الموقع، لا من مجرّد وجود محتوى أو روابط فيه."
+  ],
+  "familyOrder": 3,
+  "familySize": 5,
+  "familyIndex": 2
+ },
+ {
+  "origin": "gen",
+  "type": "mcq",
+  "question": "A fast-moving consumer goods site provides an experience supporting the brand and current campaigns through content integrated with social media, without online purchase of the product. Which type of online presence is this?",
+  "options": [
+   "Brand-building site",
+   "Lead-generation site",
+   "Transactional e-commerce site",
+   "Portal or media site"
+  ],
+  "answerIndex": 0,
+  "explanation": "الإجابة الصحيحة «Brand-building site»: يقدّم تجربة تدعم العلامة والحملات الحالية، والمنتجات لا تُشترى عادةً عبر الإنترنت، وهو شائع في السلع الاستهلاكية سريعة الحركة منخفضة القيمة عالية الحجم. أما الخيارات الأخرى: «Lead-generation site» غير صحيح؛ إذ يقدّم معلومات لتحفيز الشراء وبناء العلاقات، والمنتجات لا تُشترى عادةً عبر الإنترنت، ومساهمته تشجيع المبيعات خارج الإنترنت وتوليد الاستفسارات؛ «Transactional e-commerce site» غير صحيح؛ إذ فيه تُتاح المنتجات للشراء عبر الإنترنت ومساهمته الرئيسة هي المبيعات؛ «Portal or media site» غير صحيح؛ إذ هو بوابة إلى المعلومات والخدمات كمحرك بحث وأدلة وأخبار ومقارنة تسوّق، داخل الموقع وعبر روابط لمواقع أخرى.",
   "ref": {
    "url": "chapters/chapter-9-lesson.html#s9-6",
    "page": 197,
    "label": "Online Presence"
-  }
+  },
+  "ar": {
+   "q": "يقدّم موقع لسلع استهلاكية سريعة الحركة تجربة تدعم العلامة التجارية والحملات الحالية عبر محتوى مدمج مع وسائل التواصل الاجتماعي، دون شراء المنتج عبر الإنترنت. ما نوع هذا الحضور الإلكتروني؟",
+   "o": {
+    "Lead-generation site": "موقع توليد العملاء المحتملين",
+    "Transactional e-commerce site": "موقع تجارة إلكترونية للمعاملات",
+    "Portal or media site": "موقع بوابة أو وسائط",
+    "Brand-building site": "موقع بناء العلامة التجارية"
+   }
+  },
+  "family": "ch9-online-presence-type",
+  "familyId": "ch9-ch9-online-presence-type",
+  "familyTitle": "أنواع الحضور الإلكتروني ووظيفة كلّ نوع",
+  "familyIntro": [
+   "تقارن هذه المجموعة مواقع تبيع مباشرة، أو تدعم المبيعات خارج الإنترنت، أو تبني العلامة، أو تعمل كبوّابة، أو تجمع المستهلكين للتفاعل.",
+   "هدفها التمييزي أن تحسم النوع من مصدر المساهمة الرئيس ووظيفة الموقع، لا من مجرّد وجود محتوى أو روابط فيه."
+  ],
+  "familyOrder": 3,
+  "familySize": 5,
+  "familyIndex": 3
  },
  {
   "origin": "gen",
   "type": "mcq",
-  "question": "Portal/media sites typically earn revenue from:",
+  "question": "A site acts as a gateway to a search engine, directories, news, blog content and shopping comparison, both on the site and through links to other sites. Which type of online presence is this?",
   "options": [
-   "Customer defections",
-   "Advertising, affiliate commission, subscription or pay-per-view",
-   "Only offline rent",
-   "Only factory sales"
+   "Brand-building site",
+   "Portal or media site",
+   "Social network or community site",
+   "Lead-generation site"
   ],
   "answerIndex": 1,
-  "answer": "Advertising, affiliate commission, subscription or pay-per-view",
-  "explanation": "✅ هي خيارات إيراد الناشرين أونلاين بالكتاب. ❌ ليش الباقي غلط؟ «Only factory sales»: هي للمعاملاتي.؛ «Only offline rent»: مو مذكور.؛ «Customer defections»: الهروب خسارة مو إيراد..",
-  "ar": {
-   "q": "مواقع البوابة/الإعلام تكسب عادة من:",
-   "o": {
-    "Customer defections": "هروب الزبائن",
-    "Advertising, affiliate commission, subscription or pay-per-view": "الإعلان وعمولات الشركاء والاشتراك أو الدفع مقابل المشاهدة",
-    "Only offline rent": "إيجار أوفلاين فقط",
-    "Only factory sales": "مبيعات المصنع فقط"
-   }
-  },
-  "book": null,
+  "explanation": "الإجابة الصحيحة «Portal or media site»: هو بوابة إلى المعلومات والخدمات كمحرك بحث وأدلة وأخبار ومقارنة تسوّق، داخل الموقع وعبر روابط لمواقع أخرى. أما الخيارات الأخرى: «Brand-building site» غير صحيح؛ إذ يقدّم تجربة تدعم العلامة والحملات الحالية، والمنتجات لا تُشترى عادةً عبر الإنترنت، وهو شائع في السلع الاستهلاكية سريعة الحركة منخفضة القيمة عالية الحجم؛ «Social network or community site» غير صحيح؛ إذ يتيح تفاعلات مجتمعية بين المستهلكين أنفسهم كالتعليقات والرسائل والتقييم والوسم؛ «Lead-generation site» غير صحيح؛ إذ يقدّم معلومات لتحفيز الشراء وبناء العلاقات، والمنتجات لا تُشترى عادةً عبر الإنترنت، ومساهمته تشجيع المبيعات خارج الإنترنت وتوليد الاستفسارات.",
   "ref": {
    "url": "chapters/chapter-9-lesson.html#s9-6",
    "page": 197,
    "label": "Online Presence"
-  }
+  },
+  "ar": {
+   "q": "يعمل موقع كبوابة إلى محرك بحث وأدلة وأخبار ومحتوى مدونات ومقارنة للتسوّق، داخل الموقع نفسه وعبر روابط إلى مواقع أخرى. ما نوع هذا الحضور الإلكتروني؟",
+   "o": {
+    "Brand-building site": "موقع بناء العلامة التجارية",
+    "Social network or community site": "موقع شبكة اجتماعية أو مجتمع",
+    "Lead-generation site": "موقع توليد العملاء المحتملين",
+    "Portal or media site": "موقع بوابة أو وسائط"
+   }
+  },
+  "family": "ch9-online-presence-type",
+  "familyId": "ch9-ch9-online-presence-type",
+  "familyTitle": "أنواع الحضور الإلكتروني ووظيفة كلّ نوع",
+  "familyIntro": [
+   "تقارن هذه المجموعة مواقع تبيع مباشرة، أو تدعم المبيعات خارج الإنترنت، أو تبني العلامة، أو تعمل كبوّابة، أو تجمع المستهلكين للتفاعل.",
+   "هدفها التمييزي أن تحسم النوع من مصدر المساهمة الرئيس ووظيفة الموقع، لا من مجرّد وجود محتوى أو روابط فيه."
+  ],
+  "familyOrder": 3,
+  "familySize": 5,
+  "familyIndex": 4
  },
  {
   "origin": "gen",
   "type": "mcq",
-  "question": "Social network/community sites are characterised by:",
+  "question": "A site enables consumers to interact with each other by posting comments and replies, sending messages, rating content and tagging it. Which type of online presence is this?",
   "options": [
-   "C2C interactions such as comments, messages, rating and tagging",
-   "No user interaction",
-   "Offline-only sales",
-   "Only fixed catalog prices"
+   "Portal or media site",
+   "Transactional e-commerce site",
+   "Social network or community site",
+   "Brand-building site"
   ],
-  "answerIndex": 0,
-  "answer": "C2C interactions such as comments, messages, rating and tagging",
-  "explanation": "✅ متل Facebook وLinkedIn. ❌ ليش الباقي غلط؟ «No user interaction»: التفاعل قلبها.؛ «Only fixed catalog prices»: التسعير مو تعريفها.؛ «Offline-only sales»: هي أونلاين أصلاً..",
-  "ar": {
-   "q": "مواقع الشبكات الاجتماعية/المجتمع تتميز بـ:",
-   "o": {
-    "C2C interactions such as comments, messages, rating and tagging": "تفاعلات C2C كالتعليقات والرسائل والتقييم والوسم",
-    "No user interaction": "غياب تفاعل المستخدمين",
-    "Offline-only sales": "مبيعات أوفلاين فقط",
-    "Only fixed catalog prices": "أسعار كتالوج ثابتة فقط"
-   }
-  },
-  "book": null,
+  "answerIndex": 2,
+  "explanation": "الإجابة الصحيحة «Social network or community site»: يتيح تفاعلات مجتمعية بين المستهلكين أنفسهم كالتعليقات والرسائل والتقييم والوسم. أما الخيارات الأخرى: «Portal or media site» غير صحيح؛ إذ هو بوابة إلى المعلومات والخدمات كمحرك بحث وأدلة وأخبار ومقارنة تسوّق، داخل الموقع وعبر روابط لمواقع أخرى؛ «Transactional e-commerce site» غير صحيح؛ إذ فيه تُتاح المنتجات للشراء عبر الإنترنت ومساهمته الرئيسة هي المبيعات؛ «Brand-building site» غير صحيح؛ إذ يقدّم تجربة تدعم العلامة والحملات الحالية، والمنتجات لا تُشترى عادةً عبر الإنترنت، وهو شائع في السلع الاستهلاكية سريعة الحركة منخفضة القيمة عالية الحجم.",
   "ref": {
    "url": "chapters/chapter-9-lesson.html#s9-6",
    "page": 197,
    "label": "Online Presence"
-  }
+  },
+  "ar": {
+   "q": "يتيح موقع للمستهلكين التفاعل فيما بينهم بنشر التعليقات والردود وإرسال الرسائل وتقييم المحتوى ووسمه. ما نوع هذا الحضور الإلكتروني؟",
+   "o": {
+    "Portal or media site": "موقع بوابة أو وسائط",
+    "Transactional e-commerce site": "موقع تجارة إلكترونية للمعاملات",
+    "Brand-building site": "موقع بناء العلامة التجارية",
+    "Social network or community site": "موقع شبكة اجتماعية أو مجتمع"
+   }
+  },
+  "family": "ch9-online-presence-type",
+  "familyId": "ch9-ch9-online-presence-type",
+  "familyTitle": "أنواع الحضور الإلكتروني ووظيفة كلّ نوع",
+  "familyIntro": [
+   "تقارن هذه المجموعة مواقع تبيع مباشرة، أو تدعم المبيعات خارج الإنترنت، أو تبني العلامة، أو تعمل كبوّابة، أو تجمع المستهلكين للتفاعل.",
+   "هدفها التمييزي أن تحسم النوع من مصدر المساهمة الرئيس ووظيفة الموقع، لا من مجرّد وجود محتوى أو روابط فيه."
+  ],
+  "familyOrder": 3,
+  "familySize": 5,
+  "familyIndex": 5
+ },
+ {
+  "origin": "gen",
+  "type": "mcq",
+  "question": "A firm researches customers’ needs and decides how to vary the core product and what additional services and benefits to build around it online. Which element of the marketing mix is this mainly?",
+  "options": [
+   "Price",
+   "Place",
+   "Promotion",
+   "Product"
+  ],
+  "answerIndex": 3,
+  "explanation": "الإجابة الصحيحة «Product»: يتعلق ببحث حاجات العملاء وتطوير المنتجات، وبالمنتج الأساسي الذي يشتريه المستهلك لتلبية حاجته والمنتج الموسّع من خدمات ومزايا إضافية حوله. أما الخيارات الأخرى: «Price» غير صحيح؛ إذ يتعلق بتحديد الأسعار ونماذج التسعير، ومن آثار الإنترنت فيه شفافية الأسعار والضغط النزولي والتسعير الديناميكي واختبار الأسعار والمزادات؛ «Place» غير صحيح؛ إذ يتعلق بتوزيع المنتجات بما يناسب الطلب مع تقليل تكاليف المخزون والنقل والتخزين، وبالظهور على مواقع الطرف الثالث كمحركات البحث والبوابات ومواقع المقارنة؛ «Promotion» غير صحيح؛ إذ يتعلق بالتواصل مع العملاء وأصحاب المصلحة لتعريفهم بالمنتج والمنظمة، وباستخدام الاتصالات من اكتساب العملاء إلى الاحتفاظ بهم.",
+  "ref": {
+   "url": "chapters/chapter-9-lesson.html#s9-7",
+   "page": 199,
+   "label": "Marketing Mix"
+  },
+  "ar": {
+   "q": "تبحث شركة في حاجات عملائها وتقرّر كيف تغيّر المنتج الأساسي وما الخدمات والمزايا الإضافية التي تبنيها حوله عبر الإنترنت. إلى أيّ عنصر من عناصر المزيج التسويقي ينتمي هذا القرار أساسًا؟",
+   "o": {
+    "Price": "السعر",
+    "Place": "المكان (التوزيع)",
+    "Promotion": "الترويج",
+    "Product": "المنتج"
+   }
+  },
+  "family": "ch9-marketing-mix-element",
+  "familyId": "ch9-ch9-marketing-mix-element",
+  "familyTitle": "المزيج التسويقي الإلكتروني: المنتج والسعر والمكان والترويج",
+  "familyIntro": [
+   "تضع هذه المجموعة قرارات تطوير العرض والتسعير والظهور في محركات البحث والاتصالات التسويقية أمام عناصر المزيج الأربعة.",
+   "هدفها التمييزي أن تفرّق خصوصًا بين «المكان» بمعنى قنوات الوصول والظهور، و«الترويج» بمعنى التواصل وكسب الزيارات."
+  ],
+  "familyOrder": 4,
+  "familySize": 4,
+  "familyIndex": 1
+ },
+ {
+  "origin": "gen",
+  "type": "mcq",
+  "question": "Because prices are easy to compare online, a firm faces downward pressure and considers dynamic pricing, price testing and auctions. Which element of the marketing mix is this mainly?",
+  "options": [
+   "Price",
+   "Product",
+   "Place",
+   "Promotion"
+  ],
+  "answerIndex": 0,
+  "explanation": "الإجابة الصحيحة «Price»: يتعلق بتحديد الأسعار ونماذج التسعير، ومن آثار الإنترنت فيه شفافية الأسعار والضغط النزولي والتسعير الديناميكي واختبار الأسعار والمزادات. أما الخيارات الأخرى: «Product» غير صحيح؛ إذ يتعلق ببحث حاجات العملاء وتطوير المنتجات، وبالمنتج الأساسي الذي يشتريه المستهلك لتلبية حاجته والمنتج الموسّع من خدمات ومزايا إضافية حوله؛ «Place» غير صحيح؛ إذ يتعلق بتوزيع المنتجات بما يناسب الطلب مع تقليل تكاليف المخزون والنقل والتخزين، وبالظهور على مواقع الطرف الثالث كمحركات البحث والبوابات ومواقع المقارنة؛ «Promotion» غير صحيح؛ إذ يتعلق بالتواصل مع العملاء وأصحاب المصلحة لتعريفهم بالمنتج والمنظمة، وباستخدام الاتصالات من اكتساب العملاء إلى الاحتفاظ بهم.",
+  "ref": {
+   "url": "chapters/chapter-9-lesson.html#s9-7",
+   "page": 200,
+   "label": "Marketing Mix"
+  },
+  "ar": {
+   "q": "لأن مقارنة الأسعار عبر الإنترنت سهلة، تواجه شركة ضغطًا نزوليًا على أسعارها وتدرس التسعير الديناميكي واختبار الأسعار والمزادات. إلى أيّ عنصر من عناصر المزيج التسويقي ينتمي هذا أساسًا؟",
+   "o": {
+    "Product": "المنتج",
+    "Place": "المكان (التوزيع)",
+    "Promotion": "الترويج",
+    "Price": "السعر"
+   }
+  },
+  "family": "ch9-marketing-mix-element",
+  "familyId": "ch9-ch9-marketing-mix-element",
+  "familyTitle": "المزيج التسويقي الإلكتروني: المنتج والسعر والمكان والترويج",
+  "familyIntro": [
+   "تضع هذه المجموعة قرارات تطوير العرض والتسعير والظهور في محركات البحث والاتصالات التسويقية أمام عناصر المزيج الأربعة.",
+   "هدفها التمييزي أن تفرّق خصوصًا بين «المكان» بمعنى قنوات الوصول والظهور، و«الترويج» بمعنى التواصل وكسب الزيارات."
+  ],
+  "familyOrder": 4,
+  "familySize": 4,
+  "familyIndex": 2
+ },
+ {
+  "origin": "gen",
+  "type": "mcq",
+  "question": "A retailer maximises its representation and visibility on search engines, online portals and product-comparison sites used by its target audience. Which element of the marketing mix is this mainly?",
+  "options": [
+   "Product",
+   "Place",
+   "Price",
+   "Promotion"
+  ],
+  "answerIndex": 1,
+  "explanation": "الإجابة الصحيحة «Place»: يتعلق بتوزيع المنتجات بما يناسب الطلب مع تقليل تكاليف المخزون والنقل والتخزين، وبالظهور على مواقع الطرف الثالث كمحركات البحث والبوابات ومواقع المقارنة. أما الخيارات الأخرى: «Product» غير صحيح؛ إذ يتعلق ببحث حاجات العملاء وتطوير المنتجات، وبالمنتج الأساسي الذي يشتريه المستهلك لتلبية حاجته والمنتج الموسّع من خدمات ومزايا إضافية حوله؛ «Price» غير صحيح؛ إذ يتعلق بتحديد الأسعار ونماذج التسعير، ومن آثار الإنترنت فيه شفافية الأسعار والضغط النزولي والتسعير الديناميكي واختبار الأسعار والمزادات؛ «Promotion» غير صحيح؛ إذ يتعلق بالتواصل مع العملاء وأصحاب المصلحة لتعريفهم بالمنتج والمنظمة، وباستخدام الاتصالات من اكتساب العملاء إلى الاحتفاظ بهم.",
+  "ref": {
+   "url": "chapters/chapter-9-lesson.html#s9-7",
+   "page": 200,
+   "label": "Marketing Mix"
+  },
+  "ar": {
+   "q": "يعظّم متجر تجزئة حضوره وظهوره على محركات البحث والبوابات الإلكترونية ومواقع مقارنة المنتجات التي يستخدمها جمهوره المستهدف. إلى أيّ عنصر من عناصر المزيج التسويقي ينتمي هذا أساسًا؟",
+   "o": {
+    "Product": "المنتج",
+    "Price": "السعر",
+    "Promotion": "الترويج",
+    "Place": "المكان (التوزيع)"
+   }
+  },
+  "family": "ch9-marketing-mix-element",
+  "familyId": "ch9-ch9-marketing-mix-element",
+  "familyTitle": "المزيج التسويقي الإلكتروني: المنتج والسعر والمكان والترويج",
+  "familyIntro": [
+   "تضع هذه المجموعة قرارات تطوير العرض والتسعير والظهور في محركات البحث والاتصالات التسويقية أمام عناصر المزيج الأربعة.",
+   "هدفها التمييزي أن تفرّق خصوصًا بين «المكان» بمعنى قنوات الوصول والظهور، و«الترويج» بمعنى التواصل وكسب الزيارات."
+  ],
+  "familyOrder": 4,
+  "familySize": 4,
+  "familyIndex": 3
+ },
+ {
+  "origin": "gen",
+  "type": "mcq",
+  "question": "A firm integrates advertising, sales promotions, public relations and direct marketing online to gain first visits and repeat visits. Which element of the marketing mix is this mainly?",
+  "options": [
+   "Product",
+   "Price",
+   "Promotion",
+   "Place"
+  ],
+  "answerIndex": 2,
+  "explanation": "الإجابة الصحيحة «Promotion»: يتعلق بالتواصل مع العملاء وأصحاب المصلحة لتعريفهم بالمنتج والمنظمة، وباستخدام الاتصالات من اكتساب العملاء إلى الاحتفاظ بهم. أما الخيارات الأخرى: «Product» غير صحيح؛ إذ يتعلق ببحث حاجات العملاء وتطوير المنتجات، وبالمنتج الأساسي الذي يشتريه المستهلك لتلبية حاجته والمنتج الموسّع من خدمات ومزايا إضافية حوله؛ «Price» غير صحيح؛ إذ يتعلق بتحديد الأسعار ونماذج التسعير، ومن آثار الإنترنت فيه شفافية الأسعار والضغط النزولي والتسعير الديناميكي واختبار الأسعار والمزادات؛ «Place» غير صحيح؛ إذ يتعلق بتوزيع المنتجات بما يناسب الطلب مع تقليل تكاليف المخزون والنقل والتخزين، وبالظهور على مواقع الطرف الثالث كمحركات البحث والبوابات ومواقع المقارنة.",
+  "ref": {
+   "url": "chapters/chapter-9-lesson.html#s9-7",
+   "page": 202,
+   "label": "Marketing Mix"
+  },
+  "ar": {
+   "q": "تدمج شركة الإعلان وتنشيط المبيعات والعلاقات العامة والتسويق المباشر عبر الإنترنت لكسب الزيارات الأولى والزيارات المتكررة. إلى أيّ عنصر من عناصر المزيج التسويقي ينتمي هذا أساسًا؟",
+   "o": {
+    "Product": "المنتج",
+    "Price": "السعر",
+    "Place": "المكان (التوزيع)",
+    "Promotion": "الترويج"
+   }
+  },
+  "family": "ch9-marketing-mix-element",
+  "familyId": "ch9-ch9-marketing-mix-element",
+  "familyTitle": "المزيج التسويقي الإلكتروني: المنتج والسعر والمكان والترويج",
+  "familyIntro": [
+   "تضع هذه المجموعة قرارات تطوير العرض والتسعير والظهور في محركات البحث والاتصالات التسويقية أمام عناصر المزيج الأربعة.",
+   "هدفها التمييزي أن تفرّق خصوصًا بين «المكان» بمعنى قنوات الوصول والظهور، و«الترويج» بمعنى التواصل وكسب الزيارات."
+  ],
+  "familyOrder": 4,
+  "familySize": 4,
+  "familyIndex": 4
+ },
+ {
+  "origin": "gen",
+  "type": "mcq",
+  "question": "A marketing video is targeted to a viewer’s own interests and community memberships rather than shown to everyone alike. Which feature of e-marketing does this show?",
+  "options": [
+   "Personalized",
+   "Participatory",
+   "Peer-to-peer",
+   "Communal"
+  ],
+  "answerIndex": 0,
+  "explanation": "الإجابة الصحيحة «Personalized»: يعني أن الرسالة مهيأة بحسب اهتمامات الفرد وحاجاته. أما الخيارات الأخرى: «Participatory» غير صحيح؛ إذ يعني أن العملاء يتفاعلون ويشاركون بدل تلقّي الرسائل فقط؛ «Peer-to-peer» غير صحيح؛ إذ يعني أن التواصل يجري بين العملاء أنفسهم بوصفهم أندادًا؛ «Communal» غير صحيح؛ إذ يعني بناء مجتمع حول العلامة التجارية.",
+  "ref": {
+   "url": "chapters/chapter-9-lesson.html#s9-3",
+   "page": 191,
+   "label": "Four Features"
+  },
+  "ar": {
+   "q": "يُوجَّه فيديو تسويقي بحسب اهتمامات المشاهد نفسه وعضوياته المجتمعية، بدل عرضه على الجميع بالصورة ذاتها. أيّ سمة من سمات التسويق الإلكتروني يُظهر هذا؟",
+   "o": {
+    "Participatory": "تشاركي",
+    "Peer-to-peer": "من نظير إلى نظير",
+    "Communal": "مجتمعي",
+    "Personalized": "مخصّص شخصيًا"
+   }
+  },
+  "family": "ch9-four-features",
+  "familyId": "ch9-ch9-four-features",
+  "familyTitle": "سمات التسويق الإلكتروني الأربع في موقف واحد",
+  "familyIntro": [
+   "تدور هذه المجموعة حول فيديو تسويقي يُوجَّه بحسب الاهتمامات، ويتفاعل معه العملاء، ويتبادلونه فيما بينهم، ويبني مجتمعًا حول العلامة.",
+   "هدفها التمييزي أن تميّز التخصيص من التفاعلية، والتواصل بين العملاء من بناء المجتمع، رغم اجتماعها في الموقف نفسه."
+  ],
+  "familyOrder": 5,
+  "familySize": 4,
+  "familyIndex": 1
+ },
+ {
+  "origin": "gen",
+  "type": "mcq",
+  "question": "Customers interact with the marketing content and take part in it instead of only receiving a message, unlike a television commercial. Which feature of e-marketing does this show?",
+  "options": [
+   "Personalized",
+   "Participatory",
+   "Peer-to-peer",
+   "Communal"
+  ],
+  "answerIndex": 1,
+  "explanation": "الإجابة الصحيحة «Participatory»: يعني أن العملاء يتفاعلون ويشاركون بدل تلقّي الرسائل فقط. أما الخيارات الأخرى: «Personalized» غير صحيح؛ إذ يعني أن الرسالة مهيأة بحسب اهتمامات الفرد وحاجاته؛ «Peer-to-peer» غير صحيح؛ إذ يعني أن التواصل يجري بين العملاء أنفسهم بوصفهم أندادًا؛ «Communal» غير صحيح؛ إذ يعني بناء مجتمع حول العلامة التجارية.",
+  "ref": {
+   "url": "chapters/chapter-9-lesson.html#s9-3",
+   "page": 191,
+   "label": "Four Features"
+  },
+  "ar": {
+   "q": "يتفاعل العملاء مع المحتوى التسويقي ويشاركون فيه بدل تلقّي الرسالة فقط، بخلاف الإعلان التلفزيوني. أيّ سمة من سمات التسويق الإلكتروني يُظهر هذا؟",
+   "o": {
+    "Personalized": "مخصّص شخصيًا",
+    "Peer-to-peer": "من نظير إلى نظير",
+    "Communal": "مجتمعي",
+    "Participatory": "تشاركي"
+   }
+  },
+  "family": "ch9-four-features",
+  "familyId": "ch9-ch9-four-features",
+  "familyTitle": "سمات التسويق الإلكتروني الأربع في موقف واحد",
+  "familyIntro": [
+   "تدور هذه المجموعة حول فيديو تسويقي يُوجَّه بحسب الاهتمامات، ويتفاعل معه العملاء، ويتبادلونه فيما بينهم، ويبني مجتمعًا حول العلامة.",
+   "هدفها التمييزي أن تميّز التخصيص من التفاعلية، والتواصل بين العملاء من بناء المجتمع، رغم اجتماعها في الموقف نفسه."
+  ],
+  "familyOrder": 5,
+  "familySize": 4,
+  "familyIndex": 2
+ },
+ {
+  "origin": "gen",
+  "type": "mcq",
+  "question": "Customers share the video with each other using a Like or a tag, so communication runs between customers themselves. Which feature of e-marketing does this show?",
+  "options": [
+   "Personalized",
+   "Participatory",
+   "Peer-to-peer",
+   "Communal"
+  ],
+  "answerIndex": 2,
+  "explanation": "الإجابة الصحيحة «Peer-to-peer»: يعني أن التواصل يجري بين العملاء أنفسهم بوصفهم أندادًا. أما الخيارات الأخرى: «Personalized» غير صحيح؛ إذ يعني أن الرسالة مهيأة بحسب اهتمامات الفرد وحاجاته؛ «Participatory» غير صحيح؛ إذ يعني أن العملاء يتفاعلون ويشاركون بدل تلقّي الرسائل فقط؛ «Communal» غير صحيح؛ إذ يعني بناء مجتمع حول العلامة التجارية.",
+  "ref": {
+   "url": "chapters/chapter-9-lesson.html#s9-3",
+   "page": 191,
+   "label": "Four Features"
+  },
+  "ar": {
+   "q": "يتبادل العملاء الفيديو فيما بينهم بالإعجاب أو الوسم، فيجري التواصل بين العملاء أنفسهم. أيّ سمة من سمات التسويق الإلكتروني يُظهر هذا؟",
+   "o": {
+    "Personalized": "مخصّص شخصيًا",
+    "Participatory": "تشاركي",
+    "Communal": "مجتمعي",
+    "Peer-to-peer": "من نظير إلى نظير"
+   }
+  },
+  "family": "ch9-four-features",
+  "familyId": "ch9-ch9-four-features",
+  "familyTitle": "سمات التسويق الإلكتروني الأربع في موقف واحد",
+  "familyIntro": [
+   "تدور هذه المجموعة حول فيديو تسويقي يُوجَّه بحسب الاهتمامات، ويتفاعل معه العملاء، ويتبادلونه فيما بينهم، ويبني مجتمعًا حول العلامة.",
+   "هدفها التمييزي أن تميّز التخصيص من التفاعلية، والتواصل بين العملاء من بناء المجتمع، رغم اجتماعها في الموقف نفسه."
+  ],
+  "familyOrder": 5,
+  "familySize": 4,
+  "familyIndex": 3
+ },
+ {
+  "origin": "gen",
+  "type": "mcq",
+  "question": "The marketing builds a community of customers around the brand rather than addressing isolated individuals. Which feature of e-marketing does this show?",
+  "options": [
+   "Personalized",
+   "Participatory",
+   "Peer-to-peer",
+   "Communal"
+  ],
+  "answerIndex": 3,
+  "explanation": "الإجابة الصحيحة «Communal»: يعني بناء مجتمع حول العلامة التجارية. أما الخيارات الأخرى: «Personalized» غير صحيح؛ إذ يعني أن الرسالة مهيأة بحسب اهتمامات الفرد وحاجاته؛ «Participatory» غير صحيح؛ إذ يعني أن العملاء يتفاعلون ويشاركون بدل تلقّي الرسائل فقط؛ «Peer-to-peer» غير صحيح؛ إذ يعني أن التواصل يجري بين العملاء أنفسهم بوصفهم أندادًا.",
+  "ref": {
+   "url": "chapters/chapter-9-lesson.html#s9-3",
+   "page": 191,
+   "label": "Four Features"
+  },
+  "ar": {
+   "q": "يبني التسويق مجتمعًا من العملاء حول العلامة التجارية بدل مخاطبة أفراد منعزلين. أيّ سمة من سمات التسويق الإلكتروني يُظهر هذا؟",
+   "o": {
+    "Personalized": "مخصّص شخصيًا",
+    "Participatory": "تشاركي",
+    "Peer-to-peer": "من نظير إلى نظير",
+    "Communal": "مجتمعي"
+   }
+  },
+  "family": "ch9-four-features",
+  "familyId": "ch9-ch9-four-features",
+  "familyTitle": "سمات التسويق الإلكتروني الأربع في موقف واحد",
+  "familyIntro": [
+   "تدور هذه المجموعة حول فيديو تسويقي يُوجَّه بحسب الاهتمامات، ويتفاعل معه العملاء، ويتبادلونه فيما بينهم، ويبني مجتمعًا حول العلامة.",
+   "هدفها التمييزي أن تميّز التخصيص من التفاعلية، والتواصل بين العملاء من بناء المجتمع، رغم اجتماعها في الموقف نفسه."
+  ],
+  "familyOrder": 5,
+  "familySize": 4,
+  "familyIndex": 4
+ },
+ {
+  "origin": "gen",
+  "type": "mcq",
+  "question": "Online mass customization, personalization, 24/7 convenience and self-service ordering and tracking are ways e-marketing contributes to a business model by doing what?",
+  "options": [
+   "Decreases costs",
+   "Increases benefits",
+   "Increases revenues",
+   "Decreases value"
+  ],
+  "answerIndex": 1,
+  "explanation": "الإجابة الصحيحة «Increases benefits»: من أمثلته في الكتاب التخصيص الشامل عبر الإنترنت والتخصيص الشخصي والراحة على مدار الساعة والخدمة الذاتية. أما الخيارات الأخرى: «Decreases costs» غير صحيح؛ إذ من أمثلته في الكتاب التوزيع منخفض التكلفة لرسائل الاتصال وللمنتجات الرقمية وخفض تكاليف معالجة المعاملات وخدمة العملاء؛ «Increases revenues» غير صحيح؛ إذ من أمثلته في الكتاب رسوم المنتجات والمعلومات والإعلان والاشتراك والعمولة على المعاملة أو الإحالة والوصول إلى أسواق جديدة وزيادة حصة المحفظة؛ «Decreases value» غير صحيح؛ إذ يحدث حين تكون المواقع معقدة والمعلومات صعبة الإيجاد والمشكلات التقنية تقطع الوصول إلى البيانات أو التسوق.",
+  "ref": {
+   "url": "chapters/chapter-9-lesson.html#s9-2",
+   "page": 190,
+   "label": "Business Models"
+  },
+  "ar": {
+   "q": "التخصيص الشامل عبر الإنترنت والتخصيص الشخصي والراحة على مدار الساعة والطلب والتتبع بالخدمة الذاتية: بأيّ طريقة يساهم التسويق الإلكتروني عبرها في نموذج الأعمال؟",
+   "o": {
+    "Decreases costs": "يخفّض التكاليف",
+    "Increases revenues": "يزيد الإيرادات",
+    "Decreases value": "يُنقص القيمة",
+    "Increases benefits": "يزيد المنافع"
+   }
+  },
+  "family": "ch9-business-model-contribution",
+  "familyId": "ch9-ch9-business-model-contribution",
+  "familyTitle": "كيف يساهم التسويق الإلكتروني في نموذج الأعمال؟",
+  "familyIntro": [
+   "تجمع هذه المجموعة منافع مثل التخصيص والراحة، وخفض التكاليف، ورسوم الاشتراك والعمولات، وأثر تعقيد المواقع في قيمة أصحاب المصلحة.",
+   "هدفها التمييزي أن تفرّق بين إضافة قيمة للعميل، وخفض التكلفة، وخلق إيرادات جديدة، وتدمير القيمة عند سوء التنفيذ."
+  ],
+  "familyOrder": 6,
+  "familySize": 4,
+  "familyIndex": 1
+ },
+ {
+  "origin": "gen",
+  "type": "mcq",
+  "question": "Low-cost distribution of e-mail messages and digital products, and lower transaction-processing and customer-service costs, are ways e-marketing contributes to a business model by doing what?",
+  "options": [
+   "Increases benefits",
+   "Increases revenues",
+   "Decreases costs",
+   "Decreases value"
+  ],
+  "answerIndex": 2,
+  "explanation": "الإجابة الصحيحة «Decreases costs»: من أمثلته في الكتاب التوزيع منخفض التكلفة لرسائل الاتصال وللمنتجات الرقمية وخفض تكاليف معالجة المعاملات وخدمة العملاء. أما الخيارات الأخرى: «Increases benefits» غير صحيح؛ إذ من أمثلته في الكتاب التخصيص الشامل عبر الإنترنت والتخصيص الشخصي والراحة على مدار الساعة والخدمة الذاتية؛ «Increases revenues» غير صحيح؛ إذ من أمثلته في الكتاب رسوم المنتجات والمعلومات والإعلان والاشتراك والعمولة على المعاملة أو الإحالة والوصول إلى أسواق جديدة وزيادة حصة المحفظة؛ «Decreases value» غير صحيح؛ إذ يحدث حين تكون المواقع معقدة والمعلومات صعبة الإيجاد والمشكلات التقنية تقطع الوصول إلى البيانات أو التسوق.",
+  "ref": {
+   "url": "chapters/chapter-9-lesson.html#s9-2",
+   "page": 190,
+   "label": "Business Models"
+  },
+  "ar": {
+   "q": "التوزيع منخفض التكلفة لرسائل البريد الإلكتروني والمنتجات الرقمية، وخفض تكاليف معالجة المعاملات وخدمة العملاء: بأيّ طريقة يساهم التسويق الإلكتروني عبرها في نموذج الأعمال؟",
+   "o": {
+    "Increases benefits": "يزيد المنافع",
+    "Increases revenues": "يزيد الإيرادات",
+    "Decreases value": "يُنقص القيمة",
+    "Decreases costs": "يخفّض التكاليف"
+   }
+  },
+  "family": "ch9-business-model-contribution",
+  "familyId": "ch9-ch9-business-model-contribution",
+  "familyTitle": "كيف يساهم التسويق الإلكتروني في نموذج الأعمال؟",
+  "familyIntro": [
+   "تجمع هذه المجموعة منافع مثل التخصيص والراحة، وخفض التكاليف، ورسوم الاشتراك والعمولات، وأثر تعقيد المواقع في قيمة أصحاب المصلحة.",
+   "هدفها التمييزي أن تفرّق بين إضافة قيمة للعميل، وخفض التكلفة، وخلق إيرادات جديدة، وتدمير القيمة عند سوء التنفيذ."
+  ],
+  "familyOrder": 6,
+  "familySize": 4,
+  "familyIndex": 2
+ },
+ {
+  "origin": "gen",
+  "type": "mcq",
+  "question": "Subscription fees, commission on a transaction or referral, reaching new markets and increasing current customers’ share of wallet are ways e-marketing contributes to a business model by doing what?",
+  "options": [
+   "Increases benefits",
+   "Decreases costs",
+   "Decreases value",
+   "Increases revenues"
+  ],
+  "answerIndex": 3,
+  "explanation": "الإجابة الصحيحة «Increases revenues»: من أمثلته في الكتاب رسوم المنتجات والمعلومات والإعلان والاشتراك والعمولة على المعاملة أو الإحالة والوصول إلى أسواق جديدة وزيادة حصة المحفظة. أما الخيارات الأخرى: «Increases benefits» غير صحيح؛ إذ من أمثلته في الكتاب التخصيص الشامل عبر الإنترنت والتخصيص الشخصي والراحة على مدار الساعة والخدمة الذاتية؛ «Decreases costs» غير صحيح؛ إذ من أمثلته في الكتاب التوزيع منخفض التكلفة لرسائل الاتصال وللمنتجات الرقمية وخفض تكاليف معالجة المعاملات وخدمة العملاء؛ «Decreases value» غير صحيح؛ إذ يحدث حين تكون المواقع معقدة والمعلومات صعبة الإيجاد والمشكلات التقنية تقطع الوصول إلى البيانات أو التسوق.",
+  "ref": {
+   "url": "chapters/chapter-9-lesson.html#s9-2",
+   "page": 190,
+   "label": "Business Models"
+  },
+  "ar": {
+   "q": "رسوم الاشتراك والعمولة على معاملة أو إحالة والوصول إلى أسواق جديدة وزيادة حصة المحفظة لدى العملاء الحاليين: بأيّ طريقة يساهم التسويق الإلكتروني عبرها في نموذج الأعمال؟",
+   "o": {
+    "Increases benefits": "يزيد المنافع",
+    "Decreases costs": "يخفّض التكاليف",
+    "Decreases value": "يُنقص القيمة",
+    "Increases revenues": "يزيد الإيرادات"
+   }
+  },
+  "family": "ch9-business-model-contribution",
+  "familyId": "ch9-ch9-business-model-contribution",
+  "familyTitle": "كيف يساهم التسويق الإلكتروني في نموذج الأعمال؟",
+  "familyIntro": [
+   "تجمع هذه المجموعة منافع مثل التخصيص والراحة، وخفض التكاليف، ورسوم الاشتراك والعمولات، وأثر تعقيد المواقع في قيمة أصحاب المصلحة.",
+   "هدفها التمييزي أن تفرّق بين إضافة قيمة للعميل، وخفض التكلفة، وخلق إيرادات جديدة، وتدمير القيمة عند سوء التنفيذ."
+  ],
+  "familyOrder": 6,
+  "familySize": 4,
+  "familyIndex": 3
+ },
+ {
+  "origin": "gen",
+  "type": "mcq",
+  "question": "When websites are complex, information is hard to locate and technical difficulties interrupt data access or shopping, information technology affects stakeholder value by doing what?",
+  "options": [
+   "Decreases value",
+   "Increases benefits",
+   "Decreases costs",
+   "Increases revenues"
+  ],
+  "answerIndex": 0,
+  "explanation": "الإجابة الصحيحة «Decreases value»: يحدث حين تكون المواقع معقدة والمعلومات صعبة الإيجاد والمشكلات التقنية تقطع الوصول إلى البيانات أو التسوق. أما الخيارات الأخرى: «Increases benefits» غير صحيح؛ إذ من أمثلته في الكتاب التخصيص الشامل عبر الإنترنت والتخصيص الشخصي والراحة على مدار الساعة والخدمة الذاتية؛ «Decreases costs» غير صحيح؛ إذ من أمثلته في الكتاب التوزيع منخفض التكلفة لرسائل الاتصال وللمنتجات الرقمية وخفض تكاليف معالجة المعاملات وخدمة العملاء؛ «Increases revenues» غير صحيح؛ إذ من أمثلته في الكتاب رسوم المنتجات والمعلومات والإعلان والاشتراك والعمولة على المعاملة أو الإحالة والوصول إلى أسواق جديدة وزيادة حصة المحفظة.",
+  "ref": {
+   "url": "chapters/chapter-9-lesson.html#s9-2",
+   "page": 189,
+   "label": "Business Models"
+  },
+  "ar": {
+   "q": "حين تكون المواقع معقدة والمعلومات صعبة الإيجاد والمشكلات التقنية تقطع الوصول إلى البيانات أو التسوق، فكيف تؤثر تقنية المعلومات في قيمة أصحاب المصلحة؟",
+   "o": {
+    "Increases benefits": "يزيد المنافع",
+    "Decreases costs": "يخفّض التكاليف",
+    "Increases revenues": "يزيد الإيرادات",
+    "Decreases value": "يُنقص القيمة"
+   }
+  },
+  "family": "ch9-business-model-contribution",
+  "familyId": "ch9-ch9-business-model-contribution",
+  "familyTitle": "كيف يساهم التسويق الإلكتروني في نموذج الأعمال؟",
+  "familyIntro": [
+   "تجمع هذه المجموعة منافع مثل التخصيص والراحة، وخفض التكاليف، ورسوم الاشتراك والعمولات، وأثر تعقيد المواقع في قيمة أصحاب المصلحة.",
+   "هدفها التمييزي أن تفرّق بين إضافة قيمة للعميل، وخفض التكلفة، وخلق إيرادات جديدة، وتدمير القيمة عند سوء التنفيذ."
+  ],
+  "familyOrder": 6,
+  "familySize": 4,
+  "familyIndex": 4
+ },
+ {
+  "origin": "gen",
+  "type": "mcq",
+  "question": "“Increase sales on our website by 15% within 12 months.” In the book’s terms, this statement is an example of what?",
+  "options": [
+   "Strategy",
+   "Tactic",
+   "Objective",
+   "Business model"
+  ],
+  "answerIndex": 2,
+  "explanation": "الإجابة الصحيحة «Objective»: الهدف يتضمن عادةً مهمة قابلة للقياس وإطارًا زمنيًا، كزيادة المبيعات بنسبة محددة خلال مدة محددة. أما الخيارات الأخرى: «Strategy» غير صحيح؛ إذ الاستراتيجية تصمّم كيفية تحقيق الهدف بالاستفادة من القدرات الإلكترونية وتقنية المعلومات؛ «Tactic» غير صحيح؛ إذ التكتيك هو الأداة التنفيذية المحددة، كإرسال رسائل بريد إلكتروني خاصة إلى الشريحة المستهدفة؛ «Business model» غير صحيح؛ إذ نموذج الأعمال هو طريقة استدامة المنظمة على المدى الطويل ويشمل عرض القيمة ومصادر الإيرادات.",
+  "ref": {
+   "url": "chapters/chapter-9-lesson.html#s9-2",
+   "page": 188,
+   "label": "E-Marketing Strategy"
+  },
+  "ar": {
+   "q": "«زيادة مبيعات موقعنا الإلكتروني بنسبة 15% خلال 12 شهرًا». بمصطلحات الكتاب، هذا مثال على ماذا؟",
+   "o": {
+    "Strategy": "استراتيجية",
+    "Tactic": "تكتيك",
+    "Business model": "نموذج أعمال",
+    "Objective": "هدف"
+   }
+  },
+  "family": "ch9-objective-strategy-tactic",
+  "familyId": "ch9-ch9-objective-strategy-tactic",
+  "familyTitle": "الهدف والاستراتيجية والتكتيك في مثال الفنادق",
+  "familyIntro": [
+   "تتتبّع هذه المجموعة سلسلة واحدة: نسبة مبيعات مستهدفة زمنيًا، ثم اختيار شريحة عالية القيمة، ثم إرسال رسائل بريدية إليها.",
+   "هدفها التمييزي أن تحسم المستوى من طبيعة العبارة: نتيجة مقاسة هدف، واختيار الشريحة استراتيجية، والوسيلة التنفيذية تكتيك."
+  ],
+  "familyOrder": 7,
+  "familySize": 3,
+  "familyIndex": 1
+ },
+ {
+  "origin": "gen",
+  "type": "mcq",
+  "question": "A hotel chain decides to target its high-value recent visitors, using its large customer database, in order to raise bookings and profits. In the book’s example, this decision is the what?",
+  "options": [
+   "Objective",
+   "Tactic",
+   "Business model",
+   "Strategy"
+  ],
+  "answerIndex": 3,
+  "explanation": "الإجابة الصحيحة «Strategy»: الاستراتيجية تصمّم كيفية تحقيق الهدف بالاستفادة من القدرات الإلكترونية وتقنية المعلومات. أما الخيارات الأخرى: «Objective» غير صحيح؛ إذ الهدف يتضمن عادةً مهمة قابلة للقياس وإطارًا زمنيًا، كزيادة المبيعات بنسبة محددة خلال مدة محددة؛ «Tactic» غير صحيح؛ إذ التكتيك هو الأداة التنفيذية المحددة، كإرسال رسائل بريد إلكتروني خاصة إلى الشريحة المستهدفة؛ «Business model» غير صحيح؛ إذ نموذج الأعمال هو طريقة استدامة المنظمة على المدى الطويل ويشمل عرض القيمة ومصادر الإيرادات.",
+  "ref": {
+   "url": "chapters/chapter-9-lesson.html#s9-2",
+   "page": 189,
+   "label": "E-Marketing Strategy"
+  },
+  "ar": {
+   "q": "تقرّر سلسلة فنادق استهداف زوّارها الجدد ذوي القيمة العالية، مستخدمةً قاعدة بيانات عملائها الكبيرة، لرفع الحجوزات والأرباح. في مثال الكتاب، هذا القرار هو ماذا؟",
+   "o": {
+    "Objective": "هدف",
+    "Tactic": "تكتيك",
+    "Business model": "نموذج أعمال",
+    "Strategy": "استراتيجية"
+   }
+  },
+  "family": "ch9-objective-strategy-tactic",
+  "familyId": "ch9-ch9-objective-strategy-tactic",
+  "familyTitle": "الهدف والاستراتيجية والتكتيك في مثال الفنادق",
+  "familyIntro": [
+   "تتتبّع هذه المجموعة سلسلة واحدة: نسبة مبيعات مستهدفة زمنيًا، ثم اختيار شريحة عالية القيمة، ثم إرسال رسائل بريدية إليها.",
+   "هدفها التمييزي أن تحسم المستوى من طبيعة العبارة: نتيجة مقاسة هدف، واختيار الشريحة استراتيجية، والوسيلة التنفيذية تكتيك."
+  ],
+  "familyOrder": 7,
+  "familySize": 3,
+  "familyIndex": 2
+ },
+ {
+  "origin": "gen",
+  "type": "mcq",
+  "question": "The same hotel chain sends special e-mails to those high-value recent visitors. In the book’s example, sending these e-mails is the key e-marketing what?",
+  "options": [
+   "Tactic",
+   "Objective",
+   "Strategy",
+   "Business model"
+  ],
+  "answerIndex": 0,
+  "explanation": "الإجابة الصحيحة «Tactic»: التكتيك هو الأداة التنفيذية المحددة، كإرسال رسائل بريد إلكتروني خاصة إلى الشريحة المستهدفة. أما الخيارات الأخرى: «Objective» غير صحيح؛ إذ الهدف يتضمن عادةً مهمة قابلة للقياس وإطارًا زمنيًا، كزيادة المبيعات بنسبة محددة خلال مدة محددة؛ «Strategy» غير صحيح؛ إذ الاستراتيجية تصمّم كيفية تحقيق الهدف بالاستفادة من القدرات الإلكترونية وتقنية المعلومات؛ «Business model» غير صحيح؛ إذ نموذج الأعمال هو طريقة استدامة المنظمة على المدى الطويل ويشمل عرض القيمة ومصادر الإيرادات.",
+  "ref": {
+   "url": "chapters/chapter-9-lesson.html#s9-2",
+   "page": 189,
+   "label": "E-Marketing Strategy"
+  },
+  "ar": {
+   "q": "ترسل سلسلة الفنادق نفسها رسائل بريد إلكتروني خاصة إلى هؤلاء الزوّار الجدد ذوي القيمة العالية. في مثال الكتاب، إرسال هذه الرسائل هو ماذا في التسويق الإلكتروني؟",
+   "o": {
+    "Objective": "هدف",
+    "Strategy": "استراتيجية",
+    "Business model": "نموذج أعمال",
+    "Tactic": "تكتيك"
+   }
+  },
+  "family": "ch9-objective-strategy-tactic",
+  "familyId": "ch9-ch9-objective-strategy-tactic",
+  "familyTitle": "الهدف والاستراتيجية والتكتيك في مثال الفنادق",
+  "familyIntro": [
+   "تتتبّع هذه المجموعة سلسلة واحدة: نسبة مبيعات مستهدفة زمنيًا، ثم اختيار شريحة عالية القيمة، ثم إرسال رسائل بريدية إليها.",
+   "هدفها التمييزي أن تحسم المستوى من طبيعة العبارة: نتيجة مقاسة هدف، واختيار الشريحة استراتيجية، والوسيلة التنفيذية تكتيك."
+  ],
+  "familyOrder": 7,
+  "familySize": 3,
+  "familyIndex": 3
  },
  {
   "origin": "gen",
   "type": "tf",
-  "question": "Online presence categories are clear-cut and never blend.",
-  "options": [
-   "True",
-   "False"
-  ],
-  "answerIndex": 1,
-  "answer": "False",
-  "explanation": "✅ الكتاب بيحذر إنها مو حاسمة وكتير مواقع بتمزج العناصر. ❌ ليش الباقي غلط؟ «True»: المزج هو القاعدة العملية..",
-  "ar": {
-   "q": "فئات الحضور أونلاين حاسمة ولا تمتزج أبداً.",
-   "o": {
-    "True": "صح",
-    "False": "خطأ"
-   }
-  },
-  "book": null,
+  "question": "In the marketing mix, Place is the element that involves communication with customers to inform them about the product and the organisation.",
+  "answer": false,
+  "explanation": "العبارة خاطئة: التواصل مع العملاء لتعريفهم بالمنتج والمنظمة هو عنصر «الترويج»، أما «المكان» فيتعلق بتوزيع المنتجات على العملاء بما يناسب الطلب مع تقليل تكاليف المخزون والنقل والتخزين.",
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#s9-6",
-   "page": 198,
-   "label": "Online Presence"
-  }
+   "url": "chapters/chapter-9-lesson.html#s9-7",
+   "page": 201,
+   "label": "Promotion"
+  },
+  "ar": {
+   "q": "في المزيج التسويقي، عنصر «المكان» هو العنصر الذي يتعلق بالتواصل مع العملاء لتعريفهم بالمنتج والمنظمة."
+  },
+  "family": "ch9-4ps-tf-swap",
+  "familyId": "ch9-ch9-4ps-tf-swap",
+  "familyTitle": "صح أم خطأ: تبديل تعريفات عناصر المزيج",
+  "familyIntro": [
+   "تختبر هذه المجموعة عبارات تخلط بين المكان والترويج، وبين المنتج الرئيس والمنتج الموسَّع، مع عبارة صحيحة عن أساليب التسعير الرقمية.",
+   "هدفها التمييزي أن تنتبه إلى الكلمة المبدَّلة داخل التعريف، فلا تحكم على العبارة من ألفة مصطلحاتها وحدها."
+  ],
+  "familyOrder": 8,
+  "familySize": 3,
+  "familyIndex": 1
  },
  {
   "origin": "gen",
-  "type": "mcq",
-  "question": "The core product is:",
-  "options": [
-   "The main product purchased to fulfil customer needs",
-   "The distribution channel",
-   "Only the brand logo",
-   "Extra services around the product"
-  ],
-  "answerIndex": 0,
-  "answer": "The main product purchased to fulfil customer needs",
-  "explanation": "✅ والموسّع هو الإضافات حوله. ❌ ليش الباقي غلط؟ «Extra services around the product»: هاد المنتج الموسّع.؛ «Only the brand logo»: الشعار جزء علامة.؛ «The distribution channel»: هاد Place..",
-  "ar": {
-   "q": "المنتج الأساسي هو:",
-   "o": {
-    "The main product purchased to fulfil customer needs": "المنتج الرئيسي المشترى لتحقيق حاجات الزبون",
-    "The distribution channel": "قناة التوزيع",
-    "Only the brand logo": "شعار العلامة فقط",
-    "Extra services around the product": "خدمات إضافية حول المنتج"
-   }
+  "type": "tf",
+  "question": "New pricing approaches in digital markets include dynamic pricing, price testing and auctions.",
+  "answer": true,
+  "explanation": "العبارة صحيحة: يذكر الكتاب ضمن آثار الإنترنت في عنصر السعر أساليب تسعير جديدة تشمل التسعير الديناميكي واختبار الأسعار والمزادات، إلى جانب شفافية الأسعار والضغط النزولي عليها.",
+  "ref": {
+   "url": "chapters/chapter-9-lesson.html#s9-7",
+   "page": 200,
+   "label": "Price"
   },
-  "book": null,
+  "ar": {
+   "q": "تشمل أساليب التسعير الجديدة في الأسواق الرقمية التسعير الديناميكي واختبار الأسعار والمزادات."
+  },
+  "family": "ch9-4ps-tf-swap",
+  "familyId": "ch9-ch9-4ps-tf-swap",
+  "familyTitle": "صح أم خطأ: تبديل تعريفات عناصر المزيج",
+  "familyIntro": [
+   "تختبر هذه المجموعة عبارات تخلط بين المكان والترويج، وبين المنتج الرئيس والمنتج الموسَّع، مع عبارة صحيحة عن أساليب التسعير الرقمية.",
+   "هدفها التمييزي أن تنتبه إلى الكلمة المبدَّلة داخل التعريف، فلا تحكم على العبارة من ألفة مصطلحاتها وحدها."
+  ],
+  "familyOrder": 8,
+  "familySize": 3,
+  "familyIndex": 2
+ },
+ {
+  "origin": "gen",
+  "type": "tf",
+  "question": "The extended or augmented product is the main product purchased by the consumer to fulfil their needs.",
+  "answer": false,
+  "explanation": "العبارة خاطئة: المنتج الرئيس الذي يشتريه المستهلك لتلبية حاجته هو «المنتج الأساسي»، أما المنتج الموسّع أو المُعزَّز فهو الخدمات والمزايا الإضافية المبنية حول المنتج الأساسي.",
   "ref": {
    "url": "chapters/chapter-9-lesson.html#s9-7",
    "page": 199,
    "label": "Product"
-  }
- },
- {
-  "origin": "gen",
-  "type": "mcq",
-  "question": "Which is an Internet implication for Price?",
-  "options": [
-   "Increased transparency, downward pressure and dynamic pricing",
-   "No new pricing models",
-   "Less price transparency",
-   "Prices never compared"
-  ],
-  "answerIndex": 0,
-  "answer": "Increased transparency, downward pressure and dynamic pricing",
-  "explanation": "✅ زائد اختبار أسعار ومزادات وسياسات بديلة. ❌ ليش الباقي غلط؟ «Less price transparency»: العكس: المقارنة أسهل.؛ «No new pricing models»: في نماذج جديدة.؛ «Prices never compared»: المقارنة سبب الشفافية..",
-  "ar": {
-   "q": "أي مما يلي أثر للإنترنت على السعر؟",
-   "o": {
-    "Increased transparency, downward pressure and dynamic pricing": "شفافية أعلى وضغط نزولي وتسعير ديناميكي",
-    "No new pricing models": "غياب نماذج تسعير جديدة",
-    "Less price transparency": "شفافية سعر أقل",
-    "Prices never compared": "الأسعار لا تُقارن أبداً"
-   }
   },
-  "book": null,
-  "ref": {
-   "url": "chapters/chapter-9-lesson.html#s9-7",
-   "page": 200,
-   "label": "Price"
-  }
- },
- {
-  "origin": "gen",
-  "type": "mcq",
-  "question": "Low-cost airlines in the book:",
-  "options": [
-   "Penalise customers with higher prices if they do not buy online",
-   "Never use dynamic pricing",
-   "Hide all prices",
-   "Sell only offline"
-  ],
-  "answerIndex": 0,
-  "answer": "Penalise customers with higher prices if they do not buy online",
-  "explanation": "✅ أغلب منتجاتها بتنباع أونلاين. ❌ ليش الباقي غلط؟ «Sell only offline»: العكس.؛ «Never use dynamic pricing»: مو هيك بيقول الكتاب.؛ «Hide all prices»: الشفافية عالية أونلاين..",
   "ar": {
-   "q": "شركات الطيران منخفضة الكلفة في الكتاب:",
-   "o": {
-    "Penalise customers with higher prices if they do not buy online": "تعاقب الزبائن بأسعار أعلى إن لم يشتروا أونلاين",
-    "Never use dynamic pricing": "لا تستعمل التسعير الديناميكي أبداً",
-    "Hide all prices": "تخفي كل الأسعار",
-    "Sell only offline": "تبيع أوفلاين فقط"
-   }
+   "q": "المنتج الموسّع أو المُعزَّز هو المنتج الرئيس الذي يشتريه المستهلك لتلبية حاجاته."
   },
-  "book": null,
-  "ref": {
-   "url": "chapters/chapter-9-lesson.html#s9-7",
-   "page": 200,
-   "label": "Price"
-  }
- },
- {
-  "origin": "gen",
-  "type": "mcq",
-  "question": "Place online also relates to Promotion and Partnerships because:",
-  "options": [
-   "Distribution is irrelevant",
-   "Customers never navigate between sites",
-   "Inventory costs disappear always",
-   "Visibility on third-party sites used by target audiences matters"
+  "family": "ch9-4ps-tf-swap",
+  "familyId": "ch9-ch9-4ps-tf-swap",
+  "familyTitle": "صح أم خطأ: تبديل تعريفات عناصر المزيج",
+  "familyIntro": [
+   "تختبر هذه المجموعة عبارات تخلط بين المكان والترويج، وبين المنتج الرئيس والمنتج الموسَّع، مع عبارة صحيحة عن أساليب التسعير الرقمية.",
+   "هدفها التمييزي أن تنتبه إلى الكلمة المبدَّلة داخل التعريف، فلا تحكم على العبارة من ألفة مصطلحاتها وحدها."
   ],
-  "answerIndex": 3,
-  "answer": "Visibility on third-party sites used by target audiences matters",
-  "explanation": "✅ محركات بحث وبوابات ومواقع مقارنة هي الرف الرقمي. ❌ ليش الباقي غلط؟ «Distribution is irrelevant»: التوزيع قلب Place.؛ «Inventory costs disappear always»: تقليل الكلف هدف مو اختفاء مضمون.؛ «Customers never navigate between sites»: سهولة التنقل سبب الارتباط..",
-  "ar": {
-   "q": "يرتبط المكان أونلاين بالترويج والشراكات أيضاً لأن:",
-   "o": {
-    "Distribution is irrelevant": "التوزيع غير مهم",
-    "Customers never navigate between sites": "الزبائن لا يتنقلون بين المواقع أبداً",
-    "Inventory costs disappear always": "تكاليف المخزون تختفي دائماً",
-    "Visibility on third-party sites used by target audiences matters": "الظهور بمواقع طرف ثالث يستعملها الجمهور المستهدف مهم"
-   }
-  },
-  "book": null,
-  "ref": {
-   "url": "chapters/chapter-9-lesson.html#s9-7",
-   "page": 200,
-   "label": "Place"
-  }
- },
- {
-  "origin": "gen",
-  "type": "mcq",
-  "question": "“Target both the head and the tail” in Place means:",
-  "options": [
-   "Target only offline shops",
-   "Only target Google",
-   "Maximise reach and quality visitors across popular and many less-popular sites",
-   "Ignore small sites"
-  ],
-  "answerIndex": 2,
-  "answer": "Maximise reach and quality visitors across popular and many less-popular sites",
-  "explanation": "✅ المواقع الصغيرة مجتمعة مهمة. ❌ ليش الباقي غلط؟ «Only target Google»: الرأس بس ناقص.؛ «Ignore small sites»: الذيل مهم مجتمعاً.؛ «Target only offline shops»: الحديث عن مواقع إنترنت..",
-  "ar": {
-   "q": "«استهداف الرأس والذيل» في المكان يعني:",
-   "o": {
-    "Target only offline shops": "استهداف المحلات أوفلاين فقط",
-    "Only target Google": "استهداف Google فقط",
-    "Maximise reach and quality visitors across popular and many less-popular sites": "تعظيم الوصول والزوار الجيدين عبر المواقع الشهيرة وكثير من الأقل شهرة",
-    "Ignore small sites": "تجاهل المواقع الصغيرة"
-   }
-  },
-  "book": null,
-  "ref": {
-   "url": "chapters/chapter-9-lesson.html#s9-7",
-   "page": 201,
-   "label": "Place"
-  }
- },
- {
-  "origin": "gen",
-  "type": "mcq",
-  "question": "Promotion in the mix mainly concerns:",
-  "options": [
-   "Inventory storage",
-   "Marketing communications to inform customers and stakeholders",
-   "Supplier contracts only",
-   "Factory production"
-  ],
-  "answerIndex": 1,
-  "answer": "Marketing communications to inform customers and stakeholders",
-  "explanation": "✅ وبيساعد بقرار الشراء وبمراحل العلاقة. ❌ ليش الباقي غلط؟ «Inventory storage»: هاد Place.؛ «Factory production»: الإنتاج مو عنصر مزيج هون.؛ «Supplier contracts only»: العلاقات أوسع من عقود توريد..",
-  "ar": {
-   "q": "الترويج في المزيج يعنى أساساً بـ:",
-   "o": {
-    "Inventory storage": "تخزين المخزون",
-    "Marketing communications to inform customers and stakeholders": "اتصالات تسويقية لإعلام الزبائن وأصحاب المصلحة",
-    "Supplier contracts only": "عقود المورّدين فقط",
-    "Factory production": "إنتاج المصنع"
-   }
-  },
-  "book": null,
-  "ref": {
-   "url": "chapters/chapter-9-lesson.html#s9-7",
-   "page": 201,
-   "label": "Promotion"
-  }
- },
- {
-  "origin": "gen",
-  "type": "mcq",
-  "question": "Using promotional tools from customer acquisition to retention belongs to:",
-  "options": [
-   "Portal revenue",
-   "Price transparency",
-   "Core product design only",
-   "Promotion viewed through CRM stages"
-  ],
-  "answerIndex": 3,
-  "answer": "Promotion viewed through CRM stages",
-  "explanation": "✅ من زوار أوليين لزيارات متكررة. ❌ ليش الباقي غلط؟ «Price transparency»: هاد Price.؛ «Core product design only»: هاد Product.؛ «Portal revenue»: هاد نوع موقع..",
-  "ar": {
-   "q": "استعمال أدوات ترويجية من جذب الزبون إلى الاحتفاظ به ينتمي إلى:",
-   "o": {
-    "Portal revenue": "إيراد البوابة",
-    "Price transparency": "شفافية السعر",
-    "Core product design only": "تصميم المنتج الأساسي فقط",
-    "Promotion viewed through CRM stages": "الترويج منظوراً عبر مراحل إدارة علاقة الزبون"
-   }
-  },
-  "book": null,
-  "ref": {
-   "url": "chapters/chapter-9-lesson.html#s9-7",
-   "page": 202,
-   "label": "Promotion"
-  }
+  "familyOrder": 8,
+  "familySize": 3,
+  "familyIndex": 3
  }
 ];

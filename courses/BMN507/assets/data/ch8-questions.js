@@ -323,557 +323,807 @@ const CH8_POOL = [
  },
  {
   "origin": "gen",
-  "type": "tf",
-  "question": "The central goal of strategy is sustainable competitive advantage and lasting profitability.",
-  "answer": true,
-  "explanation": "✅ صح: ميزة تنافسية مستدامة وربحية دائمة. ❌ مو ربح سريع مؤقت بس.",
-  "ar": {
-   "q": "الهدف المركزي للاستراتيجية هو ميزة تنافسية مستدامة وربحية دائمة."
-  },
-  "ref": {
-   "url": "chapters/chapter-8-lesson.html#strategy",
-   "page": 163,
-   "label": "عناصر الاستراتيجية"
-  }
- },
- {
-  "origin": "gen",
   "type": "mcq",
-  "question": "Strategy entails the willingness to:",
+  "question": "What strategy is concerned with the overall purpose and scope of the firm, rather than with competing in one particular market?",
   "options": [
-   "Avoid all choices",
-   "Make trade-offs between different directions and ways of deploying resources",
-   "Copy competitors exactly",
-   "Focus only on daily actions"
+   "Business unit strategy",
+   "Operational strategy",
+   "Corporate-level strategy",
+   "Overall strategy"
   ],
-  "answerIndex": 1,
-  "explanation": "✅ المفاضلة والاختيار بين اتجاهات وطرق نشر الموارد. ❌ الأفعال اليومية تكتيكات.",
-  "ar": {
-   "q": "الاستراتيجية بتتطلب الاستعداد لـ:",
-   "o": {
-    "Avoid all choices": "تجنب كل الخيارات",
-    "Make trade-offs between different directions and ways of deploying resources": "المفاضلة بين اتجاهات وطرق مختلفة لنشر الموارد",
-    "Copy competitors exactly": "نسخ المنافسين حرفياً",
-    "Focus only on daily actions": "التركيز على الأفعال اليومية بس"
-   }
-  },
-  "ref": {
-   "url": "chapters/chapter-8-lesson.html#strategy",
-   "page": 163,
-   "label": "عناصر الاستراتيجية"
-  }
- },
- {
-  "origin": "gen",
-  "type": "tf",
-  "question": "Tactics are about winning a battle, while strategy is about winning the war.",
-  "answer": true,
-  "explanation": "✅ صح: تشبيه الكتاب الحربي. ❌ العكس غلط.",
-  "ar": {
-   "q": "التكتيكات عن كسب معركة، بينما الاستراتيجية عن كسب الحرب."
-  },
+  "answerIndex": 2,
+  "explanation": "✅ الاستراتيجية على مستوى الشركة هي الأعلى، وتتناول الهدف العام للشركة ونطاقها، ويشارك فيها الرئيس التنفيذي وكبار المديرين. ❌ استراتيجية وحدة العمل تتناول كيفية المنافسة في أسواق محددة، والتشغيلية تتناول التنفيذ بالموارد والعمليات والأفراد، أما «الاستراتيجية العامة» فليست مستوى مذكوراً في الكتاب، وهي فخّ لفظي من كلمة overall.",
   "ref": {
    "url": "chapters/chapter-8-lesson.html#strategy",
    "page": 164,
-   "label": "الاستراتيجية والتكتيك"
-  }
+   "label": "مستويات الاستراتيجية"
+  },
+  "ar": {
+   "q": "أيّ استراتيجية تهتمّ بالهدف العام للشركة ونطاقها، لا بالمنافسة في سوقٍ بعينه؟",
+   "o": {
+    "Business unit strategy": "استراتيجية وحدة العمل",
+    "Operational strategy": "الاستراتيجية التشغيلية",
+    "Corporate-level strategy": "الاستراتيجية على مستوى الشركة",
+    "Overall strategy": "الاستراتيجية العامة"
+   }
+  },
+  "family": "strategy-levels",
+  "familyId": "ch8-strategy-levels",
+  "familyTitle": "مستويات الاستراتيجية",
+  "familyIntro": [
+   "توزع المجموعة الاستراتيجية على مستويات: الشركة ككل بغرضها ونطاقها وتوزيع مواردها، ووحدة العمل ومنافستها في سوقها، والتشغيل بموارده وعملياته وأشخاصه، والأعمال الإلكترونية باتصالاتها الداعمة.",
+   "هدفها التمييز بين سؤال كل مستوى: أين نعمل، وكيف ننافس، وكيف ننفّذ، وكيف تخدم القنوات الإلكترونية ذلك كله."
+  ],
+  "familyOrder": 1,
+  "familySize": 5,
+  "familyIndex": 1
  },
  {
   "origin": "gen",
   "type": "mcq",
-  "question": "Business unit strategy is mainly concerned with:",
+  "question": "What strategy is concerned with allocating resources between different business units and with mergers, acquisitions, partnerships and alliances?",
   "options": [
-   "Overall purpose and scope of the whole firm",
-   "How to compete within individual markets",
-   "Website design only",
-   "Mergers between companies"
+   "Operational strategy",
+   "Corporate-level strategy",
+   "E-business strategy",
+   "Business unit strategy"
   ],
   "answerIndex": 1,
-  "explanation": "✅ كيف ننافس بسوق معيّن وتموضع وخلق قيمة. ❌ الغرض العام لمستوى الشركة، ❌ تصميم الموقع تشغيلي.",
+  "explanation": "✅ توزيع الموارد بين وحدات العمل والاندماجات والاستحواذات والشراكات والتحالفات قرارات على مستوى الشركة ككل. ❌ وحدة العمل تركز على المنافسة داخل سوقها، والتشغيلية على تنفيذ استراتيجية الوحدة، واستراتيجية الأعمال الإلكترونية على كيفية دعم الاتصالات الإلكترونية لاستراتيجية العمل. وانتبه: التحالف هنا قرار على مستوى الشركة، وليس واحدة من الاستراتيجيات العامة الخمس.",
+  "ref": {
+   "url": "chapters/chapter-8-lesson.html#strategy",
+   "page": 165,
+   "label": "الاستراتيجية على مستوى الشركة"
+  },
   "ar": {
-   "q": "استراتيجية وحدة العمل بتهتم أساساً بـ:",
+   "q": "أيّ استراتيجية تهتمّ بتوزيع الموارد بين وحدات العمل المختلفة، وبالاندماجات والاستحواذات والشراكات والتحالفات؟",
    "o": {
-    "Overall purpose and scope of the whole firm": "الغرض والنطاق العام للشركة كلها",
-    "How to compete within individual markets": "كيف ننافس بأسواق محددة",
-    "Website design only": "تصميم الموقع بس",
-    "Mergers between companies": "الاندماجات بين الشركات"
+    "Operational strategy": "الاستراتيجية التشغيلية",
+    "Corporate-level strategy": "الاستراتيجية على مستوى الشركة",
+    "E-business strategy": "استراتيجية الأعمال الإلكترونية",
+    "Business unit strategy": "استراتيجية وحدة العمل"
    }
   },
+  "family": "strategy-levels",
+  "familyId": "ch8-strategy-levels",
+  "familyTitle": "مستويات الاستراتيجية",
+  "familyIntro": [
+   "توزع المجموعة الاستراتيجية على مستويات: الشركة ككل بغرضها ونطاقها وتوزيع مواردها، ووحدة العمل ومنافستها في سوقها، والتشغيل بموارده وعملياته وأشخاصه، والأعمال الإلكترونية باتصالاتها الداعمة.",
+   "هدفها التمييز بين سؤال كل مستوى: أين نعمل، وكيف ننافس، وكيف ننفّذ، وكيف تخدم القنوات الإلكترونية ذلك كله."
+  ],
+  "familyOrder": 1,
+  "familySize": 5,
+  "familyIndex": 2
+ },
+ {
+  "origin": "gen",
+  "type": "mcq",
+  "question": "What strategy is concerned primarily with how to compete within individual markets, including market positioning and value creation for customers?",
+  "options": [
+   "Corporate-level strategy",
+   "Operational strategy",
+   "Overall strategy",
+   "Business unit strategy"
+  ],
+  "answerIndex": 3,
+  "explanation": "✅ استراتيجية وحدة العمل تتناول كيفية المنافسة داخل أسواق محددة: تحليل القطاع، والتموضع في السوق، والميزة التنافسية الفريدة، وخلق القيمة للزبائن. ❌ مستوى الشركة يتناول الهدف والنطاق العامين وتوزيع الموارد بين الوحدات، والتشغيلية تنفيذ استراتيجية الوحدة، و«العامة» ليست مستوى في الكتاب.",
   "ref": {
    "url": "chapters/chapter-8-lesson.html#strategy",
    "page": 165,
    "label": "استراتيجية وحدة العمل"
-  }
+  },
+  "ar": {
+   "q": "أيّ استراتيجية تهتمّ أساساً بكيفية المنافسة داخل أسواق محددة، بما في ذلك التموضع في السوق وخلق القيمة للزبائن؟",
+   "o": {
+    "Corporate-level strategy": "الاستراتيجية على مستوى الشركة",
+    "Operational strategy": "الاستراتيجية التشغيلية",
+    "Overall strategy": "الاستراتيجية العامة",
+    "Business unit strategy": "استراتيجية وحدة العمل"
+   }
+  },
+  "family": "strategy-levels",
+  "familyId": "ch8-strategy-levels",
+  "familyTitle": "مستويات الاستراتيجية",
+  "familyIntro": [
+   "توزع المجموعة الاستراتيجية على مستويات: الشركة ككل بغرضها ونطاقها وتوزيع مواردها، ووحدة العمل ومنافستها في سوقها، والتشغيل بموارده وعملياته وأشخاصه، والأعمال الإلكترونية باتصالاتها الداعمة.",
+   "هدفها التمييز بين سؤال كل مستوى: أين نعمل، وكيف ننافس، وكيف ننفّذ، وكيف تخدم القنوات الإلكترونية ذلك كله."
+  ],
+  "familyOrder": 1,
+  "familySize": 5,
+  "familyIndex": 3
  },
  {
   "origin": "gen",
   "type": "mcq",
-  "question": "Operational strategy in e-business includes:",
+  "question": "What strategy is concerned with implementing the business unit strategy with regard to resources, processes and people?",
   "options": [
-   "Optimal website design, hardware/software requirements and logistics",
-   "Allocating resources between business units",
-   "Choosing the firm's overall purpose",
-   "Setting the vision only"
+   "Business unit strategy",
+   "Corporate-level strategy",
+   "Operational strategy",
+   "E-business strategy"
   ],
-  "answerIndex": 0,
-  "explanation": "✅ تنفيذ بالموارد والعمليات: موقع وأجهزة وبرمجيات ولوجستيات. ❌ توزيع الموارد بين الوحدات قرار مستوى شركة.",
-  "ar": {
-   "q": "الاستراتيجية التشغيلية بالأعمال الإلكترونية بتشمل:",
-   "o": {
-    "Optimal website design, hardware/software requirements and logistics": "تصميم موقع أمثل ومتطلبات أجهزة وبرمجيات ولوجستيات",
-    "Allocating resources between business units": "توزيع الموارد بين وحدات العمل",
-    "Choosing the firm's overall purpose": "اختيار غرض الشركة العام",
-    "Setting the vision only": "وضع الرؤية بس"
-   }
-  },
+  "answerIndex": 2,
+  "explanation": "✅ الاستراتيجية التشغيلية، وتسمى أيضاً الوظيفية، تنفّذ استراتيجية وحدة العمل من حيث الموارد والعمليات والأفراد، وفي الأعمال الإلكترونية تشمل تصميم الموقع والعتاد والبرمجيات وإدارة اللوجستيات لرفع الفعالية وخفض التكاليف. ❌ وحدة العمل تقرر كيفية المنافسة في السوق، ومستوى الشركة يقرر الهدف والنطاق وتوزيع الموارد بين الوحدات.",
   "ref": {
    "url": "chapters/chapter-8-lesson.html#strategy",
    "page": 165,
    "label": "الاستراتيجية التشغيلية"
-  }
+  },
+  "ar": {
+   "q": "أيّ استراتيجية تهتمّ بتنفيذ استراتيجية وحدة العمل من حيث الموارد والعمليات والأفراد؟",
+   "o": {
+    "Business unit strategy": "استراتيجية وحدة العمل",
+    "Corporate-level strategy": "الاستراتيجية على مستوى الشركة",
+    "Operational strategy": "الاستراتيجية التشغيلية",
+    "E-business strategy": "استراتيجية الأعمال الإلكترونية"
+   }
+  },
+  "family": "strategy-levels",
+  "familyId": "ch8-strategy-levels",
+  "familyTitle": "مستويات الاستراتيجية",
+  "familyIntro": [
+   "توزع المجموعة الاستراتيجية على مستويات: الشركة ككل بغرضها ونطاقها وتوزيع مواردها، ووحدة العمل ومنافستها في سوقها، والتشغيل بموارده وعملياته وأشخاصه، والأعمال الإلكترونية باتصالاتها الداعمة.",
+   "هدفها التمييز بين سؤال كل مستوى: أين نعمل، وكيف ننافس، وكيف ننفّذ، وكيف تخدم القنوات الإلكترونية ذلك كله."
+  ],
+  "familyOrder": 1,
+  "familySize": 5,
+  "familyIndex": 4
  },
  {
   "origin": "gen",
-  "type": "tf",
-  "question": "Commoditization is the opposite of differentiation, where price is the only basis of choice.",
-  "answer": true,
-  "explanation": "✅ صح: بلا فروق بين المنتجات، السعر أساس الاختيار الوحيد. ❌ التميّز عكسها.",
-  "ar": {
-   "q": "التحويل لسلعة عادية عكس التميّز، وين السعر هو أساس الاختيار الوحيد."
+  "type": "mcq",
+  "question": "What strategy is concerned with how applications of internal and external electronic communications can support and influence the business strategy?",
+  "options": [
+   "Operational strategy",
+   "E-business strategy",
+   "Corporate-level strategy",
+   "Business unit strategy"
+  ],
+  "answerIndex": 1,
+  "explanation": "✅ هذا تعريف استراتيجية الأعمال الإلكترونية حرفياً: منهج دعم الاتصالات الإلكترونية الداخلية والخارجية لاستراتيجية العمل والتأثير فيها. ❌ التشغيلية تنفيذ بالموارد والعمليات والأفراد، ومستوى الشركة هدف ونطاق عامان، ووحدة العمل منافسة داخل سوق محدد؛ الكلمة المفتاحية هنا هي الاتصالات الإلكترونية.",
+  "ref": {
+   "url": "chapters/chapter-8-lesson.html#e-business-strategy",
+   "page": 173,
+   "label": "استراتيجية الأعمال الإلكترونية"
   },
+  "ar": {
+   "q": "أيّ استراتيجية تهتمّ بكيفية دعم تطبيقات الاتصالات الإلكترونية الداخلية والخارجية لاستراتيجية العمل والتأثير فيها؟",
+   "o": {
+    "Operational strategy": "الاستراتيجية التشغيلية",
+    "E-business strategy": "استراتيجية الأعمال الإلكترونية",
+    "Corporate-level strategy": "الاستراتيجية على مستوى الشركة",
+    "Business unit strategy": "استراتيجية وحدة العمل"
+   }
+  },
+  "family": "strategy-levels",
+  "familyId": "ch8-strategy-levels",
+  "familyTitle": "مستويات الاستراتيجية",
+  "familyIntro": [
+   "توزع المجموعة الاستراتيجية على مستويات: الشركة ككل بغرضها ونطاقها وتوزيع مواردها، ووحدة العمل ومنافستها في سوقها، والتشغيل بموارده وعملياته وأشخاصه، والأعمال الإلكترونية باتصالاتها الداعمة.",
+   "هدفها التمييز بين سؤال كل مستوى: أين نعمل، وكيف ننافس، وكيف ننفّذ، وكيف تخدم القنوات الإلكترونية ذلك كله."
+  ],
+  "familyOrder": 1,
+  "familySize": 5,
+  "familyIndex": 5
+ },
+ {
+  "origin": "gen",
+  "type": "mcq",
+  "question": "A firm personalizes the shopping experience and customizes its service to each consumer so that its offer is unique and clearly distinguished from competitors'. Which generic strategy is this?",
+  "options": [
+   "Cost competition strategy",
+   "Differentiation strategy",
+   "Focus strategy",
+   "Scope strategy"
+  ],
+  "answerIndex": 1,
+  "explanation": "✅ التميّز هو كل ما يجعل المنتج أو الخدمة فريداً ومميزاً عن المنافسين، ومن وسائله إلكترونياً تخصيص تجربة التسوق وتكييف الخدمة مع كل مستهلك. ❌ المنافسة بالكلفة تعتمد عمليات أكفأ وسعراً أدنى، والتركيز على شريحة ضيقة، والنطاق على المنافسة في أسواق العالم كلها.",
   "ref": {
    "url": "chapters/chapter-8-lesson.html#generic",
    "page": 166,
    "label": "استراتيجية التميّز"
-  }
+  },
+  "ar": {
+   "q": "شركة تخصّص تجربة التسوق وتكيّف خدمتها مع كل مستهلك بحيث يصبح عرضها فريداً ومميزاً بوضوح عن عروض المنافسين. ما هذه الاستراتيجية العامة؟",
+   "o": {
+    "Cost competition strategy": "استراتيجية المنافسة بالكلفة",
+    "Differentiation strategy": "استراتيجية التميّز",
+    "Focus strategy": "استراتيجية التركيز",
+    "Scope strategy": "استراتيجية النطاق"
+   }
+  },
+  "family": "generic-strategies",
+  "familyId": "ch8-generic-strategies",
+  "familyTitle": "الاستراتيجيات العامة للمنافسة",
+  "familyIntro": [
+   "تستعرض المجموعة خمس استراتيجيات عامة: التميّز بتفرد العرض، والمنافسة بالكلفة عبر كفاءة لا يملكها المنافسون، والنطاق العالمي، والتركيز على شريحة ضيقة، والقرب من الزبون ورفع كلفة تبديله.",
+   "هدفها التمييز بينها بحسب مصدر الفوز: اختلاف العرض، أم رخصه مع الربح، أم اتساع السوق، أم ضيقه، أم قوة العلاقة."
+  ],
+  "familyOrder": 2,
+  "familySize": 5,
+  "familyIndex": 1
  },
  {
   "origin": "gen",
   "type": "mcq",
-  "question": "A firm with a unique, more efficient set of business processes can:",
+  "question": "A firm discovers a more efficient set of business processes that competitors cannot obtain, so it charges a lower price while still making a handsome profit. Which generic strategy is this?",
   "options": [
-   "Gain a cost advantage and charge lower prices while still profiting",
-   "Only differentiate by brand",
-   "Never compete on price",
-   "Avoid all competition"
+   "Differentiation strategy",
+   "Scope strategy",
+   "Customer intimacy",
+   "Cost competition strategy"
   ],
-  "answerIndex": 0,
-  "explanation": "✅ عمليات أكفأ يعني كلفة أقل وسعر أقل وربح. ❌ هاد جوهر منافسة الكلفة مو التميّز.",
-  "ar": {
-   "q": "شركة عندها عمليات عمل فريدة وأكفأ بتقدر:",
-   "o": {
-    "Gain a cost advantage and charge lower prices while still profiting": "تحقق ميزة كلفة وتفرض أسعار أقل وتضل تربح",
-    "Only differentiate by brand": "تتميز بالعلامة بس",
-    "Never compete on price": "ما تنافس بالسعر أبداً",
-    "Avoid all competition": "تتجنب كل منافسة"
-   }
-  },
+  "answerIndex": 3,
+  "explanation": "✅ المنافسة بالكلفة تقوم على عمليات أو موارد فريدة أكفأ لا يستطيع المنافسون الحصول عليها، فتنخفض الكلفة ويُخفَّض السعر مع بقاء ربح جيد. ❌ التميّز يجعل العرض فريداً لا أرخص بالضرورة، والنطاق اتساع جغرافي للأسواق، والقرب من الزبون روابط قوية ترفع كلفة التحوّل.",
   "ref": {
    "url": "chapters/chapter-8-lesson.html#generic",
    "page": 167,
-   "label": "المنافسة بالكلفة"
-  }
+   "label": "استراتيجية المنافسة بالكلفة"
+  },
+  "ar": {
+   "q": "شركة اكتشفت مجموعة عمليات أكفأ لا يستطيع المنافسون الحصول عليها، فخفّضت السعر وبقي ربحها جيداً. ما هذه الاستراتيجية العامة؟",
+   "o": {
+    "Differentiation strategy": "استراتيجية التميّز",
+    "Scope strategy": "استراتيجية النطاق",
+    "Customer intimacy": "القرب من الزبون",
+    "Cost competition strategy": "استراتيجية المنافسة بالكلفة"
+   }
+  },
+  "family": "generic-strategies",
+  "familyId": "ch8-generic-strategies",
+  "familyTitle": "الاستراتيجيات العامة للمنافسة",
+  "familyIntro": [
+   "تستعرض المجموعة خمس استراتيجيات عامة: التميّز بتفرد العرض، والمنافسة بالكلفة عبر كفاءة لا يملكها المنافسون، والنطاق العالمي، والتركيز على شريحة ضيقة، والقرب من الزبون ورفع كلفة تبديله.",
+   "هدفها التمييز بينها بحسب مصدر الفوز: اختلاف العرض، أم رخصه مع الربح، أم اتساع السوق، أم ضيقه، أم قوة العلاقة."
+  ],
+  "familyOrder": 2,
+  "familySize": 5,
+  "familyIndex": 2
  },
  {
   "origin": "gen",
   "type": "mcq",
-  "question": "A focus/market niche strategy aims to:",
+  "question": "A firm competes in all markets around the globe rather than only in local, regional or national markets, leveraging global reach and ubiquity. Which generic strategy is this?",
   "options": [
-   "Compete in every global market",
-   "Become the premier provider in a narrow market segment",
-   "Raise switching costs only",
-   "Lower costs through unique resources"
+   "Focus strategy",
+   "Scope strategy",
+   "Differentiation strategy",
+   "Cost competition strategy"
   ],
   "answerIndex": 1,
-  "explanation": "✅ تخصص وشريحة ضيقة لتصير الأفضل فيها. ❌ كل الأسواق العالمية هي Scope.",
+  "explanation": "✅ النطاق هو المنافسة في أسواق العالم كلها لا في السوق المحلي أو الإقليمي أو الوطني فقط. ❌ التركيز عكسه تقريباً: شريحة سوقية أو منتج ضيقة، والتميّز فرادة العرض، والكلفة سعر أدنى بعمليات أكفأ؛ الكلمة المفتاحية هنا هي «كل أسواق العالم».",
+  "ref": {
+   "url": "chapters/chapter-8-lesson.html#generic",
+   "page": 168,
+   "label": "استراتيجية النطاق"
+  },
   "ar": {
-   "q": "استراتيجية التركيز بتهدف لـ:",
+   "q": "شركة تنافس في أسواق العالم كلها بدلاً من الاقتصار على الأسواق المحلية أو الإقليمية أو الوطنية، مستفيدة من الوصول العالمي والانتشار. ما هذه الاستراتيجية العامة؟",
    "o": {
-    "Compete in every global market": "المنافسة بكل سوق عالمي",
-    "Become the premier provider in a narrow market segment": "تصير المزود الأول بشريحة سوق ضيقة",
-    "Raise switching costs only": "رفع كلفة التبديل بس",
-    "Lower costs through unique resources": "خفض الكلفة بموارد فريدة"
+    "Focus strategy": "استراتيجية التركيز",
+    "Scope strategy": "استراتيجية النطاق",
+    "Differentiation strategy": "استراتيجية التميّز",
+    "Cost competition strategy": "استراتيجية المنافسة بالكلفة"
    }
   },
+  "family": "generic-strategies",
+  "familyId": "ch8-generic-strategies",
+  "familyTitle": "الاستراتيجيات العامة للمنافسة",
+  "familyIntro": [
+   "تستعرض المجموعة خمس استراتيجيات عامة: التميّز بتفرد العرض، والمنافسة بالكلفة عبر كفاءة لا يملكها المنافسون، والنطاق العالمي، والتركيز على شريحة ضيقة، والقرب من الزبون ورفع كلفة تبديله.",
+   "هدفها التمييز بينها بحسب مصدر الفوز: اختلاف العرض، أم رخصه مع الربح، أم اتساع السوق، أم ضيقه، أم قوة العلاقة."
+  ],
+  "familyOrder": 2,
+  "familySize": 5,
+  "familyIndex": 3
+ },
+ {
+  "origin": "gen",
+  "type": "mcq",
+  "question": "A firm aims to become the premier provider within a narrow market or product segment, using highly focused messages to that segment. Which generic strategy is this?",
+  "options": [
+   "Scope strategy",
+   "Customer intimacy",
+   "Focus / market niche strategy",
+   "Differentiation strategy"
+  ],
+  "answerIndex": 2,
+  "explanation": "✅ التركيز استراتيجية تخصص هدفها أن تصبح الشركة المزوّد الأول في شريحة سوقية أو منتج ضيقة. ❌ النطاق منافسة في كل أسواق العالم، والقرب من الزبون روابط قوية مع الزبائن ترفع كلفة تحوّلهم، والتميّز جعل العرض فريداً؛ الكلمة المفتاحية هنا هي «شريحة ضيقة».",
   "ref": {
    "url": "chapters/chapter-8-lesson.html#generic",
    "page": 168,
    "label": "استراتيجية التركيز"
-  }
- },
- {
-  "origin": "gen",
-  "type": "tf",
-  "question": "Customer intimacy increases switching costs and thereby enhances competitive advantage.",
-  "answer": true,
-  "explanation": "✅ صح: روابط قوية بتخلي التبديل للمنافس أصعب وأغلى. ❌ مو بتسهّل التبديل.",
-  "ar": {
-   "q": "قرب الزبون بيرفع كلفة التبديل وبيعزز الميزة التنافسية."
   },
-  "ref": {
-   "url": "chapters/chapter-8-lesson.html#generic",
-   "page": 168,
-   "label": "قرب الزبون"
-  }
+  "ar": {
+   "q": "شركة تهدف إلى أن تصبح المزوّد الأول داخل شريحة سوقية أو شريحة منتج ضيقة، برسائل شديدة التركيز على تلك الشريحة. ما هذه الاستراتيجية العامة؟",
+   "o": {
+    "Scope strategy": "استراتيجية النطاق",
+    "Customer intimacy": "القرب من الزبون",
+    "Focus / market niche strategy": "استراتيجية التركيز / الشريحة السوقية",
+    "Differentiation strategy": "استراتيجية التميّز"
+   }
+  },
+  "family": "generic-strategies",
+  "familyId": "ch8-generic-strategies",
+  "familyTitle": "الاستراتيجيات العامة للمنافسة",
+  "familyIntro": [
+   "تستعرض المجموعة خمس استراتيجيات عامة: التميّز بتفرد العرض، والمنافسة بالكلفة عبر كفاءة لا يملكها المنافسون، والنطاق العالمي، والتركيز على شريحة ضيقة، والقرب من الزبون ورفع كلفة تبديله.",
+   "هدفها التمييز بينها بحسب مصدر الفوز: اختلاف العرض، أم رخصه مع الربح، أم اتساع السوق، أم ضيقه، أم قوة العلاقة."
+  ],
+  "familyOrder": 2,
+  "familySize": 5,
+  "familyIndex": 4
  },
  {
   "origin": "gen",
   "type": "mcq",
-  "question": "Strategic planning determines:",
+  "question": "A firm builds strong ties with customers by retaining their details and recommending products from previous purchases, increasing their switching costs. Which generic strategy is this?",
   "options": [
-   "Only next week's tasks",
-   "Where the organization is headed over the next year or more, how to get there, and how success is known",
-   "The price of one product",
-   "Which employees to hire today"
+   "Focus strategy",
+   "Differentiation strategy",
+   "Scope strategy",
+   "Customer intimacy"
   ],
-  "answerIndex": 1,
-  "explanation": "✅ اتجاه سنة أو أكتر وطريق الوصول ومعيار النجاح. ❌ مهام أسبوعية تكتيكات.",
+  "answerIndex": 3,
+  "explanation": "✅ القرب من الزبون يطوّر روابط قوية مع الزبائن، فيرفع كلفة تحوّلهم إلى منافس ويعزز الميزة التنافسية، ومثال الكتاب شراء أمازون بنقرة واحدة والتوصيات من المشتريات السابقة. ❌ التركيز شريحة ضيقة، والتميّز فرادة العرض، والنطاق كل أسواق العالم؛ الكلمة المفتاحية هنا هي الروابط وكلفة التحوّل.",
+  "ref": {
+   "url": "chapters/chapter-8-lesson.html#generic",
+   "page": 168,
+   "label": "القرب من الزبون"
+  },
   "ar": {
-   "q": "التخطيط الاستراتيجي بيحدد:",
+   "q": "شركة تبني روابط قوية مع زبائنها بحفظ بياناتهم والتوصية بمنتجات من مشترياتهم السابقة، فترفع كلفة تحوّلهم إلى منافس. ما هذه الاستراتيجية العامة؟",
    "o": {
-    "Only next week's tasks": "مهام الأسبوع الجاي بس",
-    "Where the organization is headed over the next year or more, how to get there, and how success is known": "وين رايحة المنظمة خلال سنة أو أكتر، وكيف بتوصل، وكيف بتعرف النجاح",
-    "The price of one product": "سعر منتج واحد",
-    "Which employees to hire today": "مين توظف اليوم"
+    "Focus strategy": "استراتيجية التركيز",
+    "Differentiation strategy": "استراتيجية التميّز",
+    "Scope strategy": "استراتيجية النطاق",
+    "Customer intimacy": "القرب من الزبون"
    }
   },
-  "ref": {
-   "url": "chapters/chapter-8-lesson.html#planning",
-   "page": 169,
-   "label": "التخطيط الاستراتيجي"
-  }
+  "family": "generic-strategies",
+  "familyId": "ch8-generic-strategies",
+  "familyTitle": "الاستراتيجيات العامة للمنافسة",
+  "familyIntro": [
+   "تستعرض المجموعة خمس استراتيجيات عامة: التميّز بتفرد العرض، والمنافسة بالكلفة عبر كفاءة لا يملكها المنافسون، والنطاق العالمي، والتركيز على شريحة ضيقة، والقرب من الزبون ورفع كلفة تبديله.",
+   "هدفها التمييز بينها بحسب مصدر الفوز: اختلاف العرض، أم رخصه مع الربح، أم اتساع السوق، أم ضيقه، أم قوة العلاقة."
+  ],
+  "familyOrder": 2,
+  "familySize": 5,
+  "familyIndex": 5
  },
  {
   "origin": "gen",
   "type": "tf",
-  "question": "A mission statement acts as a compass telling employees, customers and stockholders what the company stands for and where it is headed.",
+  "question": "Commoditization is the opposite of differentiation: there are no differences among products or services, and the only basis of choosing is price.",
   "answer": true,
-  "explanation": "✅ صح: بوصلة هوية واتجاه. ❌ مو وصف المستقبل المثالي، هديك الرؤية.",
-  "ar": {
-   "q": "بيان الرسالة بيشتغل كبوصلة بتخبر الموظفين والزبائن والمساهمين شو بتمثّل الشركة ووين رايحة."
+  "explanation": "✅ صح: التسليع عكس التميّز تماماً؛ لا فروق بين المنتجات أو الخدمات فيصبح السعر أساس الاختيار الوحيد. ❌ لو وُجدت فروق فريدة لكان ذلك تميّزاً، ولو كان السعر الأدنى ناتجاً عن عمليات أكفأ لكانت منافسة بالكلفة لا تسليعاً.",
+  "ref": {
+   "url": "chapters/chapter-8-lesson.html#generic",
+   "page": 166,
+   "label": "التميّز مقابل التسليع"
   },
+  "ar": {
+   "q": "التسليع هو عكس التميّز: لا فروق بين المنتجات أو الخدمات، ويصبح السعر أساس الاختيار الوحيد."
+  },
+  "family": "generic-distinction",
+  "familyId": "ch8-generic-distinction",
+  "familyTitle": "حدود فاصلة بين الاستراتيجيات العامة",
+  "familyIntro": [
+   "تثبّت المجموعة مقابلتين حاسمتين: التسليع نقيض التميّز إذ لا فروق بين المنتجات ويحسم السعر وحده، والنطاق اتساع في الأسواق لا تركيز على شريحة ضيقة.",
+   "هدفها منع انقلاب الاستراتيجية إلى نقيضها عند قراءة الوصف في السؤال."
+  ],
+  "familyOrder": 3,
+  "familySize": 2,
+  "familyIndex": 1
+ },
+ {
+  "origin": "gen",
+  "type": "tf",
+  "question": "A scope strategy means competing only within a narrow market segment in order to become the premier provider in that segment.",
+  "answer": false,
+  "explanation": "❌ خطأ: هذا تعريف استراتيجية التركيز/الشريحة السوقية. ✅ استراتيجية النطاق عكسها في الاتساع: المنافسة في كل أسواق العالم بدلاً من المحلية أو الإقليمية أو الوطنية فقط. تبديل كلمة «ضيقة» بـ«كل أسواق العالم» يقلب الجواب.",
+  "ref": {
+   "url": "chapters/chapter-8-lesson.html#generic",
+   "page": 168,
+   "label": "النطاق مقابل التركيز"
+  },
+  "ar": {
+   "q": "استراتيجية النطاق تعني المنافسة داخل شريحة سوقية ضيقة فقط لتصبح الشركة المزوّد الأول فيها."
+  },
+  "family": "generic-distinction",
+  "familyId": "ch8-generic-distinction",
+  "familyTitle": "حدود فاصلة بين الاستراتيجيات العامة",
+  "familyIntro": [
+   "تثبّت المجموعة مقابلتين حاسمتين: التسليع نقيض التميّز إذ لا فروق بين المنتجات ويحسم السعر وحده، والنطاق اتساع في الأسواق لا تركيز على شريحة ضيقة.",
+   "هدفها منع انقلاب الاستراتيجية إلى نقيضها عند قراءة الوصف في السؤال."
+  ],
+  "familyOrder": 3,
+  "familySize": 2,
+  "familyIndex": 2
+ },
+ {
+  "origin": "gen",
+  "type": "mcq",
+  "question": "Leaders describe what they want the organization to look like in ideal terms in the future, and the results and characteristics needed to achieve them. This is the:",
+  "options": [
+   "Vision statement",
+   "Mission statement",
+   "Environmental analysis",
+   "Long-term objectives"
+  ],
+  "answerIndex": 0,
+  "explanation": "✅ بيان الرؤية يصف الصورة المثالية المستقبلية للمنظمة والنتائج والخصائص اللازمة لتحقيقها، ويعطي اتجاهاً ودافعاً لوضع الأهداف. ❌ الرسالة إعلان مبادئ المنظمة وأغراضها ونطاق عملياتها وقيمها، والتحليل البيئي رصد الفرص والتهديدات، والأهداف طويلة الأمد عمود الخطة الفقري لا الصورة المثالية.",
+  "ref": {
+   "url": "chapters/chapter-8-lesson.html#planning",
+   "page": 170,
+   "label": "بيان الرؤية"
+  },
+  "ar": {
+   "q": "يصف القادة ما يريدون أن تبدو عليه المنظمة بصورة مثالية في المستقبل، والنتائج والخصائص اللازمة لتحقيق ذلك. هذا هو:",
+   "o": {
+    "Vision statement": "بيان الرؤية",
+    "Mission statement": "بيان الرسالة",
+    "Environmental analysis": "التحليل البيئي",
+    "Long-term objectives": "الأهداف طويلة الأمد"
+   }
+  },
+  "family": "vision-mission",
+  "familyId": "ch8-vision-mission",
+  "familyTitle": "بيانا الرؤية والرسالة",
+  "familyIntro": [
+   "تقارن المجموعة بيان الرؤية كصورة مستقبلية مثالية لما تريد المنظمة أن تكونه، وبيان الرسالة كبوصلة تخبر الموظفين والزبائن والمساهمين بما تمثله الشركة ووجهتها.",
+   "هدفها التمييز بين أين نريد أن نصل وما نؤمن به ونسير به في الطريق."
+  ],
+  "familyOrder": 4,
+  "familySize": 2,
+  "familyIndex": 1
+ },
+ {
+  "origin": "gen",
+  "type": "tf",
+  "question": "A mission statement acts as a compass that lets employees, customers and stockholders know what the company stands for and where it is headed.",
+  "answer": true,
+  "explanation": "✅ صح: الرسالة بوصلة تُعلم الموظفين والزبائن والمساهمين بما تمثّله الشركة وإلى أين تتجه، وتحدد نطاق عملياتها وقيمها وأولوياتها. ❌ الصورة المثالية المستقبلية هي الرؤية لا الرسالة؛ فالرسالة عن المبادئ والغرض والنطاق الحاليين.",
   "ref": {
    "url": "chapters/chapter-8-lesson.html#planning",
    "page": 171,
    "label": "بيان الرسالة"
-  }
+  },
+  "ar": {
+   "q": "بيان الرسالة بوصلة تُعلم الموظفين والزبائن والمساهمين بما تمثّله الشركة وإلى أين تتجه."
+  },
+  "family": "vision-mission",
+  "familyId": "ch8-vision-mission",
+  "familyTitle": "بيانا الرؤية والرسالة",
+  "familyIntro": [
+   "تقارن المجموعة بيان الرؤية كصورة مستقبلية مثالية لما تريد المنظمة أن تكونه، وبيان الرسالة كبوصلة تخبر الموظفين والزبائن والمساهمين بما تمثله الشركة ووجهتها.",
+   "هدفها التمييز بين أين نريد أن نصل وما نؤمن به ونسير به في الطريق."
+  ],
+  "familyOrder": 4,
+  "familySize": 2,
+  "familyIndex": 2
  },
  {
   "origin": "gen",
   "type": "mcq",
-  "question": "Environmental analysis helps a firm to:",
+  "question": "A business starts by doing experiments with e-business before gradually integrating it with the business strategy. This first stage is:",
   "options": [
-   "Ignore market changes",
-   "Identify opportunities and threats and anticipate environmental shifts",
-   "Set employee salaries",
-   "Design its logo"
+   "Experimentation",
+   "Integration",
+   "Transformation",
+   "Implementation"
   ],
-  "answerIndex": 1,
-  "explanation": "✅ فرص وتهديدات وتوقّع تغيرات ومواءمة مع البيئة. ❌ تجاهل التغير عكس هدفها.",
-  "ar": {
-   "q": "التحليل البيئي بيساعد الشركة على:",
-   "o": {
-    "Ignore market changes": "تجاهل تغيرات السوق",
-    "Identify opportunities and threats and anticipate environmental shifts": "تحديد الفرص والتهديدات وتوقّع تحولات البيئة",
-    "Set employee salaries": "تحديد رواتب الموظفين",
-    "Design its logo": "تصميم شعارها"
-   }
-  },
-  "ref": {
-   "url": "chapters/chapter-8-lesson.html#planning",
-   "page": 171,
-   "label": "التحليل البيئي"
-  }
- },
- {
-  "origin": "gen",
-  "type": "mcq",
-  "question": "Which factors include recession, taxes, interest rates and inflation affecting consumer spending?",
-  "options": [
-   "Competitive factors",
-   "Economic factors",
-   "Demographic factors",
-   "Operational factors"
-  ],
-  "answerIndex": 1,
-  "explanation": "✅ عوامل اقتصادية بتأثر بالقوة الشرائية والإنفاق. ❌ الديموغرافية عن تركيبة السكان.",
-  "ar": {
-   "q": "أي عوامل بتشمل الركود والضرائب وأسعار الفائدة والتضخم المؤثرة بإنفاق المستهلك؟",
-   "o": {
-    "Competitive factors": "العوامل التنافسية",
-    "Economic factors": "العوامل الاقتصادية",
-    "Demographic factors": "العوامل الديموغرافية",
-    "Operational factors": "العوامل التشغيلية"
-   }
-  },
-  "ref": {
-   "url": "chapters/chapter-8-lesson.html#planning",
-   "page": 172,
-   "label": "العوامل الاقتصادية"
-  }
- },
- {
-  "origin": "gen",
-  "type": "tf",
-  "question": "Long-term objectives are the backbone of the strategic plan and should be practical and clearly understood.",
-  "answer": true,
-  "explanation": "✅ صح: عمود الخطة الفقري وعملية ومفهومة وبتعكس شخصية المنظمة. ❌ مو أهداف غامضة معزولة.",
-  "ar": {
-   "q": "الأهداف الطويلة الأمد هي عمود الخطة الاستراتيجية الفقري ولازم تكون عملية ومفهومة بوضوح."
-  },
-  "ref": {
-   "url": "chapters/chapter-8-lesson.html#planning",
-   "page": 172,
-   "label": "الأهداف الطويلة الأمد"
-  }
- },
- {
-  "origin": "gen",
-  "type": "mcq",
-  "question": "E-business strategy development goes through three stages:",
-  "options": [
-   "Design, coding, testing",
-   "Experimentation, integration and transformation",
-   "Analysis, design and loyalty",
-   "Vision, mission and tactics"
-  ],
-  "answerIndex": 1,
-  "explanation": "✅ تجريب وتكامل وتحوّل. ❌ الباقي خلطات من مفاهيم تانية.",
-  "ar": {
-   "q": "تطوّر استراتيجية الأعمال الإلكترونية بيمر بثلاث مراحل:",
-   "o": {
-    "Design, coding, testing": "التصميم والبرمجة والاختبار",
-    "Experimentation, integration and transformation": "التجريب والتكامل والتحوّل",
-    "Analysis, design and loyalty": "التحليل والتصميم والولاء",
-    "Vision, mission and tactics": "الرؤية والرسالة والتكتيكات"
-   }
-  },
+  "answerIndex": 0,
+  "explanation": "✅ المراحل الثلاث: التجريب ثم التكامل ثم التحوّل، وتبدأ الشركات بالتجارب. ❌ التكامل هو الدمج التدريجي اللاحق، والتحوّل حين تقود استراتيجية الأعمال الإلكترونية استراتيجية العمل كلها، والتنفيذ جزء من إطار الاستراتيجية لا مرحلة من مراحل التطوّر الثلاث.",
   "ref": {
    "url": "chapters/chapter-8-lesson.html#e-business-strategy",
    "page": 173,
-   "label": "مراحل تطوّر الاستراتيجية"
-  }
+   "label": "مراحل تطوّر استراتيجية الأعمال الإلكترونية"
+  },
+  "ar": {
+   "q": "تبدأ شركة بتجارب في الأعمال الإلكترونية قبل دمجها تدريجياً مع استراتيجية العمل. هذه المرحلة الأولى هي:",
+   "o": {
+    "Experimentation": "التجريب",
+    "Integration": "التكامل",
+    "Transformation": "التحوّل",
+    "Implementation": "التنفيذ"
+   }
+  },
+  "family": "e-business-stages",
+  "familyId": "ch8-e-business-stages",
+  "familyTitle": "مراحل تطور استراتيجية الأعمال الإلكترونية",
+  "familyIntro": [
+   "تتتبع المجموعة ثلاث مراحل: التجريب أولاً، ثم التكامل التدريجي مع استراتيجية العمل، ثم التحول حيث تقود استراتيجية الأعمال الإلكترونية الاستراتيجية العامة.",
+   "هدفها أن يكون معيار التمييز علاقة الإلكتروني بالعام: تجربة جانبية، أم جزء مندمج، أم قائد للاتجاه."
+  ],
+  "familyOrder": 5,
+  "familySize": 3,
+  "familyIndex": 1
  },
  {
   "origin": "gen",
-  "type": "tf",
-  "question": "In the transformation stage, e-business strategy drives the overall business strategy.",
-  "answer": true,
-  "explanation": "✅ صح: بالتحوّل بتصير استراتيجية الأعمال الإلكترونية هي القائدة. ❌ بالتجريب لسا اختبارات صغيرة.",
-  "ar": {
-   "q": "بمرحلة التحوّل، استراتيجية الأعمال الإلكترونية بتقود استراتيجية العمل العامة."
-  },
+  "type": "mcq",
+  "question": "In which stage is the e-business strategy gradually integrated with the business strategy?",
+  "options": [
+   "Transformation",
+   "Experimentation",
+   "Integration",
+   "Strategic analysis"
+  ],
+  "answerIndex": 2,
+  "explanation": "✅ التكامل هو الدمج التدريجي لاستراتيجية الأعمال الإلكترونية مع استراتيجية العمل. ❌ التجريب البداية بالتجارب، والتحوّل المرحلة الأخيرة حين تقود استراتيجية الأعمال الإلكترونية استراتيجية العمل العامة، والتحليل الاستراتيجي جزء من إطار الصياغة لا مرحلة تطوّر.",
   "ref": {
    "url": "chapters/chapter-8-lesson.html#e-business-strategy",
    "page": 173,
-   "label": "مراحل تطوّر الاستراتيجية"
-  }
+   "label": "مراحل تطوّر استراتيجية الأعمال الإلكترونية"
+  },
+  "ar": {
+   "q": "في أيّ مرحلة تُدمج استراتيجية الأعمال الإلكترونية تدريجياً مع استراتيجية العمل؟",
+   "o": {
+    "Transformation": "التحوّل",
+    "Experimentation": "التجريب",
+    "Integration": "التكامل",
+    "Strategic analysis": "التحليل الاستراتيجي"
+   }
+  },
+  "family": "e-business-stages",
+  "familyId": "ch8-e-business-stages",
+  "familyTitle": "مراحل تطور استراتيجية الأعمال الإلكترونية",
+  "familyIntro": [
+   "تتتبع المجموعة ثلاث مراحل: التجريب أولاً، ثم التكامل التدريجي مع استراتيجية العمل، ثم التحول حيث تقود استراتيجية الأعمال الإلكترونية الاستراتيجية العامة.",
+   "هدفها أن يكون معيار التمييز علاقة الإلكتروني بالعام: تجربة جانبية، أم جزء مندمج، أم قائد للاتجاه."
+  ],
+  "familyOrder": 5,
+  "familySize": 3,
+  "familyIndex": 2
  },
  {
   "origin": "gen",
-  "type": "mcq",
-  "question": "Strategy formulation is mainly about:",
-  "options": [
-   "Finding the one right answer",
-   "Making trade-offs apparent and helping decision-makers choose",
-   "Avoiding decisions",
-   "Copying the largest competitor"
-  ],
-  "answerIndex": 1,
-  "explanation": "✅ إظهار المفاضلات ومساعدة صانعي القرار، مو جواب وحيد صح. ❌ النسخ ما بيبني ميزة.",
-  "ar": {
-   "q": "صياغة الاستراتيجية أساساً عن:",
-   "o": {
-    "Finding the one right answer": "إيجاد الجواب الصح الوحيد",
-    "Making trade-offs apparent and helping decision-makers choose": "إظهار المفاضلات ومساعدة صانعي القرار على الاختيار",
-    "Avoiding decisions": "تجنب القرارات",
-    "Copying the largest competitor": "نسخ أكبر منافس"
-   }
-  },
+  "type": "tf",
+  "question": "In the transformation stage, the e-business strategy drives the overall business strategy.",
+  "answer": true,
+  "explanation": "✅ صح: في التحوّل، المرحلة الأخيرة، تقود استراتيجية الأعمال الإلكترونية استراتيجية العمل العامة. ❌ في التجريب تبدأ الشركات بالتجارب، وفي التكامل تدمج الاستراتيجيتين تدريجياً؛ فالقيادة الكاملة للاستراتيجية العامة علامة التحوّل وحده.",
   "ref": {
    "url": "chapters/chapter-8-lesson.html#e-business-strategy",
-   "page": 174,
-   "label": "صياغة الاستراتيجية"
-  }
+   "page": 173,
+   "label": "مراحل تطوّر استراتيجية الأعمال الإلكترونية"
+  },
+  "ar": {
+   "q": "في مرحلة التحوّل، تقود استراتيجية الأعمال الإلكترونية استراتيجية العمل العامة."
+  },
+  "family": "e-business-stages",
+  "familyId": "ch8-e-business-stages",
+  "familyTitle": "مراحل تطور استراتيجية الأعمال الإلكترونية",
+  "familyIntro": [
+   "تتتبع المجموعة ثلاث مراحل: التجريب أولاً، ثم التكامل التدريجي مع استراتيجية العمل، ثم التحول حيث تقود استراتيجية الأعمال الإلكترونية الاستراتيجية العامة.",
+   "هدفها أن يكون معيار التمييز علاقة الإلكتروني بالعام: تجربة جانبية، أم جزء مندمج، أم قائد للاتجاه."
+  ],
+  "familyOrder": 5,
+  "familySize": 3,
+  "familyIndex": 3
  },
  {
   "origin": "gen",
   "type": "mcq",
-  "question": "Porter's five forces model is used in external analysis to examine:",
+  "question": "External analysis of the broad macro-environment in terms of political, economic, social, technological, environmental and legal changes is framed by:",
   "options": [
-   "Industry players: competitors, collaborators, new entrants, suppliers and substitutes",
-   "Internal resources only",
-   "Employee satisfaction",
-   "Website colors"
+   "PESTEL",
+   "Porter's five forces model",
+   "SWOT analysis",
+   "Portfolio analysis"
   ],
   "answerIndex": 0,
-  "explanation": "✅ لاعبو الصناعة الخمسة بمستوى أدق من PESTEL. ❌ الموارد الداخلية تحليل داخلي.",
-  "ar": {
-   "q": "نموذج قوى بورتر الخمس بيُستعمل بالتحليل الخارجي لفحص:",
-   "o": {
-    "Industry players: competitors, collaborators, new entrants, suppliers and substitutes": "لاعبي الصناعة: منافسين ومتعاونين وداخلين جدد ومورّدين وبدائل",
-    "Internal resources only": "الموارد الداخلية بس",
-    "Employee satisfaction": "رضا الموظفين",
-    "Website colors": "ألوان الموقع"
-   }
-  },
+  "explanation": "✅ PESTEL إطار البيئة الكلية الخارجية: سياسية واقتصادية واجتماعية وتكنولوجية وبيئية وقانونية. ❌ قوى بورتر الخمس تحلّل لاعبي القطاع، وSWOT يجمع الداخلي والخارجي، وتحليل المحفظة يقيّم تطبيقات نظم المعلومات؛ الكلمة المفتاحية هنا هي البيئة الكلية.",
   "ref": {
    "url": "chapters/chapter-8-lesson.html#analysis",
    "page": 175,
-   "label": "التحليل الخارجي"
-  }
- },
- {
-  "origin": "gen",
-  "type": "tf",
-  "question": "Insights from internal and external analyses are integrated into a SWOT matrix.",
-  "answer": true,
-  "explanation": "✅ صح: قوة وضعف من الداخلي وفرص وتهديدات من الخارجي. ❌ SWOT مو تحليل خارجي بس.",
-  "ar": {
-   "q": "رؤى التحليلين الداخلي والخارجي بتندمج بمصفوفة SWOT."
+   "label": "التحليل الخارجي وPESTEL"
   },
-  "ref": {
-   "url": "chapters/chapter-8-lesson.html#analysis",
-   "page": 175,
-   "label": "تحليل سوات"
-  }
- },
- {
-  "origin": "gen",
-  "type": "mcq",
-  "question": "If e-business strategy is not clearly defined, which result may occur?",
-  "options": [
-   "Missed opportunities, silos and resource wastage",
-   "Perfect integration",
-   "Guaranteed competitive advantage",
-   "Lower costs automatically"
-  ],
-  "answerIndex": 0,
-  "explanation": "✅ فرص ضائعة وجزر منعزلة وهدر موارد واتجاه غلط. ❌ الغموض ما بيضمن أي ميزة.",
   "ar": {
-   "q": "إذا استراتيجية الأعمال الإلكترونية ما تعرّفت بوضوح، شو ممكن يصير؟",
+   "q": "يُؤطَّر التحليل الخارجي للبيئة الكلية الواسعة من حيث التغيرات السياسية والاقتصادية والاجتماعية والتكنولوجية والبيئية والقانونية بـ:",
    "o": {
-    "Missed opportunities, silos and resource wastage": "فرص ضائعة وجزر منعزلة وهدر موارد",
-    "Perfect integration": "تكامل مثالي",
-    "Guaranteed competitive advantage": "ميزة تنافسية مضمونة",
-    "Lower costs automatically": "كلفة أقل تلقائياً"
+    "PESTEL": "PESTEL (تحليل البيئة الكلية)",
+    "Porter's five forces model": "نموذج القوى الخمس لبورتر",
+    "SWOT analysis": "تحليل SWOT",
+    "Portfolio analysis": "تحليل المحفظة"
    }
   },
-  "ref": {
-   "url": "chapters/chapter-8-lesson.html#analysis",
-   "page": 177,
-   "label": "ضرورة الاستراتيجية"
-  }
- },
- {
-  "origin": "gen",
-  "type": "tf",
-  "question": "Strategy process model elements are sequential but also iterative, with overlap between stages.",
-  "answer": true,
-  "explanation": "✅ صح: تسلسلية وتكرارية ومتداخلة وبرجوع لمراحل سابقة. ❌ مو خط مستقيم بلا رجوع.",
-  "ar": {
-   "q": "عناصر نماذج عملية الاستراتيجية تسلسلية بس كمان تكرارية، مع تداخل بين المراحل."
-  },
-  "ref": {
-   "url": "chapters/chapter-8-lesson.html#analysis",
-   "page": 177,
-   "label": "نماذج عملية الاستراتيجية"
-  }
+  "family": "analysis-tools",
+  "familyId": "ch8-analysis-tools",
+  "familyTitle": "أدوات التحليل الاستراتيجي",
+  "familyIntro": [
+   "تستعرض المجموعة أدوات تحليل: PESTEL للبيئة الكلية، وقوى بورتر الخمس للصناعة، وSWOT لمواءمة الداخل بالخارج، والموارد والقدرات، وتحليل المحفظة، وتحليل الطلب مقابل المنافسين.",
+   "هدفها التمييز بين مستويات التحليل — بيئة واسعة، أم صناعة، أم شركة من الداخل والخارج، أم مشروع وطلب محدد — وبين الموارد كأصول والقدرات كطريقة توظيفها."
+  ],
+  "familyOrder": 6,
+  "familySize": 6,
+  "familyIndex": 1
  },
  {
   "origin": "gen",
   "type": "mcq",
-  "question": "Resource analysis distinguishes resources from capabilities; capabilities are:",
+  "question": "Analysis of the players within an industry — competitors and collaborators, new entrants, suppliers and substitutes — is:",
   "options": [
-   "Tangible assets only",
-   "The ability to use resources effectively to support value creation",
-   "Brand and patents",
-   "Financial capital"
+   "Demand analysis",
+   "Porter's five forces model",
+   "PESTEL",
+   "Competitor analysis"
   ],
   "answerIndex": 1,
-  "explanation": "✅ القدرات مهارة استعمال الموارد لخلق قيمة. ❌ العلامة والبراءات والمال موارد.",
+  "explanation": "✅ نموذج القوى الخمس لبورتر يحلّل لاعبي القطاع: المنافسين والمتعاونين والداخلين الجدد والمورّدين والبدائل. ❌ PESTEL للبيئة الكلية، وتحليل الطلب لطلب شرائح الزبائن على خدمات التجارة الإلكترونية، وتحليل المنافسين أضيق: مراجعة خدمات المنافسين الرقمية وتبنّي زبائنهم لها.",
+  "ref": {
+   "url": "chapters/chapter-8-lesson.html#analysis",
+   "page": 175,
+   "label": "التحليل الخارجي وقوى بورتر"
+  },
   "ar": {
-   "q": "تحليل الموارد بيميّز الموارد عن القدرات؛ القدرات هي:",
+   "q": "تحليل اللاعبين داخل القطاع — المنافسين والمتعاونين والداخلين الجدد والمورّدين والبدائل — هو:",
    "o": {
-    "Tangible assets only": "الأصول الملموسة بس",
-    "The ability to use resources effectively to support value creation": "القدرة على استعمال الموارد بفعالية لدعم خلق القيمة",
-    "Brand and patents": "العلامة والبراءات",
-    "Financial capital": "رأس المال المالي"
+    "Demand analysis": "تحليل الطلب",
+    "Porter's five forces model": "نموذج القوى الخمس لبورتر",
+    "PESTEL": "PESTEL (تحليل البيئة الكلية)",
+    "Competitor analysis": "تحليل المنافسين"
    }
   },
+  "family": "analysis-tools",
+  "familyId": "ch8-analysis-tools",
+  "familyTitle": "أدوات التحليل الاستراتيجي",
+  "familyIntro": [
+   "تستعرض المجموعة أدوات تحليل: PESTEL للبيئة الكلية، وقوى بورتر الخمس للصناعة، وSWOT لمواءمة الداخل بالخارج، والموارد والقدرات، وتحليل المحفظة، وتحليل الطلب مقابل المنافسين.",
+   "هدفها التمييز بين مستويات التحليل — بيئة واسعة، أم صناعة، أم شركة من الداخل والخارج، أم مشروع وطلب محدد — وبين الموارد كأصول والقدرات كطريقة توظيفها."
+  ],
+  "familyOrder": 6,
+  "familySize": 6,
+  "familyIndex": 2
+ },
+ {
+  "origin": "gen",
+  "type": "tf",
+  "question": "SWOT analysis matches internal strengths and weaknesses against external opportunities and threats, and can be used to formulate strategies, not only to analyse the current situation.",
+  "answer": true,
+  "explanation": "✅ صح: SWOT يقابل نقاط القوة والضعف الداخلية بالفرص والتهديدات الخارجية، ويُستخدم أيضاً لصياغة استراتيجيات تواجه التهديدات وتغتنم الفرص. ❌ ليس وصفاً للوضع الحالي فقط، ولا يخلط الداخلي بالخارجي: القوة والضعف من داخل المنظمة، والفرص والتهديدات من بيئتها.",
+  "ref": {
+   "url": "chapters/chapter-8-lesson.html#tools",
+   "page": 180,
+   "label": "تحليل SWOT"
+  },
+  "ar": {
+   "q": "يقابل تحليل SWOT نقاط القوة والضعف الداخلية بالفرص والتهديدات الخارجية، ويمكن استخدامه لصياغة الاستراتيجيات لا لتحليل الوضع الحالي فقط."
+  },
+  "family": "analysis-tools",
+  "familyId": "ch8-analysis-tools",
+  "familyTitle": "أدوات التحليل الاستراتيجي",
+  "familyIntro": [
+   "تستعرض المجموعة أدوات تحليل: PESTEL للبيئة الكلية، وقوى بورتر الخمس للصناعة، وSWOT لمواءمة الداخل بالخارج، والموارد والقدرات، وتحليل المحفظة، وتحليل الطلب مقابل المنافسين.",
+   "هدفها التمييز بين مستويات التحليل — بيئة واسعة، أم صناعة، أم شركة من الداخل والخارج، أم مشروع وطلب محدد — وبين الموارد كأصول والقدرات كطريقة توظيفها."
+  ],
+  "familyOrder": 6,
+  "familySize": 6,
+  "familyIndex": 3
+ },
+ {
+  "origin": "gen",
+  "type": "tf",
+  "question": "Capabilities are the tangible and intangible assets of a firm, such as IT infrastructure, brand, credibility, licences and patents.",
+  "answer": false,
+  "explanation": "❌ خطأ: هذه هي الموارد، أصول ملموسة كالبنية التحتية لتكنولوجيا المعلومات ورأس المال، وغير ملموسة كالعلامة والمصداقية والتراخيص وبراءات الاختراع. ✅ القدرات هي قدرة الشركة على استخدام الموارد بفعالية لدعم خلق القيمة؛ الخلط بين «ما تملكه» و«قدرتها على استخدامه» هو الفخ.",
   "ref": {
    "url": "chapters/chapter-8-lesson.html#tools",
    "page": 179,
-   "label": "تحليل الموارد"
-  }
+   "label": "تحليل الموارد والقدرات"
+  },
+  "ar": {
+   "q": "القدرات هي أصول الشركة الملموسة وغير الملموسة، مثل البنية التحتية لتكنولوجيا المعلومات والعلامة والمصداقية والتراخيص وبراءات الاختراع."
+  },
+  "family": "analysis-tools",
+  "familyId": "ch8-analysis-tools",
+  "familyTitle": "أدوات التحليل الاستراتيجي",
+  "familyIntro": [
+   "تستعرض المجموعة أدوات تحليل: PESTEL للبيئة الكلية، وقوى بورتر الخمس للصناعة، وSWOT لمواءمة الداخل بالخارج، والموارد والقدرات، وتحليل المحفظة، وتحليل الطلب مقابل المنافسين.",
+   "هدفها التمييز بين مستويات التحليل — بيئة واسعة، أم صناعة، أم شركة من الداخل والخارج، أم مشروع وطلب محدد — وبين الموارد كأصول والقدرات كطريقة توظيفها."
+  ],
+  "familyOrder": 6,
+  "familySize": 6,
+  "familyIndex": 4
  },
  {
   "origin": "gen",
-  "type": "mcq",
-  "question": "Portfolio analysis is used to:",
-  "options": [
-   "Assess current information systems capability and select future Internet projects",
-   "Study population statistics",
-   "Measure customer demand only",
-   "Set the mission statement"
-  ],
-  "answerIndex": 0,
-  "explanation": "✅ تقييم تطبيقات حالية واختيار مشاريع إنترنت مستقبلية. ❌ السكان ديموغرافيا والطلب تحليل طلب.",
-  "ar": {
-   "q": "تحليل المحفظة بيُستعمل لـ:",
-   "o": {
-    "Assess current information systems capability and select future Internet projects": "تقييم قدرة أنظمة المعلومات الحالية واختيار مشاريع إنترنت مستقبلية",
-    "Study population statistics": "دراسة إحصاءات السكان",
-    "Measure customer demand only": "قياس طلب الزبائن بس",
-    "Set the mission statement": "وضع بيان الرسالة"
-   }
-  },
+  "type": "tf",
+  "question": "Portfolio analysis assesses the current information systems capability of a business and helps select the most appropriate future Internet projects.",
+  "answer": true,
+  "explanation": "✅ صح: تحليل محفظة تطبيقات الأعمال الحالية يقيّم قدرة نظم المعلومات الحالية ويوجّه الاستراتيجيات المستقبلية واختيار مشاريع الإنترنت الأنسب. ❌ ليس تحليلاً لطلب الزبائن ولا لخدمات المنافسين؛ كلمته المفتاحية هي تطبيقات الأعمال وقدرة نظم المعلومات.",
   "ref": {
    "url": "chapters/chapter-8-lesson.html#tools",
    "page": 179,
    "label": "تحليل المحفظة"
-  }
+  },
+  "ar": {
+   "q": "يقيّم تحليل المحفظة قدرة نظم المعلومات الحالية في الشركة ويساعد على اختيار مشاريع الإنترنت المستقبلية الأنسب."
+  },
+  "family": "analysis-tools",
+  "familyId": "ch8-analysis-tools",
+  "familyTitle": "أدوات التحليل الاستراتيجي",
+  "familyIntro": [
+   "تستعرض المجموعة أدوات تحليل: PESTEL للبيئة الكلية، وقوى بورتر الخمس للصناعة، وSWOT لمواءمة الداخل بالخارج، والموارد والقدرات، وتحليل المحفظة، وتحليل الطلب مقابل المنافسين.",
+   "هدفها التمييز بين مستويات التحليل — بيئة واسعة، أم صناعة، أم شركة من الداخل والخارج، أم مشروع وطلب محدد — وبين الموارد كأصول والقدرات كطريقة توظيفها."
+  ],
+  "familyOrder": 6,
+  "familySize": 6,
+  "familyIndex": 5
  },
  {
   "origin": "gen",
   "type": "tf",
-  "question": "Demand analysis assesses demand for e-commerce services among existing and potential customer segments.",
-  "answer": true,
-  "explanation": "✅ صح، وبيشمل مستوى الاستعمال الحالي وتوقعاتو. ❌ مو تحليل منافسين.",
-  "ar": {
-   "q": "تحليل الطلب بيقيّم طلب خدمات التجارة الإلكترونية عند شرائح الزبائن الحاليين والمحتملين."
-  },
+  "question": "Demand analysis is the review of digital business services offered by existing and new competitors and their adoption by customers.",
+  "answer": false,
+  "explanation": "❌ خطأ: هذا تعريف تحليل المنافسين. ✅ تحليل الطلب هو تقييم الطلب على خدمات التجارة الإلكترونية لدى شرائح الزبائن الحالية والمحتملة؛ فإذا ذُكر المنافسون وخدماتهم وتبنّي زبائنهم لها فالجواب تحليل المنافسين لا الطلب.",
   "ref": {
    "url": "chapters/chapter-8-lesson.html#tools",
    "page": 181,
-   "label": "تحليل الطلب"
-  }
+   "label": "تحليل الطلب مقابل تحليل المنافسين"
+  },
+  "ar": {
+   "q": "تحليل الطلب هو مراجعة خدمات الأعمال الرقمية التي يقدمها المنافسون الحاليون والجدد ومدى تبنّي الزبائن لها."
+  },
+  "family": "analysis-tools",
+  "familyId": "ch8-analysis-tools",
+  "familyTitle": "أدوات التحليل الاستراتيجي",
+  "familyIntro": [
+   "تستعرض المجموعة أدوات تحليل: PESTEL للبيئة الكلية، وقوى بورتر الخمس للصناعة، وSWOT لمواءمة الداخل بالخارج، والموارد والقدرات، وتحليل المحفظة، وتحليل الطلب مقابل المنافسين.",
+   "هدفها التمييز بين مستويات التحليل — بيئة واسعة، أم صناعة، أم شركة من الداخل والخارج، أم مشروع وطلب محدد — وبين الموارد كأصول والقدرات كطريقة توظيفها."
+  ],
+  "familyOrder": 6,
+  "familySize": 6,
+  "familyIndex": 6
  },
  {
   "origin": "gen",
-  "type": "mcq",
-  "question": "Competitor analysis for digital business reviews:",
-  "options": [
-   "Digital services of existing and new competitors and adoption by their customers",
-   "Only internal processes",
-   "Population age and income",
-   "The firm's vision statement"
-  ],
-  "answerIndex": 0,
-  "explanation": "✅ خدمات المنافسين الحاليين والجدد وتبنّي زبائنهم. ❌ العمر والدخل ديموغرافيا.",
-  "ar": {
-   "q": "تحليل المنافسين للعمل الرقمي بيراجع:",
-   "o": {
-    "Digital services of existing and new competitors and adoption by their customers": "خدمات المنافسين الحاليين والجدد الرقمية وتبنّي زبائنهم إلها",
-    "Only internal processes": "العمليات الداخلية بس",
-    "Population age and income": "عمر السكان ودخلهم",
-    "The firm's vision statement": "بيان رؤية الشركة"
-   }
-  },
+  "type": "tf",
+  "question": "Tactics deal with an overarching formulation that affects all activities of a firm over an extended time horizon and requires logical thinking for consistency.",
+  "answer": false,
+  "explanation": "❌ خطأ: هذا وصف الاستراتيجية التي تؤثر في كل أنشطة الشركة عبر أفق زمني ممتد وتتطلب تفكيراً منطقياً للاتساق. ✅ التكتيكات مخططات لأفعال فردية محددة محدودة التعقيد يمكن تخطيطها حدسياً؛ وبالمثال الحربي: التكتيك لكسب معركة والاستراتيجية لكسب الحرب.",
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#tools",
-   "page": 181,
-   "label": "تحليل المنافسين"
-  }
+   "url": "chapters/chapter-8-lesson.html#strategy",
+   "page": 164,
+   "label": "الاستراتيجية مقابل التكتيك"
+  },
+  "ar": {
+   "q": "تتناول التكتيكات صياغة شاملة تؤثر في كل أنشطة الشركة عبر أفق زمني ممتد وتتطلب تفكيراً منطقياً لتحقيق الاتساق."
+  },
+  "family": "strategy-vs-tactics",
+  "familyId": "ch8-strategy-vs-tactics",
+  "familyTitle": "الاستراتيجية مقابل التكتيك",
+  "familyIntro": [
+   "تفرّق المجموعة بين الاستراتيجية كصياغة شاملة طويلة الأفق هدفها ميزة تنافسية مستدامة وربحية دائمة مع مفاضلة بين الاتجاهات والموارد، والتكتيكات كحركات أقصر أجالاً لتنفيذها.",
+   "هدفها التمييز بين الاتجاه العام والمفاضلات الكبرى وخطوات التنفيذ، فلا تُنسب صفات الاستراتيجية للتكتيك."
+  ],
+  "familyOrder": 7,
+  "familySize": 2,
+  "familyIndex": 1
+ },
+ {
+  "origin": "gen",
+  "type": "tf",
+  "question": "The central goal of strategy is sustainable competitive advantage and lasting profitability, and it entails making trade-offs between different directions and ways of deploying resources.",
+  "answer": true,
+  "explanation": "✅ صح: الهدف المركزي ميزة تنافسية مستدامة وربحية دائمة، والاستراتيجية تتطلب المفاضلة والاختيار بين اتجاهات وطرق مختلفة لنشر الموارد وتموضعاً فريداً تجاه المنافسين. ❌ ليست ربحاً سريعاً مؤقتاً ولا أفعالاً يومية منفصلة، فتلك تكتيكات.",
+  "ref": {
+   "url": "chapters/chapter-8-lesson.html#strategy",
+   "page": 163,
+   "label": "عناصر الاستراتيجية"
+  },
+  "ar": {
+   "q": "الهدف المركزي للاستراتيجية هو ميزة تنافسية مستدامة وربحية دائمة، وهي تتطلب المفاضلة بين اتجاهات وطرق مختلفة لنشر الموارد."
+  },
+  "family": "strategy-vs-tactics",
+  "familyId": "ch8-strategy-vs-tactics",
+  "familyTitle": "الاستراتيجية مقابل التكتيك",
+  "familyIntro": [
+   "تفرّق المجموعة بين الاستراتيجية كصياغة شاملة طويلة الأفق هدفها ميزة تنافسية مستدامة وربحية دائمة مع مفاضلة بين الاتجاهات والموارد، والتكتيكات كحركات أقصر أجالاً لتنفيذها.",
+   "هدفها التمييز بين الاتجاه العام والمفاضلات الكبرى وخطوات التنفيذ، فلا تُنسب صفات الاستراتيجية للتكتيك."
+  ],
+  "familyOrder": 7,
+  "familySize": 2,
+  "familyIndex": 2
  }
 ];

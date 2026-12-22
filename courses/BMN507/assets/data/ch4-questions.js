@@ -193,989 +193,1273 @@ const CH4_POOL = [
  {
   "origin": "gen",
   "type": "mcq",
-  "question": "Paying taxes with a smartphone is considered an example of:",
+  "family": "ch4-definition-confusion",
+  "question": "Which concept is described as conducting e-commerce by using mobile devices and wireless networks?",
   "options": [
-   "M-commerce",
-   "Traditional commerce only",
-   "Desktop e-commerce only",
-   "Paper-based commerce"
+   "M-Commerce",
+   "Mobile Computing",
+   "L-Commerce",
+   "Internet of Things (IoT)"
   ],
   "answerIndex": 0,
-  "answer": "M-commerce",
-  "explanation": "✅ M-commerce: مثال مذكور بالكتاب. ❌ مو تجارة تقليدية ولا ورقية، والجهاز هون موبايل مو كمبيوتر مكتبي.",
-  "ar": {
-   "q": "دفع الضرائب بهاتف ذكي يُعتبر مثالاً على:",
-   "o": {
-    "M-commerce": "التجارة عبر الموبايل",
-    "Traditional commerce only": "التجارة التقليدية فقط",
-    "Desktop e-commerce only": "تجارة الكمبيوتر المكتبي فقط",
-    "Paper-based commerce": "التجارة الورقية"
-   }
-  },
+  "explanation": "✅ M-Commerce: إجراء التجارة الإلكترونية بأجهزة محمولة وشبكات لاسلكية، وتُسمى أيضاً m-business. ❌ أما الباقي فغلط: Mobile Computing: استعمال أجهزة محمولة متصلة لاسلكياً للحوسبة والوصول للبيانات من أي مكان؛ L-Commerce: استعمال أنظمة تحديد الموقع متل GPS لمعرفة مكان الزبون وتقديم خدمة مناسبة لموقعه؛ Internet of Things (IoT): مليارات أجهزة الحوسبة المتصلة بالإنترنت، وأغلب اتصالاتها لاسلكية. الكلمة المفتاح هون: «إجراء التجارة الإلكترونية باستخدام أجهزة محمولة وشبكات لاسلكية».",
   "ref": {
    "url": "chapters/chapter-4-lesson.html#definition",
    "page": 76,
-   "label": "أمثلة M-Commerce"
-  }
- },
- {
-  "origin": "gen",
-  "type": "mcq",
-  "question": "The main advantage of mobile commerce, according to the book, is:",
-  "options": [
-   "Larger screens than desktops",
-   "Instant connectivity irrespective of geographical location and time of day",
-   "Free devices for all users",
-   "No need for any network"
-  ],
-  "answerIndex": 1,
-  "answer": "Instant connectivity irrespective of geographical location and time of day",
-  "explanation": "✅ الاتصال الفوري وين ما كنت وإيمتى ما كان. ❌ الشاشات أصغر أصلاً، والأجهزة مو مجانية، وبلا شبكة لاسلكية ما في M-Commerce.",
+   "label": "تعريف M-Commerce"
+  },
   "ar": {
-   "q": "الميزة الرئيسية للتجارة عبر الموبايل حسب الكتاب هي:",
+   "q": "أي مفهوم يوصف بأنه إجراء التجارة الإلكترونية باستخدام أجهزة محمولة وشبكات لاسلكية؟",
    "o": {
-    "Larger screens than desktops": "شاشات أكبر من الكمبيوتر المكتبي",
-    "Instant connectivity irrespective of geographical location and time of day": "اتصال فوري بغض النظر عن الموقع الجغرافي ووقت النهار",
-    "Free devices for all users": "أجهزة مجانية لكل المستخدمين",
-    "No need for any network": "عدم الحاجة لأي شبكة"
+    "M-Commerce": "التجارة عبر الموبايل",
+    "Mobile Computing": "الحوسبة المحمولة",
+    "L-Commerce": "التجارة المعتمدة على الموقع",
+    "Internet of Things (IoT)": "إنترنت الأشياء"
    }
   },
-  "ref": {
-   "url": "chapters/chapter-4-lesson.html#benefits",
-   "page": 77,
-   "label": "الميزة الرئيسية"
-  }
- },
- {
-  "origin": "gen",
-  "type": "mcq",
-  "question": "SMS-based micro payments and paying bills through the mobile phone bill mainly illustrate which benefit?",
-  "options": [
-   "Personalized service",
-   "Anytime anywhere",
-   "Cost-effective",
-   "Localization"
+  "familyId": "ch4-ch4-definition-confusion",
+  "familyTitle": "تجارة موبايل وحوسبة موبايل وتجارة موقع",
+  "familyIntro": [
+   "هالمجموعة بتفرّق بين إجراء التجارة الإلكترونية بأجهزة وشبكات لاسلكية، والحوسبة المتنقلة غير المحصورة بمكان ثابت، واستعمال GPS لتحديد موقع الزبون وتقديم خدمة مناسبة.",
+   "هدفها ما تخلط بين «موبايل» كوسيلة تجارة، و«موقع جغرافي» كأساس للخدمة."
   ],
-  "answerIndex": 2,
-  "answer": "Cost-effective",
-  "explanation": "✅ Cost-effective: دفعات صغيرة بكلفة رسالة وبلا وسيط بطاقة. ❌ Anytime Anywhere عن الوقت والمكان، وPersonalized Service عن المحتوى المناسب، وLocalization خاصية موقع.",
-  "ar": {
-   "q": "الدفعات الصغيرة عبر SMS ودفع الفواتير عبر فاتورة الهاتف توضّح أساساً أي فائدة؟",
-   "o": {
-    "Personalized service": "خدمة مخصصة",
-    "Anytime anywhere": "في أي وقت وأي مكان",
-    "Cost-effective": "فعالية الكلفة",
-    "Localization": "تحديد الموقع"
-   }
-  },
-  "ref": {
-   "url": "chapters/chapter-4-lesson.html#benefits",
-   "page": 78,
-   "label": "Cost-effective"
-  }
- },
- {
-  "origin": "gen",
-  "type": "mcq",
-  "question": "Sending a discount coupon that can be cashed near the customer's current location is mainly an example of:",
-  "options": [
-   "Personalized service",
-   "Cost-effective transactions",
-   "Ubiquity",
-   "Immediacy"
-  ],
-  "answerIndex": 0,
-  "answer": "Personalized service",
-  "explanation": "✅ خدمة مخصصة مبنية على تتبّع الموقع. ❌ Cost-effective عن رخص الكلفة، وUbiquity عن وجود الجهاز معك، وImmediacy عن سرعة رد الفعل.",
-  "ar": {
-   "q": "إرسال كوبون خصم يمكن صرفه قرب موقع الزبونة الحالي هو أساساً مثال على:",
-   "o": {
-    "Personalized service": "خدمة مخصصة",
-    "Cost-effective transactions": "معاملات فعالة الكلفة",
-    "Ubiquity": "الانتشار في كل مكان",
-    "Immediacy": "الفورية"
-   }
-  },
-  "ref": {
-   "url": "chapters/chapter-4-lesson.html#benefits",
-   "page": 79,
-   "label": "Personalized Service"
-  }
- },
- {
-  "origin": "gen",
-  "type": "mcq",
-  "question": "Which feature means using services at a time and place of the consumer's choice, thanks to the flexibility of mobile devices?",
-  "options": [
-   "Ubiquity",
-   "Convenience",
-   "Currentness",
-   "Accessibility"
-  ],
-  "answerIndex": 1,
-  "answer": "Convenience",
-  "explanation": "✅ Convenience: كلمة السر flexibility واختيار الوقت والمكان. ❌ Ubiquity وجود الجهاز معك دايماً، وCurrentness معلومة محدّثة، وAccessibility إمكانية الوصول إلك.",
-  "ar": {
-   "q": "أي خاصية تعني استخدام الخدمات بالوقت والمكان اللذين يختارهما المستهلك بفضل مرونة أجهزة الموبايل؟",
-   "o": {
-    "Ubiquity": "الانتشار في كل مكان",
-    "Convenience": "الراحة/الملاءمة",
-    "Currentness": "الحداثة/التحديث اللحظي",
-    "Accessibility": "قابلية الوصول"
-   }
-  },
-  "ref": {
-   "url": "chapters/chapter-4-lesson.html#features",
-   "page": 79,
-   "label": "Convenience"
-  }
- },
- {
-  "origin": "gen",
-  "type": "mcq",
-  "question": "GPS-based information on nearby ATMs, restaurants and hospitals illustrates:",
-  "options": [
-   "Personalization",
-   "Identifiability",
-   "Localization",
-   "Convenience"
-  ],
-  "answerIndex": 2,
-  "answer": "Localization",
-  "explanation": "✅ Localization: معرفة موقعك بدقة وتقديم خدمة قريبة. ❌ Personalization تخصيص حسب الذوق، وIdentifiability معرفة هويتك، وConvenience مرونة الاستعمال.",
-  "ar": {
-   "q": "معلومات مبنية على GPS عن أقرب الصرافات والمطاعم والمستشفيات توضّح:",
-   "o": {
-    "Personalization": "التخصيص",
-    "Identifiability": "قابلية تحديد الهوية",
-    "Localization": "تحديد الموقع",
-    "Convenience": "الراحة/الملاءمة"
-   }
-  },
-  "ref": {
-   "url": "chapters/chapter-4-lesson.html#features",
-   "page": 80,
-   "label": "Localization"
-  }
- },
- {
-  "origin": "gen",
-  "type": "mcq",
-  "question": "Push-based messages tailored to a user's region, behaviour and preferences illustrate:",
-  "options": [
-   "Localization",
-   "Personalization",
-   "Ubiquity",
-   "Currentness"
-  ],
-  "answerIndex": 1,
-  "answer": "Personalization",
-  "explanation": "✅ Personalization: محتوى مدفوع ومفصّل على تفضيلاتك. ❌ Localization هي معرفة الموقع بحد ذاتها، وUbiquity وجود الجهاز، وCurrentness حداثة المعلومة.",
-  "ar": {
-   "q": "رسائل مدفوعة مصممة حسب منطقة المستخدم وسلوكه وتفضيلاته توضّح:",
-   "o": {
-    "Localization": "تحديد الموقع",
-    "Personalization": "التخصيص",
-    "Ubiquity": "الانتشار في كل مكان",
-    "Currentness": "الحداثة"
-   }
-  },
-  "ref": {
-   "url": "chapters/chapter-4-lesson.html#features",
-   "page": 80,
-   "label": "Personalization"
-  }
+  "familyOrder": 1,
+  "familySize": 3,
+  "familyIndex": 1
  },
  {
   "origin": "gen",
   "type": "tf",
-  "question": "A desktop PC identifies its user more clearly than a mobile phone, because the mobile phone is anonymous.",
-  "options": [
-   "True",
-   "False"
-  ],
-  "answerIndex": 1,
+  "family": "ch4-definition-confusion",
+  "question": "In mobile computing, users are confined to desktop computers in fixed locations.",
   "answer": false,
-  "explanation": "✅ غلط، العكس بالكتاب: الموبايل إلو معرّف مدمج وبيستعملو فرد، والمكتبي هويتو غامضة. ❌ مو صح لأنو هاي خاصية Identifiability للموبايل.",
-  "ar": {
-   "q": "الكمبيوتر المكتبي يحدد هوية مستخدمه أوضح من الهاتف المحمول، لأن الهاتف المحمول مجهول الهوية.",
-   "o": {
-    "True": "صح",
-    "False": "خطأ"
-   }
-  },
-  "ref": {
-   "url": "chapters/chapter-4-lesson.html#features",
-   "page": 80,
-   "label": "Identifiability"
-  }
- },
- {
-  "origin": "gen",
-  "type": "mcq",
-  "question": "Instant action and reaction to changing demand, enabled by services being available everywhere, is:",
-  "options": [
-   "Immediacy",
-   "Accessibility",
-   "Localization",
-   "Identifiability"
-  ],
-  "answerIndex": 0,
-  "answer": "Immediacy",
-  "explanation": "✅ Immediacy: تصرف ورد فعل فوري. ❌ Accessibility إنو بينوصل إلك، وLocalization موقعك، وIdentifiability هويتك.",
-  "ar": {
-   "q": "التصرف ورد الفعل الفوري تجاه تغيّر الطلب، بفضل توفر الخدمات في كل مكان، هو:",
-   "o": {
-    "Immediacy": "الفورية",
-    "Accessibility": "قابلية الوصول",
-    "Localization": "تحديد الموقع",
-    "Identifiability": "قابلية تحديد الهوية"
-   }
-  },
-  "ref": {
-   "url": "chapters/chapter-4-lesson.html#features",
-   "page": 80,
-   "label": "Immediacy"
-  }
- },
- {
-  "origin": "gen",
-  "type": "mcq",
-  "question": "Providing real-time information to clients anywhere, regardless of location, is the feature called:",
-  "options": [
-   "Convenience",
-   "Currentness",
-   "Personalization",
-   "Ubiquity"
-  ],
-  "answerIndex": 1,
-  "answer": "Currentness",
-  "explanation": "✅ Currentness: معلومة لحظية محدّثة. ❌ Convenience مرونة، وPersonalization تخصيص، وUbiquity وجود الجهاز معك.",
-  "ar": {
-   "q": "تقديم معلومة لحظية للزبائن في أي مكان بغض النظر عن الموقع هو الخاصية المسماة:",
-   "o": {
-    "Convenience": "الراحة",
-    "Currentness": "الحداثة/التحديث اللحظي",
-    "Personalization": "التخصيص",
-    "Ubiquity": "الانتشار في كل مكان"
-   }
-  },
-  "ref": {
-   "url": "chapters/chapter-4-lesson.html#features",
-   "page": 81,
-   "label": "Currentness"
-  }
- },
- {
-  "origin": "gen",
-  "type": "tf",
-  "question": "Accessibility in m-commerce includes the ability to limit being contacted to particular people or times.",
-  "options": [
-   "True",
-   "False"
-  ],
-  "answerIndex": 0,
-  "answer": true,
-  "explanation": "✅ صح، هيك بيقول الكتاب: بينوصل إلك دايماً، وفيك تحدّد مين وإيمتى. ❌ مو غلط لأنو التحديد جزء من تعريف الخاصية.",
-  "ar": {
-   "q": "قابلية الوصول في التجارة عبر الموبايل تشمل إمكانية حصر التواصل بأشخاص أو أوقات محددة.",
-   "o": {
-    "True": "صح",
-    "False": "خطأ"
-   }
-  },
-  "ref": {
-   "url": "chapters/chapter-4-lesson.html#features",
-   "page": 81,
-   "label": "Accessibility"
-  }
- },
- {
-  "origin": "gen",
-  "type": "mcq",
-  "question": "Which m-commerce model is described as the most predominant / most significant portion?",
-  "options": [
-   "G2C",
-   "C2C",
-   "B2C",
-   "B2B"
-  ],
-  "answerIndex": 2,
-  "answer": "B2C",
-  "explanation": "✅ B2C هو الغالب بالكتاب. ❌ G2C وB2B وC2C مهمة بس أصغر من B2C.",
-  "ar": {
-   "q": "أي نموذج تجارة عبر الموبايل يوصف بأنه الغالب / الجزء الأهم؟",
-   "o": {
-    "G2C": "من الحكومة إلى المستهلك",
-    "C2C": "من مستهلك إلى مستهلك",
-    "B2C": "من شركة إلى مستهلك",
-    "B2B": "من شركة إلى شركة"
-   }
-  },
-  "ref": {
-   "url": "chapters/chapter-4-lesson.html#models",
-   "page": 81,
-   "label": "هيمنة B2C"
-  }
- },
- {
-  "origin": "gen",
-  "type": "mcq",
-  "question": "Auction apps and consumer selling outlets such as eBay used by independent consumers to sell to each other illustrate:",
-  "options": [
-   "B2C",
-   "G2C",
-   "B2B",
-   "C2C"
-  ],
-  "answerIndex": 3,
-  "answer": "C2C",
-  "explanation": "✅ C2C: مستهلك بيبيع لمستهلك. ❌ B2C شركة لزبون، وG2C حكومة لمواطن، وB2B بين شركات.",
-  "ar": {
-   "q": "تطبيقات المزادات ومنافذ بيع المستهلكين مثل eBay التي يستخدمها مستهلكون مستقلون للبيع لبعضهم توضّح:",
-   "o": {
-    "B2C": "من شركة إلى مستهلك",
-    "G2C": "من الحكومة إلى المستهلك",
-    "B2B": "من شركة إلى شركة",
-    "C2C": "من مستهلك إلى مستهلك"
-   }
-  },
-  "ref": {
-   "url": "chapters/chapter-4-lesson.html#models",
-   "page": 82,
-   "label": "نموذج C2C"
-  }
- },
- {
-  "origin": "gen",
-  "type": "mcq",
-  "question": "The explosion of digital goods such as games, music, videos and educational apps is mainly associated with which model?",
-  "options": [
-   "B2C",
-   "G2C",
-   "C2C only",
-   "B2B only"
-  ],
-  "answerIndex": 0,
-  "answer": "B2C",
-  "explanation": "✅ B2C: الكتاب بيربط انفجار السلع الرقمية ببيع الشركات للمستهلكين عبر الموبايل. ❌ مو G2C ولا محصور بـC2C أو B2B.",
-  "ar": {
-   "q": "انفجار السلع الرقمية مثل الألعاب والموسيقى والفيديو والتطبيقات التعليمية يرتبط أساساً بأي نموذج؟",
-   "o": {
-    "B2C": "من شركة إلى مستهلك",
-    "G2C": "من الحكومة إلى المستهلك",
-    "C2C only": "من مستهلك إلى مستهلك فقط",
-    "B2B only": "من شركة إلى شركة فقط"
-   }
-  },
-  "ref": {
-   "url": "chapters/chapter-4-lesson.html#models",
-   "page": 82,
-   "label": "السلع الرقمية وB2C"
-  }
- },
- {
-  "origin": "gen",
-  "type": "mcq",
-  "question": "App stores mainly create trust by:",
-  "options": [
-   "Making all apps free",
-   "Checking apps for viruses, spyware and unauthorized access code before certification",
-   "Removing the need for an operating system",
-   "Selling mobile devices"
-  ],
-  "answerIndex": 1,
-  "answer": "Checking apps for viruses, spyware and unauthorized access code before certification",
-  "explanation": "✅ المتجر بيفحص وبيعتمد التطبيق قبل ما يظهر. ❌ مو كل التطبيقات مجانية، ونظام التشغيل ضروري، والمتجر مو محل أجهزة.",
-  "ar": {
-   "q": "متاجر التطبيقات تخلق الثقة أساساً عن طريق:",
-   "o": {
-    "Making all apps free": "جعل كل التطبيقات مجانية",
-    "Checking apps for viruses, spyware and unauthorized access code before certification": "فحص التطبيقات من الفيروسات والتجسس وكود الوصول غير المصرح قبل اعتمادها",
-    "Removing the need for an operating system": "إلغاء الحاجة لنظام تشغيل",
-    "Selling mobile devices": "بيع أجهزة الموبايل"
-   }
-  },
-  "ref": {
-   "url": "chapters/chapter-4-lesson.html#apps",
-   "page": 83,
-   "label": "دور متاجر التطبيقات"
-  }
- },
- {
-  "origin": "gen",
-  "type": "tf",
-  "question": "Game apps are the biggest category of apps, yet they represent less than 23% of the most popular apps.",
-  "options": [
-   "True",
-   "False"
-  ],
-  "answerIndex": 0,
-  "answer": true,
-  "explanation": "✅ صح، هيك بيقول الكتاب. ❌ مو غلط لأنو «الأكبر» ما بيعني أغلبية؛ النسبة أقل من 23%.",
-  "ar": {
-   "q": "تطبيقات الألعاب هي أكبر فئة تطبيقات، ومع ذلك تمثل أقل من 23% من أشهر التطبيقات.",
-   "o": {
-    "True": "صح",
-    "False": "خطأ"
-   }
-  },
-  "ref": {
-   "url": "chapters/chapter-4-lesson.html#apps",
-   "page": 83,
-   "label": "Game Apps"
-  }
- },
- {
-  "origin": "gen",
-  "type": "mcq",
-  "question": "Dictionaries, translators, language learning and calculators belong mainly to:",
-  "options": [
-   "Lifestyle apps",
-   "Entertainment apps",
-   "Educational apps",
-   "Business apps"
-  ],
-  "answerIndex": 2,
-  "answer": "Educational apps",
-  "explanation": "✅ Educational apps، وحوالي 10% بالكتاب. ❌ نمط الحياة للملابس والأكل، والترفيه للأفلام والموسيقى، والأعمال للبيع والشراء.",
-  "ar": {
-   "q": "القواميس والمترجمات وتعلم اللغات والآلات الحاسبة تنتمي أساساً إلى:",
-   "o": {
-    "Lifestyle apps": "تطبيقات نمط الحياة",
-    "Entertainment apps": "تطبيقات الترفيه",
-    "Educational apps": "التطبيقات التعليمية",
-    "Business apps": "تطبيقات الأعمال"
-   }
-  },
-  "ref": {
-   "url": "chapters/chapter-4-lesson.html#apps",
-   "page": 83,
-   "label": "Educational Apps"
-  }
- },
- {
-  "origin": "gen",
-  "type": "mcq",
-  "question": "A free app locks its essential features until the user pays for a period of access. This is:",
-  "options": [
-   "A digital purchase",
-   "A subscription",
-   "An app store fee",
-   "Streaming"
-  ],
-  "answerIndex": 1,
-  "answer": "A subscription",
-  "explanation": "✅ Subscription: دفع لفتح مزايا لمدة أو عدد مرات. ❌ الشراء الرقمي لشراء أداة أو تقدم باللعبة، والبث للمحتوى الترفيهي.",
-  "ar": {
-   "q": "تطبيق مجاني يقفل مزاياه الأساسية حتى يدفع المستخدم مقابل فترة وصول. هذا:",
-   "o": {
-    "A digital purchase": "شراء رقمي",
-    "A subscription": "اشتراك",
-    "An app store fee": "رسم متجر تطبيقات",
-    "Streaming": "بث"
-   }
-  },
-  "ref": {
-   "url": "chapters/chapter-4-lesson.html#apps",
-   "page": 84,
-   "label": "Subscriptions"
-  }
- },
- {
-  "origin": "gen",
-  "type": "mcq",
-  "question": "Paying inside a game to continue playing or gain an advantage tool is compared in the book to:",
-  "options": [
-   "Inserting a coin in an arcade machine",
-   "Paying council tax",
-   "Renting a movie",
-   "A bank transfer by SMS"
-  ],
-  "answerIndex": 0,
-  "answer": "Inserting a coin in an arcade machine",
-  "explanation": "✅ تشبيه الكتاب: عملة بماكينة ألعاب لتكمل. ❌ ضريبة المجلس G2C، واستئجار الفيلم تشبيه البث، وتحويل SMS فائدة كلفة.",
-  "ar": {
-   "q": "الدفع داخل لعبة للاستمرار أو الحصول على أداة أفضلية يُشبَّه في الكتاب بـ:",
-   "o": {
-    "Inserting a coin in an arcade machine": "إدخال عملة في ماكينة ألعاب",
-    "Paying council tax": "دفع ضريبة مجلس",
-    "Renting a movie": "استئجار فيلم",
-    "A bank transfer by SMS": "تحويل بنكي عبر SMS"
-   }
-  },
-  "ref": {
-   "url": "chapters/chapter-4-lesson.html#apps",
-   "page": 85,
-   "label": "Digital Purchases"
-  }
- },
- {
-  "origin": "gen",
-  "type": "mcq",
-  "question": "Wireless mobile computing is also known as:",
-  "options": [
-   "Desktop computing",
-   "Nomadic computing",
-   "Ubiquitous marketing",
-   "Social computing"
-  ],
-  "answerIndex": 1,
-  "answer": "Nomadic computing",
-  "explanation": "✅ Nomadic computing. ❌ الحوسبة المكتبية عكسها، والباقي مو اسمها بالكتاب.",
-  "ar": {
-   "q": "الحوسبة المتنقلة اللاسلكية تُعرف أيضاً باسم:",
-   "o": {
-    "Desktop computing": "الحوسبة المكتبية",
-    "Nomadic computing": "الحوسبة الرحّالة (Nomadic)",
-    "Ubiquitous marketing": "التسويق المنتشر",
-    "Social computing": "الحوسبة الاجتماعية"
-   }
-  },
+  "explanation": "✅ غلط: هاد وصف الحوسبة التقليدية بالكتاب. ❌ الحوسبة المحمولة عكسها تماماً: أجهزة محمولة متصلة لاسلكياً وحوسبة من أي مكان، فكلمة «محصورون بمكتبي ثابت» هي الفخ.",
   "ref": {
    "url": "chapters/chapter-4-lesson.html#technology",
    "page": 85,
    "label": "Mobile Computing"
-  }
- },
- {
-  "origin": "gen",
-  "type": "mcq",
-  "question": "RFID is mainly used in enterprises for:",
-  "options": [
-   "Logistics and inventory control",
-   "Writing web pages",
-   "Voice recognition",
-   "Streaming movies"
-  ],
-  "answerIndex": 0,
-  "answer": "Logistics and inventory control",
-  "explanation": "✅ لوجستيات ومخزون، وكمان أمن ودفع لرسوم الطرق. ❌ كتابة الصفحات HTML، والصوت خدمات صوتية، والبث ترفيه.",
-  "ar": {
-   "q": "يُستخدم RFID في الشركات أساساً من أجل:",
-   "o": {
-    "Logistics and inventory control": "اللوجستيات وضبط المخزون",
-    "Writing web pages": "كتابة صفحات الويب",
-    "Voice recognition": "التعرف على الصوت",
-    "Streaming movies": "بث الأفلام"
-   }
   },
-  "ref": {
-   "url": "chapters/chapter-4-lesson.html#technology",
-   "page": 87,
-   "label": "RFID"
-  }
+  "ar": {
+   "q": "في الحوسبة المحمولة، المستخدمون محصورون بكمبيوترات مكتبية في أماكن ثابتة."
+  },
+  "familyId": "ch4-ch4-definition-confusion",
+  "familyTitle": "تجارة موبايل وحوسبة موبايل وتجارة موقع",
+  "familyIntro": [
+   "هالمجموعة بتفرّق بين إجراء التجارة الإلكترونية بأجهزة وشبكات لاسلكية، والحوسبة المتنقلة غير المحصورة بمكان ثابت، واستعمال GPS لتحديد موقع الزبون وتقديم خدمة مناسبة.",
+   "هدفها ما تخلط بين «موبايل» كوسيلة تجارة، و«موقع جغرافي» كأساس للخدمة."
+  ],
+  "familyOrder": 1,
+  "familySize": 3,
+  "familyIndex": 2
  },
  {
   "origin": "gen",
   "type": "mcq",
-  "question": "A smartphone is best described in the book as:",
+  "family": "ch4-definition-confusion",
+  "question": "Which concept is described as using GPS-enabled devices to find where a customer is located and provide relevant services, such as ads and coupons in real time?",
   "options": [
-   "A phone with no Internet access",
-   "A mobile phone with Internet access and PC-like functionality",
-   "A wearable device only",
-   "A desktop computer with a small screen"
+   "M-Commerce",
+   "L-Commerce",
+   "Mobile Computing",
+   "Internet of Things (IoT)"
   ],
   "answerIndex": 1,
-  "answer": "A mobile phone with Internet access and PC-like functionality",
-  "explanation": "✅ هاتف موبايل بإنترنت ووظائف شبيهة بالكمبيوتر. ❌ بلا إنترنت ما بيكون ذكي بهالمعنى، ومو جهاز قابل للبس ولا مكتبي.",
-  "ar": {
-   "q": "أفضل وصف للهاتف الذكي في الكتاب هو:",
-   "o": {
-    "A phone with no Internet access": "هاتف بلا وصول للإنترنت",
-    "A mobile phone with Internet access and PC-like functionality": "هاتف محمول بوصول للإنترنت ووظائف شبيهة بالكمبيوتر",
-    "A wearable device only": "جهاز قابل للبس فقط",
-    "A desktop computer with a small screen": "كمبيوتر مكتبي بشاشة صغيرة"
-   }
-  },
-  "ref": {
-   "url": "chapters/chapter-4-lesson.html#technology",
-   "page": 86,
-   "label": "Smartphones"
-  }
- },
- {
-  "origin": "gen",
-  "type": "mcq",
-  "question": "WAP is:",
-  "options": [
-   "A short-range radio technology",
-   "A technical standard for accessing information over a mobile wireless network",
-   "A payment card",
-   "A location-finding satellite"
-  ],
-  "answerIndex": 1,
-  "answer": "A technical standard for accessing information over a mobile wireless network",
-  "explanation": "✅ معيار وصول للمعلومات عبر شبكة موبايل لاسلكية. ❌ قصير المدى هو Bluetooth، ومو بطاقة دفع ولا قمر موقع.",
-  "ar": {
-   "q": "WAP هو:",
-   "o": {
-    "A short-range radio technology": "تقنية راديو قصيرة المدى",
-    "A technical standard for accessing information over a mobile wireless network": "معيار تقني للوصول للمعلومات عبر شبكة موبايل لاسلكية",
-    "A payment card": "بطاقة دفع",
-    "A location-finding satellite": "قمر صناعي لتحديد الموقع"
-   }
-  },
-  "ref": {
-   "url": "chapters/chapter-4-lesson.html#technology",
-   "page": 87,
-   "label": "WAP"
-  }
- },
- {
-  "origin": "gen",
-  "type": "mcq",
-  "question": "Mobile IP technology allows switching from one link to another:",
-  "options": [
-   "Only after changing the IP address",
-   "Without changing the IP address and without interrupting communication",
-   "Only inside one building",
-   "By using SMS"
-  ],
-  "answerIndex": 1,
-  "answer": "Without changing the IP address and without interrupting communication",
-  "explanation": "✅ تنقّل سلس بلا تغيير العنوان ولا قطع الاتصال. ❌ تغيير العنوان عكس الفكرة، ومو محصور بمبنى ولا بـSMS.",
-  "ar": {
-   "q": "تقنية Mobile IP تتيح التبديل من رابط لآخر:",
-   "o": {
-    "Only after changing the IP address": "فقط بعد تغيير عنوان IP",
-    "Without changing the IP address and without interrupting communication": "دون تغيير عنوان IP ودون قطع الاتصال",
-    "Only inside one building": "فقط داخل مبنى واحد",
-    "By using SMS": "باستخدام SMS"
-   }
-  },
-  "ref": {
-   "url": "chapters/chapter-4-lesson.html#technology",
-   "page": 88,
-   "label": "Mobile IP"
-  }
- },
- {
-  "origin": "gen",
-  "type": "mcq",
-  "question": "Bluetooth technology is:",
-  "options": [
-   "A broadband cellular generation",
-   "A short-range radio communication technology",
-   "A mobile portal",
-   "An app store"
-  ],
-  "answerIndex": 1,
-  "answer": "A short-range radio communication technology",
-  "explanation": "✅ راديو قصير المدى بين الأجهزة القريبة. ❌ الأجيال الخلوية 3G/4G/5G، والبوابة والمتجر خدمات تانية.",
-  "ar": {
-   "q": "تقنية Bluetooth هي:",
-   "o": {
-    "A broadband cellular generation": "جيل خلوي عريض النطاق",
-    "A short-range radio communication technology": "تقنية اتصال راديو قصيرة المدى",
-    "A mobile portal": "بوابة موبايل",
-    "An app store": "متجر تطبيقات"
-   }
-  },
-  "ref": {
-   "url": "chapters/chapter-4-lesson.html#technology",
-   "page": 88,
-   "label": "Bluetooth"
-  }
- },
- {
-  "origin": "gen",
-  "type": "tf",
-  "question": "The main advantage of 5G networks is greater bandwidth, giving higher download speeds eventually up to 10 gigabits per second.",
-  "options": [
-   "True",
-   "False"
-  ],
-  "answerIndex": 0,
-  "answer": true,
-  "explanation": "✅ صح حسب الكتاب. ❌ مو غلط لأنو عرض النطاق الأكبر هو ميزة 5G المذكورة.",
-  "ar": {
-   "q": "الميزة الرئيسية لشبكات 5G هي عرض نطاق أكبر يعطي سرعات تنزيل أعلى تصل في النهاية إلى 10 غيغابت بالثانية.",
-   "o": {
-    "True": "صح",
-    "False": "خطأ"
-   }
-  },
-  "ref": {
-   "url": "chapters/chapter-4-lesson.html#technology",
-   "page": 88,
-   "label": "5G"
-  }
- },
- {
-  "origin": "gen",
-  "type": "mcq",
-  "question": "A mobile portal is:",
-  "options": [
-   "A gateway to the Internet from mobile devices that combines content from several sources",
-   "A short text message",
-   "A wearable device",
-   "A tax calculator"
-  ],
-  "answerIndex": 0,
-  "answer": "A gateway to the Internet from mobile devices that combines content from several sources",
-  "explanation": "✅ بوابة بتجمع محتوى وبتتخصص للمستخدم. ❌ الرسالة القصيرة SMS، والقابل للبس جهاز، وحاسبة الضرائب مثال G2C.",
-  "ar": {
-   "q": "بوابة الموبايل هي:",
-   "o": {
-    "A gateway to the Internet from mobile devices that combines content from several sources": "بوابة للإنترنت من أجهزة الموبايل تجمع محتوى من مصادر عدة",
-    "A short text message": "رسالة نصية قصيرة",
-    "A wearable device": "جهاز قابل للبس",
-    "A tax calculator": "حاسبة ضرائب"
-   }
-  },
-  "ref": {
-   "url": "chapters/chapter-4-lesson.html#services-apps",
-   "page": 89,
-   "label": "Mobile Portal"
-  }
- },
- {
-  "origin": "gen",
-  "type": "mcq",
-  "question": "SMS supports short text messages of up to about:",
-  "options": [
-   "140 or 160 characters",
-   "1,400 characters",
-   "16 characters",
-   "Unlimited characters with video"
-  ],
-  "answerIndex": 0,
-  "answer": "140 or 160 characters",
-  "explanation": "✅ 140 أو 160 حرف بالكتاب. ❌ الفيديو والمحتوى الغني هو MMS، والأرقام التانية مو مذكورة.",
-  "ar": {
-   "q": "يدعم SMS رسائل نصية قصيرة حتى حوالي:",
-   "o": {
-    "140 or 160 characters": "140 أو 160 حرفاً",
-    "1,400 characters": "1400 حرف",
-    "16 characters": "16 حرفاً",
-    "Unlimited characters with video": "حروف غير محدودة مع فيديو"
-   }
-  },
-  "ref": {
-   "url": "chapters/chapter-4-lesson.html#services-apps",
-   "page": 90,
-   "label": "SMS"
-  }
- },
- {
-  "origin": "gen",
-  "type": "mcq",
-  "question": "MMS differs from SMS mainly because MMS:",
-  "options": [
-   "Is only for voice calls",
-   "Delivers rich media such as videos, images and audio and allows longer messages",
-   "Works only on desktops",
-   "Is a payment system"
-  ],
-  "answerIndex": 1,
-  "answer": "Delivers rich media such as videos, images and audio and allows longer messages",
-  "explanation": "✅ MMS امتداد SMS بمحتوى غني ورسائل أطول. ❌ مو مكالمات صوتية فقط، ومو مكتبي، ومو نظام دفع.",
-  "ar": {
-   "q": "يختلف MMS عن SMS أساساً لأن MMS:",
-   "o": {
-    "Is only for voice calls": "للمكالمات الصوتية فقط",
-    "Delivers rich media such as videos, images and audio and allows longer messages": "يوصّل وسائط غنية كالفيديو والصور والصوت ويسمح برسائل أطول",
-    "Works only on desktops": "يعمل على المكتبي فقط",
-    "Is a payment system": "نظام دفع"
-   }
-  },
-  "ref": {
-   "url": "chapters/chapter-4-lesson.html#services-apps",
-   "page": 90,
-   "label": "MMS"
-  }
- },
- {
-  "origin": "gen",
-  "type": "mcq",
-  "question": "Location-based commerce (l-commerce) uses GPS mainly to:",
-  "options": [
-   "Identify the user's identity card",
-   "Find where a customer is located and provide relevant services such as ads and coupons in real time",
-   "Replace all mobile networks",
-   "Store apps"
-  ],
-  "answerIndex": 1,
-  "answer": "Find where a customer is located and provide relevant services such as ads and coupons in real time",
-  "explanation": "✅ يلاقي موقع الزبون ويقدم خدمة مناسبة بوقتها. ❌ مو بطاقة هوية، وما بيستبدل الشبكات، ومو تخزين تطبيقات.",
-  "ar": {
-   "q": "التجارة المبنية على الموقع (l-commerce) تستخدم GPS أساساً من أجل:",
-   "o": {
-    "Identify the user's identity card": "تحديد بطاقة هوية المستخدم",
-    "Find where a customer is located and provide relevant services such as ads and coupons in real time": "معرفة موقع الزبون وتقديم خدمات مناسبة كالإعلانات والكوبونات في الوقت الحقيقي",
-    "Replace all mobile networks": "استبدال كل شبكات الموبايل",
-    "Store apps": "تخزين التطبيقات"
-   }
-  },
+  "explanation": "✅ L-Commerce: استعمال أنظمة تحديد الموقع متل GPS لمعرفة مكان الزبون وتقديم خدمة مناسبة لموقعه. ❌ أما الباقي فغلط: M-Commerce: إجراء التجارة الإلكترونية بأجهزة محمولة وشبكات لاسلكية، وتُسمى أيضاً m-business؛ Mobile Computing: استعمال أجهزة محمولة متصلة لاسلكياً للحوسبة والوصول للبيانات من أي مكان؛ Internet of Things (IoT): مليارات أجهزة الحوسبة المتصلة بالإنترنت، وأغلب اتصالاتها لاسلكية. الكلمة المفتاح هون: «استخدام أجهزة مزودة بـGPS لمعرفة موقع الزبون وتقديم خدمات مناسبة كالإعلانات والقسائم في الوقت الحقيقي».",
   "ref": {
    "url": "chapters/chapter-4-lesson.html#services-apps",
    "page": 90,
    "label": "L-Commerce"
-  }
- },
- {
-  "origin": "gen",
-  "type": "mcq",
-  "question": "The Internet of Things (IoT) is described as:",
-  "options": [
-   "Billions of computing devices connected to the Internet, most connections wireless",
-   "A single social network",
-   "A type of app store",
-   "A short-range cable"
-  ],
-  "answerIndex": 0,
-  "answer": "Billions of computing devices connected to the Internet, most connections wireless",
-  "explanation": "✅ مليارات أجهزة متصلة، أغلبها لاسلكياً. ❌ مو شبكة اجتماعية ولا متجر ولا سلك.",
+  },
   "ar": {
-   "q": "يوصف إنترنت الأشياء (IoT) بأنه:",
+   "q": "أي مفهوم يوصف بأنه استخدام أجهزة مزودة بـGPS لمعرفة موقع الزبون وتقديم خدمات مناسبة كالإعلانات والقسائم في الوقت الحقيقي؟",
    "o": {
-    "Billions of computing devices connected to the Internet, most connections wireless": "مليارات أجهزة حوسبة متصلة بالإنترنت، وأغلب الاتصالات لاسلكية",
-    "A single social network": "شبكة اجتماعية واحدة",
-    "A type of app store": "نوع من متاجر التطبيقات",
-    "A short-range cable": "سلك قصير المدى"
+    "M-Commerce": "التجارة عبر الموبايل",
+    "L-Commerce": "التجارة المعتمدة على الموقع",
+    "Mobile Computing": "الحوسبة المحمولة",
+    "Internet of Things (IoT)": "إنترنت الأشياء"
    }
   },
-  "ref": {
-   "url": "chapters/chapter-4-lesson.html#services-apps",
-   "page": 90,
-   "label": "IoT"
-  }
- },
- {
-  "origin": "gen",
-  "type": "mcq",
-  "question": "IVR systems enable users to:",
-  "options": [
-   "Interact by telephone with a computerized system to request and receive information",
-   "Pay only by credit card",
-   "Download game apps",
-   "Track inventory tags"
+  "familyId": "ch4-ch4-definition-confusion",
+  "familyTitle": "تجارة موبايل وحوسبة موبايل وتجارة موقع",
+  "familyIntro": [
+   "هالمجموعة بتفرّق بين إجراء التجارة الإلكترونية بأجهزة وشبكات لاسلكية، والحوسبة المتنقلة غير المحصورة بمكان ثابت، واستعمال GPS لتحديد موقع الزبون وتقديم خدمة مناسبة.",
+   "هدفها ما تخلط بين «موبايل» كوسيلة تجارة، و«موقع جغرافي» كأساس للخدمة."
   ],
-  "answerIndex": 0,
-  "answer": "Interact by telephone with a computerized system to request and receive information",
-  "explanation": "✅ تفاعل هاتفي مع نظام محوسب لطلب المعلومة واستلامها. ❌ مو دفع بالبطاقة فقط، ومو تنزيل ألعاب، وتتبع الوسوم RFID.",
-  "ar": {
-   "q": "أنظمة IVR تمكّن المستخدمين من:",
-   "o": {
-    "Interact by telephone with a computerized system to request and receive information": "التفاعل بالهاتف مع نظام محوسب لطلب المعلومات واستلامها",
-    "Pay only by credit card": "الدفع ببطاقة الائتمان فقط",
-    "Download game apps": "تنزيل تطبيقات ألعاب",
-    "Track inventory tags": "تتبع وسوم المخزون"
-   }
-  },
-  "ref": {
-   "url": "chapters/chapter-4-lesson.html#services-apps",
-   "page": 91,
-   "label": "IVR"
-  }
- },
- {
-  "origin": "gen",
-  "type": "mcq",
-  "question": "Checking account balance, fund transfer and bill payment through mobile devices are examples of:",
-  "options": [
-   "M-Health",
-   "M-Education",
-   "M-Banking",
-   "M-Entertainment"
-  ],
-  "answerIndex": 2,
-  "answer": "M-Banking",
-  "explanation": "✅ M-Banking: معاملات بنكية عبر الموبايل. ❌ الصحة للسجلات والمراقبة، والتعليم للمحتوى الدراسي، والترفيه للموسيقى والألعاب.",
-  "ar": {
-   "q": "فحص رصيد الحساب وتحويل الأموال ودفع الفواتير عبر أجهزة الموبايل أمثلة على:",
-   "o": {
-    "M-Health": "الصحة عبر الموبايل",
-    "M-Education": "التعليم عبر الموبايل",
-    "M-Banking": "البنوك عبر الموبايل",
-    "M-Entertainment": "الترفيه عبر الموبايل"
-   }
-  },
-  "ref": {
-   "url": "chapters/chapter-4-lesson.html#services-apps",
-   "page": 93,
-   "label": "M-Banking"
-  }
- },
- {
-  "origin": "gen",
-  "type": "mcq",
-  "question": "Which enterprise need supports vehicles to minimize downtime and increase utilization?",
-  "options": [
-   "Field mobility",
-   "Fleet mobility",
-   "Warehouse management",
-   "Direct store delivery"
-  ],
-  "answerIndex": 1,
-  "answer": "Fleet mobility",
-  "explanation": "✅ Fleet mobility لدعم المركبات والأساطيل. ❌ Field للقوى العاملة الميدانية، وWarehouse للمستودع، وDSD لأنشطة ما قبل التسليم.",
-  "ar": {
-   "q": "أي حاجة مؤسسية تدعم المركبات لتقليل التوقف وزيادة الاستخدام؟",
-   "o": {
-    "Field mobility": "تنقل القوى الميدانية",
-    "Fleet mobility": "تنقل الأساطيل",
-    "Warehouse management": "إدارة المستودعات",
-    "Direct store delivery": "التسليم المباشر للمتجر"
-   }
-  },
-  "ref": {
-   "url": "chapters/chapter-4-lesson.html#services-apps",
-   "page": 92,
-   "label": "Fleet Mobility"
-  }
+  "familyOrder": 1,
+  "familySize": 3,
+  "familyIndex": 3
  },
  {
   "origin": "gen",
   "type": "tf",
-  "question": "Wearable devices are described in the book as the smallest mobile devices.",
-  "options": [
-   "True",
-   "False"
-  ],
-  "answerIndex": 0,
-  "answer": true,
-  "explanation": "✅ صح، متل الساعات الذكية. ❌ مو غلط لأنو الكتاب بيصنفها الأصغر بين أجهزة الموبايل.",
-  "ar": {
-   "q": "الأجهزة القابلة للبس توصف في الكتاب بأنها أصغر أجهزة الموبايل.",
-   "o": {
-    "True": "صح",
-    "False": "خطأ"
-   }
-  },
+  "family": "ch4-features-a",
+  "question": "Ubiquity is the flexibility provided by mobile devices to avail services at a time and place of the consumer’s choice.",
+  "answer": false,
+  "explanation": "✅ غلط: جملة «المرونة والوقت والمكان حسب اختيار المستهلك» هي تعريف Convenience بالكتاب. ❌ Ubiquity هي الإرسال والاستقبال في أي مكان وأي وقت بغض النظر عن الموقع، فتبديل الاسم غيّر الجواب.",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#technology",
-   "page": 87,
-   "label": "Wearable Devices"
-  }
+   "url": "chapters/chapter-4-lesson.html#features",
+   "page": 79,
+   "label": "Ubiquity مقابل Convenience"
+  },
+  "ar": {
+   "q": "الانتشار في كل مكان (Ubiquity) هو المرونة التي توفرها الأجهزة المحمولة لاستعمال الخدمات في الوقت والمكان اللذين يختارهما المستهلك."
+  },
+  "familyId": "ch4-ch4-features-a",
+  "familyTitle": "راحة وموقع وشخصنة بالموبايل",
+  "familyIntro": [
+   "هالمجموعة بتغطي مرونة استعمال الخدمة بالوقت والمكان اللي بيختاره المستهلك، وتحديد موقعه بدقة، وتوجيه تسويق مخصّص إلو بحسب موقعه وسلوكه.",
+   "هدفها تحسم فخ الانتشار مقابل الراحة، وتربط GPS بالتوطين، وتعديل الإعلان للفرد بالشخصنة."
+  ],
+  "familyOrder": 2,
+  "familySize": 4,
+  "familyIndex": 1
  },
  {
   "origin": "gen",
   "type": "mcq",
-  "question": "Debeḥ sends a coupon to a customer who is near a pickup point, using her phone's location. This mainly illustrates:",
+  "family": "ch4-features-a",
+  "question": "What mobile commerce feature indicates the flexibility to avail services at a time and place of one’s choice, with instantaneous access to a variety of options?",
   "options": [
-   "L-commerce",
-   "G2C",
-   "Game apps",
-   "WAP"
+   "Ubiquity",
+   "Localization",
+   "Convenience",
+   "Personalization"
   ],
-  "answerIndex": 0,
-  "answer": "L-commerce",
-  "explanation": "✅ L-Commerce: خدمة مبنية على موقع الزبونة. ❌ G2C حكومة لمواطن، ومو لعبة، وWAP معيار اتصال.",
+  "answerIndex": 2,
+  "explanation": "✅ Convenience: مرونة استعمال الخدمات في الوقت والمكان اللذين يختارهما المستهلك مع وصول فوري لخيارات متنوعة. ❌ أما الباقي فغلط: Ubiquity: إرسال واستقبال المعلومات في أي مكان وأي وقت بغض النظر عن موقع المستخدم؛ Localization: معرفة موقع المستخدم بدقة بـGPS وتقديم خدمات قريبة منه كأقرب صراف أو مطعم أو ملاحة؛ Personalization: توجيه محتوى وإعلانات مخصصة حسب تفضيلات الفرد وسلوكه وموقعه باستراتيجيات دفع تسويقية. الكلمة المفتاح هون: «المرونة في استعمال الخدمات في الوقت والمكان حسب الاختيار، مع وصول فوري إلى خيارات متنوعة».",
+  "ref": {
+   "url": "chapters/chapter-4-lesson.html#features",
+   "page": 79,
+   "label": "Convenience"
+  },
   "ar": {
-   "q": "ديبة ترسل كوبوناً لزبونة قرب نقطة استلام مستخدمة موقع هاتفها. هذا يوضح أساساً:",
+   "q": "ما خاصية التجارة عبر الموبايل التي تدل على المرونة في استعمال الخدمات في الوقت والمكان حسب الاختيار، مع وصول فوري إلى خيارات متنوعة؟",
    "o": {
-    "L-commerce": "التجارة المبنية على الموقع",
-    "G2C": "من الحكومة إلى المستهلك",
-    "Game apps": "تطبيقات الألعاب",
-    "WAP": "بروتوكول WAP"
+    "Ubiquity": "الانتشار في كل مكان",
+    "Localization": "تحديد الموقع",
+    "Convenience": "الملاءمة والراحة",
+    "Personalization": "التخصيص"
    }
   },
+  "familyId": "ch4-ch4-features-a",
+  "familyTitle": "راحة وموقع وشخصنة بالموبايل",
+  "familyIntro": [
+   "هالمجموعة بتغطي مرونة استعمال الخدمة بالوقت والمكان اللي بيختاره المستهلك، وتحديد موقعه بدقة، وتوجيه تسويق مخصّص إلو بحسب موقعه وسلوكه.",
+   "هدفها تحسم فخ الانتشار مقابل الراحة، وتربط GPS بالتوطين، وتعديل الإعلان للفرد بالشخصنة."
+  ],
+  "familyOrder": 2,
+  "familySize": 4,
+  "familyIndex": 2
+ },
+ {
+  "origin": "gen",
+  "type": "mcq",
+  "family": "ch4-features-a",
+  "question": "What mobile commerce feature indicates determining the user’s location with high accuracy using GPS, so services such as nearby ATMs, restaurants, or turn-by-turn navigation can be offered?",
+  "options": [
+   "Ubiquity",
+   "Convenience",
+   "Personalization",
+   "Localization"
+  ],
+  "answerIndex": 3,
+  "explanation": "✅ Localization: معرفة موقع المستخدم بدقة بـGPS وتقديم خدمات قريبة منه كأقرب صراف أو مطعم أو ملاحة. ❌ أما الباقي فغلط: Ubiquity: إرسال واستقبال المعلومات في أي مكان وأي وقت بغض النظر عن موقع المستخدم؛ Convenience: مرونة استعمال الخدمات في الوقت والمكان اللذين يختارهما المستهلك مع وصول فوري لخيارات متنوعة؛ Personalization: توجيه محتوى وإعلانات مخصصة حسب تفضيلات الفرد وسلوكه وموقعه باستراتيجيات دفع تسويقية. الكلمة المفتاح هون: «تحديد موقع المستخدم بدقة عالية باستخدام GPS، لتقديم خدمات كأقرب صراف آلي أو مطعم أو ملاحة خطوة بخطوة».",
+  "ref": {
+   "url": "chapters/chapter-4-lesson.html#features",
+   "page": 80,
+   "label": "Localization"
+  },
+  "ar": {
+   "q": "ما خاصية التجارة عبر الموبايل التي تدل على تحديد موقع المستخدم بدقة عالية باستخدام GPS، لتقديم خدمات كأقرب صراف آلي أو مطعم أو ملاحة خطوة بخطوة؟",
+   "o": {
+    "Ubiquity": "الانتشار في كل مكان",
+    "Convenience": "الملاءمة والراحة",
+    "Personalization": "التخصيص",
+    "Localization": "تحديد الموقع"
+   }
+  },
+  "familyId": "ch4-ch4-features-a",
+  "familyTitle": "راحة وموقع وشخصنة بالموبايل",
+  "familyIntro": [
+   "هالمجموعة بتغطي مرونة استعمال الخدمة بالوقت والمكان اللي بيختاره المستهلك، وتحديد موقعه بدقة، وتوجيه تسويق مخصّص إلو بحسب موقعه وسلوكه.",
+   "هدفها تحسم فخ الانتشار مقابل الراحة، وتربط GPS بالتوطين، وتعديل الإعلان للفرد بالشخصنة."
+  ],
+  "familyOrder": 2,
+  "familySize": 4,
+  "familyIndex": 3
+ },
+ {
+  "origin": "gen",
+  "type": "mcq",
+  "family": "ch4-features-a",
+  "question": "What mobile commerce feature indicates push-based targeted marketing that modifies advertisements visually or auditorily to cater to individual preferences, using location data and tracking of consumer behaviour?",
+  "options": [
+   "Personalization",
+   "Ubiquity",
+   "Convenience",
+   "Localization"
+  ],
+  "answerIndex": 0,
+  "explanation": "✅ Personalization: توجيه محتوى وإعلانات مخصصة حسب تفضيلات الفرد وسلوكه وموقعه باستراتيجيات دفع تسويقية. ❌ أما الباقي فغلط: Ubiquity: إرسال واستقبال المعلومات في أي مكان وأي وقت بغض النظر عن موقع المستخدم؛ Convenience: مرونة استعمال الخدمات في الوقت والمكان اللذين يختارهما المستهلك مع وصول فوري لخيارات متنوعة؛ Localization: معرفة موقع المستخدم بدقة بـGPS وتقديم خدمات قريبة منه كأقرب صراف أو مطعم أو ملاحة. الكلمة المفتاح هون: «تسويق موجه بالدفع يعدّل الإعلانات بصرياً أو سمعياً لتناسب تفضيلات الفرد، باستخدام بيانات الموقع وتتبع سلوك المستهلك».",
+  "ref": {
+   "url": "chapters/chapter-4-lesson.html#features",
+   "page": 80,
+   "label": "Personalization"
+  },
+  "ar": {
+   "q": "ما خاصية التجارة عبر الموبايل التي تدل على تسويق موجه بالدفع يعدّل الإعلانات بصرياً أو سمعياً لتناسب تفضيلات الفرد، باستخدام بيانات الموقع وتتبع سلوك المستهلك؟",
+   "o": {
+    "Personalization": "التخصيص",
+    "Ubiquity": "الانتشار في كل مكان",
+    "Convenience": "الملاءمة والراحة",
+    "Localization": "تحديد الموقع"
+   }
+  },
+  "familyId": "ch4-ch4-features-a",
+  "familyTitle": "راحة وموقع وشخصنة بالموبايل",
+  "familyIntro": [
+   "هالمجموعة بتغطي مرونة استعمال الخدمة بالوقت والمكان اللي بيختاره المستهلك، وتحديد موقعه بدقة، وتوجيه تسويق مخصّص إلو بحسب موقعه وسلوكه.",
+   "هدفها تحسم فخ الانتشار مقابل الراحة، وتربط GPS بالتوطين، وتعديل الإعلان للفرد بالشخصنة."
+  ],
+  "familyOrder": 2,
+  "familySize": 4,
+  "familyIndex": 4
+ },
+ {
+  "origin": "gen",
+  "type": "mcq",
+  "family": "ch4-features-b",
+  "question": "What mobile commerce feature indicates the ability to identify the user of a service, as mobile devices are typically used by an individual and have an inbuilt identifier, whereas a desktop is anonymous?",
+  "options": [
+   "Immediacy",
+   "Identifiability",
+   "Currentness",
+   "Accessibility"
+  ],
+  "answerIndex": 1,
+  "explanation": "✅ Identifiability: قدرة الخدمة على تحديد مستخدمها لأن الجهاز يستعمله فرد وله معرّف مدمج، بينما هوية مستخدم الكمبيوتر غامضة. ❌ أما الباقي فغلط: Immediacy: إمكانية الفعل ورد الفعل الفوريين تجاه تغيّر الطلب بفضل توفر الخدمة في كل مكان؛ Currentness: تقديم معلومات في الوقت الحقيقي للزبائن في أي مكان بغض النظر عن موقعهم؛ Accessibility: إمكانية الاتصال بالشخص في أي مكان وأي وقت، مع إمكانية حصر الوصول بأشخاص أو أوقات معينة. الكلمة المفتاح هون: «القدرة على تحديد هوية مستخدم الخدمة، لأن الأجهزة المحمولة يستعملها عادة فرد ولها معرّف مدمج، بينما الكمبيوتر المكتبي مجهول الهوية».",
+  "ref": {
+   "url": "chapters/chapter-4-lesson.html#features",
+   "page": 80,
+   "label": "Identifiability"
+  },
+  "ar": {
+   "q": "ما خاصية التجارة عبر الموبايل التي تدل على القدرة على تحديد هوية مستخدم الخدمة، لأن الأجهزة المحمولة يستعملها عادة فرد ولها معرّف مدمج، بينما الكمبيوتر المكتبي مجهول الهوية؟",
+   "o": {
+    "Immediacy": "الفورية",
+    "Identifiability": "قابلية تحديد الهوية",
+    "Currentness": "الحداثة والآنية",
+    "Accessibility": "إمكانية الوصول"
+   }
+  },
+  "familyId": "ch4-ch4-features-b",
+  "familyTitle": "هوية وفورية وحداثة وإمكانية وصول",
+  "familyIntro": [
+   "هالمجموعة بتفرّق بين تعريف مستخدم الجهاز الفردي، والفعل ورد الفعل الفوريين على تغيّر الطلب، وتقديم معلومة لحظية بأي مكان، وإمكانية الاتصال بالشخص بأي وقت ومكان.",
+   "هدفها تميّز «مين المستخدم؟» من «قديش الرد سريع؟» من «هل المعلومة حديثة؟» من «هل فينا نوصلّو؟»"
+  ],
+  "familyOrder": 3,
+  "familySize": 4,
+  "familyIndex": 1
+ },
+ {
+  "origin": "gen",
+  "type": "mcq",
+  "family": "ch4-features-b",
+  "question": "What mobile commerce feature indicates an instant action and reaction to changing demand, facilitated by the ubiquitous availability of m-commerce services?",
+  "options": [
+   "Identifiability",
+   "Currentness",
+   "Immediacy",
+   "Accessibility"
+  ],
+  "answerIndex": 2,
+  "explanation": "✅ Immediacy: إمكانية الفعل ورد الفعل الفوريين تجاه تغيّر الطلب بفضل توفر الخدمة في كل مكان. ❌ أما الباقي فغلط: Identifiability: قدرة الخدمة على تحديد مستخدمها لأن الجهاز يستعمله فرد وله معرّف مدمج، بينما هوية مستخدم الكمبيوتر غامضة؛ Currentness: تقديم معلومات في الوقت الحقيقي للزبائن في أي مكان بغض النظر عن موقعهم؛ Accessibility: إمكانية الاتصال بالشخص في أي مكان وأي وقت، مع إمكانية حصر الوصول بأشخاص أو أوقات معينة. الكلمة المفتاح هون: «فعل ورد فعل فوريين تجاه تغيّر الطلب، تسهّلهما إتاحة خدمات التجارة عبر الموبايل في كل مكان».",
+  "ref": {
+   "url": "chapters/chapter-4-lesson.html#features",
+   "page": 80,
+   "label": "Immediacy"
+  },
+  "ar": {
+   "q": "ما خاصية التجارة عبر الموبايل التي تدل على فعل ورد فعل فوريين تجاه تغيّر الطلب، تسهّلهما إتاحة خدمات التجارة عبر الموبايل في كل مكان؟",
+   "o": {
+    "Identifiability": "قابلية تحديد الهوية",
+    "Currentness": "الحداثة والآنية",
+    "Immediacy": "الفورية",
+    "Accessibility": "إمكانية الوصول"
+   }
+  },
+  "familyId": "ch4-ch4-features-b",
+  "familyTitle": "هوية وفورية وحداثة وإمكانية وصول",
+  "familyIntro": [
+   "هالمجموعة بتفرّق بين تعريف مستخدم الجهاز الفردي، والفعل ورد الفعل الفوريين على تغيّر الطلب، وتقديم معلومة لحظية بأي مكان، وإمكانية الاتصال بالشخص بأي وقت ومكان.",
+   "هدفها تميّز «مين المستخدم؟» من «قديش الرد سريع؟» من «هل المعلومة حديثة؟» من «هل فينا نوصلّو؟»"
+  ],
+  "familyOrder": 3,
+  "familySize": 4,
+  "familyIndex": 2
+ },
+ {
+  "origin": "gen",
+  "type": "mcq",
+  "family": "ch4-features-b",
+  "question": "What mobile commerce feature indicates providing real-time information to clients anywhere, regardless of their location?",
+  "options": [
+   "Identifiability",
+   "Immediacy",
+   "Accessibility",
+   "Currentness"
+  ],
+  "answerIndex": 3,
+  "explanation": "✅ Currentness: تقديم معلومات في الوقت الحقيقي للزبائن في أي مكان بغض النظر عن موقعهم. ❌ أما الباقي فغلط: Identifiability: قدرة الخدمة على تحديد مستخدمها لأن الجهاز يستعمله فرد وله معرّف مدمج، بينما هوية مستخدم الكمبيوتر غامضة؛ Immediacy: إمكانية الفعل ورد الفعل الفوريين تجاه تغيّر الطلب بفضل توفر الخدمة في كل مكان؛ Accessibility: إمكانية الاتصال بالشخص في أي مكان وأي وقت، مع إمكانية حصر الوصول بأشخاص أو أوقات معينة. الكلمة المفتاح هون: «تقديم معلومات في الوقت الحقيقي للزبائن في أي مكان، بغض النظر عن موقعهم».",
+  "ref": {
+   "url": "chapters/chapter-4-lesson.html#features",
+   "page": 81,
+   "label": "Currentness"
+  },
+  "ar": {
+   "q": "ما خاصية التجارة عبر الموبايل التي تدل على تقديم معلومات في الوقت الحقيقي للزبائن في أي مكان، بغض النظر عن موقعهم؟",
+   "o": {
+    "Identifiability": "قابلية تحديد الهوية",
+    "Immediacy": "الفورية",
+    "Accessibility": "إمكانية الوصول",
+    "Currentness": "الحداثة والآنية"
+   }
+  },
+  "familyId": "ch4-ch4-features-b",
+  "familyTitle": "هوية وفورية وحداثة وإمكانية وصول",
+  "familyIntro": [
+   "هالمجموعة بتفرّق بين تعريف مستخدم الجهاز الفردي، والفعل ورد الفعل الفوريين على تغيّر الطلب، وتقديم معلومة لحظية بأي مكان، وإمكانية الاتصال بالشخص بأي وقت ومكان.",
+   "هدفها تميّز «مين المستخدم؟» من «قديش الرد سريع؟» من «هل المعلومة حديثة؟» من «هل فينا نوصلّو؟»"
+  ],
+  "familyOrder": 3,
+  "familySize": 4,
+  "familyIndex": 3
+ },
+ {
+  "origin": "gen",
+  "type": "tf",
+  "family": "ch4-features-b",
+  "question": "Accessibility means a person can be contacted anywhere at any time, and accessibility can also be limited to particular people or times.",
+  "answer": true,
+  "explanation": "✅ صح بنصفيها: الاتصال بأي مكان وأي وقت، ومعه قدرة حصر الوصول بأشخاص أو أوقات معينة. ❌ مو غلط لأنو الحصر مذكور بالكتاب صراحة، وهو يلي بيفرّق Accessibility عن مجرد الانتشار.",
+  "ref": {
+   "url": "chapters/chapter-4-lesson.html#features",
+   "page": 81,
+   "label": "Accessibility"
+  },
+  "ar": {
+   "q": "إمكانية الوصول تعني أنه يمكن الاتصال بالشخص في أي مكان وأي وقت، ويمكن أيضاً حصر الوصول بأشخاص أو أوقات معينة."
+  },
+  "familyId": "ch4-ch4-features-b",
+  "familyTitle": "هوية وفورية وحداثة وإمكانية وصول",
+  "familyIntro": [
+   "هالمجموعة بتفرّق بين تعريف مستخدم الجهاز الفردي، والفعل ورد الفعل الفوريين على تغيّر الطلب، وتقديم معلومة لحظية بأي مكان، وإمكانية الاتصال بالشخص بأي وقت ومكان.",
+   "هدفها تميّز «مين المستخدم؟» من «قديش الرد سريع؟» من «هل المعلومة حديثة؟» من «هل فينا نوصلّو؟»"
+  ],
+  "familyOrder": 3,
+  "familySize": 4,
+  "familyIndex": 4
+ },
+ {
+  "origin": "gen",
+  "type": "mcq",
+  "family": "ch4-benefits",
+  "question": "Which major benefit of mobile commerce is shown by staying connected while travelling across the globe, with stock prices, inventory position and delivery schedules instantly available at the fingertips, 24 x 7?",
+  "options": [
+   "Anytime Anywhere",
+   "Cost-effective",
+   "Personalized Service",
+   "Localization"
+  ],
+  "answerIndex": 0,
+  "explanation": "✅ Anytime Anywhere: بقاء المستخدم متصلاً أثناء السفر حول العالم وتوفر معلومات العمل 24×7 من البيت أو أثناء التنقل. ❌ أما الباقي فغلط: Cost-effective: كلفة معاملات منخفضة، كدفعات SMS الصغيرة بكلفة رسالة، وفوترة الموبايل التي تلغي وسيطاً كالبطاقة الائتمانية؛ Personalized Service: استعمال تتبع الموقع لتقديم محتوى مناسب كقسائم خصم قرب موقع الزبون ومواعيد طيران وخرائط واتجاهات؛ Localization: خاصية من خصائص التجارة عبر الموبايل تعني معرفة موقع المستخدم بـGPS، وهي ليست عنواناً من عناوين الفوائد الثلاث الكبرى. الكلمة المفتاح هون: «البقاء متصلاً أثناء السفر حول العالم، مع توفر أسعار الأسهم وحالة المخزون وجداول التسليم فوراً في متناول اليد على مدار الساعة».",
+  "ref": {
+   "url": "chapters/chapter-4-lesson.html#benefits",
+   "page": 78,
+   "label": "Anytime Anywhere"
+  },
+  "ar": {
+   "q": "أي فائدة رئيسية للتجارة عبر الموبايل يظهرها البقاء متصلاً أثناء السفر حول العالم، مع توفر أسعار الأسهم وحالة المخزون وجداول التسليم فوراً في متناول اليد على مدار الساعة؟",
+   "o": {
+    "Anytime Anywhere": "في أي وقت وأي مكان",
+    "Cost-effective": "فعّالة من حيث الكلفة",
+    "Personalized Service": "خدمة مخصصة",
+    "Localization": "تحديد الموقع"
+   }
+  },
+  "familyId": "ch4-ch4-benefits",
+  "familyTitle": "فوائد الموبايل: دايماً معك وخدمة على مقاسك",
+  "familyIntro": [
+   "هالمجموعة بتربط بقاء الاتصال والمعلومات متاحة 24/7 أثناء التنقل بفائدة أي وقت وأي مكان، وبتربط الكوبونات والمعلومات بحسب الموقع بالخدمة الشخصية.",
+   "هدفها تميّز فائدة التوفر الدائم عن فائدة التخصيص، وتنتبه إنو الفوترة عبر الموبايل ما بتلغي الحاجة لآلية دفع."
+  ],
+  "familyOrder": 4,
+  "familySize": 3,
+  "familyIndex": 1
+ },
+ {
+  "origin": "gen",
+  "type": "tf",
+  "family": "ch4-benefits",
+  "question": "Mobile billing reduces the cost of payment because amounts appear on the mobile phone bill, eliminating the need for a third-party mechanism such as a credit card.",
+  "answer": true,
+  "explanation": "✅ صح: المبلغ بيظهر بفاتورة الهاتف فما في حاجة لوسيط كبطاقة الائتمان، وهاد بيخفّض الكلفة كتير. ❌ مو غلط لأنو هاي آلية فائدة Cost-effective بالكتاب.",
+  "ref": {
+   "url": "chapters/chapter-4-lesson.html#benefits",
+   "page": 78,
+   "label": "Cost-effective"
+  },
+  "ar": {
+   "q": "فوترة الموبايل تخفّض كلفة الدفع لأن المبالغ تظهر في فاتورة الهاتف المحمول، فتلغي الحاجة إلى آلية طرف ثالث كبطاقة الائتمان."
+  },
+  "familyId": "ch4-ch4-benefits",
+  "familyTitle": "فوائد الموبايل: دايماً معك وخدمة على مقاسك",
+  "familyIntro": [
+   "هالمجموعة بتربط بقاء الاتصال والمعلومات متاحة 24/7 أثناء التنقل بفائدة أي وقت وأي مكان، وبتربط الكوبونات والمعلومات بحسب الموقع بالخدمة الشخصية.",
+   "هدفها تميّز فائدة التوفر الدائم عن فائدة التخصيص، وتنتبه إنو الفوترة عبر الموبايل ما بتلغي الحاجة لآلية دفع."
+  ],
+  "familyOrder": 4,
+  "familySize": 3,
+  "familyIndex": 2
+ },
+ {
+  "origin": "gen",
+  "type": "mcq",
+  "family": "ch4-benefits",
+  "question": "Which major benefit of mobile commerce is shown by using location tracking to deliver discount coupons that can be cashed in and around the customer’s location, plus last-minute flight information and driving directions?",
+  "options": [
+   "Anytime Anywhere",
+   "Personalized Service",
+   "Cost-effective",
+   "Localization"
+  ],
+  "answerIndex": 1,
+  "explanation": "✅ Personalized Service: استعمال تتبع الموقع لتقديم محتوى مناسب كقسائم خصم قرب موقع الزبون ومواعيد طيران وخرائط واتجاهات. ❌ أما الباقي فغلط: Anytime Anywhere: بقاء المستخدم متصلاً أثناء السفر حول العالم وتوفر معلومات العمل 24×7 من البيت أو أثناء التنقل؛ Cost-effective: كلفة معاملات منخفضة، كدفعات SMS الصغيرة بكلفة رسالة، وفوترة الموبايل التي تلغي وسيطاً كالبطاقة الائتمانية؛ Localization: خاصية من خصائص التجارة عبر الموبايل تعني معرفة موقع المستخدم بـGPS، وهي ليست عنواناً من عناوين الفوائد الثلاث الكبرى. الكلمة المفتاح هون: «استخدام تتبع الموقع لتقديم قسائم خصم تُصرف في موقع الزبون وحوله، إضافة إلى معلومات طيران في اللحظة الأخيرة واتجاهات قيادة».",
+  "ref": {
+   "url": "chapters/chapter-4-lesson.html#benefits",
+   "page": 79,
+   "label": "Personalized Service"
+  },
+  "ar": {
+   "q": "أي فائدة رئيسية للتجارة عبر الموبايل يظهرها استخدام تتبع الموقع لتقديم قسائم خصم تُصرف في موقع الزبون وحوله، إضافة إلى معلومات طيران في اللحظة الأخيرة واتجاهات قيادة؟",
+   "o": {
+    "Anytime Anywhere": "في أي وقت وأي مكان",
+    "Personalized Service": "خدمة مخصصة",
+    "Cost-effective": "فعّالة من حيث الكلفة",
+    "Localization": "تحديد الموقع"
+   }
+  },
+  "familyId": "ch4-ch4-benefits",
+  "familyTitle": "فوائد الموبايل: دايماً معك وخدمة على مقاسك",
+  "familyIntro": [
+   "هالمجموعة بتربط بقاء الاتصال والمعلومات متاحة 24/7 أثناء التنقل بفائدة أي وقت وأي مكان، وبتربط الكوبونات والمعلومات بحسب الموقع بالخدمة الشخصية.",
+   "هدفها تميّز فائدة التوفر الدائم عن فائدة التخصيص، وتنتبه إنو الفوترة عبر الموبايل ما بتلغي الحاجة لآلية دفع."
+  ],
+  "familyOrder": 4,
+  "familySize": 3,
+  "familyIndex": 3
+ },
+ {
+  "origin": "gen",
+  "type": "mcq",
+  "family": "ch4-models",
+  "question": "Which m-commerce business model is applied when governments move services and payments such as council tax, traffic penalty payments, and tax calculators to mobile devices?",
+  "options": [
+   "B2C",
+   "B2B",
+   "G2C",
+   "C2C"
+  ],
+  "answerIndex": 2,
+  "explanation": "✅ G2C: تقديم الحكومات خدماتها ومدفوعاتها للمواطنين عبر الموبايل كضريبة المجلس وغرامات المرور وحاسبات الضرائب. ❌ أما الباقي فغلط: B2C: بيع الشركات للمستهلكين عبر الموبايل، وهو النموذج الأكثر انتشاراً وأهمية، وفتح باب السلع الرقمية كالألعاب والموسيقى؛ B2B: ربط الشركات بشركاء أعمالها عبر أنظمة إدارة سلسلة التوريد وتطبيقات تسرّع معالجة الطلبات وتتبع التسليم؛ C2C: بيع المستهلكين المستقلين لبعضهم عبر أجهزة محمولة، كتطبيقات المزادات ومنافذ بيع المستهلكين. الكلمة المفتاح هون: «تنقل الحكومات خدمات ومدفوعات كضريبة المجلس وغرامات المرور وحاسبات الضرائب إلى الأجهزة المحمولة».",
+  "ref": {
+   "url": "chapters/chapter-4-lesson.html#models",
+   "page": 81,
+   "label": "G2C"
+  },
+  "ar": {
+   "q": "أي نموذج أعمال للتجارة عبر الموبايل يُطبق عندما تنقل الحكومات خدمات ومدفوعات كضريبة المجلس وغرامات المرور وحاسبات الضرائب إلى الأجهزة المحمولة؟",
+   "o": {
+    "B2C": "من الشركة إلى المستهلك",
+    "B2B": "من شركة إلى شركة",
+    "G2C": "من الحكومة إلى المستهلك",
+    "C2C": "من مستهلك إلى مستهلك"
+   }
+  },
+  "familyId": "ch4-ch4-models",
+  "familyTitle": "نماذج تجارة الموبايل حسب الأطراف",
+  "familyIntro": [
+   "هالمجموعة بتصنّف تجارة الموبايل بحسب الأطراف: حكومة لمواطنين، وشركة لشركة عبر سلاسل التوريد، ومستهلك لمستهلك، وشركة لمستهلك.",
+   "هدفها تقرأ مين عم يقدّم الخدمة أو يبيع ومين عم يتلقّاها، وما تقلّل من أهمية B2C بالموبايل."
+  ],
+  "familyOrder": 5,
+  "familySize": 4,
+  "familyIndex": 1
+ },
+ {
+  "origin": "gen",
+  "type": "mcq",
+  "family": "ch4-models",
+  "question": "Which m-commerce business model is applied when businesses capitalize on supply chain management systems that connect them better to their business partners, with dedicated apps to accelerate order processing and track delivery?",
+  "options": [
+   "B2C",
+   "G2C",
+   "C2C",
+   "B2B"
+  ],
+  "answerIndex": 3,
+  "explanation": "✅ B2B: ربط الشركات بشركاء أعمالها عبر أنظمة إدارة سلسلة التوريد وتطبيقات تسرّع معالجة الطلبات وتتبع التسليم. ❌ أما الباقي فغلط: B2C: بيع الشركات للمستهلكين عبر الموبايل، وهو النموذج الأكثر انتشاراً وأهمية، وفتح باب السلع الرقمية كالألعاب والموسيقى؛ G2C: تقديم الحكومات خدماتها ومدفوعاتها للمواطنين عبر الموبايل كضريبة المجلس وغرامات المرور وحاسبات الضرائب؛ C2C: بيع المستهلكين المستقلين لبعضهم عبر أجهزة محمولة، كتطبيقات المزادات ومنافذ بيع المستهلكين. الكلمة المفتاح هون: «تستفيد الشركات من أنظمة إدارة سلسلة التوريد لربطها بشركاء أعمالها، مع تطبيقات مخصصة لتسريع معالجة الطلبات وتتبع التسليم».",
+  "ref": {
+   "url": "chapters/chapter-4-lesson.html#models",
+   "page": 81,
+   "label": "B2B"
+  },
+  "ar": {
+   "q": "أي نموذج أعمال للتجارة عبر الموبايل يُطبق عندما تستفيد الشركات من أنظمة إدارة سلسلة التوريد لربطها بشركاء أعمالها، مع تطبيقات مخصصة لتسريع معالجة الطلبات وتتبع التسليم؟",
+   "o": {
+    "B2C": "من الشركة إلى المستهلك",
+    "G2C": "من الحكومة إلى المستهلك",
+    "C2C": "من مستهلك إلى مستهلك",
+    "B2B": "من شركة إلى شركة"
+   }
+  },
+  "familyId": "ch4-ch4-models",
+  "familyTitle": "نماذج تجارة الموبايل حسب الأطراف",
+  "familyIntro": [
+   "هالمجموعة بتصنّف تجارة الموبايل بحسب الأطراف: حكومة لمواطنين، وشركة لشركة عبر سلاسل التوريد، ومستهلك لمستهلك، وشركة لمستهلك.",
+   "هدفها تقرأ مين عم يقدّم الخدمة أو يبيع ومين عم يتلقّاها، وما تقلّل من أهمية B2C بالموبايل."
+  ],
+  "familyOrder": 5,
+  "familySize": 4,
+  "familyIndex": 2
+ },
+ {
+  "origin": "gen",
+  "type": "mcq",
+  "family": "ch4-models",
+  "question": "Which m-commerce business model is applied when independent consumers sell to each other using mobile devices, through auction apps and consumer selling outlets such as eBay?",
+  "options": [
+   "C2C",
+   "B2C",
+   "G2C",
+   "B2B"
+  ],
+  "answerIndex": 0,
+  "explanation": "✅ C2C: بيع المستهلكين المستقلين لبعضهم عبر أجهزة محمولة، كتطبيقات المزادات ومنافذ بيع المستهلكين. ❌ أما الباقي فغلط: B2C: بيع الشركات للمستهلكين عبر الموبايل، وهو النموذج الأكثر انتشاراً وأهمية، وفتح باب السلع الرقمية كالألعاب والموسيقى؛ G2C: تقديم الحكومات خدماتها ومدفوعاتها للمواطنين عبر الموبايل كضريبة المجلس وغرامات المرور وحاسبات الضرائب؛ B2B: ربط الشركات بشركاء أعمالها عبر أنظمة إدارة سلسلة التوريد وتطبيقات تسرّع معالجة الطلبات وتتبع التسليم. الكلمة المفتاح هون: «يبيع المستهلكون المستقلون لبعضهم باستخدام أجهزة محمولة، عبر تطبيقات مزادات ومنافذ بيع للمستهلكين مثل eBay».",
+  "ref": {
+   "url": "chapters/chapter-4-lesson.html#models",
+   "page": 81,
+   "label": "C2C"
+  },
+  "ar": {
+   "q": "أي نموذج أعمال للتجارة عبر الموبايل يُطبق عندما يبيع المستهلكون المستقلون لبعضهم باستخدام أجهزة محمولة، عبر تطبيقات مزادات ومنافذ بيع للمستهلكين مثل eBay؟",
+   "o": {
+    "C2C": "من مستهلك إلى مستهلك",
+    "B2C": "من الشركة إلى المستهلك",
+    "G2C": "من الحكومة إلى المستهلك",
+    "B2B": "من شركة إلى شركة"
+   }
+  },
+  "familyId": "ch4-ch4-models",
+  "familyTitle": "نماذج تجارة الموبايل حسب الأطراف",
+  "familyIntro": [
+   "هالمجموعة بتصنّف تجارة الموبايل بحسب الأطراف: حكومة لمواطنين، وشركة لشركة عبر سلاسل التوريد، ومستهلك لمستهلك، وشركة لمستهلك.",
+   "هدفها تقرأ مين عم يقدّم الخدمة أو يبيع ومين عم يتلقّاها، وما تقلّل من أهمية B2C بالموبايل."
+  ],
+  "familyOrder": 5,
+  "familySize": 4,
+  "familyIndex": 3
+ },
+ {
+  "origin": "gen",
+  "type": "tf",
+  "family": "ch4-models",
+  "question": "B2C is the least significant m-commerce model, and businesses selling to consumers via mobile devices rarely use integrated cameras, GPS, or push messages.",
+  "answer": false,
+  "explanation": "✅ غلط: B2C بالكتاب هو الأكثر انتشاراً ويمثل الحصة الأهم، وتطبيقاته تستعمل الكاميرا وGPS ورسائل الدفع. ❌ كلمة «الأقل» قلبت النص.",
+  "ref": {
+   "url": "chapters/chapter-4-lesson.html#models",
+   "page": 82,
+   "label": "B2C"
+  },
+  "ar": {
+   "q": "نموذج B2C هو الأقل أهمية في التجارة عبر الموبايل، والشركات التي تبيع للمستهلكين عبر الأجهزة المحمولة نادراً ما تستخدم الكاميرات المدمجة أو GPS أو رسائل الدفع."
+  },
+  "familyId": "ch4-ch4-models",
+  "familyTitle": "نماذج تجارة الموبايل حسب الأطراف",
+  "familyIntro": [
+   "هالمجموعة بتصنّف تجارة الموبايل بحسب الأطراف: حكومة لمواطنين، وشركة لشركة عبر سلاسل التوريد، ومستهلك لمستهلك، وشركة لمستهلك.",
+   "هدفها تقرأ مين عم يقدّم الخدمة أو يبيع ومين عم يتلقّاها، وما تقلّل من أهمية B2C بالموبايل."
+  ],
+  "familyOrder": 5,
+  "familySize": 4,
+  "familyIndex": 4
+ },
+ {
+  "origin": "gen",
+  "type": "mcq",
+  "family": "ch4-app-categories",
+  "question": "Which category of apps is described as the biggest category of apps, in which the user interacts with the device in response to graphics on the screen, yet representing less than 23% of the most popular apps?",
+  "options": [
+   "Business Apps",
+   "Game Apps",
+   "Educational Apps",
+   "Entertainment Apps"
+  ],
+  "answerIndex": 1,
+  "explanation": "✅ Game Apps: ألعاب يتفاعل فيها المستخدم مع رسوم الشاشة، وهي أكبر فئة تطبيقات لكنها أقل من 23% من التطبيقات الأكثر شعبية. ❌ أما الباقي فغلط: Business Apps: تطبيقات تنشئها الشركات للبيع والشراء والإعلان وإدارة عمليات الأعمال، وهي ثاني أكثر الفئات شعبية؛ Educational Apps: أدوات أكاديمية كالقواميس والمترجمات وتعليم اللغات والبرمجة والحاسبات، وتمثل نحو 10%؛ Entertainment Apps: أفلام وتلفزيون وفيديو وبودكاست وراديو رقمي، مع اتجاه متزايد من الشراء إلى البث (streaming). الكلمة المفتاح هون: «أكبر فئة تطبيقات، يتفاعل فيها المستخدم مع الجهاز استجابة لرسوم الشاشة، ومع ذلك تمثل أقل من 23% من التطبيقات الأكثر شعبية».",
+  "ref": {
+   "url": "chapters/chapter-4-lesson.html#apps",
+   "page": 83,
+   "label": "Game Apps"
+  },
+  "ar": {
+   "q": "أي فئة تطبيقات توصف بأنها أكبر فئة تطبيقات، يتفاعل فيها المستخدم مع الجهاز استجابة لرسوم الشاشة، ومع ذلك تمثل أقل من 23% من التطبيقات الأكثر شعبية؟",
+   "o": {
+    "Business Apps": "تطبيقات الأعمال",
+    "Game Apps": "تطبيقات الألعاب",
+    "Educational Apps": "التطبيقات التعليمية",
+    "Entertainment Apps": "تطبيقات الترفيه"
+   }
+  },
+  "familyId": "ch4-ch4-app-categories",
+  "familyTitle": "فئات التطبيقات: لعب وأعمال وتعليم وترفيه",
+  "familyIntro": [
+   "هالمجموعة بتصنّف التطبيقات بحسب غرضها: ألعاب تفاعلية، وتطبيقات أعمال للبيع والإعلان وإدارة العمليات، وتعليمية، وترفيهية من فيديو وبودكاست وراديو رقمي.",
+   "هدفها تربط كل مثال بوظيفته الأساسية، وتنتبه لحجم فئة الألعاب ونسبة التطبيقات التعليمية واتجاه البث بالترفيه."
+  ],
+  "familyOrder": 6,
+  "familySize": 4,
+  "familyIndex": 1
+ },
+ {
+  "origin": "gen",
+  "type": "mcq",
+  "family": "ch4-app-categories",
+  "question": "Which category of apps is described as apps created by businesses to sell, buy, advertise, and maintain business operations, such as supermarkets, restaurant chains, and estate agents?",
+  "options": [
+   "Game Apps",
+   "Educational Apps",
+   "Business Apps",
+   "Entertainment Apps"
+  ],
+  "answerIndex": 2,
+  "explanation": "✅ Business Apps: تطبيقات تنشئها الشركات للبيع والشراء والإعلان وإدارة عمليات الأعمال، وهي ثاني أكثر الفئات شعبية. ❌ أما الباقي فغلط: Game Apps: ألعاب يتفاعل فيها المستخدم مع رسوم الشاشة، وهي أكبر فئة تطبيقات لكنها أقل من 23% من التطبيقات الأكثر شعبية؛ Educational Apps: أدوات أكاديمية كالقواميس والمترجمات وتعليم اللغات والبرمجة والحاسبات، وتمثل نحو 10%؛ Entertainment Apps: أفلام وتلفزيون وفيديو وبودكاست وراديو رقمي، مع اتجاه متزايد من الشراء إلى البث (streaming). الكلمة المفتاح هون: «تطبيقات تنشئها الشركات للبيع والشراء والإعلان وإدارة عمليات الأعمال، كالسوبرماركت وسلاسل المطاعم ووكلاء العقارات».",
+  "ref": {
+   "url": "chapters/chapter-4-lesson.html#apps",
+   "page": 83,
+   "label": "Business Apps"
+  },
+  "ar": {
+   "q": "أي فئة تطبيقات توصف بأنها تطبيقات تنشئها الشركات للبيع والشراء والإعلان وإدارة عمليات الأعمال، كالسوبرماركت وسلاسل المطاعم ووكلاء العقارات؟",
+   "o": {
+    "Game Apps": "تطبيقات الألعاب",
+    "Educational Apps": "التطبيقات التعليمية",
+    "Business Apps": "تطبيقات الأعمال",
+    "Entertainment Apps": "تطبيقات الترفيه"
+   }
+  },
+  "familyId": "ch4-ch4-app-categories",
+  "familyTitle": "فئات التطبيقات: لعب وأعمال وتعليم وترفيه",
+  "familyIntro": [
+   "هالمجموعة بتصنّف التطبيقات بحسب غرضها: ألعاب تفاعلية، وتطبيقات أعمال للبيع والإعلان وإدارة العمليات، وتعليمية، وترفيهية من فيديو وبودكاست وراديو رقمي.",
+   "هدفها تربط كل مثال بوظيفته الأساسية، وتنتبه لحجم فئة الألعاب ونسبة التطبيقات التعليمية واتجاه البث بالترفيه."
+  ],
+  "familyOrder": 6,
+  "familySize": 4,
+  "familyIndex": 2
+ },
+ {
+  "origin": "gen",
+  "type": "mcq",
+  "family": "ch4-app-categories",
+  "question": "Which category of apps is described as around 10% of apps, including dictionaries, translators, language learning, programming, calculators, and school and university apps?",
+  "options": [
+   "Game Apps",
+   "Business Apps",
+   "Entertainment Apps",
+   "Educational Apps"
+  ],
+  "answerIndex": 3,
+  "explanation": "✅ Educational Apps: أدوات أكاديمية كالقواميس والمترجمات وتعليم اللغات والبرمجة والحاسبات، وتمثل نحو 10%. ❌ أما الباقي فغلط: Game Apps: ألعاب يتفاعل فيها المستخدم مع رسوم الشاشة، وهي أكبر فئة تطبيقات لكنها أقل من 23% من التطبيقات الأكثر شعبية؛ Business Apps: تطبيقات تنشئها الشركات للبيع والشراء والإعلان وإدارة عمليات الأعمال، وهي ثاني أكثر الفئات شعبية؛ Entertainment Apps: أفلام وتلفزيون وفيديو وبودكاست وراديو رقمي، مع اتجاه متزايد من الشراء إلى البث (streaming). الكلمة المفتاح هون: «نحو 10% من التطبيقات، وتشمل القواميس والمترجمات وتعليم اللغات والبرمجة والحاسبات وتطبيقات المدارس والجامعات».",
+  "ref": {
+   "url": "chapters/chapter-4-lesson.html#apps",
+   "page": 83,
+   "label": "Educational Apps"
+  },
+  "ar": {
+   "q": "أي فئة تطبيقات توصف بأنها نحو 10% من التطبيقات، وتشمل القواميس والمترجمات وتعليم اللغات والبرمجة والحاسبات وتطبيقات المدارس والجامعات؟",
+   "o": {
+    "Game Apps": "تطبيقات الألعاب",
+    "Business Apps": "تطبيقات الأعمال",
+    "Entertainment Apps": "تطبيقات الترفيه",
+    "Educational Apps": "التطبيقات التعليمية"
+   }
+  },
+  "familyId": "ch4-ch4-app-categories",
+  "familyTitle": "فئات التطبيقات: لعب وأعمال وتعليم وترفيه",
+  "familyIntro": [
+   "هالمجموعة بتصنّف التطبيقات بحسب غرضها: ألعاب تفاعلية، وتطبيقات أعمال للبيع والإعلان وإدارة العمليات، وتعليمية، وترفيهية من فيديو وبودكاست وراديو رقمي.",
+   "هدفها تربط كل مثال بوظيفته الأساسية، وتنتبه لحجم فئة الألعاب ونسبة التطبيقات التعليمية واتجاه البث بالترفيه."
+  ],
+  "familyOrder": 6,
+  "familySize": 4,
+  "familyIndex": 3
+ },
+ {
+  "origin": "gen",
+  "type": "mcq",
+  "family": "ch4-app-categories",
+  "question": "Which category of apps is described as movies, TV, videos, podcasts, and digital radio, with a recent trend moving from buying to streaming?",
+  "options": [
+   "Entertainment Apps",
+   "Game Apps",
+   "Business Apps",
+   "Educational Apps"
+  ],
+  "answerIndex": 0,
+  "explanation": "✅ Entertainment Apps: أفلام وتلفزيون وفيديو وبودكاست وراديو رقمي، مع اتجاه متزايد من الشراء إلى البث (streaming). ❌ أما الباقي فغلط: Game Apps: ألعاب يتفاعل فيها المستخدم مع رسوم الشاشة، وهي أكبر فئة تطبيقات لكنها أقل من 23% من التطبيقات الأكثر شعبية؛ Business Apps: تطبيقات تنشئها الشركات للبيع والشراء والإعلان وإدارة عمليات الأعمال، وهي ثاني أكثر الفئات شعبية؛ Educational Apps: أدوات أكاديمية كالقواميس والمترجمات وتعليم اللغات والبرمجة والحاسبات، وتمثل نحو 10%. الكلمة المفتاح هون: «أفلام وتلفزيون وفيديو وبودكاست وراديو رقمي، مع اتجاه حديث للانتقال من الشراء إلى البث».",
+  "ref": {
+   "url": "chapters/chapter-4-lesson.html#apps",
+   "page": 84,
+   "label": "Entertainment Apps"
+  },
+  "ar": {
+   "q": "أي فئة تطبيقات توصف بأنها أفلام وتلفزيون وفيديو وبودكاست وراديو رقمي، مع اتجاه حديث للانتقال من الشراء إلى البث؟",
+   "o": {
+    "Entertainment Apps": "تطبيقات الترفيه",
+    "Game Apps": "تطبيقات الألعاب",
+    "Business Apps": "تطبيقات الأعمال",
+    "Educational Apps": "التطبيقات التعليمية"
+   }
+  },
+  "familyId": "ch4-ch4-app-categories",
+  "familyTitle": "فئات التطبيقات: لعب وأعمال وتعليم وترفيه",
+  "familyIntro": [
+   "هالمجموعة بتصنّف التطبيقات بحسب غرضها: ألعاب تفاعلية، وتطبيقات أعمال للبيع والإعلان وإدارة العمليات، وتعليمية، وترفيهية من فيديو وبودكاست وراديو رقمي.",
+   "هدفها تربط كل مثال بوظيفته الأساسية، وتنتبه لحجم فئة الألعاب ونسبة التطبيقات التعليمية واتجاه البث بالترفيه."
+  ],
+  "familyOrder": 6,
+  "familySize": 4,
+  "familyIndex": 4
+ },
+ {
+  "origin": "gen",
+  "type": "mcq",
+  "family": "ch4-inapp-model",
+  "question": "Which app commerce model is shown when after a free download, the most essential features are locked and are unlocked only by subscribing, for an unlimited period, a set number of days, or a set number of uses?",
+  "options": [
+   "Digital Purchases",
+   "Subscriptions",
+   "Upfront Payment",
+   "Free Download"
+  ],
+  "answerIndex": 1,
+  "explanation": "✅ Subscriptions: بعد تنزيل مجاني تكون أهم الميزات مقفلة ولا تُفتح إلا باشتراك غير محدود أو لأيام أو لعدد استعمالات محدد. ❌ أما الباقي فغلط: Digital Purchases: دفع داخل التطبيق للفوز أو الحصول على أداة أفضلية أو متابعة اللعب أو تحسين مظهر الشخصية، كماكينة الأركيد «أدخل عملة»؛ Upfront Payment: دفع ثمن التطبيق قبل تنزيله، وهو حال بعض التطبيقات بينما أغلبها يُنزّل مجاناً؛ Free Download: تنزيل التطبيق دون دفع، وهو حال غالبية التطبيقات، لكنه وحده لا يصف قفل الميزات أو الدفع داخل اللعبة. الكلمة المفتاح هون: «بعد تنزيل مجاني تكون أهم الميزات مقفلة ولا تُفتح إلا بالاشتراك، لمدة غير محدودة أو لعدد أيام محدد أو لعدد استعمالات محدد».",
+  "ref": {
+   "url": "chapters/chapter-4-lesson.html#apps",
+   "page": 84,
+   "label": "Subscriptions"
+  },
+  "ar": {
+   "q": "أي نموذج تجارة تطبيقات يظهر عندما بعد تنزيل مجاني تكون أهم الميزات مقفلة ولا تُفتح إلا بالاشتراك، لمدة غير محدودة أو لعدد أيام محدد أو لعدد استعمالات محدد؟",
+   "o": {
+    "Digital Purchases": "المشتريات الرقمية",
+    "Subscriptions": "الاشتراكات",
+    "Upfront Payment": "الدفع المسبق",
+    "Free Download": "التنزيل المجاني"
+   }
+  },
+  "familyId": "ch4-ch4-inapp-model",
+  "familyTitle": "كيف بيربح التطبيق؟ اشتراك أو شراء داخلي أو دفع مقدّم",
+  "familyIntro": [
+   "هالمجموعة بتفرّق بين دفع قبل التنزيل، وتنزيل مجاني مع فتح الميزات الأساسية باشتراك، ودفع داخل اللعبة أو التطبيق مقابل ميزة أو تقدّم أو مظهر.",
+   "هدفها تحسم من توقيت الدفع وسببه: قبل الاستعمال، أو للاستمرار بالوصول، أو لشراء عنصر محدد."
+  ],
+  "familyOrder": 7,
+  "familySize": 3,
+  "familyIndex": 1
+ },
+ {
+  "origin": "gen",
+  "type": "mcq",
+  "family": "ch4-inapp-model",
+  "question": "Which app commerce model is shown when a player pays inside a game to win, get an advantage tool, continue to play, or make the avatar look good, similar to arcade machines where the user inserts a coin?",
+  "options": [
+   "Subscriptions",
+   "Upfront Payment",
+   "Digital Purchases",
+   "Free Download"
+  ],
+  "answerIndex": 2,
+  "explanation": "✅ Digital Purchases: دفع داخل التطبيق للفوز أو الحصول على أداة أفضلية أو متابعة اللعب أو تحسين مظهر الشخصية، كماكينة الأركيد «أدخل عملة». ❌ أما الباقي فغلط: Subscriptions: بعد تنزيل مجاني تكون أهم الميزات مقفلة ولا تُفتح إلا باشتراك غير محدود أو لأيام أو لعدد استعمالات محدد؛ Upfront Payment: دفع ثمن التطبيق قبل تنزيله، وهو حال بعض التطبيقات بينما أغلبها يُنزّل مجاناً؛ Free Download: تنزيل التطبيق دون دفع، وهو حال غالبية التطبيقات، لكنه وحده لا يصف قفل الميزات أو الدفع داخل اللعبة. الكلمة المفتاح هون: «يدفع اللاعب داخل لعبة للفوز أو الحصول على أداة أفضلية أو متابعة اللعب أو تحسين مظهر الشخصية، كماكينات الأركيد حيث يدخل المستخدم عملة».",
+  "ref": {
+   "url": "chapters/chapter-4-lesson.html#apps",
+   "page": 85,
+   "label": "Digital Purchases"
+  },
+  "ar": {
+   "q": "أي نموذج تجارة تطبيقات يظهر عندما يدفع اللاعب داخل لعبة للفوز أو الحصول على أداة أفضلية أو متابعة اللعب أو تحسين مظهر الشخصية، كماكينات الأركيد حيث يدخل المستخدم عملة؟",
+   "o": {
+    "Subscriptions": "الاشتراكات",
+    "Upfront Payment": "الدفع المسبق",
+    "Digital Purchases": "المشتريات الرقمية",
+    "Free Download": "التنزيل المجاني"
+   }
+  },
+  "familyId": "ch4-ch4-inapp-model",
+  "familyTitle": "كيف بيربح التطبيق؟ اشتراك أو شراء داخلي أو دفع مقدّم",
+  "familyIntro": [
+   "هالمجموعة بتفرّق بين دفع قبل التنزيل، وتنزيل مجاني مع فتح الميزات الأساسية باشتراك، ودفع داخل اللعبة أو التطبيق مقابل ميزة أو تقدّم أو مظهر.",
+   "هدفها تحسم من توقيت الدفع وسببه: قبل الاستعمال، أو للاستمرار بالوصول، أو لشراء عنصر محدد."
+  ],
+  "familyOrder": 7,
+  "familySize": 3,
+  "familyIndex": 2
+ },
+ {
+  "origin": "gen",
+  "type": "mcq",
+  "family": "ch4-inapp-model",
+  "question": "Which app commerce model is shown when some apps require a payment to purchase them before they can be downloaded, while the majority are available free of charge?",
+  "options": [
+   "Subscriptions",
+   "Digital Purchases",
+   "Free Download",
+   "Upfront Payment"
+  ],
+  "answerIndex": 3,
+  "explanation": "✅ Upfront Payment: دفع ثمن التطبيق قبل تنزيله، وهو حال بعض التطبيقات بينما أغلبها يُنزّل مجاناً. ❌ أما الباقي فغلط: Subscriptions: بعد تنزيل مجاني تكون أهم الميزات مقفلة ولا تُفتح إلا باشتراك غير محدود أو لأيام أو لعدد استعمالات محدد؛ Digital Purchases: دفع داخل التطبيق للفوز أو الحصول على أداة أفضلية أو متابعة اللعب أو تحسين مظهر الشخصية، كماكينة الأركيد «أدخل عملة»؛ Free Download: تنزيل التطبيق دون دفع، وهو حال غالبية التطبيقات، لكنه وحده لا يصف قفل الميزات أو الدفع داخل اللعبة. الكلمة المفتاح هون: «بعض التطبيقات تتطلب دفعاً لشرائها قبل تنزيلها، بينما الغالبية متاحة مجاناً».",
+  "ref": {
+   "url": "chapters/chapter-4-lesson.html#apps",
+   "page": 84,
+   "label": "Upfront Payment"
+  },
+  "ar": {
+   "q": "أي نموذج تجارة تطبيقات يظهر عندما بعض التطبيقات تتطلب دفعاً لشرائها قبل تنزيلها، بينما الغالبية متاحة مجاناً؟",
+   "o": {
+    "Subscriptions": "الاشتراكات",
+    "Digital Purchases": "المشتريات الرقمية",
+    "Free Download": "التنزيل المجاني",
+    "Upfront Payment": "الدفع المسبق"
+   }
+  },
+  "familyId": "ch4-ch4-inapp-model",
+  "familyTitle": "كيف بيربح التطبيق؟ اشتراك أو شراء داخلي أو دفع مقدّم",
+  "familyIntro": [
+   "هالمجموعة بتفرّق بين دفع قبل التنزيل، وتنزيل مجاني مع فتح الميزات الأساسية باشتراك، ودفع داخل اللعبة أو التطبيق مقابل ميزة أو تقدّم أو مظهر.",
+   "هدفها تحسم من توقيت الدفع وسببه: قبل الاستعمال، أو للاستمرار بالوصول، أو لشراء عنصر محدد."
+  ],
+  "familyOrder": 7,
+  "familySize": 3,
+  "familyIndex": 3
+ },
+ {
+  "origin": "gen",
+  "type": "mcq",
+  "family": "ch4-technology",
+  "question": "Which mobile commerce technology is described as transferring data wirelessly using radio-frequency electromagnetic fields to automatically identify and track tags attached to objects, mainly for logistics and inventory control?",
+  "options": [
+   "RFID",
+   "Bluetooth",
+   "WAP",
+   "Mobile IP"
+  ],
+  "answerIndex": 0,
+  "explanation": "✅ RFID: نقل البيانات لاسلكياً بمجالات كهرومغناطيسية بترددات راديو لتحديد وتتبع وسوم ملصقة بالأشياء، ويستعمل باللوجستيات والمخزون ودفع رسوم الطرق. ❌ أما الباقي فغلط: Bluetooth: تقنية اتصال راديوي قصير المدى تبسّط الاتصال بين المساعدات الرقمية واللابتوبات والهواتف المحمولة؛ WAP: معيار تقني للوصول إلى المعلومات عبر شبكة لاسلكية محمولة، ومتصفحه متصفح ويب للأجهزة المحمولة؛ Mobile IP: تقنية تتيح تجوال الحاسوب المحمول بسلاسة والتبديل من رابط لآخر دون تغيير عنوان IP أو قطع الاتصال الجاري. الكلمة المفتاح هون: «نقل البيانات لاسلكياً بمجالات كهرومغناطيسية بترددات راديو لتحديد وتتبع وسوم ملصقة بالأشياء تلقائياً، أساساً للوجستيات ومراقبة المخزون».",
+  "ref": {
+   "url": "chapters/chapter-4-lesson.html#technology",
+   "page": 87,
+   "label": "RFID"
+  },
+  "ar": {
+   "q": "أي تقنية تجارة عبر الموبايل توصف بأنها نقل البيانات لاسلكياً بمجالات كهرومغناطيسية بترددات راديو لتحديد وتتبع وسوم ملصقة بالأشياء تلقائياً، أساساً للوجستيات ومراقبة المخزون؟",
+   "o": {
+    "RFID": "التعريف بترددات الراديو",
+    "Bluetooth": "بلوتوث",
+    "WAP": "بروتوكول التطبيقات اللاسلكية",
+    "Mobile IP": "IP المحمول"
+   }
+  },
+  "familyId": "ch4-ch4-technology",
+  "familyTitle": "تقنيات الموبايل: RFID وبلوتوث وWAP وMobile IP",
+  "familyIntro": [
+   "هالمجموعة بتعرّف تقنيات التعريف والتتبّع بموجات الراديو، والاتصال اللاسلكي قصير المدى، ومعيار الوصول للمعلومات عبر شبكة موبايل، والتجوال دون تغيير عنوان IP.",
+   "هدفها تربط كل تقنية بمهمتها: تتبّع أغراض، أو ربط أجهزة قريبة، أو تصفّح موبايل، أو استمرار الاتصال أثناء التنقل."
+  ],
+  "familyOrder": 8,
+  "familySize": 4,
+  "familyIndex": 1
+ },
+ {
+  "origin": "gen",
+  "type": "mcq",
+  "family": "ch4-technology",
+  "question": "Which mobile commerce technology is described as a short-range radio communication technology that simplifies communication among PDAs, laptops, and mobile phones?",
+  "options": [
+   "RFID",
+   "Bluetooth",
+   "WAP",
+   "Mobile IP"
+  ],
+  "answerIndex": 1,
+  "explanation": "✅ Bluetooth: تقنية اتصال راديوي قصير المدى تبسّط الاتصال بين المساعدات الرقمية واللابتوبات والهواتف المحمولة. ❌ أما الباقي فغلط: RFID: نقل البيانات لاسلكياً بمجالات كهرومغناطيسية بترددات راديو لتحديد وتتبع وسوم ملصقة بالأشياء، ويستعمل باللوجستيات والمخزون ودفع رسوم الطرق؛ WAP: معيار تقني للوصول إلى المعلومات عبر شبكة لاسلكية محمولة، ومتصفحه متصفح ويب للأجهزة المحمولة؛ Mobile IP: تقنية تتيح تجوال الحاسوب المحمول بسلاسة والتبديل من رابط لآخر دون تغيير عنوان IP أو قطع الاتصال الجاري. الكلمة المفتاح هون: «تقنية اتصال راديوي قصير المدى تبسّط الاتصال بين المساعدات الرقمية الشخصية واللابتوبات والهواتف المحمولة».",
+  "ref": {
+   "url": "chapters/chapter-4-lesson.html#technology",
+   "page": 88,
+   "label": "Bluetooth"
+  },
+  "ar": {
+   "q": "أي تقنية تجارة عبر الموبايل توصف بأنها تقنية اتصال راديوي قصير المدى تبسّط الاتصال بين المساعدات الرقمية الشخصية واللابتوبات والهواتف المحمولة؟",
+   "o": {
+    "RFID": "التعريف بترددات الراديو",
+    "Bluetooth": "بلوتوث",
+    "WAP": "بروتوكول التطبيقات اللاسلكية",
+    "Mobile IP": "IP المحمول"
+   }
+  },
+  "familyId": "ch4-ch4-technology",
+  "familyTitle": "تقنيات الموبايل: RFID وبلوتوث وWAP وMobile IP",
+  "familyIntro": [
+   "هالمجموعة بتعرّف تقنيات التعريف والتتبّع بموجات الراديو، والاتصال اللاسلكي قصير المدى، ومعيار الوصول للمعلومات عبر شبكة موبايل، والتجوال دون تغيير عنوان IP.",
+   "هدفها تربط كل تقنية بمهمتها: تتبّع أغراض، أو ربط أجهزة قريبة، أو تصفّح موبايل، أو استمرار الاتصال أثناء التنقل."
+  ],
+  "familyOrder": 8,
+  "familySize": 4,
+  "familyIndex": 2
+ },
+ {
+  "origin": "gen",
+  "type": "mcq",
+  "family": "ch4-technology",
+  "question": "Which mobile commerce technology is described as a technical standard for accessing information over a mobile wireless network, whose browser is a web browser for mobile devices?",
+  "options": [
+   "RFID",
+   "Bluetooth",
+   "WAP",
+   "Mobile IP"
+  ],
+  "answerIndex": 2,
+  "explanation": "✅ WAP: معيار تقني للوصول إلى المعلومات عبر شبكة لاسلكية محمولة، ومتصفحه متصفح ويب للأجهزة المحمولة. ❌ أما الباقي فغلط: RFID: نقل البيانات لاسلكياً بمجالات كهرومغناطيسية بترددات راديو لتحديد وتتبع وسوم ملصقة بالأشياء، ويستعمل باللوجستيات والمخزون ودفع رسوم الطرق؛ Bluetooth: تقنية اتصال راديوي قصير المدى تبسّط الاتصال بين المساعدات الرقمية واللابتوبات والهواتف المحمولة؛ Mobile IP: تقنية تتيح تجوال الحاسوب المحمول بسلاسة والتبديل من رابط لآخر دون تغيير عنوان IP أو قطع الاتصال الجاري. الكلمة المفتاح هون: «معيار تقني للوصول إلى المعلومات عبر شبكة لاسلكية محمولة، ومتصفحه هو متصفح ويب للأجهزة المحمولة».",
+  "ref": {
+   "url": "chapters/chapter-4-lesson.html#technology",
+   "page": 87,
+   "label": "WAP"
+  },
+  "ar": {
+   "q": "أي تقنية تجارة عبر الموبايل توصف بأنها معيار تقني للوصول إلى المعلومات عبر شبكة لاسلكية محمولة، ومتصفحه هو متصفح ويب للأجهزة المحمولة؟",
+   "o": {
+    "RFID": "التعريف بترددات الراديو",
+    "Bluetooth": "بلوتوث",
+    "WAP": "بروتوكول التطبيقات اللاسلكية",
+    "Mobile IP": "IP المحمول"
+   }
+  },
+  "familyId": "ch4-ch4-technology",
+  "familyTitle": "تقنيات الموبايل: RFID وبلوتوث وWAP وMobile IP",
+  "familyIntro": [
+   "هالمجموعة بتعرّف تقنيات التعريف والتتبّع بموجات الراديو، والاتصال اللاسلكي قصير المدى، ومعيار الوصول للمعلومات عبر شبكة موبايل، والتجوال دون تغيير عنوان IP.",
+   "هدفها تربط كل تقنية بمهمتها: تتبّع أغراض، أو ربط أجهزة قريبة، أو تصفّح موبايل، أو استمرار الاتصال أثناء التنقل."
+  ],
+  "familyOrder": 8,
+  "familySize": 4,
+  "familyIndex": 3
+ },
+ {
+  "origin": "gen",
+  "type": "mcq",
+  "family": "ch4-technology",
+  "question": "Which mobile commerce technology is described as allowing a mobile computer to roam seamlessly on the Internet by switching from one link to another without changing the IP address or the communication under way?",
+  "options": [
+   "RFID",
+   "Bluetooth",
+   "WAP",
+   "Mobile IP"
+  ],
+  "answerIndex": 3,
+  "explanation": "✅ Mobile IP: تقنية تتيح تجوال الحاسوب المحمول بسلاسة والتبديل من رابط لآخر دون تغيير عنوان IP أو قطع الاتصال الجاري. ❌ أما الباقي فغلط: RFID: نقل البيانات لاسلكياً بمجالات كهرومغناطيسية بترددات راديو لتحديد وتتبع وسوم ملصقة بالأشياء، ويستعمل باللوجستيات والمخزون ودفع رسوم الطرق؛ Bluetooth: تقنية اتصال راديوي قصير المدى تبسّط الاتصال بين المساعدات الرقمية واللابتوبات والهواتف المحمولة؛ WAP: معيار تقني للوصول إلى المعلومات عبر شبكة لاسلكية محمولة، ومتصفحه متصفح ويب للأجهزة المحمولة. الكلمة المفتاح هون: «إتاحة التجوال بسلاسة للحاسوب المحمول على الإنترنت بالتبديل من رابط لآخر دون تغيير عنوان IP أو الاتصال الجاري».",
+  "ref": {
+   "url": "chapters/chapter-4-lesson.html#technology",
+   "page": 88,
+   "label": "Mobile IP"
+  },
+  "ar": {
+   "q": "أي تقنية تجارة عبر الموبايل توصف بأنها إتاحة التجوال بسلاسة للحاسوب المحمول على الإنترنت بالتبديل من رابط لآخر دون تغيير عنوان IP أو الاتصال الجاري؟",
+   "o": {
+    "RFID": "التعريف بترددات الراديو",
+    "Bluetooth": "بلوتوث",
+    "WAP": "بروتوكول التطبيقات اللاسلكية",
+    "Mobile IP": "IP المحمول"
+   }
+  },
+  "familyId": "ch4-ch4-technology",
+  "familyTitle": "تقنيات الموبايل: RFID وبلوتوث وWAP وMobile IP",
+  "familyIntro": [
+   "هالمجموعة بتعرّف تقنيات التعريف والتتبّع بموجات الراديو، والاتصال اللاسلكي قصير المدى، ومعيار الوصول للمعلومات عبر شبكة موبايل، والتجوال دون تغيير عنوان IP.",
+   "هدفها تربط كل تقنية بمهمتها: تتبّع أغراض، أو ربط أجهزة قريبة، أو تصفّح موبايل، أو استمرار الاتصال أثناء التنقل."
+  ],
+  "familyOrder": 8,
+  "familySize": 4,
+  "familyIndex": 4
+ },
+ {
+  "origin": "gen",
+  "type": "mcq",
+  "family": "ch4-services",
+  "question": "Which mobile commerce service is described as transmitting short text messages of up to 140 or 160 characters between wireless devices, at a very low cost compared with talking?",
+  "options": [
+   "SMS",
+   "MMS",
+   "Mobile Portal",
+   "IoT"
+  ],
+  "answerIndex": 0,
+  "explanation": "✅ SMS: نقل رسائل نصية قصيرة حتى 140 أو 160 حرفاً بين أجهزة لاسلكية، وكلفتها منخفضة جداً مقارنة بالمكالمة. ❌ أما الباقي فغلط: MMS: توصيل محتوى وسائط غني كالفيديو والصور والصوت للأجهزة المحمولة، وهي امتداد لـSMS وتسمح برسائل أطول؛ Mobile Portal: بوابة للإنترنت من الأجهزة المحمولة تجمع محتوى من مصادر عدة ويمكن تخصيصها لمستخدمي الموبايل؛ IoT: مليارات أجهزة الحوسبة المتصلة بالإنترنت، وأغلب اتصالاتها لاسلكية. الكلمة المفتاح هون: «نقل رسائل نصية قصيرة حتى 140 أو 160 حرفاً بين أجهزة لاسلكية، بكلفة منخفضة جداً مقارنة بالمكالمة».",
   "ref": {
    "url": "chapters/chapter-4-lesson.html#services-apps",
    "page": 90,
-   "label": "مثال ديبة L-Commerce"
-  }
+   "label": "SMS"
+  },
+  "ar": {
+   "q": "أي خدمة تجارة عبر الموبايل توصف بأنها نقل رسائل نصية قصيرة حتى 140 أو 160 حرفاً بين أجهزة لاسلكية، بكلفة منخفضة جداً مقارنة بالمكالمة؟",
+   "o": {
+    "SMS": "خدمة الرسائل القصيرة",
+    "MMS": "خدمة رسائل الوسائط المتعددة",
+    "Mobile Portal": "البوابة المحمولة",
+    "IoT": "إنترنت الأشياء"
+   }
+  },
+  "familyId": "ch4-ch4-services",
+  "familyTitle": "خدمات الموبايل: SMS وMMS وبوابة موبايل",
+  "familyIntro": [
+   "هالمجموعة بتفرّق بين رسائل نصية قصيرة منخفضة الكلفة، ورسائل وسائط أغنى وأطول فيها صور وصوت وفيديو، وبوابة بتجمع محتوى من مصادر متعددة وقابلة للتخصيص.",
+   "هدفها تحسم من نوع المحتوى: نص قصير، أو وسائط، أو نقطة دخول مجمّعة للإنترنت."
+  ],
+  "familyOrder": 9,
+  "familySize": 3,
+  "familyIndex": 1
+ },
+ {
+  "origin": "gen",
+  "type": "mcq",
+  "family": "ch4-services",
+  "question": "Which mobile commerce service is described as delivering rich media content such as videos, images, and audio to mobile devices, as an extension of SMS allowing longer messages?",
+  "options": [
+   "SMS",
+   "MMS",
+   "Mobile Portal",
+   "IoT"
+  ],
+  "answerIndex": 1,
+  "explanation": "✅ MMS: توصيل محتوى وسائط غني كالفيديو والصور والصوت للأجهزة المحمولة، وهي امتداد لـSMS وتسمح برسائل أطول. ❌ أما الباقي فغلط: SMS: نقل رسائل نصية قصيرة حتى 140 أو 160 حرفاً بين أجهزة لاسلكية، وكلفتها منخفضة جداً مقارنة بالمكالمة؛ Mobile Portal: بوابة للإنترنت من الأجهزة المحمولة تجمع محتوى من مصادر عدة ويمكن تخصيصها لمستخدمي الموبايل؛ IoT: مليارات أجهزة الحوسبة المتصلة بالإنترنت، وأغلب اتصالاتها لاسلكية. الكلمة المفتاح هون: «توصيل محتوى وسائط غني كالفيديو والصور والصوت إلى الأجهزة المحمولة، كامتداد لـSMS يسمح برسائل أطول».",
+  "ref": {
+   "url": "chapters/chapter-4-lesson.html#services-apps",
+   "page": 90,
+   "label": "MMS"
+  },
+  "ar": {
+   "q": "أي خدمة تجارة عبر الموبايل توصف بأنها توصيل محتوى وسائط غني كالفيديو والصور والصوت إلى الأجهزة المحمولة، كامتداد لـSMS يسمح برسائل أطول؟",
+   "o": {
+    "SMS": "خدمة الرسائل القصيرة",
+    "MMS": "خدمة رسائل الوسائط المتعددة",
+    "Mobile Portal": "البوابة المحمولة",
+    "IoT": "إنترنت الأشياء"
+   }
+  },
+  "familyId": "ch4-ch4-services",
+  "familyTitle": "خدمات الموبايل: SMS وMMS وبوابة موبايل",
+  "familyIntro": [
+   "هالمجموعة بتفرّق بين رسائل نصية قصيرة منخفضة الكلفة، ورسائل وسائط أغنى وأطول فيها صور وصوت وفيديو، وبوابة بتجمع محتوى من مصادر متعددة وقابلة للتخصيص.",
+   "هدفها تحسم من نوع المحتوى: نص قصير، أو وسائط، أو نقطة دخول مجمّعة للإنترنت."
+  ],
+  "familyOrder": 9,
+  "familySize": 3,
+  "familyIndex": 2
+ },
+ {
+  "origin": "gen",
+  "type": "mcq",
+  "family": "ch4-services",
+  "question": "Which mobile commerce service is described as a gateway to the Internet from mobile devices that combines content from several sources and can be personalized for mobile users?",
+  "options": [
+   "SMS",
+   "MMS",
+   "Mobile Portal",
+   "IoT"
+  ],
+  "answerIndex": 2,
+  "explanation": "✅ Mobile Portal: بوابة للإنترنت من الأجهزة المحمولة تجمع محتوى من مصادر عدة ويمكن تخصيصها لمستخدمي الموبايل. ❌ أما الباقي فغلط: SMS: نقل رسائل نصية قصيرة حتى 140 أو 160 حرفاً بين أجهزة لاسلكية، وكلفتها منخفضة جداً مقارنة بالمكالمة؛ MMS: توصيل محتوى وسائط غني كالفيديو والصور والصوت للأجهزة المحمولة، وهي امتداد لـSMS وتسمح برسائل أطول؛ IoT: مليارات أجهزة الحوسبة المتصلة بالإنترنت، وأغلب اتصالاتها لاسلكية. الكلمة المفتاح هون: «بوابة إلى الإنترنت من الأجهزة المحمولة تجمع محتوى من مصادر عدة ويمكن تخصيصها لمستخدمي الموبايل».",
+  "ref": {
+   "url": "chapters/chapter-4-lesson.html#services-apps",
+   "page": 89,
+   "label": "Mobile Portals"
+  },
+  "ar": {
+   "q": "أي خدمة تجارة عبر الموبايل توصف بأنها بوابة إلى الإنترنت من الأجهزة المحمولة تجمع محتوى من مصادر عدة ويمكن تخصيصها لمستخدمي الموبايل؟",
+   "o": {
+    "SMS": "خدمة الرسائل القصيرة",
+    "MMS": "خدمة رسائل الوسائط المتعددة",
+    "Mobile Portal": "البوابة المحمولة",
+    "IoT": "إنترنت الأشياء"
+   }
+  },
+  "familyId": "ch4-ch4-services",
+  "familyTitle": "خدمات الموبايل: SMS وMMS وبوابة موبايل",
+  "familyIntro": [
+   "هالمجموعة بتفرّق بين رسائل نصية قصيرة منخفضة الكلفة، ورسائل وسائط أغنى وأطول فيها صور وصوت وفيديو، وبوابة بتجمع محتوى من مصادر متعددة وقابلة للتخصيص.",
+   "هدفها تحسم من نوع المحتوى: نص قصير، أو وسائط، أو نقطة دخول مجمّعة للإنترنت."
+  ],
+  "familyOrder": 9,
+  "familySize": 3,
+  "familyIndex": 3
+ },
+ {
+  "origin": "gen",
+  "type": "mcq",
+  "family": "ch4-m-applications",
+  "question": "Which mobile application category is described as providing patient records, patient monitoring and reporting, and medical updates and alerts through mobile devices?",
+  "options": [
+   "M-Education",
+   "M-Banking",
+   "M-Governance",
+   "M-Health"
+  ],
+  "answerIndex": 3,
+  "explanation": "✅ M-Health: معلومات صحية كسجلات المرضى ومراقبة المرضى والتقارير والتحديثات والتنبيهات الطبية عبر أجهزة محمولة. ❌ أما الباقي فغلط: M-Education: مواد تدريب وتعلم كمحتوى المقررات وجداول الامتحانات والدروس من المؤسسات التعليمية للطلاب عبر SMS أو WAP؛ M-Banking: معاملات مصرفية للأفراد كالاستعلام عن الرصيد وتحويل الأموال ودفع الفواتير وطلب دفتر شيكات جديد عبر أجهزة محمولة؛ M-Governance: تقديم خدمات حكومية مهمة كتسجيل الولادة والوفاة والزواج وتسجيل الأراضي عبر أجهزة محمولة. الكلمة المفتاح هون: «تقديم سجلات المرضى ومراقبة المرضى والتقارير والتحديثات والتنبيهات الطبية عبر أجهزة محمولة».",
+  "ref": {
+   "url": "chapters/chapter-4-lesson.html#services-apps",
+   "page": 93,
+   "label": "M-Health"
+  },
+  "ar": {
+   "q": "أي فئة تطبيقات محمولة تتمثل في تقديم سجلات المرضى ومراقبة المرضى والتقارير والتحديثات والتنبيهات الطبية عبر أجهزة محمولة؟",
+   "o": {
+    "M-Education": "التعليم عبر الموبايل",
+    "M-Banking": "الخدمات المصرفية عبر الموبايل",
+    "M-Governance": "الحوكمة عبر الموبايل",
+    "M-Health": "الصحة عبر الموبايل"
+   }
+  },
+  "familyId": "ch4-ch4-m-applications",
+  "familyTitle": "تطبيقات M: صحة وتعليم وبنوك وحكومة",
+  "familyIntro": [
+   "هالمجموعة بتصنّف تطبيقات الموبايل بحسب القطاع: سجلات ومراقبة مرضى للصحة، ومحتوى وجداول للتعليم، ومعاملات مصرفية للبنوك، وخدمات وتسجيلات رسمية للحكومة.",
+   "هدفها تربط الخدمة بقطاعها مباشرة، حتى لو تشابهت وسيلة التوصيل مثل SMS أو WAP."
+  ],
+  "familyOrder": 10,
+  "familySize": 4,
+  "familyIndex": 1
+ },
+ {
+  "origin": "gen",
+  "type": "mcq",
+  "family": "ch4-m-applications",
+  "question": "Which mobile application category is described as providing course content, exam schedules, class schedules, and tutorials from educational institutions to students through SMS or WAP?",
+  "options": [
+   "M-Education",
+   "M-Health",
+   "M-Banking",
+   "M-Governance"
+  ],
+  "answerIndex": 0,
+  "explanation": "✅ M-Education: مواد تدريب وتعلم كمحتوى المقررات وجداول الامتحانات والدروس من المؤسسات التعليمية للطلاب عبر SMS أو WAP. ❌ أما الباقي فغلط: M-Health: معلومات صحية كسجلات المرضى ومراقبة المرضى والتقارير والتحديثات والتنبيهات الطبية عبر أجهزة محمولة؛ M-Banking: معاملات مصرفية للأفراد كالاستعلام عن الرصيد وتحويل الأموال ودفع الفواتير وطلب دفتر شيكات جديد عبر أجهزة محمولة؛ M-Governance: تقديم خدمات حكومية مهمة كتسجيل الولادة والوفاة والزواج وتسجيل الأراضي عبر أجهزة محمولة. الكلمة المفتاح هون: «تقديم محتوى المقررات وجداول الامتحانات وجداول المحاضرات والدروس من المؤسسات التعليمية إلى الطلاب عبر SMS أو WAP».",
+  "ref": {
+   "url": "chapters/chapter-4-lesson.html#services-apps",
+   "page": 93,
+   "label": "M-Education"
+  },
+  "ar": {
+   "q": "أي فئة تطبيقات محمولة تتمثل في تقديم محتوى المقررات وجداول الامتحانات وجداول المحاضرات والدروس من المؤسسات التعليمية إلى الطلاب عبر SMS أو WAP؟",
+   "o": {
+    "M-Education": "التعليم عبر الموبايل",
+    "M-Health": "الصحة عبر الموبايل",
+    "M-Banking": "الخدمات المصرفية عبر الموبايل",
+    "M-Governance": "الحوكمة عبر الموبايل"
+   }
+  },
+  "familyId": "ch4-ch4-m-applications",
+  "familyTitle": "تطبيقات M: صحة وتعليم وبنوك وحكومة",
+  "familyIntro": [
+   "هالمجموعة بتصنّف تطبيقات الموبايل بحسب القطاع: سجلات ومراقبة مرضى للصحة، ومحتوى وجداول للتعليم، ومعاملات مصرفية للبنوك، وخدمات وتسجيلات رسمية للحكومة.",
+   "هدفها تربط الخدمة بقطاعها مباشرة، حتى لو تشابهت وسيلة التوصيل مثل SMS أو WAP."
+  ],
+  "familyOrder": 10,
+  "familySize": 4,
+  "familyIndex": 2
+ },
+ {
+  "origin": "gen",
+  "type": "mcq",
+  "family": "ch4-m-applications",
+  "question": "Which mobile application category is described as allowing retail banking transactions such as checking account balance, fund transfer, bill payment, and new checkbook requests through mobile devices?",
+  "options": [
+   "M-Health",
+   "M-Banking",
+   "M-Education",
+   "M-Governance"
+  ],
+  "answerIndex": 1,
+  "explanation": "✅ M-Banking: معاملات مصرفية للأفراد كالاستعلام عن الرصيد وتحويل الأموال ودفع الفواتير وطلب دفتر شيكات جديد عبر أجهزة محمولة. ❌ أما الباقي فغلط: M-Health: معلومات صحية كسجلات المرضى ومراقبة المرضى والتقارير والتحديثات والتنبيهات الطبية عبر أجهزة محمولة؛ M-Education: مواد تدريب وتعلم كمحتوى المقررات وجداول الامتحانات والدروس من المؤسسات التعليمية للطلاب عبر SMS أو WAP؛ M-Governance: تقديم خدمات حكومية مهمة كتسجيل الولادة والوفاة والزواج وتسجيل الأراضي عبر أجهزة محمولة. الكلمة المفتاح هون: «السماح بمعاملات مصرفية للأفراد كالاستعلام عن رصيد الحساب وتحويل الأموال ودفع الفواتير وطلب دفتر شيكات جديد عبر أجهزة محمولة».",
+  "ref": {
+   "url": "chapters/chapter-4-lesson.html#services-apps",
+   "page": 93,
+   "label": "M-Banking"
+  },
+  "ar": {
+   "q": "أي فئة تطبيقات محمولة تتمثل في السماح بمعاملات مصرفية للأفراد كالاستعلام عن رصيد الحساب وتحويل الأموال ودفع الفواتير وطلب دفتر شيكات جديد عبر أجهزة محمولة؟",
+   "o": {
+    "M-Health": "الصحة عبر الموبايل",
+    "M-Banking": "الخدمات المصرفية عبر الموبايل",
+    "M-Education": "التعليم عبر الموبايل",
+    "M-Governance": "الحوكمة عبر الموبايل"
+   }
+  },
+  "familyId": "ch4-ch4-m-applications",
+  "familyTitle": "تطبيقات M: صحة وتعليم وبنوك وحكومة",
+  "familyIntro": [
+   "هالمجموعة بتصنّف تطبيقات الموبايل بحسب القطاع: سجلات ومراقبة مرضى للصحة، ومحتوى وجداول للتعليم، ومعاملات مصرفية للبنوك، وخدمات وتسجيلات رسمية للحكومة.",
+   "هدفها تربط الخدمة بقطاعها مباشرة، حتى لو تشابهت وسيلة التوصيل مثل SMS أو WAP."
+  ],
+  "familyOrder": 10,
+  "familySize": 4,
+  "familyIndex": 3
+ },
+ {
+  "origin": "gen",
+  "type": "mcq",
+  "family": "ch4-m-applications",
+  "question": "Which mobile application category is described as ensuring delivery of government services such as birth, death and marriage registration and land registration through mobile devices?",
+  "options": [
+   "M-Health",
+   "M-Education",
+   "M-Governance",
+   "M-Banking"
+  ],
+  "answerIndex": 2,
+  "explanation": "✅ M-Governance: تقديم خدمات حكومية مهمة كتسجيل الولادة والوفاة والزواج وتسجيل الأراضي عبر أجهزة محمولة. ❌ أما الباقي فغلط: M-Health: معلومات صحية كسجلات المرضى ومراقبة المرضى والتقارير والتحديثات والتنبيهات الطبية عبر أجهزة محمولة؛ M-Education: مواد تدريب وتعلم كمحتوى المقررات وجداول الامتحانات والدروس من المؤسسات التعليمية للطلاب عبر SMS أو WAP؛ M-Banking: معاملات مصرفية للأفراد كالاستعلام عن الرصيد وتحويل الأموال ودفع الفواتير وطلب دفتر شيكات جديد عبر أجهزة محمولة. الكلمة المفتاح هون: «ضمان تقديم خدمات حكومية كتسجيل الولادة والوفاة والزواج وتسجيل الأراضي عبر أجهزة محمولة».",
+  "ref": {
+   "url": "chapters/chapter-4-lesson.html#services-apps",
+   "page": 93,
+   "label": "M-Governance"
+  },
+  "ar": {
+   "q": "أي فئة تطبيقات محمولة تتمثل في ضمان تقديم خدمات حكومية كتسجيل الولادة والوفاة والزواج وتسجيل الأراضي عبر أجهزة محمولة؟",
+   "o": {
+    "M-Health": "الصحة عبر الموبايل",
+    "M-Education": "التعليم عبر الموبايل",
+    "M-Governance": "الحوكمة عبر الموبايل",
+    "M-Banking": "الخدمات المصرفية عبر الموبايل"
+   }
+  },
+  "familyId": "ch4-ch4-m-applications",
+  "familyTitle": "تطبيقات M: صحة وتعليم وبنوك وحكومة",
+  "familyIntro": [
+   "هالمجموعة بتصنّف تطبيقات الموبايل بحسب القطاع: سجلات ومراقبة مرضى للصحة، ومحتوى وجداول للتعليم، ومعاملات مصرفية للبنوك، وخدمات وتسجيلات رسمية للحكومة.",
+   "هدفها تربط الخدمة بقطاعها مباشرة، حتى لو تشابهت وسيلة التوصيل مثل SMS أو WAP."
+  ],
+  "familyOrder": 10,
+  "familySize": 4,
+  "familyIndex": 4
  }
 ];

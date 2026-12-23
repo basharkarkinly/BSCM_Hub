@@ -16,6 +16,7 @@ const plain = s => String(s == null ? "" : s).replace(/<[^>]+>/g, "").trim();
 
 /* الخيارات بالامتحان بتنخلط، فالشرح بيذكر نص الخيار مو ترتيبو */
 const BY_ORDER = /(الخيار|الجواب)\s*[«"(]?(الأول|الثاني|التاني|الثالث|التالت|الرابع|الأخير)(?=[\s.،:)»]|$)|الخيار\s+[أبجد](?=[\s.،:)»]|$)|\(أضف إلى/;
+const OTHER_OPTIONS = /^(كل من |الجواب |الإجابة )?(الأول|الأولى|الثاني|الثانية)\s*و\s*(الثاني|الثانية|الثالث|الثالثة)(\s|$)/;
 const BACK_REF = /(المثال|السؤال|التمرين|المسألة) السابقة?|بنفس المعطيات/;
 
 function htmlFiles(dir) {
@@ -86,7 +87,7 @@ function checkCourse(course) {
       const d = args[1];
       if (fn === "renderQuiz") (d || []).forEach(q => {
         const text = plain(q.question), short = `«${text.slice(0, 80)}»`;
-        if (BY_ORDER.test(plain(q.explanation)) || (q.options || []).some(o => BY_ORDER.test(plain(o)))) report(`شرح أو خيار بيأشّر لترتيب الخيارات، والامتحان بيخلطها ← ${short}`);
+        if (BY_ORDER.test(plain(q.explanation)) || (q.options || []).some(o => BY_ORDER.test(plain(o)) || OTHER_OPTIONS.test(plain(o)))) report(`شرح أو خيار بيأشّر لترتيب الخيارات، والامتحان بيخلطها ← ${short}`);
         if (BACK_REF.test(text)) report(`السؤال بيعتمد على سؤال تاني ← ${short}`);
         const key = q.type + "|" + q.question, same = JSON.stringify([q.options, q.answer, q.answerIndex]);
         if (questions.has(key) && questions.get(key) !== same) bad.add(`${course}: سؤالين مختلفين بنفس النص ← ${short}`);

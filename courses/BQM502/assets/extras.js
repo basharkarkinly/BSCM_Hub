@@ -121,12 +121,23 @@ function renderCaseStudy(containerId, caseObj){
    cfg = { title, scenario, steps:[ {type:"choice", q, options:[...], answer:i, hint, explain, result:{label, value}}
                                     | {type:"num", q, answer:Number, tol?, hint, explain, result:{label}} ], finish? }
    الإدخال الرقمي بيقبل كسور (3/4) وأرقام عربية وسالب. */
-function xParseMath(s){
+function xParseMath(s, target){
   const ar = "٠١٢٣٤٥٦٧٨٩";
-  let t = String(s).trim().replace(/[٠-٩]/g, d => ar.indexOf(d)).replace(/[−–]/g, "-").replace(/[٫,]/g, ".").replace(/\s+/g, "");
-  const m = t.match(/^(-?\d+(?:\.\d+)?)\/(-?\d+(?:\.\d+)?)$/);
-  if(m) return Number(m[1]) / Number(m[2]);
-  return /^-?\d+(?:\.\d+)?$/.test(t) ? Number(t) : NaN;
+  let t = String(s).trim().replace(/[٠-٩]/g, d => ar.indexOf(d)).replace(/[−–]/g, "-").replace(/٫/g, ".").replace(/[\s٬]+/g, "");
+  const pct = /[%٪]$/.test(t);
+  if(pct) t = t.slice(0, -1);
+  const val = x => {
+    const m = x.match(/^(-?\d+(?:\.\d+)?)\/(-?\d+(?:\.\d+)?)$/);
+    if(m) return Number(m[1]) / Number(m[2]);
+    return /^-?\d+(?:\.\d+)?$/.test(x) ? Number(x) : NaN;
+  };
+  // الفاصلة ممكن تكون عشرية (3,5) أو فاصلة آلاف (2,950)، و25% ممكن تنكتب 0.25: مناخد القراءة الأقرب للجواب
+  const reads = [val(t.replace(/,/g, "."))];
+  if(/^-?[1-9]\d{0,2}(,\d{3})+(\.\d+)?$/.test(t)) reads.unshift(val(t.replace(/,/g, "")));
+  if(pct) reads.push(...reads.map(v => v / 100));
+  const ok = reads.filter(v => !isNaN(v));
+  if(!ok.length) return NaN;
+  return target === undefined ? ok[0] : ok.reduce((a, b) => Math.abs(b - target) < Math.abs(a - target) ? b : a);
 }
 /* نفس قاعدة بنك الأسئلة: كل خطوة بسطر، والسهم ← بالنص بيصير سطر جديد مع ⬇ بين السطور */
 function xSolLines(html){
@@ -181,7 +192,7 @@ function renderMathProblem(containerId, cfg){
       }));
     }
     const isRight = () => s.type === "num"
-      ? Math.abs(xParseMath(inp.value) - s.answer) <= (s.tol ?? 1e-6)
+      ? Math.abs(xParseMath(inp.value, s.answer) - s.answer) <= (s.tol ?? 1e-6)
       : picked === s.answer;
     function complete(usedHelp){
       done = true;

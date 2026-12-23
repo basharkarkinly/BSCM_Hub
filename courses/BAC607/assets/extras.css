@@ -477,3 +477,12 @@ span.ltr{ direction:ltr; unicode-bidi:isolate; display:inline-block; }
 .lab .lab-out{background:#fff7ed;border:2px dashed #fb923c;border-radius:12px;padding:12px;margin-top:10px;font-weight:700}
 .lab button{min-height:52px;margin:4px}
 .gl-search{width:100%;min-height:52px;font:inherit;padding:12px;border:2px solid #fdba74;border-radius:12px}
+
+/* ---------- صناديق التعريف والفكرة وبطاقات «إذا شفت هيك» ---------- */
+.key-line{ background:#EEF6FF; border:1px solid #CFE3FA; border-radius:12px; padding:10px 14px; margin:6px 0 12px; font-weight:600; line-height:1.9; }
+.key-line .k{ display:inline-block; background:#1F4E79; color:#fff; font-size:.78rem; font-weight:800; padding:2px 10px; border-radius:99px; margin-inline-end:8px; }
+.def-box{ background:#FFF7E6; border:1px solid #F0D9A8; border-right:5px solid #D97706; border-radius:12px; padding:10px 14px; margin:10px 0; line-height:1.95; }
+.def-box .src{ display:block; margin-top:4px; font-size:.8rem; color:var(--muted); }
+.g-hint{ color:var(--muted); font-size:.9rem; margin:0 0 10px; }
+.game-card{ background:#fff; border:1px solid var(--border); border-radius:16px; padding:14px 16px; margin:12px 0; line-height:1.9; }
+.game-card p{ margin:0 0 6px; } .game-card p:last-child{ margin-bottom:0; }

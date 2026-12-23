@@ -780,7 +780,8 @@ function buildMatchRound(container, pairs, o){
   function check(){
     if(!selA || !selB) return;
     const a = selA, b = selB; selA = selB = null;
-    if(a.id === b.id){
+    // بطاقتين بنفس النص بنفس العمود: أي وحدة منهم جواب صح
+    if(pairs.some(p => p.left === pairs[a.id].left && p.right === pairs[b.id].right)){
       done++; const c = COLORS[(done - 1) % COLORS.length];
       [a.el, b.el].forEach(e => { e.classList.remove("sel"); e.classList.add("ok"); e.style.setProperty("--mg", c); e.dataset.n = done; });
       bar.style.width = (done / pairs.length * 100) + "%";

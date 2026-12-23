@@ -489,19 +489,6 @@ function renderWarmup(id, words){
   };
 }
 
-/* ---------- ورقة ليلة الامتحان ---------- */
-function renderCheatSheet(id, sheets){
-  const root = document.getElementById(id); if(!root) return;
-  root.innerHTML = sheets.map(sh => `
-    <div class="block cs-ch" id="cs-${sh.ch}"><h2><span class="idx">${sh.ch}</span> ${sh.title}</h2>
-      <table class="cmp cs"><tr><th>إذا شفت بالسؤال…</th><th>الجواب</th></tr>
-      ${sh.rows.map(r => `<tr><td dir="ltr" lang="en">${r.k}</td><td dir="ltr" lang="en"><b>${r.a}</b>${r.note ? `<div class="cs-note" dir="rtl">${r.note}</div>` : ""}</td></tr>`).join("")}
-      </table>
-      ${sh.traps && sh.traps.length ? `<div class="example"><span class="tag">⚠️ فخاخ الصح والغلط</span><ul>${sh.traps.map(t => `<li>${t}</li>`).join("")}</ul></div>` : ""}
-    </div>`).join("");
-}
-
-
 /* BMN504 games: concept map, whoami, spot-the-error (mobile-first, big tap targets) */
 function renderConceptMap(id, nodes){
   const c=document.getElementById(id); if(!c) return;

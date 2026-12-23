@@ -30,6 +30,9 @@ jobs:
       - name: 🎯 كل سؤال بيتصحّح صح على محرّك مادتو
         run: node tools/check-questions.js
 
+      - name: 🕳️ أقسام فاضية وكود ظاهر وألعاب ما بتنحل
+        run: node tools/check-pages.js
+
       - name: 📄 أغلاط HTML (كل الصفحات)
         run: npx --yes html-validate@9 "**/*.html"
 

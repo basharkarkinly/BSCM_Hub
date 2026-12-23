@@ -174,7 +174,7 @@ const CH8_POOL = [
    "غير ذلك"
   ],
   "answerIndex": 0,
-  "explanation": "<b>✅ الجواب الصحيح: \\(\\frac16\\begin{bmatrix}4&-2\\\\-1&2\\end{bmatrix}\\)</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step m\">\\(\\det=6\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step\">نبدّل عناصر القطر ونغيّر إشارة الباقي: \\(\\begin{bmatrix}4&-2\\\\-1&2\\end{bmatrix}\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step\">ونقسم على 6</div></div><b>❌ انتبه:</b> نسيان القسمة على المحدد بيعطي الخيار التالت.",
+  "explanation": "<b>✅ الجواب الصحيح: \\(\\frac16\\begin{bmatrix}4&-2\\\\-1&2\\end{bmatrix}\\)</b><br><b>🧮 كيف حلّيناها:</b><div class=\"sol\"><div class=\"sol-step m\">\\(\\det=6\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step\">نبدّل عناصر القطر ونغيّر إشارة الباقي: \\(\\begin{bmatrix}4&-2\\\\-1&2\\end{bmatrix}\\)</div><div class=\"sol-arrow\">⬇</div><div class=\"sol-step\">ونقسم على 6</div></div><b>❌ انتبه:</b> نسيان القسمة على المحدد بيعطي المصفوفة نفسها بلا \\(\\frac16\\).",
   "ref": {
    "url": "chapters/chapter-8-lesson.html#det", "page": 242,
    "label": "المحدد والمرافق والمقلوب"

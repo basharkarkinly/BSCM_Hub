@@ -303,7 +303,7 @@ const CH9_POOL = [
    "التغير في الإنتاج المتوسط على التغير في عدد العمال"
   ],
   "answerIndex": 2,
-  "explanation": "الخيار الأول هو الناتج المتوسط.",
+  "explanation": "أما الإنتاج الكلي على عدد العمال فهو الناتج المتوسط.",
   "ref": {
    "url": "chapters/chapter-9-lesson.html#production", "page": 200,
    "label": "تابع الإنتاج والعوائد الحدية المتناقصة"

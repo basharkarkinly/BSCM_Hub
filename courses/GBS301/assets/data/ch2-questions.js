@@ -85,7 +85,7 @@ const CH2_POOL = [
    "غير ذلك"
   ],
   "answerIndex": 0,
-  "explanation": "الخيار التاني ميزات <b>الأدلة</b>.",
+  "explanation": "مراجعة المواقع قبل إضافتها وسرعة الوصول للنتائج ميزات <b>الأدلة</b>.",
   "ref": {
    "url": "chapters/chapter-2-lesson.html#crawler", "page": 33,
    "label": "محركات البحث المعتمدة على الزاحف"

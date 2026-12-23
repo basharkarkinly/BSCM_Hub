@@ -725,7 +725,8 @@ function buildMatchRound(container, pairs, o){
     <div class="mg-status">طابقت 0 من ${pairs.length}</div></div>`;
   const colA = container.querySelector(".mg-a"), colB = container.querySelector(".mg-b"), bar = container.querySelector(".mg-bar span"), st = container.querySelector(".mg-status");
   const mk = (item, col, side) => {
-    const el = document.createElement("button"); el.type = "button"; el.className = "mg-card"; el.textContent = item.t;
+    const el = document.createElement("button"); el.type = "button"; el.className = "mg-card";
+    if(/<bdi/.test(item.t)) el.innerHTML = item.t; else el.textContent = item.t;   // القوانين ملفوفة بـ bdi لتنقرا من اليسار
     el.addEventListener("click", () => {
       if(el.classList.contains("ok")) return;
       col.querySelectorAll(".mg-card.sel").forEach(c => c.classList.remove("sel"));

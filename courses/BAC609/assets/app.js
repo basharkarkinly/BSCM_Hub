@@ -426,15 +426,16 @@ function renderQuiz(containerId, pool, opts){
       document.getElementById("qz-submit").disabled = false;
     }
     if(practiceEnd && answered === questions.length){
-      const examUrl = location.pathname.replace(/-practice\.html$/, "-exam.html");
-      const hasExam = examUrl !== location.pathname;
+      // المادة بلا امتحان فصل: التدريب هو يلي بيسجّل تقدّم الفصل، وبعدو النهائي الشامل
+      const chapter = (location.pathname.match(/chapter-(\d+)-practice/) || [])[1];
+      if(chapter) recordAttempt("ch" + chapter, Math.round(correctCount / questions.length * 100));
       practiceEnd.innerHTML = `
         <h2>خلّصت هالتدريب 👏</h2>
         <p>جاوبت صح على <b>${correctCount}</b> من <b>${questions.length}</b>.</p>
-        <p style="font-size:.92rem;">بدك تتدرّب أكتر؟ التدريب الجديد بيجيبلك أسئلة تانية عن نفس أفكار الفصل.</p>
+        <p style="font-size:.92rem;">90% فأكثر يعني أتقنت الفصل ✅ وفيك تعيد التدريب قد ما بدك.</p>
         <div class="cta-row" style="justify-content:center; display:flex; gap:14px; flex-wrap:wrap;">
-          <button class="btn btn-teal" data-qz="again">🔄 تدريب جديد بأسئلة تانية</button>
-          ${hasExam ? `<a class="btn btn-primary" href="${examUrl}">📝 روح عامتحان الفصل</a>` : ""}
+          <button class="btn btn-teal" data-qz="again">🔄 عيد التدريب</button>
+          <a class="btn btn-primary" href="${(window.SITE_PREFIX || "") + "pages/final-exam.html"}">📝 الامتحان النهائي الشامل</a>
         </div>`;
       practiceEnd.style.display = "";
       practiceEnd.querySelector('[data-qz="again"]').addEventListener("click", newPractice);

@@ -1,6 +1,7 @@
 /* بنك أسئلة الفصل 7 */
 const CH7_POOL = [
  {
+  "removed": true,
   "origin": "bank",
   "type": "tf",
   "question": "لا يوجد فرق بين الخطر وعدم التأكد.",
@@ -18,6 +19,7 @@ const CH7_POOL = [
   "book": 1
  },
  {
+  "removed": true,
   "origin": "bank",
   "type": "tf",
   "question": "في حالة عدم التأكد لا يمكن وضع توزيع احتمالي للتدفقات المستقبلية.",
@@ -35,6 +37,7 @@ const CH7_POOL = [
   "book": 2
  },
  {
+  "removed": true,
   "origin": "bank",
   "type": "tf",
   "question": "تقييم المشروعات الاستثمارية مهم للأفراد والمنشآت على حد سواء.",
@@ -52,6 +55,7 @@ const CH7_POOL = [
   "book": 3
  },
  {
+  "removed": true,
   "origin": "bank",
   "type": "tf",
   "question": "كلما ارتفعت نقطة التعادل زادت فرص تحقيق الأرباح وانخفضت فرص الخسارة.",
@@ -69,6 +73,7 @@ const CH7_POOL = [
   "book": 4
  },
  {
+  "removed": true,
   "origin": "bank",
   "type": "tf",
   "question": "هامش الأمان هو مدى الابتعاد عن نقطة التعادل.",
@@ -86,6 +91,7 @@ const CH7_POOL = [
   "book": 5
  },
  {
+  "removed": true,
   "origin": "bank",
   "type": "tf",
   "question": "تحليل الحساسية يبين أثر التغير في محددات القرار الاستثماري على القرار نفسه.",
@@ -103,6 +109,7 @@ const CH7_POOL = [
   "book": 6
  },
  {
+  "removed": true,
   "origin": "bank",
   "type": "tf",
   "question": "يوجد أسلوب واحد فقط لتحليل حساسية المشروعات.",
@@ -120,6 +127,7 @@ const CH7_POOL = [
   "book": 7
  },
  {
+  "removed": true,
   "origin": "bank",
   "type": "tf",
   "question": "يقتصر تحليل الحساسية على القيمة الحالية الصافية دون غيرها.",
@@ -137,6 +145,7 @@ const CH7_POOL = [
   "book": 8
  },
  {
+  "removed": true,
   "origin": "bank",
   "type": "tf",
   "question": "من عقبات تحليل الحساسية تجاهله الارتباط الزمني بين التدفقات النقدية.",
@@ -154,6 +163,7 @@ const CH7_POOL = [
   "book": 9
  },
  {
+  "removed": true,
   "origin": "bank",
   "type": "tf",
   "question": "تستخدم شجرة القرارات عندما يكون عدد الأفعال وحالات الطبيعة محدوداً.",
@@ -171,6 +181,7 @@ const CH7_POOL = [
   "book": 10
  },
  {
+  "removed": true,
   "origin": "bank",
   "type": "tf",
   "question": "أفضل معايير التقييم معيار واحد مستقل يكفي وحده للحكم.",
@@ -188,6 +199,7 @@ const CH7_POOL = [
   "book": 11
  },
  {
+  "removed": true,
   "origin": "bank",
   "type": "mcq",
   "question": "يقع الخطر من حيث توافر المعلومات:",
@@ -207,6 +219,7 @@ const CH7_POOL = [
   "book": 1
  },
  {
+  "removed": true,
   "origin": "bank",
   "type": "mcq",
   "question": "معدل العائد على الاستثمار يساوي:",
@@ -226,6 +239,7 @@ const CH7_POOL = [
   "book": 2
  },
  {
+  "removed": true,
   "origin": "bank",
   "type": "mcq",
   "question": "القوة الإيرادية للمشروع تساوي:",
@@ -245,6 +259,7 @@ const CH7_POOL = [
   "book": 3
  },
  {
+  "removed": true,
   "origin": "bank",
   "type": "mcq",
   "question": "من انتقادات أسلوب نقطة التعادل افتراضه:",
@@ -264,6 +279,7 @@ const CH7_POOL = [
   "book": 4
  },
  {
+  "removed": true,
   "origin": "bank",
   "type": "mcq",
   "question": "التغير غير المرغوب فيه بتكلفة الأموال في تحليل الحساسية هو:",
@@ -283,6 +299,7 @@ const CH7_POOL = [
   "book": 5
  },
  {
+  "removed": true,
   "origin": "bank",
   "type": "mcq",
   "question": "تفاضل شجرة القرارات بين البدائل عادة بمعيار:",
@@ -302,6 +319,7 @@ const CH7_POOL = [
   "book": 6
  },
  {
+  "removed": true,
   "origin": "gen",
   "type": "mcq",
   "question": "بـ«أمورك بخير» ثابتة 36,000 ومتغيرة 20 يواناً للمشترك وسعر سنوي 80 يواناً. كمية التعادل:",
@@ -321,6 +339,7 @@ const CH7_POOL = [
   }
  },
  {
+  "removed": true,
   "origin": "gen",
   "type": "mcq",
   "question": "قيمة تعادل «أمورك بخير» عند 600 مشترك وسعر سنوي 80 يواناً:",
@@ -339,6 +358,7 @@ const CH7_POOL = [
   }
  },
  {
+  "removed": true,
   "origin": "gen",
   "type": "mcq",
   "question": "هامش أمان «أمورك بخير» عند 1,200 مشترك وتعادل 600 مشترك:",
@@ -357,6 +377,7 @@ const CH7_POOL = [
   }
  },
  {
+  "removed": true,
   "origin": "gen",
   "type": "mcq",
   "question": "إذا أراد مين شان شو ربحاً سنوياً 54,000 يوان بثابتة 36,000 ومساهمة 60 يواناً للمشترك، فعدد المشتركين اللازم:",
@@ -376,6 +397,7 @@ const CH7_POOL = [
   }
  },
  {
+  "removed": true,
   "origin": "gen",
   "type": "mcq",
   "question": "أدنى سعر اشتراك سنوي بلا ربح ولا خسارة عند 1,200 مشترك وتشغيل 60,000 يوان:",
@@ -394,6 +416,7 @@ const CH7_POOL = [
   }
  },
  {
+  "removed": true,
   "origin": "gen",
   "type": "mcq",
   "question": "القوة الإيرادية لـ«أمورك بخير» بصافي 36,000 واستثمار 150,000 يوان:",
@@ -413,6 +436,7 @@ const CH7_POOL = [
   }
  },
  {
+  "removed": true,
   "origin": "gen",
   "type": "mcq",
   "question": "بمثال الكتاب الأول ربح 120,000 ومبيعات 1,500,000 وأصول 1,600,000. معدل دوران الأصول الصحيح:",
@@ -431,6 +455,7 @@ const CH7_POOL = [
   }
  },
  {
+  "removed": true,
   "origin": "gen",
   "type": "mcq",
   "question": "إذا انخفض مشتركو «أمورك بخير» 25% إلى 900 بثابتة 36,000 ومتغيرة 20 وسعر 80، فالصافي السنوي:",
@@ -449,6 +474,7 @@ const CH7_POOL = [
   }
  },
  {
+  "removed": true,
   "origin": "gen",
   "type": "mcq",
   "question": "بمثال حساسية الكتاب صافية 137,300 وتكلفة 1,000,000. القيمة الحرجة للإنفاق الاستثماري:",
@@ -468,6 +494,7 @@ const CH7_POOL = [
   }
  },
  {
+  "removed": true,
   "origin": "gen",
   "type": "mcq",
   "question": "التدفق السنوي الحرج بمثال الكتاب عند تكلفة 1,000,000 وعامل خصم 3.791:",
@@ -486,6 +513,7 @@ const CH7_POOL = [
   }
  },
  {
+  "removed": true,
   "origin": "gen",
   "type": "tf",
   "question": "انخفاض العمر الإنتاجي سنة واحدة بمثال الكتاب من 5 إلى 4 سنوات يجعل القيمة الحالية الصافية سالبة.",
@@ -502,6 +530,7 @@ const CH7_POOL = [
   }
  },
  {
+  "removed": true,
   "origin": "gen",
   "type": "mcq",
   "question": "المنفعة المتوقعة لتوسع «أمورك بخير» بأرباح 54 و36 و18 ألف يوان واحتمالات 40% و35% و25%:",
@@ -521,6 +550,7 @@ const CH7_POOL = [
   }
  },
  {
+  "removed": true,
   "origin": "gen",
   "type": "tf",
   "question": "مجموع احتمالات حالات الطبيعة الخارجة من أي دائرة بشجرة القرارات يساوي واحداً.",

@@ -304,6 +304,7 @@ const CH2_POOL = [
   "book": 6
  },
  {
+  "removed": true,
   "origin": "bank",
   "type": "mcq",
   "question": "البيئة هي الوسط المحيط بالكائن الحي الذي:",
@@ -323,6 +324,7 @@ const CH2_POOL = [
   "book": 7
  },
  {
+  "removed": true,
   "origin": "bank",
   "type": "mcq",
   "question": "بالمفهوم الواسع للبيئة الذي أقره مؤتمر استوكهولم عام 1972، تُقسم البيئة إلى:",
@@ -342,6 +344,7 @@ const CH2_POOL = [
   "book": 8
  },
  {
+  "removed": true,
   "origin": "bank",
   "type": "mcq",
   "question": "لكي نحافظ على التوازن البيئي يجب أن يتوافر شرط:",
@@ -361,6 +364,7 @@ const CH2_POOL = [
   "book": 9
  },
  {
+  "removed": true,
   "origin": "bank",
   "type": "mcq",
   "question": "العلاقة التي تربط المشروع الاستثماري بالبيئة المحيطة به ذات:",
@@ -380,6 +384,7 @@ const CH2_POOL = [
   "book": 10
  },
  {
+  "removed": true,
   "origin": "bank",
   "type": "mcq",
   "question": "مر تطور مفهوم دراسة الأثر البيئي للمشروع بـ:",
@@ -399,6 +404,7 @@ const CH2_POOL = [
   "book": 11
  },
  {
+  "removed": true,
   "origin": "bank",
   "type": "mcq",
   "question": "أي مما يلي من مكونات البيئة الخارجية العامة؟",
@@ -454,6 +460,7 @@ const CH2_POOL = [
   }
  },
  {
+  "removed": true,
   "origin": "gen",
   "type": "mcq",
   "question": "دفع مين شان شو 12,000 يوان سنوياً إضافية لطاقة نظيفة لخوادم المنصة، وصافيها قبل ذلك 36,000 يوان، فالصافي بعد التكلفة البيئية:",
@@ -491,6 +498,7 @@ const CH2_POOL = [
   }
  },
  {
+  "removed": true,
   "origin": "gen",
   "type": "tf",
   "question": "تعني البيئة التكنولوجية مجموعة الوسائل التكنولوجية الموجودة في المجتمع.",
@@ -507,6 +515,7 @@ const CH2_POOL = [
   }
  },
  {
+  "removed": true,
   "origin": "gen",
   "type": "mcq",
   "question": "أي مما يلي يعبّر عن دراسة عناصر البيئة الخارجية الخاصة بالكتاب؟",
@@ -525,6 +534,7 @@ const CH2_POOL = [
   }
  },
  {
+  "removed": true,
   "origin": "gen",
   "type": "mcq",
   "question": "اشترك بمنصة ملخصات منافسة 1,350 طالباً برسوم 40 يوان بالفصل وفصلين بالسنة، فإيرادها السنوي:",

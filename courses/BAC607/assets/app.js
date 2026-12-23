@@ -227,6 +227,12 @@ function renderQuiz(containerId, pool, opts){
   const container = document.getElementById(containerId);
   const mode = opts.mode || "practice"; // 'practice' | 'exam' | 'final'
   const isTest = mode === "exam" || mode === "final";
+  // الأسئلة المعلّمة removed (محذوفة بالمطلوب والمحذوف) بتضل بالتدريب مع شارة، وما بتطلع بالامتحان ولا النهائي
+  if(isTest) pool = pool.filter(q => !q.removed);
+  if(isTest && !pool.length){
+    container.innerHTML = `<div class="result-card"><div class="result-stamp" style="background:linear-gradient(135deg,#94A3B8,#64748B);">🚫</div><h2>هالفصل محذوف بالكامل</h2><p>حسب الصورة المرفوعة على مقرر المادة بموقع الجامعة، ما في امتحان فصل لهالمحتوى. الدرس والتدريب ضلّوا مفتوحين للاطلاع.</p><div class="cta-row" style="justify-content:center; display:flex; gap:14px; flex-wrap:wrap;"><a class="btn btn-primary" href="${location.pathname.replace(/-exam\.html$/, "-lesson.html")}">📖 ارجع للدرس</a><a class="btn btn-teal" href="${location.pathname.replace(/-exam\.html$/, "-practice.html")}">🏋️ جرّب التدريب</a></div></div>`;
+    return;
+  }
 
   // في امتحان أو فحص ما خلص؟ منسأل الطالب: يكمّل من وين وقف، أو يبدأ من جديد
   if(isTest && !opts._resumeChecked){
@@ -509,7 +515,7 @@ function buildQuestionCard(q, idx, mode, onAnswered){
   const tagClass = q.type === "mcq" ? "mcq" : q.type === "tf" ? "tf" : "fill";
 
   card.innerHTML = `
-    <span class="q-tag ${tagClass}">${tagLabel} · سؤال ${idx + 1}</span>
+    <span class="q-tag ${tagClass}">${tagLabel} · سؤال ${idx + 1}</span>${q.removed ? ' <span class="tag-note removed-2026">🚫 محذوف — ما بيطلع بالامتحان</span>' : ""}
     <div class="q-text">${q.question}</div>
   `;
 
@@ -869,7 +875,7 @@ function renderChapterGrid(gridId, chapters){
         <span class="num">الفصل ${ch.num}</span>
         <h3>${ch.title}</h3>
         <div class="meta">
-          <span class="stamp ${stampClass}">${stampLabel}</span>
+          <span class="stamp ${stampClass}">${stampLabel}</span>${ch.removed ? '<span class="tag-note removed-2026">🚫 محذوف بالكامل</span>' : (ch.removedNote ? `<span class="tag-note removed-2026">🚫 ${ch.removedNote}</span>` : "")}
           ${scoreLabel}
         </div>
       </${cardTag}>
@@ -922,7 +928,7 @@ function initSidebar(){
     const cls = locked ? "sidebar-link locked" : "sidebar-link";
     const tag = locked ? "div" : "a";
     const hrefAttr = locked ? "" : `href="${prefix}${ch.href}"`;
-    return `<${tag} class="${cls}" ${hrefAttr}><span class="sb-icon">${icon}</span><span>${ch.num}. ${ch.title}</span></${tag}>`;
+    return `<${tag} class="${cls}" ${hrefAttr}><span class="sb-icon">${icon}</span><span>${ch.num}. ${ch.title}${ch.removed ? ' 🚫 محذوف' : ""}</span></${tag}>`;
   }).join("");
 
   const extraItems = (typeof COURSE_EXTRA_LINKS !== "undefined" ? COURSE_EXTRA_LINKS : []).map(l =>

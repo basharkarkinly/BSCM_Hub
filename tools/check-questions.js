@@ -54,7 +54,14 @@ function play(ctx, q) {
     const els = card().all(), input = els.find(e => e.classList.contains("fill-input")), btn = els.find(e => e.classList.contains("check-btn"));
     if (!input || !btn) return "المحرّك ما رسم خانة الجواب";
     input.value = q.acceptable[0]; btn.click();
-    return result === true ? null : "الجواب المقبول بينحسب غلط";
+    if (result !== true) return "الجواب المقبول بينحسب غلط";
+    // حرف واحد من الجواب ما لازم ينحسب صح
+    const letter = [...String(q.acceptable[0]).trim()][0];
+    if (q.acceptable.some(a => String(a).trim().length === 1)) return null;
+    const again = card().all();
+    again.find(e => e.classList.contains("fill-input")).value = letter;
+    again.find(e => e.classList.contains("check-btn")).click();
+    return result === false ? null : "حرف واحد من الجواب بينحسب صح";
   }
   if (q.type !== "mcq" && q.type !== "tf") return "نوع سؤال ما بيعرفو المحرّك: " + JSON.stringify(q.type);
 

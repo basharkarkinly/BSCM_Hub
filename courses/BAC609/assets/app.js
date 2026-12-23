@@ -5,7 +5,7 @@
    محفوظاً حتى بعد إغلاق المتصفح.
    ============================================================ */
 
-const PROGRESS_KEY = "bac607_progress_v1";
+const PROGRESS_KEY = "bac609_progress_v1";
 const PASS_THRESHOLD = 90;
 
 /* ---------- إدارة التقدم ---------- */
@@ -41,7 +41,7 @@ function getChapterState(chapterKey){
 }
 
 /* ---------- تدوير الأسئلة: أي سؤال شافه الطالب بمحاولة سابقة ما بيرجع يطلع إلا لما يخلص البنك ---------- */
-const SEEN_KEY = "bac607_seen_v1";
+const SEEN_KEY = "bac609_seen_v1";
 function qHash(q){
   const s = (q.type || "") + "|" + (q.question || "");
   let h = 5381;
@@ -222,7 +222,7 @@ function pickPractice(pool, scope){
   return out;
 }
 
-const FINAL_RESULT_KEY = "bac607_final_result_v1";
+const FINAL_RESULT_KEY = "bac609_final_result_v1";
 function renderQuiz(containerId, pool, opts){
   const container = document.getElementById(containerId);
   const mode = opts.mode || "practice"; // 'practice' | 'exam' | 'final'

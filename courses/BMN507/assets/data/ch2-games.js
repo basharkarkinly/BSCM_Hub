@@ -80,7 +80,7 @@ const CH2_GAMES = {
  "hunt": {
   "items": [
    {
-    "s": "All three activities—ordering and payments, fulfillment, and delivery—are digital.",
+    "s": "All three activities — ordering and payments, fulfillment, and delivery — are digital.",
     "keys": [
      "All three activities",
      "are digital"

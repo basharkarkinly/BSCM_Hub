@@ -217,7 +217,7 @@ const CH9_GAMES = {
    },
    {
     "s": "In SOSTAC, Actions come before Tactics.",
-    "wrong": "Actions before Tactics",
+    "wrong": "Actions come before Tactics",
     "right": "Tactics come before Actions.",
     "page": 193
    },

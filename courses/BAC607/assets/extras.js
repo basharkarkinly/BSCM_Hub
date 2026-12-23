@@ -477,42 +477,20 @@ function renderTimeline(containerId, cfg){
 function renderGlossary(containerId){
   const root = document.getElementById(containerId);
   if(!root) return;
-  const items = bmkGloss().slice();
-  const chs = (typeof COURSE_CHAPTERS !== "undefined" ? COURSE_CHAPTERS : []).filter(c => items.some(g => g.ch === c.num));
-  root.innerHTML = `
-    <div class="gl-tools">
-      <input type="search" class="gl-search" placeholder="🔎 دوّر بالإنكليزي أو بالعربي… (مثلاً leverage أو الرافعة)" dir="auto">
-      <div class="gl-chips"><button type="button" class="keyword-chip on" data-ch="all">الكل · ${items.length}</button>${chs.map(c => `<button type="button" class="keyword-chip" data-ch="${c.num}">الفصل ${c.num} · ${items.filter(g => g.ch === c.num).length}</button>`).join("")}</div>
-    </div>
-    <div class="gl-list"></div>
-    <p class="gl-empty" hidden>ما لقينا هالمصطلح. جرّب كلمة تانية.</p>`;
-  const list = root.querySelector(".gl-list");
-  const norm = s => String(s).toLowerCase().replace(/[ً-ْ]/g, "").replace(/[أإآ]/g, "ا").replace(/ة/g, "ه").replace(/ى/g, "ي");
-  let ch = "all", q = "";
+  const items = typeof GLOSSARY !== "undefined" ? GLOSSARY : [];
+  const norm = s => String(s || "").toLowerCase().replace(/[\u064B-\u0652]/g, "").replace(/[أإآ]/g, "ا").replace(/ة/g, "ه").replace(/ى/g, "ي");
+  root.innerHTML = `<input class="gl-search" type="search" placeholder="🔎 دوّر على مصطلح…" aria-label="بحث بالقاموس"><div class="gl-list" style="margin-top:16px"></div>`;
+  const inp = root.querySelector("input"), list = root.querySelector(".gl-list");
   const draw = () => {
-    const sel = items.filter(g => (ch === "all" || String(g.ch) === ch) && (!q || norm([g.en, g.ar, g.def, g.defAr || ""].concat(g.aka || []).join(" ")).includes(norm(q))));
-    sel.sort((a, b) => a.ch - b.ch || a.en.localeCompare(b.en));
-    list.innerHTML = sel.map(g => `
-      <div class="gl-card" id="${g.id}">
-        <div class="gl-top"><span class="gl-en" dir="ltr" lang="en">${g.en}</span><span class="gl-ch">الفصل ${g.ch}</span></div>
-        <div class="gl-ar">${g.ar}</div>
-        <div class="gl-def" dir="ltr" lang="en">${g.def}</div>
-        ${g.defAr ? `<div class="gl-defar">${g.defAr}</div>` : ""}
-        ${g.ref ? `<a class="gl-ref" href="${(window.SITE_PREFIX || "") + g.ref}">↩ شوفو بالدرس</a>` : ""}
-      </div>`).join("");
-    root.querySelector(".gl-empty").hidden = sel.length > 0;
-    list.querySelectorAll(".gl-card").forEach(c => { const g = items.find(x => x.id === c.id); if(g) c.querySelector(".gl-en").appendChild(bmkSpeakBtn(g.en)); });
+    const q = norm(inp.value.trim());
+    list.innerHTML = items.filter(g => !q || norm([g.en, g.ar, g.defAr].join(" ")).includes(q)).map(g => `
+      <div class="block" id="${g.id}"><b>${g.en}</b><p>${g.defAr}</p>
+        <a href="${(window.SITE_PREFIX || "") + g.ref}">↩ الفصل ${g.ch}: شوفو بالدرس</a></div>`).join("") || "<p>ما لقينا هالمصطلح. جرّب كلمة تانية.</p>";
   };
-  root.querySelector(".gl-search").addEventListener("input", e => { q = e.target.value.trim(); draw(); });
-  root.querySelectorAll(".gl-chips button").forEach(b => b.addEventListener("click", () => {
-    root.querySelectorAll(".gl-chips button").forEach(x => x.classList.remove("on"));
-    b.classList.add("on"); ch = b.dataset.ch; draw();
-  }));
+  inp.addEventListener("input", draw);
   draw();
-  if(location.hash){
-    const t = document.getElementById(location.hash.slice(1));
-    if(t){ t.classList.add("gl-hit"); setTimeout(() => t.scrollIntoView({block:"center"}), 60); }
-  }
+  const hit = location.hash && document.getElementById(location.hash.slice(1));
+  if(hit) setTimeout(() => hit.scrollIntoView({block: "center"}), 60);
 }
 
 /* ============================================================

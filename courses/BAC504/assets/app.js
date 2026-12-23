@@ -657,18 +657,25 @@ function renderFinalResult(container, r){
     : tier === "mid"
       ? "لا بأس، بس في مجال حقيقي للتحسين قبل الامتحان الفعلي"
       : "في فجوات واضحة — يستاهل ترجع عالفصول قبل الامتحان الحقيقي";
+  const marksLine = r.totalMarks ? `علامتك <b>${r.marks}</b> من <b>${r.totalMarks}</b> — ` : "";
+  const timeLine = r.timeText ? ` الوقت المستهلك: <b dir="ltr">${r.timeText}</b>.` : "";
+  const root = window.SITE_PREFIX || "";
 
   const card = document.createElement("div");
   card.className = "result-card";
   card.innerHTML = `
     <div class="result-stamp ${stampClass}">${r.scorePercent}%</div>
     <h2>${headline}</h2>
-    <p>جاوبت صح على ${r.correctCount} من ${r.total} سؤال. هاد فحص نهائي بلا إعادة محاولة — النتيجة انحفظت عندك محلياً كمرجع.</p>
+    <p>${marksLine}جاوبت صح على ${r.correctCount} من ${r.total} سؤال.${timeLine}</p>
+    <p style="font-size:.9rem;">إذا عدت الفحص بيطلعلك أسئلة جديدة كلياً ما شفتها قبل، وهيك بترجع تدرس وما بتحفظ الأسئلة.</p>
     <div class="cta-row" style="justify-content:center; display:flex; gap:14px; flex-wrap:wrap;">
-      <a class="btn btn-ghost" href="index.html">رجوع لخارطة المقرر</a>
+      <button class="btn btn-primary" id="qz-retake-new">🔄 أعد الفحص بأسئلة جديدة</button>
+      <a class="btn btn-ghost" href="${root}index.html">رجوع لخارطة المقرر</a>
     </div>
   `;
   container.appendChild(card);
+  const rb = card.querySelector("#qz-retake-new");
+  if(rb && r.retakeFn) rb.addEventListener("click", r.retakeFn);
   if(tier === "pass") launchConfetti();
 }
 

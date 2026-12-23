@@ -488,3 +488,27 @@ function renderInvestLab(id){sliderLab(id,'🧪 مختبر حميد: القيم�
 function renderRevenueLab(id){sliderLab(id,'🧪 مختبر حميد: نسبة الإنجاز','عقد خدمة قيمته 4,800,000 ل.س. حرّك نسبة الإنجاز وشوف الإيراد المعترف به:','الإنجاز %',0,100,10,40,function(p,v,o){v.textContent=p+'%';o.innerHTML='الإيراد المعترف به حتى الآن: <bdi dir="ltr">'+fmt(4800000*p/100)+'</bdi> ل.س · الباقي التزام أداء: <bdi dir="ltr">'+fmt(4800000*(100-p)/100)+'</bdi> ل.س<br>الإيراد بيتبع الأداء مو القبض. 🎯';});}
 function renderEquityLab(id){sliderLab(id,'🧪 مختبر حميد: توزيع الأرباح','صافي دخل حميد 3,800,000، والممتازة 5,000,000 ب8%. حرّك نسبة التوزيع من الصافي:','نسبة التوزيع %',0,80,10,50,function(p,v,o){v.textContent=p+'%';var tot=3800000*p/100,pref=400000;o.innerHTML='الموزع الكلي <bdi dir="ltr">'+fmt(tot)+'</bdi> · للممتازة أولاً <bdi dir="ltr">'+fmt(pref)+'</bdi> · للعادية <bdi dir="ltr">'+fmt(Math.max(tot-pref,0))+'</bdi> ل.س<br>الممتازة بتاخد حقها قبل العادية. 🎯';});}
 function renderEpsLab(id){sliderLab(id,'🧪 مختبر حميد: ربحية السهم الأساسية','صافي الدخل 3,800,000 وحصة الممتازة 400,000. حرّك المتوسط المرجح للأسهم العادية:','الأسهم',40000,60000,5000,50000,function(s,v,o){v.textContent=fmt(s);o.innerHTML='البسط: <bdi dir="ltr">3,800,000 − 400,000 = 3,400,000</bdi><br>ربحية السهم: <bdi dir="ltr">'+(3400000/s).toFixed(2)+'</bdi> ل.س للسهم<br>أسهم أكثر بنفس الربح يعني حصة أصغر لكل سهم. 🎯';});}
+
+/* ---------- قاموس المادة وورقة ليلة الامتحان ---------- */
+function renderGlossary(containerId){
+  const root = document.getElementById(containerId);
+  if(!root) return;
+  const items = typeof GLOSSARY !== "undefined" ? GLOSSARY : [];
+  const norm = s => String(s || "").toLowerCase().replace(/[\u064B-\u0652]/g, "").replace(/[أإآ]/g, "ا").replace(/ة/g, "ه").replace(/ى/g, "ي");
+  root.innerHTML = `<input class="gl-search" type="search" placeholder="🔎 دوّر على مصطلح…" aria-label="بحث بالقاموس"><div class="gl-list" style="margin-top:16px"></div>`;
+  const inp = root.querySelector("input"), list = root.querySelector(".gl-list");
+  const draw = () => {
+    const q = norm(inp.value.trim());
+    list.innerHTML = items.filter(g => !q || norm([g.en, g.ar, g.defAr].join(" ")).includes(q)).map(g => `
+      <div class="block" id="${g.id}"><b>${g.en}</b><p>${g.defAr}</p>
+        <a href="${(window.SITE_PREFIX || "") + g.ref}">↩ الفصل ${g.ch}: شوفو بالدرس</a></div>`).join("") || "<p>ما لقينا هالمصطلح. جرّب كلمة تانية.</p>";
+  };
+  inp.addEventListener("input", draw);
+  draw();
+  const hit = location.hash && document.getElementById(location.hash.slice(1));
+  if(hit) setTimeout(() => hit.scrollIntoView({block: "center"}), 60);
+}
+function renderCheatSheet(id, sheets){
+  const root=document.getElementById(id); if(!root) return;
+  root.innerHTML=sheets.map(sh=>`<div class="block"><h2><span class="idx">${sh.ch}</span> ${sh.title}</h2><ul>${sh.rows.map(r=>`<li>${r.a}</li>`).join('')}</ul></div>`).join('');
+}

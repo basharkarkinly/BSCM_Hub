@@ -212,7 +212,7 @@ const CH10_GAMES = {
   "items": [
    {
     "s": "E-mail works well for acquiring new customers but poorly for maintaining relationships.",
-    "wrong": "acquiring / maintaining (swapped)",
+    "wrong": "acquiring new customers but poorly for maintaining relationships",
     "right": "It works well for maintaining relationships, poorly for acquiring.",
     "page": 209
    },
@@ -230,7 +230,7 @@ const CH10_GAMES = {
    },
    {
     "s": "e-CRM elements are search, revenue, loyalty and satisfaction.",
-    "wrong": "search, revenue, loyalty, satisfaction",
+    "wrong": "search, revenue, loyalty and satisfaction",
     "right": "Selection, acquisition, retention, extension.",
     "page": 216
    },

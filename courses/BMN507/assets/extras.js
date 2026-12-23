@@ -319,26 +319,30 @@ function renderWrongWord(id, cfg){
     const it = items[i];
     const words = it.s.split(/\s+/);
     box.innerHTML = `<div class="g-top"><span>جملة <b>${i + 1}</b> من ${items.length}</span><span>✅ ${score}</span></div>
-      <p class="g-hint">${cfg.hint || "اكبس عالكلمة الغلط بالجملة، أو «الجملة صح» إذا ما في غلط:"}</p>
+      <p class="g-hint">${cfg.hint || "اكبس عالغلط بالجملة (كلمة أو عبارة)، أو «الجملة صح» إذا ما في غلط:"}</p>
       <div class="g-sent" dir="ltr" lang="en"></div>
       <div class="g-row"><button type="button" class="g-ok">الجملة صح كلها ✅</button></div>
       <div class="g-fb"></div>`;
     const sent = box.querySelector(".g-sent"), fb = box.querySelector(".g-fb");
     sent.appendChild(bmkSpeakBtn(it.s));
     let done = false, tries = 0;
+    // الغلط ممكن يكون كلمة أو عبارة: أي كلمة من العبارة بتنحسب صح
+    const W = words.map(bmkNorm), P = it.wrong ? it.wrong.split(/\s+/).map(bmkNorm) : [];
+    const at = P.length ? W.findIndex((_, a) => P.every((p, j) => W[a + j] === p)) : -1;
+    const inWrong = i => at >= 0 && i >= at && i < at + P.length;
     const finish = (ok) => {
       done = true; if(ok && tries === 0) score++;
-      const right = it.wrong ? `الكلمة الغلط: <b dir="ltr">${bmkEsc(it.wrong)}</b> ← الصح <b dir="ltr">${bmkEsc(it.right)}</b>.` : "الجملة صح متل ما هي بالكتاب.";
+      const right = it.wrong ? `الغلط: <b dir="ltr">${bmkEsc(it.wrong)}</b> ← الصح <b dir="ltr">${bmkEsc(it.right)}</b>.` : "الجملة صح متل ما هي بالكتاب.";
       fb.className = "g-fb show " + (ok ? "ok" : "no");
       fb.innerHTML = `${ok ? "✔️ برافو!" : "✖️ لا."} ${right} ${it.why || ""} ${it.page ? `<span class="g-pg">📖 ص ${it.page}</span>` : ""}<br><button type="button" class="btn btn-primary g-next">التالي ⬅</button>`;
       fb.querySelector(".g-next").onclick = () => { i++; draw(); };
-      if(it.wrong) sent.querySelectorAll(".g-w").forEach(w => { if(bmkNorm(w.textContent) === bmkNorm(it.wrong)){ w.classList.add("bad"); w.insertAdjacentHTML("afterend", `<span class="g-fix">${bmkEsc(it.right)}</span>`); } });
+      if(it.wrong) sent.querySelectorAll(".g-w").forEach((w, i) => { if(inWrong(i)){ w.classList.add("bad"); if(i === at + P.length - 1) w.insertAdjacentHTML("afterend", `<span class="g-fix">${bmkEsc(it.right)}</span>`); } });
     };
-    words.forEach(w => {
+    words.forEach((w, wi) => {
       const s = document.createElement("span"); s.className = "g-w"; s.textContent = w;
       s.onclick = () => {
         if(done) return;
-        if(it.wrong && bmkNorm(w) === bmkNorm(it.wrong)) finish(true);
+        if(inWrong(wi)) finish(true);
         else { tries++; s.classList.add("miss"); setTimeout(() => s.classList.remove("miss"), 500); if(tries >= 2) finish(false); }
       };
       sent.appendChild(s); sent.appendChild(document.createTextNode(" "));

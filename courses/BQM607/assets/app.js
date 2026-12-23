@@ -100,11 +100,18 @@ function normalizeArabic(str){
 }
 
 function fillAnswerMatches(userAnswer, acceptable){
-  const u = normalizeArabic(userAnswer);
-  if(!u) return false;
+  // الجواب لازم يكون كلمة أو عبارة كاملة (مو حرف أو جزء من كلمة). بنتساهل بـ«ال» التعريف، والأرقام العربية، وكلمتين زيادة بالكتير.
+  const words = s => normalizeArabic(s).replace(/[٠-٩]/g, d => "٠١٢٣٤٥٦٧٨٩".indexOf(d))
+    .split(/[^\p{L}\p{N}.,$@]+/u).map(w => w.replace(/^[.,]+|[.,]+$/g, "").replace(/^ال(?=\S{2})/, "")).filter(Boolean);
+  const raw = normalizeArabic(userAnswer);
+  if(!raw) return false;
+  const u = words(userAnswer);
+  if(u.some(w => /^(مو|ليس|ليست|لا|not)$/.test(w))) return false;
   return acceptable.some(acc => {
-    const a = normalizeArabic(acc);
-    return u === a || u.includes(a) || a.includes(u);
+    if(raw === normalizeArabic(acc)) return true;
+    const a = words(acc);
+    if(!a.length || u.length > a.length + 2) return false;
+    return u.some((_, i) => a.every((w, j) => u[i + j] === w));
   });
 }
 

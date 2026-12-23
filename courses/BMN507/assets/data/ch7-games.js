@@ -88,7 +88,7 @@ const CH7_GAMES = {
     "s": "Availability of an e-payment system at the online point of sale for large sums or micropayments.",
     "keys": [
      "online point of sale",
-     "various payment sizes"
+     "large sums or micropayments"
     ],
     "options": [
      "Applicability",

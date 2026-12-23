@@ -120,7 +120,7 @@ const CH11_GAMES = {
     "s": "Immediate need at the lowest possible price.",
     "keys": [
      "immediate",
-     "lowest price"
+     "lowest possible price"
     ],
     "options": [
      "Sell-side",
@@ -228,7 +228,7 @@ const CH11_GAMES = {
    },
    {
     "s": "EDI is seller-owned and seller-biased.",
-    "wrong": "seller-owned / seller-biased",
+    "wrong": "seller-owned and seller-biased",
     "right": "EDI is buyer-owned and buyer-biased.",
     "page": 237
    },

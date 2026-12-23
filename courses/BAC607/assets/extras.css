@@ -486,3 +486,8 @@ span.ltr{ direction:ltr; unicode-bidi:isolate; display:inline-block; }
 .g-hint{ color:var(--muted); font-size:.9rem; margin:0 0 10px; }
 .game-card{ background:#fff; border:1px solid var(--border); border-radius:16px; padding:14px 16px; margin:12px 0; line-height:1.9; }
 .game-card p{ margin:0 0 6px; } .game-card p:last-child{ margin-bottom:0; }
+
+/* تعليم المحذوف بالمطلوب والمحذوف */
+.tag-note.removed-2026{display:inline-block;vertical-align:middle;margin-inline-start:6px;white-space:normal;word-break:keep-all}
+.block.removed-section{opacity:.82;border:2px dashed #94A3B8}
+.chapter-card .meta{flex-wrap:wrap;gap:6px}

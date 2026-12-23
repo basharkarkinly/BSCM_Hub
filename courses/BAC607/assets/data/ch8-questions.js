@@ -1,6 +1,7 @@
 /* بنك أسئلة الفصل 8 */
 const CH8_POOL = [
  {
+  "removed": true,
   "origin": "bank",
   "type": "tf",
   "question": "تسعى الربحية المالية إلى تحقيق أهداف المجتمع ككل.",
@@ -18,6 +19,7 @@ const CH8_POOL = [
   "book": 1
  },
  {
+  "removed": true,
   "origin": "bank",
   "type": "tf",
   "question": "تسعى الربحية الاجتماعية إلى تحقيق أهداف المجتمع.",
@@ -35,6 +37,7 @@ const CH8_POOL = [
   "book": 2
  },
  {
+  "removed": true,
   "origin": "bank",
   "type": "tf",
   "question": "تستخدم الربحية المالية أسعار الظل في قياس عناصرها.",
@@ -52,6 +55,7 @@ const CH8_POOL = [
   "book": 3
  },
  {
+  "removed": true,
   "origin": "bank",
   "type": "tf",
   "question": "تشمل الربحية الاجتماعية العناصر النقدية وغير النقدية المباشرة وغير المباشرة والخارجية.",
@@ -69,6 +73,7 @@ const CH8_POOL = [
   "book": 4
  },
  {
+  "removed": true,
   "origin": "bank",
   "type": "tf",
   "question": "معدل الخصم في الجدوى الاجتماعية هو تكلفة تمويل المشروع.",
@@ -86,6 +91,7 @@ const CH8_POOL = [
   "book": 5
  },
  {
+  "removed": true,
   "origin": "bank",
   "type": "tf",
   "question": "المدخلات المحلية القابلة للتصدير تسعّر بمنهج يونيدو بالأكبر بين سعرها الفعلي المحلي وسعر FOB.",
@@ -103,6 +109,7 @@ const CH8_POOL = [
   "book": 6
  },
  {
+  "removed": true,
   "origin": "bank",
   "type": "tf",
   "question": "المدخلات المحلية القابلة للاستيراد تسعّر بالأقل بين سعرها الفعلي وسعر CIF.",
@@ -120,6 +127,7 @@ const CH8_POOL = [
   "book": 7
  },
  {
+  "removed": true,
   "origin": "bank",
   "type": "tf",
   "question": "معايير الربحية المالية تقوم على أكبر منفعة للمستثمر.",
@@ -137,6 +145,7 @@ const CH8_POOL = [
   "book": 8
  },
  {
+  "removed": true,
   "origin": "bank",
   "type": "mcq",
   "question": "من أهمية دراسة الجدوى الاجتماعية:",
@@ -156,6 +165,7 @@ const CH8_POOL = [
   "book": 1
  },
  {
+  "removed": true,
   "origin": "bank",
   "type": "mcq",
   "question": "تحديد المنافع والتكاليف الاجتماعية يقع في المرحلة:",
@@ -175,6 +185,7 @@ const CH8_POOL = [
   "book": 2
  },
  {
+  "removed": true,
   "origin": "bank",
   "type": "mcq",
   "question": "مساهمة المشروع في الدخل القومي تقاس بمعيار:",
@@ -194,6 +205,7 @@ const CH8_POOL = [
   "book": 3
  },
  {
+  "removed": true,
   "origin": "bank",
   "type": "mcq",
   "question": "الكفاءة المطلقة للقيمة المضافة وظيفتها:",
@@ -213,6 +225,7 @@ const CH8_POOL = [
   "book": 4
  },
  {
+  "removed": true,
   "origin": "bank",
   "type": "mcq",
   "question": "توزيع القيمة المضافة الصافية بين فئات الدخل المنخفضة والمرتفعة يسمى توزيعاً:",
@@ -232,6 +245,7 @@ const CH8_POOL = [
   "book": 5
  },
  {
+  "removed": true,
   "origin": "gen",
   "type": "mcq",
   "question": "مشروع إنتاجو السوقي 900 ومستلزماتو 450 واهتلاكو 300. قيمتو المضافة الصافية السنوية:",
@@ -251,6 +265,7 @@ const CH8_POOL = [
   }
  },
  {
+  "removed": true,
   "origin": "gen",
   "type": "mcq",
   "question": "مشروع حالية قيمتو المضافة الصافية المحلية 703.44 وحالية أجورو 316.548. فائضو الاجتماعي:",
@@ -269,6 +284,7 @@ const CH8_POOL = [
   }
  },
  {
+  "removed": true,
   "origin": "gen",
   "type": "tf",
   "question": "إذا كانت حالية القيمة المضافة الصافية المحلية أصغر من حالية الأجور فالفائض الاجتماعي موجب والمشروع مجتاز.",
@@ -285,6 +301,7 @@ const CH8_POOL = [
   }
  },
  {
+  "removed": true,
   "origin": "gen",
   "type": "mcq",
   "question": "عند ندرة رأس المال، مؤشر الكفاءة النسبية الأهم هو:",
@@ -303,6 +320,7 @@ const CH8_POOL = [
   }
  },
  {
+  "removed": true,
   "origin": "gen",
   "type": "mcq",
   "question": "بمثال توظيف الكتاب عمالة كلية 585 واستثمارات 1,460,000. وظائف كل 100,000 استثمار:",
@@ -322,6 +340,7 @@ const CH8_POOL = [
   }
  },
  {
+  "removed": true,
   "origin": "gen",
   "type": "mcq",
   "question": "أثر التوظيف المباشر بمثال الكتاب عمالة مباشرة 450 واستثمارات مباشرة 1,200,000 لكل 100,000:",
@@ -340,6 +359,7 @@ const CH8_POOL = [
   }
  },
  {
+  "removed": true,
   "origin": "gen",
   "type": "mcq",
   "question": "أثر نقد أجنبي صافي نسبتو 1.17 يعني:",
@@ -358,6 +378,7 @@ const CH8_POOL = [
   }
  },
  {
+  "removed": true,
   "origin": "gen",
   "type": "mcq",
   "question": "بتصحيح خطأ مثال النقد الأجنبي بالكتاب، خارجة استثمارية مباشرة 25,000 بدل 50,000، تصبح النسبة تقريباً:",
@@ -377,6 +398,7 @@ const CH8_POOL = [
   }
  },
  {
+  "removed": true,
   "origin": "gen",
   "type": "mcq",
   "question": "مشروعات كثافة رأسمالية بالنسبة للناتج: أ 5 وب 5.3 وج 5.7. الأفضل بهذا المعيار:",
@@ -395,6 +417,7 @@ const CH8_POOL = [
   }
  },
  {
+  "removed": true,
   "origin": "gen",
   "type": "mcq",
   "question": "مشروعات رأس مالها 100 و160 و200 مليون وعمالها 5,000 و10,000 و25,000. الأفضل كثافة بالنسبة للعمل:",
@@ -413,6 +436,7 @@ const CH8_POOL = [
   }
  },
  {
+  "removed": true,
   "origin": "gen",
   "type": "tf",
   "question": "الإعانة الحكومية لإنتاج المشروع تخصم من تكلفته الاجتماعية لأنها تخفف عبء المستثمر.",
@@ -429,6 +453,7 @@ const CH8_POOL = [
   }
  },
  {
+  "removed": true,
   "origin": "gen",
   "type": "tf",
   "question": "الفوائد المدفوعة للعالم الخارجي تكلفة اجتماعية حقيقية بخلاف المدفوعة لمصارف محلية.",
@@ -445,6 +470,7 @@ const CH8_POOL = [
   }
  },
  {
+  "removed": true,
   "origin": "gen",
   "type": "mcq",
   "question": "وصول «أمورك بخير» إلى 1,200 مشترك من 6,000 طالب يمثل نسبة وصول:",
@@ -463,6 +489,7 @@ const CH8_POOL = [
   }
  },
  {
+  "removed": true,
   "origin": "gen",
   "type": "mcq",
   "question": "منفعة وعي ثقافي وتلوث بيئة يصنفان اجتماعياً:",
@@ -481,6 +508,7 @@ const CH8_POOL = [
   }
  },
  {
+  "removed": true,
   "origin": "gen",
   "type": "mcq",
   "question": "عند بطالة مرتفعة وفائض عمالة، المعيار الاجتماعي الأبرز للترجيح:",
@@ -499,6 +527,7 @@ const CH8_POOL = [
   }
  },
  {
+  "removed": true,
   "origin": "gen",
   "type": "tf",
   "question": "يفضل بالحكم الاجتماعي استخدام أكثر من معيار بحسب ظروف الدولة وندرة مواردها.",
@@ -515,6 +544,7 @@ const CH8_POOL = [
   }
  },
  {
+  "removed": true,
   "origin": "gen",
   "type": "mcq",
   "question": "قيمة مضافة صافية تساوي الأجور والمرتبات مضافاً إليها:",

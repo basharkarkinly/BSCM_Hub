@@ -303,6 +303,7 @@ const CH3_POOL = [
   }
  },
  {
+  "removed": true,
   "origin": "bank",
   "type": "mcq",
   "question": "في خط اتجاه عام Y=a+bt، إذا كان متوسط الطلب Ȳ=120 ومتوسط الزمن t̄=6 والميل b=8، فالثابت a يساوي:",
@@ -468,6 +469,7 @@ const CH3_POOL = [
   }
  },
  {
+  "removed": true,
   "origin": "gen",
   "type": "mcq",
   "question": "أخطاء تنبؤ مطلقة لثلاث فترات: 10 و20 و30 وحدة. متوسط الانحراف الكلي MAD:",

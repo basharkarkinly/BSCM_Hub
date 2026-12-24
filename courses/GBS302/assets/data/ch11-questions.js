@@ -607,8 +607,8 @@ const CH11_POOL = [
   "explanation": "صح: Wrap Text.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-11-lesson.html#cellfmt", "page": 248,
-   "label": "تنسيق الخلايا"
+   "url": "chapters/chapter-11-lesson.html#sheetfmt", "page": 248,
+   "label": "تنسيق ورقة العمل"
   }
  },
  {book:4, "origin": "bank",

@@ -2252,8 +2252,8 @@ const FINAL_POOL = [
   "answer": false,
   "explanation": "<b>❌ خطأ.</b> ممكن حلول مثلى متعددة، وممكن لا منطقة مقبولة أو حل غير محدود.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#tableau",
-   "label": "اختبار الأمثلية",
+   "url": "chapters/chapter-3-lesson.html#principles",
+   "label": "فكرة Simplex والحلول المتعددة",
    "page": 126
   },
   "group": "theory",

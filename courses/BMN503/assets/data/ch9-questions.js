@@ -285,8 +285,8 @@ const CH9_POOL = [
   "explanation": "صحيح.",
   "answer": true,
   "ref": {
-   "url": "chapters/chapter-9-lesson.html#design-dims", "page": 167,
-   "label": "تصميم الهيكل"
+   "url": "chapters/chapter-9-lesson.html#design-models", "page": 167,
+   "label": "النماذج المفسرة لتصميم الهيكل"
   },
   "book": 2
  },

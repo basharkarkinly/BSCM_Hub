@@ -880,8 +880,8 @@ const CH3_POOL = [
   "answerIndex": 0,
   "explanation": "10,000 + 400 + 200 = <b>10,600</b>.",
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#adjusted-tb", "page": 211,
-   "label": "ميزان المراجعة المعدّل والقوائم"
+   "url": "chapters/chapter-3-lesson.html#adj-calc", "page": 211,
+   "label": "حسابات التسويات بالامتحان"
   }
  },
  {

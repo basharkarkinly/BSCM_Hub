@@ -513,6 +513,10 @@
     return { ok: true, unread: 0, groups: [], star_events: [], stars: n.stars, level: n.level, announcements: (n.announcements || []).map(function (a) { return Object.assign({}, a, { is_new: false }); }) };
   }
 
+  /* جاي من رابط إعلان البحث (?search=1): بينلقط وقت تحميل الملف، لأنو الصفحة
+     الرئيسية بتنضّف الرابط فوراً بعدها. هيك ما بيطلعلو بوب أب الإعلان. */
+  var FROM_SEARCH_LINK = /[?&]search=1(?:&|$)/.test(location.search);
+
   /* نافذة إعلان مرة وحدة لكل طالب: أحدث إعلان (آخر 7 أيام) بيطلع مرة،
      والإغلاق بأي طريقة (X / بعدين / زر الرابط / برا البطاقة) بيعلّمو «انشاف» */
   function maybeAnnPopup(n) {
@@ -526,6 +530,7 @@
       var at = Date.parse(a.created_at || "");
       if (!at || Date.now() - at > 7 * 24 * 3600 * 1000) return;   // إعلان قديم ما بيطلع
       var key = "sc_ann_popup_" + (a.id || a.ann_id || (a.title + "|" + a.created_at));
+      if (FROM_SEARCH_LINK) { try { localStorage.setItem(key, "1"); } catch (e) {} return; }   // جاي يجرّب البحث دغري
       if (localStorage.getItem(key)) return;
       var urlM = String(a.body || "").match(/https?:\/\/[^\s]+/);
       var bodyTxt = String(a.body || "").replace(/https?:\/\/[^\s]+/g, "").replace(/\s+/g, " ").trim();
@@ -547,10 +552,13 @@
       p.textContent = bodyTxt;
       p.style.cssText = "margin:0;color:#334155;line-height:1.9";
       card.appendChild(x); card.appendChild(h); if (bodyTxt) card.appendChild(p);
-      if (urlM) {
+      var btnUrl = String(a.button_url || (urlM && urlM[0]) || "");
+      if (btnUrl) {
         var go = document.createElement("a");
-        go.href = urlM[0]; go.target = "_blank"; go.rel = "noopener";
-        go.textContent = "🗳️ شارك بالتصويت";
+        go.href = btnUrl; go.target = "_blank"; go.rel = "noopener";
+        // نص الزر من الإعلان نفسه، وبلا نص: حسب الرابط، ومو ثابت على التصويت
+        go.textContent = String(a.button_text || "") ||
+          (/[?&]search=1(?:&|$)/.test(btnUrl) ? "🔍 جرّب البحث" : "افتح الرابط");
         go.style.cssText = "display:block;margin-top:18px;background:#0284c7;color:#fff;text-decoration:none;font-weight:800;border-radius:14px;padding:15px;font-size:1.05rem;min-height:48px;box-sizing:border-box";
         go.addEventListener("click", close);
         card.appendChild(go);

@@ -283,7 +283,7 @@ const CH4_POOL = [
   "answerIndex": 3,
   "explanation": "❌ نقبل العدم لأن F أكبر من 1: غلط: F>1 وsig صغيرة فمنرفض مو منقبل ❌ القرار من Mean Square وحده: غلط: القرار من sig مقابل α ❌ لا يمكننا رفض العدم: غلط: sig=0.010 أصغر من 0.05 ✅ نرفض العدم: فروق معنوية بين متوسطات المصانع: صح: sig<0.05 نرفض العدم، فرق بين مصنعين على الأقل",
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#scheffe",
+   "url": "chapters/chapter-4-lesson.html#f-test",
    "page": 115,
    "label": "ارجع للفقرة"
   }

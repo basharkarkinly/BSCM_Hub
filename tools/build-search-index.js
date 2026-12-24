@@ -171,8 +171,23 @@ codes.forEach((code, ci) => {
         try { q = JSON.parse('"' + m[1] + '"'); } catch (e) { continue; }
         q = stripTags(q);
         if (q.length < 8) continue;
-        const tail = src.slice(m.index, m.index + 2500);
-        const ref = (/"url"\s*:\s*"([^"]+)"/.exec(tail) || [])[1];
+        /* رابط الفقرة من ref تبع نفس السؤال، وترتيب الحقول بيختلف:
+           في بنوك حقل question آخر حقل، فالـref بيكون قبله. مناخد أقرب
+           url قبل السؤال إذا ما في حدّ كائن بيناتن (}, {)، وإلا أول url
+           بعده قبل حدّ الكائن الجاي — حتى ما ناخد فقرة السؤال الجار. */
+        const BOUND = /\}\s*,\s*(?:\/\*[\s\S]*?\*\/\s*)?\{/;
+        let ref = "";
+        const pre = src.slice(Math.max(0, m.index - 2500), m.index);
+        const preUrls = [...pre.matchAll(/"url"\s*:\s*"([^"]+)"/g)];
+        if (preUrls.length) {
+          const last = preUrls[preUrls.length - 1];
+          if (!BOUND.test(pre.slice(last.index + last[0].length))) ref = last[1];
+        }
+        if (!ref) {
+          const tail = src.slice(m.index, m.index + 2500);
+          const tm = /"url"\s*:\s*"([^"]+)"/.exec(tail);
+          if (tm && !BOUND.test(tail.slice(0, tm.index))) ref = tm[1];
+        }
         const url = ref || `chapters/chapter-${chFile || 1}-practice.html`;
         const ch = chapterOf(url) || (chFile ? +chFile : 0);
         entries.push(["q", ci, q, url, "", ch > 1 ? 1 : 0]);

@@ -89,9 +89,10 @@ function tgBody_(o) {
   return body;
 }
 
-function tgText_(o) {
+function tgText_(o, isVideo) {
   const body = tgBody_(o);
-  return '📣 <b>' + tgEscape_(String(o.title).trim()) + '</b>' +
+  // تعليق الفيديو بيبلش بالعنوان متل ما هو، بلا 📣 زيادة
+  return (isVideo ? '' : '📣 ') + '<b>' + tgEscape_(String(o.title).trim()) + '</b>' +
     (body ? '\n\n' + tgEscape_(body) : '');
 }
 
@@ -127,7 +128,7 @@ function tgSend_(o) {
     throw new Error('رابط فيديو تيليغرام لازم يبلش بـ https://');
   }
   // تعليق الفيديو بتيليغرام حدو 1024 حرف، منقصّ بأمان إذا طال
-  let caption = tgText_(o);
+  let caption = tgText_(o, true);
   if (caption.length > 1024) caption = caption.slice(0, 1021) + '…';
   return tgCall_('sendVideo', {
     chat_id: TG_CHAT_ID_,

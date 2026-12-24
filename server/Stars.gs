@@ -451,6 +451,9 @@ function bannedList_() {
 /**
  * هل النص فيه كلمة ممنوعة؟ كلمة مفردة: بتنطابق مع أي كلمة بالنص (حتى مع "ال" أو "و" أو "ب" بأولها).
  * عبارة (فيها مسافة): بتنطابق إذا موجودة بالنص.
+ * علامات الروابط (http / https / www) ما بتنحسب ممنوعة حتى لو موجودة بتبويب banned_words،
+ * لأنها مو محتوى: هي بداية أي رابط، ومنعها كان يرفض أي رد فيه رابط (حتى روابط المنصة نفسها).
+ * عبارات متل "wa me" و"t me" و"bit ly" بتضل ممنوعة متل ما هي بالتبويب.
  */
 function hasBanned_(text) {
   const list = bannedList_();
@@ -466,6 +469,7 @@ function hasBanned_(text) {
   });
   for (let i = 0; i < list.length; i++) {
     const w = list[i];
+    if (w === 'http' || w === 'https' || w === 'www') continue;   // علامة رابط، مو كلمة ممنوعة
     if (w.indexOf(' ') >= 0) { if (padded.indexOf(' ' + w + ' ') >= 0) return true; }
     else if (tokens[w]) return true;
   }

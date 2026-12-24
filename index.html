@@ -105,6 +105,18 @@
 <script src="assets/config.js?v=20261215a"></script>
 <script src="assets/auth.js?v=20261209b"></script>
 <script src="assets/shell.js?v=20261220search"></script>
+<script>
+  // رابط الإعلان ?search=1: بيفتح نافذة البحث دغري، وبينضّف الرابط
+  if (/[?&]search=1(?:&|$)/.test(location.search)) {
+    try { history.replaceState(null, "", location.pathname + location.search.replace(/([?&])search=1&?/, "$1").replace(/[?&]$/, "") + location.hash); } catch (e) {}
+    var scSearchTries = 0;
+    var scSearchTimer = setInterval(function () {
+      var b = document.getElementById("scs-search");
+      if (b) { clearInterval(scSearchTimer); b.click(); }
+      else if (++scSearchTries > 50) clearInterval(scSearchTimer);
+    }, 100);
+  }
+</script>
 <script src="assets/community.js?v=20261211a" defer></script>
 <script src="assets/slogan.js?v=20261201b" defer></script>
 <script>

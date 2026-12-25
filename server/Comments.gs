@@ -13,7 +13,8 @@
  *   comments         : comment_id, course_id, chapter_id, user_id, name, text, parent_id, created_at, status, accepted_id
  *   comments_archive : نفس الأعمدة (النقاشات القديمة، بينقلها التنظيف الليلي)
  *   votes            : comment_id, user_id, created_at
- *   announcements    : ann_id, title, body, created_at, status (+ telegram_button_text/url لزر البوب أب)
+ *   announcements    : ann_id, title, body, created_at, status (+ telegram_button_text/url لزر البوب أب،
+ *                      و no_popup=TRUE لإعلان بلا بوب أب: بيضل بقائمة الإشعارات وبيروح عالتلغرام، بس ما بيطلع نافذة ولا بيزيح إعلان البوب أب يلي قبلو)
  *   ticker           : tick_id, text, created_at, expires_at, status   (شريط الأخبار)
  *   users            : + notif_seen_at, places, stars, stars_recent, stars_day
  *
@@ -622,7 +623,7 @@ function getNotifications_(req) {
     .filter(function (o) { return String(o.status) === 'active' && o.title; })
     .map(function (o) {
       const d = toDate_(o.created_at);
-      return { id: String(o.ann_id), title: String(o.title), body: String(o.body || ''), button_text: String(o.telegram_button_text || ''), button_url: String(o.telegram_button_url || ''), created_at: d ? d.toISOString() : '', is_new: !!(d && d > baseA) };
+      return { id: String(o.ann_id), title: String(o.title), body: String(o.body || ''), button_text: String(o.telegram_button_text || ''), button_url: String(o.telegram_button_url || ''), no_popup: isTrue_(o.no_popup), created_at: d ? d.toISOString() : '', is_new: !!(d && d > baseA) };
     })
     .sort(function (x, y) { return x.created_at < y.created_at ? 1 : x.created_at > y.created_at ? -1 : 0; })
     .slice(0, 10);

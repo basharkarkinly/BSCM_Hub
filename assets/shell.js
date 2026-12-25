@@ -523,9 +523,9 @@
     try {
       if (!n || !n.announcements || !n.announcements.length) return;
       if (/exam|practice|drills|final|login/i.test(location.pathname)) return;   // مو بنص امتحان أو تدريب
-      var a = n.announcements.slice().sort(function (x, y) {
+      var a = n.announcements.filter(function (x) { return !x.no_popup; }).slice().sort(function (x, y) {
         return String(x.created_at || "") < String(y.created_at || "") ? 1 : -1;
-      })[0];
+      })[0];   // إعلان no_popup ما بيطلع نافذة وما بيزيح إعلان البوب أب الأقدم منو
       if (!a || !a.title) return;
       var at = Date.parse(a.created_at || "");
       if (!at || Date.now() - at > 7 * 24 * 3600 * 1000) return;   // إعلان قديم ما بيطلع
@@ -595,8 +595,19 @@
     // كل الإشعارات بقائمة وحدة: الجديدة (اللي ما انقرت) فوق، وجوّا كل قسم الأحدث أول
     var items = [];
     n.announcements.forEach(function (a) {
-      items.push({ at: a.created_at, isNew: !!a.is_new, html: '<div class="scs-item' + (a.is_new ? " new" : "") + '"><div class="scs-t">📣 ' + esc(a.title) + '</div>' +
-        (a.body ? '<div class="scs-d">' + esc(a.body) + '</div>' : "") + '<div class="scs-m">' + esc(ago(a.created_at)) + '</div></div>' });
+      // رابط الإعلان متل زر البوب أب: button_url أولاً، وإلا أول رابط بالbody.
+      // بس http/https، وكل النص بيضل مهرباً (esc) حتى ما ينكسر الأمان.
+      var urlM = String(a.body || "").match(/https?:\/\/[^\s]+/);
+      var link = String(a.button_url || (urlM && urlM[0]) || "");
+      if (!/^https?:\/\//i.test(link)) link = "";
+      var bodyTxt = link ? String(a.body || "").replace(/https?:\/\/[^\s]+/g, "").replace(/\s+/g, " ").trim() : String(a.body || "");
+      var inner = '<div class="scs-t">📣 ' + esc(a.title) + '</div>' +
+        (bodyTxt ? '<div class="scs-d">' + esc(bodyTxt) + '</div>' : "") +
+        (link ? '<div class="scs-d" style="color:#0284c7;font-weight:800">' + esc(String(a.button_text || "") || (/[?&]search=1(?:&|$)/.test(link) ? "🔍 جرّب البحث" : "افتح الرابط")) + ' ←</div>' : "") +
+        '<div class="scs-m">' + esc(ago(a.created_at)) + '</div>';
+      items.push({ at: a.created_at, isNew: !!a.is_new, html: link
+        ? '<a class="scs-item' + (a.is_new ? " new" : "") + '" href="' + esc(link) + '" target="_blank" rel="noopener">' + inner + '</a>'
+        : '<div class="scs-item' + (a.is_new ? " new" : "") + '">' + inner + '</div>' });
     });
     (n.star_events || []).forEach(function (x) {
       var up = x.delta > 0;

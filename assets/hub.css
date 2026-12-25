@@ -507,6 +507,10 @@ a.course-card:hover{ transform:translateY(-3px); box-shadow:var(--shadow); borde
 .rv-tags span{ font-size:.72rem; font-weight:700; color:var(--teal-dark); background:#EFFBF8; border:1px solid #BFEDE6; border-radius:999px; padding:1px 8px; }
 @media (max-width:520px){ .rv-card{ flex-basis:82%; } }
 .rv-tags span.fix{ color:#7A4B00; background:#FFF6E5; border-color:#FFD79A; }
+.rv-more{ margin:2px 0 0; }
+.rv-more a{ display:inline-flex; align-items:center; min-height:44px; font-weight:800; color:var(--teal-dark); }
+.rv-grid{ display:grid; grid-template-columns:repeat(auto-fill,minmax(min(300px,100%),1fr)); gap:12px; }
+.rv-grid .rv-card{ flex:none; }
 
 /* ---- الصفحة الرئيسية (كانون الأول 2026): الأوائل بالنجوم (يمين) · السلوغان والترحيب (بالنص) · الأوائل بالدعوات (يسار) ---- */
 .hero-4{ display:flex; flex-direction:column; gap:22px; }

@@ -20,7 +20,7 @@
 <link rel="icon" type="image/png" sizes="192x192" href="assets/img/favicon.png">
 <link rel="apple-touch-icon" href="assets/img/favicon.png">
 <link rel="stylesheet" href="assets/style.css?v=20261201b">
-<link rel="stylesheet" href="assets/hub.css?v=20261223fix2">
+<link rel="stylesheet" href="assets/hub.css?v=20261225reviews">
 <script>
   // روابط قديمة لصفحة الدخول (كانت index.html): ?next= و ?deleted=1 → login.html
   // (رابط الدعوة ?ref= بيضل هون: الزائر بيجرّب المواد أول، والكود بينحفظ للتسجيل)
@@ -53,7 +53,7 @@
     <p class="lead"> رح بتلاقي مجموعة من المقررات حاولنا انو نلخصها ونبسطها (ومنأكد انو للمراجعة والمساعدة وما في غنى عن المقرر الاساسي)، اشتغلناها لتكون بشكل تفاعلي: افهم الدرس، تدرّب بدون ضغط، وامتحن حالك فصل فصل.</p>
     <p class="free-badge">🎓 كل المقررات <b>مجانية</b>، والتسجيل <b>مجاني</b></p>
     </div>
-      <div id="cm-members" class="cm-hero cm-mid members-only" hidden></div>
+      <div id="cm-members" class="cm-hero cm-mid" hidden></div>
     </div>
     <section id="cm-inv" class="cm-side cm-hero members-only" hidden aria-label="الأوائل بالدعوات"></section>
   </div>
@@ -79,6 +79,7 @@
       <button type="button" role="tab" class="rv-tab" data-k="v" aria-selected="false">👀 الزوار <span></span></button>
     </div>
     <div id="reviews-row" class="rv-row" role="tabpanel"></div>
+    <p class="rv-more"><a href="reviews.html">لقراءة المزيد ← تعليقات المشتركين والزوار</a></p>
   </section>
 
   <h2 class="section-title">المقررات</h2>
@@ -104,7 +105,7 @@
 
 <script src="assets/config.js?v=20261215a"></script>
 <script src="assets/auth.js?v=20261209b"></script>
-<script src="assets/shell.js?v=20261224popupbtn"></script>
+<script src="assets/shell.js?v=20261225notiflink"></script>
 <script>
   // رابط الإعلان ?search=1: بيفتح نافذة البحث دغري، وبينضّف الرابط
   if (/[?&]search=1(?:&|$)/.test(location.search)) {
@@ -117,7 +118,7 @@
     }, 100);
   }
 </script>
-<script src="assets/community.js?v=20261211a" defer></script>
+<script src="assets/community.js?v=20261225guest" defer></script>
 <script src="assets/slogan.js?v=20261201b" defer></script>
 <script>
   SCShell.init({
@@ -213,6 +214,7 @@
 
   // ---- آراء الطلاب والزوار (من getReviews: الموافَق عليها بس) بتبويبين ----
   // الطلاب: تبويب reviews. الزوار: تبويب feedback، بدون اسم. القسم ما بيطلع قبل 3 آراء بالمجموع.
+  // بالرئيسية أحدث 15 بكل تبويب، وكل الآراء بصفحة reviews.html (تعليقات المشتركين والزوار).
   (function () {
     var sec = document.getElementById("reviews"), row = document.getElementById("reviews-row");
     var tabs = document.getElementById("rv-tabs"), avg = document.getElementById("rv-avg");
@@ -228,7 +230,7 @@
         '</article>';
     }
     function draw() {
-      row.innerHTML = data[cur].map(function (r) { return card(r, cur === "v"); }).join("");
+      row.innerHTML = data[cur].slice(0, 15).map(function (r) { return card(r, cur === "v"); }).join("");
       row.scrollLeft = 0;
       tabs.querySelectorAll(".rv-tab").forEach(function (b) { var on = b.getAttribute("data-k") === cur; b.classList.toggle("on", on); b.setAttribute("aria-selected", on); });
     }

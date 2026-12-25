@@ -667,6 +667,16 @@
     try { if (sessionStorage.getItem(once)) return; sessionStorage.setItem(once, "1"); } catch (e) {}
     SCAuth.api("trialPing", { vid: visitorId(), course_id: course, event: event, ua: SCAuth.uaTag() }).catch(function () {});
   }
+  /* فتحات المسجل (Trials.gs memberOpen): مرة بالجلسة لكل مادة وفصل، بلا إبطاء الصفحة */
+  function memberPing() {
+    if (!window.SCAuth) return;
+    var c = coursePart(location); if (!c) return;
+    var m = /^chapters\/chapter-(\d+)-/.exec(c.rest), ch = m ? m[1] : "0";
+    var once = "sc_mo_" + c.course + "_" + ch;
+    try { if (sessionStorage.getItem(once)) return; sessionStorage.setItem(once, "1"); } catch (e) {}
+    var s = SCAuth.getSession(); if (!s || !s.token) return;
+    SCAuth.api("memberOpen", { token: s.token, course_id: c.course, chapter: ch }).catch(function () {});
+  }
   function isHubHome() {
     var here = location.href.split(/[?#]/)[0];
     return !!HUB && (here === HUB || here === HUB + "index.html");
@@ -833,6 +843,7 @@
         setUser(user);
         flushPendingStars();
         trialConverted();
+        memberPing();
         loadNotifs();
         loadTicker();
         if (isHubHome()) withFeedback(function (F) { F.member(user); });   // نافذة «شو رأيك بالمنصة؟»

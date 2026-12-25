@@ -75,6 +75,8 @@ function doPost(e) {
       // عدّاد تجربة الزوار (Trials.gs) — القفل جوّا الدوال نفسها
       case 'trialPing':      return json_(trialPing_(req));
       case 'trialConverted': return json_(trialConverted_(req));
+      case 'memberOpen':     return json_(memberOpen_(req));
+      case 'funnelStage':    return json_(funnelStage_(req));
       // الآراء (Reviews.gs): رأي الزائر اللي ما سجّل، ورأي العضو، وشريط الآراء العام
       case 'submitFeedback': return json_(submitFeedback_(req));
       case 'reviewState':    return json_(reviewState_(req));

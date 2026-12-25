@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>تعليقات المشتركين والزوار — Support Channel</title>
+<meta name="description" content="كل تعليقات وآراء المشتركين والزوار بالمنصة — Support Channel.">
+<link rel="icon" type="image/png" sizes="192x192" href="assets/img/favicon.png">
+<link rel="apple-touch-icon" href="assets/img/favicon.png">
+<link rel="stylesheet" href="assets/style.css?v=20261201b">
+<link rel="stylesheet" href="assets/hub.css?v=20261225reviews">
+</head>
+<body class="guard">
+
+<div class="topbar">
+  <a class="brand" href="index.html" style="text-decoration:none;"><img src="assets/img/support-channel-logo.png" alt="Support Channel" class="brand-logo"> Support Channel</a>
+</div>
+
+<main class="wrap-wide">
+  <section class="rv-sec" aria-label="تعليقات المشتركين والزوار">
+    <div class="rv-head">
+      <h1 class="section-title">💬 تعليقات المشتركين والزوار</h1>
+      <span class="rv-avg" id="rv-avg"></span>
+    </div>
+    <div class="rv-tabs" id="rv-tabs" role="tablist" hidden>
+      <button type="button" role="tab" class="rv-tab on" data-k="s" aria-selected="true">🎓 المشتركون <span></span></button>
+      <button type="button" role="tab" class="rv-tab" data-k="v" aria-selected="false">👀 الزوار <span></span></button>
+    </div>
+    <div id="reviews-grid" class="rv-grid" role="tabpanel"><p class="rv-avg">عم نحمّل التعليقات...</p></div>
+    <p class="rv-more"><a href="index.html">← رجوع للصفحة الرئيسية</a></p>
+  </section>
+  <div style="height:36px"></div>
+</main>
+
+<footer class="site-footer">
+  <div class="footer-links">
+    <a href="https://t.me/karkinlysupportchannel" target="_blank" rel="noopener">📢 قناة التلغرام</a>
+    <a href="https://t.me/karkinlySupportGroup" target="_blank" rel="noopener">💬 غروب النقاش</a>
+    <a href="privacy.html">🔒 الخصوصية</a>
+  </div>
+  <div class="copyright"> جميع الحقوق محفوظة Support Channel 🔵 2026</div>
+</footer>
+
+<script src="assets/config.js?v=20261215a"></script>
+<script src="assets/auth.js?v=20261209b"></script>
+<script src="assets/shell.js?v=20261225nopopup"></script>
+<script>
+  SCShell.init({ guest: function () {} });
+
+  // كل التعليقات الموافَق عليها (getReviews): المشتركون بالاسم الأول، الزوار بدون اسم
+  (function () {
+    var grid = document.getElementById("reviews-grid"), tabs = document.getElementById("rv-tabs"), avg = document.getElementById("rv-avg");
+    var FIX = ["بدي مواد أكتر", "في شرح مو واضح", "بدي أسئلة أكتر", "الموقع بطيء أحياناً"];
+    var data = { s: [], v: [] }, cur = "s";
+    function esc(t) { return (t == null ? "" : String(t)).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;").replace(/'/g,"&#39;"); }
+    function stars(n) { var h = ""; for (var i = 1; i <= 5; i++) h += i <= n ? "★" : "☆"; return h; }
+    function card(r, visitor) {
+      return '<article class="rv-card' + (visitor ? ' rv-visitor' : '') + '"><div class="rv-top"><b>' + (visitor ? "زائر 👀" : esc(r.name)) + '</b>' +
+        '<span class="rv-st" aria-label="' + r.stars + ' من 5">' + stars(r.stars) + '</span></div>' +
+        (r.course ? '<div class="rv-c">عن مادة ' + esc(r.course) + '</div>' : '') +
+        '<p>' + esc(r.text) + '</p>' +
+        (!visitor && (r.chips || []).length ? '<div class="rv-tags">' + r.chips.map(function (c) { return '<span' + (FIX.indexOf(c) >= 0 ? ' class="fix"' : '') + '>' + esc(c) + '</span>'; }).join("") + '</div>' : '') +
+        '</article>';
+    }
+    function draw() {
+      grid.innerHTML = data[cur].length
+        ? data[cur].map(function (r) { return card(r, cur === "v"); }).join("")
+        : '<p class="rv-avg">لسا ما في تعليقات هون.</p>';
+      tabs.querySelectorAll(".rv-tab").forEach(function (b) { var on = b.getAttribute("data-k") === cur; b.classList.toggle("on", on); b.setAttribute("aria-selected", on); });
+    }
+    function show(res) {
+      data.s = res.reviews || []; data.v = res.visitors || [];
+      var all = data.s.concat(data.v);
+      if (!all.length) { grid.innerHTML = '<p class="rv-avg">لسا ما في تعليقات.</p>'; return; }
+      var sum = all.reduce(function (t, r) { return t + (Number(r.stars) || 0); }, 0);
+      avg.textContent = "⭐ " + (Math.round(sum / all.length * 10) / 10) + " من 5 · " + all.length + (all.length >= 3 && all.length <= 10 ? " تعليقات" : " تعليق");
+      tabs.querySelector('[data-k="s"] span').textContent = "(" + data.s.length + ")";
+      tabs.querySelector('[data-k="v"] span').textContent = "(" + data.v.length + ")";
+      tabs.hidden = !(data.s.length && data.v.length);
+      if (!data[cur].length) cur = data.s.length ? "s" : "v";
+      draw();
+    }
+    tabs.addEventListener("click", function (e) {
+      var b = e.target.closest(".rv-tab"); if (!b) return;
+      cur = b.getAttribute("data-k"); draw();
+    });
+    SCAuth.api("getReviews", {}).then(function (res) {
+      if (res && res.ok) show(res);
+      else grid.innerHTML = '<p class="rv-avg">تعذّر تحميل التعليقات، جرّب تحدّث الصفحة.</p>';
+    }).catch(function () { grid.innerHTML = '<p class="rv-avg">تعذّر تحميل التعليقات، جرّب تحدّث الصفحة.</p>'; });
+  })();
+</script>
+</body>
+</html>

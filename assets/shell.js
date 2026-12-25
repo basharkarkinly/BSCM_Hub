@@ -523,9 +523,9 @@
     try {
       if (!n || !n.announcements || !n.announcements.length) return;
       if (/exam|practice|drills|final|login/i.test(location.pathname)) return;   // مو بنص امتحان أو تدريب
-      var a = n.announcements.slice().sort(function (x, y) {
+      var a = n.announcements.filter(function (x) { return !x.no_popup; }).slice().sort(function (x, y) {
         return String(x.created_at || "") < String(y.created_at || "") ? 1 : -1;
-      })[0];
+      })[0];   // إعلان no_popup ما بيطلع نافذة وما بيزيح إعلان البوب أب الأقدم منو
       if (!a || !a.title) return;
       var at = Date.parse(a.created_at || "");
       if (!at || Date.now() - at > 7 * 24 * 3600 * 1000) return;   // إعلان قديم ما بيطلع

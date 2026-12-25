@@ -62,7 +62,7 @@
   }
 
   function load() {
-    if (!document.getElementById("community") && !document.getElementById("cm-stars")) return;
+    if (!document.getElementById("community") && !document.getElementById("cm-stars") && !document.getElementById("cm-members")) return;
     var cached = read();
     if (cached) render(cached);
     if (cached || !window.SCAuth || !SCAuth.api) return;

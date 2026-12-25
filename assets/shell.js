@@ -595,8 +595,19 @@
     // كل الإشعارات بقائمة وحدة: الجديدة (اللي ما انقرت) فوق، وجوّا كل قسم الأحدث أول
     var items = [];
     n.announcements.forEach(function (a) {
-      items.push({ at: a.created_at, isNew: !!a.is_new, html: '<div class="scs-item' + (a.is_new ? " new" : "") + '"><div class="scs-t">📣 ' + esc(a.title) + '</div>' +
-        (a.body ? '<div class="scs-d">' + esc(a.body) + '</div>' : "") + '<div class="scs-m">' + esc(ago(a.created_at)) + '</div></div>' });
+      // رابط الإعلان متل زر البوب أب: button_url أولاً، وإلا أول رابط بالbody.
+      // بس http/https، وكل النص بيضل مهرباً (esc) حتى ما ينكسر الأمان.
+      var urlM = String(a.body || "").match(/https?:\/\/[^\s]+/);
+      var link = String(a.button_url || (urlM && urlM[0]) || "");
+      if (!/^https?:\/\//i.test(link)) link = "";
+      var bodyTxt = link ? String(a.body || "").replace(/https?:\/\/[^\s]+/g, "").replace(/\s+/g, " ").trim() : String(a.body || "");
+      var inner = '<div class="scs-t">📣 ' + esc(a.title) + '</div>' +
+        (bodyTxt ? '<div class="scs-d">' + esc(bodyTxt) + '</div>' : "") +
+        (link ? '<div class="scs-d" style="color:#0284c7;font-weight:800">' + esc(String(a.button_text || "") || (/[?&]search=1(?:&|$)/.test(link) ? "🔍 جرّب البحث" : "افتح الرابط")) + ' ←</div>' : "") +
+        '<div class="scs-m">' + esc(ago(a.created_at)) + '</div>';
+      items.push({ at: a.created_at, isNew: !!a.is_new, html: link
+        ? '<a class="scs-item' + (a.is_new ? " new" : "") + '" href="' + esc(link) + '" target="_blank" rel="noopener">' + inner + '</a>'
+        : '<div class="scs-item' + (a.is_new ? " new" : "") + '">' + inner + '</div>' });
     });
     (n.star_events || []).forEach(function (x) {
       var up = x.delta > 0;

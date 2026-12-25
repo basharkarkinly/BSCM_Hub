@@ -360,6 +360,11 @@
   $("spam-pop").addEventListener("click", function (e) { if (e.target === this) closeSpamPop(); });
   document.addEventListener("keydown", function (e) { if (e.key === "Escape") closeSpamPop(); });
 
+  /* مراحل توقف الزائر: عدّادات مجمعة باليوم (Trials.gs funnelStage)، مرة بالجلسة لكل مرحلة */
+  function stage(name) {
+    try { var k = "sc_fs_" + name; if (sessionStorage.getItem(k)) return; sessionStorage.setItem(k, "1"); } catch (e) {}
+    SCAuth.api("funnelStage", { vid: SCAuth.visitorId(), stage: name }).catch(function () {});
+  }
   function sendCode(isResend) {
     var email = isResend ? state.email : readEmail();
     if (!isResend) { msg("msg-email", ""); }
@@ -370,6 +375,7 @@
     if (!isResend && state.warned !== email && showHint()) { state.warned = email; return; }
     var btn = isResend ? $("btn-resend") : $("btn-send");
     btn.disabled = true;
+    stage("code_request");
     SCAuth.api("requestOtp", { email: email, vid: SCAuth.visitorId(), ua: SCAuth.uaTag() }).then(function (res) {
       if (res && res.ok) {
         state.email = email;
@@ -399,9 +405,10 @@
     var code = $("code").value.replace(/\D/g, "");
     if (code.length !== 6) { msg("msg-code", "الرمز مؤلف من 6 أرقام."); return; }
     $("btn-verify").disabled = true;
+    stage("code_enter");
     SCAuth.api("verifyOtp", { email: state.email, code: code, name: $("name").value.trim(), device: device(), ref: savedRef(), vid: SCAuth.visitorId() })
       .then(function (res) {
-        if (res && res.ok) { clearPending(); return saveAndGo(res); }
+        if (res && res.ok) { stage("registered"); clearPending(); return saveAndGo(res); }
         if (res && res.error === "NAME_REQUIRED") { $("name-field").hidden = false; $("name").focus(); return msg("msg-code", ERR.NAME_REQUIRED, true); }
         msg("msg-code", errText(res));
       })
@@ -505,7 +512,7 @@
         callback: function (resp) {
           msg("msg-email", "");
           SCAuth.api("googleLogin", { idToken: resp.credential, device: device(), ref: savedRef(), vid: SCAuth.visitorId() })
-            .then(function (res) { if (res && res.ok) saveAndGo(res); else msg("msg-email", errText(res)); })
+            .then(function (res) { if (res && res.ok) { stage("registered"); saveAndGo(res); } else msg("msg-email", errText(res)); })
             .catch(function () { msg("msg-email", ERR.NET); });
         }
       });
@@ -541,7 +548,8 @@
     if (r) { u.searchParams.set("ref", r); if (!u.searchParams.get("next")) u.searchParams.set("next", "index.html"); }
     return u.href;
   }
-  $("g-ext").addEventListener("click", function () {
+  $("g-btn").addEventListener("click", function () { stage("google_click"); }, true);
+  $("g-ext").addEventListener("click", function () { stage("google_click");
     var url = browserUrl(), os = SCAuth.uaTag().split("-")[0];
     if (os === "Android") location.href = "intent://" + url.replace(/^https?:\/\//, "") + "#Intent;scheme=https;package=com.android.chrome;end";
     else if (os === "iOS") location.href = "x-safari-" + url;
@@ -562,7 +570,7 @@
   }
   SCAuth.check().then(function (r) {
     if (r.state === "valid") return proceed();
-    show("step-email"); initGoogle();
+    show("step-email"); stage("login_view"); initGoogle();
     var pend = readPending();
     if (pend) {
       state.email = pend.email;

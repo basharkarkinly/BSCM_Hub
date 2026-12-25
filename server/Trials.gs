@@ -16,6 +16,9 @@
  *                    طلب كود ← سجّل)، جدول لكل مادة، الأجهزة والمتصفحات، وقائمة اللي طلبوا كود وما سجّلوا.
  *   (تبويب trials_summary القديم انلغى: setupTrials() بيمسحو إذا لقاه، وكل أرقامو صارت بـ funnel.)
  *
+ * قياس الترافيك (2026-12-26): memberOpen بيحدّث خلية users.opens (JSON) بعدّادات فتحات المادة والفصل
+ *   للمسجل، مرة بالجلسة لكل فصل من الواجهة وخنق نص ساعة بالسيرفر. funnelStage بيعدّ مراحل توقف
+ *   الزائر مجمعة باليوم بتبويب traffic_daily، بلا أي داتا شخصية.
  * بعد اللصق: شغّل setupTrials() مرة وحدة من المحرر. وإذا ضفت مادة جديدة بتبويب courses، شغّلها مرة كمان
  * لتنضاف لجدول المواد بـ funnel.
  */
@@ -42,6 +45,8 @@ function setupTrials() {
   // الملخص القديم: كل أرقامو صارت بـ funnel. معادلات بس (ما فيه بيانات)، فمسحو آمن.
   const old = ss_().getSheetByName('trials_summary');
   if (old) ss_().deleteSheet(old);
+  ensureCols_('users', ['opens']);
+  ensureSheet_('traffic_daily', TRAFFIC_COLS_);
   setupFunnel_();
 }
 
@@ -257,4 +262,51 @@ function setupFunnel_() {
   sh.setColumnWidth(1, 260); sh.setColumnWidth(2, 170); sh.setColumnWidth(4, 330); sh.setColumnWidth(5, 250); sh.setColumnWidth(6, 170);
   sh.setRightToLeft(true);
   console.log('funnel: جاهز (من ' + from + '، ' + courses.length + ' مادة).');
+}
+
+/* ============ قياس الترافيك: فتحات المسجل + مراحل توقف الزائر ============ */
+const TRAFFIC_COLS_ = ['date', 'login_view', 'google_click', 'code_request', 'code_enter', 'registered'];
+const FUNNEL_STAGES_ = { login_view: 1, google_click: 1, code_request: 1, code_enter: 1, registered: 1 };
+
+/** req: { token, course_id, chapter } — فتح مسجل لمادة/فصل. خلية وحدة users.opens JSON:
+ *  {"BMN503":{"n":3,"last":"...","ch":{"1":{"n":2,"last":"..."}}}} */
+function memberOpen_(req) {
+  const s = sessionUser_(req);
+  if (!s.ok) return s;
+  const course = String(req.course_id || ''), ch = String(req.chapter || '0');
+  if (!TRIAL_COURSE_RE_.test(course) || !/^\d{1,2}$/.test(ch)) return { ok: false, error: 'BAD_REQUEST' };
+  const ck = 'mo_' + s.email + '_' + course + '_' + ch, cache = CacheService.getScriptCache();
+  if (cache.get(ck)) return { ok: true, dup: true };
+  cache.put(ck, '1', 1800);
+  return withLock_(function () {
+    ensureCols_('users', ['opens']);
+    const t = table_('users'), i = findEmailRow_(t, s.email);
+    if (i < 0) return { ok: false, error: 'NO_USER' };
+    let o = {};
+    try { o = JSON.parse(String(t.rows[i][t.col('opens')] || '{}')) || {}; } catch (e) { o = {}; }
+    const now = iso_(new Date());
+    const c = o[course] || (o[course] = { n: 0, last: '', ch: {} });
+    c.n = (Number(c.n) || 0) + 1; c.last = now; c.ch = c.ch || {};
+    if (ch !== '0') { const k = c.ch[ch] || (c.ch[ch] = { n: 0, last: '' }); k.n = (Number(k.n) || 0) + 1; k.last = now; }
+    updateRow_(t, i, { opens: JSON.stringify(o) });
+    return { ok: true };
+  });
+}
+
+/** req: { vid, stage } — عدّاد مجمع باليوم لمرحلة توقف الزائر، بلا داتا شخصية.
+ *  نفس الجهاز ونفس المرحلة بينعد مرة باليوم (كاش 6 ساعات + خنق الواجهة بالجلسة). */
+function funnelStage_(req) {
+  const vid = String(req.vid || ''), stage = String(req.stage || '');
+  if (!VID_RE_.test(vid) || !FUNNEL_STAGES_[stage]) return { ok: false, error: 'BAD_REQUEST' };
+  const day = Utilities.formatDate(new Date(), ss_().getSpreadsheetTimeZone(), 'yyyy-MM-dd');
+  const ck = 'fs_' + vid + '_' + stage + '_' + day, cache = CacheService.getScriptCache();
+  if (cache.get(ck)) return { ok: true, dup: true };
+  cache.put(ck, '1', 21600);
+  return withLock_(function () {
+    ensureSheet_('traffic_daily', TRAFFIC_COLS_);
+    const t = table_('traffic_daily'), i = findRow_(t, 'date', day);
+    if (i < 0) { const row = { date: day }; row[stage] = 1; appendRow_(t, row); }
+    else { const patch = {}; patch[stage] = (Number(t.rows[i][t.col(stage)]) || 0) + 1; updateRow_(t, i, patch); }
+    return { ok: true };
+  });
 }

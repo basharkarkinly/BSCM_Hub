@@ -681,6 +681,13 @@
     if (durStarted || !window.SCAuth) return;
     var sess = SCAuth.getSession(); if (!sess || !sess.token) return;
     durStarted = true;
+    /* مسجل فات اليوم: مرة بالجلسة، والسيرفر بيعدّو مرة وحدة باليوم مهما رجع فات */
+    try {
+      if (!sessionStorage.getItem("sc_ms")) {
+        sessionStorage.setItem("sc_ms", "1");
+        SCAuth.api("memberSeen", { token: sess.token }).catch(function () {});
+      }
+    } catch (e) {}
     var KEY = "sc_dur", internalNav = false, visibleSince = document.visibilityState === "visible" ? Date.now() : 0;
     function load() { try { return JSON.parse(sessionStorage.getItem(KEY) || "null") || { total: 0, sent: 0 }; } catch (e) { return { total: 0, sent: 0 }; } }
     function save(st) { try { sessionStorage.setItem(KEY, JSON.stringify(st)); } catch (e) {} }

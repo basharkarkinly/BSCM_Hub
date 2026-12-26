@@ -20,7 +20,9 @@
  *   مجمعة باليوم بتبويب traffic_daily (دخل زائر ← شاف الدخول ← فرع كود/غوغل ← تحوّل لمسجل)،
  *   سطر واحد لليوم وكل مرحلة عمود بيزيد 1. المسجل أصلاً: memberOpen بيحدّث خلية users.opens
  *   (JSON) بعدّادات فتحات المادة والفصل، وmemberDuration بيجمع مدة قعدتو النشطة الظاهرة عالشاشة
- *   بنفس سطر اليوم (عدد جلسات، مجموع دقائق، فئات مدة)، بلا صف لكل شخص وبلا داتا شخصية.
+ *   بنفس سطر اليوم (عدد جلسات، مجموع دقائق، فئات مدة)، وmemberSeen بيعدّ المسجلين الفريدين باليوم
+ *   (member_unique) مرة وحدة لكل مسجل مهما فات أو قعد، بعلامة users.seen_day عند المستخدم.
+ *   بلا صف لكل شخص وبلا داتا شخصية بالتحليل.
  * بعد اللصق: شغّل setupTrials() مرة وحدة من المحرر. وإذا ضفت مادة جديدة بتبويب courses، شغّلها مرة كمان
  * لتنضاف لجدول المواد بـ funnel.
  */
@@ -47,7 +49,7 @@ function setupTrials() {
   // الملخص القديم: كل أرقامو صارت بـ funnel. معادلات بس (ما فيه بيانات)، فمسحو آمن.
   const old = ss_().getSheetByName('trials_summary');
   if (old) ss_().deleteSheet(old);
-  ensureCols_('users', ['opens']);
+  ensureCols_('users', ['opens', 'seen_day']);
   ensureSheet_('traffic_daily', TRAFFIC_COLS_);
   ensureCols_('traffic_daily', TRAFFIC_COLS_);
   compactTrafficDaily_();
@@ -273,7 +275,7 @@ function setupFunnel_() {
  * حتى تجميع compactTrafficDaily_ ما يزيح أي عمود. */
 const TRAFFIC_COLS_ = ['date', 'login_view', 'google_click', 'code_request', 'code_enter', 'registered',
                        'guest_visit', 'member_sessions', 'member_minutes',
-                       'dur_lt1', 'dur_1_5', 'dur_5_15', 'dur_15_30', 'dur_30p'];
+                       'dur_lt1', 'dur_1_5', 'dur_5_15', 'dur_15_30', 'dur_30p', 'member_unique'];
 const FUNNEL_STAGES_ = { guest_visit: 1, login_view: 1, google_click: 1, code_request: 1, code_enter: 1, registered: 1 };
 
 /** req: { token, course_id, chapter } — فتح مسجل لمادة/فصل. خلية وحدة users.opens JSON:
@@ -390,6 +392,27 @@ function memberDuration_(req) {
              : total < 30 ? 'dur_15_30' : 'dur_30p'] = 1;
     }
     trafficAdd_(deltas);
+    return { ok: true };
+  });
+}
+
+/** req: { token } — مسجل فات أون لاين اليوم: member_unique بسطر اليوم بيزيد مرة وحدة
+ *  لكل مسجل بكل يوم مهما فات أو قعد. العلامة users.seen_day (تاريخ آخر يوم انعدّ فيه)
+ *  بسطر المستخدم نفسه، والتحليل مجمع بلا أسماء. الواجهة بتنادي مرة بالجلسة. */
+function memberSeen_(req) {
+  const s = sessionUser_(req);
+  if (!s.ok) return s;
+  const day = Utilities.formatDate(new Date(), ss_().getSpreadsheetTimeZone(), 'yyyy-MM-dd');
+  const ck = 'ms_' + s.email + '_' + day, cache = CacheService.getScriptCache();
+  if (cache.get(ck)) return { ok: true, dup: true };
+  return withLock_(function () {
+    ensureCols_('users', ['seen_day']);
+    const t = table_('users'), i = findEmailRow_(t, s.email);
+    if (i < 0) return { ok: false, error: 'NO_USER' };
+    if (trafficDayKey_(t.rows[i][t.col('seen_day')]) === day) { cache.put(ck, '1', 21600); return { ok: true, dup: true }; }
+    updateRow_(t, i, { seen_day: day });
+    trafficAdd_({ member_unique: 1 });
+    cache.put(ck, '1', 21600);
     return { ok: true };
   });
 }

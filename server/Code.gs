@@ -78,6 +78,7 @@ function doPost(e) {
       case 'memberOpen':     return json_(memberOpen_(req));
       case 'funnelStage':    return json_(funnelStage_(req));
       case 'memberDuration': return json_(memberDuration_(req));
+      case 'memberSeen':     return json_(memberSeen_(req));
       // الآراء (Reviews.gs): رأي الزائر اللي ما سجّل، ورأي العضو، وشريط الآراء العام
       case 'submitFeedback': return json_(submitFeedback_(req));
       case 'reviewState':    return json_(reviewState_(req));

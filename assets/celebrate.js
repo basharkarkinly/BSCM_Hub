@@ -220,7 +220,156 @@
     try { bg.querySelector(".scp").focus({ preventScroll: true }); } catch (e) {}
   }
 
+
+  /* ---------- حفلة الألف: بطاقة تخمين رقم التسجيل ---------- */
+  var gcss = [
+    ".scg-bg{position:fixed;inset:0;z-index:98;background:rgba(9,16,28,.62);-webkit-backdrop-filter:blur(5px);backdrop-filter:blur(5px);display:flex;align-items:center;justify-content:center;padding:14px;direction:rtl;font-family:'Alexandria',system-ui,sans-serif}",
+    ".scg{position:relative;width:100%;max-width:520px;max-height:calc(100dvh - 28px);overflow:auto;overscroll-behavior:contain;border-radius:22px;background:#ffffff;color:#17233b;padding:22px 18px;box-shadow:0 30px 70px -25px rgba(0,0,0,.55)}",
+    "@media (prefers-color-scheme:dark){.scg{background:#1e293b;color:#f1f5f9}}",
+    ".scg-x{position:absolute;top:10px;left:12px;border:0;background:none;color:inherit;font-size:1.4rem;cursor:pointer;padding:4px 8px}",
+    ".scg-badge{display:inline-block;background:#fef3c7;color:#92400e;font-weight:800;border-radius:999px;padding:5px 14px;font-size:.85rem}",
+    "@media (prefers-color-scheme:dark){.scg-badge{background:#451a03;color:#fcd34d}}",
+    ".scg h2{font-size:1.45rem;margin:14px 0 6px;line-height:1.4;color:inherit}",
+    ".scg-sub{margin:0 0 16px;line-height:1.8;opacity:.82}",
+    ".scg-nums{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}",
+    ".scg-num{position:relative;min-height:68px;border:2px solid #cbd5e1;border-radius:16px;background:#ffffff;color:#17233b;font:inherit;font-size:1.6rem;font-weight:900;cursor:pointer}",
+    "@media (prefers-color-scheme:dark){.scg-num{background:#0f172a;color:#f1f5f9;border-color:#475569}}",
+    ".scg-num:disabled{cursor:default;opacity:.9}",
+    ".scg-num.wrong{background:#fee2e2;color:#991b1b;border-color:#dc2626}",
+    "@media (prefers-color-scheme:dark){.scg-num.wrong{background:#450a0a;color:#fca5a5;border-color:#f87171}}",
+    ".scg-num.wrong::after{content:'✕';position:absolute;inset:0;display:grid;place-items:center;font-size:2.6rem;font-weight:900}",
+    ".scg-num.right{background:#dcfce7;color:#166534;border-color:#16a34a}",
+    "@media (prefers-color-scheme:dark){.scg-num.right{background:#052e16;color:#86efac;border-color:#22c55e}}",
+    ".scg-tries{text-align:center;font-weight:700;margin:14px 0 0;opacity:.82}",
+    ".scg-after{display:none;margin-top:20px;border-top:1px solid #cbd5e1;padding-top:18px}",
+    ".scg-after.show{display:block}",
+    ".scg-celeb{text-align:center;font-size:1.2rem;font-weight:900;line-height:1.8;margin:0 0 12px}",
+    ".scg-reveal{font-size:1.08rem;font-weight:800;line-height:1.8;margin:0 0 14px}",
+    ".scg-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;text-align:center}",
+    ".scg-stat{border:1px solid #cbd5e1;border-radius:14px;padding:10px 4px}",
+    "@media (prefers-color-scheme:dark){.scg-stat{border-color:#475569}}",
+    ".scg-stat b{display:block;font-size:1.4rem}.scg-stat span{display:block;font-size:.76rem;line-height:1.5;margin-top:3px;opacity:.82}",
+    ".scg label{display:block;font-weight:800;margin:16px 0 7px}",
+    ".scg textarea,.scg input{width:100%;box-sizing:border-box;border:1px solid #94a3b8;border-radius:12px;background:#ffffff;color:#17233b;padding:11px;font:inherit}",
+    "@media (prefers-color-scheme:dark){.scg textarea,.scg input{background:#0f172a;color:#f1f5f9;border-color:#64748b}}",
+    ".scg textarea{min-height:88px;resize:vertical}",
+    ".scg-priv{font-size:.8rem;line-height:1.8;opacity:.82;margin:7px 0 0}",
+    ".scg-send{width:100%;min-height:50px;margin-top:14px;border:0;border-radius:14px;background:#6d28d9;color:#ffffff;font:inherit;font-size:1rem;font-weight:900;cursor:pointer}",
+    "@media (prefers-color-scheme:dark){.scg-send{background:#a78bfa;color:#1e1b4b}}",
+    ".scg-send:disabled{opacity:.65;cursor:default}",
+    ".scg-done{display:none;margin-top:12px;background:#dcfce7;color:#166534;border-radius:12px;padding:11px;font-weight:800;text-align:center}",
+    "@media (prefers-color-scheme:dark){.scg-done{background:#052e16;color:#86efac}}",
+    ".scg-done.show{display:block}",
+    ".scg-num:focus-visible,.scg-send:focus-visible,.scg-x:focus-visible{outline:3px solid #f59e0b;outline-offset:2px}",
+    "@media(max-width:380px){.scg h2{font-size:1.25rem}.scg-num{font-size:1.35rem;min-height:60px}}"
+  ].join("");
+
+  function game1000() {
+    if (!isHubHome() || isExam() || isLogin()) return;
+    if (ls("sc_celeb1000_done") === "1") return;
+    var s = window.SCAuth && SCAuth.getSession();
+    if (!s || !s.token) return;
+    SCAuth.api("celeb1000State", { token: s.token }).then(function (res) {
+      if (!res || !res.ok || !res.eligible) {
+        if (res && res.ok && (res.reason === "done" || res.reason === "after1000" || res.reason === "ended")) ls("sc_celeb1000_done", "1");
+        return;
+      }
+      showGame(res, s.token);
+    }).catch(function () {});
+  }
+
+  function showGame(state, token) {
+    var st = document.createElement("style"); st.textContent = gcss; document.head.appendChild(st);
+    var bg = document.createElement("div"); bg.className = "scg-bg";
+    bg.innerHTML =
+      '<div class="scg" role="dialog" aria-modal="true" aria-label="حفلة الألف">' +
+        '<button type="button" class="scg-x" aria-label="سكّر">×</button>' +
+        '<span class="scg-badge">🎉 حفلة الألف</span>' +
+        '<h2>بتعرف اديش رقمك ضمن يلي سجلو بالمنصة؟! 🤔</h2>' +
+        '<p class="scg-sub">خمّن الرقم.. واحد من هالأرقام الأربعة هو رقم تسجيلك، وإلك 3 محاولات. يلا نشوف حدسك 🎯</p>' +
+        '<div class="scg-nums"></div>' +
+        '<p class="scg-tries"></p>' +
+        '<section class="scg-after">' +
+          '<p class="scg-celeb">🎆 نحنا وصلنا لألف مشترك قبل نهاية السنة بمحبتكن 🎉</p>' +
+          '<p class="scg-reveal"></p>' +
+          '<div class="scg-stats" aria-label="إحصائية التخمين">' +
+            '<div class="scg-stat"><b data-k="first">0</b><span>عرفوا من أول محاولة</span></div>' +
+            '<div class="scg-stat"><b data-k="second">0</b><span>عرفوا من تاني محاولة</span></div>' +
+            '<div class="scg-stat"><b data-k="third">0</b><span>عرفوا من تالت محاولة</span></div>' +
+          '</div>' +
+          '<label for="scg-idea">اكتب اقتراحك لتطوير المنصة</label>' +
+          '<textarea id="scg-idea" placeholder="شو الفكرة يلي بتخلي دراستك أسهل؟"></textarea>' +
+          '<label for="scg-phone">رقم هاتفك للتواصل مع الإدارة (اختياري)</label>' +
+          '<input id="scg-phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="09xx xxx xxx">' +
+          '<p class="scg-priv">رقمك بيوصل للإدارة فقط، وإذا حبيت نتواصل معك عن اقتراحك. ما بينعرض لحدا وما بيننشر بأي مكان.</p>' +
+          '<button type="button" class="scg-send">ابعت الاقتراح</button>' +
+          '<p class="scg-done">وصل اقتراحك، شكراً لأنك من أول ألف 💛</p>' +
+        '</section>' +
+      '</div>';
+    document.body.appendChild(bg);
+    var attempts = state.attempts || 0, finished = false;
+    var triesEl = bg.querySelector(".scg-tries");
+    function triesText() {
+      triesEl.textContent = attempts >= 3 ? "خلصت المحاولات" : "المحاولة " + (attempts + 1) + " من 3";
+    }
+    triesText();
+    function close() { bg.remove(); }
+    bg.querySelector(".scg-x").onclick = close;
+    bg.addEventListener("click", function (e) { if (e.target === bg) close(); });
+    var nums = bg.querySelector(".scg-nums");
+    (state.options || []).forEach(function (n) {
+      var b = document.createElement("button");
+      b.type = "button"; b.className = "scg-num"; b.textContent = n; b.dataset.n = n;
+      b.onclick = function () {
+        if (finished || b.disabled) return;
+        b.disabled = true;
+        SCAuth.api("celeb1000Guess", { token: token, pick: n }).then(function (res) {
+          if (!res || !res.ok) { b.disabled = false; return; }
+          attempts = res.attempts;
+          if (res.correct) b.classList.add("right");
+          else { b.classList.add("wrong"); b.setAttribute("aria-label", n + " رقم غلط"); }
+          if (!res.finished) {
+            triesEl.textContent = "مو هاد الرقم، جرّب كمان. المحاولة " + (attempts + 1) + " من 3";
+            return;
+          }
+          finished = true;
+          ls("sc_celeb1000_done", "1");
+          Array.prototype.forEach.call(nums.children, function (x) {
+            x.disabled = true;
+            if (Number(x.dataset.n) === res.regNumber) x.classList.add("right");
+          });
+          triesEl.textContent = res.correct ? "عرفتو من المحاولة " + attempts + " 🎯" : "خلصت المحاولات";
+          bg.querySelector(".scg-reveal").textContent =
+            (res.correct ? "برافو! " : "") + "مبروك، انت من أول ألف، ورقم تسجيلك هو " + res.regNumber + ".";
+          var stats = res.stats || {};
+          Array.prototype.forEach.call(bg.querySelectorAll(".scg-stat b"), function (el) {
+            el.textContent = stats[el.dataset.k] || 0;
+          });
+          var after = bg.querySelector(".scg-after");
+          after.classList.add("show");
+          fireworks(4200);
+          setTimeout(function () { after.scrollIntoView({ behavior: "smooth", block: "nearest" }); }, 350);
+        }).catch(function () { b.disabled = false; });
+      };
+      nums.appendChild(b);
+    });
+    var send = bg.querySelector(".scg-send");
+    send.onclick = function () {
+      var idea = bg.querySelector("#scg-idea").value.trim();
+      var phone = bg.querySelector("#scg-phone").value.trim();
+      if (!idea && !phone) { bg.querySelector("#scg-idea").focus(); return; }
+      send.disabled = true; send.textContent = "عم ينبعت..";
+      SCAuth.api("celeb1000Suggest", { token: token, suggestion: idea, phone: phone }).then(function (res) {
+        if (res && res.ok) {
+          bg.querySelector(".scg-done").classList.add("show");
+          send.textContent = "انبعت ✓";
+        } else { send.disabled = false; send.textContent = "ابعت الاقتراح"; }
+      }).catch(function () { send.disabled = false; send.textContent = "ابعت الاقتراح"; });
+    };
+  }
+
   function run() {
+    if (C.game1000) { game1000(); return; }
     if (C.popup) {
       if (isExam() || isLogin() || ls("sc_celeb_pop_" + C.id) === "1") return;
       ls("sc_celeb_pop_" + C.id, "1");

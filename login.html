@@ -570,7 +570,7 @@
   }
   SCAuth.check().then(function (r) {
     if (r.state === "valid") return proceed();
-    show("step-email"); stage("login_view"); initGoogle();
+    show("step-email"); stage("guest_visit"); stage("login_view"); initGoogle();
     var pend = readPending();
     if (pend) {
       state.email = pend.email;

@@ -667,6 +667,57 @@
     try { if (sessionStorage.getItem(once)) return; sessionStorage.setItem(once, "1"); } catch (e) {}
     SCAuth.api("trialPing", { vid: visitorId(), course_id: course, event: event, ua: SCAuth.uaTag() }).catch(function () {});
   }
+  /* رحلة الزائر مو مسجل: مرحلة «دخل زائر» مرة بالجلسة (والسيرفر بيعدّ الجهاز مرة باليوم) */
+  function guestStage() {
+    if (!window.SCAuth || !SCAuth.visitorId) return;
+    try { if (sessionStorage.getItem("sc_fs_guest_visit")) return; sessionStorage.setItem("sc_fs_guest_visit", "1"); } catch (e) {}
+    SCAuth.api("funnelStage", { vid: visitorId(), stage: "guest_visit" }).catch(function () {});
+  }
+  /* مدة قعدة المسجل: منجمع زمن ظهور الصفحة فعلياً عبر صفحات نفس الجلسة (sessionStorage)،
+     ومنبعت الزيادة عند الإخفاء، والجلسة وفئتها عند الإغلاق أو الخروج من الموقع.
+     التنقل الداخلي ما بينهي الجلسة. بلا نبضات وبلا تتبع فردي: السيرفر بيجمع بسطر اليوم. */
+  var durStarted = false;
+  function startMemberDuration() {
+    if (durStarted || !window.SCAuth) return;
+    var sess = SCAuth.getSession(); if (!sess || !sess.token) return;
+    durStarted = true;
+    var KEY = "sc_dur", internalNav = false, visibleSince = document.visibilityState === "visible" ? Date.now() : 0;
+    function load() { try { return JSON.parse(sessionStorage.getItem(KEY) || "null") || { total: 0, sent: 0 }; } catch (e) { return { total: 0, sent: 0 }; } }
+    function save(st) { try { sessionStorage.setItem(KEY, JSON.stringify(st)); } catch (e) {} }
+    function accrue() {
+      var st = load();
+      if (visibleSince) { st.total += Date.now() - visibleSince; visibleSince = document.visibilityState === "visible" ? Date.now() : 0; }
+      save(st); return st;
+    }
+    function send(fin) {
+      var st = accrue(), deltaMin = (st.total - st.sent) / 60000;
+      if (!fin && deltaMin < 0.05) return;
+      st.sent = st.total; save(st);
+      var body = JSON.stringify({ action: "memberDuration", token: sess.token,
+        minutes: Math.round(deltaMin * 10) / 10, final: !!fin,
+        total_minutes: Math.round(st.total / 6000) / 10 });
+      try {
+        if (navigator.sendBeacon && navigator.sendBeacon((window.SC_CONFIG || {}).API_URL,
+            new Blob([body], { type: "text/plain;charset=utf-8" }))) return;
+      } catch (e) {}
+      fetch((window.SC_CONFIG || {}).API_URL, { method: "POST", keepalive: true,
+        headers: { "Content-Type": "text/plain;charset=utf-8" }, body: body }).catch(function () {});
+    }
+    document.addEventListener("visibilitychange", function () {
+      if (document.visibilityState === "hidden") send(false);
+      else visibleSince = Date.now();
+    });
+    document.addEventListener("click", function (e) {
+      var a = e.target.closest && e.target.closest("a[href]"); if (!a) return;
+      try { var u = new URL(a.href, location.href);
+        if (u.origin === location.origin && u.pathname !== location.pathname) internalNav = true; } catch (err) {}
+    }, true);
+    window.addEventListener("pagehide", function () {
+      if (internalNav) { accrue(); return; }   // رايح لصفحة تانية بالموقع: الجلسة مكملة
+      send(true);
+      try { sessionStorage.removeItem(KEY); } catch (e) {}
+    });
+  }
   /* فتحات المسجل (Trials.gs memberOpen): مرة بالجلسة لكل مادة وفصل، بلا إبطاء الصفحة */
   function memberPing() {
     if (!window.SCAuth) return;
@@ -813,6 +864,7 @@
     }
     document.body.classList.add("is-guest");
     document.body.classList.remove("guard");
+    guestStage();
     if (isTrialPage()) { watchCourseLinks(); trialPing("view"); markLockedForGuest(); }
     else if (isHubHome()) trialPing("home");
     withFeedback(function (F) { F.initGuest(); });
@@ -844,6 +896,7 @@
         flushPendingStars();
         trialConverted();
         memberPing();
+        startMemberDuration();
         loadNotifs();
         loadTicker();
         if (isHubHome()) withFeedback(function (F) { F.member(user); });   // نافذة «شو رأيك بالمنصة؟»

@@ -16,9 +16,11 @@
  *                    طلب كود ← سجّل)، جدول لكل مادة، الأجهزة والمتصفحات، وقائمة اللي طلبوا كود وما سجّلوا.
  *   (تبويب trials_summary القديم انلغى: setupTrials() بيمسحو إذا لقاه، وكل أرقامو صارت بـ funnel.)
  *
- * قياس الترافيك (2026-12-26): memberOpen بيحدّث خلية users.opens (JSON) بعدّادات فتحات المادة والفصل
- *   للمسجل، مرة بالجلسة لكل فصل من الواجهة وخنق نص ساعة بالسيرفر. funnelStage بيعدّ مراحل توقف
- *   الزائر مجمعة باليوم بتبويب traffic_daily، بلا أي داتا شخصية.
+ * قياس الترافيك (2026-12-26): مساران منفصلان بنفس الشيت. الزائر مو مسجل: funnelStage بيعدّ رحلتو
+ *   مجمعة باليوم بتبويب traffic_daily (دخل زائر ← شاف الدخول ← فرع كود/غوغل ← تحوّل لمسجل)،
+ *   سطر واحد لليوم وكل مرحلة عمود بيزيد 1. المسجل أصلاً: memberOpen بيحدّث خلية users.opens
+ *   (JSON) بعدّادات فتحات المادة والفصل، وmemberDuration بيجمع مدة قعدتو النشطة الظاهرة عالشاشة
+ *   بنفس سطر اليوم (عدد جلسات، مجموع دقائق، فئات مدة)، بلا صف لكل شخص وبلا داتا شخصية.
  * بعد اللصق: شغّل setupTrials() مرة وحدة من المحرر. وإذا ضفت مادة جديدة بتبويب courses، شغّلها مرة كمان
  * لتنضاف لجدول المواد بـ funnel.
  */
@@ -47,6 +49,7 @@ function setupTrials() {
   if (old) ss_().deleteSheet(old);
   ensureCols_('users', ['opens']);
   ensureSheet_('traffic_daily', TRAFFIC_COLS_);
+  ensureCols_('traffic_daily', TRAFFIC_COLS_);
   compactTrafficDaily_();
   setupFunnel_();
 }
@@ -266,8 +269,12 @@ function setupFunnel_() {
 }
 
 /* ============ قياس الترافيك: فتحات المسجل + مراحل توقف الزائر ============ */
-const TRAFFIC_COLS_ = ['date', 'login_view', 'google_click', 'code_request', 'code_enter', 'registered'];
-const FUNNEL_STAGES_ = { login_view: 1, google_click: 1, code_request: 1, code_enter: 1, registered: 1 };
+/* ترتيب الأعمدة: القديمة أولاً متل ما هي بالشيت، والجديدة بتنضاف بآخرها (ensureCols_)
+ * حتى تجميع compactTrafficDaily_ ما يزيح أي عمود. */
+const TRAFFIC_COLS_ = ['date', 'login_view', 'google_click', 'code_request', 'code_enter', 'registered',
+                       'guest_visit', 'member_sessions', 'member_minutes',
+                       'dur_lt1', 'dur_1_5', 'dur_5_15', 'dur_15_30', 'dur_30p'];
+const FUNNEL_STAGES_ = { guest_visit: 1, login_view: 1, google_click: 1, code_request: 1, code_enter: 1, registered: 1 };
 
 /** req: { token, course_id, chapter } — فتح مسجل لمادة/فصل. خلية وحدة users.opens JSON:
  *  {"BMN503":{"n":3,"last":"...","ch":{"1":{"n":2,"last":"..."}}}} */
@@ -323,7 +330,32 @@ function compactTrafficDaily_() {
   console.log('traffic_daily: ' + t.rows.length + ' سطر صاروا ' + values.length + ' سطر (سطر لليوم).');
 }
 
-/** req: { vid, stage } — عدّاد تجميعي: سطر واحد لليوم، وعمود المرحلة بيزيد 1.
+/** بيزيد عدّادات بسطر اليوم الواحد بـtraffic_daily (deltas: {عمود: مقدار})،
+ *  وبيجمع أي صفوف مكررة لليوم بأول سطر وبيحذف الباقي، بلا فقدان أعداد. جوّا القفل. */
+function trafficAdd_(deltas) {
+  ensureSheet_('traffic_daily', TRAFFIC_COLS_);
+  ensureCols_('traffic_daily', TRAFFIC_COLS_);
+  const t = table_('traffic_daily');
+  const day = Utilities.formatDate(new Date(), ss_().getSpreadsheetTimeZone(), 'yyyy-MM-dd');
+  const sameDay = [];
+  t.rows.forEach(function (r, i) { if (trafficDayKey_(r[t.col('date')]) === day) sameDay.push(i); });
+  const patch = { date: day };
+  TRAFFIC_COLS_.slice(1).forEach(function (c) {
+    patch[c] = sameDay.reduce(function (sum, i) { return sum + (Number(t.rows[i][t.col(c)]) || 0); }, 0)
+             + (Number(deltas[c]) || 0);
+  });
+  if (!sameDay.length) {
+    appendRow_(t, patch);
+    const last = t.sh.getLastRow();
+    t.sh.getRange(last, 1).setNumberFormat('@').setValue(day);   // التاريخ نص، حتى ما يرجع Date
+  } else {
+    t.sh.getRange(sameDay[0] + 2, 1).setNumberFormat('@');
+    updateRow_(t, sameDay[0], patch);
+    for (let k = sameDay.length - 1; k >= 1; k--) t.sh.deleteRow(sameDay[k] + 2);
+  }
+}
+
+/** req: { vid, stage } — رحلة الزائر مو مسجل: عدّاد تجميعي، سطر واحد لليوم وعمود المرحلة بيزيد 1.
  *  نفس الجهاز ونفس المرحلة بينعد مرة باليوم (كاش 6 ساعات + خنق الواجهة بالجلسة). */
 function funnelStage_(req) {
   const vid = String(req.vid || ''), stage = String(req.stage || '');
@@ -333,26 +365,31 @@ function funnelStage_(req) {
   if (cache.get(ck)) return { ok: true, dup: true };
   cache.put(ck, '1', 21600);
   return withLock_(function () {
-    ensureSheet_('traffic_daily', TRAFFIC_COLS_);
-    const t = table_('traffic_daily');
-    const sameDay = [];
-    t.rows.forEach(function (r, i) { if (trafficDayKey_(r[t.col('date')]) === day) sameDay.push(i); });
-    if (!sameDay.length) {
-      const row = { date: day }; TRAFFIC_COLS_.slice(1).forEach(function (c) { row[c] = 0; }); row[stage] = 1;
-      appendRow_(t, row);
-      const last = t.sh.getLastRow();
-      t.sh.getRange(last, 1).setNumberFormat('@').setValue(day);
-    } else {
-      // منجمع أي صفوف مكررة لليوم (من قبل الإصلاح) بأول سطر ومنحذف الباقي، بلا فقدان أعداد
-      const patch = { date: day };
-      TRAFFIC_COLS_.slice(1).forEach(function (c) {
-        patch[c] = sameDay.reduce(function (sum, i) { return sum + (Number(t.rows[i][t.col(c)]) || 0); }, 0);
-      });
-      patch[stage] += 1;
-      t.sh.getRange(sameDay[0] + 2, 1).setNumberFormat('@');
-      updateRow_(t, sameDay[0], patch);
-      for (let k = sameDay.length - 1; k >= 1; k--) t.sh.deleteRow(sameDay[k] + 2);
+    const deltas = {}; deltas[stage] = 1;
+    trafficAdd_(deltas);
+    return { ok: true };
+  });
+}
+
+/** req: { token, minutes, final, total_minutes } — مدة قعدة المسجل النشطة الظاهرة عالشاشة.
+ *  الواجهة بتجمع زمن الظهور عبر صفحات نفس الجلسة وبتبعت الزيادة عند الإخفاء/الإغلاق بس،
+ *  وعند نهاية الجلسة (final) بتبعت مجموعها حتى تنحسب جلسة وحدة وفئة مدة وحدة.
+ *  بيتجمع كلو بسطر اليوم: member_sessions + member_minutes + فئة dur_*، بلا صف لكل شخص. */
+function memberDuration_(req) {
+  const s = sessionUser_(req);
+  if (!s.ok) return s;
+  const minutes = Math.min(240, Math.max(0, Number(req.minutes) || 0));
+  const fin = req.final === true;
+  const total = Math.min(600, Math.max(0, Number(req.total_minutes) || 0));
+  if (!minutes && !fin) return { ok: true, skipped: true };
+  return withLock_(function () {
+    const deltas = { member_minutes: Math.round(minutes * 10) / 10 };
+    if (fin) {
+      deltas.member_sessions = 1;
+      deltas[total < 1 ? 'dur_lt1' : total < 5 ? 'dur_1_5' : total < 15 ? 'dur_5_15'
+             : total < 30 ? 'dur_15_30' : 'dur_30p'] = 1;
     }
+    trafficAdd_(deltas);
     return { ok: true };
   });
 }

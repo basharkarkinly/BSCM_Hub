@@ -139,7 +139,7 @@
 
   function esc(t) { return (t == null ? "" : String(t)).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;").replace(/'/g,"&#39;"); }
 
-  // التجميع حسب عمود الوصف بتبويب courses (نوع المادة): أساسية / مشتركة / تسويق / موارد بشرية / مصارف / لغة
+  // التجميع حسب عمود الوصف بتبويب courses (نوع المادة): أساسية / مشتركة / تسويق / موارد بشرية / مصارف / برنامج اللغة (ENG_PT ومراجعة المستوى بنفس الوصف حرفياً حتى يتجمعوا مع بعض بآخر الأساسية)
   var TRACKS = [
     { id: "mk", name: "تسويق",       re: /تسويق/ },
     { id: "hr", name: "موارد بشرية", re: /موارد\s*بشري/ },
@@ -147,7 +147,7 @@
   ];
   function kindOf(c) {
     var d = String(c.description || "");
-    if (/[اأ]ساسي|لغة|English/i.test(d)) return "basic";
+    if (/[اأ]ساسي|برنامج اللغة|لغة|English/i.test(d)) return "basic";
     if (TRACKS.some(function (t) { return t.re.test(d); })) return "track";
     return "common";   // مشتركة، أو أي وصف ما منعرفو
   }
@@ -169,8 +169,8 @@
     if (!list.length) { grid.innerHTML = '<div class="soon-box">ما في مقررات متاحة حالياً.</div>'; return; }
     var basic = [], common = [];
     list.forEach(function (c) { var k = kindOf(c); if (k === "basic") basic.push(c); else if (k === "common") common.push(c); });
-    var isLang = function (c) { return /لغة|English/i.test(String(c.description || "")); };
-    basic.sort(function (a, b) { return (isLang(a) - isLang(b)) || byCode(a, b); });   // الإنكليزي آخر الأساسية
+    var isLang = function (c) { return /برنامج اللغة|لغة|English/i.test(String(c.description || "")); };
+    basic.sort(function (a, b) { return (isLang(a) - isLang(b)) || ((a.code === "ENG_PT" ? 0 : 1) - (b.code === "ENG_PT" ? 0 : 1)) || byCode(a, b); });   // برنامج اللغة آخر الأساسية: تحديد المستوى أولاً وبعده مراجعة المستوى جنبو
     common.sort(byCode);
     var per = TRACKS.map(function (t) {
       return list.filter(function (c) { return t.re.test(String(c.description || "")); }).sort(byCode);

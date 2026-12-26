@@ -83,6 +83,10 @@ function doPost(e) {
       case 'reviewLater':    return json_(withLock_(() => reviewLater_(req)));
       case 'submitReview':   return json_(withLock_(() => submitReview_(req)));
       case 'getReviews':     return json_(getReviews_());
+      // حفلة الألف (Celebrate.gs): تخمين رقم التسجيل + اقتراح تطوير، مرة وحدة لكل حساب
+      case 'celeb1000State':   return json_(celeb1000State_(req));
+      case 'celeb1000Guess':   return json_(celeb1000Guess_(req));
+      case 'celeb1000Suggest': return json_(celeb1000Suggest_(req));
       default:             return json_({ ok: false, error: 'UNKNOWN_ACTION' });
     }
   } catch (err) {

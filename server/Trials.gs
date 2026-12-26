@@ -47,6 +47,7 @@ function setupTrials() {
   if (old) ss_().deleteSheet(old);
   ensureCols_('users', ['opens']);
   ensureSheet_('traffic_daily', TRAFFIC_COLS_);
+  compactTrafficDaily_();
   setupFunnel_();
 }
 
@@ -293,7 +294,36 @@ function memberOpen_(req) {
   });
 }
 
-/** req: { vid, stage } — عدّاد مجمع باليوم لمرحلة توقف الزائر، بلا داتا شخصية.
+/** مفتاح اليوم من خلية date: الشيت بيحوّل "2026-12-25" لكائن Date،
+ *  فالمقارنة النصية المباشرة بتفشل وكل حدث كان يفتح سطر جديد. منوحّد الصيغة هون. */
+function trafficDayKey_(v) {
+  if (v instanceof Date) return Utilities.formatDate(v, ss_().getSpreadsheetTimeZone(), 'yyyy-MM-dd');
+  return String(v || '').slice(0, 10);
+}
+
+/** بيجمع صفوف traffic_daily المكررة: سطر واحد لليوم ومجموع كل عمود، بلا فقدان أي عدد.
+ *  بينادى من setupTrials() مرة وحدة بعد اللصق. */
+function compactTrafficDaily_() {
+  ensureSheet_('traffic_daily', TRAFFIC_COLS_);
+  const t = table_('traffic_daily'), byDay = {};
+  t.rows.forEach(function (r) {
+    const day = trafficDayKey_(r[t.col('date')]);
+    if (!/^\d{4}-\d{2}-\d{2}$/.test(day)) return;
+    const agg = byDay[day] || (byDay[day] = { date: day });
+    TRAFFIC_COLS_.slice(1).forEach(function (c) { agg[c] = (agg[c] || 0) + (Number(r[t.col(c)]) || 0); });
+  });
+  const days = Object.keys(byDay).sort();
+  const values = days.map(function (d) { return TRAFFIC_COLS_.map(function (c) { return byDay[d][c] === undefined ? 0 : byDay[d][c]; }); });
+  if (t.rows.length) t.sh.getRange(2, 1, t.rows.length, TRAFFIC_COLS_.length).clearContent();
+  if (values.length) {
+    const range = t.sh.getRange(2, 1, values.length, TRAFFIC_COLS_.length);
+    t.sh.getRange(2, 1, values.length, 1).setNumberFormat('@');   // التاريخ نص، حتى ما يرجع Date
+    range.setValues(values);
+  }
+  console.log('traffic_daily: ' + t.rows.length + ' سطر صاروا ' + values.length + ' سطر (سطر لليوم).');
+}
+
+/** req: { vid, stage } — عدّاد تجميعي: سطر واحد لليوم، وعمود المرحلة بيزيد 1.
  *  نفس الجهاز ونفس المرحلة بينعد مرة باليوم (كاش 6 ساعات + خنق الواجهة بالجلسة). */
 function funnelStage_(req) {
   const vid = String(req.vid || ''), stage = String(req.stage || '');
@@ -304,9 +334,25 @@ function funnelStage_(req) {
   cache.put(ck, '1', 21600);
   return withLock_(function () {
     ensureSheet_('traffic_daily', TRAFFIC_COLS_);
-    const t = table_('traffic_daily'), i = findRow_(t, 'date', day);
-    if (i < 0) { const row = { date: day }; row[stage] = 1; appendRow_(t, row); }
-    else { const patch = {}; patch[stage] = (Number(t.rows[i][t.col(stage)]) || 0) + 1; updateRow_(t, i, patch); }
+    const t = table_('traffic_daily');
+    const sameDay = [];
+    t.rows.forEach(function (r, i) { if (trafficDayKey_(r[t.col('date')]) === day) sameDay.push(i); });
+    if (!sameDay.length) {
+      const row = { date: day }; TRAFFIC_COLS_.slice(1).forEach(function (c) { row[c] = 0; }); row[stage] = 1;
+      appendRow_(t, row);
+      const last = t.sh.getLastRow();
+      t.sh.getRange(last, 1).setNumberFormat('@').setValue(day);
+    } else {
+      // منجمع أي صفوف مكررة لليوم (من قبل الإصلاح) بأول سطر ومنحذف الباقي، بلا فقدان أعداد
+      const patch = { date: day };
+      TRAFFIC_COLS_.slice(1).forEach(function (c) {
+        patch[c] = sameDay.reduce(function (sum, i) { return sum + (Number(t.rows[i][t.col(c)]) || 0); }, 0);
+      });
+      patch[stage] += 1;
+      t.sh.getRange(sameDay[0] + 2, 1).setNumberFormat('@');
+      updateRow_(t, sameDay[0], patch);
+      for (let k = sameDay.length - 1; k >= 1; k--) t.sh.deleteRow(sameDay[k] + 2);
+    }
     return { ok: true };
   });
 }

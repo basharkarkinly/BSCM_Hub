@@ -17,7 +17,7 @@ const CH9_FLASHCARDS = [
   "back": "تحديد ← تقييم ← استجابة ← مراقبة الاستجابة."
  },
  {
-  "front": "RBS",
+  "front": "RBS (Risk Breakdown Structure)",
   "back": "هيكل تقسيم المخاطر: المخاطر بفئات بمستويات تفصيل متزايدة (نفس إطار WBS)."
  },
  {
@@ -37,7 +37,7 @@ const CH9_FLASHCARDS = [
   "back": "أحمر (يمين فوق، أولوية أولى) · أصفر (النص) · أخضر (يسار تحت، غالباً منتجاهلو)."
  },
  {
-  "front": "FMEA",
+  "front": "FMEA (Failure Mode and Effects Analysis)",
   "back": "Risk Value = Impact × Probability × Detection، كل بُعد 1–5، والحد الأقصى 125."
  },
  {

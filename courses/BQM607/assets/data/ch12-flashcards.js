@@ -25,7 +25,7 @@ const CH12_FLASHCARDS = [
   "back": "أهم وأحرج نشاط. بدو نطاق واضح، إدارة تغيير بمشاركة الزبون، وإشراك المستخدمين. الشروط قبل البدء."
  },
  {
-  "front": "BOOT",
+  "front": "BOOT (Build · Own · Operate · Transfer)",
   "back": "Build, Own, Operate, Transfer: المقاول بيبني وبيتملّك وبيشغّل لفترة وبعدين بينقل للزبون."
  },
  {

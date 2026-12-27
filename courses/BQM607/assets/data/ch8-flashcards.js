@@ -29,27 +29,27 @@ const CH8_FLASHCARDS = [
   "back": "إلكتروني، يدوي، تفتيش بالموقع، مقابلات مباشرة، اجتماعات الفريق."
  },
  {
-  "front": "BCWS",
+  "front": "BCWS (Budgeted Cost of Work Scheduled)",
   "back": "الكلفة التقديرية للعمل المخطط = الموازنة (Baseline)."
  },
  {
-  "front": "BCWP",
+  "front": "BCWP (Budgeted Cost of Work Performed)",
   "back": "الكلفة التقديرية للعمل المنجز = القيمة المكتسبة = نسبة الإنجاز × إجمالي الموازنة."
  },
  {
-  "front": "ACWP",
+  "front": "ACWP (Actual Cost of Work Performed)",
   "back": "الكلفة الفعلية للعمل المنجز."
  },
  {
-  "front": "SV و SPI",
+  "front": "SV (Schedule Variance) و SPI (Schedule Performance Index)",
   "back": "SV = BCWP − BCWS · SPI = BCWP ÷ BCWS. أكبر من 1 = أسرع من الخطة."
  },
  {
-  "front": "CV و CPI",
+  "front": "CV (Cost Variance) و CPI (Cost Performance Index)",
   "back": "CV = BCWP − ACWP · CPI = BCWP ÷ ACWP. أكبر من 1 = عم نصرف أقل من المخطط."
  },
  {
-  "front": "CSI",
+  "front": "CSI (Cost-Schedule Index)",
   "back": "CPI × SPI: الأداء الزمني والمالي معاً."
  },
  {

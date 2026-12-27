@@ -9,7 +9,7 @@ const TERMS_ROUND_1 = [
   "right": "النطاق والزمن والكلفة (والجودة بالنص)"
  },
  {
-  "left": "SMARTE",
+  "left": "SMARTE (Specific · Measurable · Agreed · Realistic · Time-bound · Ethical)",
   "right": "محدد، قابل للقياس، متفق عليه، واقعي، محدد زمنياً، أخلاقي"
  },
  {
@@ -17,7 +17,7 @@ const TERMS_ROUND_1 = [
   "right": "الوثيقة اللي بتعلن رسمياً عن المشروع وبتفوّض مديرو"
  },
  {
-  "left": "WBS",
+  "left": "WBS (Work Breakdown Structure)",
   "right": "تقسيم شغل المشروع لحزم عمل بمستويات"
  },
  {
@@ -25,7 +25,7 @@ const TERMS_ROUND_1 = [
   "right": "مين مسؤول (R) ومين داعم (S) بكل نشاط"
  },
  {
-  "left": "FS",
+  "left": "FS (Finish-to-Start)",
   "right": "النشاط اللاحق ما بيبلّش إلا لما يخلص السابق"
  },
  {
@@ -43,15 +43,15 @@ const TERMS_ROUND_2 = [
   "right": "تخفيف قمم الموارد بالاستفادة من العوم"
  },
  {
-  "left": "SPI",
+  "left": "SPI (Schedule Performance Index)",
   "right": "BCWP ÷ BCWS (أقل من 1 = متأخرين)"
  },
  {
-  "left": "CPI",
+  "left": "CPI (Cost Performance Index)",
   "right": "BCWP ÷ ACWP (أقل من 1 = تجاوز كلفة)"
  },
  {
-  "left": "FMEA",
+  "left": "FMEA (Failure Mode and Effects Analysis)",
   "right": "التأثير × الاحتمال × الكشف (أقصاها 125)"
  },
  {

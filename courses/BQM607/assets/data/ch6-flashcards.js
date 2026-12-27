@@ -37,7 +37,7 @@ const CH6_FLASHCARDS = [
   "back": "أطول مسار بالشبكة = أقل مدة ممكنة للمشروع. أنشطتو عومها صفر."
  },
  {
-  "front": "CPM مقابل PERT",
+  "front": "CPM (Critical Path Method) مقابل PERT (Program Evaluation and Review Technique)",
   "back": "CPM حتمية (مدة وحدة). PERT احتمالية (تلات مدد)."
  },
  {

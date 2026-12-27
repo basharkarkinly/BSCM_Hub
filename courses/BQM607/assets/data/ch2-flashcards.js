@@ -37,15 +37,15 @@ const CH2_FLASHCARDS = [
   "back": "أعلى شي بالبداية وبتنخفض تدريجياً، لأنو كلفة كل تغيير بتزيد."
  },
  {
-  "front": "PMI",
+  "front": "PMI (Project Management Institute)",
   "back": "معهد إدارة المشاريع: جمعية مهنية غير ربحية بأمريكا، أسّسها 5 متطوعين عام 1969."
  },
  {
-  "front": "PMP",
+  "front": "PMP (Project Management Professional)",
   "back": "شهادة «محترف إدارة المشاريع» المهنية اللي بيمنحها PMI. أول امتحان 1984."
  },
  {
-  "front": "PMBOK",
+  "front": "PMBOK (Project Management Body of Knowledge)",
   "back": "دليل المعرفة في إدارة المشاريع من PMI (1987)، فيه 10 مجالات معرفية."
  },
  {
@@ -53,7 +53,7 @@ const CH2_FLASHCARDS = [
   "back": "التكامل، النطاق، الزمن، التكاليف، الجودة، الموارد البشرية، الاتصالات، المخاطر، المشتريات، أصحاب المصلحة."
  },
  {
-  "front": "IPMA",
+  "front": "IPMA (International Project Management Association)",
   "back": "الرابطة الدولية لإدارة المشاريع، مقرها سويسرا."
  }
 ];

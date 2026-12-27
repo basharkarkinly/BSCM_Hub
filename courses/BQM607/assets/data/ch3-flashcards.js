@@ -1,7 +1,7 @@
 /* BQM607 — بطاقات فلاش الفصل 3 */
 const CH3_FLASHCARDS = [
  {
-  "front": "SMARTE",
+  "front": "SMARTE (Specific · Measurable · Agreed · Realistic · Time-bound · Ethical)",
   "back": "محددة، قابلة للقياس، متفق عليها، واقعية، محدودة الوقت والتكلفة، أخلاقية."
  },
  {
@@ -29,7 +29,7 @@ const CH3_FLASHCARDS = [
   "back": "لأي حد لازم يتغيّر تقييم بديل على معيار حتى يتغيّر ترتيبو."
  },
  {
-  "front": "NPV",
+  "front": "NPV (Net Present Value)",
   "back": "مجموع القيم الحالية لكل التدفقات النقدية (الواردة والصادرة): NPV = I0 + Σ Ft/(1+k)^t."
  },
  {
@@ -37,7 +37,7 @@ const CH3_FLASHCARDS = [
   "back": "موجبة = مجدي، سالبة = مو مجدي. وبين بديلين منختار الأعلى."
  },
  {
-  "front": "ROI",
+  "front": "ROI (Return on Investment)",
   "back": "(العوائد − التكاليف) ÷ التكاليف. مثال: (110 − 100) ÷ 100 = 10%."
  },
  {

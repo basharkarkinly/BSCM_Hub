@@ -5,11 +5,11 @@ const CH10_FLASHCARDS = [
   "back": "الوعي الذاتي، التنظيم الذاتي، التعاطف، إدارة العلاقات. وبتزيد أهميتو مع تعقيد المشروع."
  },
  {
-  "front": "MBTI",
+  "front": "MBTI (Myers-Briggs Type Indicator)",
   "back": "مايرز بريجز (من نظريات Carl Jung): 16 نوع من 4 أزواج E/I، S/N، T/F، J/P. ما في نوع أحسن."
  },
  {
-  "front": "DISC",
+  "front": "DISC (Dominance · Influence · Steadiness · Conscientiousness)",
   "back": "الهيمنة/الدافع، الحافز/التأثير، التقديم/الثبات، الامتثال/الضمير، من ارتباطات الكلمات."
  },
  {

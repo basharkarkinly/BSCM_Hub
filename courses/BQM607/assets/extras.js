@@ -1082,18 +1082,83 @@ const BQM607_GLOSSARY = [["PMI", "Project Management Institute", "معهد إد�
       + (g[1] !== g[0] ? ' <bdi dir="ltr">(' + g[1] + ')</bdi>' : '')
       + ' — ' + g[2] + '</div>';
   }
+  /* كل ذكر، مو بس أول ذكر: أي رمز أو مصطلح بيظهر بجسم الدرس
+     بينكتب اسمو الكامل وبالعربي جنبو هنيك، من نفس جدول المصطلحات.
+     بينترك: صندوق الرموز نفسه، الأزرار والحقول، ويلي اسمو الكامل
+     مكتوب جنبو أصلاً بالنص. */
+  function annotateBody(){
+    var roots = document.querySelectorAll('.lesson-header, .wrap.content');
+    if (!roots.length) return;
+    var byText = {};
+    BQM607_GLOSSARY.forEach(function(g){
+      byText[g[0]] = g;
+      if (g[1] !== g[0]) byText[g[1]] = g;
+    });
+    byText['Deliverables'] = byText['Deliverable'];
+    byText['Bottom-Up'] = byText['Bottom-up'];
+    var names = Object.keys(byText).sort(function(a,b){ return b.length - a.length; });
+    var esc = function(t){ return t.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'); };
+    var re = new RegExp('(^|[^A-Za-z0-9])(' + names.map(esc).join('|') + ')(?![A-Za-z0-9])', 'g');
+    var skipSel = '#symbols-box, script, style, button, input, select, textarea, .term-full, [data-no-term]';
+    var count = 0;
+    roots.forEach(function(root){
+      var walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT, {
+        acceptNode: function(node){
+          if (!node.nodeValue.trim()) return NodeFilter.FILTER_REJECT;
+          var el = node.parentElement;
+          if (!el || el.closest(skipSel)) return NodeFilter.FILTER_REJECT;
+          return NodeFilter.FILTER_ACCEPT;
+        }
+      });
+      var nodes = [];
+      while (walker.nextNode()) nodes.push(walker.currentNode);
+      nodes.forEach(function(node){
+        var text = node.nodeValue, frag = null, last = 0, m;
+        re.lastIndex = 0;
+        while ((m = re.exec(text))) {
+          var g = byText[m[2]];
+          var start = m.index + m[1].length;
+          var before = text.slice(0, start), after = text.slice(start + m[2].length);
+          var alreadyFull = /^\s*[(—-]\s*/.test(after)
+            && (after.indexOf(g[1]) >= 0 && after.indexOf(g[1]) < 12
+                || after.indexOf(g[2].split(' (')[0].split(' =')[0]) >= 0
+                   && after.indexOf(g[2].split(' (')[0].split(' =')[0]) < 12);
+          var insideParens = /\(\s*$/.test(before) && m[2] === g[1] && g[1] !== g[0];
+          if (alreadyFull || insideParens) continue;
+          if (!frag) frag = document.createDocumentFragment();
+          frag.appendChild(document.createTextNode(text.slice(last, start) + m[2]));
+          var span = document.createElement('span');
+          span.className = 'term-full';
+          span.setAttribute('style', 'font-size:.82em;font-weight:600;opacity:.78');
+          span.innerHTML = ' (' + (m[2] !== g[1]
+            ? '<bdi dir="ltr">' + g[1] + '</bdi> — ' + g[2]
+            : g[2]) + ')';
+          frag.appendChild(span);
+          last = start + m[2].length;
+          count++;
+        }
+        if (frag) {
+          frag.appendChild(document.createTextNode(text.slice(last)));
+          node.parentNode.replaceChild(frag, node);
+        }
+      });
+    });
+    return count;
+  }
   function mount(){
     var m = /chapter-(\d+)-lesson\.html/.exec(location.pathname);
     if (m) {
       var ch = +m[1];
       var items = BQM607_GLOSSARY.filter(function(g){ return g[3].indexOf(ch) >= 0; });
       var intro = document.querySelector('.chapter-intro-box');
-      if (!items.length || !intro || document.getElementById('symbols-box')) return;
-      var box = document.createElement('div');
-      box.className = 'chapter-intro-box'; box.id = 'symbols-box';
-      box.style.marginTop = '14px';
-      box.innerHTML = '<h4>🔣 رموز هالفصل — الرمز واسمو الكامل</h4>' + items.map(row).join('');
-      intro.parentNode.insertBefore(box, intro.nextSibling);
+      if (items.length && intro && !document.getElementById('symbols-box')) {
+        var box = document.createElement('div');
+        box.className = 'chapter-intro-box'; box.id = 'symbols-box';
+        box.style.marginTop = '14px';
+        box.innerHTML = '<h4>🔣 رموز هالفصل — الرمز واسمو الكامل</h4>' + items.map(row).join('');
+        intro.parentNode.insertBefore(box, intro.nextSibling);
+      }
+      annotateBody();
       return;
     }
     if (/quick-reference\.html/.test(location.pathname)) {

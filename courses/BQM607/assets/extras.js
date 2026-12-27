@@ -1070,3 +1070,42 @@ function renderClosureChecklist(containerId, cfg){
   }
   draw();
 }
+
+/* ---------- رموز ومصطلحات المادة: الرمز وجنبو اسمو الكامل ----------
+   مصدر واحد: صندوق «رموز هالفصل» بأعلى كل درس، وجدول المصطلحات الكامل
+   بصفحة المراجعة (quick-reference). كل بند: [الرمز, الاسم الكامل, بالعربي, فصولو] */
+const BQM607_GLOSSARY = [["PMI", "Project Management Institute", "معهد إدارة المشاريع", [1, 2]], ["PMP", "Project Management Professional", "شهادة محترف إدارة المشاريع", [2]], ["PMBOK", "Project Management Body of Knowledge", "دليل المعرفة في إدارة المشاريع", [2]], ["IPMA", "International Project Management Association", "الرابطة الدولية لإدارة المشاريع", [2]], ["PRINCE2", "Projects in Controlled Environments", "منهجية إدارة مشاريع بريطانية", [2]], ["ITIL", "Information Technology Infrastructure Library", "مكتبة البنية التحتية لتقنية المعلومات", [2]], ["ISO", "International Organization for Standardization", "المنظمة الدولية للتوحيد القياسي", [2]], ["SMARTE", "Specific · Measurable · Agreed · Realistic · Time-bound · Ethical", "محدد · قابل للقياس · متفق عليه · واقعي · محدد زمنياً · أخلاقي", [3]], ["NPV", "Net Present Value", "القيمة الحالية الصافية", [3]], ["ROI", "Return on Investment", "العائد على الاستثمار", [3]], ["SOW", "Statement of Work", "بيان العمل", [4, 5]], ["WBS", "Work Breakdown Structure", "هيكل تقسيم العمل", [2, 4, 5, 6, 9]], ["OBS", "Organization Breakdown Structure", "هيكل تقسيم المنظمة", [4]], ["FS", "Finish-to-Start", "نهاية ← بداية: اللاحق بيبلّش بس يخلص السابق", [5]], ["SS", "Start-to-Start", "بداية ← بداية: اللاحق بيبلّش مع بداية السابق", [5]], ["FF", "Finish-to-Finish", "نهاية ← نهاية: اللاحق ما بينتهي قبل السابق", [5]], ["SF", "Start-to-Finish", "بداية ← نهاية: اللاحق ما بينتهي إلا ليبدأ السابق", [5]], ["AOA", "Activity on Arrow", "الأنشطة على الأسهم", [5]], ["AON", "Activity on Node", "الأنشطة في العقد", [5]], ["CPM", "Critical Path Method", "طريقة المسار الحرج", [5, 6]], ["PERT", "Program Evaluation and Review Technique", "تقنية تقييم ومراجعة البرامج (التقدير بتلات نقاط)", [6]], ["ES", "Early Start", "البداية المبكرة", [6]], ["EF", "Early Finish", "النهاية المبكرة", [6]], ["LS", "Late Start", "البداية المتأخرة", [6]], ["LF", "Late Finish", "النهاية المتأخرة", [6]], ["EVA", "Earned Value Analysis", "تحليل القيمة المكتسبة", [8]], ["BCWS", "Budgeted Cost of Work Scheduled", "كلفة الشغل المخطط حسب الموازنة", [8]], ["BCWP", "Budgeted Cost of Work Performed", "كلفة الشغل المنجز حسب الموازنة (القيمة المكتسبة)", [8]], ["ACWP", "Actual Cost of Work Performed", "الكلفة الفعلية للشغل المنجز", [8]], ["SV", "Schedule Variance", "انحراف الجدول = BCWP − BCWS", [8]], ["CV", "Cost Variance", "انحراف الكلفة = BCWP − ACWP", [8]], ["SPI", "Schedule Performance Index", "مؤشر أداء الجدول = BCWP ÷ BCWS", [8]], ["CPI", "Cost Performance Index", "مؤشر أداء الكلفة = BCWP ÷ ACWP", [8]], ["CSI", "Cost-Schedule Index", "مؤشر الكلفة والجدول = CPI × SPI", [8]], ["BAC", "Budget at Completion", "موازنة نهاية المشروع", [8]], ["TAC", "Time at Completion", "زمن نهاية المشروع", [8]], ["RBS", "Risk Breakdown Structure", "هيكل تقسيم المخاطر", [9]], ["FMEA", "Failure Mode and Effects Analysis", "تحليل نمط الفشل وتأثيراته", [9]], ["MBTI", "Myers-Briggs Type Indicator", "مؤشر مايرز-بريغز لأنماط الشخصية", [10]], ["DISC", "Dominance · Influence · Steadiness · Conscientiousness", "أداة أنماط سلوك: الهيمنة · التأثير · الثبات · الالتزام", [10]], ["ISTJ", "Introverted · Sensing · Thinking · Judging", "نمط شخصية بمؤشر MBTI (مثال بالدرس)", [10]], ["PMO", "Project Management Office", "مكتب إدارة المشاريع", [11]], ["BOOT", "Build · Own · Operate · Transfer", "بناء · تملّك · تشغيل · نقل", [12]], ["Deliverable", "Deliverable", "الناتج اللي بيتسلّم", [4]], ["Project Charter", "Project Charter", "ميثاق المشروع", [3]], ["Project Scope Statement", "Project Scope Statement", "بيان نطاق المشروع", [4]], ["Work Package", "Work Package", "حزمة العمل", [4]], ["Cost Account", "Cost Account", "حساب الكلفة", [4]], ["Rolling Wave Planning", "Rolling Wave Planning", "التخطيط بالموجات المتدحرجة", [5]], ["Lag", "Lag", "التخلّف: تأخير بين نشاطين", [5]], ["Lead", "Lead", "القيادة: تقديم بداية اللاحق", [5]], ["Dummy", "Dummy Activity", "النشاط الوهمي", [5]], ["Gantt Chart", "Gantt Chart", "مخطط غانت", [6]], ["Float / Slack", "Float / Slack", "العوم", [6]], ["Fast Tracking", "Fast Tracking", "التتبع السريع", [2]], ["Bottom-up", "Bottom-up Estimating", "التقدير التصاعدي (من تحت لفوق)", [8]], ["Resource Levelling", "Resource Levelling", "تسوية الموارد", [7]], ["Heuristics", "Heuristics", "القواعد التجريبية", [7]], ["S-Curve", "S-Curve", "منحني S", [8]], ["Baseline", "Baseline", "خط الأساس", [8]], ["Earned Value", "Earned Value", "القيمة المكتسبة", [8]], ["Risk Register", "Risk Register", "سجل المخاطر", [9]], ["Risk Profile", "Risk Profile", "ملف المخاطر", [9]]];
+(function(){
+  function row(g){
+    return '<div style="padding:7px 0;border-bottom:1px solid rgba(127,127,127,.18);line-height:1.7">'
+      + '<bdi dir="ltr" style="font-weight:800">' + g[0] + '</bdi>'
+      + (g[1] !== g[0] ? ' <bdi dir="ltr">(' + g[1] + ')</bdi>' : '')
+      + ' — ' + g[2] + '</div>';
+  }
+  function mount(){
+    var m = /chapter-(\d+)-lesson\.html/.exec(location.pathname);
+    if (m) {
+      var ch = +m[1];
+      var items = BQM607_GLOSSARY.filter(function(g){ return g[3].indexOf(ch) >= 0; });
+      var intro = document.querySelector('.chapter-intro-box');
+      if (!items.length || !intro || document.getElementById('symbols-box')) return;
+      var box = document.createElement('div');
+      box.className = 'chapter-intro-box'; box.id = 'symbols-box';
+      box.style.marginTop = '14px';
+      box.innerHTML = '<h4>🔣 رموز هالفصل — الرمز واسمو الكامل</h4>' + items.map(row).join('');
+      intro.parentNode.insertBefore(box, intro.nextSibling);
+      return;
+    }
+    if (/quick-reference\.html/.test(location.pathname)) {
+      var formulas = document.getElementById('formulas');
+      if (!formulas || document.getElementById('glossary')) return;
+      var block = document.createElement('div');
+      block.className = 'block'; block.id = 'glossary';
+      block.innerHTML = '<h2><span class="idx">🔣</span> كل رموز ومصطلحات المادة — الاسم الكامل</h2>'
+        + BQM607_GLOSSARY.map(row).join('');
+      formulas.parentNode.insertBefore(block, formulas.nextSibling);
+    }
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', mount);
+  else mount();
+})();

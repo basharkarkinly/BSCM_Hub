@@ -251,6 +251,7 @@ img{ max-width:100%; }
   display:flex; align-items:center; justify-content:center;
   font-size:.95rem; flex-shrink:0;
 }
+.block h2 .h2-txt{ flex:1; min-width:0; overflow-wrap:break-word; }
 .block p{ margin:0 0 14px; }
 .block ul, .block ol{ margin:0 0 14px; padding-inline-start:22px; }
 .block li{ margin-bottom:6px; }
@@ -597,6 +598,10 @@ details.accordion .accordion-body{ padding:16px 18px; }
 .flash-front .flash-txt.fc-list .fc-line{ border-bottom-color:rgba(255,255,255,.2); }
 .flash-face .fc-ltr{ unicode-bidi:isolate; direction:ltr; }
 .flash-face .fc-nowrap, .flash-face .fc-glue{ white-space:nowrap; }
+/* الاسم الكامل جنب الرمز بينزل عسطر جديد بدل ما يطلع برّا البطاقة */
+.flash-face .term-full{ white-space:normal; }
+/* وجه البطاقة: الاسم بينزل كامل عسطر، وبينكسر بس إذا أعرض من البطاقة (خط الجهاز مكبّر) */
+.flash-front .fc-nowrap{ display:inline-block; max-width:100%; white-space:normal; }
 /* الصيغة ما بتنكسر بالنص */
 .flash-face .katex{ display:inline-block; white-space:nowrap; direction:ltr; unicode-bidi:isolate; max-width:100%; overflow-x:auto; overflow-y:hidden; vertical-align:middle; font-size:1.05em; }
 

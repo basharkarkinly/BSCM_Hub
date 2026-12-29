@@ -1143,6 +1143,17 @@ const BQM607_GLOSSARY = [["PMI", "Project Management Institute", "معهد إد�
         }
       });
     });
+    /* العنوان flex: كل قطعة نص كانت تصير عمود لحالها وتطلع برّا الشاشة،
+       فمنجمع كل نص العنوان بقطعة وحدة جنب الرقم. */
+    document.querySelectorAll('.block h2').forEach(function(h){
+      if (!h.querySelector('.term-full')) return;
+      var box = document.createElement('span');
+      box.className = 'h2-txt';
+      Array.prototype.slice.call(h.childNodes).forEach(function(n){
+        if (!(n.classList && n.classList.contains('idx'))) box.appendChild(n);
+      });
+      h.appendChild(box);
+    });
     return count;
   }
   function mount(){

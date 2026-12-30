@@ -3,8 +3,8 @@ const CH5_POOL = [
  {
   "origin": "bank",
   "type": "tf",
-  "question": "True or false: A single model approach has been used as a tool for analyzing negotiation.",
-  "question_ar": "صح أم خطأ: استُعمل منهج نموذج واحد كأداة لتحليل التفاوض.",
+  "question": "A single model approach has been used as tool for analyzing aspects of negotiation and related interactions.",
+  "question_ar": "استُعمل منهج نموذج واحد كأداة لتحليل جوانب التفاوض والتفاعلات المرتبطة.",
   "answer": false,
   "options": [
    "True",
@@ -15,7 +15,7 @@ const CH5_POOL = [
    "خطأ"
   ],
   "answerIndex": 1,
-  "explanation": "الكتاب يقول إن مناهج نمذجة متنوعة استُعملت، لا نموذجاً واحداً.",
+  "explanation": "خطأ: الكتاب بيقول مناهج نمذجة متنوعة استُعملت، لا نموذج واحد.",
   "examLikely": true,
   "ref": {
    "url": "chapters/chapter-5-lesson.html#s1",
@@ -25,8 +25,8 @@ const CH5_POOL = [
  {
   "origin": "bank",
   "type": "tf",
-  "question": "True or false: A zero-sum game and the Prisoner's Dilemma are two-person games.",
-  "question_ar": "صح أم خطأ: لعبة المجموع الصفري ومعضلة السجين لعبتا شخصين.",
+  "question": "A zero-sum game and Prisoner Dilemma are two-person games",
+  "question_ar": "لعبة المجموع الصفري ومعضلة السجين لعبتا شخصين.",
   "answer": true,
   "options": [
    "True",
@@ -37,7 +37,7 @@ const CH5_POOL = [
    "خطأ"
   ],
   "answerIndex": 0,
-  "explanation": "كلاهما من Two-Person Games (ألعاب الشخصين).",
+  "explanation": "صح: كلاهما من Two-Person Games (ألعاب الشخصين).",
   "examLikely": true,
   "ref": {
    "url": "chapters/chapter-5-lesson.html#s4",
@@ -47,8 +47,8 @@ const CH5_POOL = [
  {
   "origin": "bank",
   "type": "tf",
-  "question": "True or false: The RADPAC Model is only used in small business.",
-  "question_ar": "صح أم خطأ: نموذج رادباك يُستعمل فقط في الأعمال الصغيرة.",
+  "question": "RADPAC Model of Negotiation is a only used model of negotiation in small business.",
+  "question_ar": "نموذج رادباك للتفاوض هو النموذج الوحيد المستعمل في الأعمال الصغيرة.",
   "answer": false,
   "options": [
    "True",
@@ -59,7 +59,7 @@ const CH5_POOL = [
    "خطأ"
   ],
   "answerIndex": 1,
-  "explanation": "RADPAC Model (نموذج رادباك) واسع الاستعمال في الشركات.",
+  "explanation": "خطأ: RADPAC Model (نموذج رادباك) واسع الاستعمال بالشركات.",
   "examLikely": true,
   "ref": {
    "url": "chapters/chapter-5-lesson.html#s2",
@@ -69,8 +69,8 @@ const CH5_POOL = [
  {
   "origin": "bank",
   "type": "tf",
-  "question": "True or false: Negotiation is a vital part of the manager's job.",
-  "question_ar": "صح أم خطأ: التفاوض جزء حيوي من عمل المدير.",
+  "question": "Negotiation is \"a vital part of the manager's job,\" \"resource trading in real time\".",
+  "question_ar": "التفاوض \"جزء حيوي من شغل المدير\"، \"مقايضة موارد بالوقت الحقيقي\".",
   "answer": true,
   "options": [
    "True",
@@ -81,32 +81,33 @@ const CH5_POOL = [
    "خطأ"
   ],
   "answerIndex": 0,
-  "explanation": "الكتاب يصفه بتبادل موارد بزمن حقيقي.",
-  "examLikely": false,
+  "explanation": "صح: وصف الكتاب للتفاوض عند المدير.",
+  "examLikely": true,
   "ref": {
    "url": "chapters/chapter-5-lesson.html#s6",
    "label": "ارجع للفقرة"
   }
  },
  {
-  "origin": "gen",
-  "type": "tf",
-  "question": "True or false: In the Prisoner's Dilemma, mutual cooperation gives each prisoner four years.",
-  "question_ar": "صح أم خطأ: في معضلة السجين، التعاون المشترك يعطي كل سجين أربع سنوات.",
-  "answer": false,
+  "origin": "bank",
+  "type": "mcq",
+  "question": "In this model, each and every individual involved in negotiation wins.",
+  "question_ar": "بهالنموذج، كل فرد مشارك بالتفاوض بيربح:",
   "options": [
-   "True",
-   "False"
+   "Win-Win Model",
+   "Win-Lose Model",
+   "RAPORT Model"
   ],
   "options_ar": [
-   "صح",
-   "خطأ"
+   "نموذج الربح–الربح",
+   "نموذج الربح–الخسارة",
+   "نموذج رابورت"
   ],
-  "answerIndex": 1,
-  "explanation": "التعاون المشترك سنتان، والانشقاق المشترك أربع سنوات.",
+  "answerIndex": 0,
+  "explanation": "هاد Win-Win Model (نموذج الربح–الربح). ملاحظة: بالكتاب 3 خيارات بس.",
   "examLikely": true,
   "ref": {
-   "url": "chapters/chapter-5-lesson.html#s5",
+   "url": "chapters/chapter-5-lesson.html#s2",
    "label": "ارجع للفقرة"
   }
  },
@@ -126,7 +127,7 @@ const CH5_POOL = [
   ],
   "answerIndex": 1,
   "explanation": "Value (القيمة) دافع، وPrice (السعر) كلفة الصفقة.",
-  "examLikely": true,
+  "examLikely": false,
   "ref": {
    "url": "chapters/chapter-5-lesson.html#s4",
    "label": "ارجع للفقرة"
@@ -138,19 +139,19 @@ const CH5_POOL = [
   "question": "Many models represent:",
   "question_ar": "نماذج كثيرة تمثل:",
   "options": [
-   "The mixed-motive feature of negotiation",
-   "Parties torn between cooperating and competing",
-   "Competing for an agreement close to their own preferences",
+   "the mixed-motive feature of negotiation",
+   "parties are torn between cooperating to get an agreement",
+   "competing to get an acceptable agreement close to their own preferences",
    "All of the above"
   ],
   "options_ar": [
-   "سمة الدافع المختلط في التفاوض",
-   "أطرافاً ممزقة بين التعاون والتنافس",
-   "التنافس على اتفاق قريب من تفضيلاتهم",
+   "خاصية الدافع المختلط بالتفاوض",
+   "الأطراف ممزقة بين التعاون للوصول لاتفاق",
+   "التنافس لاتفاق مقبول قريب من تفضيلاتها",
    "كل ما سبق"
   ],
   "answerIndex": 3,
-  "explanation": "Mixed-Motive (الدافع المختلط) يجمع التعاون والتنافس معاً.",
+  "explanation": "Mixed-Motive (الدافع المختلط) بيجمع التعاون والتنافس، فالجواب كل ما سبق.",
   "examLikely": true,
   "ref": {
    "url": "chapters/chapter-5-lesson.html#s1",
@@ -160,30 +161,28 @@ const CH5_POOL = [
  {
   "origin": "bank",
   "type": "mcq",
-  "question": "Negotiation is defined as:",
-  "question_ar": "يُعرَّف التفاوض بأنه:",
+  "question": "Negotiation is defined:",
+  "question_ar": "التفاوض يُعرَّف بأنه:",
   "options": [
-   "A discussion among individuals to reach a conclusion",
-   "A process where people sit together instead of fighting",
-   "Both A and B",
-   "A court verdict"
+   "a discussion among individuals to reach to a conclusion",
+   "a process where people rather than fighting among themselves sit together uncertainty of information patterns",
+   "A and B"
   ],
   "options_ar": [
-   "نقاش بين أفراد للوصول لاستنتاج",
-   "عملية يجلس فيها الناس معاً بدل القتال",
-   "كل من أ و ب",
-   "حكم محكمة"
+   "مناقشة بين أفراد للوصول لنتيجة",
+   "عملية بيجلس فيها الناس سوا بدل القتال بين بعضن",
+   "أ وب معاً"
   ],
   "answerIndex": 2,
-  "explanation": "التعريفان معاً في الكتاب، والهدف نتيجة Win-Win Model (نموذج الربح–الربح).",
-  "examLikely": false,
+  "explanation": "التعريفان مذكوران، فالجواب أ وب. ملاحظة: بالكتاب 3 خيارات بس.",
+  "examLikely": true,
   "ref": {
    "url": "chapters/chapter-5-lesson.html#s1",
    "label": "ارجع للفقرة"
   }
  },
  {
-  "origin": "bank",
+  "origin": "gen",
   "type": "mcq",
   "question": "Family — In which model does each and every individual involved in negotiation win?",
   "question_ar": "عائلة النماذج: في أي نموذج يربح كل فرد مشارك في التفاوض؟",
@@ -201,7 +200,7 @@ const CH5_POOL = [
   ],
   "answerIndex": 0,
   "explanation": "هذا Win-Win Model (نموذج الربح–الربح) كما في سؤال الكتاب.",
-  "examLikely": true,
+  "examLikely": false,
   "family": "models",
   "ref": {
    "url": "chapters/chapter-5-lesson.html#s1",
@@ -227,7 +226,7 @@ const CH5_POOL = [
   ],
   "answerIndex": 1,
   "explanation": "طرف ربح وطرف بقي غير راضٍ: Win-Lose Model (نموذج الربح–الخسارة).",
-  "examLikely": true,
+  "examLikely": false,
   "family": "models",
   "ref": {
    "url": "chapters/chapter-5-lesson.html#s1",
@@ -253,7 +252,7 @@ const CH5_POOL = [
   ],
   "answerIndex": 2,
   "explanation": "لا أحد استفاد: Lose-Lose Model (نموذج الخسارة–الخسارة).",
-  "examLikely": true,
+  "examLikely": false,
   "family": "models",
   "ref": {
    "url": "chapters/chapter-5-lesson.html#s1",
@@ -315,22 +314,22 @@ const CH5_POOL = [
  {
   "origin": "bank",
   "type": "mcq",
-  "question": "This round includes discussing issues and evaluating the pros and cons of an idea:",
-  "question_ar": "هذه الجولة تشمل مناقشة القضايا وتقييم إيجابيات الفكرة وسلبياتها:",
+  "question": "This round includes discussing issues among the parties involved in negotiation. The pros and cons of an idea are evaluated in this round.",
+  "question_ar": "هالجولة بتشمل مناقشة القضايا بين الأطراف المعنية بالتفاوض، وبيتقيم فيها إيجابيات الفكرة وسلبياتها:",
   "options": [
    "Rapport",
    "Analysis",
    "Debate",
-   "Close"
+   "All of the above"
   ],
   "options_ar": [
    "الألفة",
    "التحليل",
    "النقاش",
-   "الإغلاق"
+   "كل ما سبق"
   ],
   "answerIndex": 2,
-  "explanation": "Debate (النقاش) هي جولة الإيجابيات والسلبيات في RADPAC Model (نموذج رادباك).",
+  "explanation": "Debate (النقاش) جولة الإيجابيات والسلبيات بنموذج رادباك.",
   "examLikely": true,
   "ref": {
    "url": "chapters/chapter-5-lesson.html#s2",
@@ -356,7 +355,7 @@ const CH5_POOL = [
   ],
   "answerIndex": 0,
   "explanation": "Rapport (الألفة) هي الخطوة الأولى.",
-  "examLikely": true,
+  "examLikely": false,
   "ref": {
    "url": "chapters/chapter-5-lesson.html#s2",
    "label": "ارجع للفقرة"
@@ -431,7 +430,7 @@ const CH5_POOL = [
   ],
   "answerIndex": 0,
   "explanation": "هذا تعريف Negotiation Support Systems (أنظمة دعم التفاوض).",
-  "examLikely": true,
+  "examLikely": false,
   "ref": {
    "url": "chapters/chapter-5-lesson.html#s3",
    "label": "ارجع للفقرة"
@@ -481,7 +480,7 @@ const CH5_POOL = [
   ],
   "answerIndex": 1,
   "explanation": "Zero-Sum Game (لعبة المجموع الصفري) كسب طرف على حساب الآخر.",
-  "examLikely": true,
+  "examLikely": false,
   "ref": {
    "url": "chapters/chapter-5-lesson.html#s4",
    "label": "ارجع للفقرة"
@@ -531,7 +530,7 @@ const CH5_POOL = [
   ],
   "answerIndex": 1,
   "explanation": "Cooperate (التعاون) المشترك سنتان لكل منهما.",
-  "examLikely": true,
+  "examLikely": false,
   "ref": {
    "url": "chapters/chapter-5-lesson.html#s5",
    "label": "ارجع للفقرة"
@@ -556,7 +555,7 @@ const CH5_POOL = [
   ],
   "answerIndex": 2,
   "explanation": "Defect (الانشقاق) المشترك أربع سنوات لكل منهما.",
-  "examLikely": true,
+  "examLikely": false,
   "ref": {
    "url": "chapters/chapter-5-lesson.html#s5",
    "label": "ارجع للفقرة"
@@ -581,7 +580,7 @@ const CH5_POOL = [
   ],
   "answerIndex": 3,
   "explanation": "المنشق وحده صفر، وCooperate (التعاون) وحده خمس سنوات كاملة.",
-  "examLikely": true,
+  "examLikely": false,
   "ref": {
    "url": "chapters/chapter-5-lesson.html#s5",
    "label": "ارجع للفقرة"
@@ -631,7 +630,7 @@ const CH5_POOL = [
   ],
   "answerIndex": 1,
   "explanation": "Tit-for-Tat (واحدة بواحدة) تبدأ بالتعاون وتعاقب Defect (الانشقاق) بمثله.",
-  "examLikely": true,
+  "examLikely": false,
   "ref": {
    "url": "chapters/chapter-5-lesson.html#s5",
    "label": "ارجع للفقرة"

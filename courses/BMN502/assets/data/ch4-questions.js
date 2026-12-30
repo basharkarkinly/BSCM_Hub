@@ -3,8 +3,8 @@ const CH4_POOL = [
  {
   "origin": "bank",
   "type": "tf",
-  "question": "True or false: Negotiation can be defined as back-and-forth communication.",
-  "question_ar": "صح أم خطأ: يمكن تعريف التفاوض بأنه تواصل ذهاباً وإياباً.",
+  "question": "Negotiation can be defined as back-and-forth communication.",
+  "question_ar": "يمكن تعريف التفاوض بأنه تواصل ذهاباً وإياباً.",
   "answer": true,
   "options": [
    "True",
@@ -15,7 +15,7 @@ const CH4_POOL = [
    "خطأ"
   ],
   "answerIndex": 0,
-  "explanation": "الكتاب يعرّف Negotiation (التفاوض) بأنه تواصل ذهاب وإياب للوصول لاتفاق بين طرفين أو أكثر.",
+  "explanation": "صح: تعريف الكتاب للتواصل ذهاب وإياب للوصول لاتفاق.",
   "examLikely": true,
   "ref": {
    "url": "chapters/chapter-4-lesson.html#s2",
@@ -25,8 +25,8 @@ const CH4_POOL = [
  {
   "origin": "bank",
   "type": "tf",
-  "question": "True or false: When negotiating, avoiders tend to defer and dodge the confrontational aspects of negotiating.",
-  "question_ar": "صح أم خطأ: عند التفاوض، يميل المتجنّبون إلى تأجيل جوانب المواجهة والتهرّب منها.",
+  "question": "When negotiating, avoiders tend to defer and dodge the confrontational aspects of negotiating",
+  "question_ar": "عند التفاوض، يميل المتجنّبون إلى تأجيل جوانب المواجهة والتهرّب منها.",
   "answer": true,
   "options": [
    "True",
@@ -37,7 +37,7 @@ const CH4_POOL = [
    "خطأ"
   ],
   "answerIndex": 0,
-  "explanation": "هذا وصف Avoiding (المتجنّب) في الكتاب حرفياً.",
+  "explanation": "صح: وصف Avoiding (المتجنّب) بالكتاب.",
   "examLikely": true,
   "ref": {
    "url": "chapters/chapter-4-lesson.html#s1",
@@ -47,8 +47,8 @@ const CH4_POOL = [
  {
   "origin": "bank",
   "type": "tf",
-  "question": "True or false: Compromisers are unsuitable when there is limited time to complete the deal.",
-  "question_ar": "صح أم خطأ: المسوّون غير مناسبين عندما يكون الوقت محدوداً لإتمام الصفقة.",
+  "question": "Compromisers can be unsuitable when there is limited time to complete the deal",
+  "question_ar": "المسوّون ممكن يكونوا غير مناسبين عندما يكون الوقت محدوداً لإتمام الصفقة.",
   "answer": false,
   "options": [
    "True",
@@ -59,7 +59,7 @@ const CH4_POOL = [
    "خطأ"
   ],
   "answerIndex": 1,
-  "explanation": "العكس: Compromising (المسوّي) مفيد عند ضيق الوقت، وخطرُه الاستعجال بالتنازل.",
+  "explanation": "خطأ: نص الكتاب إنو المسوّين مفيدين عند ضيق الوقت، وخطرن الاستعجال بالتنازل.",
   "examLikely": true,
   "ref": {
    "url": "chapters/chapter-4-lesson.html#s1",
@@ -89,11 +89,11 @@ const CH4_POOL = [
   }
  },
  {
-  "origin": "gen",
+  "origin": "bank",
   "type": "tf",
-  "question": "True or false: A position and an interest are exactly the same thing.",
-  "question_ar": "صح أم خطأ: الموقف والمصلحة هما الشيء نفسه تماماً.",
-  "answer": false,
+  "question": "The notion of interests encompasses a wide range of possibilities, from substantive goals such as money, deadlines, or guarantees to emotional desires such as respect",
+  "question_ar": "مفهوم المصالح بيشمل نطاق واسع من الاحتمالات، من أهداف مادية متل المال والمواعيد النهائية والضمانات إلى رغبات عاطفية متل الاحترام.",
+  "answer": true,
   "options": [
    "True",
    "False"
@@ -102,33 +102,36 @@ const CH4_POOL = [
    "صح",
    "خطأ"
   ],
-  "answerIndex": 1,
-  "explanation": "Position (الموقف) حل مقترح واحد، وInterests (المصالح) هي الحاجات خلفه.",
+  "answerIndex": 0,
+  "explanation": "صح: Interests (المصالح) مادية وعاطفية معاً.",
   "examLikely": true,
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#s2",
+   "url": "chapters/chapter-4-lesson.html#s3",
    "label": "ارجع للفقرة"
   }
  },
  {
-  "origin": "gen",
-  "type": "tf",
-  "question": "True or false: An alternative to agreement needs the other party's consent to be implemented.",
-  "question_ar": "صح أم خطأ: البديل عن الاتفاق يحتاج موافقة الطرف الآخر لتنفيذه.",
-  "answer": false,
+  "origin": "bank",
+  "type": "mcq",
+  "question": "Individuals who do not like to negotiate and do not do it unless warranted.:",
+  "question_ar": "الأفراد يلي ما بيحبوا التفاوض وما بيعملوه إلا عند الضرورة:",
   "options": [
-   "True",
-   "False"
+   "Accommodating",
+   "Avoiding",
+   "Collaborating",
+   "All of the above"
   ],
   "options_ar": [
-   "صح",
-   "خطأ"
+   "المتكيّف",
+   "المتجنّب",
+   "المتعاون",
+   "كل ما سبق"
   ],
   "answerIndex": 1,
-  "explanation": "Alternatives (البدائل) تنفَّذ دون موافقة الطرف الآخر، وإلا لم تكن بديلاً.",
+  "explanation": "هاد Avoiding (المتجنّب).",
   "examLikely": true,
   "ref": {
-   "url": "chapters/chapter-4-lesson.html#s4",
+   "url": "chapters/chapter-4-lesson.html#s2",
    "label": "ارجع للفقرة"
   }
  },
@@ -151,7 +154,7 @@ const CH4_POOL = [
   ],
   "answerIndex": 0,
   "explanation": "هذا Accommodating (المتكيّف)، الحساس لمشاعر الطرف الآخر.",
-  "examLikely": true,
+  "examLikely": false,
   "family": "styles",
   "ref": {
    "url": "chapters/chapter-4-lesson.html#s1",
@@ -159,7 +162,7 @@ const CH4_POOL = [
   }
  },
  {
-  "origin": "bank",
+  "origin": "gen",
   "type": "mcq",
   "question": "Family — Individuals who do not like to negotiate and do not do it unless warranted are:",
   "question_ar": "عائلة الأنماط: الأفراد الذين لا يحبون التفاوض ولا يفعلونه إلا عند الضرورة هم:",
@@ -177,7 +180,7 @@ const CH4_POOL = [
   ],
   "answerIndex": 1,
   "explanation": "هذا Avoiding (المتجنّب) كما في سؤال الكتاب.",
-  "examLikely": true,
+  "examLikely": false,
   "family": "styles",
   "ref": {
    "url": "chapters/chapter-4-lesson.html#s1",
@@ -203,7 +206,7 @@ const CH4_POOL = [
   ],
   "answerIndex": 2,
   "explanation": "هذا Collaborating (المتعاون)، وخطرُه تعقيد البسيط.",
-  "examLikely": true,
+  "examLikely": false,
   "family": "styles",
   "ref": {
    "url": "chapters/chapter-4-lesson.html#s1",
@@ -237,7 +240,7 @@ const CH4_POOL = [
   }
  },
  {
-  "origin": "bank",
+  "origin": "gen",
   "type": "mcq",
   "question": "Family — Individuals eager to close the deal by doing what is fair and equal for all parties are:",
   "question_ar": "عائلة الأنماط: الأفراد المتحمسون لإغلاق الصفقة بما هو عادل ومتساوٍ لجميع الأطراف هم:",
@@ -255,7 +258,7 @@ const CH4_POOL = [
   ],
   "answerIndex": 3,
   "explanation": "هذا Compromising (المسوّي) كما في سؤال الكتاب.",
-  "examLikely": true,
+  "examLikely": false,
   "family": "styles",
   "ref": {
    "url": "chapters/chapter-4-lesson.html#s1",
@@ -265,22 +268,22 @@ const CH4_POOL = [
  {
   "origin": "bank",
   "type": "mcq",
-  "question": "The notion of interests encompasses:",
-  "question_ar": "مفهوم المصالح يشمل:",
+  "question": "The notion of interests encompasses a wide range of possibilities on is a constructive, positive alternative to haggling or arguing; it is aimed at:",
+  "question_ar": "مفهوم المصالح بيشمل نطاق واسع من الاحتمالات (نص السؤال مخربط بالكتاب)؛ بيهدف إلى:",
   "options": [
    "Money, deadlines, or guarantees",
    "Emotional desires",
-   "Respect and recognition",
+   "Respect, recognition",
    "All of the above"
   ],
   "options_ar": [
-   "المال والمواعيد والضمانات",
+   "المال والمواعيد النهائية والضمانات",
    "الرغبات العاطفية",
    "الاحترام والتقدير",
    "كل ما سبق"
   ],
   "answerIndex": 3,
-  "explanation": "Interests (المصالح) مادية وعاطفية معاً، فالجواب كل ما سبق.",
+  "explanation": "Interests (المصالح) بتشمل الكل، فالجواب كل ما سبق.",
   "examLikely": true,
   "ref": {
    "url": "chapters/chapter-4-lesson.html#s2",
@@ -290,8 +293,8 @@ const CH4_POOL = [
  {
   "origin": "bank",
   "type": "mcq",
-  "question": "Negotiations within subgroups to build alliances are called:",
-  "question_ar": "المفاوضات داخل المجموعات الفرعية لبناء التحالفات تسمى:",
+  "question": "Negotiations within subgroups to build alliances:",
+  "question_ar": "المفاوضات داخل المجموعات الفرعية لبناء تحالفات:",
   "options": [
    "Coalitions",
    "Trade-Offs",
@@ -301,11 +304,11 @@ const CH4_POOL = [
   "options_ar": [
    "التحالفات",
    "المقايضات",
-   "قاعدة الأغلبية",
-   "التواصل"
+   "حكم الأغلبية",
+   "الاتصالات"
   ],
-  "answerIndex": 1,
-  "explanation": "الكتاب يسمي مفاوضات المجموعات الفرعية لبناء Alliances (التحالفات) باسم Trade-Offs (المقايضات).",
+  "answerIndex": 0,
+  "explanation": "هي Coalitions (التحالفات).",
   "examLikely": true,
   "ref": {
    "url": "chapters/chapter-4-lesson.html#s6",
@@ -313,24 +316,24 @@ const CH4_POOL = [
   }
  },
  {
-  "origin": "gen",
+  "origin": "bank",
   "type": "mcq",
-  "question": "How many elements are in the Harvard framework for negotiation?",
-  "question_ar": "كم عدد العناصر في إطار هارفارد للتفاوض؟",
+  "question": "Individuals who are eager to close the deal by doing what is fair and equal for all parties involved in the negotiation.",
+  "question_ar": "الأفراد المتحمسون لإغلاق الصفقة بما هو عادل ومتساوٍ لجميع الأطراف المعنية بالتفاوض:",
   "options": [
-   "Five",
-   "Six",
-   "Seven",
-   "Eight"
+   "Accommodating",
+   "Avoiding",
+   "Collaborating",
+   "Compromising"
   ],
   "options_ar": [
-   "خمسة",
-   "ستة",
-   "سبعة",
-   "ثمانية"
+   "المتكيّف",
+   "المتجنّب",
+   "المتعاون",
+   "المسوّي"
   ],
-  "answerIndex": 2,
-  "explanation": "Elements of Negotiation (عناصر التفاوض) سبعة.",
+  "answerIndex": 3,
+  "explanation": "هاد Compromising (المسوّي).",
   "examLikely": true,
   "ref": {
    "url": "chapters/chapter-4-lesson.html#s2",
@@ -356,7 +359,7 @@ const CH4_POOL = [
   ],
   "answerIndex": 1,
   "explanation": "Legitimacy (الشرعية) أي الإحساس بالعدالة.",
-  "examLikely": true,
+  "examLikely": false,
   "ref": {
    "url": "chapters/chapter-4-lesson.html#s3",
    "label": "ارجع للفقرة"
@@ -406,7 +409,7 @@ const CH4_POOL = [
   ],
   "answerIndex": 2,
   "explanation": "BATNA (أفضل بديل لاتفاق متفاوض عليه) هو أفضل Alternatives (البدائل).",
-  "examLikely": true,
+  "examLikely": false,
   "ref": {
    "url": "chapters/chapter-4-lesson.html#s4",
    "label": "ارجع للفقرة"
@@ -481,7 +484,7 @@ const CH4_POOL = [
   ],
   "answerIndex": 1,
   "explanation": "هذا تعريف Commitment (الالتزام) في الكتاب.",
-  "examLikely": true,
+  "examLikely": false,
   "ref": {
    "url": "chapters/chapter-4-lesson.html#s5",
    "label": "ارجع للفقرة"
@@ -556,7 +559,7 @@ const CH4_POOL = [
   ],
   "answerIndex": 0,
   "explanation": "Coalition (التحالف) هو ما يشكّل نتيجة Multiparty Negotiation (التفاوض متعدد الأطراف).",
-  "examLikely": true,
+  "examLikely": false,
   "ref": {
    "url": "chapters/chapter-4-lesson.html#s6",
    "label": "ارجع للفقرة"

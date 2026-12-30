@@ -3,8 +3,8 @@ const CH1_POOL = [
  {
   "origin": "bank",
   "type": "tf",
-  "question": "Negotiation is a dialogue between two or more parties intended to make conflict over one or more issues.",
-  "question_ar": "التفاوض حوار بين طرفين أو أكتر هدفه إحداث خلاف حول قضية أو أكتر.",
+  "question": "Negotiation is a dialogue between two or more people or parties intended to make conflict over one or more issues",
+  "question_ar": "التفاوض حوار بين شخصين أو طرفين أو أكثر هدفه إحداث خلاف حول قضية أو أكثر.",
   "answer": false,
   "options": [
    "True",
@@ -15,7 +15,7 @@ const CH1_POOL = [
    "خطأ"
   ],
   "answerIndex": 1,
-  "explanation": "غلط: Negotiation (التفاوض) هدفه نتيجة نافعة وAgreement (الاتفاق) حول قضية فيها Conflict (الخلاف) أصلاً، مو إحداث الخلاف.",
+  "explanation": "خطأ: الهدف نتيجة نافعة واتفاق حول قضية فيها خلاف أصلاً، مو إحداث الخلاف.",
   "examLikely": true,
   "ref": {
    "url": "chapters/chapter-1-lesson.html#s1",
@@ -25,8 +25,8 @@ const CH1_POOL = [
  {
   "origin": "bank",
   "type": "tf",
-  "question": "In any type of negotiation, two important goals must be considered: substance and relationships.",
-  "question_ar": "بأي نوع تفاوض لازم نعتبر هدفين مهمين: المضمون والعلاقات.",
+  "question": "In any type of negotiations, two important goals must be considered. One goal involves substance and other involves relationships.",
+  "question_ar": "بأي نوع من المفاوضات لازم نعتبر هدفين مهمين: واحد بيتعلق بالمضمون والتاني بالعلاقات.",
   "answer": true,
   "options": [
    "True",
@@ -37,7 +37,7 @@ const CH1_POOL = [
    "خطأ"
   ],
   "answerIndex": 0,
-  "explanation": "صح: Substance (المضمون) هو الشروط الملموسة، وRelationship (العلاقة) هي كيف رح نشتغل سوا بعد الاتفاق.",
+  "explanation": "صح: Substance (المضمون) وRelationship (العلاقة) معاً.",
   "examLikely": true,
   "ref": {
    "url": "chapters/chapter-1-lesson.html#s1",
@@ -67,24 +67,27 @@ const CH1_POOL = [
   }
  },
  {
-  "origin": "gen",
-  "type": "tf",
-  "question": "A compromise and a win–win solution are exactly the same thing.",
-  "question_ar": "التسوية وحل الربح–الربح هنن نفس الشي تماماً.",
-  "answer": false,
+  "origin": "bank",
+  "type": "mcq",
+  "question": "\"The process of discussing something with someone in order to reach an agreement with them, or the discussions themselves\"",
+  "question_ar": "\"عملية مناقشة شيء مع شخص للوصول لاتفاق معه، أو المناقشات نفسها\" — تعريف مين؟",
   "options": [
-   "True",
-   "False"
+   "Oxford Dictionary",
+   "Steven (2002)",
+   "Pillutla and Nicholson (2004)",
+   "Bertt, (2007)"
   ],
   "options_ar": [
-   "صح",
-   "خطأ"
+   "قاموس أكسفورد",
+   "ستيفن (2002)",
+   "بيلوتلا ونيكلسون (2004)",
+   "بيرت (2007)"
   ],
-  "answerIndex": 1,
-  "explanation": "غلط: Compromise (التسوية) كل طرف بيقبل أقل من طلبه، أما Win–Win Orientation (توجه الربح–الربح) فحل بيلبي حاجات الطرفين.",
+  "answerIndex": 0,
+  "explanation": "الكتاب بينسب هالتعريف لقاموس أكسفورد.",
   "examLikely": true,
   "ref": {
-   "url": "chapters/chapter-1-lesson.html#s3",
+   "url": "chapters/chapter-1-lesson.html#s1",
    "label": "ارجع للفقرة"
   }
  },
@@ -138,19 +141,19 @@ const CH1_POOL = [
   "question": "The negotiation process is described as a complex multi-stage process which consists of:",
   "question_ar": "عملية التفاوض موصوفة كعملية معقدة متعددة المراحل بتتكون من:",
   "options": [
-   "Preparation only",
-   "Negotiating only",
-   "Preparation, negotiating, and post-negotiation implementation and evaluation",
-   "Implementation without preparation"
+   "preparation",
+   "negotiating, and post-negotiation",
+   "implementation and evaluation",
+   "All of the above"
   ],
   "options_ar": [
-   "التحضير بس",
-   "التفاوض بس",
-   "التحضير والتفاوض وتنفيذ وتقييم ما بعد التفاوض",
-   "التنفيذ بلا تحضير"
+   "التحضير",
+   "التفاوض وما بعد التفاوض",
+   "التنفيذ والتقييم",
+   "كل ما سبق"
   ],
-  "answerIndex": 2,
-  "explanation": "المراحل: Preparation (التحضير)، ثم Negotiation (التفاوض)، ثم التنفيذ والتقييم بعد الاتفاق.",
+  "answerIndex": 3,
+  "explanation": "كل المراحل مذكورة بالكتاب، فالجواب كل ما سبق.",
   "examLikely": true,
   "ref": {
    "url": "chapters/chapter-1-lesson.html#s1",
@@ -164,18 +167,14 @@ const CH1_POOL = [
   "question_ar": "التفاوض بديل بنّاء وإيجابي عن المساومة الصاخبة والجدال، وهدفه:",
   "options": [
    "Winning a battle rather than building an agreement",
-   "Building an agreement rather than winning a battle",
-   "Avoiding any agreement",
-   "Destroying the other party"
+   "Building an agreement rather than winning a battle"
   ],
   "options_ar": [
    "الفوز بمعركة بدل بناء اتفاق",
-   "بناء اتفاق بدل الفوز بمعركة",
-   "تجنب أي اتفاق",
-   "تدمير الطرف التاني"
+   "بناء اتفاق بدل الفوز بمعركة"
   ],
   "answerIndex": 1,
-  "explanation": "Negotiation (التفاوض) لبناء Agreement (الاتفاق)، مو للفوز بمعركة على الطرف التاني.",
+  "explanation": "الهدف بناء اتفاق، مو الفوز بمعركة. ملاحظة: بالكتاب خياران بس.",
   "examLikely": true,
   "ref": {
    "url": "chapters/chapter-1-lesson.html#s1",
@@ -188,19 +187,19 @@ const CH1_POOL = [
   "question": "By negotiating, all involved parties try to:",
   "question_ar": "بالتفاوض، كل الأطراف المعنية بتحاول:",
   "options": [
-   "Avoid compromise but agree to reach a form of argument",
-   "Avoid arguing but agree to reach a form of compromise",
-   "Avoid agreement but agree to reach a form of compromise",
-   "Avoid both arguing and agreement"
+   "Avoid compromise but agree to reach form of argument.",
+   "Avoid arguing but agree to reach form of compromise.",
+   "Avoid agreement but agree to reach form of compromise.",
+   "None of the above."
   ],
   "options_ar": [
    "تتجنب التسوية وتتفق على شكل من الجدال",
    "تتجنب الجدال وتتفق على شكل من التسوية",
    "تتجنب الاتفاق وتتفق على شكل من التسوية",
-   "تتجنب الجدال والاتفاق معاً"
+   "لا شيء مما سبق"
   ],
   "answerIndex": 1,
-  "explanation": "الأطراف بتتجنب الجدال وبتدور على Agreement (الاتفاق) ولو بصيغة Compromise (التسوية).",
+  "explanation": "الأطراف بتتجنب الجدال وبتدور على اتفاق ولو بصيغة تسوية.",
   "examLikely": true,
   "ref": {
    "url": "chapters/chapter-1-lesson.html#s1",
@@ -208,7 +207,7 @@ const CH1_POOL = [
   }
  },
  {
-  "origin": "bank",
+  "origin": "gen",
   "type": "mcq",
   "question": "Family — Which orientation means one party wins only at the expense of the other party?",
   "question_ar": "عائلة التوجهات: أي توجه يعني إنو طرف بيربح بس على حساب الطرف التاني؟",
@@ -226,7 +225,7 @@ const CH1_POOL = [
   ],
   "answerIndex": 0,
   "explanation": "Bargaining Orientation (توجه المساومة) هو Win–Lose (الربح–الخسارة): ربحي يساوي خسارتك.",
-  "examLikely": true,
+  "examLikely": false,
   "family": "orientations",
   "ref": {
    "url": "chapters/chapter-1-lesson.html#s3",
@@ -234,7 +233,7 @@ const CH1_POOL = [
   }
  },
  {
-  "origin": "bank",
+  "origin": "gen",
   "type": "mcq",
   "question": "Family — Two managers share one secretary because the budget is limited. This is mainly:",
   "question_ar": "عائلة التوجهات: مديرين بيتشاركوا سكرتير واحد لأن الميزانية محدودة، هاد أساساً:",
@@ -252,7 +251,7 @@ const CH1_POOL = [
   ],
   "answerIndex": 2,
   "explanation": "كل مدير قبل أقل من حاجته الكاملة بسبب موارد محدودة، فهي Compromise (التسوية).",
-  "examLikely": true,
+  "examLikely": false,
   "family": "orientations",
   "ref": {
    "url": "chapters/chapter-1-lesson.html#s3",
@@ -278,7 +277,7 @@ const CH1_POOL = [
   ],
   "answerIndex": 3,
   "explanation": "حل بيلبي حاجات الطرفين هو Win–Win Orientation (توجه الربح–الربح)، منكبر الكعكة قبل القسمة.",
-  "examLikely": true,
+  "examLikely": false,
   "family": "orientations",
   "ref": {
    "url": "chapters/chapter-1-lesson.html#s3",
@@ -338,23 +337,20 @@ const CH1_POOL = [
  },
  {
   "origin": "bank",
-  "type": "mcq",
-  "question": "One way to think of negotiation is to compare knitting and weaving. Negotiation is more like:",
-  "question_ar": "طريقة لفهم التفاوض هي مقارنة الحياكة والنسج، والتفاوض أشبه بـ:",
+  "type": "tf",
+  "question": "one way to think of negotiation is to compare knitting and weaving.",
+  "question_ar": "إحدى طرق التفكير بالتفاوض هي مقارنته بالحياكة والنسيج.",
+  "answer": true,
   "options": [
-   "Knitting, a single strand",
-   "Weaving, contributions from various parties",
-   "Neither knitting nor weaving",
-   "A single person's skill only"
+   "True",
+   "False"
   ],
   "options_ar": [
-   "الحياكة، خيط واحد",
-   "النسج، مساهمات من أطراف مختلفة",
-   "لا حياكة ولا نسج",
-   "مهارة شخص واحد بس"
+   "صح",
+   "خطأ"
   ],
-  "answerIndex": 1,
-  "explanation": "Weaving (النسج) خيوط من اتجاهات مختلفة بتعمل قماش أمتن، متل Agreement (الاتفاق) من مساهمات الكل.",
+  "answerIndex": 0,
+  "explanation": "صح: مثال Steven (ستيفن) بالكتاب، والتفاوض أقرب للنسيج بمساهمات أطراف متعددة.",
   "examLikely": true,
   "ref": {
    "url": "chapters/chapter-1-lesson.html#s2",
@@ -430,7 +426,7 @@ const CH1_POOL = [
   ],
   "answerIndex": 2,
   "explanation": "خطوات Win–Win Orientation (توجه الربح–الربح): حاجات الطرفين، قائمة حلول، اختيار، تنفيذ، متابعة.",
-  "examLikely": true,
+  "examLikely": false,
   "ref": {
    "url": "chapters/chapter-1-lesson.html#s3",
    "label": "ارجع للفقرة"
@@ -480,7 +476,7 @@ const CH1_POOL = [
   ],
   "answerIndex": 1,
   "explanation": "Destructive Negotiation (التفاوض الهدّام) أكبر مكسب مهما تضرر الطرف التاني.",
-  "examLikely": true,
+  "examLikely": false,
   "ref": {
    "url": "chapters/chapter-1-lesson.html#s4",
    "label": "ارجع للفقرة"
@@ -530,7 +526,7 @@ const CH1_POOL = [
   ],
   "answerIndex": 3,
   "explanation": "الأطراف بتفضل Agreement (الاتفاق) بنفسها بدل فرض سلطة أعلى، وNegotiation (التفاوض) Voluntary (الطوعي) غالباً.",
-  "examLikely": true,
+  "examLikely": false,
   "ref": {
    "url": "chapters/chapter-1-lesson.html#s5",
    "label": "ارجع للفقرة"
@@ -613,23 +609,20 @@ const CH1_POOL = [
  },
  {
   "origin": "bank",
-  "type": "mcq",
-  "question": "A commercial transaction, a contract, or a deal are examples of issues in:",
-  "question_ar": "الصفقة التجارية أو العقد أو الاتفاق أمثلة على قضايا بـ:",
+  "type": "tf",
+  "question": "Commercial transaction, a contract, or a deal of are sorts of negotiations.",
+  "question_ar": "المعاملة التجارية أو العقد أو الصفقة هي أنواع من المفاوضات.",
+  "answer": true,
   "options": [
-   "Knitting",
-   "Negotiation",
-   "Imposed decisions",
-   "Lose–lose only"
+   "True",
+   "False"
   ],
   "options_ar": [
-   "الحياكة",
-   "التفاوض",
-   "القرارات المفروضة",
-   "الخسارة–الخسارة بس"
+   "صح",
+   "خطأ"
   ],
-  "answerIndex": 1,
-  "explanation": "Commercial Transaction (الصفقة التجارية) والعقد قضايا نموذجية لـNegotiation (التفاوض).",
+  "answerIndex": 0,
+  "explanation": "صح: هي أمثلة الكتاب على قضايا التفاوض.",
   "examLikely": true,
   "ref": {
    "url": "chapters/chapter-1-lesson.html#s1",
@@ -680,7 +673,7 @@ const CH1_POOL = [
   ],
   "answerIndex": 1,
   "explanation": "Bargaining Orientation (توجه المساومة) هو Win–Lose (الربح–الخسارة) لأن ربح طرف يساوي خسارة التاني.",
-  "examLikely": true,
+  "examLikely": false,
   "ref": {
    "url": "chapters/chapter-1-lesson.html#s3",
    "label": "ارجع للفقرة"

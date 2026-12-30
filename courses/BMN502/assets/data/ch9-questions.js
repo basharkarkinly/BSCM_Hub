@@ -3,7 +3,7 @@ const CH9_POOL = [
  {
   "origin": "bank",
   "type": "tf",
-  "question": "Negotiators in some regions rely on the questions and answers (Q&A) strategy.",
+  "question": "Negotiators in some regions of the world rely on the questions and answers (Q&A) strategy",
   "question_ar": "مفاوضون في بعض مناطق العالم يعتمدون استراتيجية الأسئلة والأجوبة.",
   "answer": true,
   "options": [
@@ -25,8 +25,8 @@ const CH9_POOL = [
  {
   "origin": "bank",
   "type": "tf",
-  "question": "Negotiators in other regions rely on the substantiation and offers (S&O) strategy.",
-  "question_ar": "مفاوضون في مناطق أخرى يعتمدون استراتيجية الإثبات والعروض.",
+  "question": "Negotiators in other regions of the world rely on the substantiation and offers (S&O) strategy",
+  "question_ar": "مفاوضون في مناطق أخرى من العالم يعتمدون استراتيجية الإثبات والعروض.",
   "answer": true,
   "options": [
    "True",
@@ -47,8 +47,8 @@ const CH9_POOL = [
  {
   "origin": "bank",
   "type": "tf",
-  "question": "Culture is genetically inherited and can exist on its own.",
-  "question_ar": "الثقافة موروثة جينياً ويمكن أن توجد بذاتها.",
+  "question": "Culture is genetically inherited, and can exist on its own",
+  "question_ar": "الثقافة موروثة جينياً، ويمكن أن توجد بذاتها.",
   "answer": false,
   "options": [
    "True",
@@ -59,7 +59,7 @@ const CH9_POOL = [
    "خطأ"
   ],
   "answerIndex": 1,
-  "explanation": "غلط: Culture (الثقافة) مو موروثة جينياً وما بتوجد لحالها، بل مشتركة بين أعضاء المجتمع.",
+  "explanation": "خطأ: الثقافة مو موروثة جينياً وما بتوجد لحالها، بل مشتركة بين أعضاء المجتمع.",
   "examLikely": true,
   "ref": {
    "url": "chapters/chapter-9-lesson.html#culture",
@@ -69,7 +69,7 @@ const CH9_POOL = [
  {
   "origin": "bank",
   "type": "tf",
-  "question": "Polychronic approaches to time are linear, sequential and focus on one thing at a time.",
+  "question": "Polychronic approaches to time are linear, sequential and involve focusing on one thing at a time.",
   "question_ar": "المناهج متعددة الزمن خطية ومتسلسلة وتركز على شيء واحد كل مرة.",
   "answer": false,
   "options": [
@@ -81,7 +81,7 @@ const CH9_POOL = [
    "خطأ"
   ],
   "answerIndex": 1,
-  "explanation": "غلط: الخطي المتسلسل شغلة وحدة هو Monochronic (أحادي الزمن).",
+  "explanation": "خطأ: الخطي المتسلسل شغلة وحدة هو Monochronic (أحادي الزمن).",
   "examLikely": true,
   "ref": {
    "url": "chapters/chapter-9-lesson.html#hofstede-dimensions",
@@ -104,7 +104,7 @@ const CH9_POOL = [
   ],
   "answerIndex": 0,
   "explanation": "صح: العلاقة هي النتيجة المناسبة عند اليابانيين والصينيين حسب الكتاب.",
-  "examLikely": true,
+  "examLikely": false,
   "ref": {
    "url": "chapters/chapter-9-lesson.html#outcomes",
    "label": "ارجع للفقرة"
@@ -126,7 +126,7 @@ const CH9_POOL = [
   ],
   "answerIndex": 1,
   "explanation": "غلط: ما في نهج صح واحد، في فعّال وأقل فعالية حسب السياق.",
-  "examLikely": true,
+  "examLikely": false,
   "ref": {
    "url": "chapters/chapter-9-lesson.html#hofstede-dimensions",
    "label": "ارجع للفقرة"
@@ -151,7 +151,7 @@ const CH9_POOL = [
   ],
   "answerIndex": 0,
   "explanation": "هاد Power Distance (مسافة القوة) العالية: هرمية وسلطة واضحة.",
-  "examLikely": true,
+  "examLikely": false,
   "family": "hofstede",
   "ref": {
    "url": "chapters/chapter-9-lesson.html#hofstede-dimensions",
@@ -177,7 +177,7 @@ const CH9_POOL = [
   ],
   "answerIndex": 1,
   "explanation": "هاد Uncertainty Avoidance (تجنب عدم اليقين) العالي: قواعد رسمية وأمان.",
-  "examLikely": true,
+  "examLikely": false,
   "family": "hofstede",
   "ref": {
    "url": "chapters/chapter-9-lesson.html#hofstede-dimensions",
@@ -203,7 +203,7 @@ const CH9_POOL = [
   ],
   "answerIndex": 2,
   "explanation": "هاد Masculinity–Femininity (الذكورة–الأنوثة): حزم وإنجاز مقابل رعاية وتعاون.",
-  "examLikely": true,
+  "examLikely": false,
   "family": "hofstede",
   "ref": {
    "url": "chapters/chapter-9-lesson.html#hofstede-dimensions",
@@ -229,7 +229,7 @@ const CH9_POOL = [
   ],
   "answerIndex": 3,
   "explanation": "هاد Time Orientation (التوجه الزمني): Monochronic (أحادي الزمن) مقابل Polychronic (متعدد الزمن).",
-  "examLikely": true,
+  "examLikely": false,
   "family": "hofstede",
   "ref": {
    "url": "chapters/chapter-9-lesson.html#hofstede-dimensions",
@@ -239,22 +239,22 @@ const CH9_POOL = [
  {
   "origin": "bank",
   "type": "mcq",
-  "question": "Culture affects everything people do because of their…",
-  "question_ar": "الثقافة تؤثر بكل ما يفعله الناس بسبب…",
+  "question": "Culture affects everything people do in their society because of:",
+  "question_ar": "الثقافة بتأثر بكل شي بيعملوه الناس بمجتمعهم بسبب:",
   "options": [
-   "ideas, values, attitudes, and expected patterns of behaviour",
-   "ideas only",
-   "values and attitudes only",
-   "expected patterns of behaviour only"
+   "their ideas",
+   "values and attitudes",
+   "expected patterns of behaviour",
+   "All of the above"
   ],
   "options_ar": [
-   "أفكارهم وقيمهم ومواقفهم وأنماط سلوكهم المتوقعة",
-   "أفكارهم فقط",
-   "قيمهم ومواقفهم فقط",
-   "أنماط سلوكهم المتوقعة فقط"
+   "أفكارهم",
+   "القيم والاتجاهات",
+   "أنماط السلوك المتوقعة",
+   "كل ما سبق"
   ],
-  "answerIndex": 0,
-  "explanation": "Culture (الثقافة) بتأثر بالأفكار والقيم والمواقف وأنماط السلوك المتوقعة.",
+  "answerIndex": 3,
+  "explanation": "كلها مذكورة، فالجواب كل ما سبق.",
   "examLikely": true,
   "ref": {
    "url": "chapters/chapter-9-lesson.html#culture",
@@ -264,47 +264,47 @@ const CH9_POOL = [
  {
   "origin": "bank",
   "type": "mcq",
-  "question": "“The collective programming of the mind” is whose definition of culture?",
-  "question_ar": "«البرمجة الجماعية للعقل» تعريف الثقافة عند مين؟",
+  "question": "\"The collective programming of the mind which distinguishes the members of one group from another\"",
+  "question_ar": "\"البرمجة الجماعية للعقل يلي بتميز أعضاء مجموعة عن أخرى\" — تعريف مين؟",
   "options": [
-   "Lewicki",
+   "Lewicki et al",
+   "Zamarman",
    "Hofstede",
-   "Fisher",
-   "Usunier"
+   "None of the above"
   ],
   "options_ar": [
-   "ليفيكي",
+   "ليفيكي وآخرون",
+   "زامارمان",
    "هوفستيد",
-   "فيشر",
-   "أوسونييه"
-  ],
-  "answerIndex": 1,
-  "explanation": "تعريف Hofstede (هوفستيد) لـCulture (الثقافة).",
-  "examLikely": true,
-  "ref": {
-   "url": "chapters/chapter-9-lesson.html#culture",
-   "label": "ارجع للفقرة"
-  }
- },
- {
-  "origin": "bank",
-  "type": "mcq",
-  "question": "Approaches to time that are linear, sequential and focus on one thing at a time are…",
-  "question_ar": "مناهج الوقت الخطية المتسلسلة التي تركز على شيء واحد كل مرة هي…",
-  "options": [
-   "chronological only",
-   "psychological",
-   "monochronic",
-   "polychronic"
-  ],
-  "options_ar": [
-   "زمنية فقط",
-   "نفسية",
-   "أحادية الزمن",
-   "متعددة الزمن"
+   "لا شيء مما سبق"
   ],
   "answerIndex": 2,
-  "explanation": "هاد Monochronic (أحادي الزمن) من أسئلة الكتاب.",
+  "explanation": "تعريف Hofstede (هوفستيد) للثقافة.",
+  "examLikely": true,
+  "ref": {
+   "url": "chapters/chapter-9-lesson.html#culture",
+   "label": "ارجع للفقرة"
+  }
+ },
+ {
+  "origin": "bank",
+  "type": "mcq",
+  "question": "approaches to time are linear, sequential and involve focusing on one thing at a time, it is:",
+  "question_ar": "مناهج الوقت الخطية والمتسلسلة ويلي بتركز على شيء واحد كل مرة، هي:",
+  "options": [
+   "monchronic",
+   "polychronic",
+   "chronological",
+   "phsycological"
+  ],
+  "options_ar": [
+   "أحادي الزمن",
+   "متعدد الزمن",
+   "زمني",
+   "نفسي"
+  ],
+  "answerIndex": 0,
+  "explanation": "هاد Monochronic (أحادي الزمن)، مكتوب بالكتاب monchronic.",
   "examLikely": true,
   "ref": {
    "url": "chapters/chapter-9-lesson.html#hofstede-dimensions",
@@ -314,22 +314,24 @@ const CH9_POOL = [
  {
   "origin": "bank",
   "type": "mcq",
-  "question": "Space orientations have to do with…",
-  "question_ar": "توجهات المساحة تتعلق بـ…",
+  "question": "Space orientations differ across cultures. They have to do with:, , ,, it is:",
+  "question_ar": "توجهات المساحة بتختلف عبر الثقافات. بتتعلق بـ:",
   "options": [
-   "territory only",
-   "private and public divisions only",
-   "comfortable distance and touch only",
-   "territory, private/public divisions, comfortable distance, and touch"
+   "territory",
+   "divisions between private and public",
+   "comfortable personal distance",
+   "comfort or lack of comfort with physical touch and contact",
+   "All of the above"
   ],
   "options_ar": [
-   "الإقليم فقط",
-   "تقسيم الخاص والعام فقط",
-   "المسافة المريحة واللمس فقط",
-   "الإقليم وتقسيم الخاص والعام والمسافة المريحة واللمس"
+   "الإقليم",
+   "التقسيمات بين الخاص والعام",
+   "المسافة الشخصية المريحة",
+   "الراحة أو عدمها مع اللمس والتواصل الجسدي",
+   "كل ما سبق"
   ],
-  "answerIndex": 3,
-  "explanation": "Space Orientations (توجهات المساحة) بتشمل الإقليم والخاص والعام والمسافة واللمس.",
+  "answerIndex": 4,
+  "explanation": "كلها مذكورة، فالجواب كل ما سبق.",
   "examLikely": true,
   "ref": {
    "url": "chapters/chapter-9-lesson.html#hofstede-dimensions",
@@ -355,7 +357,7 @@ const CH9_POOL = [
   ],
   "answerIndex": 0,
   "explanation": "Q&A Strategy (استراتيجية الأسئلة والأجوبة) ثقة ومكاسب مشتركة عالية.",
-  "examLikely": true,
+  "examLikely": false,
   "ref": {
    "url": "chapters/chapter-9-lesson.html#culture",
    "label": "ارجع للفقرة"

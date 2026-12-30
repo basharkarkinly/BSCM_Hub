@@ -3,8 +3,52 @@ const CH10_POOL = [
  {
   "origin": "bank",
   "type": "tf",
-  "question": "True or false: A crisis is a time of great danger, difficulty or doubt when problems must be solved or important decisions must be made.",
-  "question_ar": "صح أم خطأ: Crisis (الأزمة) هي وقت خطر أو صعوبة أو شك كبير، لازم تنحل فيه المشاكل أو تتاخد قرارات مهمة.",
+  "question": "Crisis is a time of great times, goodness and doubt when problems are solved.",
+  "question_ar": "الأزمة هي وقت أوقات عظيمة وخير وشك عندما تُحل المشاكل.",
+  "answer": false,
+  "options": [
+   "True",
+   "False"
+  ],
+  "options_ar": [
+   "صح",
+   "خطأ"
+  ],
+  "answerIndex": 1,
+  "explanation": "خطأ: تعريف القاموس بالكتاب وقت خطر وصعوبة وشك كبير، مو أوقات عظيمة وخير.",
+  "examLikely": true,
+  "ref": {
+   "url": "chapters/chapter-10-lesson.html#10.2",
+   "label": "ارجع للفقرة"
+  }
+ },
+ {
+  "origin": "bank",
+  "type": "tf",
+  "question": "In times of crises we have to move from Contingent to Definitive Measures",
+  "question_ar": "وقت الأزمات لازم ننتقل من الإجراءات المشروطة إلى الإجراءات الحاسمة النهائية.",
+  "answer": false,
+  "options": [
+   "True",
+   "False"
+  ],
+  "options_ar": [
+   "صح",
+   "خطأ"
+  ],
+  "answerIndex": 1,
+  "explanation": "خطأ: الاتجاه معكوس، من الحاسمة النهائية إلى المشروطة المربوطة بالسيناريوهات.",
+  "examLikely": true,
+  "ref": {
+   "url": "chapters/chapter-10-lesson.html#10.3",
+   "label": "ارجع للفقرة"
+  }
+ },
+ {
+  "origin": "bank",
+  "type": "tf",
+  "question": "In your negotiation, the immediate goals are safety, and, despite the uncertainties, to plan the path to graduation.",
+  "question_ar": "بتفاوضك، الأهداف الفورية هي السلامة، ورغم عدم اليقين، تخطيط طريق التخرج.",
   "answer": true,
   "options": [
    "True",
@@ -15,29 +59,7 @@ const CH10_POOL = [
    "خطأ"
   ],
   "answerIndex": 0,
-  "explanation": "هاد تعريف القاموس يلي بيبدا فيه الكتاب: خطر وصعوبة وشك مع ضرورة حل المشاكل أو اتخاذ قرارات مهمة، فالعبارة صح.",
-  "examLikely": true,
-  "ref": {
-   "url": "chapters/chapter-10-lesson.html#10.2",
-   "label": "ارجع للفقرة"
-  }
- },
- {
-  "origin": "bank",
-  "type": "tf",
-  "question": "True or false: In times of crisis we have to move from contingent measures to definitive measures.",
-  "question_ar": "صح أم خطأ: وقت Crisis (الأزمة) لازم ننتقل من Contingent Measures (الإجراءات المشروطة) إلى Definitive Measures (الإجراءات الحاسمة النهائية).",
-  "answer": false,
-  "options": [
-   "True",
-   "False"
-  ],
-  "options_ar": [
-   "صح",
-   "خطأ"
-  ],
-  "answerIndex": 1,
-  "explanation": "الاتجاه معكوس: من Definitive Measures (الإجراءات الحاسمة النهائية) إلى Contingent Measures (الإجراءات المشروطة) المربوطة بالسيناريوهات، فالعبارة خطأ.",
+  "explanation": "صح: مثال الكتاب عن إغلاق المدرسة وقت الأزمة.",
   "examLikely": true,
   "ref": {
    "url": "chapters/chapter-10-lesson.html#10.3",
@@ -47,8 +69,8 @@ const CH10_POOL = [
  {
   "origin": "bank",
   "type": "tf",
-  "question": "True or false: In the school-board negotiation, the immediate goals are safety and, despite the uncertainties, planning the path to graduation.",
-  "question_ar": "صح أم خطأ: بمفاوضة مجلس المدرسة، الأهداف الفورية هي السلامة، ورغم عدم اليقين، تخطيط الطريق نحو التخرج.",
+  "question": "Crisis is a condition of instability or danger, as in social, economic, political.",
+  "question_ar": "الأزمة هي حالة عدم استقرار أو خطر، كما في الاجتماعي والاقتصادي والسياسي.",
   "answer": true,
   "options": [
    "True",
@@ -59,54 +81,35 @@ const CH10_POOL = [
    "خطأ"
   ],
   "answerIndex": 0,
-  "explanation": "مثال الكتاب: السلامة أولاً، وبنفس الوقت تخطيط مسار التخرج رغم عدم اليقين، لأنو ما منختار بين الفوري والطويل.",
-  "examLikely": false,
-  "ref": {
-   "url": "chapters/chapter-10-lesson.html#10.3",
-   "label": "ارجع للفقرة"
-  }
- },
- {
-  "origin": "gen",
-  "type": "tf",
-  "question": "True or false: Simple systems enter crises just like complex systems do.",
-  "question_ar": "صح أم خطأ: الأنظمة البسيطة بتدخل بـ Crisis (الأزمة) متل الأنظمة المعقدة تماماً.",
-  "answer": false,
-  "options": [
-   "True",
-   "False"
-  ],
-  "options_ar": [
-   "صح",
-   "خطأ"
-  ],
-  "answerIndex": 1,
-  "explanation": "الكتاب بيقول الأنظمة البسيطة ما بتدخل بأزمات؛ Crisis (الأزمة) حالة نظام معقد متل العيلة أو الاقتصاد أو المجتمع، فالعبارة خطأ.",
-  "examLikely": false,
+  "explanation": "صح: تعريف الكتاب التاني للأزمة.",
+  "examLikely": true,
   "ref": {
    "url": "chapters/chapter-10-lesson.html#10.2",
    "label": "ارجع للفقرة"
   }
  },
  {
-  "origin": "gen",
-  "type": "tf",
-  "question": "True or false: Public goods are excludable, so anyone who does not contribute can be prevented from using them.",
-  "question_ar": "صح أم خطأ: Public Goods (المنافع العامة) قابلة للاستبعاد، فأي حدا ما بيساهم فينا نمنعو من استخدامها.",
-  "answer": false,
+  "origin": "bank",
+  "type": "mcq",
+  "question": "In accordance with this models, the goal is to move from the current state of affairs to a desired end state.",
+  "question_ar": "وفق هالنموذج، الهدف الانتقال من الحالة الحالية إلى حالة نهائية مرغوبة:",
   "options": [
-   "True",
-   "False"
+   "Top-down change",
+   "Bottom-up change",
+   "Middle-across change",
+   "All of the above"
   ],
   "options_ar": [
-   "صح",
-   "خطأ"
+   "التغيير من الأعلى إلى الأسفل",
+   "التغيير من الأسفل إلى الأعلى",
+   "التغيير من الوسط عبر",
+   "كل ما سبق"
   ],
-  "answerIndex": 1,
-  "explanation": "Public Goods (المنافع العامة) غير قابلة للاستبعاد: بس تتوفر ما فيك تمنع حدا منها، وهاد يلي بيغري بـ Free-Riding (الركوب المجاني)، فالعبارة خطأ.",
+  "answerIndex": 0,
+  "explanation": "هاد نموذج Kotter (كوتر) Top-Down Change (التغيير من الأعلى إلى الأسفل).",
   "examLikely": true,
   "ref": {
-   "url": "chapters/chapter-10-lesson.html#10.5",
+   "url": "chapters/chapter-10-lesson.html#10.3",
    "label": "ارجع للفقرة"
   }
  },
@@ -135,22 +138,24 @@ const CH10_POOL = [
  {
   "origin": "bank",
   "type": "mcq",
-  "question": "A crisis is a condition of instability or danger, as in:",
-  "question_ar": "Crisis (الأزمة) هي حالة عدم استقرار أو خطر، كما في:",
+  "question": "Crisis is a condition of instability or danger, as in:",
+  "question_ar": "الأزمة هي حالة عدم استقرار أو خطر، كما في:",
   "options": [
-   "Social affairs",
-   "Economic affairs",
-   "Political and international affairs",
+   "social",
+   "economic",
+   "political",
+   "international affairs",
    "All of the above"
   ],
   "options_ar": [
-   "الشؤون الاجتماعية",
-   "الشؤون الاقتصادية",
-   "الشؤون السياسية والدولية",
+   "الاجتماعي",
+   "الاقتصادي",
+   "السياسي",
+   "الشؤون الدولية",
    "كل ما سبق"
   ],
-  "answerIndex": 3,
-  "explanation": "تعريف الكتاب بيعدد الاجتماعي والاقتصادي والسياسي والدولي كلن، فالجواب كل ما سبق لأنو كل مجال منن ممكن يكون ساحة Crisis (الأزمة).",
+  "answerIndex": 4,
+  "explanation": "كل المجالات مذكورة بالتعريف، فالجواب كل ما سبق.",
   "examLikely": true,
   "ref": {
    "url": "chapters/chapter-10-lesson.html#10.2",
@@ -160,22 +165,24 @@ const CH10_POOL = [
  {
   "origin": "bank",
   "type": "mcq",
-  "question": "Crises feel different because they vary in accordance with:",
-  "question_ar": "الأزمات بتحسسنا بشكل مختلف لأنها بتختلف بحسب:",
+  "question": "Crises varies in accordance with:",
+  "question_ar": "الأزمات بتختلف بحسب:",
   "options": [
-   "The severity of their potential threats",
-   "The uncertainty of information patterns and their novelty",
-   "All of the above",
-   "The speed of their potential threats"
+   "speed of its potential threats",
+   "severity of its potential threats",
+   "uncertainty of information patterns",
+   "its novelty",
+   "All of the above"
   ],
   "options_ar": [
+   "سرعة تهديداتها المحتملة",
    "شدة تهديداتها المحتملة",
-   "عدم يقين أنماط المعلومات وجدّتها",
-   "كل ما سبق",
-   "سرعة تهديداتها المحتملة"
+   "عدم يقين أنماط المعلومات",
+   "جدّتها",
+   "كل ما سبق"
   ],
-  "answerIndex": 2,
-  "explanation": "الكتاب بيجمع السرعة والشدة وعدم يقين المعلومات والجدّة، وهدول سوا بيخلوا الناس تهلع وتحتاج تقرر جماعياً.",
+  "answerIndex": 4,
+  "explanation": "الكتاب بيجمع الأربعة، فالجواب كل ما سبق.",
   "examLikely": true,
   "ref": {
    "url": "chapters/chapter-10-lesson.html#10.3",
@@ -185,22 +192,22 @@ const CH10_POOL = [
  {
   "origin": "bank",
   "type": "mcq",
-  "question": "Standard negotiating advice, even in a crisis, is to think about:",
-  "question_ar": "النصيحة القياسية في Negotiation (التفاوض)، حتى وقت Crisis (الأزمة)، هي التفكير بـ:",
+  "question": "Standard negotiating advice is to think about",
+  "question_ar": "النصيحة القياسية بالتفاوض هي التفكير بـ:",
   "options": [
-   "Hoarding water and food",
-   "Ignoring unintended consequences",
-   "The long term and the impact of today's decision",
-   "Only the immediate moment"
+   "the long term",
+   "the short term",
+   "unintended consequences",
+   "All of the above"
   ],
   "options_ar": [
-   "تخزين المي والأكل",
-   "تجاهل النتائج غير المقصودة",
-   "المدى الطويل وأثر قرار اليوم",
-   "اللحظة الفورية بس"
+   "المدى الطويل",
+   "المدى القصير",
+   "النتائج غير المقصودة",
+   "كل ما سبق"
   ],
-  "answerIndex": 2,
-  "explanation": "رغم إنو الهلع بيخلي التفكير باللحظة بس، النصيحة القياسية التفكير بالمدى الطويل وبأثر قرار اليوم بما فيه النتائج غير المقصودة.",
+  "answerIndex": 3,
+  "explanation": "النصيحة التفكير بالمدى الطويل والقصير والنتائج غير المقصودة، فالجواب كل ما سبق.",
   "examLikely": true,
   "ref": {
    "url": "chapters/chapter-10-lesson.html#10.3",
@@ -251,7 +258,7 @@ const CH10_POOL = [
   ],
   "answerIndex": 1,
   "explanation": "Contingent Measures (الإجراءات المشروطة) مربوطة بالسيناريو: إغلاق أسبوع غير إغلاق أكتر من أسبوعين، ولكل حالة إجراء جاهز.",
-  "examLikely": true,
+  "examLikely": false,
   "ref": {
    "url": "chapters/chapter-10-lesson.html#10.3",
    "label": "ارجع للفقرة"
@@ -326,7 +333,7 @@ const CH10_POOL = [
   ],
   "answerIndex": 2,
   "explanation": "مسؤولية المؤسسة الأولى تقليل الخطر وتجنب الخسارة الكارثية، فالدافع تجنب WATNA (أسوأ بديل لاتفاق تفاوضي) أكتر من تحسين BATNA (أفضل بديل لاتفاق تفاوضي).",
-  "examLikely": true,
+  "examLikely": false,
   "ref": {
    "url": "chapters/chapter-10-lesson.html#10.3",
    "label": "ارجع للفقرة"
@@ -451,7 +458,7 @@ const CH10_POOL = [
   ],
   "answerIndex": 0,
   "explanation": "المبدأ الأول: التركيز على Interests (المصالح) العميقة تحت Positions (المواقف) بيكشف مقايضات وفرص مكاسب مشتركة ما بتبين عالسطح.",
-  "examLikely": true,
+  "examLikely": false,
   "ref": {
    "url": "chapters/chapter-10-lesson.html#10.4",
    "label": "ارجع للفقرة"
@@ -508,7 +515,7 @@ const CH10_POOL = [
   }
  },
  {
-  "origin": "bank",
+  "origin": "gen",
   "type": "mcq",
   "question": "Family — Which change model has a person in authority driving change through a shared vision and empowering people to spread it, moving from the current state to a desired end state?",
   "question_ar": "عائلة نماذج التغيير: أي نموذج فيه صاحب سلطة بيقود التغيير برؤية مشتركة وبيمكّن الناس تنشرو، منتقلاً من الحالة الحالية لحالة مرغوبة؟",
@@ -526,7 +533,7 @@ const CH10_POOL = [
   ],
   "answerIndex": 1,
   "explanation": "كلمة السر صاحب سلطة ورؤية مشتركة وتمكين: هاد Top-Down Change (التغيير من الأعلى إلى الأسفل) عند كوتر، وهدفو حالة مرغوبة.",
-  "examLikely": true,
+  "examLikely": false,
   "family": "change-models",
   "ref": {
    "url": "chapters/chapter-10-lesson.html#10.4",
@@ -552,7 +559,7 @@ const CH10_POOL = [
   ],
   "answerIndex": 1,
   "explanation": "كلمة السر مراحل نفسية متتابعة من الصدمة للدمج: هاد Bottom-Up Change (التغيير من الأسفل إلى الأعلى) المبني على نموذج الأسى.",
-  "examLikely": true,
+  "examLikely": false,
   "family": "change-models",
   "ref": {
    "url": "chapters/chapter-10-lesson.html#10.4",
@@ -578,7 +585,7 @@ const CH10_POOL = [
   ],
   "answerIndex": 1,
   "explanation": "كلمة السر هويات منفصلة مع قضايا مشتركة: هاد Middle-Across Change (التغيير عبر الوسط)، وبيساعد بتحديد أصحاب المصلحة ومصالحن.",
-  "examLikely": true,
+  "examLikely": false,
   "family": "change-models",
   "ref": {
    "url": "chapters/chapter-10-lesson.html#10.4",
@@ -630,7 +637,7 @@ const CH10_POOL = [
   ],
   "answerIndex": 2,
   "explanation": "كل واحد فردياً أحسنلو يشهد، بس إذا شهدوا الاتنين بيصيروا أسوأ من سكوت الاتنين، وهي قلب المعضلة.",
-  "examLikely": true,
+  "examLikely": false,
   "ref": {
    "url": "chapters/chapter-10-lesson.html#10.5",
    "label": "ارجع للفقرة"
@@ -705,7 +712,7 @@ const CH10_POOL = [
   ],
   "answerIndex": 1,
   "explanation": "الكتاب بيعدد ثلاث طرق سوا: موضوعية بتتغيم، تركيز بيضيق، وهدف بيتحرف للانتقام، فالجواب كل ما سبق.",
-  "examLikely": true,
+  "examLikely": false,
   "ref": {
    "url": "chapters/chapter-10-lesson.html#10.2",
    "label": "ارجع للفقرة"
@@ -730,7 +737,7 @@ const CH10_POOL = [
   ],
   "answerIndex": 1,
   "explanation": "الخوف من الكفوف العرقانة والقلب الداقق نفسن بيخلي الواحد يتجنب مواقف ضاغطة كان ممكن يربح فيها، وهي Fear of Fear (الخوف من الخوف).",
-  "examLikely": true,
+  "examLikely": false,
   "ref": {
    "url": "chapters/chapter-10-lesson.html#10.2",
    "label": "ارجع للفقرة"

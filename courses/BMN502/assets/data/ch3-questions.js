@@ -3,7 +3,7 @@ const CH3_POOL = [
  {
   "origin": "bank",
   "type": "tf",
-  "question": "Traditional negotiation research has typically been grounded in models from principled negotiation.",
+  "question": "Traditional negotiation research typically has been grounded in models from principled negotiation.",
   "question_ar": "بحث التفاوض التقليدي تأسس عادة على نماذج من التفاوض المبدئي.",
   "answer": true,
   "options": [
@@ -15,7 +15,7 @@ const CH3_POOL = [
    "خطأ"
   ],
   "answerIndex": 0,
-  "explanation": "صح جزئياً بصيغة الكتاب: الأسس هي Game Theory (نظرية الألعاب) وDistributive Bargaining (المساومة التوزيعية) وIntegrative Bargaining (المساومة التكاملية) وPrincipled Negotiation (التفاوض المبدئي).",
+  "explanation": "صح بصيغة الكتاب: من الأسس Principled Negotiation (التفاوض المبدئي) مع نظرية الألعاب والمساومة التوزيعية والتكاملية.",
   "examLikely": true,
   "ref": {
    "url": "chapters/chapter-3-lesson.html#s2",
@@ -25,7 +25,7 @@ const CH3_POOL = [
  {
   "origin": "bank",
   "type": "tf",
-  "question": "Negotiation can be theorised as a process of mutual inquiry emphasising difficult learning that disrupts self-knowledge.",
+  "question": "Negotiation can be theorized as a process of mutual inquiry emphasizing difficult learning that disrupt self-knowledge",
   "question_ar": "التفاوض ممكن يتنظّر كعملية استقصاء مشترك بتأكد على تعلم صعب بيعطل معرفة الذات.",
   "answer": false,
   "options": [
@@ -37,7 +37,7 @@ const CH3_POOL = [
    "خطأ"
   ],
   "answerIndex": 1,
-  "explanation": "غلط: النماذج البديلة بتشوف Negotiation (التفاوض) استقصاءً مشتركاً وتعلماً تعاونياً بيعزز معرفة الذات والفهم المتبادل، مو بيعطلها.",
+  "explanation": "خطأ: التعلم التعاوني بيعزز معرفة الذات والفهم المتبادل، مو بيعطلها.",
   "examLikely": true,
   "ref": {
    "url": "chapters/chapter-3-lesson.html#s2",
@@ -59,7 +59,7 @@ const CH3_POOL = [
    "خطأ"
   ],
   "answerIndex": 0,
-  "explanation": "صح: Structural Approach (المقاربة البنيوية) خصوم بأهداف غير متوافقة وPower (القوة) هي المحدد المركزي.",
+  "explanation": "صح: Structural Approach (المقاربة البنيوية) خصوم بأهداف غير متوافقة والقوة محدد مركزي.",
   "examLikely": true,
   "ref": {
    "url": "chapters/chapter-3-lesson.html#s3",
@@ -67,11 +67,11 @@ const CH3_POOL = [
   }
  },
  {
-  "origin": "gen",
+  "origin": "bank",
   "type": "tf",
-  "question": "If all interests are common, negotiation is most significant.",
-  "question_ar": "إذا كل المصالح مشتركة، التفاوض بيكون بأهم حالاتو.",
-  "answer": false,
+  "question": "If the disputants can identify the ZOPA, there is a good chance that they will come to an agreement.",
+  "question_ar": "إذا قدر المتنازعون يحددوا منطقة الاتفاق الممكن، في فرصة جيدة يوصلوا لاتفاق.",
+  "answer": true,
   "options": [
    "True",
    "False"
@@ -80,33 +80,36 @@ const CH3_POOL = [
    "صح",
    "خطأ"
   ],
-  "answerIndex": 1,
-  "explanation": "غلط: إذا كلها مشتركة Negotiation (التفاوض) بلا معنى؛ بدو مشترك ومتعارض معاً حسب ميلز.",
+  "answerIndex": 0,
+  "explanation": "صح: نفس سؤال الفصل الثاني، تحديد ZOPA (منطقة الاتفاق الممكن) بيعني تداخل الحدين.",
   "examLikely": true,
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#s1",
+   "url": "chapters/chapter-3-lesson.html#s3",
    "label": "ارجع للفقرة"
   }
  },
  {
-  "origin": "gen",
-  "type": "tf",
-  "question": "Win–win in integrative negotiation means all parties get everything they want.",
-  "question_ar": "الربح–الربح بالتفاوض التكاملي يعني كل الأطراف بتاخد كل شي بدها ياه.",
-  "answer": false,
+  "origin": "bank",
+  "type": "mcq",
+  "question": "The Cod Wars: when the weak prevail- the value of ends:",
+  "question_ar": "حروب سمك القد: عندما ينتصر الضعيف — قيمة الغايات: بين مين؟",
   "options": [
-   "True",
-   "False"
+   "Spain and Britain",
+   "Britain and Iceland",
+   "Iceland and France",
+   "France and Iceland"
   ],
   "options_ar": [
-   "صح",
-   "خطأ"
+   "إسبانيا وبريطانيا",
+   "بريطانيا وآيسلندا",
+   "آيسلندا وفرنسا",
+   "فرنسا وآيسلندا"
   ],
   "answerIndex": 1,
-  "explanation": "غلط: Integrative Negotiation (التفاوض التكاملي) فيه مقايضات على الأهم، وWin–Win (الربح–الربح) نادراً ما يعني كل شي للكل.",
-  "examLikely": false,
+  "explanation": "Cod Wars (حروب سمك القد) بين بريطانيا وآيسلندا.",
+  "examLikely": true,
   "ref": {
-   "url": "chapters/chapter-3-lesson.html#s6",
+   "url": "chapters/chapter-3-lesson.html#s2",
    "label": "ارجع للفقرة"
   }
  },
@@ -135,13 +138,13 @@ const CH3_POOL = [
  {
   "origin": "bank",
   "type": "mcq",
-  "question": "One of the following is NOT one of Druckman's approaches to negotiation:",
-  "question_ar": "واحدة مما يلي مو من مقاربات دراكمان للتفاوض:",
+  "question": "One of the following is Not one approaches to negotiation:",
+  "question_ar": "واحدة مما يلي مو من مقاربات التفاوض:",
   "options": [
-   "Negotiation as puzzle solving",
-   "Negotiations as a bargaining game",
-   "Negotiation as organisational management",
-   "Negotiation as organisation by objectives"
+   "Negotiation as puzzle solving,",
+   "Negotiations as a bargaining game,",
+   "Negotiation as organizational management",
+   "Negotiation as organization by objectives"
   ],
   "options_ar": [
    "التفاوض كحل ألغاز",
@@ -160,22 +163,22 @@ const CH3_POOL = [
  {
   "origin": "bank",
   "type": "mcq",
-  "question": "Though concession exchange theories share features of the structural approach (______) and the strategic approach (______):",
+  "question": "Though concession exchange theories share features of both the structural approach (_______) and the strategic approach (_________),",
   "question_ar": "مع إنو نظريات تبادل التنازلات بتشارك ملامح المقاربة البنيوية (______) والمقاربة الاستراتيجية (______):",
   "options": [
-   "Principled – Structural",
-   "Power – Outcomes",
+   "Principled- Structural",
+   "Power- Outcomes",
    "Outcomes – Power",
    "None of the above"
   ],
   "options_ar": [
-   "مبدئي – بنيوي",
+   "المبدئية – البنيوية",
    "القوة – النتائج",
    "النتائج – القوة",
    "لا شيء مما سبق"
   ],
   "answerIndex": 1,
-  "explanation": "Structural Approach (المقاربة البنيوية) Power (القوة) وStrategic Approach (المقاربة الاستراتيجية) Outcomes (النتائج)، بهالترتيب.",
+  "explanation": "البنيوية Power (القوة) والاستراتيجية Outcomes (النتائج)، بهالترتيب.",
   "examLikely": true,
   "ref": {
    "url": "chapters/chapter-3-lesson.html#s4",
@@ -185,22 +188,22 @@ const CH3_POOL = [
  {
   "origin": "bank",
   "type": "mcq",
-  "question": "The concession exchange approach, which ______ calls the processual approach:",
-  "question_ar": "مقاربة تبادل التنازلات، يلي ______ بيسميها المقاربة الإجرائية:",
+  "question": "This approach, which _________calls the processual approach.",
+  "question_ar": "هالمقاربة، يلي ______ بيسميها المقاربة الإجرائية:",
   "options": [
-   "Lewicki et al.",
+   "Lewicki et al",
    "Zartman",
    "Lax and Sebenius",
    "Porter"
   ],
   "options_ar": [
-   "لويكي وآخرون",
+   "ليفيكي وآخرون",
    "زارتمان",
    "لاكس وسيبينيوس",
    "بورتر"
   ],
   "answerIndex": 1,
-  "explanation": "زارتمان سمى Concession Exchange Approach (مقاربة تبادل التنازلات) Processual Approach (المقاربة الإجرائية).",
+  "explanation": "زارتمان سمى مقاربة تبادل التنازلات Processual Approach (المقاربة الإجرائية).",
   "examLikely": true,
   "ref": {
    "url": "chapters/chapter-3-lesson.html#s4",
@@ -208,7 +211,7 @@ const CH3_POOL = [
   }
  },
  {
-  "origin": "bank",
+  "origin": "gen",
   "type": "mcq",
   "question": "Family — Sami and a stranger haggle over a used car price only, with no future relationship. This is:",
   "question_ar": "عائلة الأنواع: سامي وغريب بيساوموا على سعر سيارة مستعملة بس، بلا علاقة مستقبلية، هاد:",
@@ -226,7 +229,7 @@ const CH3_POOL = [
   ],
   "answerIndex": 0,
   "explanation": "سعر ثابت وربح طرف خسارة التاني وبلا Relationship (العلاقة)، فهو Distributive Negotiation (التفاوض التوزيعي).",
-  "examLikely": true,
+  "examLikely": false,
   "family": "negotiation-types",
   "ref": {
    "url": "chapters/chapter-3-lesson.html#s5",
@@ -252,7 +255,7 @@ const CH3_POOL = [
   ],
   "answerIndex": 1,
   "explanation": "كشف Interest (المصلحة) وExpand the Pie (توسيع الفطيرة) هو Integrative Negotiation (التفاوض التكاملي).",
-  "examLikely": true,
+  "examLikely": false,
   "family": "negotiation-types",
   "ref": {
    "url": "chapters/chapter-3-lesson.html#s6",
@@ -278,7 +281,7 @@ const CH3_POOL = [
   ],
   "answerIndex": 2,
   "explanation": "فصل People (الناس) عن Problem (المشكلة) وObjective Criteria (المعايير الموضوعية) من مبادئ Principled Negotiation (التفاوض المبدئي).",
-  "examLikely": true,
+  "examLikely": false,
   "family": "negotiation-types",
   "ref": {
    "url": "chapters/chapter-3-lesson.html#s6",
@@ -330,7 +333,7 @@ const CH3_POOL = [
   ],
   "answerIndex": 1,
   "explanation": "Game Theory (نظرية الألعاب) أصلها الرياضيات وفاعلون عقلانيون بيعظموا العوائد.",
-  "examLikely": true,
+  "examLikely": false,
   "ref": {
    "url": "chapters/chapter-3-lesson.html#s2",
    "label": "ارجع للفقرة"
@@ -430,7 +433,7 @@ const CH3_POOL = [
   ],
   "answerIndex": 1,
   "explanation": "Structural Approach (المقاربة البنيوية) Power (القوة) هي المحدد المركزي للنتيجة.",
-  "examLikely": true,
+  "examLikely": false,
   "ref": {
    "url": "chapters/chapter-3-lesson.html#s3",
    "label": "ارجع للفقرة"
@@ -480,7 +483,7 @@ const CH3_POOL = [
   ],
   "answerIndex": 0,
   "explanation": "Toughness Dilemma (معضلة الصلابة) من Behavioral Approach (المقاربة السلوكية): مكسب أكبر مقابل فرصة اتفاق أقل.",
-  "examLikely": true,
+  "examLikely": false,
   "ref": {
    "url": "chapters/chapter-3-lesson.html#s3",
    "label": "ارجع للفقرة"
@@ -530,7 +533,7 @@ const CH3_POOL = [
   ],
   "answerIndex": 1,
   "explanation": "Distributive Negotiation (التفاوض التوزيعي) هو Positional Negotiation (التفاوض الموضعي) وHard-Bargaining Negotiation (تفاوض المساومة الصلبة).",
-  "examLikely": true,
+  "examLikely": false,
   "ref": {
    "url": "chapters/chapter-3-lesson.html#s5",
    "label": "ارجع للفقرة"
@@ -555,7 +558,7 @@ const CH3_POOL = [
   ],
   "answerIndex": 1,
   "explanation": "Integrative Negotiation (التفاوض التكاملي) هو Interest-Based Negotiation (التفاوض القائم على المصالح) وPrincipled Negotiation (التفاوض المبدئي).",
-  "examLikely": true,
+  "examLikely": false,
   "ref": {
    "url": "chapters/chapter-3-lesson.html#s6",
    "label": "ارجع للفقرة"
@@ -605,7 +608,7 @@ const CH3_POOL = [
   ],
   "answerIndex": 3,
   "explanation": "الدفاع عن Position (الموقف) هو Positional Bargaining (المساومة الموضعية)، عكس Principled Negotiation (التفاوض المبدئي).",
-  "examLikely": true,
+  "examLikely": false,
   "ref": {
    "url": "chapters/chapter-3-lesson.html#s6",
    "label": "ارجع للفقرة"

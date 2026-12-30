@@ -507,3 +507,86 @@ html[data-theme="dark"] .btn.ghost,body.dark .btn.ghost{background:#182232!impor
 html[data-theme="dark"] .mm-branch,body.dark .mm-branch{background:#182232;color:#f2f6fb;border-color:#33465f}
 html[data-theme="dark"] .ar-translation,body.dark .ar-translation{background:#3a2f05;color:#ffe69c;border-color:#d9b23c}
 @media (prefers-color-scheme:dark){.btn.ghost{background:#182232!important;color:#93c5fd!important}}
+
+/* ===== Sami infographics (BMN502) ===== */
+.sami-info{box-sizing:border-box}
+.sami-info *{box-sizing:border-box}
+.sami-hint{background:#fff3cd;color:#4a3200;border:2px solid #d9a400;border-radius:14px;padding:10px 12px;font-weight:700}
+.sami-card{margin:14px 0;background:#fdfaf3;color:#173042;border:3px solid #173042;border-radius:26px;padding:20px 16px;cursor:zoom-in;box-shadow:0 12px 30px rgba(23,48,66,.16);line-height:1.7}
+.sami-card:focus-visible{outline:4px solid #f2b705;outline-offset:3px}
+.sami-card .en{font-family:"Segoe UI",Arial,sans-serif}
+.sami-card .head{text-align:center}
+.sami-card .head .title-ar{font-size:1.7rem;font-weight:900;line-height:1.35;color:#173042}
+.sami-card .head .title-en,.sami-card .title-en{font-size:1.05rem;font-weight:800;color:#b5502f;text-align:center}
+.sami-card .title{text-align:center;font-size:1.6rem;font-weight:900;color:#173042}
+.sami-card .head .sub-ar{font-weight:700;color:#173042}
+.sami-card .head .sub-en{color:#0f5f6b;font-weight:700}
+.sami-card .hero{display:grid;grid-template-columns:1fr;gap:14px;align-items:center;margin:16px 0 6px}
+@media(min-width:720px){.sami-card .hero{grid-template-columns:1fr 260px}}
+.sami-card .bubble{background:#fff;color:#173042;border:2px solid #173042;border-radius:20px;padding:14px 16px;font-weight:700;margin:14px 0}
+.sami-card .bubble .en{color:#b5502f;font-weight:800}
+.sami-card .sami{display:flex;flex-direction:column;align-items:center;gap:6px}
+.sami-card .sami svg{width:210px;max-width:70vw;height:auto}
+.sami-card .nameplate{background:#173042;color:#fff;border-radius:999px;padding:6px 18px;font-weight:900;text-align:center}
+.sami-card .phase{border-radius:24px;padding:34px 12px 14px;margin-top:30px;position:relative}
+.sami-card .phase1{background:#c25a3a}.sami-card .phase2{background:#0f5f6b}
+.sami-card .phase-tag{position:absolute;top:-20px;right:50%;transform:translateX(50%);white-space:nowrap;border-radius:14px 14px 0 0;padding:8px 20px;color:#fff;font-weight:900;text-align:center;line-height:1.45}
+.sami-card .phase1 .phase-tag{background:#c25a3a}.sami-card .phase2 .phase-tag{background:#0f5f6b}
+.sami-card .phase-tag .en{display:block;font-size:.85rem;font-weight:700}
+.sami-card .steps{display:grid;grid-template-columns:1fr;gap:12px}
+@media(min-width:720px){.sami-card .steps{grid-template-columns:repeat(3,1fr)}}
+.sami-card .step{background:#fdfaf3;color:#173042;border-radius:18px;padding:14px;text-align:center;border:2px solid rgba(23,48,66,.18)}
+.sami-card .step .icon{height:96px;display:flex;align-items:center;justify-content:center}
+.sami-card .step .icon svg{height:96px;width:auto;max-width:100%}
+.sami-card .num{display:inline-grid;place-items:center;width:36px;height:36px;border-radius:50%;background:#173042;color:#fff;font-weight:900;margin-bottom:4px}
+.sami-card .phase1 .num{background:#b5502f}.sami-card .phase2 .num{background:#0f5f6b}
+.sami-card .step h2{margin:.15em 0;font-size:1.12rem;line-height:1.45;color:#173042}
+.sami-card .step h2 .en{display:block;font-size:.98rem;color:#b5502f}
+.sami-card .phase2 .step h2 .en{color:#0f5f6b}
+.sami-card .step p{margin:.3em 0;color:#173042}
+.sami-card .step p.en{color:#33566b;font-size:.9rem}
+.sami-card .term{display:inline-block;background:#173042;color:#fff;border-radius:999px;padding:1px 12px;font-weight:800;font-size:.9rem}
+.sami-card .viz{font-size:1.6rem;text-align:center;background:#e8f4f6;color:#173042;border:2px dashed #0f5f6b;border-radius:18px;padding:16px;margin:12px 0;font-weight:900;overflow-wrap:break-word}
+.sami-card .grid{display:grid;grid-template-columns:1fr;gap:12px}
+@media(min-width:720px){.sami-card .grid{grid-template-columns:repeat(2,1fr)}.sami-card .grid.five{grid-template-columns:repeat(3,1fr)}}
+.sami-card .item{background:#fff;color:#173042;border:2px solid rgba(23,48,66,.2);border-top:8px solid #c25a3a;border-radius:16px;padding:12px;text-align:center}
+.sami-card .item:nth-child(even){border-top-color:#0f5f6b}
+.sami-card .item h3{margin:.2em 0;color:#173042}
+.sami-card .item .en{color:#b5502f;font-weight:800}
+.sami-card .item p{margin:.3em 0;color:#173042}
+.sami-card .item p.en{color:#33566b;font-size:.92rem;font-weight:600}
+.sami-card .remember{margin-top:16px;background:#173042;color:#fff;border-radius:16px;padding:14px;text-align:center;font-weight:900}
+.sami-card .remember .en{display:block;font-weight:700}
+.sami-card .trap{background:#fde8e0;color:#5c1f0d;border:2px solid #c25a3a;border-radius:14px;padding:10px 12px;margin-top:12px;font-weight:700}
+.sami-modal{position:fixed;inset:0;background:rgba(3,12,20,.95);display:none;z-index:999;overflow:auto;padding:12px}
+.sami-modal.open{display:block}
+.sami-bar{position:sticky;top:0;display:flex;gap:8px;justify-content:space-between;align-items:center;background:#0d1a24;color:#fff;padding:10px;border-radius:14px;z-index:2;flex-wrap:wrap}
+.sami-bar button{font:inherit;font-weight:800;border:2px solid #f2b705;border-radius:14px;padding:12px 16px;cursor:pointer;background:#f2b705;color:#231600;min-height:52px}
+.sami-zoom{transform-origin:top center;margin:14px auto;max-width:1080px}
+html[data-theme="dark"] .sami-hint,body.dark .sami-hint{background:#3a2d05;color:#ffe9a8;border-color:#f2b705}
+html[data-theme="dark"] .sami-card,body.dark .sami-card{background:#132735;color:#f4f8fb;border-color:#7fd1de}
+html[data-theme="dark"] .sami-card .head .title-ar,body.dark .sami-card .head .title-ar,
+html[data-theme="dark"] .sami-card .title,body.dark .sami-card .title,
+html[data-theme="dark"] .sami-card .head .sub-ar,body.dark .sami-card .head .sub-ar{color:#fff}
+html[data-theme="dark"] .sami-card .head .title-en,body.dark .sami-card .head .title-en,
+html[data-theme="dark"] .sami-card .title-en,body.dark .sami-card .title-en,
+html[data-theme="dark"] .sami-card .bubble .en,body.dark .sami-card .bubble .en,
+html[data-theme="dark"] .sami-card .item .en,body.dark .sami-card .item .en,
+html[data-theme="dark"] .sami-card .step h2 .en,body.dark .sami-card .step h2 .en{color:#ffb59d}
+html[data-theme="dark"] .sami-card .head .sub-en,body.dark .sami-card .head .sub-en,
+html[data-theme="dark"] .sami-card .phase2 .step h2 .en,body.dark .sami-card .phase2 .step h2 .en{color:#9fe3ee}
+html[data-theme="dark"] .sami-card .bubble,body.dark .sami-card .bubble,
+html[data-theme="dark"] .sami-card .step,body.dark .sami-card .step,
+html[data-theme="dark"] .sami-card .item,body.dark .sami-card .item,
+html[data-theme="dark"] .sami-card .viz,body.dark .sami-card .viz{background:#0d1a24;color:#f4f8fb;border-color:#3d6474}
+html[data-theme="dark"] .sami-card .step h2,body.dark .sami-card .step h2,
+html[data-theme="dark"] .sami-card .step p,body.dark .sami-card .step p,
+html[data-theme="dark"] .sami-card .item h3,body.dark .sami-card .item h3,
+html[data-theme="dark"] .sami-card .item p,body.dark .sami-card .item p{color:#f4f8fb}
+html[data-theme="dark"] .sami-card .step p.en,body.dark .sami-card .step p.en,
+html[data-theme="dark"] .sami-card .item p.en,body.dark .sami-card .item p.en{color:#c7dbe8}
+html[data-theme="dark"] .sami-card .nameplate,body.dark .sami-card .nameplate,
+html[data-theme="dark"] .sami-card .term,body.dark .sami-card .term,
+html[data-theme="dark"] .sami-card .remember,body.dark .sami-card .remember{background:#f2b705;color:#231600}
+html[data-theme="dark"] .sami-card .trap,body.dark .sami-card .trap{background:#3a1a0d;color:#ffd9c9}
+@media (prefers-color-scheme:dark){.sami-card{background:#132735;color:#f4f8fb;border-color:#7fd1de}.sami-card .head .title-ar,.sami-card .title,.sami-card .head .sub-ar{color:#fff}.sami-card .bubble,.sami-card .step,.sami-card .item,.sami-card .viz{background:#0d1a24;color:#f4f8fb}.sami-card .step h2,.sami-card .step p,.sami-card .item h3,.sami-card .item p{color:#f4f8fb}.sami-card .step p.en,.sami-card .item p.en{color:#c7dbe8}.sami-hint{background:#3a2d05;color:#ffe9a8}}

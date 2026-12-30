@@ -230,3 +230,24 @@ function fmt(x){return Math.round(x).toLocaleString('en-US');}
   }
   document.addEventListener('DOMContentLoaded',enhance); enhance();
 })();
+
+/* Sami infographic lightbox */
+(function(){
+  function init(){
+    var cards=document.querySelectorAll('[data-sami-info]');
+    if(!cards.length||document.querySelector('.sami-modal'))return;
+    var modal=document.createElement('div');modal.className='sami-modal';modal.setAttribute('aria-hidden','true');
+    modal.innerHTML='<div class="sami-bar"><span>🖼️ إنفوغرافيك سامي الحدق</span><span><button type="button" data-z="in">➕ تكبير</button> <button type="button" data-z="out">➖ تصغير</button> <button type="button" data-z="close">✕ إغلاق</button></span></div><div class="sami-zoom"></div>';
+    document.body.appendChild(modal);
+    var zw=modal.querySelector('.sami-zoom'),scale=1;
+    function open(card){zw.innerHTML='';var c=card.cloneNode(true);c.removeAttribute('data-sami-info');c.style.cursor='default';zw.appendChild(c);scale=1;zw.style.transform='scale(1)';modal.classList.add('open');modal.setAttribute('aria-hidden','false');document.body.style.overflow='hidden';}
+    function close(){modal.classList.remove('open');modal.setAttribute('aria-hidden','true');document.body.style.overflow='';}
+    cards.forEach(function(card){card.addEventListener('click',function(){open(card);});
+      card.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();open(card);}});});
+    modal.addEventListener('click',function(e){if(e.target===modal)close();
+      var z=e.target.getAttribute&&e.target.getAttribute('data-z');if(!z)return;
+      if(z==='close')close();else{scale=Math.min(2.2,Math.max(.6,scale+(z==='in'?.2:-.2)));zw.style.transform='scale('+scale+')';}});
+    document.addEventListener('keydown',function(e){if(e.key==='Escape')close();});
+  }
+  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init);else init();
+})();

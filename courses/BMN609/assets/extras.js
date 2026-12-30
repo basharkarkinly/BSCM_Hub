@@ -193,3 +193,7 @@ function fmt(x){return Math.round(x).toLocaleString('en-US');}
 /* ---------- قاموس المادة وورقة ليلة الامتحان ---------- */
 
 
+
+/* خرائط ذهنية BMN609 */
+function mmShow(m){document.getElementById('modelFink').hidden=m!=='fink';document.getElementById('modelMit').hidden=m!=='mit';document.getElementById('btnFink').setAttribute('aria-pressed',m==='fink');document.getElementById('btnMit').setAttribute('aria-pressed',m==='mit');}
+function mmAns(btn,ok,id){document.getElementById(id).textContent=ok?'✅ صح! هيك بتنحفظ.':'❌ لا، ارجع للخريطة فوق وشوف وين وقعت.';}

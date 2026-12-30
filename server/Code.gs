@@ -429,7 +429,7 @@ function cleanMyCourses_(data) {
   if (['finance', 'hr', 'marketing'].indexOf(raw.spec) >= 0) out.spec = raw.spec;
   const marks = (raw.marks && typeof raw.marks === 'object' && !Array.isArray(raw.marks)) ? raw.marks : {};
   Object.keys(marks).slice(0, 100).forEach(function (code) {
-    if (/^[A-Za-z][A-Za-z0-9_]{2,11}$/.test(code) && (marks[code] === 'sem' || marks[code] === 'pass')) {
+    if (/^[A-Za-z][A-Za-z0-9_]{2,11}$/.test(code) && ['todo', 'sem', 'pass'].indexOf(marks[code]) >= 0) {
       out.marks[code] = marks[code];
     }
   });

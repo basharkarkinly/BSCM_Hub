@@ -20,6 +20,13 @@
 .mc-block.todo .mc-hours{color:#5B3DF0}.mc-block.sem .mc-hours{color:#155EEF}.mc-block.pass .mc-hours{color:#067647}
 .mc-empty{color:#46536A;line-height:1.75;font-size:.9rem}
 .mc-chips{display:flex;flex-wrap:wrap;gap:7px;max-height:132px;overflow:auto;padding:2px}
+.mc-items{display:grid;gap:9px;max-height:340px;overflow:auto;padding:2px;margin-top:10px}
+.mc-item{border:1px solid #D7DEE9;border-radius:13px;padding:9px;background:#F8FAFC}
+.mc-item-name{display:block;width:100%;min-height:44px;border:0;background:none;color:#16232E;font:inherit;font-weight:800;font-size:.88rem;line-height:1.6;text-align:right;padding:2px;cursor:pointer;word-break:keep-all}
+.mc-item-actions{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;margin-top:7px}
+.mc-item-actions button{min-height:48px;border:1.5px solid #B9C3D6;background:#FFFFFF;color:#16232E;border-radius:11px;font:inherit;font-weight:800;font-size:.78rem;line-height:1.45;padding:6px 4px;cursor:pointer;word-break:keep-all}
+.mc-item-actions button:focus-visible,.mc-item-name:focus-visible,.mc-remove:focus-visible{outline:3px solid #FF9F1C;outline-offset:2px}
+.mc-remove{width:100%;min-height:48px;margin-top:7px;border:1.5px solid #E5B4B4;background:#FFF5F5;color:#8A1F1F;border-radius:12px;font:inherit;font-weight:800;cursor:pointer}
 .mc-chip{min-height:40px;border:1px solid #B9C3D6;background:#EEF4FF;color:#16232E;border-radius:999px;padding:7px 11px;font:inherit;font-size:.82rem;font-weight:700;cursor:pointer}
 .mc-bar{height:11px;background:#D7DEE9;border-radius:999px;overflow:hidden;margin:8px 0}
 .mc-bar i{display:block;height:100%;width:0;background:#067647;transition:width .3s ease}
@@ -33,7 +40,7 @@
 .mc-badges{display:flex;flex-wrap:wrap;gap:6px}
 .mc-badge{display:inline-block;border-radius:999px;padding:4px 10px;font-size:.76rem;font-weight:800}
 .mc-badge.todo{background:#7A5AF8;color:#FFFFFF}.mc-badge.sem{background:#155EEF;color:#FFFFFF}.mc-badge.pass{background:#067647;color:#FFFFFF}
-.mc-badge.nosum{background:#EEF2F7;color:#33415C;border:1px solid #CBD5E1}
+.mc-badge.nosum,.mc-badge.none{background:#EEF2F7;color:#33415C;border:1px solid #CBD5E1}
 .mc-open{display:flex;align-items:center;justify-content:center;min-height:48px;text-align:center;text-decoration:none;background:#FFF3E0;color:#7A3E00;border:1px solid #FFD79A;border-radius:12px;padding:10px;font-weight:900}
 .mc-markbtns{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;margin-top:auto;padding-top:8px}
 .mc-markbtns button{min-height:50px;border:1.5px solid #B9C3D6;background:#F5F7FB;color:#16232E;font-size:.8rem;padding:6px 4px;line-height:1.45;word-break:keep-all}

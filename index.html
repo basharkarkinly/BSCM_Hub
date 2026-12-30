@@ -21,7 +21,7 @@
 <link rel="apple-touch-icon" href="assets/img/favicon.png">
 <link rel="stylesheet" href="assets/style.css?v=20261201b">
 <link rel="stylesheet" href="assets/hub.css?v=20261227language">
-<link rel="stylesheet" href="assets/my-courses.css?v=20261231tracker">
+<link rel="stylesheet" href="assets/my-courses.css?v=20261231tracker2">
 <script>
   // روابط قديمة لصفحة الدخول (كانت index.html): ?next= و ?deleted=1 → login.html
   // (رابط الدعوة ?ref= بيضل هون: الزائر بيجرّب المواد أول، والكود بينحفظ للتسجيل)
@@ -88,7 +88,7 @@
     <div class="mc-head">
       <div>
         <h2>🎓 موادي وخطة الفصل</h2>
-        <p>اختار اختصاصك وعلّم موادك من بطاقاتها نفسها. أول شي كل شي مفتوح، وبس تختار بتتفلتر المواد للمشتركة واختصاصك.</p>
+        <p>اختار اختصاصك، وضيف بس المواد يلي بدك ياها لبلوكاتك من بطاقاتها تحت. ما في ولا مادة بتنضاف لحالها، وبتتحكم بموادك من قلب كل بلوك. أول شي كل شي مفتوح، وبس تختار بتتفلتر المواد للمشتركة واختصاصك.</p>
       </div>
       <span class="mc-sync" id="mc-sync">محفوظ على جهازك</span>
     </div>
@@ -109,18 +109,19 @@
         <h3>📌 بدي نزّلها</h3>
         <div class="mc-hours"><span id="mc-todo-hours">0</span> ساعة</div>
         <div class="mc-empty" id="mc-todo-note"></div>
+        <div class="mc-items" id="mc-todo-chips"></div>
       </div>
       <div class="mc-block sem">
         <h3>📚 منزّلها هالفصل</h3>
         <div class="mc-hours"><span id="mc-sem-hours">0</span> ساعة</div>
-        <div class="mc-chips" id="mc-sem-chips"></div>
+        <div class="mc-items" id="mc-sem-chips"></div>
         <button type="button" class="mc-endbtn" id="mc-end">خلص الفصل؟ راجع موادك</button>
       </div>
       <div class="mc-block pass">
         <h3>✅ رفعتها</h3>
         <div class="mc-hours"><span id="mc-pass-hours">0</span> ساعة</div>
         <div class="mc-bar" aria-hidden="true"><i id="mc-prog"></i></div>
-        <div class="mc-chips" id="mc-pass-chips"></div>
+        <div class="mc-items" id="mc-pass-chips"></div>
       </div>
     </section>
 
@@ -175,7 +176,7 @@
 </script>
 <script src="assets/community.js?v=20261225guest" defer></script>
 <script src="assets/slogan.js?v=20261201b" defer></script>
-<script src="assets/my-courses.js?v=20261231tracker"></script>
+<script src="assets/my-courses.js?v=20261231tracker2"></script>
 <script>
   SCShell.init({
     guest: function () {},

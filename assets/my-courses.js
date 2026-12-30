@@ -27,7 +27,7 @@
     if (["finance","hr","marketing"].indexOf(raw.spec) >= 0) out.spec = raw.spec;
     if (raw.marks && typeof raw.marks === "object") {
       Object.keys(raw.marks).forEach(function (code) {
-        if (byCode(code) && (raw.marks[code] === "sem" || raw.marks[code] === "pass")) out.marks[code] = raw.marks[code];
+        if (byCode(code) && ["todo","sem","pass"].indexOf(raw.marks[code]) >= 0) out.marks[code] = raw.marks[code];
       });
     }
     out.updatedAt = Number(raw.updatedAt) || 0;
@@ -51,7 +51,9 @@
 
   function summaryOf(c) { return live[c.link] || live[c.code] || null; }
   function displayName(c) { var s = summaryOf(c); return (s && s.title) || c.name; }
-  function status(c) { return store.marks[c.code] || "todo"; }
+  /* بلا علامة = المادة مو مضافة لخطة الطالب أصلاً. ما في شي بينضاف لحالو:
+     الطالب بيضيف بس المواد يلي بدو ياها، وبيتحكم فيها من قلب البلوك. */
+  function status(c) { return store.marks[c.code] || ""; }
   function inSpec(c) {
     return !store.spec || c.spec === "shared" || c.spec === store.spec ||
       (c.spec === "hrmkt" && (store.spec === "hr" || store.spec === "marketing"));
@@ -86,11 +88,22 @@
     }, 350);
   }
 
-  function chips(list, empty) {
+  /* مواد البلوك مع أزرار تحكم من قلب البلوك نفسه: نقل لبلوك تاني أو شيل من الخطة */
+  var BLOCK_ACTIONS = {
+    todo: [["sem","نزّلها هالفصل"],["pass","رفعتها"],["none","شيلها"]],
+    sem: [["pass","✅ رفعتها"],["todo","رجّعها لبدي نزّلها"],["none","شيلها"]],
+    pass: [["sem","رجّعها لهالفصل"],["todo","رجّعها لبدي نزّلها"],["none","شيلها"]]
+  };
+  function blockItems(list, empty) {
     if (!list.length) return '<div class="mc-empty">' + esc(empty) + '</div>';
     return list.map(function (c) {
-      return '<button type="button" class="mc-chip" data-detail="' + esc(c.code) + '">' +
-        esc(c.code) + " • " + esc(displayName(c)) + "</button>";
+      var acts = BLOCK_ACTIONS[status(c)] || [];
+      return '<div class="mc-item">' +
+        '<button type="button" class="mc-item-name" data-detail="' + esc(c.code) + '">' +
+        esc(c.code) + " • " + esc(displayName(c)) + " • " + c.hours + ' ساعات</button>' +
+        '<div class="mc-item-actions">' + acts.map(function (a) {
+          return '<button type="button" data-mark="' + esc(c.code) + ":" + a[0] + '">' + esc(a[1]) + "</button>";
+        }).join("") + "</div></div>";
     }).join("");
   }
   function markButtons(c) {
@@ -98,17 +111,18 @@
     return '<div class="mc-markbtns">' +
       '<button type="button" class="' + (st === "todo" ? "on-todo" : "") + '" aria-pressed="' + (st === "todo") + '" data-mark="' + esc(c.code) + ':todo">بدي نزّلها</button>' +
       '<button type="button" class="' + (st === "sem" ? "on-sem" : "") + '" aria-pressed="' + (st === "sem") + '" data-mark="' + esc(c.code) + ':sem">منزّلها هالفصل</button>' +
-      '<button type="button" class="' + (st === "pass" ? "on-pass" : "") + '" aria-pressed="' + (st === "pass") + '" data-mark="' + esc(c.code) + ':pass">رفعتها</button></div>';
+      '<button type="button" class="' + (st === "pass" ? "on-pass" : "") + '" aria-pressed="' + (st === "pass") + '" data-mark="' + esc(c.code) + ':pass">رفعتها</button></div>' +
+      (st ? '<button type="button" class="mc-remove" data-mark="' + esc(c.code) + ':none">شيلها من خطتي</button>' : "");
   }
   function card(c) {
     var st = status(c), sum = summaryOf(c);
-    var lbl = { todo:"📌 بدي نزّلها", sem:"📚 منزّلها هالفصل", pass:"✅ رفعتها" };
+    var lbl = { "":"مو مضافة لخطتك", todo:"📌 بدي نزّلها", sem:"📚 منزّلها هالفصل", pass:"✅ رفعتها" };
     var openText = (c.link === "ENG_L2" || c.link === "ENG_L3") ? "افتح التدريبات ←" : "افتح الملخص ←";
     return '<article class="course-card mc-card" data-id="' + esc(c.link) + '">' +
       '<span class="code-badge">' + esc(c.code) + '</span>' +
       '<button type="button" class="mc-title" data-detail="' + esc(c.code) + '">' + esc(displayName(c)) + '</button>' +
       '<div class="mc-meta">' + c.hours + ' ساعات' + (c.pre.length ? " • قبلها: " + esc(c.pre.join("، ")) : "") + '</div>' +
-      '<div class="mc-badges"><span class="mc-badge ' + st + '">' + lbl[st] + '</span>' +
+      '<div class="mc-badges"><span class="mc-badge ' + (st || "none") + '">' + lbl[st] + '</span>' +
       (sum ? "" : '<span class="mc-badge nosum">لسا ما إلها ملخص</span>') + '</div>' +
       (sum && sum.url ? '<a class="mc-open" href="' + esc(sum.url) + '">' + openText + '</a>' : "") +
       markButtons(c) + '</article>';
@@ -178,10 +192,12 @@
     document.getElementById("mc-todo-hours").textContent = sum(todo);
     document.getElementById("mc-sem-hours").textContent = sum(sem);
     document.getElementById("mc-pass-hours").textContent = sum(pass);
-    document.getElementById("mc-todo-note").textContent =
-      todo.length + " مادة لسا بدك تنزّلها، ومجموع ساعات خطتك الظاهرة " + sum(vis) + " ساعة.";
-    document.getElementById("mc-sem-chips").innerHTML = chips(sem, "لسا ما علّمت ولا مادة هالفصل.");
-    document.getElementById("mc-pass-chips").innerHTML = chips(pass, "لسا ما رفعت ولا مادة.");
+    document.getElementById("mc-todo-note").textContent = todo.length
+      ? todo.length + " مادة ضفتها بنفسك لتنزّلها بعدين."
+      : "فاضي. ضيف بس المواد يلي بدك ياها من بطاقاتها تحت، ما في شي بينضاف لحالو.";
+    document.getElementById("mc-todo-chips").innerHTML = blockItems(todo, "");
+    document.getElementById("mc-sem-chips").innerHTML = blockItems(sem, "لسا ما نزّلت ولا مادة هالفصل.");
+    document.getElementById("mc-pass-chips").innerHTML = blockItems(pass, "لسا ما رفعت ولا مادة.");
     document.getElementById("mc-prog").style.width = (sum(vis) ? Math.round(sum(pass) / sum(vis) * 100) : 0) + "%";
     var end = document.getElementById("mc-end");
     end.disabled = !sem.length;
@@ -227,7 +243,7 @@
   }
   function mark(code, value) {
     if (!byCode(code)) return;
-    if (value === "todo") delete store.marks[code]; else store.marks[code] = value;
+    if (value === "none") delete store.marks[code]; else store.marks[code] = value;
     save(); render();
     if (current === code && !reviewQueue.length) openDetail(code);
   }
@@ -256,7 +272,7 @@
     var review = e.target.closest("[data-review]");
     if (review) {
       var rp = review.getAttribute("data-review").split(":");
-      if (rp[1] === "pass") store.marks[rp[0]] = "pass"; else delete store.marks[rp[0]];
+      store.marks[rp[0]] = rp[1]; /* ما ترفعت = بترجع لبلوك «بدي نزّلها»، ما بتنشال من الخطة */
       reviewQueue = reviewQueue.filter(function (code) { return code !== rp[0]; });
       save(); render(); nextReview(); return;
     }

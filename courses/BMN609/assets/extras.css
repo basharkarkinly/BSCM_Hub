@@ -526,3 +526,23 @@ table.cmp td{word-break:keep-all;overflow-wrap:normal}
 .mm .v-emg{background:var(--mm-amberbg);border-color:var(--mm-amber)}.mm .v-prob{background:var(--mm-greenbg);border-color:var(--mm-green)}
 .mm .mut{color:var(--mm-mut)}.mm small.en{color:var(--mm-mut);font-weight:600}
 @media(max-width:560px){.mm .roles,.mm .yn{grid-template-columns:1fr}}
+
+/* Contrast sweep: no dark-on-dark buttons, mobile + dark mode */
+.lang-bar{background:#e6f4f1;border:2px solid #0f766e;border-radius:14px;padding:12px;margin:12px 0;color:#102a28}
+.lang-btn{display:block;width:100%;min-height:52px;margin:10px 0 4px;background:#0f766e;color:#ffffff!important;font-size:1.05rem;font-weight:700;border:2px solid #0b5a54;border-radius:12px;cursor:pointer}
+.ar-translation{display:none;background:#fff8e1;color:#3a2f05;border:1px solid #d9b23c;border-radius:10px;padding:10px;margin:8px 0}
+.ar-translation.show{display:block}
+.exam-badge{display:inline-block;background:#7c2d12;color:#ffffff;font-weight:700;border-radius:999px;padding:3px 12px;margin:6px 0}
+.btn,.btn.primary{background:#1d4ed8!important;color:#ffffff!important;border:2px solid #1e3a8a!important}
+.btn.teal{background:#0f766e!important;color:#ffffff!important;border:2px solid #0b5a54!important}
+.btn.ghost{background:#ffffff!important;color:#1d4ed8!important;border:2px solid #1d4ed8!important}
+button{color:inherit}
+.mm-center{background:#1d4ed8;color:#fff;font-weight:800;text-align:center;border-radius:14px;padding:14px}
+.mm-branches{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px;margin-top:10px}
+.mm-branch{background:#eef4ff;color:#14213d;border:1px solid #b9cdf5;border-radius:12px;padding:12px}
+html[data-theme="dark"] .lang-bar,body.dark .lang-bar{background:#12312d;color:#e6fffa;border-color:#2dd4bf}
+html[data-theme="dark"] .lang-btn,body.dark .lang-btn{background:#0f766e;color:#ffffff!important;border-color:#2dd4bf}
+html[data-theme="dark"] .btn.ghost,body.dark .btn.ghost{background:#182232!important;color:#93c5fd!important;border-color:#93c5fd!important}
+html[data-theme="dark"] .mm-branch,body.dark .mm-branch{background:#182232;color:#f2f6fb;border-color:#33465f}
+html[data-theme="dark"] .ar-translation,body.dark .ar-translation{background:#3a2f05;color:#ffe69c;border-color:#d9b23c}
+@media (prefers-color-scheme:dark){.btn.ghost{background:#182232!important;color:#93c5fd!important}}

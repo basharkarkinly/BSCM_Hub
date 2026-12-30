@@ -35,7 +35,7 @@ const CFG = {
 /* ============ نقاط الدخول ============ */
 
 function doGet() {
-  return json_({ ok: true, service: 'support-channel-auth', version: 'v16-reviews' });
+  return json_({ ok: true, service: 'support-channel-auth', version: 'v17-my-courses' });
 }
 
 function doPost(e) {
@@ -48,6 +48,9 @@ function doPost(e) {
       // قراءة فقط → بدون قفل (حتى ما تصطف كل الصفحات ورا بعض). التجديد اليومي للجلسة بياخد القفل لحالو.
       case 'checkSession': return json_(checkSession_(req));
       case 'getCourses':   return json_(getCourses_(req));
+      // متتبع مقررات الطالب: اختصاصه وبلوكاته بخلية وحدة بسجله (users.my_courses)
+      case 'getMyCourses':  return json_(getMyCourses_(req));
+      case 'saveMyCourses': return json_(withLock_(() => saveMyCourses_(req)));
       case 'logout':       return json_(withLock_(() => logout_(req)));
       // التعليقات والإشعارات (Comments.gs) — القراءة من الكاش وبدون قفل
       case 'getComments':      return json_(getComments_(req));
@@ -410,6 +413,55 @@ function getCourses_(req) {
                description: String(o.description || ''), url: String(o.url) };
     });
   return { ok: true, courses: list };
+}
+
+
+/* ============ متتبع مقررات الطالب ============ */
+
+/** بينضّف خطة الطالب قبل الحفظ: اختصاص معروف وحالات معروفة بس، وحجم صغير لخلية وحدة */
+function cleanMyCourses_(data) {
+  let raw = data;
+  if (typeof raw === 'string') {
+    try { raw = JSON.parse(raw || 'null'); } catch (e) { raw = null; }
+  }
+  if (!raw || typeof raw !== 'object' || Array.isArray(raw)) return null;
+  const out = { spec: '', marks: {}, updatedAt: 0 };
+  if (['finance', 'hr', 'marketing'].indexOf(raw.spec) >= 0) out.spec = raw.spec;
+  const marks = (raw.marks && typeof raw.marks === 'object' && !Array.isArray(raw.marks)) ? raw.marks : {};
+  Object.keys(marks).slice(0, 100).forEach(function (code) {
+    if (/^[A-Za-z][A-Za-z0-9_]{2,11}$/.test(code) && (marks[code] === 'sem' || marks[code] === 'pass')) {
+      out.marks[code] = marks[code];
+    }
+  });
+  out.updatedAt = Math.max(0, Math.min(Number(raw.updatedAt) || 0, Date.now() + 86400000));
+  return out;
+}
+
+/** req: { token } → { ok, data } — خطة الطالب المحفوظة بحسابه، أو null إذا لسا ما علّم شي */
+function getMyCourses_(req) {
+  const s = sessionUser_(req);
+  if (!s.ok) return s;
+  ensureCols_('users', ['my_courses']);
+  const users = table_('users');
+  const idx = findEmailRow_(users, s.email);
+  if (idx < 0) return { ok: false, error: 'NO_SESSION' };
+  return { ok: true, data: cleanMyCourses_(users.rows[idx][users.col('my_courses')]) };
+}
+
+/** req: { token, data:{ spec, marks, updatedAt } } — بينحفظ JSON صغير بخلية users.my_courses وحدة */
+function saveMyCourses_(req) {
+  const s = sessionUser_(req);
+  if (!s.ok) return s;
+  const data = cleanMyCourses_(req.data);
+  if (!data) return { ok: false, error: 'BAD_REQUEST' };
+  const text = JSON.stringify(data);
+  if (text.length > 10000) return { ok: false, error: 'BAD_REQUEST' };
+  ensureCols_('users', ['my_courses']);
+  const users = table_('users');
+  const idx = findEmailRow_(users, s.email);
+  if (idx < 0) return { ok: false, error: 'NO_SESSION' };
+  updateRow_(users, idx, { my_courses: text });
+  return { ok: true, data: data };
 }
 
 /* ============ الموافقة على الخصوصية وشروط الاستخدام ============ */

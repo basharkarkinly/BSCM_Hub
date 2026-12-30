@@ -590,3 +590,12 @@ html[data-theme="dark"] .sami-card .term,body.dark .sami-card .term,
 html[data-theme="dark"] .sami-card .remember,body.dark .sami-card .remember{background:#f2b705;color:#231600}
 html[data-theme="dark"] .sami-card .trap,body.dark .sami-card .trap{background:#3a1a0d;color:#ffd9c9}
 @media (prefers-color-scheme:dark){.sami-card{background:#132735;color:#f4f8fb;border-color:#7fd1de}.sami-card .head .title-ar,.sami-card .title,.sami-card .head .sub-ar{color:#fff}.sami-card .bubble,.sami-card .step,.sami-card .item,.sami-card .viz{background:#0d1a24;color:#f4f8fb}.sami-card .step h2,.sami-card .step p,.sami-card .item h3,.sami-card .item p{color:#f4f8fb}.sami-card .step p.en,.sami-card .item p.en{color:#c7dbe8}.sami-hint{background:#3a2d05;color:#ffe9a8}}
+
+/* BMN502 split translation: question click vs options click */
+.lang-btn.q{background:#0f766e;color:#ffffff!important;border:2px solid #0b5a54}
+.lang-btn.opts{background:#4338ca;color:#ffffff!important;border:2px solid #312e81}
+.lang-btn{display:block;width:100%;min-height:52px;margin:10px 0 4px;font-size:1.05rem;font-weight:700;border-radius:12px;cursor:pointer}
+.ar-translation p{margin:6px 0}
+html[data-theme="dark"] .lang-btn.q,body.dark .lang-btn.q{background:#0f766e;color:#ffffff!important;border-color:#2dd4bf}
+html[data-theme="dark"] .lang-btn.opts,body.dark .lang-btn.opts{background:#4338ca;color:#ffffff!important;border-color:#a5b4fc}
+@media (prefers-color-scheme:dark){.lang-btn.q{border-color:#2dd4bf}.lang-btn.opts{border-color:#a5b4fc}}

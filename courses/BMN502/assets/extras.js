@@ -194,23 +194,38 @@ function fmt(x){return Math.round(x).toLocaleString('en-US');}
 
 
 
-/* BMN502: big «غيّر اللغة» button + exam-likely badge */
+/* BMN502: English questions/options; separate clicks translate question vs options */
 (function(){
   function pools(){var out=[];for(var i=1;i<=11;i++){var p=window['CH'+i+'_POOL'];if(p)out=out.concat(p);}return out;}
+  function label(kind,shown){return kind==='q'?(shown?'🌐 أخفِ ترجمة السؤال':'🌐 ترجم السؤال'):(shown?'🌐 أخفِ ترجمة الأجوبة':'🌐 ترجم الأجوبة');}
+  function sync(quiz,kind,shown){
+    quiz.querySelectorAll('.ar-'+kind+'-translation').forEach(function(el){el.classList.toggle('show',shown);});
+    quiz.querySelectorAll('.lang-btn[data-kind="'+kind+'"]').forEach(function(b){b.textContent=label(kind,shown);b.setAttribute('aria-expanded',shown?'true':'false');});
+  }
   function enhance(){
     var quiz=document.getElementById('quiz-container'); if(!quiz||quiz.dataset.langReady)return;
     var map={}; pools().forEach(function(q){map[q.question]=q;});
     if(!Object.keys(map).length)return;
     quiz.dataset.langReady='1';
     var bar=document.createElement('div');bar.className='lang-bar';
-    bar.innerHTML='<b>🌐 بدك الترجمة العربية؟</b><p>الأسئلة بالإنكليزي متل الامتحان. اكبس الزر الكبير لتظهر ترجمة كل الأسئلة.</p>';
-    var btn=document.createElement('button');btn.type='button';btn.className='lang-btn';
-    btn.textContent='🌐 غيّر اللغة — أظهر ترجمة كل الأسئلة';
-    var shown=false;
-    btn.onclick=function(){shown=!shown;
-      quiz.querySelectorAll('.ar-translation').forEach(function(el){el.classList.toggle('show',shown);});
-      btn.textContent=shown?'🌐 غيّر اللغة — أخفِ ترجمة كل الأسئلة':'🌐 غيّر اللغة — أظهر ترجمة كل الأسئلة';};
-    bar.appendChild(btn); quiz.parentNode.insertBefore(bar,quiz);
+    bar.innerHTML='<b>🌐 الترجمة العربية بكبستين منفصلتين</b><p>السؤال والخيارات بالإنكليزي متل الامتحان. كبسة لترجمة السؤال، وكبسة تانية لترجمة الأجوبة.</p>';
+    ['q','opts'].forEach(function(kind){
+      var btn=document.createElement('button');btn.type='button';btn.className='lang-btn '+(kind==='q'?'q':'opts');
+      btn.dataset.kind=kind;btn.setAttribute('aria-expanded','false');
+      btn.textContent=kind==='q'?'🌐 ترجم كل الأسئلة':'🌐 ترجم كل الأجوبة';
+      var shown=false;
+      btn.onclick=function(){shown=!shown;sync(quiz,kind,shown);
+        btn.textContent=kind==='q'?(shown?'🌐 أخفِ ترجمة كل الأسئلة':'🌐 ترجم كل الأسئلة'):(shown?'🌐 أخفِ ترجمة كل الأجوبة':'🌐 ترجم كل الأجوبة');};
+      bar.appendChild(btn);
+    });
+    quiz.parentNode.insertBefore(bar,quiz);
+    function makeBtn(kind,target){
+      var b=document.createElement('button');b.type='button';b.className='lang-btn '+(kind==='q'?'q':'opts');
+      b.dataset.kind=kind;b.setAttribute('aria-expanded','false');b.textContent=label(kind,false);
+      b.onclick=function(){var shown=!target.classList.contains('show');target.classList.toggle('show',shown);
+        b.textContent=label(kind,shown);b.setAttribute('aria-expanded',shown?'true':'false');};
+      return b;
+    }
     new MutationObserver(function(){
       quiz.querySelectorAll('*').forEach(function(el){
         if(el.children.length||el.dataset.langDone)return;
@@ -218,13 +233,14 @@ function fmt(x){return Math.round(x).toLocaleString('en-US');}
         el.dataset.langDone='1';
         if(q.examLikely){var bd=document.createElement('span');bd.className='exam-badge';
           bd.textContent='⭐ احتمال تجي بالفحص'; el.parentNode.insertBefore(bd,el);}
-        var b=document.createElement('button');b.type='button';b.className='lang-btn';
-        b.textContent='🌐 غيّر اللغة';
-        var tr=document.createElement('div');tr.className='ar-translation';
-        tr.textContent=q.question_ar+' — '+q.options_ar.join(' / ');
-        b.onclick=function(){tr.classList.toggle('show');};
-        el.parentNode.insertBefore(b,el.nextSibling);
-        el.parentNode.insertBefore(tr,b.nextSibling);
+        var qTr=document.createElement('div');qTr.className='ar-translation ar-q-translation';qTr.textContent=q.question_ar;
+        var oTr=document.createElement('div');oTr.className='ar-translation ar-opts-translation';
+        (q.options_ar||[]).forEach(function(o,i){var line=document.createElement('p');
+          var letter=document.createElement('bdi');letter.dir='ltr';letter.textContent='ABCDEFG'[i]+'. ';
+          line.appendChild(letter);line.appendChild(document.createTextNode(o));oTr.appendChild(line);});
+        var qBtn=makeBtn('q',qTr),oBtn=makeBtn('opts',oTr);
+        var ref=el.nextSibling;
+        [qBtn,qTr,oBtn,oTr].forEach(function(node){el.parentNode.insertBefore(node,ref);});
       });
     }).observe(quiz,{childList:true,subtree:true});
   }

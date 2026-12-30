@@ -25,7 +25,7 @@ const CH7_POOL = [
  {
   "origin": "bank",
   "type": "tf",
-  "question": "In the military, tactics deals with the use and deployment of troops in actual combat.",
+  "question": "In the military tactics deals with the use and deployment of troops in actual combat.",
   "question_ar": "عسكرياً، التكتيكات تتعلق باستخدام القوات ونشرها في القتال الفعلي.",
   "answer": true,
   "options": [
@@ -37,7 +37,7 @@ const CH7_POOL = [
    "خطأ"
   ],
   "answerIndex": 0,
-  "explanation": "صح بنص الكتاب: Tactics (التكتيكات) عسكرياً نشر القوات وتوجيهها بمناورات فعالة.",
+  "explanation": "صح بنص الكتاب عن Tactics (التكتيكات) عسكرياً.",
   "examLikely": true,
   "ref": {
    "url": "chapters/chapter-7-lesson.html#tactic-examples",
@@ -47,8 +47,8 @@ const CH7_POOL = [
  {
   "origin": "bank",
   "type": "tf",
-  "question": "Strategic negotiation is the act of devising and carrying out a well thought out plan to achieve your desired outcomes.",
-  "question_ar": "التفاوض الاستراتيجي هو وضع خطة مدروسة جيداً وتنفيذها لتحقيق النتائج المطلوبة.",
+  "question": "Strategic negotiation is simply the act of devising and carrying out a well thought out plan to achieve your desired outcomes.",
+  "question_ar": "التفاوض الاستراتيجي هو ببساطة وضع خطة مدروسة جيداً وتنفيذها لتحقيق النتائج المطلوبة.",
   "answer": true,
   "options": [
    "True",
@@ -59,7 +59,7 @@ const CH7_POOL = [
    "خطأ"
   ],
   "answerIndex": 0,
-  "explanation": "صح: هي تعريف Strategic Negotiation (التفاوض الاستراتيجي) بالكتاب.",
+  "explanation": "صح: تعريف Strategic Negotiation (التفاوض الاستراتيجي) بالكتاب.",
   "examLikely": true,
   "ref": {
    "url": "chapters/chapter-7-lesson.html#strategy-tactics",
@@ -89,51 +89,57 @@ const CH7_POOL = [
   }
  },
  {
-  "origin": "gen",
-  "type": "tf",
-  "question": "Distributive bargaining is most useful when the relationship with the other party is very important.",
-  "question_ar": "التفاوض التوزيعي أنفع ما يكون عندما تكون العلاقة مع الطرف الآخر مهمة جداً.",
-  "answer": false,
+  "origin": "bank",
+  "type": "mcq",
+  "question": "Giving ultimatum means:",
+  "question_ar": "تقديم الإنذار الأخير يعني:",
   "options": [
-   "True",
-   "False"
+   "Ask for small things, one at a time",
+   "Final proposition, condition, or demand",
+   "One member of a negotiating team takes a hard line approach",
+   "All of the above"
   ],
   "options_ar": [
-   "صح",
-   "خطأ"
+   "طلب أشياء صغيرة، واحد كل مرة",
+   "عرض أو شرط أو طلب أخير",
+   "عضو بفريق التفاوض بياخد موقف متشدد",
+   "كل ما سبق"
   ],
   "answerIndex": 1,
-  "explanation": "غلط: Distributive Negotiation (التفاوض التوزيعي) مفيد لتعظيم قيمة صفقة وحدة لما العلاقة مو مهمة.",
+  "explanation": "Ultimatum (الإنذار الأخير) عرض أخير رفضه بينهي التفاوض.",
   "examLikely": true,
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#distributive",
-   "label": "ارجع للفقرة"
-  }
- },
- {
-  "origin": "gen",
-  "type": "tf",
-  "question": "Making the first offer is always a mistake in negotiation.",
-  "question_ar": "تقديم العرض الأول خطأ دائماً في التفاوض.",
-  "answer": false,
-  "options": [
-   "True",
-   "False"
-  ],
-  "options_ar": [
-   "صح",
-   "خطأ"
-  ],
-  "answerIndex": 1,
-  "explanation": "غلط: First Offer (العرض الأول) بينفع كـAnchor (مرساة) إذا معلوماتك كافية عن استعداد الطرف التاني للدفع.",
-  "examLikely": true,
-  "ref": {
-   "url": "chapters/chapter-7-lesson.html#first-offer",
+   "url": "chapters/chapter-7-lesson.html#tactic-examples",
    "label": "ارجع للفقرة"
   }
  },
  {
   "origin": "bank",
+  "type": "mcq",
+  "question": "The good guy/ bad guy ploy is::",
+  "question_ar": "حيلة الطيّب والشرير هي:",
+  "options": [
+   "A local used strategy in Syria",
+   "A domestic term at business level",
+   "An internationally used strategy",
+   "None of the above"
+  ],
+  "options_ar": [
+   "استراتيجية محلية مستعملة بسوريا",
+   "مصطلح محلي على مستوى الأعمال",
+   "استراتيجية مستعملة دولياً",
+   "لا شيء مما سبق"
+  ],
+  "answerIndex": 2,
+  "explanation": "Good Guy/Bad Guy (الطيّب والشرير) استراتيجية مستعملة دولياً.",
+  "examLikely": true,
+  "ref": {
+   "url": "chapters/chapter-7-lesson.html#tactic-examples",
+   "label": "ارجع للفقرة"
+  }
+ },
+ {
+  "origin": "gen",
   "type": "mcq",
   "question": "Family — A buyer says: “This is my final condition; reject it and negotiations end.” This tactic is…",
   "question_ar": "عائلة التكتيكات: مشتري بيقول «هاد شرطي الأخير، ارفضو وبينتهي التفاوض». هاد التكتيك هو…",
@@ -151,7 +157,7 @@ const CH7_POOL = [
   ],
   "answerIndex": 0,
   "explanation": "هاد Ultimatum (الإنذار الأخير): عرض أخير رفضو بينهي التفاوض.",
-  "examLikely": true,
+  "examLikely": false,
   "family": "tactics",
   "ref": {
    "url": "chapters/chapter-7-lesson.html#tactic-examples",
@@ -177,7 +183,7 @@ const CH7_POOL = [
   ],
   "answerIndex": 1,
   "explanation": "هاد Nibbling (القضم التدريجي): طلبات صغيرة واحد ورا التاني، وفعّال قرب النهاية.",
-  "examLikely": true,
+  "examLikely": false,
   "family": "tactics",
   "ref": {
    "url": "chapters/chapter-7-lesson.html#tactic-examples",
@@ -185,7 +191,7 @@ const CH7_POOL = [
   }
  },
  {
-  "origin": "bank",
+  "origin": "gen",
   "type": "mcq",
   "question": "Family — One team member is harsh while another is friendly and offers a deal when the harsh one leaves. This tactic is…",
   "question_ar": "عائلة التكتيكات: عضو فريق قاسي وعضو تاني ودود بيعرض صفقة لما يطلع القاسي. هاد التكتيك هو…",
@@ -203,7 +209,7 @@ const CH7_POOL = [
   ],
   "answerIndex": 2,
   "explanation": "هاد Good Guy/Bad Guy (الطيّب والشرير)، استراتيجية مستعملة دولياً.",
-  "examLikely": true,
+  "examLikely": false,
   "family": "tactics",
   "ref": {
    "url": "chapters/chapter-7-lesson.html#tactic-examples",
@@ -211,7 +217,7 @@ const CH7_POOL = [
   }
  },
  {
-  "origin": "bank",
+  "origin": "gen",
   "type": "mcq",
   "question": "Family — Sami will buy from an alternative supplier if this negotiation fails. That alternative is his…",
   "question_ar": "عائلة التكتيكات: سامي رح يشتري من مورّد بديل إذا فشل هالتفاوض. هالبديل هو…",
@@ -229,7 +235,7 @@ const CH7_POOL = [
   ],
   "answerIndex": 3,
   "explanation": "هاد Walk Away (الانسحاب البديل): جواب سؤال شو بتعمل إذا ما اتفقت.",
-  "examLikely": true,
+  "examLikely": false,
   "family": "tactics",
   "ref": {
    "url": "chapters/chapter-7-lesson.html#tactic-examples",
@@ -237,49 +243,49 @@ const CH7_POOL = [
   }
  },
  {
-  "origin": "gen",
+  "origin": "bank",
   "type": "mcq",
-  "question": "Strategy is best defined as…",
-  "question_ar": "أفضل تعريف للاستراتيجية إنها…",
+  "question": "Walk away is the alternative that a negotiator will act on if:.:",
+  "question_ar": "الانسحاب البديل هو البديل يلي المفاوض رح يتصرف على أساسه إذا:",
   "options": [
-   "the overall, big picture plan including goals",
-   "a final demand",
-   "asking for small things one at a time",
-   "the means used in one meeting"
+   "they are not engaged in a negotiation",
+   "they are successful in a negotiation",
+   "they are not successful in a negotiation",
+   "All of the above"
   ],
   "options_ar": [
-   "الخطة العامة للصورة الكبيرة بما فيها الأهداف",
-   "طلب أخير",
-   "طلب أشياء صغيرة واحداً تلو الآخر",
-   "الوسائل المستعملة باجتماع واحد"
+   "مو منخرطين بتفاوض",
+   "نجحوا بالتفاوض",
+   "ما نجحوا بالتفاوض",
+   "كل ما سبق"
   ],
-  "answerIndex": 0,
-  "explanation": "Strategy (الاستراتيجية) خطة الصورة الكبيرة، وTactics (التكتيكات) وسائل تنفيذها.",
+  "answerIndex": 2,
+  "explanation": "Walk Away (الانسحاب البديل) جواب شو بتعمل إذا ما اتفقت.",
   "examLikely": true,
   "ref": {
-   "url": "chapters/chapter-7-lesson.html#strategy-tactics",
+   "url": "chapters/chapter-7-lesson.html#tactic-examples",
    "label": "ارجع للفقرة"
   }
  },
  {
-  "origin": "gen",
+  "origin": "bank",
   "type": "mcq",
-  "question": "Integrative negotiation is also known as…",
-  "question_ar": "التفاوض التكاملي معروف كمان باسم…",
+  "question": "Integrative negotiation requires a process fundamentally:",
+  "question_ar": "التفاوض التكاملي يتطلب عملية جوهرياً:",
   "options": [
-   "zero-sum only negotiation",
-   "cooperative, win–win, problem-solving negotiation",
-   "hardball bargaining",
-   "ultimatum negotiation"
+   "different from that of distributive negotiation",
+   "different from that of integrative negotiation",
+   "similar to that of distributive negotiation",
+   "None of the above"
   ],
   "options_ar": [
-   "تفاوض صفري فقط",
-   "تفاوض تعاوني وربح–ربح وحل مشكلات",
-   "مساومة الضغط القاسي",
-   "تفاوض الإنذار الأخير"
+   "مختلفة عن عملية التفاوض التوزيعي",
+   "مختلفة عن عملية التفاوض التكاملي",
+   "مشابهة لعملية التفاوض التوزيعي",
+   "لا شيء مما سبق"
   ],
-  "answerIndex": 1,
-  "explanation": "Integrative Negotiation (التفاوض التكاملي) تعاوني وربح–ربح وحل مشكلات.",
+  "answerIndex": 0,
+  "explanation": "التكاملي عملية مختلفة جوهرياً عن التوزيعي.",
   "examLikely": true,
   "ref": {
    "url": "chapters/chapter-7-lesson.html#integrative",
@@ -305,7 +311,7 @@ const CH7_POOL = [
   ],
   "answerIndex": 2,
   "explanation": "العمليات: تدفق معلومات، فهم الحاجات، إبراز المشترك، وحلول بتلبي أهداف الطرفين.",
-  "examLikely": true,
+  "examLikely": false,
   "ref": {
    "url": "chapters/chapter-7-lesson.html#integrative",
    "label": "ارجع للفقرة"
@@ -330,7 +336,7 @@ const CH7_POOL = [
   ],
   "answerIndex": 3,
   "explanation": "أولاً تحديد المشكلة بصياغة مقبولة للطرفين، وبعدين فهم المصالح وتوليد البدائل وتقييمها.",
-  "examLikely": true,
+  "examLikely": false,
   "ref": {
    "url": "chapters/chapter-7-lesson.html#integrative",
    "label": "ارجع للفقرة"
@@ -355,7 +361,7 @@ const CH7_POOL = [
   ],
   "answerIndex": 0,
   "explanation": "تعريف المشكلة: مقبول للطرفين، بسيط، كهدف وعقبات، بلا شخصنة، ومنفصل عن الحل.",
-  "examLikely": true,
+  "examLikely": false,
   "ref": {
    "url": "chapters/chapter-7-lesson.html#integrative",
    "label": "ارجع للفقرة"

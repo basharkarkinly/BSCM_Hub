@@ -25,8 +25,8 @@ const CH8_POOL = [
  {
   "origin": "bank",
   "type": "tf",
-  "question": "All people communicate all the time and have no difficulty communicating effectively in negotiation situations.",
-  "question_ar": "كل الناس يتواصلون دائماً ولا يجدون أي صعوبة بالتواصل الفعّال بمواقف التفاوض.",
+  "question": "People communicate all the time, all have no difficulty communicating effectively in negotiation situations.",
+  "question_ar": "الناس يتواصلون دائماً، وكلهم ما عندهم أي صعوبة بالتواصل الفعّال بمواقف التفاوض.",
   "answer": false,
   "options": [
    "True",
@@ -37,7 +37,7 @@ const CH8_POOL = [
    "خطأ"
   ],
   "answerIndex": 1,
-  "explanation": "غلط: أغلب الناس عندن صعوبة بـCommunication (التواصل) الفعّال بمواقف التفاوض.",
+  "explanation": "خطأ: أغلب الناس عندهم صعوبة بالتواصل الفعّال بمواقف التفاوض.",
   "examLikely": true,
   "ref": {
    "url": "chapters/chapter-8-lesson.html#communication-skills",
@@ -47,7 +47,7 @@ const CH8_POOL = [
  {
   "origin": "bank",
   "type": "tf",
-  "question": "The goal of active listening is to understand your opponent as well as you understand yourself.",
+  "question": "The goal of active listening is to understand you opponent as well as you understand yourself.",
   "question_ar": "هدف الإصغاء الفعّال فهم خصمك كما تفهم نفسك.",
   "answer": true,
   "options": [
@@ -59,7 +59,7 @@ const CH8_POOL = [
    "خطأ"
   ],
   "answerIndex": 0,
-  "explanation": "صح: هي تعريف هدف Active Listening (الإصغاء الفعّال) عند Fisher and Ury (فيشر ويوري).",
+  "explanation": "صح: تعريف هدف Active Listening (الإصغاء الفعّال).",
   "examLikely": true,
   "ref": {
    "url": "chapters/chapter-8-lesson.html#communication-skills",
@@ -69,8 +69,8 @@ const CH8_POOL = [
  {
   "origin": "bank",
   "type": "tf",
-  "question": "Being aware of inconsistencies between verbal and non-verbal communication makes it harder to reach better resolutions.",
-  "question_ar": "الوعي بالتناقضات بين التواصل اللفظي وغير اللفظي يجعل الوصول لحلول أفضل أصعب.",
+  "question": "By being aware of inconsistencies between a person's verbal and non-verbal communication, negotiators will get more difficulties to come to better resolutions.",
+  "question_ar": "بالوعي بالتناقضات بين تواصل الشخص اللفظي وغير اللفظي، المفاوضون رح يواجهوا صعوبات أكتر للوصول لحلول أفضل.",
   "answer": false,
   "options": [
    "True",
@@ -81,7 +81,7 @@ const CH8_POOL = [
    "خطأ"
   ],
   "answerIndex": 1,
-  "explanation": "غلط: الوعي بتناقض الكلام وBody Language (لغة الجسد) وتسويتو بيوصّل لحلول أفضل.",
+  "explanation": "خطأ: الوعي بالتناقض وتسويته بيوصّل لحلول أفضل.",
   "examLikely": true,
   "ref": {
    "url": "chapters/chapter-8-lesson.html#nonverbal-anchoring",
@@ -90,20 +90,23 @@ const CH8_POOL = [
  },
  {
   "origin": "bank",
-  "type": "tf",
-  "question": "Most of the communication during negotiation is about negotiator preferences.",
-  "question_ar": "أغلب التواصل أثناء التفاوض يدور حول تفضيلات المفاوض.",
-  "answer": false,
+  "type": "mcq",
+  "question": "Most of the communication during negotiation is:",
+  "question_ar": "أغلب التواصل أثناء التفاوض هو:",
   "options": [
-   "True",
-   "False"
+   "about negotiator preferences",
+   "not about negotiator preferences",
+   "An internationally used preferences",
+   "None of the above"
   ],
   "options_ar": [
-   "صح",
-   "خطأ"
+   "حول تفضيلات المفاوض",
+   "مو حول تفضيلات المفاوض",
+   "تفضيلات مستعملة دولياً",
+   "لا شيء مما سبق"
   ],
   "answerIndex": 1,
-  "explanation": "غلط: أغلب Communication (التواصل) بالتفاوض مو عن تفضيلات المفاوض.",
+  "explanation": "أغلب التواصل بالتفاوض مو عن تفضيلات المفاوض.",
   "examLikely": true,
   "ref": {
    "url": "chapters/chapter-8-lesson.html#communication-skills",
@@ -112,20 +115,25 @@ const CH8_POOL = [
  },
  {
   "origin": "bank",
-  "type": "tf",
-  "question": "Inflammatory language usually convinces people that the speaker is right.",
-  "question_ar": "اللغة الاستفزازية عادة تقنع الناس بأن المتكلم على حق.",
-  "answer": false,
+  "type": "mcq",
+  "question": "Inflammatory language just:",
+  "question_ar": "اللغة الاستفزازية ببساطة:",
   "options": [
-   "True",
-   "False"
+   "increases hostility and defensiveness–",
+   "they are not engaged in a negotiation",
+   "it seldom convinces people the speaker is right.",
+   "they are successful in a negotiation",
+   "Only A and C"
   ],
   "options_ar": [
-   "صح",
-   "خطأ"
+   "بتزيد العدائية والدفاعية",
+   "مو منخرطين بتفاوض",
+   "نادراً بتقنع الناس إنو المتكلم على حق",
+   "نجحوا بالتفاوض",
+   "أ وج بس"
   ],
-  "answerIndex": 1,
-  "explanation": "غلط: Inflammatory Language (اللغة الاستفزازية) بتزيد العدائية والدفاعية ونادراً بتقنع.",
+  "answerIndex": 4,
+  "explanation": "اللغة الاستفزازية بتزيد العدائية ونادراً بتقنع، فالجواب أ وج كما بالكتاب.",
   "examLikely": true,
   "ref": {
    "url": "chapters/chapter-8-lesson.html#communication-skills",
@@ -151,7 +159,7 @@ const CH8_POOL = [
   ],
   "answerIndex": 0,
   "explanation": "هاد Dominant (المسيطر): حاسم ومباشر وبيتحكم ببيئتو.",
-  "examLikely": true,
+  "examLikely": false,
   "family": "disc",
   "ref": {
    "url": "chapters/chapter-8-lesson.html#enhancing-interests",
@@ -177,7 +185,7 @@ const CH8_POOL = [
   ],
   "answerIndex": 1,
   "explanation": "هاد Influence (المؤثّر): إقناع وتحفيز وشغل مع الناس.",
-  "examLikely": true,
+  "examLikely": false,
   "family": "disc",
   "ref": {
    "url": "chapters/chapter-8-lesson.html#enhancing-interests",
@@ -203,7 +211,7 @@ const CH8_POOL = [
   ],
   "answerIndex": 2,
   "explanation": "هاد Steadiness (الثبات): مستمع ممتاز وبيفكر قبل الرد وما بيحب التغيير.",
-  "examLikely": true,
+  "examLikely": false,
   "family": "disc",
   "ref": {
    "url": "chapters/chapter-8-lesson.html#enhancing-interests",
@@ -229,7 +237,7 @@ const CH8_POOL = [
   ],
   "answerIndex": 3,
   "explanation": "هاد Conscientious (الضميري الدقيق): حقائق وإجراءات قبل قبول التغيير.",
-  "examLikely": true,
+  "examLikely": false,
   "family": "disc",
   "ref": {
    "url": "chapters/chapter-8-lesson.html#enhancing-interests",
@@ -237,27 +245,29 @@ const CH8_POOL = [
   }
  },
  {
-  "origin": "gen",
+  "origin": "bank",
   "type": "mcq",
-  "question": "Which is NOT one of the five categories of communication during negotiation?",
-  "question_ar": "أي مما يلي ليس من فئات التواصل الخمس أثناء التفاوض؟",
+  "question": "[The question text is missing in the book]",
+  "question_ar": "⚠️ نص السؤال مفقود بالمقرر، الخيارات بس موجودة:",
   "options": [
-   "personal hobbies",
-   "offers and counteroffers",
-   "information about alternatives",
-   "social accounts"
+   "Forms communicated during negotiation:",
+   "audio taping",
+   "videotaping negotiation",
+   "role-plays",
+   "All of the above"
   ],
   "options_ar": [
-   "الهوايات الشخصية",
-   "العروض والعروض المضادة",
-   "معلومات عن البدائل",
-   "الحسابات الاجتماعية"
+   "أشكال التواصل أثناء التفاوض",
+   "التسجيل الصوتي",
+   "تسجيل التفاوض بالفيديو",
+   "لعب الأدوار",
+   "كل ما سبق"
   ],
-  "answerIndex": 0,
-  "explanation": "الفئات الخمس: عروض، بدائل، نتائج، حسابات اجتماعية، وتواصل عن العملية.",
+  "answerIndex": 4,
+  "explanation": "الخيارات كلها أشكال مذكورة، فالجواب كل ما سبق. نص السؤال مفقود بالمقرر كما هو مطبوع.",
   "examLikely": true,
   "ref": {
-   "url": "chapters/chapter-8-lesson.html#communication-skills",
+   "url": "chapters/chapter-8-lesson.html#what-communicated",
    "label": "ارجع للفقرة"
   }
  },
@@ -280,7 +290,7 @@ const CH8_POOL = [
   ],
   "answerIndex": 1,
   "explanation": "أكتر من 70% تكتيكات تكاملية، والطرفين بيردوا بالمثل.",
-  "examLikely": true,
+  "examLikely": false,
   "ref": {
    "url": "chapters/chapter-8-lesson.html#communication-skills",
    "label": "ارجع للفقرة"
@@ -305,7 +315,7 @@ const CH8_POOL = [
   ],
   "answerIndex": 2,
   "explanation": "I-Statements (رسائل الأنا) بتوصف مشاعرك بلا استفزاز رد دفاعي.",
-  "examLikely": true,
+  "examLikely": false,
   "ref": {
    "url": "chapters/chapter-8-lesson.html#communication-skills",
    "label": "ارجع للفقرة"
@@ -330,7 +340,7 @@ const CH8_POOL = [
   ],
   "answerIndex": 3,
   "explanation": "Speak for a Purpose (الكلام لهدف): شو بدك تقول وليش وكيف بوضوح.",
-  "examLikely": true,
+  "examLikely": false,
   "ref": {
    "url": "chapters/chapter-8-lesson.html#communication-skills",
    "label": "ارجع للفقرة"
@@ -389,22 +399,22 @@ const CH8_POOL = [
  {
   "origin": "bank",
   "type": "mcq",
-  "question": "The way partners position their bodies relative to each other influencing receptivity is called…",
-  "question_ar": "طريقة تموضع أجساد الشركاء بالنسبة لبعضهم وتأثيرها بالتقبّل تسمى…",
+  "question": "The way negotiation partners position their bodies relative to each other may influence how receptive each is to the other person's message and ideas, it is:",
+  "question_ar": "طريقة وضع شركاء التفاوض أجسادهم بالنسبة لبعض ممكن تأثر بقديش كل واحد متقبل لرسالة التاني وأفكاره، هي:",
   "options": [
-   "explicit bargaining",
-   "reading non-verbal communication",
-   "conveying receptivity",
-   "non-verbal anchoring"
+   "Reading non-verbal communication",
+   "Conveying receptivity",
+   "Non-verbal \"anchoring\"",
+   "None of the above"
   ],
   "options_ar": [
-   "المساومة الصريحة",
    "قراءة التواصل غير اللفظي",
-   "إظهار التقبّل",
-   "الإرساء غير اللفظي"
+   "إيصال التقبل",
+   "الإرساء غير اللفظي",
+   "لا شيء مما سبق"
   ],
-  "answerIndex": 2,
-  "explanation": "هي Conveying Receptivity (إظهار التقبّل) من أسئلة الكتاب.",
+  "answerIndex": 1,
+  "explanation": "هاد Conveying Receptivity (إيصال التقبل) بلغة الجسد.",
   "examLikely": true,
   "ref": {
    "url": "chapters/chapter-8-lesson.html#nonverbal-anchoring",

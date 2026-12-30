@@ -3,8 +3,8 @@ const CH2_POOL = [
  {
   "origin": "bank",
   "type": "tf",
-  "question": "Negotiation is universal; it has a quite new history and a newer pre-history.",
-  "question_ar": "التفاوض عالمي؛ تاريخه جديد تماماً وما قبل تاريخه أجدد.",
+  "question": "Negotiation is universal. It has a quite new history and a newer pre-history.",
+  "question_ar": "التفاوض عالمي. تاريخه جديد تماماً وما قبل تاريخه أجدد.",
   "answer": false,
   "options": [
    "True",
@@ -15,7 +15,7 @@ const CH2_POOL = [
    "خطأ"
   ],
   "answerIndex": 1,
-  "explanation": "غلط: Negotiation (التفاوض) عالمي وإلو تاريخ طويل وما قبل تاريخ أطول، مرتبط بالكلام واللغة والتواصل الاجتماعي.",
+  "explanation": "خطأ: التفاوض عالمي وإلو تاريخ طويل وما قبل تاريخ أطول.",
   "examLikely": true,
   "ref": {
    "url": "chapters/chapter-2-lesson.html#s4",
@@ -25,8 +25,8 @@ const CH2_POOL = [
  {
   "origin": "bank",
   "type": "tf",
-  "question": "A Reservation Price (RP) is sometimes called the anchor point because it is the most favourable price agreed after negotiating a contract.",
-  "question_ar": "السعر الاحتياطي يسمى أحياناً نقطة الإرساء لأنه السعر الأكثر تفضيلاً المتفق عليه بعد التفاوض على عقد.",
+  "question": "A Reservation Price (RP) is sometimes called the anchor point because it is the many favorable price that two parties - a buyer and seller - agree to after negotiating a contract.",
+  "question_ar": "السعر الاحتياطي يسمى أحياناً نقطة الإرساء لأنه السعر الأكثر تفضيلاً يلي بيتفق عليه طرفان، مشتري وبائع، بعد التفاوض على عقد.",
   "answer": false,
   "options": [
    "True",
@@ -37,7 +37,7 @@ const CH2_POOL = [
    "خطأ"
   ],
   "answerIndex": 1,
-  "explanation": "غلط مرتين: Reservation Price (RP) (السعر الاحتياطي) هو Walk-Away Point (نقطة الانسحاب) وهو الأقل تفضيلاً المقبول، مو Anchor Point (نقطة الإرساء).",
+  "explanation": "خطأ مرتين: هو Walk-Away Point (نقطة الانسحاب) وهو الأقل تفضيلاً المقبول، مو نقطة الإرساء.",
   "examLikely": true,
   "ref": {
    "url": "chapters/chapter-2-lesson.html#s1",
@@ -47,7 +47,7 @@ const CH2_POOL = [
  {
   "origin": "bank",
   "type": "tf",
-  "question": "If the disputants can identify the ZOPA, there is a good chance they will come to an agreement.",
+  "question": "If the disputants can identify the ZOPA, there is a good chance that they will come to an agreement.",
   "question_ar": "إذا قدر المتنازعون يحددوا منطقة الاتفاق الممكن، في فرصة جيدة يوصلوا لاتفاق.",
   "answer": true,
   "options": [
@@ -59,7 +59,7 @@ const CH2_POOL = [
    "خطأ"
   ],
   "answerIndex": 0,
-  "explanation": "صح: تحديد Zone of Possible Agreement (ZOPA) (منطقة الاتفاق الممكن) بيعني في تداخل بين الحدين وAgreement (الاتفاق) ممكن.",
+  "explanation": "صح: تحديد ZOPA (منطقة الاتفاق الممكن) بيعني في تداخل بين الحدين.",
   "examLikely": true,
   "ref": {
    "url": "chapters/chapter-2-lesson.html#s2",
@@ -81,7 +81,7 @@ const CH2_POOL = [
    "خطأ"
   ],
   "answerIndex": 0,
-  "explanation": "صح: التسليم الموزع رخيص على الزبون وغالي على المورّد المضغوط إنتاجياً، وهاد Value Creation Through Trades (خلق القيمة عبر المقايضات).",
+  "explanation": "صح: مثال الكتاب على مقايضة رخيصة على طرف وغالية على التاني.",
   "examLikely": true,
   "ref": {
    "url": "chapters/chapter-2-lesson.html#s3",
@@ -89,21 +89,24 @@ const CH2_POOL = [
   }
  },
  {
-  "origin": "gen",
-  "type": "tf",
-  "question": "Your reservation price is always exactly the same as your BATNA.",
-  "question_ar": "سعرك الاحتياطي دايماً نفسه تماماً متل أفضل بديل عن الاتفاق المتفاوض عليه تبعك.",
-  "answer": false,
+  "origin": "bank",
+  "type": "mcq",
+  "question": "A Reservation Price (RP) is sometimes called: [as printed in the book with the WATNA/BATNA/EATNA/PAP options]",
+  "question_ar": "السعر الاحتياطي يسمى أحياناً: [كما هو مطبوع بالكتاب مع خيارات WATNA/BATNA/EATNA/PAP]",
   "options": [
-   "True",
-   "False"
+   "WATNA",
+   "BATNA",
+   "EATNA",
+   "PAP"
   ],
   "options_ar": [
-   "صح",
-   "خطأ"
+   "أسوأ بديل لاتفاق متفاوض عليه",
+   "أفضل بديل لاتفاق متفاوض عليه",
+   "البدائل المقدّرة لاتفاق متفاوض عليه",
+   "PAP"
   ],
-  "answerIndex": 1,
-  "explanation": "غلط: Reservation Price (RP) (السعر الاحتياطي) بينشق من Best Alternative to a Negotiated Agreement (BATNA) (أفضل بديل عن الاتفاق المتفاوض عليه) بس غالباً مو نفسو، متل مثال 30 مقابل 20.",
+  "answerIndex": 3,
+  "explanation": "⚠️ تنبيه: ما في خيار صحيح كما هو مطبوع بالكتاب؛ الاسم الصحيح Walk-Away Point (نقطة الانسحاب) ومو موجود بالخيارات. اخترنا D كأقرب خيار مقصود بالسؤال، وانتبه لهالخلل إذا تكرر بالفحص.",
   "examLikely": true,
   "ref": {
    "url": "chapters/chapter-2-lesson.html#s1",
@@ -141,16 +144,16 @@ const CH2_POOL = [
    "Anchor point",
    "Psychological anchor point",
    "Walk-away point",
-   "All of the above"
+   "It can be all the above"
   ],
   "options_ar": [
    "نقطة الإرساء",
    "نقطة الإرساء النفسية",
    "نقطة الانسحاب",
-   "كل ما سبق"
+   "ممكن يكون كل ما سبق"
   ],
   "answerIndex": 2,
-  "explanation": "Reservation Price (RP) (السعر الاحتياطي) هو Walk-Away Point (نقطة الانسحاب)، حدّك يلي بعده بتمشي.",
+  "explanation": "نص الكتاب: يسمى Walk-Away Point (نقطة الانسحاب).",
   "examLikely": true,
   "ref": {
    "url": "chapters/chapter-2-lesson.html#s1",
@@ -176,7 +179,7 @@ const CH2_POOL = [
   ],
   "answerIndex": 1,
   "explanation": "للمشتري Reservation Price (RP) (السعر الاحتياطي) سقف الدفع، وللبائع أرضية القبول.",
-  "examLikely": true,
+  "examLikely": false,
   "ref": {
    "url": "chapters/chapter-2-lesson.html#s1",
    "label": "ارجع للفقرة"
@@ -201,7 +204,7 @@ const CH2_POOL = [
   ],
   "answerIndex": 1,
   "explanation": "Zone of Possible Agreement (ZOPA) (منطقة الاتفاق الممكن) هي التداخل بين حد البائع 55 وحد المشتري 65.",
-  "examLikely": true,
+  "examLikely": false,
   "family": "zopa-numbers",
   "ref": {
    "url": "chapters/chapter-2-lesson.html#s2",
@@ -227,7 +230,7 @@ const CH2_POOL = [
   ],
   "answerIndex": 3,
   "explanation": "حد البائع 55 فوق حد المشتري 50 فما في تداخل، يعني ما في Zone of Possible Agreement (ZOPA) (منطقة الاتفاق الممكن).",
-  "examLikely": true,
+  "examLikely": false,
   "family": "zopa-numbers",
   "ref": {
    "url": "chapters/chapter-2-lesson.html#s2",
@@ -235,7 +238,7 @@ const CH2_POOL = [
   }
  },
  {
-  "origin": "bank",
+  "origin": "gen",
   "type": "mcq",
   "question": "Family — Fred will pay at most $5,000 for a car and Mary will sell for $4,500. This means:",
   "question_ar": "عائلة منطقة الاتفاق: فريد بيدفع 5000 دولار كحد أقصى لسيارة وماري بتبيع بـ4500، هاد يعني:",
@@ -253,7 +256,7 @@ const CH2_POOL = [
   ],
   "answerIndex": 0,
   "explanation": "تداخل الحدين 4500 و5000 هو Zone of Possible Agreement (ZOPA) (منطقة الاتفاق الممكن) بمثال الكتاب.",
-  "examLikely": true,
+  "examLikely": false,
   "family": "zopa-numbers",
   "ref": {
    "url": "chapters/chapter-2-lesson.html#s2",
@@ -261,7 +264,7 @@ const CH2_POOL = [
   }
  },
  {
-  "origin": "bank",
+  "origin": "gen",
   "type": "mcq",
   "question": "Family — Mary will not go below $7,000 and Fred will not go above $5,000. This means:",
   "question_ar": "عائلة منطقة الاتفاق: ماري ما بتنزل عن 7000 دولار وفريد ما بيطلع فوق 5000، هاد يعني:",
@@ -279,7 +282,7 @@ const CH2_POOL = [
   ],
   "answerIndex": 1,
   "explanation": "بلا تداخل بين الحدين ما في Zone of Possible Agreement (ZOPA) (منطقة الاتفاق الممكن) مهما تفاوضوا على السعر وحده.",
-  "examLikely": true,
+  "examLikely": false,
   "family": "zopa-numbers",
   "ref": {
    "url": "chapters/chapter-2-lesson.html#s2",
@@ -290,21 +293,21 @@ const CH2_POOL = [
   "origin": "bank",
   "type": "mcq",
   "question": "A Zone of Possible Agreement (ZOPA) exists if:",
-  "question_ar": "منطقة الاتفاق الممكن موجودة إذا:",
+  "question_ar": "منطقة الاتفاق الممكن توجد إذا:",
   "options": [
-   "There is any potential agreement",
-   "There is a potential agreement that would benefit both sides more than their alternative options do",
-   "There is a potential agreement worse than both alternatives",
-   "One side has no alternative"
+   "there is a potential agreement.",
+   "there is a potential agreement that would benefit both sides more than their alternative options do.",
+   "there is a potential agreement that would be less more than their alternative options do.",
+   "None of the above."
   ],
   "options_ar": [
-   "في أي اتفاق محتمل",
-   "في اتفاق محتمل بيفيد الطرفين أكتر من بدائلن",
-   "في اتفاق محتمل أسوأ من بدائل الطرفين",
-   "طرف ما عندو بديل"
+   "في اتفاق محتمل",
+   "في اتفاق محتمل بيفيد الطرفين أكتر من بدائلهن",
+   "في اتفاق محتمل أقل من بدائلهن",
+   "لا شيء مما سبق"
   ],
   "answerIndex": 1,
-  "explanation": "Zone of Possible Agreement (ZOPA) (منطقة الاتفاق الممكن) اتفاق بيفيد الطرفين أكتر من بدائلن، مو أي اتفاق.",
+  "explanation": "ZOPA (منطقة الاتفاق الممكن) اتفاق محتمل أحسن للطرفين من بدائلهن.",
   "examLikely": true,
   "ref": {
    "url": "chapters/chapter-2-lesson.html#s2",
@@ -315,21 +318,21 @@ const CH2_POOL = [
   "origin": "bank",
   "type": "mcq",
   "question": "The BATNA is often seen by negotiators not as a safety net:",
-  "question_ar": "أفضل بديل عن الاتفاق المتفاوض عليه غالباً بينشاف من المفاوضين مو كشبكة أمان:",
+  "question_ar": "أفضل بديل لاتفاق متفاوض عليه غالباً ما بيشوفوه المفاوضون كشبكة أمان:",
   "options": [
-   "But rather as a point of anchoring in negotiations",
-   "But rather as a point of EATNA in negotiations",
-   "But rather as a point of leverage in negotiations",
-   "All of the above"
+   "but rather as a point of anchoring in negotiations.",
+   "but rather as a point of EATNA in negotiations.",
+   "but rather as a point of leverage in negotiations.",
+   "All of the above."
   ],
   "options_ar": [
-   "بل كنقطة إرساء بالتفاوض",
-   "بل كنقطة بدائل مقدّرة بالتفاوض",
-   "بل كنقطة رافعة قوة بالتفاوض",
+   "بل كنقطة إرساء بالمفاوضات",
+   "بل كنقطة بدائل مقدّرة بالمفاوضات",
+   "بل كنقطة قوة ضغط بالمفاوضات",
    "كل ما سبق"
   ],
   "answerIndex": 2,
-  "explanation": "Best Alternative to a Negotiated Agreement (BATNA) (أفضل بديل عن الاتفاق المتفاوض عليه) القوي هو Leverage (رافعة قوة) بتضغط نحو اتفاق أفضل.",
+  "explanation": "BATNA (أفضل بديل) نقطة Leverage (قوة ضغط)، مو بس شبكة أمان.",
   "examLikely": true,
   "ref": {
    "url": "chapters/chapter-2-lesson.html#s4",
@@ -355,7 +358,7 @@ const CH2_POOL = [
   ],
   "answerIndex": 1,
   "explanation": "فيشر ويوري صاغوا Best Alternative to a Negotiated Agreement (BATNA) (أفضل بديل عن الاتفاق المتفاوض عليه) بكتاب Getting to Yes (الوصول إلى نعم) 1981.",
-  "examLikely": true,
+  "examLikely": false,
   "ref": {
    "url": "chapters/chapter-2-lesson.html#s4",
    "label": "ارجع للفقرة"
@@ -455,7 +458,7 @@ const CH2_POOL = [
   ],
   "answerIndex": 1,
   "explanation": "Worst Alternative to a Negotiated Agreement (WATNA) (أسوأ بديل عن الاتفاق المتفاوض عليه) أسوأ سيناريو بلا Agreement (الاتفاق).",
-  "examLikely": true,
+  "examLikely": false,
   "ref": {
    "url": "chapters/chapter-2-lesson.html#s5",
    "label": "ارجع للفقرة"
@@ -555,7 +558,7 @@ const CH2_POOL = [
   ],
   "answerIndex": 1,
   "explanation": "Anchoring (الإرساء) Cognitive Bias (انحياز معرفي) بيخلي أول رقم يشد كل الأحكام بعده.",
-  "examLikely": true,
+  "examLikely": false,
   "ref": {
    "url": "chapters/chapter-2-lesson.html#s6",
    "label": "ارجع للفقرة"

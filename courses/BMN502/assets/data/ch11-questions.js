@@ -3,8 +3,8 @@ const CH11_POOL = [
  {
   "origin": "bank",
   "type": "tf",
-  "question": "True or false: In multiparty negotiations, the negotiation power of one party can be enhanced or weakened by making alliances.",
-  "question_ar": "صح أم خطأ: بـ Multi-Party Negotiation (التفاوض متعدد الأطراف)، قوة طرف ممكن تتقوى أو تضعف بتشكيل Alliances (التحالفات).",
+  "question": "In multiparty negotiations, the negotiation power can be enhanced or weakened by making alliances.",
+  "question_ar": "بالمفاوضات متعددة الأطراف، قوة التفاوض ممكن تتقوى أو تضعف بتشكيل تحالفات.",
   "answer": true,
   "options": [
    "True",
@@ -15,7 +15,7 @@ const CH11_POOL = [
    "خطأ"
   ],
   "answerIndex": 0,
-  "explanation": "هاد مبدأ الحالة الأولى: Alliance (التحالف) بيقوي موقفك أو بيضعف موقف خصمك، فالعبارة صح.",
+  "explanation": "صح: مبدأ الحالة الأولى بالكتاب.",
   "examLikely": true,
   "ref": {
    "url": "chapters/chapter-11-lesson.html#11.2",
@@ -25,8 +25,8 @@ const CH11_POOL = [
  {
   "origin": "bank",
   "type": "tf",
-  "question": "True or false: An alliance makes two or more parties compete together on issues where they share a common interest.",
-  "question_ar": "صح أم خطأ: Alliance (التحالف) بيخلي طرفين أو أكتر يتنافسوا سوا على قضايا بيشاركوا فيها مصلحة مشتركة.",
+  "question": "alliance make two or more parties compete together on one more issues where they share a common interest.",
+  "question_ar": "التحالف بيخلي طرفين أو أكثر يتنافسوا سوا على قضايا بيشاركوا فيها مصلحة مشتركة.",
   "answer": false,
   "options": [
    "True",
@@ -37,7 +37,7 @@ const CH11_POOL = [
    "خطأ"
   ],
   "answerIndex": 1,
-  "explanation": "Alliance (التحالف) تعاون بجبهة موحدة على مصلحة مشتركة ضد موقف طرف تاني، مو منافسة بين أعضاؤه، فالعبارة خطأ.",
+  "explanation": "خطأ: التحالف تعاون بجبهة موحدة على مصلحة مشتركة، مو منافسة بين أعضاؤه.",
   "examLikely": true,
   "ref": {
    "url": "chapters/chapter-11-lesson.html#11.2",
@@ -47,8 +47,8 @@ const CH11_POOL = [
  {
   "origin": "bank",
   "type": "tf",
-  "question": "True or false: Conocco, a Chinese company, planned farm operations in a national park in the rain forest of the EU.",
-  "question_ar": "صح أم خطأ: Conocco (كونوكو) شركة صينية خططت لعمليات زراعية بحديقة وطنية بغابة الاتحاد الأوروبي المطيرة.",
+  "question": "Conocco, a Chinese company, had developed plans to commence farms operations to in a national park located in the rain forest of EU.",
+  "question_ar": "كونوكو، شركة صينية، طورت خطط لبدء عمليات زراعية بحديقة وطنية بغابة الاتحاد الأوروبي المطيرة.",
   "answer": false,
   "options": [
    "True",
@@ -59,7 +59,7 @@ const CH11_POOL = [
    "خطأ"
   ],
   "answerIndex": 1,
-  "explanation": "Conocco (كونوكو) شركة أمريكية خططت تحفر نفط بحديقة وطنية بغابة Ecuador (الإكوادور) المطيرة، فكل تفاصيل العبارة غلط.",
+  "explanation": "خطأ: كونوكو شركة أمريكية خططت تحفر نفط بحديقة وطنية بغابة الإكوادور المطيرة.",
   "examLikely": true,
   "ref": {
    "url": "chapters/chapter-11-lesson.html#11.2",
@@ -69,8 +69,8 @@ const CH11_POOL = [
  {
   "origin": "bank",
   "type": "tf",
-  "question": "True or false: The fixed pie syndrome makes opposing parties squabble over a single bone while dozens more lay scattered about them.",
-  "question_ar": "صح أم خطأ: Fixed Pie Syndrome (متلازمة الكعكة الثابتة) بتخلي الطرفين المتعارضين يتخانقوا على عظمة وحدة بينما عشرات غيرها متناثرة حولن.",
+  "question": "The resulting loss of potential tradeoffs forces the opposing parties to squabble over a single bone while dozens more lay scattered about them.",
+  "question_ar": "خسارة المقايضات المحتملة الناتجة بتجبر الطرفين المتعارضين يتخانقوا على عظمة وحدة بينما عشرات غيرها متناثرة حولهم.",
   "answer": true,
   "options": [
    "True",
@@ -81,7 +81,7 @@ const CH11_POOL = [
    "خطأ"
   ],
   "answerIndex": 0,
-  "explanation": "هي صورة الكتاب حرفياً: خسارة المقايضات المحتملة فرص ضائعة، والخناقة على عظمة وحدة، فالعبارة صح.",
+  "explanation": "صح: صورة الكتاب عن متلازمة الكعكة الثابتة.",
   "examLikely": true,
   "ref": {
    "url": "chapters/chapter-11-lesson.html#11.3",
@@ -104,7 +104,7 @@ const CH11_POOL = [
   ],
   "answerIndex": 1,
   "explanation": "العكس: Issue-by-Issue Agenda (أجندة قضية بقضية) ما بتقدم فرصة مقايضات بين القضايا، وهي من أكبر أخطاء Win-Win (الربح–الربح)، فالعبارة خطأ.",
-  "examLikely": true,
+  "examLikely": false,
   "ref": {
    "url": "chapters/chapter-11-lesson.html#11.4",
    "label": "ارجع للفقرة"
@@ -226,7 +226,7 @@ const CH11_POOL = [
   ],
   "answerIndex": 1,
   "explanation": "هاد تكتيك Divide and Conquer (فرّق تسد): استقطاب المعتدلين سراً بخطة بيئية مسؤولة لتفكيك الجبهة الموحدة.",
-  "examLikely": true,
+  "examLikely": false,
   "ref": {
    "url": "chapters/chapter-11-lesson.html#11.2",
    "label": "ارجع للفقرة"
@@ -276,7 +276,7 @@ const CH11_POOL = [
   ],
   "answerIndex": 3,
   "explanation": "الرؤية المحدودة بتفشل اتفاقات كتيرة لأنو المقايضات الممكنة ما بتنشاف أصلاً، وهي فرص ضائعة.",
-  "examLikely": true,
+  "examLikely": false,
   "ref": {
    "url": "chapters/chapter-11-lesson.html#11.3",
    "label": "ارجع للفقرة"
@@ -376,7 +376,7 @@ const CH11_POOL = [
   ],
   "answerIndex": 3,
   "explanation": "الخناقة كانت على الـ5٪ بين 20٪ و15٪، وكل طرف اعتبر تنازلو عنها بيخرب الشركة فما حدا رمش.",
-  "examLikely": true,
+  "examLikely": false,
   "ref": {
    "url": "chapters/chapter-11-lesson.html#11.3",
    "label": "ارجع للفقرة"
@@ -426,7 +426,7 @@ const CH11_POOL = [
   ],
   "answerIndex": 1,
   "explanation": "قضية قضية بتطلع قضايا مالية متعارضة بمواجهة وبتقضي على مقايضات بين القضايا، عكس الحزم والتخطيط.",
-  "examLikely": true,
+  "examLikely": false,
   "ref": {
    "url": "chapters/chapter-11-lesson.html#11.4",
    "label": "ارجع للفقرة"
@@ -526,7 +526,7 @@ const CH11_POOL = [
   ],
   "answerIndex": 1,
   "explanation": "مقارنة القضايا جماعياً وبحسب أهميتها بتفتح مقايضات وحلول خلاقة ما بتسمح فيها معالجة كل قضية لحالها.",
-  "examLikely": true,
+  "examLikely": false,
   "ref": {
    "url": "chapters/chapter-11-lesson.html#11.4",
    "label": "ارجع للفقرة"
@@ -551,7 +551,7 @@ const CH11_POOL = [
   ],
   "answerIndex": 0,
   "explanation": "كلمة السر تحالف جماعات ضد حفر نفط: هي حالة Conocco (كونوكو) يلي انسحبت من المشروع.",
-  "examLikely": true,
+  "examLikely": false,
   "family": "case-identification",
   "ref": {
    "url": "chapters/chapter-11-lesson.html#11.2",
@@ -577,7 +577,7 @@ const CH11_POOL = [
   ],
   "answerIndex": 0,
   "explanation": "كلمة السر خلاف 5٪ بين 20٪ و15٪: هي Eastern Airlines (الخطوط الشرقية) يلي أفلست بالنهاية.",
-  "examLikely": true,
+  "examLikely": false,
   "family": "case-identification",
   "ref": {
    "url": "chapters/chapter-11-lesson.html#11.3",
@@ -603,7 +603,7 @@ const CH11_POOL = [
   ],
   "answerIndex": 0,
   "explanation": "كلمة السر أجندة قضية قضية وقضايا اقتصادية أخيراً وإضراب: هي Bayou Steel (بايو ستيل).",
-  "examLikely": true,
+  "examLikely": false,
   "family": "case-identification",
   "ref": {
    "url": "chapters/chapter-11-lesson.html#11.4",
@@ -629,7 +629,7 @@ const CH11_POOL = [
   ],
   "answerIndex": 0,
   "explanation": "كلمة السر مشتري صلب وEDLP (أسعار منخفضة كل يوم): هي حالة Walmart (وول مارت) مع Sarah Talley (سارة تالي) وTom Muccio (توم موتشيو).",
-  "examLikely": true,
+  "examLikely": false,
   "family": "case-identification",
   "ref": {
    "url": "chapters/chapter-11-lesson.html#11.5",
@@ -705,7 +705,7 @@ const CH11_POOL = [
   ],
   "answerIndex": 2,
   "explanation": "ابتكار التوفير بسلسلة التوريد أرخص وأسرع عطاها هامش بلا ما تتخانق على السعر بس، وهي فكرة المال الجديد.",
-  "examLikely": true,
+  "examLikely": false,
   "ref": {
    "url": "chapters/chapter-11-lesson.html#11.5",
    "label": "ارجع للفقرة"

@@ -3,8 +3,8 @@ const CH6_POOL = [
  {
   "origin": "bank",
   "type": "tf",
-  "question": "True or false: Only business contains negotiations in everyday life.",
-  "question_ar": "صح أم خطأ: الأعمال فقط تحتوي مفاوضات في الحياة اليومية.",
+  "question": "Only business does contain negotiations in the everyday life and everyday business.",
+  "question_ar": "الأعمال فقط تحتوي مفاوضات في الحياة اليومية والأعمال اليومية.",
   "answer": false,
   "options": [
    "True",
@@ -15,7 +15,7 @@ const CH6_POOL = [
    "خطأ"
   ],
   "answerIndex": 1,
-  "explanation": "الأفراد والأعمال معاً يتفاوضون في الحياة اليومية.",
+  "explanation": "خطأ: الأفراد والأعمال معاً بيتفاوضوا بالحياة اليومية.",
   "examLikely": true,
   "ref": {
    "url": "chapters/chapter-6-lesson.html#s1",
@@ -25,9 +25,9 @@ const CH6_POOL = [
  {
   "origin": "bank",
   "type": "tf",
-  "question": "True or false: In preparation, a negotiator asks what happens if no agreement is reached.",
-  "question_ar": "صح أم خطأ: في التحضير، يسأل المفاوض ماذا يحدث إذا لم يُتوصل لاتفاق.",
-  "answer": true,
+  "question": "After conducting great negotiations a negotiator ask what happens to their side if no agreement is reached?",
+  "question_ar": "بعد إجراء مفاوضات عظيمة، يسأل المفاوض ماذا يحدث لطرفه إذا لم يُتوصل لاتفاق؟",
+  "answer": false,
   "options": [
    "True",
    "False"
@@ -36,8 +36,8 @@ const CH6_POOL = [
    "صح",
    "خطأ"
   ],
-  "answerIndex": 0,
-  "explanation": "هذا سؤال BATNA (أفضل بديل لاتفاق متفاوض عليه) وBottom Line (الحد الأدنى) في Preparation (التحضير).",
+  "answerIndex": 1,
+  "explanation": "خطأ بصيغة الكتاب: هالسؤال بينسأل بالتحضير قبل التفاوض، مو بعده.",
   "examLikely": true,
   "ref": {
    "url": "chapters/chapter-6-lesson.html#s2",
@@ -47,8 +47,8 @@ const CH6_POOL = [
  {
   "origin": "bank",
   "type": "tf",
-  "question": "True or false: Once people have thoroughly prepared, they begin to interact with their counterparts.",
-  "question_ar": "صح أم خطأ: بعد أن يحضّر الناس جيداً، يبدؤون التفاعل مع نظرائهم.",
+  "question": "Once people have thoroughly prepared for their bargaining encounters, they begin to interact with their counterparts.",
+  "question_ar": "بمجرد ما يتحضر الناس منيح لمواجهات المساومة، بيبدوا يتفاعلوا مع نظرائهم.",
   "answer": true,
   "options": [
    "True",
@@ -59,8 +59,8 @@ const CH6_POOL = [
    "خطأ"
   ],
   "answerIndex": 0,
-  "explanation": "بعد Preparation (التحضير) تبدأ Preliminary Stage (المرحلة التمهيدية) والتفاعل.",
-  "examLikely": false,
+  "explanation": "صح: التحضير أولاً، بعدين التفاعل.",
+  "examLikely": true,
   "ref": {
    "url": "chapters/chapter-6-lesson.html#s3",
    "label": "ارجع للفقرة"
@@ -69,8 +69,8 @@ const CH6_POOL = [
  {
   "origin": "bank",
   "type": "tf",
-  "question": "True or false: During Information Exchange, participants should discover what items each side prefers to obtain.",
-  "question_ar": "صح أم خطأ: أثناء تبادل المعلومات، يجب أن يكتشف المشاركون ما يفضّل كل طرف الحصول عليه.",
+  "question": "During the Information Exchange, participants should try to discover what items each side prefers to obtain.",
+  "question_ar": "أثناء تبادل المعلومات، لازم المشاركون يحاولوا يكتشفوا شو البنود يلي كل طرف بيفضل يحصل عليها.",
   "answer": true,
   "options": [
    "True",
@@ -81,7 +81,7 @@ const CH6_POOL = [
    "خطأ"
   ],
   "answerIndex": 0,
-  "explanation": "هذا هدف Information Exchange (تبادل المعلومات) الأساسي.",
+  "explanation": "صح: هدف Information Exchange (تبادل المعلومات) الأساسي.",
   "examLikely": true,
   "ref": {
    "url": "chapters/chapter-6-lesson.html#s3",
@@ -104,7 +104,7 @@ const CH6_POOL = [
   ],
   "answerIndex": 1,
   "explanation": "هو Sequence of Activities (سلسلة أنشطة) وليس ميكانيكياً حتمياً.",
-  "examLikely": true,
+  "examLikely": false,
   "ref": {
    "url": "chapters/chapter-6-lesson.html#s1",
    "label": "ارجع للفقرة"
@@ -151,7 +151,7 @@ const CH6_POOL = [
   ],
   "answerIndex": 0,
   "explanation": "هذه أعمال Preparation (التحضير) الأولى.",
-  "examLikely": true,
+  "examLikely": false,
   "family": "stages",
   "ref": {
    "url": "chapters/chapter-6-lesson.html#s2",
@@ -177,7 +177,7 @@ const CH6_POOL = [
   ],
   "answerIndex": 1,
   "explanation": "هذه Preliminary Stage (المرحلة التمهيدية).",
-  "examLikely": true,
+  "examLikely": false,
   "family": "stages",
   "ref": {
    "url": "chapters/chapter-6-lesson.html#s3",
@@ -203,7 +203,7 @@ const CH6_POOL = [
   ],
   "answerIndex": 2,
   "explanation": "هذه Information Exchange (تبادل المعلومات) وخلق القيمة.",
-  "examLikely": true,
+  "examLikely": false,
   "family": "stages",
   "ref": {
    "url": "chapters/chapter-6-lesson.html#s3",
@@ -229,7 +229,7 @@ const CH6_POOL = [
   ],
   "answerIndex": 1,
   "explanation": "هذه Distributive Stage (المرحلة التوزيعية).",
-  "examLikely": true,
+  "examLikely": false,
   "family": "stages",
   "ref": {
    "url": "chapters/chapter-6-lesson.html#s4",
@@ -265,22 +265,20 @@ const CH6_POOL = [
  {
   "origin": "bank",
   "type": "mcq",
-  "question": "Near the conclusion of Information Exchange, the focus changes from:",
+  "question": "Near the conclusion of the information exchange, the focus changes from:",
   "question_ar": "قرب نهاية تبادل المعلومات، يتحول التركيز من:",
   "options": [
-   "Our side to the other side",
-   "The other side back to our own side",
-   "Prices to people",
-   "Talk to silence"
+   "Your side into other side back",
+   "the other side back to our own sides",
+   "C- None of the above"
   ],
   "options_ar": [
-   "طرفنا إلى الطرف الآخر",
+   "طرفك إلى الطرف الآخر",
    "الطرف الآخر عودة إلى طرفنا",
-   "الأسعار إلى الناس",
-   "الكلام إلى الصمت"
+   "لا شيء مما سبق"
   ],
   "answerIndex": 1,
-  "explanation": "عندها ندخل Distributive Stage (المرحلة التوزيعية).",
+  "explanation": "عندها مندخل المرحلة التوزيعية. ملاحظة: بالكتاب 3 خيارات بس.",
   "examLikely": true,
   "ref": {
    "url": "chapters/chapter-6-lesson.html#s4",
@@ -291,21 +289,21 @@ const CH6_POOL = [
   "origin": "bank",
   "type": "mcq",
   "question": "During the Distributive Stage, bargainers should focus on:",
-  "question_ar": "أثناء المرحلة التوزيعية، يجب أن يركز المتفاوضون على:",
+  "question_ar": "أثناء المرحلة التوزيعية، لازم المتفاوضون يركزوا على:",
   "options": [
-   "The concession patterns",
-   "The counter patterns",
-   "The action patterns",
+   "the concession patterns",
+   "the counter patterns",
+   "the action patterns",
    "None of the above"
   ],
   "options_ar": [
    "أنماط التنازل",
-   "أنماط المضاد",
+   "الأنماط المضادة",
    "أنماط الفعل",
    "لا شيء مما سبق"
   ],
   "answerIndex": 0,
-  "explanation": "Concession Patterns (أنماط التنازل) محور Distributive Stage (المرحلة التوزيعية).",
+  "explanation": "Concession Patterns (أنماط التنازل) محور المرحلة التوزيعية.",
   "examLikely": true,
   "ref": {
    "url": "chapters/chapter-6-lesson.html#s4",
@@ -315,22 +313,24 @@ const CH6_POOL = [
  {
   "origin": "bank",
   "type": "mcq",
-  "question": "The DNA links which give life and structure to a negotiation are:",
-  "question_ar": "روابط الحمض النووي التي تعطي التفاوض حياة وبنية هي:",
+  "question": "DNA can be viewed as the key elements or 'links' which give life and structure to a negotiation:",
+  "question_ar": "الحمض النووي للتفاوض ممكن ينشاف كالعناصر أو الروابط الأساسية يلي بتعطي حياة وبنية للتفاوض:",
   "options": [
-   "Reciprocity",
-   "Trust and power",
-   "Information exchange, ethics and outcome",
+   "reciprocity,",
+   "trust, power,",
+   "information exchange,",
+   "ethics and outcome",
    "All of the above"
   ],
   "options_ar": [
    "المعاملة بالمثل",
    "الثقة والقوة",
-   "تبادل المعلومات والأخلاق والنتيجة",
+   "تبادل المعلومات",
+   "الأخلاق والنتيجة",
    "كل ما سبق"
   ],
-  "answerIndex": 3,
-  "explanation": "الروابط الستة معاً تكوّن DNA of Negotiation (الحمض النووي للتفاوض).",
+  "answerIndex": 4,
+  "explanation": "كل الروابط مذكورة، فالجواب كل ما سبق.",
   "examLikely": true,
   "ref": {
    "url": "chapters/chapter-6-lesson.html#s6",
@@ -340,22 +340,20 @@ const CH6_POOL = [
  {
   "origin": "bank",
   "type": "mcq",
-  "question": "A negotiator who thinks negotiation is mainly persuasion and talking is making:",
-  "question_ar": "المفاوض الذي يظن أن التفاوض أساساً إقناع وكلام يرتكب:",
+  "question": "A negotiator thinks of negotiation primarily as a job of persuasion and to them, this means talking; it is:",
+  "question_ar": "مفاوض بيفكر بالتفاوض أساساً كشغل إقناع، وبالنسبة إلو هاد بيعني الحكي؛ هاد:",
   "options": [
-   "A great deal with the other side",
-   "A big listening mistake",
-   "A cooperative stage",
-   "A ground rule"
+   "A great deal with his other side",
+   "A big mistake with his other side",
+   "None of the above"
   ],
   "options_ar": [
    "صفقة عظيمة مع الطرف الآخر",
-   "خطأ إصغاء كبيراً",
-   "مرحلة تعاونية",
-   "قاعدة أرضية"
+   "خطأ كبير مع الطرف الآخر",
+   "لا شيء مما سبق"
   ],
   "answerIndex": 1,
-  "explanation": "هذا أول أخطاء Listening Skills (مهارات الإصغاء) الشائعة.",
+  "explanation": "الإقناع بالحكي بس خطأ إصغاء كبير. ملاحظة: بالكتاب 3 خيارات بس.",
   "examLikely": true,
   "ref": {
    "url": "chapters/chapter-6-lesson.html#s7",
@@ -531,7 +529,7 @@ const CH6_POOL = [
   ],
   "answerIndex": 0,
   "explanation": "تنازل ثانٍ دون رد الطرف الآخر مزايدة على النفس.",
-  "examLikely": true,
+  "examLikely": false,
   "ref": {
    "url": "chapters/chapter-6-lesson.html#s4",
    "label": "ارجع للفقرة"
@@ -581,7 +579,7 @@ const CH6_POOL = [
   ],
   "answerIndex": 0,
   "explanation": "Cooperative Stage (المرحلة التعاونية) تعظّم Joint Returns (العوائد المشتركة).",
-  "examLikely": true,
+  "examLikely": false,
   "ref": {
    "url": "chapters/chapter-6-lesson.html#s5",
    "label": "ارجع للفقرة"
@@ -631,7 +629,7 @@ const CH6_POOL = [
   ],
   "answerIndex": 0,
   "explanation": "Power (القوة) تأتي من بدائلك خارج Negotiation (التفاوض).",
-  "examLikely": true,
+  "examLikely": false,
   "ref": {
    "url": "chapters/chapter-6-lesson.html#s6",
    "label": "ارجع للفقرة"

@@ -208,7 +208,7 @@ function fmt(x){return Math.round(x).toLocaleString('en-US');}
     if(!Object.keys(map).length)return;
     quiz.dataset.langReady='1';
     var bar=document.createElement('div');bar.className='lang-bar';
-    bar.innerHTML='<b>🌐 الترجمة العربية بكبستين منفصلتين</b><p>السؤال والخيارات بالإنكليزي متل الامتحان. كبسة لترجمة السؤال، وكبسة تانية لترجمة الأجوبة.</p>';
+    bar.innerHTML='<b>🌐 الترجمة العربية بكبستين منفصلتين</b><p>السؤال والخيارات بالإنكليزي متل الامتحان. كبسة لترجمة السؤال، وكبسة تانية لترجمة الأجوبة بأسئلة الاختيار بس؛ الصح والغلط ترجمة سؤال بس.</p>';
     ['q','opts'].forEach(function(kind){
       var btn=document.createElement('button');btn.type='button';btn.className='lang-btn '+(kind==='q'?'q':'opts');
       btn.dataset.kind=kind;btn.setAttribute('aria-expanded','false');
@@ -238,9 +238,11 @@ function fmt(x){return Math.round(x).toLocaleString('en-US');}
         (q.options_ar||[]).forEach(function(o,i){var line=document.createElement('p');
           var letter=document.createElement('bdi');letter.dir='ltr';letter.textContent='ABCDEFG'[i]+'. ';
           line.appendChild(letter);line.appendChild(document.createTextNode(o));oTr.appendChild(line);});
-        var qBtn=makeBtn('q',qTr),oBtn=makeBtn('opts',oTr);
+        var qBtn=makeBtn('q',qTr);
         var ref=el.nextSibling;
-        [qBtn,qTr,oBtn,oTr].forEach(function(node){el.parentNode.insertBefore(node,ref);});
+        var nodes=[qBtn,qTr];
+        if(q.type!=='tf'){var oBtn=makeBtn('opts',oTr);nodes.push(oBtn,oTr);}
+        nodes.forEach(function(node){el.parentNode.insertBefore(node,ref);});
       });
     }).observe(quiz,{childList:true,subtree:true});
   }

@@ -21,7 +21,7 @@
 <link rel="apple-touch-icon" href="assets/img/favicon.png">
 <link rel="stylesheet" href="assets/style.css?v=20261201b">
 <link rel="stylesheet" href="assets/hub.css?v=20261227language">
-<link rel="stylesheet" href="assets/my-courses.css?v=20261231tracker2">
+<link rel="stylesheet" href="assets/my-courses.css?v=20261231tracker3">
 <script>
   // روابط قديمة لصفحة الدخول (كانت index.html): ?next= و ?deleted=1 → login.html
   // (رابط الدعوة ?ref= بيضل هون: الزائر بيجرّب المواد أول، والكود بينحفظ للتسجيل)
@@ -33,7 +33,7 @@
 <div class="topbar">
   <a class="brand" href="index.html" style="text-decoration:none;"><img src="assets/img/support-channel-logo.png" alt="Support Channel" class="brand-logo"> Support Channel</a>
   <div class="nav-pills members-only">
-    <a class="nav-pill" href="https://basharkarkinly.github.io/BSCM-Courses/" target="_blank" rel="noopener">📘الساعات والأسبقيات</a>
+    <a class="nav-pill" href="courses-plan.html">📘 الساعات والأسبقيات</a>
     <a class="nav-pill" href="qa.html">❓ ساحة الأسئلة</a>
     <a class="nav-pill nav-pill-hot" href="courses/ENG_PT/">🎯 جرّب حالك بالانكليزي</a>
   </div>
@@ -84,58 +84,14 @@
   </section>
 
 
-  <section class="mc-tracker" aria-label="متتبع مقرراتي">
-    <div class="mc-head">
-      <div>
-        <h2>🎓 موادي وخطة الفصل</h2>
-        <p>اختار اختصاصك، وضيف بس المواد يلي بدك ياها لبلوكاتك من بطاقاتها تحت. ما في ولا مادة بتنضاف لحالها، وبتتحكم بموادك من قلب كل بلوك. أول شي كل شي مفتوح، وبس تختار بتتفلتر المواد للمشتركة واختصاصك.</p>
-      </div>
-      <span class="mc-sync" id="mc-sync">محفوظ على جهازك</span>
+  <section class="mc-home-card" aria-label="تابع مقرراتك يلي مسجلها">
+    <div>
+      <h2>🎓 تابع مقرراتك يلي مسجّلها</h2>
+      <p>خطط فصلك: شو بدك تنزّل، شو منزّل هالفصل، وشو رفعت — مع الساعات والأسبقيات.</p>
+      <div class="mc-home-stats" id="mc-home-stats"></div>
     </div>
-
-    <section class="mc-spec" aria-label="اختصاصك">
-      <h3>🎯 اختصاصك</h3>
-      <div class="mc-note" id="mc-spec-note"></div>
-      <div class="mc-specbtns" id="mc-specbtns">
-        <button type="button" data-spec="">كل المواد</button>
-        <button type="button" data-spec="finance">مالية ومصارف</button>
-        <button type="button" data-spec="hr">موارد بشرية</button>
-        <button type="button" data-spec="marketing">تسويق</button>
-      </div>
-    </section>
-
-    <section class="mc-blocks" aria-label="بلوكات موادك">
-      <div class="mc-block todo">
-        <h3>📌 بدي نزّلها</h3>
-        <div class="mc-hours"><span id="mc-todo-hours">0</span> ساعة</div>
-        <div class="mc-empty" id="mc-todo-note"></div>
-        <div class="mc-items" id="mc-todo-chips"></div>
-      </div>
-      <div class="mc-block sem">
-        <h3>📚 منزّلها هالفصل</h3>
-        <div class="mc-hours"><span id="mc-sem-hours">0</span> ساعة</div>
-        <div class="mc-items" id="mc-sem-chips"></div>
-        <button type="button" class="mc-endbtn" id="mc-end">خلص الفصل؟ راجع موادك</button>
-      </div>
-      <div class="mc-block pass">
-        <h3>✅ رفعتها</h3>
-        <div class="mc-hours"><span id="mc-pass-hours">0</span> ساعة</div>
-        <div class="mc-bar" aria-hidden="true"><i id="mc-prog"></i></div>
-        <div class="mc-items" id="mc-pass-chips"></div>
-      </div>
-    </section>
-
-    <label class="mc-note" for="mc-q">دوّر على مادة بالاسم أو الرمز</label>
-    <input class="mc-search" id="mc-q" type="search" placeholder="دوّر على مادة بالاسم أو الرمز…">
-    <p class="mc-note">المادة يلي بينزل ملخصها عالمنصة بيظهر رابط «افتح الملخص» عندها لحالو، بلا ما نعدّل الصفحة كل مرة.</p>
+    <a class="mc-home-cta" href="courses-plan.html">افتح خطتي ←</a>
   </section>
-
-  <div class="mc-overlay" id="mc-overlay" hidden>
-    <div class="mc-modal" role="dialog" aria-modal="true" aria-label="تفاصيل المادة">
-      <button type="button" class="mc-close" id="mc-close">✕ إغلاق</button>
-      <div id="mc-detail"></div>
-    </div>
-  </div>
 
   <h2 class="section-title">المقررات</h2>
   <div id="courses-grid" class="course-groups" aria-live="polite">
@@ -176,7 +132,7 @@
 </script>
 <script src="assets/community.js?v=20261225guest" defer></script>
 <script src="assets/slogan.js?v=20261201b" defer></script>
-<script src="assets/my-courses.js?v=20261231tracker2"></script>
+<script src="assets/my-courses.js?v=20261231tracker3"></script>
 <script>
   SCShell.init({
     guest: function () {},
@@ -225,7 +181,6 @@
   function render(list) {
     list.forEach(function (c) { coursesById[c.course_id] = c; });
     // متتبع المقررات بيستعمل نفس قائمة السيرفر الحية: أي ملخص جديد بيظهر رابطه عند مادته لحالو
-    if (window.SCMyCourses) { SCMyCourses.setLiveCourses(list); return; }
     if (!list.length) { grid.innerHTML = '<div class="soon-box">ما في مقررات متاحة حالياً.</div>'; return; }
     var basic = [], language = [], common = [];
     list.forEach(function (c) { var k = kindOf(c); if (k === "basic") basic.push(c); else if (k === "language") language.push(c); else if (k === "common") common.push(c); });

@@ -168,7 +168,7 @@ function reminderMail_(link) {
     '<h2 style="margin:0 0 8px;color:#0F1C2E;">منستناك ترجع 👋</h2>' +
     '<p style="color:#3A465A;margin:0 0 14px;line-height:1.9;">مبارح جرّبت منصة ' + CFG.SENDER_NAME + ' وطلبت نذكّرك. ' +
     'كل المواد مجانية، والتسجيل كمان مجاني وبياخد دقيقة.</p>' +
-    '<p style="color:#3A465A;margin:0 0 18px;line-height:1.9;"><b>التسجيل ضروري إذا بدك تضل محتفظ وين وصلت بالمادة، وما ترجع تعيد الفصول.</b></p>' +
+    '<p style="color:#3A465A;margin:0 0 18px;line-height:1.9;"><b>التسجيل بيفتحلك كل الفصول والامتحانات. وتقدّمك محفوظ على نفس الجهاز، فارجع منو لتكمّل.</b></p>' +
     '<a href="' + link + '" style="display:inline-block;background:#FF9F1C;color:#1A1200;text-decoration:none;font-weight:bold;border-radius:999px;padding:10px 22px;">كمّل من وين وقفت</a>' +
     '<p style="color:#8A93A6;font-size:12px;margin:20px 0 0;">هاد إيميل واحد بس، لأنك طلبت التذكير. ما رح نبعتلك غيره.</p>' +
     '</div>';
@@ -235,8 +235,8 @@ function submitReview_(req) {
 
 /** بدون token. الآراء الموافَق عليها بس (الأحدث أول)، من الكاش 10 دقايق */
 function getReviews_() {
-  const c = cache_().get('pub_reviews');
-  if (c) { try { return JSON.parse(c); } catch (e) {} }
+  const hit = reviewsCacheGet_();
+  if (hit) return hit;
   let list = [], visitors = [];
   const titles = {};
   try {
@@ -250,7 +250,7 @@ function getReviews_() {
       .sort(function (a, b) { return String(b.created_at).localeCompare(String(a.created_at)); })
       .slice(0, REVIEW_CFG_.PUBLIC_MAX)
       .map(function (o) {
-        return { name: firstName_(o.name), stars: Number(o.stars) || 0, text: String(o.text),
+        return { name: String(o.name) === DELETED_NAME_ ? DELETED_NAME_ : firstName_(o.name), stars: Number(o.stars) || 0, text: String(o.text),
                  chips: String(o.chips || '').split(' · ').filter(Boolean), course: titles[String(o.course_id)] || '' };
       });
   }
@@ -266,8 +266,37 @@ function getReviews_() {
     }
   }
   const out = { ok: true, reviews: list, visitors: visitors };
-  cache_().put('pub_reviews', JSON.stringify(out), 600);
+  reviewsCachePut_(out);
   return out;
+}
+
+/**
+ * كاش الآراء مقسوم لأجزاء: الخانة الوحدة بالكاش بتوسع 100KB، والآراء لما تكتر بتصير أكبر.
+ * pub_reviews = فهرس الأجزاء، فمسحو لحالو (cache_().remove('pub_reviews')) بيكفي ليتجدّد كلشي.
+ * إذا الكاش ما زبط لأي سبب، الآراء بتنقرا من الشيت والقسم بيضل شغّال.
+ */
+const RV_CHUNK_ = 30000;   // حرف: 30,000 × 3 بايت = 90KB بأسوأ حالة
+
+function reviewsCachePut_(out) {
+  try {
+    const s = JSON.stringify(out), id = Utilities.getUuid().slice(0, 8), parts = {};
+    let n = 0;
+    for (let i = 0; i < s.length; i += RV_CHUNK_) parts['pub_rv_' + id + '_' + (n++)] = s.slice(i, i + RV_CHUNK_);
+    cache_().putAll(parts, 660);
+    cache_().put('pub_reviews', JSON.stringify({ id: id, n: n }), 600);
+  } catch (e) { console.error(e); }
+}
+
+function reviewsCacheGet_() {
+  try {
+    const h = JSON.parse(cache_().get('pub_reviews') || 'null');
+    if (!h || !h.id) return null;
+    const keys = [];
+    for (let i = 0; i < h.n; i++) keys.push('pub_rv_' + h.id + '_' + i);
+    const got = cache_().getAll(keys);
+    if (keys.some(function (k) { return got[k] == null; })) return null;
+    return JSON.parse(keys.map(function (k) { return got[k]; }).join(''));
+  } catch (e) { return null; }
 }
 
 /** من onSheetEdit: تعديل بتبويب reviews → نجوم للموافَق عليهم (مرة وحدة) وتحديث الشريط */
@@ -277,6 +306,7 @@ function onReviewsEdited_() {
   t.rows.forEach(function (r, i) {
     if (!isTrue_(r[ca]) || isTrue_(r[cg])) return;
     const o = rowObj_(t, r);
+    if (!o.user_id) return;   // حساب محذوف: ما في لمين تنعطى النجوم
     const res = grantStars_(String(o.user_id), 'review_approved', 'rv:' + o.review_id, 'رأيك بالمنصة انعرض بالصفحة الرئيسية 💬');
     if (res.ok || res.error === 'DUPLICATE') updateRow_(t, i, { stars_granted: true });
   });

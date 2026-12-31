@@ -789,7 +789,7 @@
     try { done = typeof window.getChapterState === "function" && !!window.getChapterState("ch1").passed; } catch (e) {}
     var title = (n === 2 && done) ? "🎉 خلصت الفصل الأول!" : n === 2 ? "جاهز للفصل التاني؟"
               : n > 2 ? "سجّل دخولك لتكمل المادة" : "سجّل دخولك لتفتح هالقسم";
-    var text = "كل المقررات والتسجيل مجانيين. سجّل دخولك مشان تنحفظ تقدّمك بالمادة ولوين وصلت بالدراسة، وتكمل باقي الفصول. بياخد دقيقة: إيميلك وبس.";
+    var text = "كل المقررات والتسجيل مجانيين. سجّل دخولك مشان تفتح باقي الفصول والامتحانات وتجمع نجوم. بياخد دقيقة: إيميلك وبس.";
     if (!gate) {
       gate = document.createElement("div"); gate.className = "scs-gate"; gate.hidden = true;
       gate.innerHTML = '<div class="scs-gbox" role="dialog" aria-modal="true" aria-labelledby="scs-gt">' +
@@ -849,7 +849,7 @@
       if (ch && !document.querySelector(".scs-strip")) {
         var s = document.createElement("div"); s.className = "scs-strip";
         s.innerHTML = '📚 هالمادة <b class="scs-free">مجانية بالكامل</b> ' +
-          '<a href="' + esc(loginUrl()) + '">سجّل دخولك مجاناً</a> لتنحفظ تقدّمك وتكمل لآخرها.';
+          '<a href="' + esc(loginUrl()) + '">سجّل دخولك مجاناً</a> لتفتح باقي الفصول وتكمل لآخرها.';
         ch.insertBefore(s, ch.firstChild);
       }
     }

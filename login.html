@@ -97,7 +97,7 @@
         <h2>سجّل دخولك مجاناً</h2>
         <p class="sub" id="email-sub">دخّل إيميلك وبنبعتلك رمز من 6 أرقام.</p>
         <p class="notice" id="ref-note" hidden style="margin:0 0 14px;">👋 صديقك دعاك للمنصة! سجّل مجاناً وبتاخد نجوم ترحيب ⭐</p>
-        <p class="notice" id="course-note" hidden style="margin:0 0 14px;">📚 سجّل دخولك <b>مجاناً</b> مشان تنحفظ تقدّمك بالمادة ولوين وصلت بالدراسة، وتكمل باقي الفصول ⭐</p>
+        <p class="notice" id="course-note" hidden style="margin:0 0 14px;">📚 سجّل دخولك <b>مجاناً</b> مشان تفتح باقي الفصول والامتحانات وتجمع نجوم ⭐</p>
         <div id="google-wrap" hidden>
           <div class="g-box">
             <p class="g-title">عندك إيميل <bdi>Gmail</bdi>؟ سجّل من هون 👇</p>
@@ -211,11 +211,11 @@
   <div class="copyright"> جميع الحقوق محفوظة Support Channel 🔵 2026</div>
 </footer>
 
-<script src="assets/config.js?v=20261226celeb1000"></script>
+<script src="assets/config.js?v=20261231batch"></script>
 <script src="assets/support.js?v=20261201b" defer></script>
 <script src="assets/celebrate.js?v=20261226celeb1000" defer></script>
-<script src="assets/auth.js?v=20261209b"></script>
-<script src="assets/policy.js?v=20261201b"></script>
+<script src="assets/auth.js?v=20261231batch"></script>
+<script src="assets/policy.js?v=20261231batch"></script>
 <script src="assets/community.js?v=20261211a" defer></script>
 <script src="assets/slogan.js?v=20261201b" defer></script>
 <script>
@@ -228,6 +228,7 @@
     BLOCKED: "هالحساب غير مفعّل. تواصل معنا على تلغرام.",
     COOLDOWN: "استنى شوي قبل ما تطلب رمز جديد.",
     OTP_LOCKED: "طلبت رمز التحقق كتير لهالإيميل. حفاظاً على حسابك، جرّب بعد شوي.",
+    DEVICE_LIMIT: "انطلب من هالجهاز رموز كتير. جرّب بعد ساعة، أو ادخل بحساب Google.",
     MAIL_QUOTA: "في ضغط على الإرسال حالياً، جرّب بعد ساعة أو تواصل معنا.",
     INVALID_CODE: "الرمز غير صحيح. إذا طلبت أكتر من رمز، استعمل آخر واحد وصلك.",
     EXPIRED: "انتهت صلاحية الرمز، اطلب رمز جديد.",
@@ -391,6 +392,7 @@
         var t = errText(res);
         if (res && res.error === "COOLDOWN" && res.wait) t = "استنى " + res.wait + " ثانية قبل ما تطلب رمز جديد.";
         if (res && res.error === "OTP_LOCKED" && res.wait) t = "طلبت رمز التحقق كتير لهالإيميل. حفاظاً على حسابك، جرّب بعد " + waitText(res.wait) + ".";
+        if (res && res.error === "DEVICE_LIMIT" && res.wait) t = "انطلب من هالجهاز رموز كتير. جرّب بعد " + waitText(res.wait) + "، أو ادخل بحساب Google.";
         msg(isResend ? "msg-code" : "msg-email", t);
         if (!isResend) btn.disabled = false;
         if (isResend && res && res.error === "COOLDOWN") startCooldown(res.wait || 30);

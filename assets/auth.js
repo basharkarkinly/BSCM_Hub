@@ -12,7 +12,42 @@
   // لأنها بتشتغل بالخلفية وممكن تاخد أكتر من 10 ثواني.
   var CHECK_TIMEOUT_MS = 10000;
 
+  /* جمع طلبات الفتحة: الطلبات يلي بتنطلب مع بعض أول ما تفتح الصفحة (مقررات، إشعارات، آراء، عدّادات...)
+     بتنبعت بطلب واحد (batch بـ Code.gs) بدل 6-7 طلبات. الدخول والإرسال والحذف بيضلوا طلب لحالو فوراً.
+     إذا السيرفر لسا على نسخة قديمة ما بتعرف batch، منرجع للطلبات المنفصلة لحالنا. */
+  var BATCHABLE = { checkSession: 1, getCourses: 1, getMyCourses: 1, getNotifications: 1, getTicker: 1, getPublicStats: 1,
+    getReviews: 1, getQaStats: 1, reviewState: 1, celeb1000State: 1, trialPing: 1, funnelStage: 1, trialConverted: 1,
+    memberOpen: 1, memberSeen: 1 };
+  var BATCH_WAIT_MS = 120, BATCH_MAX = 12, NOBATCH_KEY = "sc_nobatch", queue = [], queueTimer = null;
+
+  function batchOff() {
+    try { return Date.now() - (Number(sessionStorage.getItem(NOBATCH_KEY)) || 0) < 10 * 60 * 1000; } catch (e) { return false; }
+  }
+  function flush() {
+    clearTimeout(queueTimer); queueTimer = null;
+    var items = queue.splice(0, BATCH_MAX);
+    if (!items.length) return;
+    if (queue.length) queueTimer = setTimeout(flush, 0);
+    function each() { items.forEach(function (it) { send(it.action, it.payload).then(it.ok, it.fail); }); }
+    if (items.length === 1) return each();
+    send("batch", { calls: items.map(function (it) { return Object.assign({}, it.payload, { action: it.action }); }) }).then(function (res) {
+      if (res && res.error === "UNKNOWN_ACTION") {
+        try { sessionStorage.setItem(NOBATCH_KEY, String(Date.now())); } catch (e) {}
+        return each();
+      }
+      items.forEach(function (it, i) { it.ok(res && res.ok && res.results ? res.results[i] : res); });
+    }, function (e) { items.forEach(function (it) { it.fail(e); }); });
+  }
+
   function api(action, payload, timeoutMs) {
+    if (timeoutMs || !BATCHABLE[action] || batchOff()) return send(action, payload, timeoutMs);
+    return new Promise(function (ok, fail) {
+      queue.push({ action: action, payload: payload || {}, ok: ok, fail: fail });
+      if (!queueTimer) queueTimer = setTimeout(flush, BATCH_WAIT_MS);
+    });
+  }
+
+  function send(action, payload, timeoutMs) {
     var ctrl = (timeoutMs && typeof AbortController !== "undefined") ? new AbortController() : null;
     var timer;
     var timeout = !timeoutMs ? null : new Promise(function (_, reject) {
@@ -43,10 +78,11 @@
   }
 
   // يرجّع: {state:"valid", user} | {state:"invalid"} | {state:"offline"}
-  function check() {
+  // background = الصفحة ظاهرة أصلاً: بلا مهلة، وبينجمع مع باقي طلبات الفتحة
+  function check(background) {
     var s = getSession();
     if (!s || !s.token) return Promise.resolve({ state: "invalid" });
-    return api("checkSession", { token: s.token }, CHECK_TIMEOUT_MS).then(function (res) {
+    return api("checkSession", { token: s.token }, background === true ? 0 : CHECK_TIMEOUT_MS).then(function (res) {
       if (res && res.ok) {
         // terms = رقم نسخة الخصوصية اللي وافق عليها الطالب (من السيرفر). إذا السيرفر ما رجّعو منحافظ على القيمة المحفوظة.
         var terms = (res.user.terms != null) ? res.user.terms : s.terms;
@@ -71,8 +107,7 @@
     api("logout", { token: s.token }).then(done, done);
   }
 
-  var FRESH_MS = 6 * 3600 * 1000;    // خلال هالمدة بعد آخر تحقق ناجح: الصفحة بتفتح فوراً بدون انتظار السيرفر
-  var RECHECK_MS = 10 * 60 * 1000;   // وإذا مرّ أكتر من هالمدة بنتحقق بالخلفية (بدون ما نأخّر الصفحة)
+  var RECHECK_MS = 10 * 60 * 1000;   // إذا مرّ أكتر من هالمدة على آخر تحقق ناجح، بنتحقق بالخلفية (بدون ما نأخّر الصفحة)
 
   function toLogin() {
     location.replace(hubUrl("login.html") + "?next=" + encodeURIComponent(location.href));
@@ -84,15 +119,15 @@
     var s = getSession();
     var age = (s && s.token && s.ok_at) ? Date.now() - s.ok_at : Infinity;
 
-    // مسار سريع: جلسة تأكدنا منها مؤخراً → الصفحة تظهر فوراً، والتحقق (إذا لزم) بالخلفية
-    if (s && s.token && s.email && age < FRESH_MS) {
+    // في جلسة محفوظة → الصفحة تظهر فوراً مهما كان عمر آخر تحقق، والتحقق بالخلفية. إذا الجلسة خلصت بيرجع للدخول
+    if (s && s.token && s.email) {
       document.body.classList.remove("guard");
       if (onReady) onReady({ email: s.email, name: s.name, terms: s.terms });
-      if (age > RECHECK_MS) check().then(function (r) { if (r.state === "invalid") leave(); });
+      if (age > RECHECK_MS) check(true).then(function (r) { if (r.state === "invalid") leave(); });
       return;
     }
 
-    // مسار عادي: بنستنى السيرفر
+    // جلسة ناقصة أو ما في جلسة: بنستنى السيرفر
     check().then(function (r) {
       if (r.state === "valid") {
         document.body.classList.remove("guard");

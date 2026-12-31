@@ -755,7 +755,7 @@
     if (window.SCFeedback) return cb(window.SCFeedback);
     if (!HUB) return;
     var sc = document.createElement("script");
-    sc.src = HUB + "assets/feedback.js" + (VER ? "?" + VER : "");
+    sc.src = HUB + "assets/feedback.js?v=20261231batch";   // رقم خاص فيه متل search.js: صفحات المقررات بتحمّل shell.js برقم قديم
     sc.onload = function () { if (window.SCFeedback) cb(window.SCFeedback); };
     document.head.appendChild(sc);
   }

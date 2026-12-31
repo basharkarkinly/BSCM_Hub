@@ -1,4 +1,4 @@
-/* متتبع مقررات الطالب — اختصاص محفوظ وثلاثة بلوكات، مدمج بصفحة المقررات */
+/* متتبع مقررات الطالب — صفحة المقررات والأسبقيات، وبطاقة صغيرة بالرئيسية */
 (function () {
   "use strict";
   var SUBJECTS = [["GMA401","الرياضيات","shared",5,[],true,"GMA401"],["GMA402","الإحصاء والاحتمالات","shared",5,[],true,"GMA402"],["GBS301","التعليم الإلكتروني","shared",4,[],false,"GBS301"],["GBS302","مهارات الحاسوب","shared",4,[],false,"GBS302"],["GBL401","قانون الأعمال","shared",4,[],true,"GBL401"],["GMA403","الرياضيات الاقتصادية والإدارية","shared",5,["GMA401","GMA402"],true,"GMA403"],["GBS303","تحضير السيرة المهنية","shared",2,[],false,"GBS303"],["GBS504","تطبيقات حاسوبية في الإدارة","shared",5,["GMA401","GBS302","GMA402"],true,"GBS504"],["GRM501","مناهج البحث العلمي","shared",5,["BMK401","BHR401","BQM501","BFB401"],true,"GRM501"],["Eng1","اللغة الإنكليزية مستوى 1","shared",3,[],false,"Eng1"],["Eng2","اللغة الإنكليزية مستوى 2","shared",3,["Eng1"],true,"ENG_L2"],["Eng3","اللغة الإنكليزية مستوى 3","shared",3,["Eng2"],true,"ENG_L3"],["Eng4","اللغة الإنكليزية مستوى 4","shared",3,["Eng3"],false,"Eng4"],["Eng5","اللغة الإنكليزية مستوى 5","shared",3,["Eng4"],false,"Eng5"],["BAC401","مبادئ محاسبة (1)","shared",5,[],true,"BAC401"],["BMN401","أساسيات الإدارة","shared",4,[],true,"BMN401"],["BEC401","تاريخ الفكر الاقتصادي","shared",5,[],false,"BEC401"],["BMK401","مدخل إلى التسويق","shared",5,["BMN401"],true,"BMK401"],["BEC402","الاقتصاد الجزئي","shared",5,["GMA401","BEC401"],true,"BEC402"],["BHR401","إدارة الموارد البشرية","shared",5,["BMN401"],true,"BHR401"],["BAC402","مبادئ محاسبة (2)","shared",5,["BAC401"],true,"BAC402"],["BEC403","الاقتصاد الكلي","shared",5,["BEC402"],true,"BEC403"],["BMK502","سلوك المستهلك","shared",5,["BMK401"],true,"BMK502"],["BQM501","إدارة العمليات","shared",5,["GMA403","BMN401"],true,"BQM501"],["BHR502","السلوك التنظيمي","shared",5,["BHR401"],false,"BHR502"],["BFB401","مبادئ الإدارة المالية","shared",5,["BMN401","BAC402"],true,"BFB401"],["BMN502","إدارة التفاوض","shared",6,["BHR502","Eng3"],true,"BMN502"],["BMN503","نظرية المنظمة","shared",5,["BMN401"],true,"BMN503"],["BFB502","المالية العامة","shared",6,["BEC403","BFB401"],false,"BFB502"],["BQM502","بحوث العمليات","shared",6,["BQM501"],true,"BQM502"],["BQM603","نظرية القرارات","shared",5,["BQM502","GMA403"],false,"BQM603"],["BMN504","نظم المعلومات الإدارية","shared",5,["BMK401","BHR401","BQM501","BFB401","GBS504"],true,"BMN504"],["BMN505","إدارة الجودة","shared",5,["BMK401","BHR401","BQM501","BFB401"],false,"BMN505"],["BMN606","الإدارة الاستراتيجية","shared",5,["BMK401","BHR401","BFB401","BQM501"],true,"BMN606"],["BMN507","إدارة الأعمال الإلكترونية","shared",6,["BMN504","Eng3"],true,"BMN507"],["BMN508","المسؤولية الاجتماعية للشركات وأخلاقيات العمل","shared",5,["BMK401","BHR401","BQM501","BFB401"],false,"BMN508"],["BAC506","المحاسبة الإدارية","shared",5,["BAC402"],true,"BAC506"],["BMN609","إدارة الأزمات","shared",5,["BMK401","BHR401","BQM501","BFB401"],true,"BMN609"],["BAC607","دراسات الجدوى الاقتصادية","shared",5,["BQM603","BAC506","BEC403","BMN508","GBL401"],true,"BAC607"],["BQM604","تحليل البيانات","shared",6,["GRM501"],true,"BQM604"],["BMN610","ريادة الأعمال","shared",5,["BAC607"],false,"BMN610"],["BQM607","إدارة المشاريع","shared",5,["BAC607"],true,"BQM607"],["BAC504","محاسبة مالية للشركات","hrmkt",5,["BAC402"],true,"BAC504"],["BMK603","تسويق الخدمات","marketing",5,["BMK502"],false,"BMK603"],["BMK604","إدارة المنتج والعلامة التجارية","marketing",5,["BMK502"],false,"BMK604"],["BMK605","إدارة المبيعات","marketing",5,["BMK502"],false,"BMK605"],["BMK606","التسعير والتوزيع","marketing",5,["BMK502"],false,"BMK606"],["BMK607","الاتصالات التسويقية المتكاملة","marketing",6,["BMK502"],false,"BMK607"],["BMK608","التسويق الإلكتروني","marketing",6,["BMK607","BMN507"],false,"BMK608"],["BMK609","إدارة العلاقات العامة","marketing",5,["BMK607"],false,"BMK609"],["BMK610","التسويق الاستراتيجي","marketing",5,["BMN606","BMK604","BMK606"],false,"BMK610"],["BMK612","التسويق الدولي","marketing",6,["BMK604","BMK607","BMK606","BMK603"],true,"BMK612"],["BMK611","التسويق نحو منظمات الأعمال","marketing",6,["BMK604","BMK606","Eng3"],false,"BMK611"],["PMK601","مشروع تخرج اختصاص تسويق","marketing",12,["BQM604","BMK607"],false,"PMK601"],["BHR603","علم النفس الإداري والصناعي","hr",5,["BHR401"],false,"BHR603"],["BHR604","التدريب والتطوير","hr",5,["BHR401"],false,"BHR604"],["BHR605","إدارة التوظيف","hr",5,["BHR401"],true,"BHR605"],["BHR606","القيادة الإدارية","hr",5,["BHR401"],true,"BHR606"],["BHR607","إدارة المسار المهني","hr",6,["BHR604","Eng3"],false,"BHR607"],["BHR608","الإدارة الاستراتيجية للموارد البشرية","hr",6,["BHR606","BHR605","BMN606","Eng3"],false,"BHR608"],["BHR609","إدارة المعرفة ورأس المال الفكري","hr",6,["BHR606","BHR604"],false,"BHR609"],["BHR610","إدارة فرق العمل","hr",5,["BHR606"],false,"BHR610"],["BHR6011","إدارة التنوع","hr",6,["BHR608","BHR610"],false,"BHR6011"],["BHR6012","اتجاهات حديثة في إدارة الموارد البشرية","hr",5,["BHR608"],false,"BHR6012"],["PHR601","مشروع تخرج اختصاص إدارة موارد بشرية","hr",12,["BQM604","BHR608"],false,"PHR601"],["BAC603","محاسبة شركات الأشخاص","finance",5,["BAC402"],true,"BAC603"],["BFB503","الإدارة المالية للشركات","finance",5,["BFB401"],false,"BFB503"],["BAC605","محاسبة شركات الأموال","finance",5,["BAC603"],false,"BAC605"],["BFB604","إدارة مؤسسات مالية","finance",5,["BFB401"],false,"BFB604"],["BFB605","تحليل مالي","finance",6,["BFB401","Eng3"],false,"BFB605"],["BFB606","مالية دولية","finance",6,["BEC403","BFB503","Eng3"],false,"BFB606"],["BFB607","خدمات مصرفية","finance",6,["BFB401"],false,"BFB607"],["BFB608","مالية إسلامية","finance",5,["BFB503"],false,"BFB608"],["BFB609","إدارة أسواق مالية","finance",6,["BFB606","BFB605"],false,"BFB609"],["BAC608","محاسبة متوسطة 1","finance",5,["BAC605"],false,"BAC608"],["BAC609","محاسبة متوسطة 2","finance",5,["BAC608"],true,"BAC609"],["BFB610","إدارة المخاطر الائتمانية","finance",5,["BFB607"],false,"BFB610"],["PFB601","مشروع تخرج اختصاص مالية ومصارف","finance",12,["BQM604","BFB605"],false,"PFB601"]].map(function (a) {
@@ -14,7 +14,9 @@
   var LANGUAGE = { Eng1:1, Eng2:1, Eng3:1, Eng4:1, Eng5:1 };
   var STORE_KEY = "myCoursesTracker1";
   var grid = document.getElementById("courses-grid");
-  if (!grid) return;
+  var trackerRoot = document.querySelector(".mc-tracker");
+  var homeStats = document.getElementById("mc-home-stats");
+  if (!trackerRoot && !homeStats) return;
 
   function esc(t) {
     return String(t == null ? "" : t).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;")
@@ -39,7 +41,7 @@
   /* روابط الملخصات: أولاً من البطاقات الثابتة الموجودة بالصفحة، وبعدها من getCourses الحي.
      هيك أي مادة بينزل ملخصها وينضاف سطرها بالشيت بيظهر رابطها لحالو بلا تعديل يدوي. */
   var live = {};
-  grid.querySelectorAll("a.course-card[data-id]").forEach(function (a) {
+  (grid ? grid.querySelectorAll("a.course-card[data-id]") : []).forEach(function (a) {
     var code = String(a.getAttribute("data-id") || "").trim();
     var title = a.querySelector("h3");
     if (code) live[code] = { title:title ? title.textContent.trim() : "", url:a.getAttribute("href") || "" };
@@ -89,21 +91,22 @@
   }
 
   /* مواد البلوك مع أزرار تحكم من قلب البلوك نفسه: نقل لبلوك تاني أو شيل من الخطة */
-  var BLOCK_ACTIONS = {
-    todo: [["sem","نزّلها هالفصل"],["pass","رفعتها"],["none","شيلها"]],
-    sem: [["pass","✅ رفعتها"],["todo","رجّعها لبدي نزّلها"],["none","شيلها"]],
-    pass: [["sem","رجّعها لهالفصل"],["todo","رجّعها لبدي نزّلها"],["none","شيلها"]]
-  };
+  var BLOCK_LABELS = { todo:"📌 بدي نزّلها", sem:"📚 منزّلها هالفصل", pass:"✅ رفعتها" };
+  var NEXT = { todo:"sem", sem:"pass", pass:"todo" };
+  var NEXT_LABELS = { todo:"منزّلها هالفصل", sem:"رفعتها", pass:"بدي نزّلها" };
   function blockItems(list, empty) {
     if (!list.length) return '<div class="mc-empty">' + esc(empty) + '</div>';
     return list.map(function (c) {
-      var acts = BLOCK_ACTIONS[status(c)] || [];
-      return '<div class="mc-item">' +
+      var st = status(c);
+      return '<div class="mc-item" draggable="true" data-code="' + esc(c.code) + '">' +
         '<button type="button" class="mc-item-name" data-detail="' + esc(c.code) + '">' +
         esc(c.code) + " • " + esc(displayName(c)) + " • " + c.hours + ' ساعات</button>' +
-        '<div class="mc-item-actions">' + acts.map(function (a) {
-          return '<button type="button" data-mark="' + esc(c.code) + ":" + a[0] + '">' + esc(a[1]) + "</button>";
-        }).join("") + "</div></div>";
+        '<div class="mc-item-actions">' +
+        '<button type="button" class="mc-handle" data-drag="' + esc(c.code) + '" aria-label="اسحب ' + esc(displayName(c)) + ' لبلوك تاني" title="اسحب لبلوك تاني">⠿</button>' +
+        '<button type="button" class="mc-status ' + st + '" data-cycle="' + esc(c.code) + '" aria-label="غيّر حالة ' + esc(displayName(c)) + ' إلى ' + NEXT_LABELS[st] + '">' +
+        BLOCK_LABELS[st] + ' ← اكبس لتصير ' + NEXT_LABELS[st] + '</button>' +
+        '<button type="button" data-mark="' + esc(c.code) + ':none">شيلها</button>' +
+        "</div></div>";
     }).join("");
   }
   function markButtons(c) {
@@ -146,6 +149,7 @@
   }
 
   function renderCourses() {
+    if (!trackerRoot || !grid) return;
     var qEl = document.getElementById("mc-q");
     var q = qEl ? qEl.value.trim().toLowerCase() : "";
     var vis = visibleSubjects().filter(function (c) { return matches(c, q); });
@@ -175,7 +179,75 @@
     grid.innerHTML = html || '<div class="soon-box">ما في مواد مطابقة لبحثك.</div>';
   }
 
+  function renderHomeStats() {
+    if (!homeStats) return;
+    var sem = SUBJECTS.filter(function (c) { return status(c) === "sem"; }).length;
+    var passHours = SUBJECTS.filter(function (c) { return status(c) === "pass"; })
+      .reduce(function (s, c) { return s + c.hours; }, 0);
+    homeStats.innerHTML = (sem || passHours)
+      ? '<span>📚 منزّلها هالفصل: ' + sem + '</span><span>✅ رفعت: ' + passHours + ' ساعة</span>' : "";
+  }
+  function bindDrag() {
+    if (!trackerRoot) return;
+    var dragCode = null;
+    function clearDrop() {
+      trackerRoot.querySelectorAll(".mc-block.drop").forEach(function (x) { x.classList.remove("drop"); });
+    }
+    function dropOn(blockEl) {
+      if (dragCode && blockEl && store.marks[dragCode] !== blockEl.getAttribute("data-block")) {
+        mark(dragCode, blockEl.getAttribute("data-block"));
+      } else clearDrop();
+      dragCode = null;
+    }
+    trackerRoot.querySelectorAll(".mc-item[data-code]").forEach(function (item) {
+      item.addEventListener("dragstart", function (e) {
+        dragCode = item.getAttribute("data-code");
+        item.classList.add("dragging");
+        if (e.dataTransfer) {
+          e.dataTransfer.effectAllowed = "move";
+          try { e.dataTransfer.setData("text/plain", dragCode); } catch (err) {}
+        }
+      });
+      item.addEventListener("dragend", function () {
+        item.classList.remove("dragging"); clearDrop(); dragCode = null;
+      });
+    });
+    trackerRoot.querySelectorAll(".mc-block[data-block]").forEach(function (blockEl) {
+      blockEl.addEventListener("dragover", function (e) {
+        e.preventDefault(); clearDrop(); blockEl.classList.add("drop");
+      });
+      blockEl.addEventListener("dragleave", function () { blockEl.classList.remove("drop"); });
+      blockEl.addEventListener("drop", function (e) { e.preventDefault(); dropOn(blockEl); });
+    });
+    trackerRoot.querySelectorAll("[data-drag]").forEach(function (handle) {
+      handle.addEventListener("pointerdown", function (e) {
+        if (e.pointerType === "mouse") return;
+        dragCode = handle.getAttribute("data-drag");
+        var item = handle.closest(".mc-item");
+        if (item) item.classList.add("dragging");
+        try { handle.setPointerCapture(e.pointerId); } catch (err) {}
+        e.preventDefault();
+      });
+      handle.addEventListener("pointermove", function (e) {
+        if (!dragCode || e.pointerType === "mouse") return;
+        var under = document.elementFromPoint(e.clientX, e.clientY);
+        var blockEl = under && under.closest ? under.closest(".mc-block[data-block]") : null;
+        clearDrop(); if (blockEl) blockEl.classList.add("drop");
+        e.preventDefault();
+      });
+      function endTouch(e) {
+        if (!dragCode || e.pointerType === "mouse") return;
+        var under = document.elementFromPoint(e.clientX, e.clientY);
+        var blockEl = under && under.closest ? under.closest(".mc-block[data-block]") : null;
+        dropOn(blockEl);
+      }
+      handle.addEventListener("pointerup", endTouch);
+      handle.addEventListener("pointercancel", function () { clearDrop(); dragCode = null; render(); });
+    });
+  }
   function renderTracker() {
+    renderHomeStats();
+    if (!trackerRoot) return;
     document.querySelectorAll("#mc-specbtns button").forEach(function (b) {
       var on = b.getAttribute("data-spec") === store.spec;
       b.classList.toggle("on", on); b.setAttribute("aria-pressed", on);
@@ -202,6 +274,7 @@
     var end = document.getElementById("mc-end");
     end.disabled = !sem.length;
     end.textContent = sem.length ? "خلص الفصل؟ راجع موادك" : "خلص الفصل؟ ما في مواد للمراجعة";
+    bindDrag();
   }
   function render() { renderTracker(); renderCourses(); }
 
@@ -221,7 +294,8 @@
     if (close) close.focus();
   }
   function closeDetail() {
-    document.getElementById("mc-overlay").hidden = true;
+    var overlay = document.getElementById("mc-overlay");
+    if (overlay) overlay.hidden = true;
     document.body.style.overflow = "";
     current = null; reviewQueue = [];
   }
@@ -276,18 +350,26 @@
       reviewQueue = reviewQueue.filter(function (code) { return code !== rp[0]; });
       save(); render(); nextReview(); return;
     }
+    var cycleBtn = e.target.closest("[data-cycle]");
+    if (cycleBtn) {
+      var cycleCode = cycleBtn.getAttribute("data-cycle");
+      if (store.marks[cycleCode]) mark(cycleCode, NEXT[store.marks[cycleCode]]);
+      return;
+    }
     var markBtn = e.target.closest("[data-mark]");
     if (markBtn) {
       var mp = markBtn.getAttribute("data-mark").split(":");
       mark(mp[0], mp[1]);
     }
   });
-  document.getElementById("mc-q").addEventListener("input", renderCourses);
-  document.getElementById("mc-end").addEventListener("click", startReview);
-  document.getElementById("mc-close").addEventListener("click", closeDetail);
-  document.getElementById("mc-overlay").addEventListener("click", function (e) {
-    if (e.target.id === "mc-overlay") closeDetail();
-  });
+  if (trackerRoot) {
+    document.getElementById("mc-q").addEventListener("input", renderCourses);
+    document.getElementById("mc-end").addEventListener("click", startReview);
+    document.getElementById("mc-close").addEventListener("click", closeDetail);
+    document.getElementById("mc-overlay").addEventListener("click", function (e) {
+      if (e.target.id === "mc-overlay") closeDetail();
+    });
+  }
   document.addEventListener("keydown", function (e) { if (e.key === "Escape") closeDetail(); });
 
   window.SCMyCourses = {

@@ -39,6 +39,7 @@ function trialsTable_() {
   return t;
 }
 const VID_RE_ = /^v_[a-z0-9]{8,24}$/;
+const VISITOR_CAP_HOUR_ = 600;   // أقصى عدد كتابات بالساعة لكل عدّاد زوار، لكل الموقع (اللي فوقو ما بينعدّ)
 const TRIAL_COURSE_RE_ = /^[A-Za-z0-9_\-]{2,20}$/;
 
 /* ============ الإعداد (مرة وحدة) ============ */
@@ -69,9 +70,11 @@ function trialPing_(req) {
   // حماية من التكرار: نفس الزائر ونفس المادة ونفس الحدث مرة كل نص ساعة بالكتير
   const ck = 'tp_' + vid + '_' + course + '_' + ev, cache = CacheService.getScriptCache();
   if (cache.get(ck)) return { ok: true, dup: true };
-  cache.put(ck, '1', 1800);
+  if (hourCapHit_('trial', VISITOR_CAP_HOUR_)) return { ok: true, skipped: true };
 
   return withLock_(function () {
+    if (cache.get(ck)) return { ok: true, dup: true };
+    cache.put(ck, '1', 1800);
     const t = trialsTable_();
     const now = iso_(new Date());
     const i = findRow_(t, 'vid', vid);
@@ -287,8 +290,9 @@ function memberOpen_(req) {
   if (!TRIAL_COURSE_RE_.test(course) || !/^\d{1,2}$/.test(ch)) return { ok: false, error: 'BAD_REQUEST' };
   const ck = 'mo_' + s.email + '_' + course + '_' + ch, cache = CacheService.getScriptCache();
   if (cache.get(ck)) return { ok: true, dup: true };
-  cache.put(ck, '1', 1800);
   return withLock_(function () {
+    if (cache.get(ck)) return { ok: true, dup: true };
+    cache.put(ck, '1', 1800);
     ensureCols_('users', ['opens']);
     const t = table_('users'), i = findEmailRow_(t, s.email);
     if (i < 0) return { ok: false, error: 'NO_USER' };
@@ -365,8 +369,10 @@ function funnelStage_(req) {
   const day = Utilities.formatDate(new Date(), ss_().getSpreadsheetTimeZone(), 'yyyy-MM-dd');
   const ck = 'fs_' + vid + '_' + stage + '_' + day, cache = CacheService.getScriptCache();
   if (cache.get(ck)) return { ok: true, dup: true };
-  cache.put(ck, '1', 21600);
+  if (hourCapHit_('funnel', VISITOR_CAP_HOUR_)) return { ok: true, skipped: true };
   return withLock_(function () {
+    if (cache.get(ck)) return { ok: true, dup: true };
+    cache.put(ck, '1', 21600);
     const deltas = {}; deltas[stage] = 1;
     trafficAdd_(deltas);
     return { ok: true };

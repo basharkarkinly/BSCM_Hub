@@ -20,6 +20,7 @@ const CFG = {
   OTP_MAX_FAILS_HOUR: 10,     // محاولات خاطئة لنفس الإيميل خلال ساعة (حتى لو طلب رموز جديدة)
   OTP_COOLDOWN_SEC: 60,
   OTP_MAX_PER_HOUR: 40,       // أقصى عدد إيميلات رمز تحقق بتنبعت بالساعة (لكل الموقع) — حماية لحصة الإرسال اليومية
+  OTP_MAX_PER_DEVICE: 5,      // أقصى عدد رموز بالساعة من نفس الجهاز (مهما تغيّر الإيميل)، حتى ما يستهلك جهاز واحد سقف الموقع كلو
   OTP_FREE_SENDS: 3,          // كم رمز بيقدر نفس الإيميل يطلب خلال OTP_SENDS_WINDOW_MIN قبل ما يتقفل الطلب
   OTP_SENDS_WINDOW_MIN: 60,
   OTP_LOCK_MIN: 15,           // أول قفل 15 دقيقة، وكل قفل بعدو ضعف اللي قبلو (30، 60، 120…)
@@ -35,13 +36,15 @@ const CFG = {
 /* ============ نقاط الدخول ============ */
 
 function doGet() {
-  return json_({ ok: true, service: 'support-channel-auth', version: 'v17-my-courses' });
+  return json_({ ok: true, service: 'support-channel-auth', version: 'v18-batch' });
 }
 
 function doPost(e) {
   try {
     const req = JSON.parse((e && e.postData && e.postData.contents) || '{}');
     switch (req.action) {
+      // كل طلبات فتحة الصفحة مع بعض (auth.js بيجمعها): بدل 6-7 طلبات منفصلة
+      case 'batch':        return json_(batch_(req));
       case 'requestOtp':   return json_(withLock_(() => requestOtp_(req)));
       case 'verifyOtp':    return json_(withLock_(() => verifyOtp_(req)));
       case 'googleLogin':  return json_(withLock_(() => googleLogin_(req)));
@@ -98,6 +101,68 @@ function doPost(e) {
     console.error(err);
     return json_({ ok: false, error: 'SERVER_ERROR' });
   }
+}
+
+/* ============ جمع طلبات الفتحة بطلب واحد ============ */
+
+/**
+ * الطلبات المسموحة جوّا batch (نفس اللي بـ doPost). القراءة أول، والعدّادات (كتابة بالقفل) آخر شي.
+ * الدخول والتعديلات والحذف مو هون عن قصد: كل واحد منها بيضل طلب لحالو.
+ */
+const BATCH_READS_ = {
+  checkSession: function (r) { return checkSession_(r); },
+  getCourses: function (r) { return getCourses_(r); },
+  getMyCourses: function (r) { return getMyCourses_(r); },
+  getNotifications: function (r) { return getNotifications_(r); },
+  getTicker: function (r) { return getTicker_(r); },
+  getPublicStats: function () { return getPublicStats_(); },
+  getReviews: function () { return getReviews_(); },
+  getQaStats: function (r) { return getQaStats_(r); },
+  reviewState: function (r) { return reviewState_(r); }
+};
+const BATCH_WRITES_ = {
+  celeb1000State: function (r) { return celeb1000State_(r); },
+  trialPing: function (r) { return trialPing_(r); },
+  funnelStage: function (r) { return funnelStage_(r); },
+  trialConverted: function (r) { return trialConverted_(r); },
+  memberOpen: function (r) { return memberOpen_(r); },
+  memberSeen: function (r) { return memberSeen_(r); }
+};
+const BATCH_MAX_ = 12;
+let SESSION_MEMO_ = null;        // جوّا batch بس: نفس الجلسة بتنقرا من الشيت مرة وحدة
+let LOCK_WAIT_MS_ = 15000;
+
+/** req: { calls: [{ action, ... }, ...] } → { ok, results: [...] } بنفس الترتيب. فشل طلب ما بيوقّف الباقي. */
+function batch_(req) {
+  const calls = Array.isArray(req.calls) ? req.calls : [];
+  if (!calls.length || calls.length > BATCH_MAX_) return { ok: false, error: 'BAD_REQUEST' };
+  const results = calls.map(function () { return { ok: false, error: 'UNKNOWN_ACTION' }; });
+  SESSION_MEMO_ = {};
+  LOCK_WAIT_MS_ = 4000;          // العدّادات ما لازم تأخّر المقررات والإشعارات إذا القفل مشغول
+  [BATCH_READS_, BATCH_WRITES_].forEach(function (group) {
+    calls.forEach(function (c, i) {
+      const name = String((c && c.action) || '');
+      if (!Object.prototype.hasOwnProperty.call(group, name)) return;
+      try { results[i] = group[name](c); }
+      catch (err) {
+        console.error(name + ': ' + err);
+        results[i] = { ok: false, error: 'SERVER_ERROR' };
+        LOCK_WAIT_MS_ = 500;     // تعطّل واحد: ما مننطر عالباقي
+      }
+    });
+  });
+  SESSION_MEMO_ = null;
+  LOCK_WAIT_MS_ = 15000;
+  return { ok: true, results: results };
+}
+
+/** سقف بالساعة لكل الموقع (بالكاش). true = وصلنا السقف */
+function hourCapHit_(name, max) {
+  const c = cache_(), k = 'cap_' + name + '_' + Utilities.formatDate(new Date(), 'UTC', 'yyyyMMddHH');
+  const n = Number(c.get(k)) || 0;
+  if (n >= max) return true;
+  c.put(k, String(n + 1), 3700);
+  return false;
 }
 
 /** شغّلها يدوياً مرة وحدة من المحرر حتى توافق على الصلاحيات (شيت + إيميل + اتصال خارجي) */
@@ -187,6 +252,15 @@ function requestOtp_(req) {
     }
   }
 
+  // سقف لكل جهاز بالساعة (اللي بلا رقم جهاز بيتشاركوا سقف واحد)
+  const devKey = 'otp_dev_' + (vid || 'none');
+  let dev = null;
+  try { dev = JSON.parse(cache_().get(devKey) || 'null'); } catch (e) {}
+  if (!dev || nowMs - dev.t >= 3600000) dev = { t: nowMs, n: 0 };
+  if (dev.n >= CFG.OTP_MAX_PER_DEVICE) {
+    return { ok: false, error: 'DEVICE_LIMIT', wait: Math.max(1, Math.ceil((dev.t + 3600000 - nowMs) / 1000)) };
+  }
+
   // حد عام لكل الموقع بالساعة: حتى ما حدا يستهلك حصة الإيميل اليومية بطلب رموز لإيميلات كتيرة
   const rate = otpRate_();
   if (rate.n >= CFG.OTP_MAX_PER_HOUR) return { ok: false, error: 'MAIL_QUOTA' };
@@ -219,6 +293,7 @@ function requestOtp_(req) {
     htmlBody: otpMail_(code)
   });
   otpRateSave_(rate.h, rate.n + 1);
+  cache_().put(devKey, JSON.stringify({ t: dev.t, n: dev.n + 1 }), 3600);
   if (vid) trialCodeRequested_(vid, req.ua);   // رحلة الزائر (Trials.gs)
   return { ok: true };
 }
@@ -353,6 +428,7 @@ function googleLogin_(req) {
 function sessionUser_(req) {
   if (!req.token) return { ok: false, error: 'NO_SESSION' };
   const tokenHash = hash_(String(req.token));
+  if (SESSION_MEMO_ && SESSION_MEMO_[tokenHash]) return SESSION_MEMO_[tokenHash];
   const ses = table_('sessions');
   const idx = findRow_(ses, 'token_hash', tokenHash);
   if (idx < 0) return { ok: false, error: 'NO_SESSION' };
@@ -381,7 +457,9 @@ function sessionUser_(req) {
       }, 3000);
     } catch (e) { /* القفل مشغول: مش مشكلة، بنجدّد بطلب جاي */ }
   }
-  return { ok: true, email: email, user: user };
+  const out = { ok: true, email: email, user: user };
+  if (SESSION_MEMO_) SESSION_MEMO_[tokenHash] = out;
+  return out;
 }
 
 function checkSession_(req) {
@@ -403,6 +481,9 @@ function logout_(req) {
 
 /** قائمة المقررات: عامة (بتنعرض حتى للزوار بدون حساب). فتح المادة نفسها هو اللي بدو تسجيل دخول */
 function getCourses_(req) {
+  // من الكاش 10 دقايق. onSheetEdit بيفرّغو فوراً لما تعدّل تبويب courses بإيدك (clearStarsCaches_)
+  const hit = cache_().get('pub_courses');
+  if (hit) { try { return JSON.parse(hit); } catch (e) {} }
   const t = table_('courses');
   const list = t.rows
     .map(function (r) { return rowObj_(t, r); })
@@ -412,7 +493,9 @@ function getCourses_(req) {
       return { course_id: String(o.course_id), code: String(o.code), title: String(o.title),
                description: String(o.description || ''), url: String(o.url) };
     });
-  return { ok: true, courses: list };
+  const out = { ok: true, courses: list };
+  try { cache_().put('pub_courses', JSON.stringify(out), 600); } catch (e) { console.error(e); }
+  return out;
 }
 
 
@@ -552,7 +635,10 @@ function deleteAccount_(req) {
   const uIdx = findEmailRow_(users, email);
   const userId = uIdx >= 0 ? String(users.rows[uIdx][users.col('user_id')]) : '';
 
-  anonymizeComments_(userId);                                    // التعليقات بتضل بدون اسم (حتى ما تنكسر الردود)
+  // قرار صاحب الريبو: المشاركات بتضل، بس باسم «حساب محذوف» وبلا أي شي بيوصل لصاحبها
+  anonymizeComments_(userId, 'comments');
+  anonymizeComments_(userId, 'comments_archive');
+  anonymizeOpinions_(userId, email);
   ['placement_survey', 'placement_results'].forEach(function (n) {
     deleteRowsWhere_(n, function (o) {
       return String(o.email).trim().toLowerCase() === email || (userId && String(o.user_id) === userId);
@@ -590,9 +676,25 @@ function renameCommentsAuthor_(userId, name) {
   }
 }
 
-function anonymizeComments_(userId) {
-  if (!userId || !ss_().getSheetByName('comments')) return;
-  const t = table_('comments');
+/** الآراء واقتراحات حفلة الألف بتضل، ومنشيل منها الاسم والإيميل ورقم الحساب والهاتف */
+function anonymizeOpinions_(userId, email) {
+  const mine = function (o) {
+    return (userId && String(o.user_id || '') === userId) || String(o.email || '').trim().toLowerCase() === email;
+  };
+  const clean = function (tab, patch) {
+    if (!ss_().getSheetByName(tab)) return;
+    const t = table_(tab);
+    t.rows.forEach(function (r, i) { if (mine(rowObj_(t, r))) updateRow_(t, i, patch); });
+  };
+  clean('reviews', { user_id: '', email: '', name: DELETED_NAME_ });
+  clean('feedback', { email: '' });
+  clean('celebration_1000', { user_id: '', phone: '' });
+  cache_().remove('pub_reviews');
+}
+
+function anonymizeComments_(userId, tab) {
+  if (!userId || !ss_().getSheetByName(tab)) return;
+  const t = table_(tab);
   const cu = t.col('user_id'), cn = t.col('name');
   if (cu < 0 || cn < 0 || !t.rows.length) return;
   let changed = false;
@@ -894,7 +996,7 @@ function withLock_(fn, waitMs) {
     try { return fn(); } finally { LOCK_DEPTH_--; }
   }
   const lock = LockService.getScriptLock();
-  lock.waitLock(waitMs || 15000);
+  lock.waitLock(waitMs || LOCK_WAIT_MS_);
   LOCK_DEPTH_ = 1;
   try { return fn(); } finally { LOCK_DEPTH_ = 0; lock.releaseLock(); }
 }

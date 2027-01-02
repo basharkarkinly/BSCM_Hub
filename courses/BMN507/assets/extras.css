@@ -302,3 +302,14 @@ table.cmp td{ word-break:keep-all; }
   table.cmp.stack td::before{ content:attr(data-label); display:block; font-size:.78rem; font-weight:800; color:#0E7C66; margin-bottom:2px; }
   table.cmp.stack td:first-child{ font-weight:800; }
 }
+
+/* ---------- كبستا ترجمة الأسئلة متل BMN502 ---------- */
+.lang-btn{ display:block; width:100%; min-height:52px; margin:10px 0 4px; font-family:inherit; font-size:1.05rem; font-weight:700; border-radius:12px; cursor:pointer; }
+.lang-btn.q{ background:#0f766e; color:#ffffff !important; border:2px solid #0b5a54; }
+.lang-btn.opts{ background:#4338ca; color:#ffffff !important; border:2px solid #312e81; }
+.ar-translation{ display:none; background:#fff8e1; color:#3a2f05; border:1px solid #d9b23c; border-radius:10px; padding:10px 14px; margin:8px 0; text-align:right; }
+.ar-translation.show{ display:block; }
+.ar-translation p{ margin:6px 0; }
+html[data-theme="dark"] .lang-btn.q, body.dark .lang-btn.q{ background:#0f766e; color:#ffffff !important; border-color:#2dd4bf; }
+html[data-theme="dark"] .lang-btn.opts, body.dark .lang-btn.opts{ background:#4338ca; color:#ffffff !important; border-color:#a5b4fc; }
+html[data-theme="dark"] .ar-translation, body.dark .ar-translation{ background:#3a2f05; color:#ffe69c; border-color:#d9b23c; }

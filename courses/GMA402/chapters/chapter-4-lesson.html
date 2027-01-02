@@ -21,7 +21,7 @@
 <style>.guard{visibility:hidden}</style>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" integrity="sha384-nB0miv6/jRmo5UMMR1wu3Gz6NLsoTkbqJghGIsx//Rlm+ZU03BU6SQNC66uf4l5+" crossorigin="anonymous">
 <link rel="stylesheet" href="../assets/style.css?v=20261216b">
-<link rel="stylesheet" href="../assets/extras.css?v=20261216b">
+<link rel="stylesheet" href="../assets/extras.css?v=20270102a">
 </head>
 <body class="guard">
 <div class="topbar">
@@ -32,7 +32,7 @@
   <div class="wrap">
     <div class="eyebrow">الفصل الرابع</div>
     <h1>مقاييس التشتت</h1>
-    <p>فرعين لقرمشني بنفس متوسط المبيعات، بس واحد مبيعاتو ثابتة والتاني يوم فوق ويوم تحت. الوسط لحالو ما بيفرّق بيناتهن. هون بيجي <b>التشتت</b>: قديش القيم <b>متباعدة</b> عن بعضها. وبهالفصل منتعلّم نقيسه: المدى، الانحراف الربيعي، الانحراف المتوسط، <b>التباين والانحراف المعياري</b>، و<b>معامل الاختلاف</b> لنقارن.</p>
+    <div class="idea-cards"><article class="idea-card"><h4>شو المشكلة؟</h4><p>فرعين لقرمشني بنفس متوسط المبيعات، بس واحد مبيعاتو ثابتة والتاني يوم فوق ويوم تحت.</p><p>الوسط لحالو ما بيفرّق بيناتهن.</p></article><article class="idea-card"><h4>شو هو التشتت؟</h4><div class="idea-def">هون بيجي <b>التشتت</b>: قديش القيم <b>متباعدة</b> عن بعضها.</div></article><article class="idea-card"><h4>شو منتعلّم نقيس بهالفصل؟</h4><ul><li>المدى</li><li>الانحراف الربيعي</li><li>الانحراف المتوسط</li><li><b>التباين والانحراف المعياري</b></li><li><b>معامل الاختلاف</b> لنقارن</li></ul></article></div>
   </div>
 </div>
 
@@ -63,7 +63,7 @@
 </div>
 <div class="block" id="range">
 <h2><span class="idx">2</span> المدى Range والمدى النسبي</h2>
-<div class="rule-box"><div class="rule-l">📐 <span class="ltr">R = Max − Min</span></div><div class="rule-l">📐 <span class="ltr">PR = R ÷ x̄ × 100</span></div></div><p><b>المدى</b> سهل الفهم والحساب، ومنستعمله كتير بـ<b>خرائط مراقبة جودة الإنتاج</b>. <b>بس</b>: بيركّز على <b>القيم المتطرفة</b> بس ومهمل تشتت القيم يلي بيناتهن، وما بينحسب للجداول <b>المفتوحة</b> (بالجدول = الحد الأعلى لآخر فئة − الحد الأدنى لأول فئة). و<b>المدى النسبي</b> للوحدات المختلفة أو الأوساط المتباعدة.</p><details class="accordion sol-v2">
+<div class="rule-box"><div class="rule-l">📐 <span class="ltr">R = Max − Min</span></div><div class="rule-l">📐 <span class="ltr">PR = R ÷ x̄ × 100</span></div></div><div class="idea-cards"><article class="idea-card"><h4>ليش المدى محبوب؟</h4><ul><li><b>المدى</b> سهل الفهم والحساب</li><li>منستعمله كتير بـ<b>خرائط مراقبة جودة الإنتاج</b></li></ul></article><article class="idea-card"><h4>بس شو حدوده؟</h4><ul><li>بيركّز على <b>القيم المتطرفة</b> بس، ومهمل تشتت القيم يلي بيناتهن</li><li>ما بينحسب للجداول <b>المفتوحة</b> (بالجدول = الحد الأعلى لآخر فئة − الحد الأدنى لأول فئة)</li></ul></article><article class="idea-card"><h4>إيمتى منستعمل المدى النسبي؟</h4><p><b>المدى النسبي</b> للوحدات المختلفة أو الأوساط المتباعدة.</p></article></div><details class="accordion sol-v2">
 <summary><span class="sum-body">
 <span class="sum-tag">✍️ مثال الكتاب (ص84)</span>
 <span class="sum-q">أوزان (كغ) وأطوال (سم) 5 أطفال: الأوزان 3، 7، 9، 11، 15، والأطوال 50، 52، 60، 65، 88. <b>احسب المدى والمدى النسبي وقارن</b>.</span>
@@ -93,7 +93,7 @@
 </div>
 <div class="block" id="qd">
 <h2><span class="idx">3</span> المدى الربيعي والانحراف الربيعي</h2>
-<div class="rule-box"><div class="rule-l">📐 <span class="ltr">QR = Q3 − Q1</span></div><div class="rule-l">📐 <span class="ltr">QD = (Q3 − Q1) ÷ 2</span></div><div class="rule-l">📐 <span class="ltr">PQD = (Q3 − Q1) ÷ (2 × Med) × 100</span></div></div><p><b>المدى الربيعي</b> = Q3 − Q1، ونصّه اسمو <b>الانحراف الربيعي QD</b>. ولنقارن منحسب <b>الانحراف الربيعي النسبي</b> بقسمته على الوسيط، وإذا الوسيط مجهول منقدّره بـ<bdi dir=ltr>(Q1 + Q3) ÷ 2</bdi> (صحيحة إذا التوزيع طبيعي). المهم نستعمل <b>نفس العلاقة</b> لكل البيانات يلي عم نقارنها.</p><details class="accordion sol-v2">
+<div class="rule-box"><div class="rule-l">📐 <span class="ltr">QR = Q3 − Q1</span></div><div class="rule-l">📐 <span class="ltr">QD = (Q3 − Q1) ÷ 2</span></div><div class="rule-l">📐 <span class="ltr">PQD = (Q3 − Q1) ÷ (2 × Med) × 100</span></div></div><div class="idea-cards"><article class="idea-card"><h4>شو المدى الربيعي والانحراف الربيعي؟</h4><ol class="idea-steps"><li><b>المدى الربيعي</b> = Q3 − Q1</li><li>نصّه اسمو <b>الانحراف الربيعي QD</b></li></ol></article><article class="idea-card"><h4>كيف منقارن؟</h4><p>منحسب <b>الانحراف الربيعي النسبي</b> بقسمته على الوسيط.</p></article><article class="idea-card"><h4>إذا الوسيط مجهول؟</h4><p>منقدّره بـ<bdi dir=ltr>(Q1 + Q3) ÷ 2</bdi> (صحيحة إذا التوزيع طبيعي).</p></article><article class="idea-card"><h4>شو المهم بالمقارنة؟</h4><p>نستعمل <b>نفس العلاقة</b> لكل البيانات يلي عم نقارنها.</p></article></div><details class="accordion sol-v2">
 <summary><span class="sum-body">
 <span class="sum-tag">✍️ مثال الكتاب (ص85)</span>
 <span class="sum-q">عدد القطع يلي أنجزها 8 عمّال باليوم: 25، 28، 30، 32، 34، 35، 41، 42. <b>احسب الانحراف الربيعي والربيعي النسبي</b>.</span>

@@ -327,3 +327,60 @@ table.cmp td{display:block;border:0;padding:6px 8px}table.cmp td::before{content
 .lab .pts{position:relative;height:260px;background:linear-gradient(#f8fafc,#fff);border:2px solid #e2e8f0;border-radius:12px;touch-action:none}
 .lab .pt{position:absolute;width:26px;height:26px;border-radius:50%;background:#a21caf;border:3px solid #fff;box-shadow:0 2px 6px rgba(0,0,0,.3);transform:translate(-50%,50%);cursor:grab}
 .spss-out{font-family:ui-monospace,monospace;background:#0f172a;color:#e2e8f0;border-radius:12px;padding:14px;overflow-x:auto;direction:ltr;text-align:left}
+
+/* ---------- بطاقات الأفكار: فكرة وحدة = بطاقة قصيرة بعنوان سؤال (02/01/2027) ----------
+   بديل الفقرات السردية الطويلة: عنوان واضح، نقاط قصيرة، ورقم صفحة الكتاب بآخر البطاقة.
+   ألوان صريحة متباينة (خلفية ونص وحدود من متغيرات المادة) حتى تشتغل عالفاتح والداكن
+   وجوّا هيدر الدرس الغامق كمان. موبايل أولاً: بطاقات متراكبة، بلا overflow أفقي،
+   وبلا كسر كلمة عربية. */
+.idea-cards{ display:grid; grid-template-columns:1fr; gap:10px; margin:12px 0; min-width:0; }
+.idea-card{
+  background:var(--card); color:var(--text);
+  border:1.5px solid var(--border); border-inline-start:5px solid #0E7C66;
+  border-radius:14px; padding:12px 14px; min-width:0;
+  box-shadow:0 1px 4px rgba(16,24,40,.06);
+}
+.idea-title{
+  display:flex; align-items:center; gap:9px;
+  margin:0 0 8px; font-size:1rem; font-weight:900; line-height:1.6; color:var(--text);
+}
+.idea-num{
+  flex:none; display:inline-flex; align-items:center; justify-content:center;
+  width:28px; height:28px; border-radius:50%;
+  background:#0E7C66; color:#fff; font-size:.88rem; font-weight:900; line-height:1;
+}
+.idea-points{ margin:0; padding-inline-start:20px; line-height:1.9; }
+.idea-points li{ margin-bottom:4px; overflow-wrap:break-word; }
+.idea-points li:last-child{ margin-bottom:0; }
+.idea-points li.idea-steps{ list-style:none; margin-inline-start:-20px; }
+.idea-page{
+  display:inline-block; margin-top:8px;
+  font-size:.78rem; font-weight:800; color:#0B5C4D;
+  background:#E6F4F1; border:1px solid #BFE3DB; border-radius:999px; padding:2px 10px;
+}
+/* خطوات SPSS: كل خطوة سطر مرقم عمودياً مع chip إنجليزي LTR */
+.spss-steps{ margin:4px 0; padding:0; list-style:none; counter-reset:spss-step; }
+.spss-steps li{
+  counter-increment:spss-step; display:flex; align-items:center; gap:9px; margin-bottom:6px;
+}
+.spss-steps li:last-child{ margin-bottom:0; }
+.spss-steps li::before{
+  content:counter(spss-step); flex:none;
+  display:inline-flex; align-items:center; justify-content:center;
+  width:24px; height:24px; border-radius:50%;
+  background:#1F4E79; color:#fff; font-size:.78rem; font-weight:900; line-height:1;
+}
+.spss-chip{
+  display:inline-block; direction:ltr; unicode-bidi:isolate;
+  background:#EEF6FF; color:#1F4E79; border:1.5px solid #CFE3FA;
+  border-radius:999px; padding:3px 14px; font-weight:800; font-size:.92rem; line-height:1.7;
+}
+/* جوّا هيدر الدرس الغامق: البطاقة بيضا بنص غامق صريح، فالتباين مضمون */
+.lesson-header .idea-cards{ max-width:65ch; margin-top:14px; }
+.lesson-header .idea-card{ background:var(--card); color:var(--text); }
+.lesson-header .idea-title{ color:var(--text); }
+@media (max-width:640px){
+  .idea-card{ padding:11px 12px; }
+  .idea-title{ font-size:.98rem; }
+  .spss-chip{ padding:3px 11px; font-size:.88rem; }
+}

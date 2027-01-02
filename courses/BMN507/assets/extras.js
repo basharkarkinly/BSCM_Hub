@@ -1,6 +1,6 @@
 /* ============================================================
    BMN507 — مكوّنات تفاعلية إضافية. تعتمد على app.js (shuffle, showFeedback)
-   + زر «عربي» تحت كل سؤال، وبطاقات المصطلحات (قاموس المادة)
+   + كبستا ترجمة منفصلتان تحت كل سؤال (ترجم السؤال / ترجم الأجوبة)، وبطاقات المصطلحات (قاموس المادة)
    ============================================================ */
 
 /* ---------- لعبة التصنيف: اضغط على الفئة الصحيحة لكل بطاقة ----------
@@ -118,40 +118,57 @@ function renderCaseStudy(containerId, caseObj){
 
 
 
-/* ---------- زر «عربي» تحت كل سؤال إنكليزي (بيقلب السؤال والخيارات للعربي وبيرجعهم) ---------- */
+/* ---------- ترجمة الأسئلة الإنكليزية بكبستين منفصلتين متل BMN502 ----------
+   «ترجم السؤال» بيظهر ترجمة السؤال تحت السؤال، و«ترجم الأجوبة» للاختيار
+   من متعدد بس بيظهر الخيارات مرقمة A/B/C/D بلا كشف الجواب.
+   الصح/الخطأ: ترجمة سؤال فقط، وTrue/False بتبقى كما هي بلا ترجمة. */
 function bmkAddArabicToggle(card, q){
   const qt = card.querySelector(".q-text");
-  if(!qt || !q.ar) return;
-  const enHTML = q.question;
+  if(!qt || !q.ar || !q.ar.q) return;
   bmkLinkTerms(qt);
-  const btn = document.createElement("button");
-  btn.type = "button";
-  btn.className = "ar-toggle";
-  btn.innerHTML = "🌐 عربي";
-  const row = document.createElement("div"); row.className = "q-tools";
-  row.appendChild(btn);
-  row.appendChild(bmkSpeakBtn(() => q.question.replace(/<[^>]+>/g, " ") + ". " + (q.type === "mcq" ? q.options.join(". ") : ""), "🔊 اسمع السؤال"));
-  qt.insertAdjacentElement("afterend", row);
-  let ar = false;
-  btn.addEventListener("click", ev => {
-    ev.preventDefault(); ev.stopPropagation();
-    ar = !ar;
-    if(ar){ qt.innerHTML = q.ar.q; qt.dir = "rtl"; qt.lang = "ar"; qt.classList.remove("en"); }
-    else { qt.innerHTML = enHTML; qt.dir = "ltr"; qt.lang = "en"; qt.classList.add("en"); bmkLinkTerms(qt); }
-    card.querySelectorAll(".opt-list > .opt > span").forEach((sp, i) => {
-      if(sp.dataset.en === undefined) sp.dataset.en = sp.textContent;
-      const e = sp.dataset.en;
-      let t = e;
-      if(ar){
-        if(q.type === "tf") t = e === "True" ? "صح" : "خطأ";
-        else t = (q.ar.o && q.ar.o[e]) || e;
-      }
-      sp.textContent = t;
-      sp.dir = ar ? "rtl" : "ltr"; sp.lang = ar ? "ar" : "en";
+  const label = (kind, shown) => kind === "q"
+    ? (shown ? "🌐 أخفِ ترجمة السؤال" : "🌐 ترجم السؤال")
+    : (shown ? "🌐 أخفِ ترجمة الأجوبة" : "🌐 ترجم الأجوبة");
+  function makeBtn(kind, target){
+    const b = document.createElement("button");
+    b.type = "button";
+    b.className = "lang-btn " + (kind === "q" ? "q" : "opts");
+    b.dataset.kind = kind;
+    b.setAttribute("aria-expanded", "false");
+    b.textContent = label(kind, false);
+    b.addEventListener("click", ev => {
+      ev.preventDefault(); ev.stopPropagation();
+      const shown = !target.classList.contains("show");
+      target.classList.toggle("show", shown);
+      b.textContent = label(kind, shown);
+      b.setAttribute("aria-expanded", shown ? "true" : "false");
     });
-    btn.innerHTML = ar ? "🌐 English" : "🌐 عربي";
-    btn.classList.toggle("on", ar);
-  });
+    return b;
+  }
+  const qTr = document.createElement("div");
+  qTr.className = "ar-translation ar-q-translation";
+  qTr.dir = "rtl"; qTr.lang = "ar";
+  qTr.textContent = q.ar.q;
+  const nodes = [makeBtn("q", qTr), qTr];
+  if(q.type === "mcq" && Array.isArray(q.options) && q.ar.o){
+    const oTr = document.createElement("div");
+    oTr.className = "ar-translation ar-opts-translation";
+    oTr.dir = "rtl"; oTr.lang = "ar";
+    q.options.forEach((opt, i) => {
+      const line = document.createElement("p");
+      const letter = document.createElement("bdi");
+      letter.dir = "ltr";
+      letter.textContent = "ABCDEFG"[i] + ". ";
+      line.appendChild(letter);
+      line.appendChild(document.createTextNode(q.ar.o[opt] || opt));
+      oTr.appendChild(line);
+    });
+    nodes.push(makeBtn("opts", oTr), oTr);
+  }
+  const row = document.createElement("div"); row.className = "q-tools";
+  row.appendChild(bmkSpeakBtn(() => q.question.replace(/<[^>]+>/g, " ") + ". " + (q.type === "mcq" ? q.options.join(". ") : ""), "🔊 اسمع السؤال"));
+  const ref = qt.nextSibling;
+  [row].concat(nodes).forEach(node => qt.parentNode.insertBefore(node, ref));
 }
 
 /* ---------- قاموس المادة: بطاقة المصطلح (تعريف إنكليزي + معناه بالعربي) ---------- */
